@@ -1,0 +1,109 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 29 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita.",
+ "etiquetas": {
+  "scs-2023-135": {
+   "subdestreza": "t29-agonia-muerte",
+   "ideas": {
+    "a": "t29-agonia-es-muerte",
+    "b": "t29-agonia-es-muerte",
+    "d": "t29-agonia-es-muerte"
+   }
+  },
+  "scs-2023-136": {
+   "subdestreza": "t29-terminal",
+   "ideas": {
+    "a": "t29-terminal-plazo-largo",
+    "b": "t29-terminal-plazo-largo",
+    "d": "t29-terminal-plazo-largo"
+   }
+  },
+  "scs-2023-137": {
+   "subdestreza": "t29-kubler-ross",
+   "ideas": {
+    "a": "t29-kr-fases-mezcladas",
+    "c": "t29-kr-fases-mezcladas",
+    "d": "t29-kr-ultima-depresion"
+   }
+  },
+  "scs-2023-138": {
+   "subdestreza": "t29-agonia-muerte",
+   "ideas": {
+    "b": "t29-exitus-urgencia",
+    "c": "t29-exitus-urgencia",
+    "d": "t29-exitus-urgencia"
+   }
+  },
+  "scs-2024-093": {
+   "subdestreza": "t29-terminal",
+   "ideas": {
+    "a": "t29-paliativo-solo-fisico",
+    "d": "t29-paliativo-cura"
+   }
+  },
+  "scs-2024-094": {
+   "subdestreza": "t29-kubler-ross",
+   "ideas": {
+    "a": "t29-kr-ultima-depresion",
+    "c": "t29-kr-fases-mezcladas",
+    "d": "t29-kr-negacion-al-final"
+   }
+  },
+  "scs-2024-095": {
+   "subdestreza": "t29-agonia-muerte",
+   "ideas": {
+    "a": "t29-muerte-un-criterio",
+    "b": "t29-muerte-un-criterio",
+    "c": "t29-muerte-un-criterio"
+   }
+  },
+  "scs-2024-096": {
+   "subdestreza": "t29-post-mortem",
+   "ideas": {
+    "b": "t29-amortajar-es-funeral",
+    "c": "t29-amortajar-es-funeral",
+    "d": "t29-amortajar-es-funeral"
+   }
+  },
+  "scs-2024-099": {
+   "subdestreza": "t29-apoyo-psicologico",
+   "ideas": {
+    "a": "t29-un-solo-recurso",
+    "b": "t29-un-solo-recurso",
+    "c": "t29-un-solo-recurso"
+   }
+  },
+  "scs-2024-100": {
+   "subdestreza": "t29-apoyo-psicologico",
+   "ideas": {
+    "a": "t29-aceptacion-un-factor",
+    "b": "t29-aceptacion-un-factor",
+    "c": "t29-aceptacion-un-factor"
+   }
+  },
+  "scs-2026-140": {
+   "subdestreza": "t29-post-mortem",
+   "ideas": {
+    "b": "t29-amortajar-es-funeral",
+    "c": "t29-amortajar-es-funeral",
+    "d": "t29-amortajar-es-funeral"
+   }
+  },
+  "scs-2026-141": {
+   "subdestreza": "t29-agonia-muerte",
+   "ideas": {
+    "a": "t29-agonia-es-sintoma",
+    "b": "t29-agonia-es-sintoma",
+    "d": "t29-agonia-es-sintoma"
+   }
+  },
+  "scs-2026-142": {
+   "subdestreza": "t29-kubler-ross",
+   "ideas": {
+    "a": "t29-kr-ultima-depresion",
+    "c": "t29-kr-fases-mezcladas",
+    "d": "t29-kr-negacion-al-final"
+   }
+  }
+ }
+}
