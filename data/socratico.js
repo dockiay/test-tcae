@@ -1062,6 +1062,54 @@ window.SOCRATICO = Object.assign(window.SOCRATICO || {}, { temas: {
    }
   ]
  },
+ "28": {
+  "titulo": "Atención al paciente de salud mental",
+  "fichero": "data/socratico/t28.js",
+  "subdestrezas": [
+   {
+    "id": "t28-plan-cantabria",
+    "nombre": "Plan de Salud Mental de Cantabria y estrategias",
+    "objetivo": "Situar los recursos para el trastorno mental grave por áreas sanitarias, la atención a los TCA y los programas infanto-juveniles del Plan de Salud Mental de Cantabria 2022-2026, y el enfoque comunitario de la Estrategia del SNS.",
+    "preguntas": 8
+   },
+   {
+    "id": "t28-ansiedad-animo",
+    "nombre": "Trastornos de ansiedad y del estado de ánimo",
+    "objetivo": "Reconocer las fobias por su nombre, distinguir obsesión de compulsión, neurosis de psicosis y la distimia de la depresión mayor y del trastorno bipolar.",
+    "preguntas": 5
+   },
+   {
+    "id": "t28-psicosis-tca",
+    "nombre": "Psicosis y trastornos de la conducta alimentaria",
+    "objetivo": "Distinguir anorexia de bulimia, reconocer alucinación, ilusión y delirio, y separar síntomas positivos y negativos de la esquizofrenia.",
+    "preguntas": 5
+   },
+   {
+    "id": "t28-factores",
+    "nombre": "Factores relacionados con los trastornos mentales",
+    "objetivo": "Decir qué factores biológicos, psicológicos y sociales se relacionan con la aparición de trastornos mentales y desmontar el estigma de la peligrosidad.",
+    "preguntas": 4
+   },
+   {
+    "id": "t28-dispositivos",
+    "nombre": "Dispositivos de atención",
+    "objetivo": "Saber para qué sirve cada dispositivo: unidad de agudos, hospital de día, comunidad terapéutica, atención primaria, rehabilitación psicosocial y visita domiciliaria.",
+    "preguntas": 4
+   },
+   {
+    "id": "t28-cuidados-agudos",
+    "nombre": "Cuidados en la unidad de agudos",
+    "objetivo": "Actuar como TCAE ante un delirio, un comentario suicida, una agitación o un paciente deprimido, siempre en colaboración con enfermería.",
+    "preguntas": 4
+   },
+   {
+    "id": "t28-valoracion-eps",
+    "nombre": "Apoyo a la valoración y educación para la salud",
+    "objetivo": "Observar, registrar y comunicar lo que ve el TCAE, y saber qué se enseña al paciente y a la familia: adherencia, señales de recaída y clima familiar.",
+    "preguntas": 3
+   }
+  ]
+ },
  "29": {
   "titulo": "Paciente terminal, cuidados paliativos, duelo y post mortem",
   "fichero": "data/socratico/t29.js",

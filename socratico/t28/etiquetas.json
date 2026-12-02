@@ -1,0 +1,63 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 28 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita.",
+ "etiquetas": {
+  "scs-2023-098": {
+   "subdestreza": "t28-psicosis-tca",
+   "ideas": {
+    "a": "t28-ortorexia-vigorexia"
+   }
+  },
+  "scs-2023-130": {
+   "subdestreza": "t28-plan-cantabria"
+  },
+  "scs-2023-131": {
+   "subdestreza": "t28-factores",
+   "ideas": {
+    "a": "t28-genero-no-influye",
+    "b": "t28-somatico-separado",
+    "c": "t28-economia-no-influye"
+   }
+  },
+  "scs-2023-132": {
+   "subdestreza": "t28-ansiedad-animo",
+   "ideas": {
+    "a": "t28-nombres-fobias",
+    "c": "t28-nombres-fobias",
+    "d": "t28-nombres-fobias"
+   }
+  },
+  "scs-2023-133": {
+   "subdestreza": "t28-ansiedad-animo",
+   "ideas": {
+    "a": "t28-neurosis-psicosis",
+    "b": "t28-neurosis-psicosis",
+    "c": "t28-distimia-que-es"
+   }
+  },
+  "scs-2026-136": {
+   "subdestreza": "t28-plan-cantabria",
+   "ideas": {
+    "b": "t28-recursos-tmg-repartidos",
+    "c": "t28-recursos-tmg-repartidos",
+    "d": "t28-recursos-tmg-repartidos"
+   }
+  },
+  "scs-2026-137": {
+   "subdestreza": "t28-plan-cantabria",
+   "ideas": {
+    "a": "t28-tca-sin-edad",
+    "c": "t28-tca-areas",
+    "d": "t28-tca-sin-edad"
+   }
+  },
+  "scs-2026-138": {
+   "subdestreza": "t28-plan-cantabria",
+   "ideas": {
+    "b": "t28-programa-adultos-infantil",
+    "c": "t28-programa-adultos-infantil",
+    "d": "t28-programa-adultos-infantil"
+   }
+  }
+ }
+}

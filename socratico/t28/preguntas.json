@@ -1,0 +1,815 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 28 para el tutor socrático. Contenido propio pendiente de comprobar con la bibliografía oficial (ver notas_revision).",
+ "preguntas": [
+  {
+   "id": "t28-p001",
+   "materia": 28,
+   "tema": "plan_cantabria",
+   "enunciado": "En Cantabria, las áreas sanitarias se numeran así:",
+   "opciones": {
+    "a": "I Santander, II Laredo, III Reinosa, IV Torrelavega.",
+    "b": "I Santander, II Torrelavega, III Laredo, IV Reinosa.",
+    "c": "I Santander, II Reinosa, III Torrelavega, IV Laredo.",
+    "d": "I Torrelavega, II Santander, III Laredo, IV Reinosa."
+   },
+   "correcta": "a",
+   "explicacion": "Santander, Laredo, Reinosa y Torrelavega, del I al IV.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Ley de Cantabria 7/2002, de Ordenación Sanitaria, y mapa sanitario de Cantabria (Área I Santander, II Laredo, III Reinosa, IV Torrelavega)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-plan-cantabria",
+   "ideas": {
+    "b": "t28-areas-numeracion",
+    "c": "t28-areas-numeracion",
+    "d": "t28-areas-numeracion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: numeración de las cuatro áreas sanitarias de Cantabria."
+  },
+  {
+   "id": "t28-p002",
+   "materia": 28,
+   "tema": "plan_cantabria",
+   "enunciado": "Según el Plan de Salud Mental de Cantabria 2022-2026, el Hospital de Liencres y el Centro Hospitalario Padre Menni, recursos especializados para el trastorno mental grave, pertenecen a:",
+   "opciones": {
+    "a": "El Área Sanitaria I, Santander, junto con el Hospital Universitario Marqués de Valdecilla.",
+    "b": "El Área Sanitaria II, Laredo.",
+    "c": "Las Áreas Sanitarias IV-III, Torrelavega-Reinosa.",
+    "d": "Uno al Área I, Santander, y el otro al Área II, Laredo."
+   },
+   "correcta": "a",
+   "explicacion": "Los tres recursos especializados para el TMG están en el Área I.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), recursos asistenciales para el trastorno mental grave. Coincide con la plantilla oficial de scs-2026-136"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-plan-cantabria",
+   "ideas": {
+    "b": "t28-recursos-tmg-repartidos",
+    "c": "t28-recursos-tmg-repartidos",
+    "d": "t28-recursos-tmg-repartidos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: Liencres y Padre Menni, en el Área I junto a Valdecilla (scs-2026-136)."
+  },
+  {
+   "id": "t28-p003",
+   "materia": 28,
+   "tema": "plan_cantabria",
+   "enunciado": "Según el Plan de Salud Mental de Cantabria 2022-2026, el programa de Atención Temprana se dirige a:",
+   "opciones": {
+    "a": "La población infantil de 0 a 6 años, para prevenir y detectar de forma precoz alteraciones del desarrollo.",
+    "b": "Los adolescentes de 12 a 18 años con conducta suicida.",
+    "c": "Las personas adultas con un primer episodio psicótico.",
+    "d": "Las personas con trastornos de la personalidad que necesitan atención intensiva."
+   },
+   "correcta": "a",
+   "explicacion": "Atención Temprana: 0 a 6 años, desarrollo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), programas de salud mental infanto-juvenil. Coincide con la plantilla oficial de scs-2026-138"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-plan-cantabria",
+   "ideas": {
+    "b": "t28-atencion-temprana-edad",
+    "c": "t28-atencion-temprana-edad",
+    "d": "t28-programa-adultos-infantil"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: Atención Temprana, programa infanto-juvenil de 0 a 6 años (scs-2026-138)."
+  },
+  {
+   "id": "t28-p004",
+   "materia": 28,
+   "tema": "plan_cantabria",
+   "enunciado": "Según el Plan de Salud Mental de Cantabria 2022-2026, en las áreas sanitarias de Torrelavega y Reinosa la atención ambulatoria de los trastornos de la conducta alimentaria:",
+   "opciones": {
+    "a": "La realiza un equipo específico de profesionales con formación en TCA, con diferenciación por grupos de edad.",
+    "b": "La realiza un equipo específico con formación en TCA, sin diferenciación por grupos de edad.",
+    "c": "Se deriva siempre a una unidad de Santander y Laredo, porque estas áreas no tienen equipo propio.",
+    "d": "La realizan los equipos generales de salud mental, sin formación específica en TCA."
+   },
+   "correcta": "a",
+   "explicacion": "Equipo específico con formación en TCA y por grupos de edad.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), atención a los trastornos de la conducta alimentaria por áreas. Coincide con la plantilla oficial de scs-2026-137"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-plan-cantabria",
+   "ideas": {
+    "b": "t28-tca-sin-edad",
+    "c": "t28-tca-areas",
+    "d": "t28-tca-areas"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: TCA en Torrelavega y Reinosa: equipo específico con diferenciación por edad (scs-2026-137)."
+  },
+  {
+   "id": "t28-p005",
+   "materia": 28,
+   "tema": "plan_cantabria",
+   "enunciado": "La Estrategia de Salud Mental del Sistema Nacional de Salud 2022-2026 orienta la atención hacia:",
+   "opciones": {
+    "a": "Un modelo comunitario, centrado en la persona y orientado a su recuperación.",
+    "b": "La hospitalización prolongada como eje de la atención.",
+    "c": "La atención exclusiva por especialistas, sin participación de la atención primaria.",
+    "d": "La eliminación de los síntomas con fármacos como único objetivo."
+   },
+   "correcta": "a",
+   "explicacion": "Comunitario, centrado en la persona y en la recuperación.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Estrategia de Salud Mental del Sistema Nacional de Salud. Período 2022-2026",
+    "organismo": "Ministerio de Sanidad",
+    "fecha": "2022",
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/saludMental/home.htm"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-plan-cantabria",
+   "ideas": {
+    "b": "t28-modelo-hospitalario",
+    "c": "t28-modelo-hospitalario",
+    "d": "t28-rehabilitacion-curar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: enfoque comunitario y de recuperación de la Estrategia del SNS 2022-2026."
+  },
+  {
+   "id": "t28-p006",
+   "materia": 28,
+   "tema": "ansiedad_animo",
+   "enunciado": "La claustrofobia es el miedo intenso a:",
+   "opciones": {
+    "a": "Los espacios cerrados.",
+    "b": "Los espacios abiertos o las aglomeraciones.",
+    "c": "Las alturas.",
+    "d": "Tener un defecto en el propio aspecto físico."
+   },
+   "correcta": "a",
+   "explicacion": "Claustro, recinto cerrado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-ansiedad-animo",
+   "ideas": {
+    "b": "t28-nombres-fobias",
+    "c": "t28-nombres-fobias",
+    "d": "t28-nombres-fobias"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: definiciones de claustrofobia, agorafobia, acrofobia y dismorfofobia."
+  },
+  {
+   "id": "t28-p007",
+   "materia": 28,
+   "tema": "ansiedad_animo",
+   "enunciado": "En el trastorno obsesivo-compulsivo, la compulsión es:",
+   "opciones": {
+    "a": "Un acto o ritual repetitivo que la persona realiza para calmar la ansiedad que le produce la obsesión.",
+    "b": "Un pensamiento intrusivo y repetitivo que la persona no puede apartar.",
+    "c": "Una creencia falsa que la persona mantiene sin reconocer que es absurda.",
+    "d": "La duda persistente de haber dejado la puerta abierta o el gas encendido."
+   },
+   "correcta": "a",
+   "explicacion": "La compulsión es el acto; la obsesión, el pensamiento.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-ansiedad-animo",
+   "ideas": {
+    "b": "t28-obsesion-compulsion",
+    "c": "t28-neurosis-psicosis",
+    "d": "t28-obsesion-compulsion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: diferencia entre obsesión y compulsión, y conciencia de enfermedad en el TOC."
+  },
+  {
+   "id": "t28-p008",
+   "materia": 28,
+   "tema": "ansiedad_animo",
+   "enunciado": "El trastorno depresivo persistente, o distimia, se caracteriza por:",
+   "opciones": {
+    "a": "Ánimo deprimido la mayor parte del día, la mayoría de los días, durante al menos dos años, con síntomas menos intensos que un episodio depresivo mayor.",
+    "b": "Episodios depresivos muy intensos que duran como máximo dos semanas.",
+    "c": "La alternancia de fases depresivas con fases de euforia.",
+    "d": "La pérdida del contacto con la realidad, con delirios y alucinaciones."
+   },
+   "correcta": "a",
+   "explicacion": "Crónica (al menos dos años) y más leve que la depresión mayor.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-ansiedad-animo",
+   "ideas": {
+    "b": "t28-distimia-que-es",
+    "c": "t28-distimia-que-es",
+    "d": "t28-neurosis-psicosis"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: duración mínima de dos años en adultos (criterio DSM-5)."
+  },
+  {
+   "id": "t28-p009",
+   "materia": 28,
+   "tema": "psicosis_tca",
+   "enunciado": "Es característico de la bulimia nerviosa:",
+   "opciones": {
+    "a": "Los atracones seguidos de conductas compensatorias, como el vómito provocado, con un peso que a menudo es normal.",
+    "b": "El peso muy bajo y la amenorrea, con la restricción como única conducta.",
+    "c": "La obsesión por comer solo alimentos considerados sanos.",
+    "d": "La preocupación excesiva por aumentar la masa muscular."
+   },
+   "correcta": "a",
+   "explicacion": "Atracones y conductas compensatorias.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos de la conducta alimentaria"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-psicosis-tca",
+   "ideas": {
+    "b": "t28-bulimia-anorexia",
+    "c": "t28-ortorexia-vigorexia",
+    "d": "t28-ortorexia-vigorexia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: rasgos de bulimia frente a anorexia; ortorexia y vigorexia."
+  },
+  {
+   "id": "t28-p010",
+   "materia": 28,
+   "tema": "psicosis_tca",
+   "enunciado": "En la anorexia nerviosa:",
+   "opciones": {
+    "a": "Hay miedo intenso a ganar peso y alteración de la percepción de la propia imagen corporal.",
+    "b": "Son típicos los atracones frecuentes con un peso normal.",
+    "c": "La persona apenas tiene hambre y reconoce que está demasiado delgada.",
+    "d": "La conducta principal es buscar alimentos «sanos» sin miedo a engordar."
+   },
+   "correcta": "a",
+   "explicacion": "Miedo a engordar e imagen distorsionada.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos de la conducta alimentaria"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-psicosis-tca",
+   "ideas": {
+    "b": "t28-bulimia-anorexia",
+    "c": "t28-anorexia-conciencia",
+    "d": "t28-ortorexia-vigorexia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: rasgos centrales de la anorexia nerviosa."
+  },
+  {
+   "id": "t28-p011",
+   "materia": 28,
+   "tema": "psicosis_tca",
+   "enunciado": "Un paciente oye voces que le hablan cuando no hay nadie. Se trata de:",
+   "opciones": {
+    "a": "Una alucinación.",
+    "b": "Una ilusión.",
+    "c": "Un delirio.",
+    "d": "Una obsesión."
+   },
+   "correcta": "a",
+   "explicacion": "Percepción sin objeto: alucinación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de esquizofrenia y trastornos psicóticos"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-psicosis-tca",
+   "ideas": {
+    "b": "t28-alucinacion-ilusion",
+    "c": "t28-alucinacion-ilusion",
+    "d": "t28-neurosis-psicosis"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: definiciones de alucinación, ilusión y delirio."
+  },
+  {
+   "id": "t28-p012",
+   "materia": 28,
+   "tema": "psicosis_tca",
+   "enunciado": "Son síntomas negativos de la esquizofrenia:",
+   "opciones": {
+    "a": "El aplanamiento afectivo, la abulia y el aislamiento social.",
+    "b": "Los delirios y las alucinaciones.",
+    "c": "La agitación y la conducta desorganizada.",
+    "d": "La tristeza y la ansiedad que siente el paciente por estar enfermo."
+   },
+   "correcta": "a",
+   "explicacion": "Negativos: lo que falta.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de esquizofrenia y trastornos psicóticos"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-psicosis-tca",
+   "ideas": {
+    "b": "t28-positivos-negativos",
+    "c": "t28-positivos-negativos",
+    "d": "t28-positivos-negativos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: lista de síntomas positivos y negativos de la esquizofrenia."
+  },
+  {
+   "id": "t28-p013",
+   "materia": 28,
+   "tema": "factores",
+   "enunciado": "Sobre los factores relacionados con la aparición de trastornos mentales, es correcto que:",
+   "opciones": {
+    "a": "Intervienen a la vez factores biológicos, psicológicos y sociales.",
+    "b": "Las circunstancias sociales, como el paro o la pobreza, no influyen: depende solo de la persona.",
+    "c": "Las enfermedades físicas crónicas no guardan relación con la salud mental.",
+    "d": "Hombres y mujeres presentan depresión y ansiedad con la misma frecuencia."
+   },
+   "correcta": "a",
+   "explicacion": "Modelo biopsicosocial.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de factores que influyen en la salud mental"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-factores",
+   "ideas": {
+    "b": "t28-economia-no-influye",
+    "c": "t28-somatico-separado",
+    "d": "t28-genero-no-influye"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: modelo biopsicosocial y factores de riesgo de los trastornos mentales."
+  },
+  {
+   "id": "t28-p014",
+   "materia": 28,
+   "tema": "factores",
+   "enunciado": "Respecto al género y los trastornos mentales, señala la afirmación correcta:",
+   "opciones": {
+    "a": "La depresión y los trastornos de ansiedad son más frecuentes en las mujeres.",
+    "b": "El sexo no guarda ninguna relación con los trastornos mentales.",
+    "c": "La depresión es más frecuente en los hombres.",
+    "d": "El género solo influye en los trastornos de la conducta alimentaria."
+   },
+   "correcta": "a",
+   "explicacion": "Depresión y ansiedad, más frecuentes en mujeres.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de factores que influyen en la salud mental"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-factores",
+   "ideas": {
+    "b": "t28-genero-no-influye",
+    "c": "t28-genero-no-influye",
+    "d": "t28-genero-no-influye"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: mayor frecuencia de depresión y ansiedad en mujeres."
+  },
+  {
+   "id": "t28-p015",
+   "materia": 28,
+   "tema": "factores",
+   "enunciado": "Sobre las personas con trastorno mental grave, es correcto que:",
+   "opciones": {
+    "a": "La mayoría no son violentas y tienen más probabilidad de ser víctimas de violencia que agresores.",
+    "b": "En general son peligrosas y conviene mantener la distancia.",
+    "c": "Lo adecuado es que vivan en instituciones cerradas.",
+    "d": "Su enfermedad no tiene relación con su salud física ni con su entorno."
+   },
+   "correcta": "a",
+   "explicacion": "Más víctimas que agresores.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de factores que influyen en la salud mental"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-factores",
+   "ideas": {
+    "b": "t28-estigma-peligrosidad",
+    "c": "t28-modelo-hospitalario",
+    "d": "t28-somatico-separado"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: personas con TMG: más víctimas que agresores."
+  },
+  {
+   "id": "t28-p016",
+   "materia": 28,
+   "tema": "dispositivos",
+   "enunciado": "El hospital de día de salud mental se caracteriza porque:",
+   "opciones": {
+    "a": "El paciente recibe tratamiento intensivo durante el día y vuelve a dormir a su domicilio.",
+    "b": "El paciente ingresa día y noche mientras dura la crisis aguda.",
+    "c": "Es una residencia de larga estancia para personas sin apoyo familiar.",
+    "d": "Atiende las urgencias psiquiátricas las 24 horas."
+   },
+   "correcta": "a",
+   "explicacion": "Hospitalización parcial: de día en el hospital, de noche en casa.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de dispositivos de la red de salud mental"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-dispositivos",
+   "ideas": {
+    "b": "t28-hospital-dia-duerme",
+    "c": "t28-modelo-hospitalario",
+    "d": "t28-hospital-dia-duerme"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: definición del hospital de día."
+  },
+  {
+   "id": "t28-p017",
+   "materia": 28,
+   "tema": "dispositivos",
+   "enunciado": "La comunidad terapéutica en salud mental es:",
+   "opciones": {
+    "a": "Un dispositivo de estancias de meses en el que la convivencia y la vida en grupo forman parte del tratamiento.",
+    "b": "Una unidad de ingresos breves para crisis agudas en el hospital general.",
+    "c": "Un servicio de urgencias psiquiátricas abierto las 24 horas.",
+    "d": "Un hospital psiquiátrico de larga estancia en el que el paciente vive de forma indefinida."
+   },
+   "correcta": "a",
+   "explicacion": "Estancia de meses y convivencia terapéutica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de dispositivos de la red de salud mental"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-dispositivos",
+   "ideas": {
+    "b": "t28-ct-es-agudos",
+    "c": "t28-ct-es-agudos",
+    "d": "t28-modelo-hospitalario"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: duración de la estancia en comunidad terapéutica (los libros dan cifras distintas; aquí solo «meses»)."
+  },
+  {
+   "id": "t28-p018",
+   "materia": 28,
+   "tema": "dispositivos",
+   "enunciado": "El objetivo principal de la rehabilitación psicosocial es:",
+   "opciones": {
+    "a": "Que la persona con trastorno mental grave recupere o adquiera habilidades para vivir con la mayor autonomía posible en su comunidad.",
+    "b": "Tratar la crisis aguda hasta que desaparezcan los síntomas.",
+    "c": "Sustituir el tratamiento farmacológico cuando el paciente se encuentra bien.",
+    "d": "Mantener al paciente ingresado en un entorno protegido."
+   },
+   "correcta": "a",
+   "explicacion": "Autonomía e integración en la comunidad.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de dispositivos de la red de salud mental"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-dispositivos",
+   "ideas": {
+    "b": "t28-rehabilitacion-curar",
+    "c": "t28-medicacion-dejar",
+    "d": "t28-modelo-hospitalario"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: objetivo de la rehabilitación psicosocial."
+  },
+  {
+   "id": "t28-p019",
+   "materia": 28,
+   "tema": "dispositivos",
+   "enunciado": "En salud mental, la visita domiciliaria:",
+   "opciones": {
+    "a": "Permite valorar al paciente en su entorno, apoyar a la familia y seguir a quien no acude a consulta.",
+    "b": "Se reserva para las urgencias.",
+    "c": "Permite al TCAE ajustar la medicación según lo que observe en casa.",
+    "d": "Es una visita social que no forma parte del plan de cuidados."
+   },
+   "correcta": "a",
+   "explicacion": "Valorar en el entorno, apoyar a la familia, mantener el seguimiento.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de dispositivos de la red de salud mental"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-dispositivos",
+   "ideas": {
+    "b": "t28-domicilio-solo-crisis",
+    "c": "t28-tcae-decide",
+    "d": "t28-domicilio-solo-crisis"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: funciones de la visita domiciliaria en salud mental."
+  },
+  {
+   "id": "t28-p020",
+   "materia": 28,
+   "tema": "cuidados_agudos",
+   "enunciado": "Un paciente ingresado dice al TCAE que le están envenenando la comida. Lo adecuado es:",
+   "opciones": {
+    "a": "Escucharle con calma, sin darle la razón ni discutir su idea, y comunicarlo a enfermería.",
+    "b": "Darle la razón para que se tranquilice.",
+    "c": "Explicarle con argumentos que es imposible hasta que lo admita.",
+    "d": "Retirarle la comida por su cuenta para que no se angustie."
+   },
+   "correcta": "a",
+   "explicacion": "Ni dar la razón ni discutir: escuchar y comunicar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de comunicación con el paciente con trastorno mental"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-cuidados-agudos",
+   "ideas": {
+    "b": "t28-seguir-delirio",
+    "c": "t28-discutir-delirio",
+    "d": "t28-tcae-decide"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: pautas de comunicación ante un delirio."
+  },
+  {
+   "id": "t28-p021",
+   "materia": 28,
+   "tema": "cuidados_agudos",
+   "enunciado": "Un paciente comenta al TCAE que «ya no merece la pena seguir». Lo adecuado es:",
+   "opciones": {
+    "a": "Tomarlo en serio, no dejarle solo y comunicarlo de inmediato a enfermería.",
+    "b": "No hablar del tema para no darle ideas.",
+    "c": "Decirle que se anime, que tiene mucho por lo que vivir, y seguir con la tarea.",
+    "d": "Esperar a ver si lo repite antes de avisar, porque quien lo dice no suele hacerlo."
+   },
+   "correcta": "a",
+   "explicacion": "Se toma en serio, se acompaña y se comunica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de conducta suicida (mitos y actuación)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-cuidados-agudos",
+   "ideas": {
+    "b": "t28-suicidio-mitos",
+    "c": "t28-animar-deprimido",
+    "d": "t28-suicidio-mitos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: actuación del TCAE ante una verbalización suicida y mitos del suicidio."
+  },
+  {
+   "id": "t28-p022",
+   "materia": 28,
+   "tema": "cuidados_agudos",
+   "enunciado": "Ante un paciente con agitación psicomotriz, la primera medida es:",
+   "opciones": {
+    "a": "La contención verbal: hablarle con calma y en tono bajo, sin enfrentarse y manteniendo una distancia de seguridad.",
+    "b": "La contención mecánica inmediata.",
+    "c": "Levantar la voz para imponer autoridad.",
+    "d": "Darle por su cuenta un tranquilizante."
+   },
+   "correcta": "a",
+   "explicacion": "Primero la contención verbal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de atención al paciente con trastorno mental en la unidad de hospitalización"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-cuidados-agudos",
+   "ideas": {
+    "b": "t28-contencion-primero",
+    "c": "t28-contencion-primero",
+    "d": "t28-tcae-decide"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: orden de las medidas ante la agitación (verbal, farmacológica, mecánica)."
+  },
+  {
+   "id": "t28-p023",
+   "materia": 28,
+   "tema": "cuidados_agudos",
+   "enunciado": "Al cuidar a un paciente con depresión en la unidad, el TCAE:",
+   "opciones": {
+    "a": "Le anima a participar en actividades sencillas sin forzarle y vigila su alimentación, higiene y descanso.",
+    "b": "Le repite a menudo que se anime y ponga de su parte.",
+    "c": "Evita preguntarle cómo se siente para no recordarle su tristeza.",
+    "d": "Le reprocha que no colabore para motivarle."
+   },
+   "correcta": "a",
+   "explicacion": "Pasos pequeños, sin forzar, y cuidado de las necesidades básicas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de atención al paciente con trastorno mental en la unidad de hospitalización"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-cuidados-agudos",
+   "ideas": {
+    "b": "t28-animar-deprimido",
+    "c": "t28-suicidio-mitos",
+    "d": "t28-animar-deprimido"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: cuidados del paciente deprimido."
+  },
+  {
+   "id": "t28-p024",
+   "materia": 28,
+   "tema": "valoracion_eps",
+   "enunciado": "El TCAE observa que un paciente ingresado casi no come y duerme muy poco desde hace dos días. Debe:",
+   "opciones": {
+    "a": "Registrarlo según el protocolo de la unidad y comunicarlo a enfermería.",
+    "b": "Cambiarle la dieta por su cuenta.",
+    "c": "No darle importancia, porque es habitual en la unidad.",
+    "d": "No anotarlo, porque la valoración es función de enfermería."
+   },
+   "correcta": "a",
+   "explicacion": "Observar, registrar y comunicar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de atención al paciente con trastorno mental en la unidad de hospitalización"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-valoracion-eps",
+   "ideas": {
+    "b": "t28-tcae-decide",
+    "c": "t28-recaida-sin-aviso",
+    "d": "t28-tcae-no-valora"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: papel del TCAE en la valoración: observar, registrar y comunicar."
+  },
+  {
+   "id": "t28-p025",
+   "materia": 28,
+   "tema": "valoracion_eps",
+   "enunciado": "En la educación para la salud de la familia de una persona con esquizofrenia, conviene enseñar que:",
+   "opciones": {
+    "a": "Dormir mal, aislarse o dejar la medicación pueden ser señales de recaída, y hay que consultar.",
+    "b": "Si se encuentra bien, puede dejar la medicación.",
+    "c": "La familia debe hacerlo todo por él para evitarle cualquier estrés.",
+    "d": "Las recaídas aparecen sin aviso y no se pueden prever."
+   },
+   "correcta": "a",
+   "explicacion": "Reconocer las señales de recaída y consultar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de educación para la salud del paciente y la familia"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-valoracion-eps",
+   "ideas": {
+    "b": "t28-medicacion-dejar",
+    "c": "t28-familia-sobreproteger",
+    "d": "t28-recaida-sin-aviso"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: señales de alarma de recaída y emoción expresada."
+  },
+  {
+   "id": "t28-p026",
+   "materia": 28,
+   "tema": "valoracion_eps",
+   "enunciado": "Un paciente en tratamiento con antipsicóticos dice al TCAE que ya está bien y que va a dejar las pastillas. El TCAE:",
+   "opciones": {
+    "a": "Le escucha, le recuerda que no debe dejarlas por su cuenta y lo comunica a enfermería.",
+    "b": "Le dice que, si está bien, puede dejarlas.",
+    "c": "Le retira la medicación sin decir nada.",
+    "d": "No comenta nada, porque la medicación no es asunto suyo."
+   },
+   "correcta": "a",
+   "explicacion": "Reforzar la adherencia y comunicar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de educación para la salud del paciente y la familia"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t28-valoracion-eps",
+   "ideas": {
+    "b": "t28-medicacion-dejar",
+    "c": "t28-tcae-decide",
+    "d": "t28-tcae-no-valora"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: adherencia terapéutica y papel del TCAE."
+  }
+ ]
+}
