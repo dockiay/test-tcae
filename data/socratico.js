@@ -14,13 +14,13 @@ window.SOCRATICO = Object.assign(window.SOCRATICO || {}, { temas: {
     "id": "t1-preliminar",
     "nombre": "Título Preliminar: cómo se define el Estado",
     "objetivo": "Distinguir los valores superiores (1.1), dónde reside la soberanía (1.2), la forma política (1.3) y los principios del 9.3.",
-    "preguntas": 4
+    "preguntas": 8
    },
    {
     "id": "t1-derechos",
     "nombre": "Dónde está cada derecho del Título I",
     "objetivo": "Saber si un derecho es fundamental (sección 1.ª), de los ciudadanos (sección 2.ª) o un principio rector (capítulo III), empezando por la salud.",
-    "preguntas": 5
+    "preguntas": 8
    },
    {
     "id": "t1-garantias",
@@ -32,19 +32,25 @@ window.SOCRATICO = Object.assign(window.SOCRATICO || {}, { temas: {
     "id": "t1-territorial",
     "nombre": "Organización territorial y reparto de competencias",
     "objetivo": "Conocer las entidades territoriales, el papel de los Estatutos y qué parte de la sanidad es del Estado y cuál pueden asumir las comunidades.",
-    "preguntas": 4
+    "preguntas": 5
+   },
+   {
+    "id": "t1-eac-preliminar",
+    "nombre": "Estatuto: quién es cántabro y de dónde salen sus poderes",
+    "objetivo": "Saber de dónde emanan los poderes de Cantabria (art. 1), quién tiene la condición política de cántabro (art. 4) y qué se reconoce a las comunidades cántabras de fuera (art. 6).",
+    "preguntas": 5
    },
    {
     "id": "t1-eac-instituciones",
     "nombre": "Instituciones de Cantabria",
     "objetivo": "Nombrar las instituciones de autogobierno con su nombre actual y saber cómo se elige al Presidente, cómo se le censura y cómo se aprueban las leyes.",
-    "preguntas": 4
+    "preguntas": 6
    },
    {
     "id": "t1-eac-competencias",
     "nombre": "Competencias sanitarias de Cantabria",
     "objetivo": "Distinguir competencia exclusiva (24), desarrollo legislativo y ejecución (25) y función ejecutiva (26), con los casos de sanidad y farmacia.",
-    "preguntas": 3
+    "preguntas": 4
    }
   ]
  }

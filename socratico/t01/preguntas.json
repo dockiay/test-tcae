@@ -861,6 +861,74 @@
    "estado": "verificada",
    "verificado_el": "2026-12-02",
    "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p026",
+   "materia": 1,
+   "tema": "eac_preliminar",
+   "enunciado": "Según el artículo 1.2 del Estatuto de Autonomía para Cantabria, los poderes de la Comunidad Autónoma emanan:",
+   "opciones": {
+    "a": "De la Constitución, del Estatuto y del pueblo.",
+    "b": "Solo del pueblo cántabro.",
+    "c": "Solo del Estatuto de Autonomía.",
+    "d": "Del Parlamento de Cantabria."
+   },
+   "correcta": "a",
+   "explicacion": "Tres fuentes: Constitución, Estatuto y pueblo (EAC 1.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EAC",
+    "articulo": "1.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a1",
+    "cita": "Los poderes de la Comunidad Autónoma emanan de la Constitución, del presente Estatuto y del pueblo."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-eac-preliminar",
+   "ideas": {
+    "b": "t1-eac-poderes-una-fuente",
+    "c": "t1-eac-poderes-una-fuente",
+    "d": "t1-soberania-en-un-organo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p027",
+   "materia": 1,
+   "tema": "eac_preliminar",
+   "enunciado": "Según el artículo 4 del Estatuto de Autonomía para Cantabria, gozan de la condición política de cántabros:",
+   "opciones": {
+    "a": "Los ciudadanos españoles que tengan la vecindad administrativa en cualquiera de los municipios de Cantabria.",
+    "b": "Los nacidos en Cantabria, con independencia de dónde residan.",
+    "c": "Todas las personas empadronadas en Cantabria, sean españolas o extranjeras.",
+    "d": "Los socios de las Casas de Cantabria situadas en otras comunidades autónomas."
+   },
+   "correcta": "a",
+   "explicacion": "Españoles con vecindad administrativa en Cantabria (EAC 4).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EAC",
+    "articulo": "4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a4",
+    "cita": "gozan de la condición política de cántabros los ciudadanos españoles que, de acuerdo con las Leyes generales del Estado, tengan la vecindad administrativa en cualquiera de los municipios de Cantabria."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-eac-preliminar",
+   "ideas": {
+    "b": "t1-eac-cantabro-por-nacimiento",
+    "c": "t1-eac-cantabro-sin-nacionalidad",
+    "d": "t1-eac-casas-de-cantabria"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
   }
  ]
 }

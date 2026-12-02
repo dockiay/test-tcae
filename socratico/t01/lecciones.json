@@ -274,6 +274,28 @@
     "d": "Lo exclusivo del Estado es la legislación sobre productos farmacéuticos, no la ordenación farmacéutica."
    },
    "truco": "La farmacia la ordena Cantabria; el medicamento lo legisla el Estado."
+  },
+  {
+   "id": "t1-p026",
+   "huella": null,
+   "porque": "El 1.2 del Estatuto dice que los poderes de la Comunidad emanan de la Constitución, del presente Estatuto y del pueblo.",
+   "descartes": {
+    "b": "El pueblo es una de las tres fuentes, no la única.",
+    "c": "El Estatuto es una de las tres fuentes, no la única.",
+    "d": "El Parlamento es una institución que ejerce esos poderes, no su origen."
+   },
+   "truco": "Cantabria tiene tres raíces: Constitución, Estatuto y pueblo."
+  },
+  {
+   "id": "t1-p027",
+   "huella": null,
+   "porque": "El artículo 4 exige dos cosas: ser ciudadano español y tener la vecindad administrativa en un municipio de Cantabria.",
+   "descartes": {
+    "b": "Cuenta la vecindad administrativa, no el lugar de nacimiento.",
+    "c": "Además de la vecindad, hay que ser ciudadano español.",
+    "d": "El artículo 6 reconoce su origen cántabro, pero en ningún caso derechos políticos."
+   },
+   "truco": "Español + empadronado en Cantabria."
   }
  ]
 }
