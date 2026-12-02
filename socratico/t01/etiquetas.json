@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 1 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita.",
+ "etiquetas": {
+  "scs-2023-001": { "subdestreza": "t1-derechos" },
+  "scs-2023-002": { "subdestreza": "t1-territorial", "ideas": { "b": "t1-comarca-constitucional" } },
+  "scs-2023-003": { "subdestreza": "t1-preliminar" },
+  "scs-2023-004": { "subdestreza": "t1-preliminar" },
+  "scs-2024-001": { "subdestreza": "t1-eac-preliminar" },
+  "scs-2024-002": { "subdestreza": "t1-eac-preliminar", "ideas": { "a": "t1-eac-poderes-una-fuente", "b": "t1-eac-poderes-una-fuente", "c": "t1-eac-poderes-una-fuente" } },
+  "scs-2024-003": { "subdestreza": "t1-eac-preliminar", "ideas": { "b": "t1-eac-cantabro-por-nacimiento", "c": "t1-eac-casas-de-cantabria", "d": "t1-eac-cantabro-por-nacimiento" } },
+  "scs-2024-004": { "subdestreza": "t1-derechos", "ideas": { "b": "t1-derecho-por-nombre", "c": "t1-derecho-por-nombre", "d": "t1-derecho-por-nombre" } },
+  "scs-2024-005": { "subdestreza": "t1-preliminar" },
+  "scs-2026-001": { "subdestreza": "t1-eac-instituciones" },
+  "scs-2026-002": { "subdestreza": "t1-eac-competencias" },
+  "scs-2026-003": { "subdestreza": "t1-eac-instituciones" },
+  "scs-2026-004": { "subdestreza": "t1-derechos", "ideas": { "a": "t1-derecho-por-nombre", "b": "t1-derecho-por-nombre", "d": "t1-derecho-por-nombre" } },
+  "scs-2026-005": { "subdestreza": "t1-preliminar" }
+ }
+}

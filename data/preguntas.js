@@ -75,6 +75,7 @@ window.BANCO = {
     "numero": 1,
     "reserva": false
    },
+   "subdestreza": "t1-derechos",
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -105,6 +106,10 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 2,
     "reserva": false
+   },
+   "subdestreza": "t1-territorial",
+   "ideas": {
+    "b": "t1-comarca-constitucional"
    },
    "vigencia": {
     "estado": "vigente",
@@ -137,6 +142,7 @@ window.BANCO = {
     "numero": 3,
     "reserva": false
    },
+   "subdestreza": "t1-preliminar",
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -168,6 +174,7 @@ window.BANCO = {
     "numero": 4,
     "reserva": false
    },
+   "subdestreza": "t1-preliminar",
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -4183,6 +4190,7 @@ window.BANCO = {
     "numero": 1,
     "reserva": false
    },
+   "subdestreza": "t1-eac-preliminar",
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -4213,6 +4221,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 2,
     "reserva": false
+   },
+   "subdestreza": "t1-eac-preliminar",
+   "ideas": {
+    "a": "t1-eac-poderes-una-fuente",
+    "b": "t1-eac-poderes-una-fuente",
+    "c": "t1-eac-poderes-una-fuente"
    },
    "vigencia": {
     "estado": "vigente",
@@ -4245,6 +4259,12 @@ window.BANCO = {
     "numero": 3,
     "reserva": false
    },
+   "subdestreza": "t1-eac-preliminar",
+   "ideas": {
+    "b": "t1-eac-cantabro-por-nacimiento",
+    "c": "t1-eac-casas-de-cantabria",
+    "d": "t1-eac-cantabro-por-nacimiento"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -4275,6 +4295,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 4,
     "reserva": false
+   },
+   "subdestreza": "t1-derechos",
+   "ideas": {
+    "b": "t1-derecho-por-nombre",
+    "c": "t1-derecho-por-nombre",
+    "d": "t1-derecho-por-nombre"
    },
    "vigencia": {
     "estado": "vigente",
@@ -4307,6 +4333,7 @@ window.BANCO = {
     "numero": 5,
     "reserva": false
    },
+   "subdestreza": "t1-preliminar",
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -7168,6 +7195,7 @@ window.BANCO = {
     "numero": 1,
     "reserva": false
    },
+   "subdestreza": "t1-eac-instituciones",
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -7199,6 +7227,7 @@ window.BANCO = {
     "numero": 2,
     "reserva": false
    },
+   "subdestreza": "t1-eac-competencias",
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -7230,6 +7259,7 @@ window.BANCO = {
     "numero": 3,
     "reserva": false
    },
+   "subdestreza": "t1-eac-instituciones",
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -7260,6 +7290,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 4,
     "reserva": false
+   },
+   "subdestreza": "t1-derechos",
+   "ideas": {
+    "a": "t1-derecho-por-nombre",
+    "b": "t1-derecho-por-nombre",
+    "d": "t1-derecho-por-nombre"
    },
    "vigencia": {
     "estado": "vigente",
@@ -7292,6 +7328,7 @@ window.BANCO = {
     "numero": 5,
     "reserva": false
    },
+   "subdestreza": "t1-preliminar",
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -12532,6 +12569,84 @@ window.BANCO = {
      "d": "Lo exclusivo del Estado es la legislación sobre productos farmacéuticos, no la ordenación farmacéutica."
     },
     "truco": "La farmacia la ordena Cantabria; el medicamento lo legisla el Estado."
+   }
+  },
+  {
+   "id": "t1-p026",
+   "tema": "eac_preliminar",
+   "subtema": "",
+   "materia": 1,
+   "enunciado": "Según el artículo 1.2 del Estatuto de Autonomía para Cantabria, los poderes de la Comunidad Autónoma emanan:",
+   "opciones": {
+    "a": "De la Constitución, del Estatuto y del pueblo.",
+    "b": "Solo del pueblo cántabro.",
+    "c": "Solo del Estatuto de Autonomía.",
+    "d": "Del Parlamento de Cantabria."
+   },
+   "correcta": "a",
+   "explicacion": "Tres fuentes: Constitución, Estatuto y pueblo (EAC 1.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EAC",
+    "articulo": "1.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a1",
+    "cita": "Los poderes de la Comunidad Autónoma emanan de la Constitución, del presente Estatuto y del pueblo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t1-eac-preliminar",
+   "ideas": {
+    "b": "t1-eac-poderes-una-fuente",
+    "c": "t1-eac-poderes-una-fuente",
+    "d": "t1-soberania-en-un-organo"
+   },
+   "leccion": {
+    "porque": "El 1.2 del Estatuto dice que los poderes de la Comunidad emanan de la Constitución, del presente Estatuto y del pueblo.",
+    "descartes": {
+     "b": "El pueblo es una de las tres fuentes, no la única.",
+     "c": "El Estatuto es una de las tres fuentes, no la única.",
+     "d": "El Parlamento es una institución que ejerce esos poderes, no su origen."
+    },
+    "truco": "Cantabria tiene tres raíces: Constitución, Estatuto y pueblo."
+   }
+  },
+  {
+   "id": "t1-p027",
+   "tema": "eac_preliminar",
+   "subtema": "",
+   "materia": 1,
+   "enunciado": "Según el artículo 4 del Estatuto de Autonomía para Cantabria, gozan de la condición política de cántabros:",
+   "opciones": {
+    "a": "Los ciudadanos españoles que tengan la vecindad administrativa en cualquiera de los municipios de Cantabria.",
+    "b": "Los nacidos en Cantabria, con independencia de dónde residan.",
+    "c": "Todas las personas empadronadas en Cantabria, sean españolas o extranjeras.",
+    "d": "Los socios de las Casas de Cantabria situadas en otras comunidades autónomas."
+   },
+   "correcta": "a",
+   "explicacion": "Españoles con vecindad administrativa en Cantabria (EAC 4).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EAC",
+    "articulo": "4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a4",
+    "cita": "gozan de la condición política de cántabros los ciudadanos españoles que, de acuerdo con las Leyes generales del Estado, tengan la vecindad administrativa en cualquiera de los municipios de Cantabria."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t1-eac-preliminar",
+   "ideas": {
+    "b": "t1-eac-cantabro-por-nacimiento",
+    "c": "t1-eac-cantabro-sin-nacionalidad",
+    "d": "t1-eac-casas-de-cantabria"
+   },
+   "leccion": {
+    "porque": "El artículo 4 exige dos cosas: ser ciudadano español y tener la vecindad administrativa en un municipio de Cantabria.",
+    "descartes": {
+     "b": "Cuenta la vecindad administrativa, no el lugar de nacimiento.",
+     "c": "Además de la vecindad, hay que ser ciudadano español.",
+     "d": "El artículo 6 reconoce su origen cántabro, pero en ningún caso derechos políticos."
+    },
+    "truco": "Español + empadronado en Cantabria."
    }
   }
  ],
