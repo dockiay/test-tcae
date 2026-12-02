@@ -17,6 +17,11 @@ window.BANCO = {
    "ref": "BOE-A-1986-10499",
    "ultima_actualizacion": "2023-04-12"
   },
+  "LOSCAN": {
+   "nombre": "Ley de Cantabria 7/2002, de Ordenación Sanitaria",
+   "ref": "BOE-A-2003-323",
+   "ultima_actualizacion": "2026-12-02"
+  },
   "LOVG": {
    "nombre": "LO 1/2004, de Medidas de Protección Integral contra la Violencia de Género",
    "ref": "BOE-A-2004-21760",
@@ -75,11 +80,6 @@ window.BANCO = {
   "LCC": {
    "nombre": "Ley 16/2003, de cohesión y calidad del Sistema Nacional de Salud",
    "ref": "BOE-A-2003-10715",
-   "ultima_actualizacion": "2026-12-02"
-  },
-  "LOSCAN": {
-   "nombre": "Ley de Cantabria 7/2002, de Ordenación Sanitaria",
-   "ref": "BOE-A-2003-323",
    "ultima_actualizacion": "2026-12-02"
   },
   "RDTS": {
@@ -502,6 +502,12 @@ window.BANCO = {
     "numero": 11,
     "reserva": false
    },
+   "subdestreza": "t3-niveles",
+   "ideas": {
+    "a": "t3-ap-solo-asistencia",
+    "c": "t3-ap-en-hospital",
+    "d": "t3-ap-solo-asistencia"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -533,6 +539,12 @@ window.BANCO = {
     "numero": 12,
     "reserva": false
    },
+   "subdestreza": "t3-deberes",
+   "ideas": {
+    "a": "t3-alta-a-criterio-gestion",
+    "c": "t3-alta-empeora",
+    "d": "t3-alta-a-criterio-gestion"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -563,6 +575,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 13,
     "reserva": false
+   },
+   "subdestreza": "t3-autonomia",
+   "ideas": {
+    "b": "t3-voluntades-sin-limites",
+    "c": "t3-voluntades-fuera-historia",
+    "d": "t3-voluntades-sin-limites"
    },
    "vigencia": {
     "estado": "vigente",
@@ -5159,6 +5177,12 @@ window.BANCO = {
     "numero": 7,
     "reserva": false
    },
+   "subdestreza": "t3-principios",
+   "ideas": {
+    "a": "t3-eje-profesionales",
+    "b": "t3-eje-profesionales",
+    "c": "t3-eje-profesionales"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -5189,6 +5213,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 8,
     "reserva": false
+   },
+   "subdestreza": "t3-sistema",
+   "ideas": {
+    "b": "t3-autonomico-solo-publico",
+    "c": "t3-autonomico-solo-publico",
+    "d": "t3-sistema-nacional"
    },
    "vigencia": {
     "estado": "vigente",
@@ -5221,6 +5251,12 @@ window.BANCO = {
     "numero": 9,
     "reserva": false
    },
+   "subdestreza": "t3-territorial",
+   "ideas": {
+    "b": "t3-demarcacion-zona",
+    "c": "t3-area-unica-prohibida",
+    "d": "t3-demarcacion-zona"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -5251,6 +5287,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 10,
     "reserva": false
+   },
+   "subdestreza": "t3-territorial",
+   "ideas": {
+    "b": "t3-demarcacion-zona",
+    "c": "t3-zona-especializada",
+    "d": "t3-consejo-area-decide"
    },
    "vigencia": {
     "estado": "vigente",
@@ -8664,6 +8706,12 @@ window.BANCO = {
     "numero": 8,
     "reserva": false
    },
+   "subdestreza": "t3-territorial",
+   "ideas": {
+    "a": "t3-demarcacion-zona",
+    "b": "t3-mapa-por-orden",
+    "c": "t3-area-unica-prohibida"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -8694,6 +8742,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 9,
     "reserva": false
+   },
+   "subdestreza": "t3-derechos",
+   "ideas": {
+    "b": "t3-intimidad-familia-restringida",
+    "c": "t3-intimidad-limitar-quien",
+    "d": "t3-intimidad-limitar-quien"
    },
    "vigencia": {
     "estado": "vigente",
@@ -15796,6 +15850,1098 @@ window.BANCO = {
      "d": "Las tasas son solo por determinados servicios; la asistencia del sistema es pública y en igualdad efectiva."
     },
     "truco": "Tres fuentes: recursos públicos, cotizaciones, tasas."
+   }
+  },
+  {
+   "id": "t3-p001",
+   "tema": "principios",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 4 de la Ley de Cantabria 7/2002, el eje fundamental del Sistema Autonómico de Salud es:",
+   "opciones": {
+    "a": "El ciudadano.",
+    "b": "El profesional sanitario.",
+    "c": "El Servicio Cántabro de Salud.",
+    "d": "El paciente hospitalizado."
+   },
+   "correcta": "a",
+   "explicacion": "El ciudadano (4.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "4.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a4",
+    "cita": "El ciudadano constituye el eje fundamental del Sistema Autonómico de Salud."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-principios",
+   "ideas": {
+    "b": "t3-eje-profesionales",
+    "c": "t3-direccion-scs",
+    "d": "t3-eje-profesionales"
+   },
+   "leccion": {
+    "porque": "El 4.1: «El ciudadano constituye el eje fundamental del Sistema Autonómico de Salud».",
+    "descartes": {
+     "b": "Los profesionales participan y se responsabilizan (4.2.k), pero el eje es el ciudadano.",
+     "c": "El SCS provee y gestiona la asistencia (8.3); no es el eje.",
+     "d": "La ley habla del ciudadano, sano o enfermo, no solo del paciente ingresado."
+    },
+    "truco": "Eje = ciudadano."
+   }
+  },
+  {
+   "id": "t3-p002",
+   "tema": "principios",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Son titulares de los derechos y deberes regulados en la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "Todas las personas que residan en cualquiera de los municipios de Cantabria.",
+    "b": "Todos los españoles, residan donde residan.",
+    "c": "Solo las personas afiliadas a la Seguridad Social en Cantabria.",
+    "d": "Solo los pacientes del Servicio Cántabro de Salud."
+   },
+   "correcta": "a",
+   "explicacion": "Residentes en Cantabria (3.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "3.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a3",
+    "cita": "Son titulares de los derechos y deberes regulados en esta Ley todas las personas que residan en cualquiera de los municipios de la Comunidad Autónoma de Cantabria."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-principios",
+   "ideas": {
+    "b": "t3-titulares-todos-espanoles",
+    "c": "t3-titulares-todos-espanoles",
+    "d": "t3-eje-profesionales"
+   },
+   "leccion": {
+    "porque": "El 3.1 hace titulares a todas las personas que residen en cualquier municipio de Cantabria; a todas, residan o no, se les garantiza la urgencia (3.3).",
+    "descartes": {
+     "b": "El criterio es residir en Cantabria, no la nacionalidad.",
+     "c": "La ley no exige afiliación: basta residir.",
+     "d": "Son titulares los residentes, sean o no pacientes en ese momento."
+    },
+    "truco": "Residir en Cantabria."
+   }
+  },
+  {
+   "id": "t3-p003",
+   "tema": "principios",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "¿Cuál de los siguientes es un principio rector del Sistema Autonómico de Salud según el artículo 4.2 de la Ley de Cantabria 7/2002?",
+   "opciones": {
+    "a": "Descentralización y desconcentración del Sistema Sanitario Público de Cantabria.",
+    "b": "Centralización de todas las decisiones en la Consejería.",
+    "c": "Atención solo a los ciudadanos con enfermedad.",
+    "d": "Eficacia, jerarquía, gratuidad y flexibilidad."
+   },
+   "correcta": "a",
+   "explicacion": "Letra g) del 4.2.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "4.2.g)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a4",
+    "cita": "Descentralización y desconcentración del Sistema Sanitario Público de Cantabria."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-principios",
+   "ideas": {
+    "b": "t3-principios-rectores-mezcla",
+    "c": "t3-eje-profesionales",
+    "d": "t3-principios-rectores-mezcla"
+   },
+   "leccion": {
+    "porque": "El 4.2.g) recoge la descentralización y desconcentración del Sistema Sanitario Público de Cantabria.",
+    "descartes": {
+     "b": "Es lo contrario de la letra g).",
+     "c": "La ley pone en el centro al ciudadano, sano o enfermo, con una concepción integral de la salud (4.2.a).",
+     "d": "La letra i) dice eficacia, efectividad, eficiencia y flexibilidad."
+    },
+    "truco": "Cantabria descentraliza."
+   }
+  },
+  {
+   "id": "t3-p004",
+   "tema": "sistema",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 5 de la Ley de Cantabria 7/2002, el Sistema Autonómico de Salud está integrado por:",
+   "opciones": {
+    "a": "El Sistema Sanitario Público de Cantabria y la red sanitaria de titularidad privada.",
+    "b": "Exclusivamente los centros de titularidad pública de Cantabria.",
+    "c": "Los centros sanitarios de todo el territorio nacional.",
+    "d": "Exclusivamente los centros del Servicio Cántabro de Salud."
+   },
+   "correcta": "a",
+   "explicacion": "Público + privado (5.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "5.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a5",
+    "cita": "el Sistema Autonómico de Salud está constituido por todos los establecimientos, centros y servicios sanitarios existentes en la Comunidad Autónoma de Cantabria, cualesquiera que sean su titularidad y dependencia. El Sistema Autonómico de Salud está integrado por: a) El Sistema Sanitario Público de Cantabria. b) La red sanitaria de titularidad privada."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-sistema",
+   "ideas": {
+    "b": "t3-autonomico-solo-publico",
+    "c": "t3-sistema-nacional",
+    "d": "t3-autonomico-solo-publico"
+   },
+   "leccion": {
+    "porque": "El 5.1: el Sistema Autonómico lo forman todos los centros existentes en Cantabria, cualquiera que sea su titularidad, y lo integran el Sistema Sanitario Público y la red privada.",
+    "descartes": {
+     "b": "Lo solo público es el Sistema Sanitario Público de Cantabria, que es una parte.",
+     "c": "Son los centros existentes en Cantabria.",
+     "d": "El SCS es solo una parte del Sistema Sanitario Público."
+    },
+    "truco": "Autonómico = público + privado."
+   }
+  },
+  {
+   "id": "t3-p005",
+   "tema": "sistema",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 8 de la Ley de Cantabria 7/2002, la dirección, control, inspección y evaluación del Sistema Sanitario Público de Cantabria corresponden:",
+   "opciones": {
+    "a": "A la Consejería competente en materia de sanidad.",
+    "b": "Al Servicio Cántabro de Salud.",
+    "c": "Al Consejo Asesor de Salud de Cantabria.",
+    "d": "A la unidad de atención al usuario."
+   },
+   "correcta": "a",
+   "explicacion": "Consejería (8.4).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "8.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a8",
+    "cita": "La dirección, control, inspección y evaluación de las actividades, servicios y recursos del Sistema Sanitario Público de Cantabria corresponden a la Consejería competente en materia de sanidad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-sistema",
+   "ideas": {
+    "b": "t3-direccion-scs",
+    "c": "t3-consejo-asesor-ejecutivo",
+    "d": "t3-unidad-usuario-scs"
+   },
+   "leccion": {
+    "porque": "El 8.4 atribuye a la Consejería la dirección, control, inspección y evaluación; el SCS provee y gestiona (8.3).",
+    "descartes": {
+     "b": "El SCS presta la asistencia y gestiona los centros (8.3).",
+     "c": "Es un órgano consultivo y de participación (52).",
+     "d": "Su objeto es la humanización y la atención de quejas (56)."
+    },
+    "truco": "SCS gestiona; Consejería dirige."
+   }
+  },
+  {
+   "id": "t3-p006",
+   "tema": "sistema",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Forma parte del Sistema Sanitario Público de Cantabria, según el artículo 8.1 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "La red de oficinas de farmacia, en lo relativo a la dispensación de medicamentos y productos sanitarios.",
+    "b": "Cualquier clínica privada de Cantabria, por estar en el territorio.",
+    "c": "Los hospitales de otras comunidades autónomas.",
+    "d": "Ningún centro municipal."
+   },
+   "correcta": "a",
+   "explicacion": "Farmacias, letra e).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "8.1.e)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a8",
+    "cita": "La red de oficinas de farmacia como establecimientos sanitarios en lo relativo a la dispensación de medicamentos y productos sanitarios a los ciudadanos"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-sistema",
+   "ideas": {
+    "b": "t3-autonomico-solo-publico",
+    "c": "t3-sistema-nacional",
+    "d": "t3-farmacias-fuera"
+   },
+   "leccion": {
+    "porque": "El 8.1.e) incluye la red de oficinas de farmacia en lo relativo a la dispensación y atención farmacéutica, por conciertos.",
+    "descartes": {
+     "b": "La red privada forma parte del Sistema Autonómico, no del Sistema Sanitario Público.",
+     "c": "Pueden usarse sus recursos (7.2), pero no integran el sistema de Cantabria.",
+     "d": "Los centros de los municipios sí están (8.1.d)."
+    },
+    "truco": "Farmacia: dispensa dentro del sistema."
+   }
+  },
+  {
+   "id": "t3-p007",
+   "tema": "territorial",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 9 de la Ley de Cantabria 7/2002, el Sistema Sanitario Público de Cantabria se organiza en demarcaciones territoriales denominadas:",
+   "opciones": {
+    "a": "Áreas de Salud.",
+    "b": "Zonas Básicas de Salud.",
+    "c": "Distritos de atención primaria.",
+    "d": "Comarcas sanitarias."
+   },
+   "correcta": "a",
+   "explicacion": "Áreas de Salud (9.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "9.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+    "cita": "El Sistema Sanitario Público de Cantabria se organiza en demarcaciones territoriales denominadas Áreas de Salud, que constituyen el marco de planificación y desarrollo de las actuaciones sanitarias, y tienen como misión fundamental asegurar la accesibilidad y la continuidad de la atención en los distintos niveles de atención sanitaria."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-territorial",
+   "ideas": {
+    "b": "t3-demarcacion-zona",
+    "c": "t3-demarcacion-zona",
+    "d": "t3-demarcacion-zona"
+   },
+   "leccion": {
+    "porque": "El 9.1 organiza el sistema en Áreas de Salud, marco de planificación y desarrollo de las actuaciones sanitarias.",
+    "descartes": {
+     "b": "Las Zonas Básicas son la división de cada Área (10.1).",
+     "c": "La ley no usa distritos; la atención primaria se organiza en Zonas Básicas.",
+     "d": "No existen comarcas sanitarias en la ley."
+    },
+    "truco": "Demarcaciones = Áreas."
+   }
+  },
+  {
+   "id": "t3-p008",
+   "tema": "territorial",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 9.3 de la Ley de Cantabria 7/2002, el conjunto del territorio de Cantabria:",
+   "opciones": {
+    "a": "Podrá ser considerado un Área Única a determinados efectos, como la asistencia en puestos de difícil cobertura.",
+    "b": "No podrá ser considerado un Área Única en ningún caso.",
+    "c": "Es un Área Única a todos los efectos, sin división en Áreas.",
+    "d": "Podrá ser Área Única solo para aprobar el Mapa Sanitario."
+   },
+   "correcta": "a",
+   "explicacion": "Área Única a efectos concretos.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "9.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+    "cita": "el conjunto del territorio la Comunidad Autónoma de Cantabria podrá ser considerada un Área Única a los siguientes efectos:"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-territorial",
+   "ideas": {
+    "b": "t3-area-unica-prohibida",
+    "c": "t3-area-unica-prohibida",
+    "d": "t3-mapa-por-orden"
+   },
+   "leccion": {
+    "porque": "El 9.3 permite considerar Cantabria Área Única a efectos de programas asistenciales, puestos de difícil cobertura y estratégicos, investigación y docencia, desarrollo curricular y libre elección.",
+    "descartes": {
+     "b": "Sí puede, a los efectos del 9.3.",
+     "c": "Solo a esos efectos; el sistema sigue organizado en Áreas (9.1).",
+     "d": "El Mapa se aprueba por decreto (9.2); el Área Única no tiene ese fin."
+    },
+    "truco": "Área Única «a efectos»."
+   }
+  },
+  {
+   "id": "t3-p009",
+   "tema": "territorial",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "El Mapa Sanitario Autonómico que delimita las Áreas de Salud se aprueba, según el artículo 9.2 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "Mediante decreto del Gobierno de Cantabria.",
+    "b": "Mediante orden de la Consejería de Sanidad.",
+    "c": "Mediante ley del Parlamento de Cantabria.",
+    "d": "Mediante resolución del director gerente del SCS."
+   },
+   "correcta": "a",
+   "explicacion": "Decreto del Gobierno (9.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "9.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+    "cita": "La delimitación territorial de las diferentes Áreas de Salud se establecerá a través del correspondiente Mapa Sanitario Autonómico, que se aprobará mediante decreto por el Gobierno de Cantabria"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-territorial",
+   "ideas": {
+    "b": "t3-mapa-por-orden",
+    "c": "t3-mapa-por-orden",
+    "d": "t3-direccion-scs"
+   },
+   "leccion": {
+    "porque": "El 9.2: el Mapa Sanitario Autonómico se aprobará mediante decreto por el Gobierno de Cantabria.",
+    "descartes": {
+     "b": "Es decreto del Gobierno, no orden.",
+     "c": "No hace falta ley: basta decreto.",
+     "d": "El SCS gestiona; el Mapa lo aprueba el Gobierno."
+    },
+    "truco": "Mapa = decreto."
+   }
+  },
+  {
+   "id": "t3-p010",
+   "tema": "territorial",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "La Zona Básica de Salud es, según el artículo 10 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "El marco territorial elemental para la prestación de la atención primaria y de acceso directo de la población.",
+    "b": "El marco de planificación y desarrollo de las actuaciones sanitarias de toda la comunidad.",
+    "c": "La demarcación a la que se asigna el hospital de referencia.",
+    "d": "Un sinónimo de Área de Salud."
+   },
+   "correcta": "a",
+   "explicacion": "Marco elemental de la primaria (10.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "10.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a10",
+    "cita": "La Zona Básica de Salud es el marco territorial elemental para la prestación de la atención primaria de salud y de acceso directo de la población a la asistencia sanitaria de manera continuada, integral y permanente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-territorial",
+   "ideas": {
+    "b": "t3-demarcacion-zona",
+    "c": "t3-zona-especializada",
+    "d": "t3-demarcacion-zona"
+   },
+   "leccion": {
+    "porque": "El 10.2 define la Zona Básica como marco territorial elemental de la atención primaria y del acceso directo.",
+    "descartes": {
+     "b": "Eso son las Áreas de Salud (9.1).",
+     "c": "El hospital de referencia se asigna a cada Área (13.4).",
+     "d": "Cada Área se divide en Zonas Básicas (10.1)."
+    },
+    "truco": "Zona → primaria."
+   }
+  },
+  {
+   "id": "t3-p011",
+   "tema": "niveles",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 12 de la Ley de Cantabria 7/2002, la atención primaria se prestará:",
+   "opciones": {
+    "a": "En el centro de salud, en los consultorios y en el domicilio de los usuarios.",
+    "b": "En los hospitales y en los centros especializados de diagnóstico y tratamiento.",
+    "c": "Solo en el centro de salud y a demanda.",
+    "d": "Solo en régimen de ingreso."
+   },
+   "correcta": "a",
+   "explicacion": "Centro de salud, consultorios y domicilio.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "12.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a12",
+    "cita": "La atención primaria de salud se prestará en el centro de salud, en los consultorios y en el domicilio de los usuarios, bien sea a demanda, de forma programada o bien con carácter urgente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-niveles",
+   "ideas": {
+    "b": "t3-ap-en-hospital",
+    "c": "t3-ap-solo-demanda",
+    "d": "t3-hospital-solo-ingreso"
+   },
+   "leccion": {
+    "porque": "El 12.2: la atención primaria se presta en el centro de salud, en los consultorios y en el domicilio, a demanda, programada o urgente.",
+    "descartes": {
+     "b": "Eso es la atención especializada (13.1).",
+     "c": "También en consultorios y domicilio, y también programada o urgente.",
+     "d": "El ingreso es un régimen de la especializada (13.2)."
+    },
+    "truco": "Primaria: centro, consultorio, casa."
+   }
+  },
+  {
+   "id": "t3-p012",
+   "tema": "niveles",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "La atención primaria de salud, según el artículo 12.1 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "Constituye el primer nivel de acceso ordinario de la población y presta atención integral a la salud.",
+    "b": "Es el segundo nivel, al que se accede por derivación del hospital.",
+    "c": "Solo realiza actividades asistenciales, sin promoción ni prevención.",
+    "d": "Se organiza en Áreas de Salud, no en Zonas Básicas."
+   },
+   "correcta": "a",
+   "explicacion": "Primer nivel, atención integral.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "12.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a12",
+    "cita": "La atención primaria de salud constituye el primer nivel de acceso ordinario de la población al Sistema Sanitario Público de Cantabria, y se caracteriza por prestar atención integral a la salud mediante el trabajo del equipo de atención primaria que desarrolla su actividad en la Zona Básica de Salud correspondiente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-niveles",
+   "ideas": {
+    "b": "t3-ap-solo-asistencia",
+    "c": "t3-ap-solo-asistencia",
+    "d": "t3-demarcacion-zona"
+   },
+   "leccion": {
+    "porque": "El 12.1: primer nivel de acceso ordinario, atención integral, a cargo del equipo de atención primaria de la Zona Básica.",
+    "descartes": {
+     "b": "Es el primer nivel; a la especializada se llega tras superar sus posibilidades (13.1).",
+     "c": "Su equipo hace promoción, prevención, asistencia, rehabilitación, investigación y docencia (12.3).",
+     "d": "El equipo trabaja en su Zona Básica de Salud (12.1)."
+    },
+    "truco": "Primera puerta, integral."
+   }
+  },
+  {
+   "id": "t3-p013",
+   "tema": "niveles",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "El hospital, junto a sus centros de especialidades, presta la atención especializada según el artículo 13.2 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "En régimen de ingreso, ambulatorio y domiciliario.",
+    "b": "Solo en régimen de ingreso.",
+    "c": "En el centro de salud y los consultorios.",
+    "d": "Solo de forma urgente."
+   },
+   "correcta": "a",
+   "explicacion": "Ingreso, ambulatorio y domiciliario.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "13.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a13",
+    "cita": "El hospital, junto a sus correspondientes centros de especialidades, constituye la estructura sanitaria responsable de la atención especializada, programada o urgente, de la población de su ámbito territorial, en régimen de ingreso, ambulatorio y domiciliario."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-niveles",
+   "ideas": {
+    "b": "t3-hospital-solo-ingreso",
+    "c": "t3-ap-en-hospital",
+    "d": "t3-hospital-solo-ingreso"
+   },
+   "leccion": {
+    "porque": "El 13.2: el hospital presta la atención especializada, programada o urgente, en régimen de ingreso, ambulatorio y domiciliario.",
+    "descartes": {
+     "b": "También ambulatoria y domiciliaria.",
+     "c": "Eso es la atención primaria (12.2).",
+     "d": "Programada o urgente."
+    },
+    "truco": "Hospital: ingreso, ambulatorio, domicilio."
+   }
+  },
+  {
+   "id": "t3-p014",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 36 de la Ley de Cantabria 7/2002, el derecho del usuario a ser atendido en un medio que garantice su intimidad incluye:",
+   "opciones": {
+    "a": "Conocer la identidad y la misión de los profesionales que intervienen en su atención sanitaria.",
+    "b": "Solicitar la presencia de familiares solo durante la intervención quirúrgica.",
+    "c": "Limitar, según el deseo de los profesionales, la presencia de estudiantes.",
+    "d": "Impedir la presencia de los profesionales que tienen responsabilidad directa en su atención."
+   },
+   "correcta": "a",
+   "explicacion": "Identidad y misión de los profesionales (36.1.a).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "36.1.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a36",
+    "cita": "Conocer la identidad y la misión de los profesionales que intervienen en su atención sanitaria."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-derechos",
+   "ideas": {
+    "b": "t3-intimidad-familia-restringida",
+    "c": "t3-intimidad-limitar-quien",
+    "d": "t3-intimidad-limitar-quien"
+   },
+   "leccion": {
+    "porque": "El 36.1 a) incluye conocer la identidad y la misión de los profesionales que intervienen.",
+    "descartes": {
+     "b": "La presencia de familiares puede pedirse en todo momento (36.1.c).",
+     "c": "Se limita según el deseo del usuario, no de los profesionales (36.1.b).",
+     "d": "Solo puede limitar a quienes no tienen responsabilidad directa en su atención."
+    },
+    "truco": "Intimidad: quién es, quién sobra, quién acompaña."
+   }
+  },
+  {
+   "id": "t3-p015",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Si el derecho a la intimidad del paciente entra en conflicto con su derecho a la salud, según el artículo 36.2 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "Prevalece el criterio del equipo médico responsable.",
+    "b": "Prevalece siempre el deseo del paciente.",
+    "c": "Decide la familia del paciente.",
+    "d": "Decide la unidad de atención al usuario."
+   },
+   "correcta": "a",
+   "explicacion": "Criterio del equipo médico.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "36.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a36",
+    "cita": "a juicio exclusivo del equipo médico responsable, cuyo criterio prevalecerá en situaciones de conflicto de intereses entre el derecho a la salud y el derecho a la intimidad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-derechos",
+   "ideas": {
+    "b": "t3-intimidad-familia-restringida",
+    "c": "t3-excepciones-consentimiento",
+    "d": "t3-unidad-usuario-scs"
+   },
+   "leccion": {
+    "porque": "El 36.2: a juicio exclusivo del equipo médico responsable, cuyo criterio prevalece en el conflicto entre salud e intimidad.",
+    "descartes": {
+     "b": "El derecho debe ser compatible con la correcta práctica médica, a juicio del equipo.",
+     "c": "La familia no decide en este conflicto.",
+     "d": "La unidad media en conflictos (56.3.c), pero aquí la ley da el criterio al equipo médico."
+    },
+    "truco": "Conflicto: decide el equipo médico."
+   }
+  },
+  {
+   "id": "t3-p016",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 28 de la Ley de Cantabria 7/2002, la indicación de derivación a un especialista corresponde:",
+   "opciones": {
+    "a": "Al médico de atención primaria, canalizando las preferencias del paciente.",
+    "b": "Al propio paciente, que elige libremente sin límites.",
+    "c": "A la dirección del hospital.",
+    "d": "Al Consejo de Salud de Área."
+   },
+   "correcta": "a",
+   "explicacion": "Médico de primaria (28.4).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "28.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a28",
+    "cita": "contar con el asesoramiento del médico de atención primaria, a quien corresponde establecer la indicación de derivación a un especialista o servicio de atención especializada, canalizando las preferencias del paciente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-derechos",
+   "ideas": {
+    "b": "t3-libre-eleccion-sin-limites",
+    "c": "t3-direccion-scs",
+    "d": "t3-consejo-area-decide"
+   },
+   "leccion": {
+    "porque": "El 28.4 atribuye al médico de atención primaria la indicación de derivación, canalizando las preferencias del paciente.",
+    "descartes": {
+     "b": "La libre elección tiene límites (28.2) y la derivación la indica el médico de primaria.",
+     "c": "No es una decisión de la dirección del hospital.",
+     "d": "Es un órgano consultivo y de participación (53.1)."
+    },
+    "truco": "Derivar: tu médico de primaria."
+   }
+  },
+  {
+   "id": "t3-p017",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Para utilizar en un proyecto de investigación los procedimientos aplicados a un paciente, el artículo 38 de la Ley de Cantabria 7/2002 exige en todo caso:",
+   "opciones": {
+    "a": "La autorización previa y por escrito del paciente o de su representante y la aceptación del médico y de la dirección del centro.",
+    "b": "Solo la aceptación del médico responsable.",
+    "c": "Solo informar verbalmente al paciente.",
+    "d": "La autorización del paciente, aunque el proyecto suponga peligro adicional para su salud."
+   },
+   "correcta": "a",
+   "explicacion": "Paciente por escrito, médico y dirección.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "38.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a38",
+    "cita": "En todo caso será imprescindible la autorización previa y por escrito del paciente o de su representante y la aceptación por parte del médico y dirección del centro sanitario correspondiente"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-derechos",
+   "ideas": {
+    "b": "t3-investigacion-sin-escrito",
+    "c": "t3-investigacion-sin-escrito",
+    "d": "t3-investigacion-sin-escrito"
+   },
+   "leccion": {
+    "porque": "El 38.2 exige autorización previa y por escrito del paciente o representante y aceptación del médico y de la dirección; el 38.1 prohíbe todo peligro adicional.",
+    "descartes": {
+     "b": "Además, el paciente por escrito y la dirección del centro.",
+     "c": "Informar no basta: hace falta autorización previa y escrita.",
+     "d": "En ningún caso puede comportar peligro adicional (38.1)."
+    },
+    "truco": "Tres conformidades y ningún riesgo extra."
+   }
+  },
+  {
+   "id": "t3-p018",
+   "tema": "autonomia",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 34 de la Ley de Cantabria 7/2002, el documento de voluntades previas:",
+   "opciones": {
+    "a": "Se incorpora a la historia clínica del paciente.",
+    "b": "No se incorpora a la historia clínica: solo consta en el Registro.",
+    "c": "Es vinculante desde que se firma, sin necesidad de inscripción.",
+    "d": "Se respeta aunque contenga previsiones contrarias a la buena práctica clínica."
+   },
+   "correcta": "a",
+   "explicacion": "A la historia clínica (34.4).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "34.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+    "cita": "El documento de voluntades se incorporará a la historia clínica del paciente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-autonomia",
+   "ideas": {
+    "b": "t3-voluntades-fuera-historia",
+    "c": "t3-voluntades-fuera-historia",
+    "d": "t3-voluntades-sin-limites"
+   },
+   "leccion": {
+    "porque": "El 34.4: el documento de voluntades se incorpora a la historia clínica del paciente.",
+    "descartes": {
+     "b": "Va a la historia clínica y además se inscribe en el Registro.",
+     "c": "Es vinculante una vez inscrito en el Registro (34.5).",
+     "d": "Esas voluntades no se tienen en cuenta (34.6)."
+    },
+    "truco": "Historia clínica + Registro."
+   }
+  },
+  {
+   "id": "t3-p019",
+   "tema": "autonomia",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "La voluntad expresada con carácter previo, según el artículo 34.2 de la Ley de Cantabria 7/2002, puede otorgarse:",
+   "opciones": {
+    "a": "Por escrito ante notario, sin necesidad de testigos.",
+    "b": "Verbalmente ante el médico responsable.",
+    "c": "Por escrito ante dos testigos, aunque sean familiares.",
+    "d": "Solo ante el juez."
+   },
+   "correcta": "a",
+   "explicacion": "Ante notario, sin testigos.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "34.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+    "cita": "Esta voluntad deberá otorgarse por escrito, formalizándose por alguno de los siguientes procedimientos: a) Ante notario. En este supuesto, no es precisa la presencia de testigos. b) Ante tres testigos mayores de edad y con plena capacidad de obrar"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-autonomia",
+   "ideas": {
+    "b": "t3-voluntades-forma",
+    "c": "t3-voluntades-forma",
+    "d": "t3-voluntades-forma"
+   },
+   "leccion": {
+    "porque": "El 34.2 exige forma escrita y tres vías: notario (sin testigos), tres testigos (dos sin parentesco ni relación) o funcionario habilitado de la Consejería.",
+    "descartes": {
+     "b": "Debe ser por escrito.",
+     "c": "Son tres testigos, y al menos dos sin parentesco ni relación con el otorgante.",
+     "d": "No interviene el juez: notario, testigos o funcionario habilitado."
+    },
+    "truco": "Notario sin testigos."
+   }
+  },
+  {
+   "id": "t3-p020",
+   "tema": "autonomia",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 30 de la Ley de Cantabria 7/2002, el consentimiento informado debe formalizarse por escrito:",
+   "opciones": {
+    "a": "En intervenciones quirúrgicas y procedimientos que impliquen riesgos o inconvenientes notorios y previsibles.",
+    "b": "En todos los procedimientos, sin excepción.",
+    "c": "Nunca: basta el consentimiento verbal.",
+    "d": "Solo cuando lo pida la familia."
+   },
+   "correcta": "a",
+   "explicacion": "Quirófano y riesgos notorios (30.3).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "30.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a30",
+    "cita": "En los supuestos de intervenciones quirúrgicas, procedimientos diagnósticos o prácticas médicas que impliquen riesgos o inconvenientes notorios y previsibles para la salud del usuario, el consentimiento deberá formalizarse por escrito"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-autonomia",
+   "ideas": {
+    "b": "t3-consentimiento-siempre-escrito",
+    "c": "t3-consentimiento-siempre-escrito",
+    "d": "t3-excepciones-consentimiento"
+   },
+   "leccion": {
+    "porque": "El 30.3 exige forma escrita en intervenciones quirúrgicas, procedimientos diagnósticos o prácticas con riesgos o inconvenientes notorios y previsibles.",
+    "descartes": {
+     "b": "La regla general es el consentimiento previo e inequívoco; por escrito, solo en esos supuestos.",
+     "c": "En esos supuestos es obligatorio por escrito.",
+     "d": "La familia no decide la forma; interviene en el consentimiento por representación (31)."
+    },
+    "truco": "Escrito si hay quirófano o riesgo notorio."
+   }
+  },
+  {
+   "id": "t3-p021",
+   "tema": "autonomia",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "No será preciso el consentimiento del usuario, según el artículo 33 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "Cuando exista un riesgo inmediato en el que la demora pueda ocasionar perjuicios irreversibles o el fallecimiento.",
+    "b": "Cuando la familia lo solicite.",
+    "c": "Cuando el procedimiento sea de rutina.",
+    "d": "Cuando el paciente haya expresado voluntades previas en contra."
+   },
+   "correcta": "a",
+   "explicacion": "Riesgo inmediato (33.b).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "33",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a33",
+    "cita": "No será preciso el consentimiento del usuario en los siguientes supuestos: a) Cuando la no realización del procedimiento diagnóstico o terapéutico represente un riesgo para la salud pública. En estos casos deberá comunicarse a la autoridad judicial, en el plazo de veinticuatro horas, las medidas adoptadas por las autoridades sanitarias. b) Cuando exista una situación de riesgo inmediato en la que la demora en la intervención médica pueda ocasionar perjuicios irreversibles o el fallecimiento del paciente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-autonomia",
+   "ideas": {
+    "b": "t3-excepciones-consentimiento",
+    "c": "t3-excepciones-consentimiento",
+    "d": "t3-voluntades-sin-limites"
+   },
+   "leccion": {
+    "porque": "El 33 exceptúa el consentimiento por riesgo para la salud pública (comunicando al juez en 24 horas) y por riesgo inmediato de perjuicios irreversibles o fallecimiento.",
+    "descartes": {
+     "b": "No es una excepción del 33.",
+     "c": "Lo rutinario también requiere consentimiento previo (30.1).",
+     "d": "Las voluntades previas se respetan dentro de la ley y la buena práctica (34)."
+    },
+    "truco": "Sin consentimiento: salud pública o riesgo inmediato."
+   }
+  },
+  {
+   "id": "t3-p022",
+   "tema": "deberes",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 50 de la Ley de Cantabria 7/2002, el ciudadano está obligado a aceptar el alta:",
+   "opciones": {
+    "a": "Cuando se hubiese comprobado que su situación clínica no mejoraría prolongando su estancia.",
+    "b": "Cuando la dirección del centro lo considere conveniente para la gestión.",
+    "c": "En todo caso, cuando se le comunique.",
+    "d": "Aunque su situación clínica empeoraría si abandona el centro."
+   },
+   "correcta": "a",
+   "explicacion": "No mejoraría prolongando la estancia (50.1.b).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "50.1.b)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a50",
+    "cita": "Cuando se hubiese comprobado que la situación clínica del paciente no mejoraría prolongando su estancia."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-deberes",
+   "ideas": {
+    "b": "t3-alta-a-criterio-gestion",
+    "c": "t3-alta-a-criterio-gestion",
+    "d": "t3-alta-empeora"
+   },
+   "leccion": {
+    "porque": "El 50.1 da tres supuestos: proceso finalizado, no mejoraría prolongando la estancia y traslado a centro de referencia.",
+    "descartes": {
+     "b": "Ningún supuesto del 50.1 es de gestión.",
+     "c": "Solo en los tres supuestos del 50.1.",
+     "d": "El supuesto es que no mejoraría quedándose, y el alta garantiza siempre la atención adecuada (50.2)."
+    },
+    "truco": "Terminó, no mejora, traslado."
+   }
+  },
+  {
+   "id": "t3-p023",
+   "tema": "deberes",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 49 de la Ley de Cantabria 7/2002, si el ciudadano se niega a firmar el documento de negativa a una actuación sanitaria:",
+   "opciones": {
+    "a": "La dirección del centro, a propuesta del facultativo de referencia, podrá darle el alta.",
+    "b": "No se le puede dar el alta.",
+    "c": "Se entiende que acepta la actuación propuesta.",
+    "d": "Debe aceptar el alta por cualquier motivo de gestión."
+   },
+   "correcta": "a",
+   "explicacion": "Alta por la dirección a propuesta del facultativo.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "49.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a49",
+    "cita": "En el supuesto de que el ciudadano se negara a firmar estos documentos, la dirección del correspondiente centro sanitario o servicio, en su caso, y a propuesta del facultativo de referencia, podrá dar el alta."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-deberes",
+   "ideas": {
+    "b": "t3-negativa-sin-firma",
+    "c": "t3-negativa-sin-firma",
+    "d": "t3-alta-a-criterio-gestion"
+   },
+   "leccion": {
+    "porque": "El 49.2: si se niega a firmar, la dirección del centro, a propuesta del facultativo de referencia, podrá dar el alta.",
+    "descartes": {
+     "b": "Sí puede darse el alta (49.2).",
+     "c": "Negarse a firmar no equivale a consentir; el consentimiento ha de ser previo e inequívoco (30.1).",
+     "d": "El alta obligatoria tiene supuestos clínicos (50.1), no de gestión."
+    },
+    "truco": "No firmas → la dirección puede darte el alta."
+   }
+  },
+  {
+   "id": "t3-p024",
+   "tema": "deberes",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "¿Cuál de los siguientes es un deber del ciudadano según la Ley de Cantabria 7/2002?",
+   "opciones": {
+    "a": "Mantener el respeto a las normas del centro y a la dignidad personal y profesional de sus trabajadores.",
+    "b": "Aceptar el alta cuando lo decida la gestión del centro.",
+    "c": "Permitir siempre la presencia de estudiantes en su atención.",
+    "d": "Otorgar voluntades previas antes de cualquier ingreso."
+   },
+   "correcta": "a",
+   "explicacion": "Deber del artículo 47.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "47",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a47",
+    "cita": "El ciudadano debe mantener el respeto a las normas establecidas en cada centro y a la dignidad personal y profesional de los trabajadores que prestan los servicios"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-deberes",
+   "ideas": {
+    "b": "t3-alta-a-criterio-gestion",
+    "c": "t3-intimidad-limitar-quien",
+    "d": "t3-voluntades-forma"
+   },
+   "leccion": {
+    "porque": "El 47 recoge el deber de respetar las normas del centro y la dignidad personal y profesional de los trabajadores y de los demás enfermos.",
+    "descartes": {
+     "b": "El alta obligatoria tiene supuestos clínicos (50.1).",
+     "c": "Al contrario: puede limitar su presencia según su deseo (36.1.b).",
+     "d": "Es un derecho que se ejerce si se quiere (34.1), no un deber."
+    },
+    "truco": "Respetar normas y profesionales (47)."
+   }
+  },
+  {
+   "id": "t3-p025",
+   "tema": "participacion",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "El Consejo Asesor de Salud de Cantabria es, según el artículo 52 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "El órgano superior de carácter consultivo y de participación del Sistema Sanitario Público de Cantabria.",
+    "b": "El órgano de dirección del Servicio Cántabro de Salud.",
+    "c": "El órgano que gestiona cada Área de Salud.",
+    "d": "La unidad que tramita las reclamaciones."
+   },
+   "correcta": "a",
+   "explicacion": "Superior, consultivo y de participación.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "52",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a52",
+    "cita": "es el órgano superior de carácter consultivo y de participación dentro del Sistema Sanitario Público de Cantabria."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-participacion",
+   "ideas": {
+    "b": "t3-consejo-asesor-ejecutivo",
+    "c": "t3-consejo-area-decide",
+    "d": "t3-unidad-usuario-scs"
+   },
+   "leccion": {
+    "porque": "El 52 lo define como el órgano superior de carácter consultivo y de participación dentro del Sistema Sanitario Público de Cantabria.",
+    "descartes": {
+     "b": "Asesora; no dirige el SCS.",
+     "c": "En cada Área hay un Consejo de Salud de Área, también consultivo (53).",
+     "d": "Las quejas no resueltas las canaliza la unidad de atención al usuario (56.3)."
+    },
+    "truco": "Asesor = consulta."
+   }
+  },
+  {
+   "id": "t3-p026",
+   "tema": "participacion",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "La unidad de atención al usuario del Sistema Autonómico de Salud de Cantabria, según el artículo 56 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "Depende orgánicamente de la Consejería competente en sanidad y ejerce su cometido con autonomía funcional.",
+    "b": "Depende del Servicio Cántabro de Salud y carece de autonomía.",
+    "c": "Es un órgano de dirección de cada Área.",
+    "d": "Es el órgano superior consultivo del sistema."
+   },
+   "correcta": "a",
+   "explicacion": "Consejería, con autonomía funcional.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "56.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a56",
+    "cita": "La unidad de atención al usuario dependerá orgánicamente de la Consejería competente en materia de sanidad y ejercerá su cometido con autonomía funcional."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-participacion",
+   "ideas": {
+    "b": "t3-unidad-usuario-scs",
+    "c": "t3-consejo-area-decide",
+    "d": "t3-consejo-asesor-ejecutivo"
+   },
+   "leccion": {
+    "porque": "El 56.2: depende orgánicamente de la Consejería y actúa con autonomía funcional; su objeto es un plan de humanización (56.1).",
+    "descartes": {
+     "b": "Depende de la Consejería, con autonomía funcional.",
+     "c": "No es un órgano de Área.",
+     "d": "Ese es el Consejo Asesor de Salud (52)."
+    },
+    "truco": "Consejería + autonomía + humanización."
+   }
+  },
+  {
+   "id": "t3-p027",
+   "tema": "deberes",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Respecto a la dignidad personal y profesional de los trabajadores de los centros, la Ley de Cantabria 7/2002 establece que:",
+   "opciones": {
+    "a": "El ciudadano debe mantener el respeto a las normas del centro y a la dignidad personal y profesional de los trabajadores.",
+    "b": "Es una simple recomendación de cortesía, sin rango de deber legal.",
+    "c": "Solo obliga a los profesionales entre sí, no a los usuarios.",
+    "d": "Solo es exigible en los centros de atención primaria."
+   },
+   "correcta": "a",
+   "explicacion": "Deber del artículo 47.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "47",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a47",
+    "cita": "El ciudadano debe mantener el respeto a las normas establecidas en cada centro y a la dignidad personal y profesional de los trabajadores que prestan los servicios"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-deberes",
+   "ideas": {
+    "b": "t3-deberes-respeto",
+    "c": "t3-deberes-respeto",
+    "d": "t3-deberes-respeto"
+   },
+   "leccion": {
+    "porque": "El 47 lo configura como deber del ciudadano: respetar las normas del centro y la dignidad personal y profesional de los trabajadores.",
+    "descartes": {
+     "b": "Está en el capítulo de deberes: es una obligación legal.",
+     "c": "El sujeto del deber es el ciudadano.",
+     "d": "Se refiere a cada centro, sin distinguir niveles."
+    },
+    "truco": "Respeto a profesionales = deber (47)."
+   }
+  },
+  {
+   "id": "t3-p028",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Conocer la identidad y la misión de los profesionales que intervienen en su atención sanitaria es, según el artículo 36.1 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "Parte del derecho a ser atendido en un medio que garantice su intimidad, dignidad, autonomía y seguridad.",
+    "b": "Una información que solo se da si el profesional lo autoriza.",
+    "c": "Un derecho exclusivo de los pacientes ingresados en un hospital.",
+    "d": "Un deber del ciudadano hacia el centro."
+   },
+   "correcta": "a",
+   "explicacion": "Contenido del derecho a la intimidad (36.1.a).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "36.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a36",
+    "cita": "El usuario de los servicios sanitarios tiene derecho a ser atendido en un medio que garantice su intimidad, dignidad, autonomía y seguridad. La efectividad de ese derecho incluye, entre otros: a) Conocer la identidad y la misión de los profesionales que intervienen en su atención sanitaria. b) Limitar, según su deseo, la presencia de investigadores, estudiantes u otros profesionales que no tengan una responsabilidad directa en la atención. c) Solicitar la presencia de familiares o personas vinculadas a él, en todo momento."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-derechos",
+   "ideas": {
+    "b": "t3-identidad-profesionales",
+    "c": "t3-eje-profesionales",
+    "d": "t3-identidad-profesionales"
+   },
+   "leccion": {
+    "porque": "El 36.1 a) lo incluye en el derecho a ser atendido en un medio que garantice intimidad, dignidad, autonomía y seguridad.",
+    "descartes": {
+     "b": "Es un derecho del usuario; no depende del permiso del profesional.",
+     "c": "Es un derecho del usuario de los servicios sanitarios, en cualquier nivel.",
+     "d": "Es un derecho del usuario, no un deber."
+    },
+    "truco": "Saber quién te atiende protege tu intimidad."
    }
   },
   {

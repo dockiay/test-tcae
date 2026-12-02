@@ -108,6 +108,60 @@ window.SOCRATICO = Object.assign(window.SOCRATICO || {}, { temas: {
    }
   ]
  },
+ "3": {
+  "titulo": "Ley de Cantabria 7/2002, de Ordenación Sanitaria de Cantabria",
+  "fichero": "data/socratico/t03.js",
+  "subdestrezas": [
+   {
+    "id": "t3-principios",
+    "nombre": "Objeto, titulares y principios rectores",
+    "objetivo": "Saber a quién se aplica la ley (residentes en Cantabria; urgencias para todos), quién es el eje del sistema (el ciudadano, art. 4) y reconocer sus principios rectores. El art. 4 cayó en 2024.",
+    "preguntas": 4
+   },
+   {
+    "id": "t3-sistema",
+    "nombre": "Sistema Autonómico y Sistema Sanitario Público",
+    "objetivo": "Distinguir el Sistema Autonómico de Salud (público + privado, art. 5) del Sistema Sanitario Público de Cantabria (6 y 8), y saber qué hace el SCS y qué la Consejería. El art. 5 cayó en 2024.",
+    "preguntas": 4
+   },
+   {
+    "id": "t3-territorial",
+    "nombre": "Áreas de Salud, Área Única y Zonas Básicas",
+    "objetivo": "Decir cómo se llaman las demarcaciones (Áreas de Salud), quién aprueba el Mapa (decreto del Gobierno), cuándo Cantabria es Área Única y qué es la Zona Básica. El art. 9 cayó en 2024 (dos veces) y 2026.",
+    "preguntas": 7
+   },
+   {
+    "id": "t3-niveles",
+    "nombre": "Atención primaria y especializada",
+    "objetivo": "Saber dónde y cómo se presta la atención primaria (12) y la especializada (13). El art. 12 cayó en 2023.",
+    "preguntas": 4
+   },
+   {
+    "id": "t3-derechos",
+    "nombre": "Derechos: intimidad, libre elección e investigación",
+    "objetivo": "Reconocer qué incluye el derecho a la intimidad (36), los límites de la libre elección (28) y qué exige usar los datos en investigación (38). El art. 36 cayó en 2026.",
+    "preguntas": 6
+   },
+   {
+    "id": "t3-autonomia",
+    "nombre": "Consentimiento informado y voluntades previas",
+    "objetivo": "Saber cuándo el consentimiento va por escrito, cuándo no hace falta y cómo se otorgan y valen las voluntades previas (34). El art. 34 cayó en 2023.",
+    "preguntas": 5
+   },
+   {
+    "id": "t3-deberes",
+    "nombre": "Deberes de los ciudadanos y el alta",
+    "objetivo": "Enumerar los deberes (43 a 50) y los tres casos en que hay que aceptar el alta. El art. 50 cayó en 2023.",
+    "preguntas": 5
+   },
+   {
+    "id": "t3-participacion",
+    "nombre": "Participación y garantías",
+    "objetivo": "Distinguir el Consejo Asesor de Salud de Cantabria, los Consejos de Salud de Área y la unidad de atención al usuario.",
+    "preguntas": 2
+   }
+  ]
+ },
  "9": {
   "titulo": "Salud y enfermedad, promoción, prevención, igualdad y violencia de género",
   "fichero": "data/socratico/t09.js",
