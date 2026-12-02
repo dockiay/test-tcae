@@ -257,7 +257,7 @@
     const botones = ej.opciones.map((o, i) => h("button", { type: "button", class: "opcion", onclick: () => {
       if (botones[i].disabled) return;
       elegida = i; sonar("toque"); botones.forEach((b, j) => b.classList.toggle("elegida", j === i)); animar(botones[i], "pulsada"); op.cambio(true);
-    } }, h("span", { class: "letra" }, "abc"[i]), h("span", { class: "texto" }, o), h("span", { class: "estado" })));
+    } }, h("span", { class: "letra" }, "abcd"[i]), h("span", { class: "texto" }, o), h("span", { class: "estado" })));
     const opciones = h("div", { class: "opciones pi-opciones", hidden: true }, botones);
     const marca = h("p", { class: "pi-marca", hidden: true });
     const im = ej.imagen && ej.imagen.src ? h("figure", { class: "figura" }, h("img", { src: rutaImagen(ej.imagen.src), alt: ej.imagen.alt_detalle || ej.imagen.alt || "" })) : null;
@@ -335,14 +335,14 @@
   }
 
   const CREAR = { clasificar, error, ysi, piensa, completar };
-  const NORMA = { RGC: "Reglamento General de Circulación", RGC_CATALOGO: "Reglamento General de Circulación", LSV: "Ley de Tráfico", MANUAL_DGT: "Manual de la DGT",
-    RGCOND: "Reglamento General de Conductores", RGV: "Reglamento General de Vehículos", CP: "Código Penal", ITV: "Reglamento de ITV",
-    LRCSCVM: "Ley del seguro obligatorio", OCURSOS: "Orden de cursos de recuperación de puntos", RSO: "Reglamento del seguro obligatorio" };
+  // Nombres de las normas: los publica tools/build_data.py junto al banco (window.BANCO.normas).
+  const NORMA = (window.BANCO && window.BANCO.normas) || {};
 
   // Explicación corta como la de la web: veredicto, porqué, truco y enlace a la referencia (sin cita larga).
   function explicacion(ej, r) {
     const f = ej.fuente;
-    const ref = `${NORMA[f.norma] || f.norma}, ${/^(anexo|tema)/i.test(f.articulo) ? f.articulo : "art. " + f.articulo}`;
+    // `texto` viene ya montado cuando el ejercicio sale de una pregunta del banco (fuentes que no son un artículo).
+    const ref = f.texto || `${NORMA[f.norma] || f.norma}, ${/^(anexo|tema)/i.test(f.articulo) ? f.articulo : "art. " + f.articulo}`;
     const veredicto = r.ok ? "Correcto" : r.fallos ? `Hecho, con ${r.fallos === 1 ? "1 fallo" : r.fallos + " fallos"}` : "Incorrecto";
     return h("div", { class: "explicacion animada" + (r.ok ? "" : " mal"), role: "status" },
       h("p", { class: "veredicto" }, ico(r.ok ? "check" : "x"), veredicto),
@@ -350,8 +350,8 @@
         r.nota ? h("p", { class: "nota-seguridad" }, r.nota) : null,
         h("p", { class: "lec-porque" }, ej.porque),
         ej.truco ? h("p", { class: "lec-truco" }, ico("bombilla"), h("span", {}, ej.truco)) : null),
-      h("a", { class: "fila", href: f.url, target: "_blank", rel: "noopener" }, ico("libro"),
-        h("span", { class: "fila-cuerpo" }, h("span", { class: "fila-titulo" }, ref)), ico("enlace", "chevron")));
+      h(f.url ? "a" : "div", f.url ? { class: "fila", href: f.url, target: "_blank", rel: "noopener" } : { class: "fila" }, ico("libro"),
+        h("span", { class: "fila-cuerpo" }, h("span", { class: "fila-titulo" }, ref)), f.url ? ico("enlace", "chevron") : null));
   }
 
   window.Recordar = { crear: (ej, op) => CREAR[ej.tipo](ej, op), explicacion, TIPOS, ico, h, sinMovimiento };

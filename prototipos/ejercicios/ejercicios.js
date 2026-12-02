@@ -308,7 +308,8 @@
   const CREAR = { cifra, tocar, ordenar, emparejar };
   // Bloque de explicación con las mismas clases que la pantalla al fallar de la web:
   // veredicto, porqué, truco y el enlace a la referencia (sin citas a la vista).
-  const NORMA = { LSV: "Ley de Tráfico", RGC: "Reglamento General de Circulación", RGC_CATALOGO: "Catálogo de señales del Reglamento General de Circulación", MANUAL_DGT: "Manual del permiso B (DGT)" };
+  // Nombres de las normas: los publica tools/build_data.py junto al banco (window.BANCO.normas).
+  const NORMA = (window.BANCO && window.BANCO.normas) || {};
   // Como en la web: la escena se reproduce sola arriba de la explicación (no con «reducir movimiento»).
   function reproductorDe(ej) {
     const e = escenaDe(ej);
@@ -317,7 +318,8 @@
   }
   function explicacion(ej, r) {
     const f = ej.fuente;
-    const ref = `${NORMA[f.norma] || f.norma}, ${/^(anexo|tema)/i.test(f.articulo) ? f.articulo : "art. " + f.articulo}`;
+    // `texto` viene ya montado cuando el ejercicio sale de una pregunta del banco (fuentes que no son un artículo).
+    const ref = f.texto || `${NORMA[f.norma] || f.norma}, ${/^(anexo|tema)/i.test(f.articulo) ? f.articulo : "art. " + f.articulo}`;
     const rep = reproductorDe(ej);
     const veredicto = r.ok ? "Correcto" : r.fallos != null ? `Hecho, con ${r.fallos === 1 ? "1 fallo" : r.fallos + " fallos"}` : "Incorrecto";
     return h("div", { class: "explicacion animada" + (r.ok ? "" : " mal"), role: "status" },
@@ -325,8 +327,8 @@
       h("div", { class: "explicacion-cuerpo" }, rep, h("div", { class: "leccion-pregunta" },
         rep ? null : h("p", { class: "lec-porque" }, ej.porque), // con escena, el porqué ya va paso a paso en el reproductor
         ej.truco ? h("p", { class: "lec-truco" }, ico("bombilla"), h("span", {}, ej.truco)) : null)),
-      h("a", { class: "fila", href: f.url, target: "_blank", rel: "noopener" }, ico("libro"),
-        h("span", { class: "fila-cuerpo" }, h("span", { class: "fila-titulo" }, ref)), ico("enlace", "chevron")));
+      h(f.url ? "a" : "div", f.url ? { class: "fila", href: f.url, target: "_blank", rel: "noopener" } : { class: "fila" }, ico("libro"),
+        h("span", { class: "fila-cuerpo" }, h("span", { class: "fila-titulo" }, ref)), f.url ? ico("enlace", "chevron") : null));
   }
   // Registro de tipos para otros ficheros (p. ej. prototipos/recordar): Ejercicios.registrar("clasificar",
   // { nombre: "Clasifica", icono: "parejas" o un path SVG de 24×24, crear(ej, op) → { nodo, comprobar(), soltar(), auto? } }).

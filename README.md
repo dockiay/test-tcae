@@ -9,9 +9,10 @@ Parte de [test-dgt](https://github.com/dockiay/test-dgt), la app de la autoescue
 El plan completo está en el documento «Plan de port: de test-dgt a TCAE (primera etapa)».
 
 - **Hecho (fase 0):** fuera el contenido y los módulos de tráfico (escenas, señales, «Explora», esquemas, bancos de preguntas), nombre y textos nuevos, los 30 temas del temario oficial y una clave de guardado propia.
-- **Provisional:** el banco tiene 8 preguntas de prueba de tres opciones (`preguntas/banco-prueba.json`) y el examen sigue con el formato heredado (30 preguntas, 30 minutos, 3 fallos). El camino dibuja todavía una carretera y la celebración un coche: el rediseño visual está pendiente de decidir.
+- **Hecho (fase 1, código):** formato de pregunta con cuatro opciones, tipos de fuente (norma, examen, guía, propio) y origen en examen oficial (`preguntas/formato-preguntas.md`), validadores y cuatro opciones en pantalla y teclado.
+- **Provisional:** el banco tiene 8 preguntas de prueba (`preguntas/banco-prueba.json`) y el examen sigue con el formato heredado (30 preguntas, 30 minutos, 3 fallos). El camino dibuja todavía una carretera y la celebración un coche: el rediseño visual está pendiente de decidir.
 - **Aparcado:** `errores.js` y `tools/build_errores.py` (paso «¿Por qué?» y errores típicos) están en el repositorio pero la web no los carga. Su sitio lo ocupará el motor socrático.
-- **Siguiente:** formato de pregunta con cuatro opciones y los exámenes oficiales de 2023, 2024 y 2026; examen con la puntuación real (150 preguntas, 185 minutos, +0,40 por acierto y −0,10 por fallo).
+- **Siguiente:** los exámenes oficiales de 2023, 2024 y 2026 en el banco; examen con la puntuación real (150 preguntas, 185 minutos, +0,40 por acierto y −0,10 por fallo).
 
 ## Modos
 
@@ -45,7 +46,7 @@ En los datos, el número de tema (1 a 30) viaja en el campo `materia`, heredado 
 2. Ejecuta `python3 tools/build_data.py`.
 3. Sube los cambios. Cambia `VERSION` en `sw.js` para que los móviles con la app instalada recojan las preguntas nuevas.
 
-El script solo publica preguntas con `estado: "verificada"`, respuesta válida, tema de 1 a 30 y fuente completa. Si alguna pregunta no cumple, la lista y termina con error.
+El script solo publica preguntas con `estado: "verificada"`, cuatro opciones, respuesta válida, tema de 1 a 30 y fuente completa según su tipo. Si alguna pregunta no cumple, la lista y termina con error. `python3 pruebas/banco/prueba_validador.py` prueba el validador y `python3 tools/cobertura.py` cuenta las preguntas por tema.
 
 ## Publicar
 
