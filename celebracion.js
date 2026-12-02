@@ -33,8 +33,11 @@
   }
   function textos(x) {
     if (x.tipo === "examen") {
-      if (x.apto) return { titulo: "¡Apto!", frase: x.fallos === 0 ? "Sin un solo fallo. Así se aprueba." : `Aprobado con ${plural(x.fallos, "fallo", "fallos")}. Así se aprueba el examen de verdad.`, humor: x.fallos === 0 ? "perfecto" : "feliz" };
-      return { titulo: "Examen terminado", frase: "Cada fallo es una pregunta que ya no se te escapará: están en tu repaso.", humor: "animo" };
+      // x.plaza: la nota supera la de referencia de la última convocatoria (ver Progreso.EXAMEN).
+      const limpio = x.fallos === 0 && !x.blancos;
+      if (x.plaza) return { titulo: "¡Nota de plaza!", frase: limpio ? "Sin un fallo ni una en blanco." : "Con esta nota se sacaba plaza en el último examen.", humor: limpio ? "perfecto" : "feliz" };
+      if (x.apto) return { titulo: "¡Aprobado!", frase: "Pasas del 30. Ahora, a por la nota de plaza.", humor: "feliz" };
+      return { titulo: "Examen terminado", frase: "Lo que has fallado o dejado en blanco ya está en tu repaso.", humor: "animo" };
     }
     const pct = x.pct;
     // Test de paso y reto legendario del camino: aprobar o no depende de los fallos, no del porcentaje.
@@ -149,7 +152,7 @@
     const pct = x.hechas ? Math.round(x.aciertos / x.hechas * 100) : 0;
     const cifras = x.tipo === "examen"
       ? [{ c: "verde", ic: "check", cab: "Aciertos", v: x.aciertos, f: v => `${v}/${x.hechas}`, aria: `${x.aciertos} aciertos de ${x.hechas}` },
-         { c: x.apto ? "ambar" : "naranja", ic: "diana", cab: x.apto ? nivel(pct) : "Fallos", v: x.apto ? pct : x.fallos, f: x.apto ? (v => `${v} %`) : (v => String(v)), aria: x.apto ? `Precisión: ${pct} %` : `${x.fallos} fallos, el máximo es ${x.max}` },
+         { c: x.apto ? "ambar" : "naranja", ic: "diana", cab: "Nota", v: Math.round((x.nota || 0) * 10), f: v => (v / 10).toFixed(1).replace(".", ","), aria: `Nota: ${(x.nota || 0).toFixed(2).replace(".", ",")} de 60` },
          { c: "azul", ic: "reloj", cab: "Tiempo", v: x.segundos, f: mmss, aria: `Tiempo: ${mmss(x.segundos)}` }]
       : [{ c: "verde", ic: "check", cab: "Aciertos", v: x.aciertos, f: v => String(v), aria: `${x.aciertos} aciertos de ${x.hechas}` },
          { c: "ambar", ic: "diana", cab: nivel(pct), v: pct, f: v => `${v} %`, aria: `Precisión: ${pct} %, ${nivel(pct).toLowerCase()}` },
@@ -283,7 +286,7 @@
     siguiente();
   }
 
-  // x: { tipo: "practica"|"examen", aciertos, hechas, fallos, segundos, completa, apto, max, mejorSerie }
+  // x: { tipo: "practica"|"examen", aciertos, hechas, fallos, segundos, completa, mejorSerie } y, en examen, { blancos, nota, apto, plaza }
   // Devuelve true si la celebración se ha encargado de los sonidos y el confeti.
   function terminar(x) {
     if (!x || !x.hechas || (x.tipo !== "examen" && !x.completa && x.hechas < 3)) { foto = null; return false; }

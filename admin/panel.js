@@ -264,7 +264,7 @@ function pintar() {
     const en = conEstudio.filter(c => c.prep.avance >= a && c.prep.avance < b);
     return { etiqueta: t, tip: `${t} de preparación: ${plural(en.length, "cuenta", "cuentas")}`, v: { n: en.length } };
   });
-  const fallosMedios = exsN.length ? Math.round(exsN.reduce((s, r) => s + r.fallos, 0) / exsN.length * 10) / 10 : null;
+  const notaMedia = exsN.length ? Math.round(exsN.reduce((s, r) => s + r.nota, 0) / exsN.length * 10) / 10 : null;
 
   // Contenido: preguntas y materias que más se fallan entre todas las cuentas.
   const porPregunta = new Map(), porMat = {};
@@ -322,8 +322,8 @@ function pintar() {
     seccion("resultado", "Resultado", "Cómo avanzan hacia el examen.",
       rejilla(
         kpi(txtPct(prepMedia), "Preparación media", "de las cuentas que estudian"),
-        kpi(`${aptosN} de ${exsN.length}`, "Simulacros aptos", `en ${n} días · ${txtPct(pct(aptosN, exsN.length))}`, flecha(pct(aptosN, exsN.length), pct(exsN0.filter(r => r.apto).length, exsN0.length))),
-        kpi(fallosMedios == null ? "–" : String(fallosMedios), "Fallos por simulacro", `media en ${n} días (apto con 3 o menos)`),
+        kpi(`${aptosN} de ${exsN.length}`, "Simulacros aprobados", `en ${n} días · ${txtPct(pct(aptosN, exsN.length))}`, flecha(pct(aptosN, exsN.length), pct(exsN0.filter(r => r.apto).length, exsN0.length))),
+        kpi(notaMedia == null ? "–" : String(notaMedia).replace(".", ","), "Nota media", `sobre 60, en ${n} días (se aprueba con ${P.EXAMEN.notaMin}; plaza en 2026, ${String(P.EXAMEN.plaza).replace(".", ",")})`),
         kpi(String(cs.filter(c => c.diasExamen != null && c.diasExamen >= 0).length), "Con fecha de examen", (() => { const p = cs.filter(c => c.diasExamen != null && c.diasExamen >= 0 && c.diasExamen <= 14).length; return p ? `${p} en las próximas 2 semanas` : "ninguna en las próximas 2 semanas"; })())),
       barras({ valores: tramos, series: [{ clave: "n", nombre: "Cuentas", clase: "s1" }], titulo: "Cuentas por preparación", desc: `Cuentas por tramo de preparación: ${tramos.map(t => `${t.etiqueta} ${t.v.n}`).join(", ")}`,
         pie: "El aprobado en el examen real todavía no se pregunta (fase 2)." })),
@@ -342,7 +342,7 @@ function pintar() {
         : h("p", { class: "nota" }, "Sin fallos todavía.")),
 
     seccion("cuentas", "Cuentas", "Toca una cuenta para ver su detalle.",
-      cs.length ? tabla(["Cuenta", "Alta", "Último estudio", { t: "Racha", num: true }, { t: `Resp. ${n} d`, num: true }, { t: "Acierto", num: true }, { t: "Aptos (5 últ.)", num: true }, { t: "Preparación", num: true }, "Tema más flojo", "Examen"],
+      cs.length ? tabla(["Cuenta", "Alta", "Último estudio", { t: "Racha", num: true }, { t: `Resp. ${n} d`, num: true }, { t: "Acierto", num: true }, { t: "Aprobados (5 últ.)", num: true }, { t: "Preparación", num: true }, "Tema más flojo", "Examen"],
         act.map(({ c, s, s0 }) => [h("tr", { class: "fila-cuenta" + (abierta === c.uid ? " abierta" : ""), tabindex: "0", "aria-expanded": String(abierta === c.uid),
           onclick: () => { abierta = abierta === c.uid ? null : c.uid; pintar(); }, onkeydown: e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); abierta = abierta === c.uid ? null : c.uid; pintar(); } } },
           h("td", {}, h("span", { class: "td-titulo" }, nombreDe(c), c.prep.lista ? h("span", { class: "sello" }, "Lista") : null), h("span", { class: "td-detalle" }, c.correo || "sin ficha todavía")),
@@ -370,7 +370,7 @@ function detalle(c) {
       kpi(`${Math.round(c.prep.avance * 100)} %`, "Preparación", `${Math.floor(g.dominio * 100)} % dominado · ${g.vistas} de ${g.total} vistas`),
       kpi(c.totalR.toLocaleString("es-ES"), "Respuestas en total", `${txtPct(pct(c.totalA, c.totalR))} bien`),
       kpi(String(c.repasoHoy), "Para repasar hoy", "fallos que le tocan"),
-      kpi(String(c.examenes.length), "Simulacros", c.examenes.length ? `${c.examenes.filter(r => r.apto).length} aptos` : "ninguno todavía")),
+      kpi(String(c.examenes.length), "Simulacros", c.examenes.length ? `${c.examenes.filter(r => r.apto).length} aprobados` : "ninguno todavía")),
     h("div", { class: "dos" },
       barras({ valores: dias, series: [{ clave: "a", nombre: "Acertadas", clase: "s1" }, { clave: "f", nombre: "Falladas", clase: "s2" }], titulo: "Últimos 30 días", desc: "Preguntas respondidas cada día por esta cuenta" }),
       h("div", {}, h("h3", {}, "Criterios para estar lista"), h("ul", { class: "tarjeta lista" }, c.prep.criterios.map(k => h("li", { class: k.cumple ? "ok" : "" },
@@ -385,8 +385,8 @@ function detalle(c) {
       h("div", {},
         h("h3", {}, "Últimos simulacros"),
         c.examenes.length ? h("ul", { class: "tarjeta lista" }, c.examenes.slice(-8).reverse().map(r => h("li", { class: r.apto ? "ok" : "ko" },
-          h("span", { class: "li-titulo" }, r.apto ? "Apto" : "No apto", ` · ${plural(r.fallos, "fallo", "fallos")}`),
-          h("span", { class: "li-detalle" }, `${r.tipo === "semanal" ? "Simulacro semanal" : "Examen final"} · ${fechaCorta(r.ms)} · ${mmss(r.segundos)}`)))) : h("p", { class: "nota" }, "Ninguno todavía."),
+          h("span", { class: "li-titulo" }, `${r.nota.toFixed(2).replace(".", ",")} de 60`, ` · ${plural(r.fallos, "fallo", "fallos")} y ${r.blancos} en blanco de ${r.total}`),
+          h("span", { class: "li-detalle" }, `${r.tipo === "semanal" ? "Simulacro semanal" : r.tipo === "oficial" ? "Examen oficial" : "Simulacro"} · ${fechaCorta(r.ms)} · ${mmss(r.segundos)}`)))) : h("p", { class: "nota" }, "Ninguno todavía."),
         h("h3", {}, "Preguntas que más falla"),
         fallos.length ? h("ul", { class: "tarjeta lista" }, fallos.map(([id, r]) => h("li", {}, h("span", { class: "li-titulo" }, POR_ID.get(id).enunciado),
           h("span", { class: "li-detalle" }, `${id} · ${r.ko} fallos, ${r.ok} aciertos`)))) : h("p", { class: "nota" }, "Sin fallos."))),

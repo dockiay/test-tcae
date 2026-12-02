@@ -17,7 +17,7 @@
   if (!P) return;
 
   const SUPERADA = 0.6, CORONADA = 0.8; // mismo listón que «lista para el examen» (60 % por materia, 80 % global)
-  const EXAMEN_MIN = 30;                 // solo cuentan simulacros completos
+  const EXAMEN_MIN = 50;                 // para los logros solo cuentan simulacros de 50 preguntas o más
 
   // ---------- Datos: datos.logros ----------
   function normalizarLogros(v) {
@@ -118,10 +118,10 @@
     { id: "cofres-5", grupo: "Temario", icono: "medalla", titulo: "Cinco cofres", texto: "Abre 5 cofres del camino.", avance: c => [c.cofres, 5] },
     { id: "legendaria-1", grupo: "Temario", icono: "corona", titulo: "Unidad legendaria", texto: "Supera el reto legendario de una unidad: 20 preguntas sin ningún fallo.", avance: c => [c.legendarias, 1] },
     { id: "legendaria-5", grupo: "Temario", icono: "corona", titulo: "Cinco unidades en oro", texto: "Consigue el oro en 5 unidades.", avance: c => [c.legendarias, 5] },
-    { id: "aptos-1", grupo: "Examen", icono: "examen", titulo: "Primer apto", texto: "Aprueba un examen final.", avance: c => [c.aptos, 1] },
-    { id: "perfecto", grupo: "Examen", icono: "trofeo", titulo: "Examen perfecto", texto: "Aprueba un examen final sin ningún fallo.", avance: c => [c.perfectos, 1] },
-    { id: "seguidos-5", grupo: "Examen", icono: "examen", titulo: "Cinco aptos seguidos", texto: "Aprueba 5 exámenes finales seguidos.", avance: c => [c.mejorSerie, 5] },
-    { id: "aptos-10", grupo: "Examen", icono: "trofeo", titulo: "10 exámenes aprobados", texto: "Aprueba 10 exámenes finales.", avance: c => [c.aptos, 10] },
+    { id: "aptos-1", grupo: "Examen", icono: "examen", titulo: "Primer aprobado", texto: "Saca 30 puntos o más en un simulacro de 50 preguntas o más.", avance: c => [c.aptos, 1] },
+    { id: "perfecto", grupo: "Examen", icono: "trofeo", titulo: "Examen perfecto", texto: "Termina un simulacro sin fallos ni preguntas en blanco.", avance: c => [c.perfectos, 1] },
+    { id: "seguidos-5", grupo: "Examen", icono: "examen", titulo: "Cinco aprobados seguidos", texto: "Aprueba 5 simulacros seguidos.", avance: c => [c.mejorSerie, 5] },
+    { id: "aptos-10", grupo: "Examen", icono: "trofeo", titulo: "10 simulacros aprobados", texto: "Aprueba 10 simulacros.", avance: c => [c.aptos, 10] },
     { id: "lista", grupo: "Examen", icono: "medalla", titulo: "Lista para el examen", texto: "Cumple los cuatro criterios de «Mi progreso».", avance: c => [c.criterios, 4] },
     { id: "racha-7", grupo: "Constancia", icono: "llama", titulo: "Una semana seguida", texto: "Estudia 7 días seguidos (el día de descanso no la rompe).", avance: c => [c.racha, 7] },
     { id: "racha-30", grupo: "Constancia", icono: "llama", titulo: "Un mes de constancia", texto: "Estudia 30 días seguidos.", avance: c => [c.racha, 30] },
@@ -139,7 +139,7 @@
     return {
       unidades: cm.filter(k => /^paso-/.test(k)).length, cofres: cm.filter(k => /^cofre-/.test(k)).length, legendarias: cm.filter(k => /^oro-/.test(k)).length,
       g: prep.global, superados, mejorSerie,
-      aptos: exs.filter(r => r.apto).length, perfectos: exs.filter(r => r.apto && r.fallos === 0).length,
+      aptos: exs.filter(r => r.apto).length, perfectos: exs.filter(r => r.fallos === 0 && !r.blancos).length,
       conPreguntas: mats.length, tocadas: mats.filter(m => prep.materias[m].vistas > 0).length,
       coronas: Object.keys(lg).filter(k => /^corona-m\d+$/.test(k)).length,
       criterios: prep.criterios.filter(c => c.cumple).length, racha: P.rachaDetalle ? P.rachaDetalle(datos).dias : P.racha(datos),
@@ -506,9 +506,9 @@
     }
     const meta = lista.every(e => e.nivel >= 2 || !e.total);
     caja.append(h("div", { class: "camino-meta" + (meta ? " lograda" : "") },
-      h("a", { class: "nodo-boton", href: "#/examen", "aria-label": "Meta: examen final" }, h("span", { class: "nodo-disco" }, ico("bandera"))),
-      h("strong", {}, "Meta: examen final"),
-      h("span", {}, "El simulacro real: 30 preguntas en 30 minutos")));
+      h("a", { class: "nodo-boton", href: "#/examen", "aria-label": "Meta: el examen" }, h("span", { class: "nodo-disco" }, ico("bandera"))),
+      h("strong", {}, "Meta: el examen"),
+      h("span", {}, "El simulacro completo: 150 preguntas en 185 minutos")));
     return caja;
   }
 

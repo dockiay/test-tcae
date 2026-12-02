@@ -127,7 +127,7 @@
     const nf = A.fallosDeHoy().length, nd = Object.keys(A.datos.dudosas).length;
     return grupo("con-icono atajos",
       A.extrasInicio("practicar"),
-      fila({ icono: "examen", color: "azul", titulo: "Examen final", detalle: "30 preguntas, 30 minutos", href: "#/examen" }),
+      fila({ icono: "examen", color: "azul", titulo: "Simulacro de examen", detalle: "150 preguntas en 185 minutos, o uno corto", href: "#/examen" }),
       fila({ icono: "libro", color: "indigo", titulo: "Examen por temario", detalle: "Elige entre los 30 temas", href: "#/temario" }),
       fila({ icono: "repetir", color: "naranja", titulo: "Mis fallos", detalle: nf ? `${plural(nf, "repaso", "repasos")} para hoy` : "Nada que repasar hoy", insignia: nf || null, href: "#/fallos" }),
       fila({ icono: "bandera", color: "rojo", titulo: "Preguntas dudosas", detalle: nd ? plural(nd, "marcada", "marcadas") : "Ninguna marcada", href: "#/dudosas" }));

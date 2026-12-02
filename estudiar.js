@@ -247,10 +247,12 @@
     const dias = Math.round((inicioDia(Date.now()) - inicioDia(Date.parse(ult.fecha))) / DIA);
     return { toca: dias >= SEMANA_DIAS, ultimo: ult, dias: SEMANA_DIAS - dias };
   }
-  // 30 preguntas repartidas entre las materias en proporción a las que hay de cada una (al menos una de cada
-  // materia con preguntas), para que el informe por materia tenga de todo. Restos mayores primero.
+  // Preguntas del simulacro semanal, repartidas entre los temas en proporción a las que hay de cada uno (al menos
+  // una de cada tema con preguntas), para que el informe por tema tenga de todo. Restos mayores primero.
+  const SEMANAL_PREGUNTAS = 50;
+  const tamanoSemanal = () => Math.min(SEMANAL_PREGUNTAS, A.TODAS.length);
   function preguntasSemanal() {
-    const ms = Object.keys(A.POR_MATERIA).map(Number), total = A.TODAS.length, N = Math.min(A.EXAMEN_PREGUNTAS, total);
+    const ms = Object.keys(A.POR_MATERIA).map(Number), total = A.TODAS.length, N = tamanoSemanal();
     const cupo = {};
     let usados = 0;
     const restos = ms.map(m => { const exacto = A.POR_MATERIA[m].length / total * N; cupo[m] = Math.max(1, Math.floor(exacto)); usados += cupo[m]; return { m, r: exacto - Math.floor(exacto) }; })
@@ -296,8 +298,8 @@
     const filaMateria = (f, color, icono) => fila({ numero: f.m, color, titulo: materia(f.m)[1], detalle: detalle(f),
       valor: f.delta == null ? null : h("span", { class: "tendencia " + (f.delta >= UMBRAL ? "sube" : f.delta <= -UMBRAL ? "baja" : "igual") }, ico(icono), `${f.delta > 0 ? "+" : ""}${f.delta}`),
       href: `#/temario/${f.m}` });
-    const resumenExamen = h("p", { class: "nota-pie" }, `${entrada.apto ? "Apto" : "No apto"} con ${plural(entrada.fallos, "fallo", "fallos")} de ${entrada.total}.`,
-      previo ? ` La semana anterior: ${plural(previo.fallos, "fallo", "fallos")} (${fechaCortaISO(previo.fecha)}).` : "");
+    const resumenExamen = h("p", { class: "nota-pie" }, `Nota: ${A.fmtNota(entrada.nota)} de ${A.EXAMEN.notaMax}, con ${A.cuentasExamen(entrada)}.`,
+      previo ? ` La semana anterior: ${A.fmtNota(previo.nota)} (${fechaCortaISO(previo.fecha)}).` : "");
     if (!antes) {
       // Primer simulacro (o sin foto del anterior): punto de partida, de más floja a más fuerte.
       const orden = filas.slice().sort((a, b) => a.dom - b.dom);
@@ -331,15 +333,15 @@
       barra: [h("button", { class: "boton" + (prox.toca ? "" : " gris"), onclick: empezarSemanal }, prox.toca ? "Empezar el simulacro" : "Hacerlo igualmente")],
       teclas: { enter: empezarSemanal } },
       h("h1", { class: "titulo-grande" }, "Simulacro semanal"),
-      h("p", { class: "subtitulo" }, "Un examen completo a la semana, con preguntas de todos los temas, y un informe de qué mejora y qué empeora."),
+      h("p", { class: "subtitulo" }, "Un simulacro a la semana, con preguntas de todos los temas, y un informe de qué mejora y qué empeora."),
       h("div", { class: "aviso" + (prox.toca ? " aviso-toca" : "") }, ico(prox.toca ? "calendario" : "check"),
         h("span", {}, prox.toca ? (ult ? "Ya toca el simulacro de esta semana." : "Haz tu primer simulacro para ver tu punto de partida.")
           : `Ya lo has hecho esta semana. El próximo toca ${prox.dias === 1 ? "mañana" : `dentro de ${prox.dias} días`}.`)),
-      cifras([String(A.EXAMEN_PREGUNTAS), "Preguntas"], ["30 min", "Tiempo"], [String(Math.floor(A.EXAMEN_PREGUNTAS * A.PROPORCION_FALLOS)), "Fallos permitidos"]),
+      cifras([String(tamanoSemanal()), "Preguntas"], [`${A.minutosExamen(tamanoSemanal())} min`, "Tiempo"], [`+${A.fmtNota(A.EXAMEN.acierto)} −${A.fmtNota(A.EXAMEN.fallo)}`, "Acierto y fallo"]),
       ult ? [cabecera("Último informe"), informe(ult)] : null,
       lista.length ? [cabecera("Simulacros anteriores"), grupo("", lista.slice().reverse().map(r => fila({
-        titulo: fechaCortaISO(r.fecha), detalle: `${plural(r.fallos, "fallo", "fallos")} de ${r.total}`,
-        valor: h("span", { class: r.apto ? "apto" : "noapto" }, r.apto ? "Apto" : "No apto"), href: `#/semanal/informe/${encodeURIComponent(r.fecha)}` })))] : null);
+        titulo: fechaCortaISO(r.fecha), detalle: A.cuentasExamen(r),
+        valor: h("span", { class: r.apto ? "apto" : "noapto" }, A.fmtNota(r.nota)), href: `#/semanal/informe/${encodeURIComponent(r.fecha)}` })))] : null);
   }
   function filaSemanal() {
     const prox = proximoSemanal();
