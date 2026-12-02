@@ -1376,6 +1376,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 48,
     "reserva": false
+   },
+   "subdestreza": "t25-area",
+   "ideas": {
+    "a": "t25-lavado-quirurgico-corto",
+    "b": "t25-lavado-quirurgico-corto",
+    "c": "t25-lavado-quirurgico-corto"
    }
   },
   {
@@ -2187,6 +2193,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 80,
     "reserva": false
+   },
+   "subdestreza": "t21-muestras-orina",
+   "ideas": {
+    "b": "t21-orina-ayunas",
+    "c": "t21-envase-limpio-basta",
+    "d": "t21-orina-ayunas"
    }
   },
   {
@@ -2213,6 +2225,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 81,
     "reserva": false
+   },
+   "subdestreza": "t21-diuresis",
+   "ideas": {
+    "a": "t21-volumen-composicion",
+    "c": "t21-volumen-composicion",
+    "d": "t21-volumen-composicion"
    }
   },
   {
@@ -2239,6 +2257,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 82,
     "reserva": false
+   },
+   "subdestreza": "t21-muestras-orina",
+   "ideas": {
+    "b": "t21-diuresis-con-analisis",
+    "c": "t21-diuresis-con-analisis",
+    "d": "t21-diuresis-con-analisis"
    }
   },
   {
@@ -2265,6 +2289,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 83,
     "reserva": false
+   },
+   "subdestreza": "t22-enemas",
+   "ideas": {
+    "a": "t22-contraindicacion-enema",
+    "b": "t22-contraindicacion-enema",
+    "d": "t22-contraindicacion-enema"
    }
   },
   {
@@ -2291,6 +2321,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 84,
     "reserva": false
+   },
+   "subdestreza": "t22-muestras",
+   "ideas": {
+    "a": "t22-prueba-heces-en-sangre",
+    "b": "t22-prueba-heces-en-sangre",
+    "c": "t22-prueba-heces-en-sangre"
    }
   },
   {
@@ -2317,6 +2353,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 85,
     "reserva": false
+   },
+   "subdestreza": "t22-sondaje-rectal",
+   "ideas": {
+    "a": "t22-sonda-rectal-un-uso",
+    "b": "t22-sonda-rectal-un-uso",
+    "c": "t22-sonda-rectal-un-uso"
    }
   },
   {
@@ -2343,6 +2385,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 86,
     "reserva": false
+   },
+   "subdestreza": "t22-muestras",
+   "ideas": {
+    "a": "t22-vomito-inconsciente",
+    "c": "t22-muestra-cualquier-envase",
+    "d": "t22-muestra-cualquier-envase"
    }
   },
   {
@@ -2369,6 +2417,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 87,
     "reserva": false
+   },
+   "subdestreza": "t22-caracteristicas",
+   "ideas": {
+    "a": "t22-vomito-un-tipo",
+    "b": "t22-vomito-un-tipo",
+    "c": "t22-vomito-un-tipo"
    }
   },
   {
@@ -2395,6 +2449,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 88,
     "reserva": false
+   },
+   "subdestreza": "t22-trastornos",
+   "ideas": {
+    "a": "t22-itis-organo",
+    "c": "t22-itis-organo",
+    "d": "t22-itis-organo"
    }
   },
   {
@@ -2421,6 +2481,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 89,
     "reserva": false
+   },
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "b": "t23-energia-repara",
+    "c": "t23-energia-repara",
+    "d": "t23-energia-repara"
    }
   },
   {
@@ -2447,6 +2513,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 90,
     "reserva": false
+   },
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "a": "t23-astringente-laxante",
+    "c": "t23-blanda-mal",
+    "d": "t23-prefijos-dieta"
    }
   },
   {
@@ -2473,6 +2545,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 91,
     "reserva": false
+   },
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "a": "t23-hemorragia-alimentar",
+    "b": "t23-hemorragia-alimentar",
+    "c": "t23-absoluta-liquida"
    }
   },
   {
@@ -2499,6 +2577,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 93,
     "reserva": false
+   },
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-hiposodica-otra",
+    "c": "t23-hiposodica-otra",
+    "d": "t23-prefijos-dieta"
    }
   },
   {
@@ -2525,6 +2609,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 94,
     "reserva": false
+   },
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "a": "t23-prefijos-dieta",
+    "b": "t23-prefijos-dieta",
+    "c": "t23-prefijos-dieta"
    }
   },
   {
@@ -2551,6 +2641,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 95,
     "reserva": false
+   },
+   "subdestreza": "t23-vias",
+   "ideas": {
+    "a": "t23-enteral-parenteral",
+    "c": "t23-enteral-parenteral",
+    "d": "t23-enteral-parenteral"
    }
   },
   {
@@ -2577,6 +2673,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 96,
     "reserva": false
+   },
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "b": "t23-insulina-glucagon",
+    "c": "t23-insulina-glucagon",
+    "d": "t23-insulina-glucagon"
    }
   },
   {
@@ -2629,6 +2731,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 99,
     "reserva": false
+   },
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "a": "t25-gaso-espiro",
+    "c": "t25-ecg-imagen",
+    "d": "t25-scopia-grafia"
    }
   },
   {
@@ -2655,6 +2763,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 100,
     "reserva": false
+   },
+   "subdestreza": "t24-farmacologia",
+   "ideas": {
+    "a": "t24-absorcion-un-factor",
+    "b": "t24-absorcion-un-factor",
+    "c": "t24-absorcion-un-factor"
    }
   },
   {
@@ -2681,6 +2795,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 101,
     "reserva": false
+   },
+   "subdestreza": "t24-efectos",
+   "ideas": {
+    "a": "t24-interaccion-es-efecto-adverso",
+    "b": "t24-interaccion-es-efecto-adverso",
+    "c": "t24-interaccion-es-efecto-adverso"
    }
   },
   {
@@ -2707,6 +2827,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 102,
     "reserva": false
+   },
+   "subdestreza": "t24-correctos",
+   "ideas": {
+    "a": "t24-turno-profesional",
+    "c": "t24-turno-profesional",
+    "d": "t24-turno-profesional"
    }
   },
   {
@@ -2733,6 +2859,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 103,
     "reserva": false
+   },
+   "subdestreza": "t24-conservacion",
+   "ideas": {
+    "a": "t24-fotosensible-mejora",
+    "b": "t24-fotosensible-mejora",
+    "d": "t24-fotosensible-mejora"
    }
   },
   {
@@ -2759,6 +2891,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 104,
     "reserva": false
+   },
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "b": "t25-paaf-evacua",
+    "c": "t25-paaf-evacua",
+    "d": "t25-para-es-torax"
    }
   },
   {
@@ -2785,6 +2923,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 105,
     "reserva": false
+   },
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "a": "t25-percusion-no-maniobra",
+    "b": "t25-percusion-no-maniobra",
+    "c": "t25-percusion-no-maniobra"
    }
   },
   {
@@ -2811,6 +2955,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 106,
     "reserva": false
+   },
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "b": "t25-electro-intercambiables",
+    "c": "t25-electro-intercambiables",
+    "d": "t25-electro-intercambiables"
    }
   },
   {
@@ -2837,6 +2987,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 107,
     "reserva": false
+   },
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "b": "t25-oto-audicion",
+    "c": "t25-oto-audicion",
+    "d": "t25-oto-audicion"
    }
   },
   {
@@ -2863,6 +3019,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 108,
     "reserva": false
+   },
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "a": "t25-raices-contraste",
+    "b": "t25-scopia-grafia",
+    "d": "t25-raices-contraste"
    }
   },
   {
@@ -2889,6 +3051,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 109,
     "reserva": false
+   },
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "a": "t25-laboratorio-sangre",
+    "b": "t25-laboratorio-sangre",
+    "c": "t25-laboratorio-sangre"
    }
   },
   {
@@ -2915,6 +3083,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 110,
     "reserva": false
+   },
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "a": "t25-fuente-imagen",
+    "c": "t25-fuente-imagen",
+    "d": "t25-raices-contraste"
    }
   },
   {
@@ -2941,6 +3115,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 111,
     "reserva": false
+   },
+   "subdestreza": "t25-cirugia-tipos",
+   "ideas": {
+    "a": "t25-paliativa-curativa",
+    "b": "t25-plazo-otras-clases",
+    "c": "t25-paliativa-curativa"
    }
   },
   {
@@ -2967,6 +3147,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 112,
     "reserva": false
+   },
+   "subdestreza": "t25-cirugia-tipos",
+   "ideas": {
+    "a": "t25-diagnostica-no-existe",
+    "b": "t25-diagnostica-no-existe",
+    "d": "t25-paliativa-curativa"
    }
   },
   {
@@ -4007,6 +4193,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 4,
     "reserva": true
+   },
+   "subdestreza": "t22-muestras",
+   "ideas": {
+    "b": "t22-graham-lavado",
+    "c": "t22-graham-heces",
+    "d": "t22-graham-heces"
    }
   },
   {
@@ -4033,6 +4225,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 5,
     "reserva": true
+   },
+   "subdestreza": "t25-area",
+   "ideas": {
+    "a": "t25-orden-zonas",
+    "c": "t25-zona-negra-quirofano",
+    "d": "t25-zona-negra-quirofano"
    }
   },
   {
@@ -4137,6 +4335,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 9,
     "reserva": true
+   },
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-dieta-definicion",
+    "c": "t23-dieta-definicion",
+    "d": "t23-dieta-definicion"
    }
   },
   {
@@ -4163,6 +4367,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 10,
     "reserva": true
+   },
+   "subdestreza": "t22-anatomia",
+   "ideas": {
+    "b": "t22-cardias-piloro",
+    "c": "t22-cardias-piloro",
+    "d": "t22-cardias-piloro"
    }
   },
   {
@@ -5125,6 +5335,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 32,
     "reserva": false
+   },
+   "subdestreza": "t21-respiratorio",
+   "ideas": {
+    "a": "t21-hemoptisis-hematemesis",
+    "c": "t21-terminos-sangrado",
+    "d": "t21-terminos-sangrado"
    }
   },
   {
@@ -5707,6 +5923,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 54,
     "reserva": false
+   },
+   "subdestreza": "t22-caracteristicas",
+   "ideas": {
+    "a": "t22-cantidad-sin-dieta",
+    "c": "t22-heces-solo-alimentos",
+    "d": "t22-heces-solo-alimentos"
    }
   },
   {
@@ -5811,6 +6033,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 58,
     "reserva": false
+   },
+   "subdestreza": "t22-anatomia",
+   "ideas": {
+    "a": "t22-delgado-elimina",
+    "b": "t22-delgado-elimina",
+    "d": "t22-delgado-elimina"
    }
   },
   {
@@ -5837,6 +6065,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 59,
     "reserva": false
+   },
+   "subdestreza": "t23-terminos",
+   "ideas": {
+    "a": "t23-pirosis-regurgitacion",
+    "b": "t23-pirosis-regurgitacion",
+    "c": "t23-disfagia-dispepsia"
    }
   },
   {
@@ -5863,6 +6097,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 60,
     "reserva": false
+   },
+   "subdestreza": "t23-sng",
+   "ideas": {
+    "a": "t23-sng-posicion",
+    "b": "t23-sng-posicion",
+    "c": "t23-sng-posicion"
    }
   },
   {
@@ -5889,6 +6129,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 61,
     "reserva": false
+   },
+   "subdestreza": "t23-vias",
+   "ideas": {
+    "a": "t23-parenteral-acceso",
+    "b": "t23-parenteral-acceso",
+    "d": "t23-parenteral-acceso"
    }
   },
   {
@@ -5967,6 +6213,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 64,
     "reserva": false
+   },
+   "subdestreza": "t24-correctos",
+   "ideas": {
+    "a": "t24-olvida-paciente",
+    "c": "t24-identificar-por-contexto",
+    "d": "t24-olvida-paciente"
    }
   },
   {
@@ -5993,6 +6245,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 65,
     "reserva": false
+   },
+   "subdestreza": "t24-farmacologia",
+   "ideas": {
+    "b": "t24-cinetica-dinamica",
+    "c": "t24-otra-rama",
+    "d": "t24-otra-rama"
    }
   },
   {
@@ -6019,6 +6277,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 66,
     "reserva": false
+   },
+   "subdestreza": "t24-grupos",
+   "ideas": {
+    "a": "t24-digestivos-intercambiables",
+    "b": "t24-digestivos-intercambiables",
+    "d": "t24-digestivos-intercambiables"
    }
   },
   {
@@ -6123,6 +6387,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 70,
     "reserva": false
+   },
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "a": "t25-anamnesis-es-maniobra",
+    "c": "t25-aparato-es-maniobra",
+    "d": "t25-anamnesis-es-maniobra"
    }
   },
   {
@@ -6149,6 +6419,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 71,
     "reserva": false
+   },
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "b": "t25-anamnesis-es-maniobra",
+    "c": "t25-anamnesis-es-maniobra",
+    "d": "t25-percusion-no-maniobra"
    }
   },
   {
@@ -6175,6 +6451,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 72,
     "reserva": false
+   },
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "a": "t25-contraste-familia",
+    "b": "t25-contraste-familia",
+    "c": "t25-contraste-familia"
    }
   },
   {
@@ -6201,6 +6483,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 73,
     "reserva": false
+   },
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "a": "t25-electro-intercambiables",
+    "b": "t25-mio-es-corazon",
+    "d": "t25-ecg-imagen"
    }
   },
   {
@@ -6227,6 +6515,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 74,
     "reserva": false
+   },
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "a": "t25-gaso-espiro",
+    "c": "t25-gaso-espiro",
+    "d": "t25-raices-contraste"
    }
   },
   {
@@ -6414,6 +6708,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 81,
     "reserva": false
+   },
+   "subdestreza": "t25-cirugia-tipos",
+   "ideas": {
+    "b": "t25-plazo-otras-clases",
+    "c": "t25-plazo-otras-clases",
+    "d": "t25-plazo-otras-clases"
    }
   },
   {
@@ -6440,6 +6740,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 82,
     "reserva": false
+   },
+   "subdestreza": "t25-instrumental",
+   "ideas": {
+    "a": "t25-dieresis-hemostasia",
+    "b": "t25-campo-hemostasia",
+    "d": "t25-dieresis-otro-tiempo"
    }
   },
   {
@@ -6466,6 +6772,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 83,
     "reserva": false
+   },
+   "subdestreza": "t25-drenajes",
+   "ideas": {
+    "b": "t25-redon-abierto",
+    "c": "t25-redon-abierto",
+    "d": "t25-penrose-activo"
    }
   },
   {
@@ -7038,6 +7350,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 5,
     "reserva": true
+   },
+   "subdestreza": "t22-enemas",
+   "ideas": {
+    "b": "t22-retencion-limpieza",
+    "c": "t22-posicion-enema",
+    "d": "t22-orden-enemas"
    }
   },
   {
@@ -7064,6 +7382,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 6,
     "reserva": true
+   },
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "a": "t23-crohn-fibra",
+    "c": "t23-crohn-fibra",
+    "d": "t23-crohn-fibra"
    }
   },
   {
@@ -7090,6 +7414,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 7,
     "reserva": true
+   },
+   "subdestreza": "t24-conservacion",
+   "ideas": {
+    "a": "t24-termolabil-rango",
+    "c": "t24-termolabil-rango",
+    "d": "t24-termolabil-rango"
    }
   },
   {
@@ -8033,6 +8363,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 30,
     "reserva": false
+   },
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "a": "t25-anamnesis-al-final",
+    "b": "t25-anamnesis-al-final",
+    "d": "t25-anamnesis-tcae"
    }
   },
   {
@@ -8059,6 +8395,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 32,
     "reserva": false
+   },
+   "subdestreza": "t24-caducidad",
+   "ideas": {
+    "a": "t24-caducados-sigre",
+    "b": "t24-caducados-basura",
+    "c": "t24-caducados-basura"
    }
   },
   {
@@ -9229,6 +9571,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 77,
     "reserva": false
+   },
+   "subdestreza": "t21-cuidados-sonda",
+   "ideas": {
+    "a": "t21-vaciar-llena",
+    "b": "t21-bolsa-elevada",
+    "c": "t21-muestra-sondado-bolsa"
    }
   },
   {
@@ -9307,6 +9655,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 80,
     "reserva": false
+   },
+   "subdestreza": "t21-oxigeno",
+   "ideas": {
+    "a": "t21-venturi-variable",
+    "b": "t21-bajo-flujo-alta-fio2",
+    "d": "t21-traqueostomia-oxigeno"
    }
   },
   {
@@ -9333,6 +9687,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 81,
     "reserva": false
+   },
+   "subdestreza": "t21-aerosoles",
+   "ideas": {
+    "a": "t21-nebulizador-sin-comprobar",
+    "b": "t21-mascarilla-otro-paciente",
+    "d": "t21-aerosol-a-demanda"
    }
   },
   {
@@ -9385,6 +9745,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 83,
     "reserva": false
+   },
+   "subdestreza": "t22-ostomias",
+   "ideas": {
+    "a": "t22-complicaciones-estoma",
+    "c": "t22-complicaciones-estoma",
+    "d": "t22-complicaciones-estoma"
    }
   },
   {
@@ -9411,6 +9777,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 84,
     "reserva": false
+   },
+   "subdestreza": "t22-enemas",
+   "ideas": {
+    "b": "t22-opaco-terapeutico",
+    "c": "t22-opaco-terapeutico",
+    "d": "t22-opaco-terapeutico"
    }
   },
   {
@@ -9437,6 +9809,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 85,
     "reserva": false
+   },
+   "subdestreza": "t23-vias",
+   "ideas": {
+    "b": "t23-ostomia-ectomia",
+    "c": "t23-ostomia-ectomia",
+    "d": "t23-ostomia-ectomia"
    }
   },
   {
@@ -9463,6 +9841,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 86,
     "reserva": false
+   },
+   "subdestreza": "t22-ostomias",
+   "ideas": {
+    "a": "t22-limpieza-estoma-agresiva",
+    "b": "t22-limpieza-estoma-agresiva",
+    "d": "t22-limpieza-estoma-agresiva"
    }
   },
   {
@@ -9489,6 +9873,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 87,
     "reserva": false
+   },
+   "subdestreza": "t23-sng",
+   "ideas": {
+    "a": "t23-sng-posicion",
+    "b": "t23-sng-posicion",
+    "d": "t23-sng-posicion"
    }
   },
   {
@@ -9515,6 +9905,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 88,
     "reserva": false
+   },
+   "subdestreza": "t23-sng",
+   "ideas": {
+    "b": "t23-sondas-nombres",
+    "c": "t23-sondas-nombres",
+    "d": "t23-sondas-nombres"
    }
   },
   {
@@ -9541,6 +9937,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 89,
     "reserva": false
+   },
+   "subdestreza": "t23-sng",
+   "ideas": {
+    "a": "t23-sng-esteril",
+    "c": "t23-sng-esteril",
+    "d": "t23-sng-esteril"
    }
   },
   {
@@ -9567,6 +9969,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 90,
     "reserva": false
+   },
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "a": "t23-absoluta-liquida",
+    "b": "t23-absoluta-liquida",
+    "d": "t23-prefijos-dieta"
    }
   },
   {
@@ -9593,6 +10001,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 91,
     "reserva": false
+   },
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "a": "t23-energia-repara",
+    "b": "t23-energia-repara",
+    "c": "t23-reguladores-energia"
    }
   },
   {
@@ -9619,6 +10033,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 92,
     "reserva": false
+   },
+   "subdestreza": "t23-enteral",
+   "ideas": {
+    "b": "t23-enteral-aire-agua",
+    "c": "t23-enteral-aire-agua",
+    "d": "t23-enteral-aire-agua"
    }
   },
   {
@@ -9645,6 +10065,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 93,
     "reserva": false
+   },
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "a": "t23-prefijos-dieta",
+    "b": "t23-hiposodica-otra",
+    "d": "t23-hiposodica-otra"
    }
   },
   {
@@ -9671,6 +10097,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 94,
     "reserva": false
+   },
+   "subdestreza": "t23-enteral",
+   "ideas": {
+    "a": "t23-enteral-temperatura",
+    "b": "t23-enteral-temperatura",
+    "d": "t23-enteral-temperatura"
    }
   },
   {
@@ -9697,6 +10129,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 95,
     "reserva": false
+   },
+   "subdestreza": "t23-disfagia",
+   "ideas": {
+    "a": "t23-turmix-composicion",
+    "b": "t23-turmix-composicion",
+    "d": "t23-turmix-composicion"
    }
   },
   {
@@ -9723,6 +10161,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 96,
     "reserva": false
+   },
+   "subdestreza": "t23-vias",
+   "ideas": {
+    "a": "t23-enteral-parenteral",
+    "c": "t23-enteral-parenteral",
+    "d": "t23-enteral-parenteral"
    }
   },
   {
@@ -9749,6 +10193,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 97,
     "reserva": false
+   },
+   "subdestreza": "t23-terminos",
+   "ideas": {
+    "a": "t23-disfagia-dispepsia",
+    "b": "t23-disfagia-dispepsia",
+    "d": "t23-disfagia-dispepsia"
    }
   },
   {
@@ -9775,6 +10225,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 98,
     "reserva": false
+   },
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "a": "t23-avb-origen",
+    "b": "t23-kcal-gramo",
+    "d": "t23-avb-origen"
    }
   },
   {
@@ -9801,6 +10257,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 99,
     "reserva": false
+   },
+   "subdestreza": "t24-farmacovigilancia",
+   "ideas": {
+    "a": "t24-fv-quien",
+    "b": "t24-fv-quien",
+    "d": "t24-fv-quien"
    }
   },
   {
@@ -9827,6 +10289,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 100,
     "reserva": false
+   },
+   "subdestreza": "t24-alto-riesgo",
+   "ideas": {
+    "a": "t24-alto-riesgo-caro",
+    "b": "t24-alto-riesgo-caro",
+    "d": "t24-alto-riesgo-caro"
    }
   },
   {
@@ -9853,6 +10321,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 101,
     "reserva": false
+   },
+   "subdestreza": "t24-alto-riesgo",
+   "ideas": {
+    "a": "t24-estrecho-margen-medidas",
+    "b": "t24-estrecho-margen-medidas",
+    "d": "t24-estrecho-margen-medidas"
    }
   },
   {
@@ -9879,6 +10353,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 102,
     "reserva": false
+   },
+   "subdestreza": "t24-efectos",
+   "ideas": {
+    "a": "t24-alergia-dosis",
+    "b": "t24-alergia-experimental",
+    "d": "t24-alergia-pasa-sola"
    }
   },
   {
@@ -9931,6 +10411,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 104,
     "reserva": false
+   },
+   "subdestreza": "t24-efectos",
+   "ideas": {
+    "a": "t24-interaccion-es-efecto-adverso",
+    "b": "t24-todo-es-interaccion",
+    "d": "t24-todo-es-interaccion"
    }
   },
   {
@@ -9957,6 +10443,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 105,
     "reserva": false
+   },
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "a": "t25-gaso-espiro",
+    "c": "t25-fuente-imagen"
    }
   },
   {
@@ -9983,6 +10474,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 106,
     "reserva": false
+   },
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "b": "t25-ecg-imagen",
+    "c": "t25-ecg-imagen",
+    "d": "t25-ecg-imagen"
    }
   },
   {
@@ -10009,6 +10506,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 107,
     "reserva": false
+   },
+   "subdestreza": "t25-instrumental",
+   "ideas": {
+    "b": "t25-dieresis-hemostasia",
+    "c": "t25-dieresis-otro-tiempo",
+    "d": "t25-dieresis-otro-tiempo"
    }
   },
   {
@@ -10061,6 +10564,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 109,
     "reserva": false
+   },
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "a": "t25-extirpar-es-puncion",
+    "b": "t25-extirpar-es-puncion",
+    "c": "t25-extirpar-es-puncion"
    }
   },
   {
@@ -10087,6 +10596,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 110,
     "reserva": false
+   },
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "b": "t25-fuente-imagen",
+    "c": "t25-ecg-imagen"
    }
   },
   {
@@ -10113,6 +10627,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 111,
     "reserva": false
+   },
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "a": "t25-contraste-una-via",
+    "b": "t25-contraste-una-via",
+    "c": "t25-contraste-una-via"
    }
   },
   {
@@ -10139,6 +10659,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 112,
     "reserva": false
+   },
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "b": "t25-paaf-evacua",
+    "c": "t25-centesis-cavidad",
+    "d": "t25-scopia-grafia"
    }
   },
   {
@@ -10165,6 +10691,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 113,
     "reserva": false
+   },
+   "subdestreza": "t25-posiciones",
+   "ideas": {
+    "a": "t25-trendelenburg-invertido",
+    "c": "t25-trendelenburg-invertido",
+    "d": "t25-sims-supino"
    }
   },
   {
@@ -10191,6 +10723,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 114,
     "reserva": false
+   },
+   "subdestreza": "t25-drenajes",
+   "ideas": {
+    "a": "t25-penrose-activo",
+    "c": "t25-redon-abierto"
    }
   },
   {
@@ -10269,6 +10806,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 117,
     "reserva": false
+   },
+   "subdestreza": "t25-area",
+   "ideas": {
+    "a": "t25-orden-zonas",
+    "c": "t25-orden-zonas",
+    "d": "t25-orden-zonas"
    }
   },
   {
@@ -10295,6 +10838,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 118,
     "reserva": false
+   },
+   "subdestreza": "t25-drenajes",
+   "ideas": {
+    "a": "t25-penrose-activo",
+    "c": "t25-penrose-activo"
    }
   },
   {
@@ -10737,6 +11285,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 135,
     "reserva": false
+   },
+   "subdestreza": "t23-disfagia",
+   "ideas": {
+    "a": "t23-liquidos-faciles",
+    "b": "t23-disfagia-un-tipo",
+    "c": "t23-cuello-atras"
    }
   },
   {
@@ -11220,6 +11774,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 3,
     "reserva": true
+   },
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "a": "t23-reguladores-energia",
+    "b": "t23-reguladores-energia",
+    "d": "t23-reguladores-energia"
    }
   },
   {
@@ -11246,6 +11806,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 4,
     "reserva": true
+   },
+   "subdestreza": "t24-conservacion",
+   "ideas": {
+    "a": "t24-sacar-blister",
+    "b": "t24-termolabil-rango",
+    "d": "t24-fotosensible-mejora"
    }
   },
   {
@@ -11272,6 +11838,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 5,
     "reserva": true
+   },
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "a": "t25-oto-audicion",
+    "c": "t25-oto-audicion",
+    "d": "t25-oto-audicion"
    }
   },
   {
@@ -11298,6 +11870,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 6,
     "reserva": true
+   },
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "b": "t25-anamnesis-es-maniobra",
+    "c": "t25-aparato-es-maniobra",
+    "d": "t25-aparato-es-maniobra"
    }
   },
   {
@@ -11324,6 +11902,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 7,
     "reserva": true
+   },
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "a": "t25-imagen-ve-celulas",
+    "b": "t25-imagen-ve-celulas",
+    "d": "t25-imagen-ve-celulas"
    }
   },
   {
@@ -11350,6 +11934,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 8,
     "reserva": true
+   },
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "a": "t25-para-es-torax",
+    "b": "t25-centesis-cavidad",
+    "d": "t25-para-es-torax"
    }
   },
   {
@@ -11376,6 +11966,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 9,
     "reserva": true
+   },
+   "subdestreza": "t25-drenajes",
+   "ideas": {
+    "a": "t25-drenaje-cicatriza",
+    "c": "t25-drenaje-cicatriza",
+    "d": "t25-drenaje-cicatriza"
    }
   },
   {
@@ -12647,6 +13243,5154 @@ window.BANCO = {
      "d": "El artículo 6 reconoce su origen cántabro, pero en ningún caso derechos políticos."
     },
     "truco": "Español + empadronado en Cantabria."
+   }
+  },
+  {
+   "id": "t21-p001",
+   "tema": "diuresis",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "Se denomina oliguria a:",
+   "opciones": {
+    "a": "La ausencia total de orina.",
+    "b": "Una diuresis inferior a unos 400-500 ml en 24 horas.",
+    "c": "El aumento del número de micciones.",
+    "d": "La presencia de proteínas en la orina."
+   },
+   "correcta": "b",
+   "explicacion": "Oli- es poco: oliguria es una cantidad de orina baja, por debajo de unos 400-500 ml al día.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de eliminación urinaria. Contenido propio; anotar la página al verificar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-diuresis",
+   "ideas": {
+    "a": "t21-oliguria-anuria",
+    "c": "t21-frecuencia-volumen",
+    "d": "t21-volumen-composicion"
+   },
+   "leccion": {
+    "porque": "Oliguria es una diuresis disminuida, por debajo de unos 400-500 ml en 24 horas. Sigue habiendo orina, pero poca.",
+    "descartes": {
+     "a": "La ausencia o casi ausencia de orina es la anuria.",
+     "c": "Orinar muchas veces es polaquiuria: habla de frecuencia, no de volumen.",
+     "d": "Las proteínas en orina son proteinuria: composición, no cantidad."
+    },
+    "truco": "Oli-: poca. An-: nada."
+   }
+  },
+  {
+   "id": "t21-p002",
+   "tema": "diuresis",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "Un paciente con cistitis va al baño cada media hora, orina muy poca cantidad cada vez y le escuece. Presenta:",
+   "opciones": {
+    "a": "Poliuria y disuria.",
+    "b": "Polaquiuria y anuria.",
+    "c": "Polaquiuria y disuria.",
+    "d": "Proteinuria y oliguria."
+   },
+   "correcta": "c",
+   "explicacion": "Muchas veces es polaquiuria; con escozor, disuria.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de eliminación urinaria. Contenido propio; anotar la página al verificar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-diuresis",
+   "ideas": {
+    "a": "t21-frecuencia-volumen",
+    "b": "t21-disuria-sin-orina",
+    "d": "t21-volumen-composicion"
+   },
+   "leccion": {
+    "porque": "Ir al baño muchas veces es polaquiuria, aunque el volumen total sea normal. Orinar con dolor o escozor es disuria.",
+    "descartes": {
+     "a": "Poliuria es mucho volumen en el día, no muchas veces poca cantidad.",
+     "b": "Si orina, no hay anuria: el escozor es disuria.",
+     "d": "Nada en el caso habla de proteínas ni de poco volumen total."
+    },
+    "truco": "Poli-: litros. Polaqui-: veces. Dis-: duele."
+   }
+  },
+  {
+   "id": "t21-p003",
+   "tema": "diuresis",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "¿Cuál de los siguientes términos se refiere a la composición de la orina y no a su volumen?",
+   "opciones": {
+    "a": "Glucosuria.",
+    "b": "Anuria.",
+    "c": "Poliuria.",
+    "d": "Oliguria."
+   },
+   "correcta": "a",
+   "explicacion": "Glucosuria es glucosa en la orina: composición.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de eliminación urinaria. Contenido propio; anotar la página al verificar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-diuresis",
+   "ideas": {
+    "b": "t21-volumen-composicion",
+    "c": "t21-volumen-composicion",
+    "d": "t21-oliguria-anuria"
+   },
+   "leccion": {
+    "porque": "Glucosuria es la presencia de glucosa en la orina, típica de la diabetes descompensada. Habla de lo que lleva la orina, no de cuánta hay.",
+    "descartes": {
+     "b": "Anuria es ausencia de orina: volumen.",
+     "c": "Poliuria es mucha orina: volumen.",
+     "d": "Oliguria es poca orina: también volumen."
+    },
+    "truco": "Quita el «-uria»: si queda una sustancia, es composición."
+   }
+  },
+  {
+   "id": "t21-p004",
+   "tema": "urocultivo",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "Para recoger un urocultivo en un paciente que orina de forma espontánea:",
+   "opciones": {
+    "a": "Se recoge toda la micción desde el primer chorro, para no perder muestra.",
+    "b": "Es imprescindible que el paciente esté en ayunas.",
+    "c": "Basta un frasco limpio si se recoge el chorro medio.",
+    "d": "Se lavan los genitales, se desecha el primer chorro y se recoge el chorro medio en un frasco estéril."
+   },
+   "correcta": "d",
+   "explicacion": "Lavado, primer chorro fuera, chorro medio en frasco estéril.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de eliminación urinaria (recogida de muestras de orina). Contenido propio; anotar la página al verificar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-muestras-orina",
+   "ideas": {
+    "a": "t21-cultivo-todo-chorro",
+    "b": "t21-orina-ayunas",
+    "c": "t21-envase-limpio-basta"
+   },
+   "leccion": {
+    "porque": "El primer chorro arrastra gérmenes de la uretra, así que se desecha. El chorro medio, recogido en frasco estéril, refleja la orina de la vejiga.",
+    "descartes": {
+     "a": "El primer chorro contamina la muestra con gérmenes de la uretra.",
+     "b": "El urocultivo no exige ayunas; se prefiere la primera orina de la mañana por estar más concentrada.",
+     "c": "Para cultivar hace falta frasco estéril: limpio no basta."
+    },
+    "truco": "Cultivo: tira el principio, guarda el medio, en estéril."
+   }
+  },
+  {
+   "id": "t21-p005",
+   "tema": "orina_24h",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "En la recogida de orina de 24 horas:",
+   "opciones": {
+    "a": "Se desecha la primera micción del día de inicio y se guarda la primera del día siguiente.",
+    "b": "Se guarda la primera micción del día de inicio y se desecha la del día siguiente.",
+    "c": "Basta con una muestra de chorro medio para calcular la diuresis.",
+    "d": "Se recoge solo la orina de la noche."
+   },
+   "correcta": "a",
+   "explicacion": "Se empieza con la vejiga vacía y se cierra con la primera orina del día siguiente a la misma hora.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de eliminación urinaria (recogida de muestras de orina). Contenido propio; anotar la página al verificar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-muestras-orina",
+   "ideas": {
+    "b": "t21-24h-guarda-primera",
+    "c": "t21-diuresis-con-analisis",
+    "d": "t21-diuresis-con-analisis"
+   },
+   "leccion": {
+    "porque": "La primera micción del día de inicio se formó antes de empezar a contar, así que se desecha y se anota la hora. La del día siguiente a esa hora cierra las 24 horas y se guarda.",
+    "descartes": {
+     "b": "Es al revés: la primera del inicio se tira y la del día siguiente se guarda.",
+     "c": "Una muestra suelta no dice cuánta orina se produce en un día.",
+     "d": "La diuresis es del día completo: noche y día."
+    },
+    "truco": "Tira la de hoy, guarda la de mañana."
+   }
+  },
+  {
+   "id": "t21-p006",
+   "tema": "sondado",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "Para obtener una muestra de orina para cultivo en un paciente con sonda vesical permanente:",
+   "opciones": {
+    "a": "Se toma la orina acumulada en la bolsa.",
+    "b": "Se desconecta la sonda de la bolsa y se recoge la orina directamente.",
+    "c": "Se desinfecta el punto de toma de muestras y se aspira con jeringa estéril.",
+    "d": "Se retira la sonda y se recoge la siguiente micción."
+   },
+   "correcta": "c",
+   "explicacion": "Punto de toma, desinfectado, con jeringa estéril.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Prevention of Catheter-Associated Urinary Tract Infections (2009, actualizada en 2019)",
+    "organismo": "Centers for Disease Control and Prevention (CDC)",
+    "fecha": "2009 (actualización 2019)",
+    "url": "https://www.cdc.gov/infection-control/media/pdfs/Guideline-CAUTI-H.pdf"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-muestras-orina",
+   "ideas": {
+    "a": "t21-muestra-sondado-bolsa",
+    "b": "t21-abrir-sistema",
+    "d": "t21-muestra-sondado-bolsa"
+   },
+   "leccion": {
+    "porque": "El punto de toma permite sacar orina fresca sin abrir el circuito cerrado. Se desinfecta y se aspira con jeringa estéril.",
+    "descartes": {
+     "a": "La orina de la bolsa lleva horas fuera y sus bacterias han podido multiplicarse.",
+     "b": "Desconectar abre el sistema cerrado y deja entrar gérmenes.",
+     "d": "No se retira una sonda para tomar una muestra."
+    },
+    "truco": "Sondado: pincha el punto de toma."
+   }
+  },
+  {
+   "id": "t21-p007",
+   "tema": "tipos_sonda",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "La sonda vesical permanente, con balón de fijación, es la sonda:",
+   "opciones": {
+    "a": "Nelaton.",
+    "b": "Foley.",
+    "c": "Tiemann sin balón.",
+    "d": "Recta de un solo uso, sin balón."
+   },
+   "correcta": "b",
+   "explicacion": "La Foley lleva balón y se deja puesta.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de eliminación urinaria (sondaje vesical). Contenido propio; anotar la página al verificar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-sondaje-vesical",
+   "ideas": {
+    "a": "t21-nelaton-permanente",
+    "c": "t21-nelaton-permanente",
+    "d": "t21-nelaton-permanente"
+   },
+   "leccion": {
+    "porque": "La sonda Foley lleva un balón que se infla dentro de la vejiga y la ancla: es la sonda permanente.",
+    "descartes": {
+     "a": "La Nelaton no lleva balón: sirve para sondaje intermitente o evacuador.",
+     "c": "La Tiemann se distingue por la punta acodada; sin balón no se queda fija.",
+     "d": "Una sonda sin balón no puede quedarse fija en la vejiga."
+    },
+    "truco": "Foley se queda (balón); Nelaton entra y sale."
+   }
+  },
+  {
+   "id": "t21-p008",
+   "tema": "tecnica",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "El sondaje vesical es una técnica:",
+   "opciones": {
+    "a": "Estéril.",
+    "b": "Limpia, con guantes de un solo uso, como el sondaje nasogástrico.",
+    "c": "Limpia en mujeres y estéril en hombres.",
+    "d": "Que no requiere lavado previo de los genitales."
+   },
+   "correcta": "a",
+   "explicacion": "La vejiga es estéril: técnica estéril.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Prevention of Catheter-Associated Urinary Tract Infections (2009, actualizada en 2019)",
+    "organismo": "Centers for Disease Control and Prevention (CDC)",
+    "fecha": "2009 (actualización 2019)",
+    "url": "https://www.cdc.gov/infection-control/media/pdfs/Guideline-CAUTI-H.pdf"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-sondaje-vesical",
+   "ideas": {
+    "b": "t21-sondaje-limpio",
+    "c": "t21-sondaje-limpio",
+    "d": "t21-sondaje-limpio"
+   },
+   "leccion": {
+    "porque": "La vejiga sana es estéril, así que el sondaje se hace con técnica estéril en hombres y mujeres, tras lavar los genitales.",
+    "descartes": {
+     "b": "La nasogástrica es limpia porque el estómago no es estéril; la vejiga sí lo es.",
+     "c": "La técnica no cambia con el sexo: siempre estéril.",
+     "d": "El lavado previo de genitales forma parte de la técnica."
+    },
+    "truco": "Vejiga estéril, técnica estéril."
+   }
+  },
+  {
+   "id": "t21-p009",
+   "tema": "balon",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "El balón de una sonda Foley se infla con:",
+   "opciones": {
+    "a": "Aire.",
+    "b": "Suero fisiológico, que es lo que hay a mano.",
+    "c": "Una solución antiséptica, para prevenir la infección.",
+    "d": "Agua destilada estéril, en el volumen indicado en la sonda."
+   },
+   "correcta": "d",
+   "explicacion": "Agua destilada estéril, en el volumen que marca la sonda.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de eliminación urinaria (sondaje vesical). Contenido propio; anotar la página al verificar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-sondaje-vesical",
+   "ideas": {
+    "a": "t21-balon-aire-suero",
+    "b": "t21-balon-aire-suero",
+    "c": "t21-balon-aire-suero"
+   },
+   "leccion": {
+    "porque": "Se usa agua destilada estéril en el volumen que marca la sonda, después de comprobar que sale orina.",
+    "descartes": {
+     "a": "El aire hace flotar el balón y puede desinflarse.",
+     "b": "La sal del suero puede cristalizar en la vía del balón y dificultar el desinflado.",
+     "c": "El balón no está en contacto con la vejiga por dentro: un antiséptico no previene nada ahí."
+    },
+    "truco": "Balón: agua destilada."
+   }
+  },
+  {
+   "id": "t21-p010",
+   "tema": "bolsa",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "En un paciente portador de sonda vesical, la bolsa colectora debe:",
+   "opciones": {
+    "a": "Colgarse por encima de la vejiga para ver bien la orina.",
+    "b": "Vaciarse solo cuando esté completamente llena.",
+    "c": "Estar por debajo del nivel de la vejiga, sin tocar el suelo.",
+    "d": "Desconectarse de la sonda cada vez que se vacía."
+   },
+   "correcta": "c",
+   "explicacion": "Por debajo de la vejiga, sin tocar el suelo.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Prevention of Catheter-Associated Urinary Tract Infections (2009, actualizada en 2019)",
+    "organismo": "Centers for Disease Control and Prevention (CDC)",
+    "fecha": "2009 (actualización 2019)",
+    "url": "https://www.cdc.gov/infection-control/media/pdfs/Guideline-CAUTI-H.pdf"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-cuidados-sonda",
+   "ideas": {
+    "a": "t21-bolsa-elevada",
+    "b": "t21-vaciar-llena",
+    "d": "t21-abrir-sistema"
+   },
+   "leccion": {
+    "porque": "La orina drena por gravedad. Con la bolsa por debajo de la vejiga no refluye; sin tocar el suelo, no se contamina.",
+    "descartes": {
+     "a": "Por encima de la vejiga la orina refluye y arrastra gérmenes.",
+     "b": "Una bolsa llena frena el drenaje; se vacía con regularidad.",
+     "d": "La bolsa se vacía por su grifo, sin desconectar: el sistema es cerrado."
+    },
+    "truco": "La orina baja; la bolsa, abajo."
+   }
+  },
+  {
+   "id": "t21-p011",
+   "tema": "sistema_cerrado",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "Para prevenir la infección urinaria asociada a sonda, la medida más importante es:",
+   "opciones": {
+    "a": "Desconectar la bolsa una vez al día para lavar la sonda.",
+    "b": "Mantener cerrado el sistema de drenaje.",
+    "c": "Elevar la bolsa por la noche para que no se caiga.",
+    "d": "Esperar a que la bolsa se llene para abrir el grifo menos veces."
+   },
+   "correcta": "b",
+   "explicacion": "Sistema cerrado: es la medida clave.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Proyecto ITU-Zero: prevención de la infección urinaria relacionada con sonda uretral",
+    "organismo": "Ministerio de Sanidad (Seguridad del Paciente) y SEMICYUC/SEEIUC",
+    "fecha": "2018",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/practicasSeguras/seguridadPacienteCritico/ituZero.htm"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-cuidados-sonda",
+   "ideas": {
+    "a": "t21-abrir-sistema",
+    "c": "t21-bolsa-elevada",
+    "d": "t21-vaciar-llena"
+   },
+   "leccion": {
+    "porque": "Cada apertura del circuito deja entrar gérmenes. Mantener el sistema cerrado es la base de la prevención, junto con la bolsa baja y el vaciado regular.",
+    "descartes": {
+     "a": "Desconectar para lavar abre el circuito: no se hace.",
+     "c": "Elevar la bolsa provoca reflujo.",
+     "d": "La bolsa llena frena el drenaje y favorece el reflujo."
+    },
+    "truco": "Circuito cerrado."
+   }
+  },
+  {
+   "id": "t21-p012",
+   "tema": "dispositivos",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "El dispositivo que permite administrar una concentración de oxígeno precisa y estable es:",
+   "opciones": {
+    "a": "Las gafas nasales.",
+    "b": "La sonda nasal.",
+    "c": "La mascarilla simple.",
+    "d": "La mascarilla Venturi."
+   },
+   "correcta": "d",
+   "explicacion": "La Venturi fija la mezcla de oxígeno y aire.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio y oxigenoterapia. Contenido propio; anotar la página al verificar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-oxigeno",
+   "ideas": {
+    "a": "t21-venturi-variable",
+    "b": "t21-venturi-variable",
+    "c": "t21-venturi-variable"
+   },
+   "leccion": {
+    "porque": "La Venturi mezcla oxígeno y aire en proporción fija, así que da un porcentaje conocido aunque cambie la respiración del paciente.",
+    "descartes": {
+     "a": "Las gafas dan una concentración aproximada que depende de cómo respira el paciente.",
+     "b": "La sonda nasal también es de bajo flujo y concentración aproximada.",
+     "c": "La mascarilla simple da una concentración moderada pero variable."
+    },
+    "truco": "¿Porcentaje exacto? Venturi."
+   }
+  },
+  {
+   "id": "t21-p013",
+   "tema": "dispositivos",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "En un paciente que respira por la boca, el dispositivo de oxígeno menos adecuado es:",
+   "opciones": {
+    "a": "Las gafas nasales.",
+    "b": "La mascarilla Venturi.",
+    "c": "La mascarilla simple.",
+    "d": "La mascarilla con reservorio."
+   },
+   "correcta": "a",
+   "explicacion": "Las gafas dejan el oxígeno en la nariz.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio y oxigenoterapia. Contenido propio; anotar la página al verificar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-oxigeno",
+   "ideas": {
+    "b": "t21-gafas-boca",
+    "c": "t21-gafas-boca",
+    "d": "t21-gafas-boca"
+   },
+   "leccion": {
+    "porque": "Las gafas nasales dejan el oxígeno en las fosas nasales. Si el paciente respira por la boca, aprovecha poco: se prefiere mascarilla.",
+    "descartes": {
+     "b": "La Venturi cubre boca y nariz: sirve igual.",
+     "c": "La mascarilla simple cubre boca y nariz.",
+     "d": "La mascarilla con reservorio cubre boca y nariz."
+    },
+    "truco": "Gafas nasales, respiración nasal."
+   }
+  },
+  {
+   "id": "t21-p014",
+   "tema": "dispositivos",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "Para administrar concentraciones altas de oxígeno, por encima del 60 %, se utiliza:",
+   "opciones": {
+    "a": "Las gafas nasales a 6 l/min.",
+    "b": "La sonda nasal.",
+    "c": "La mascarilla con reservorio.",
+    "d": "Ningún dispositivo: sin intubar no se puede superar el 40 %."
+   },
+   "correcta": "c",
+   "explicacion": "La mascarilla con reservorio alcanza las concentraciones más altas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio y oxigenoterapia. Contenido propio; anotar la página al verificar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-oxigeno",
+   "ideas": {
+    "a": "t21-bajo-flujo-alta-fio2",
+    "b": "t21-bajo-flujo-alta-fio2",
+    "d": "t21-bajo-flujo-alta-fio2"
+   },
+   "leccion": {
+    "porque": "La mascarilla con reservorio, a 10-15 l/min y con la bolsa inflada, permite inspirar oxígeno casi puro: concentraciones altas, por encima del 60 %.",
+    "descartes": {
+     "a": "Las gafas, aun a flujo alto, se quedan en torno al 40 %, porque el aire ambiente diluye el oxígeno.",
+     "b": "La sonda nasal es de bajo flujo: concentraciones bajas o moderadas.",
+     "d": "Sin intubar, la mascarilla con reservorio sí supera el 60 %."
+    },
+    "truco": "Gafas, poco; Venturi, exacto; reservorio, mucho."
+   }
+  },
+  {
+   "id": "t21-p015",
+   "tema": "seguridad",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "Respecto a la administración de oxígeno, es correcto que:",
+   "opciones": {
+    "a": "Como es un gas del aire, no necesita prescripción.",
+    "b": "No se deben aplicar grasas en las conexiones y está prohibido fumar en la habitación.",
+    "c": "Un paciente con traqueotomía no puede recibir oxígeno por mascarilla.",
+    "d": "La mascarilla Venturi da una concentración que varía con la respiración."
+   },
+   "correcta": "b",
+   "explicacion": "El oxígeno es comburente: nada de fuego ni grasas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio y oxigenoterapia. Contenido propio; anotar la página al verificar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-oxigeno",
+   "ideas": {
+    "a": "t21-oxigeno-inocuo",
+    "c": "t21-traqueostomia-oxigeno",
+    "d": "t21-venturi-variable"
+   },
+   "leccion": {
+    "porque": "El oxígeno aviva cualquier llama y puede inflamar grasas y aceites. Por eso no se fuma ni se usan grasas en conexiones y manos.",
+    "descartes": {
+     "a": "El oxígeno es un medicamento: se da con prescripción de dispositivo y flujo o porcentaje.",
+     "c": "Hay mascarillas de traqueotomía que se colocan sobre el estoma.",
+     "d": "La Venturi da una concentración fija y precisa."
+    },
+    "truco": "Oxígeno: receta, nada de fuego y nada de grasa."
+   }
+  },
+  {
+   "id": "t21-p016",
+   "tema": "limpieza",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "Tras una sesión de nebulización, la mascarilla:",
+   "opciones": {
+    "a": "Se lava, se seca y se guarda para el mismo paciente.",
+    "b": "Se esteriliza y se usa con otro paciente.",
+    "c": "Se deja al paciente para que la use cuando quiera, sin prescripción.",
+    "d": "Se retira por tiempo, sin comprobar si sigue saliendo vapor."
+   },
+   "correcta": "a",
+   "explicacion": "Uso individual: se lava, se seca y se guarda con su paciente.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio (aerosolterapia). Contenido propio; anotar la página al verificar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-aerosoles",
+   "ideas": {
+    "b": "t21-mascarilla-otro-paciente",
+    "c": "t21-aerosol-a-demanda",
+    "d": "t21-nebulizador-sin-comprobar"
+   },
+   "leccion": {
+    "porque": "La mascarilla es de un solo paciente. Tras cada sesión se lava, se aclara, se seca y se guarda junto a él por si la pauta lo requiere otra vez.",
+    "descartes": {
+     "b": "No pasa a otro paciente, aunque se lave.",
+     "c": "Se deja al paciente, pero se usa con prescripción, no a demanda.",
+     "d": "Se retira cuando deja de salir vapor: si no, la dosis queda incompleta."
+    },
+    "truco": "Una mascarilla, un paciente."
+   }
+  },
+  {
+   "id": "t21-p017",
+   "tema": "inhaladores",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "Tras administrar un corticoide inhalado, se recomienda que el paciente:",
+   "opciones": {
+    "a": "No haga nada más.",
+    "b": "Repita la dosis si nota que le falta el aire.",
+    "c": "Se enjuague la boca con agua y la escupa.",
+    "d": "Comparta la cámara espaciadora con otro paciente tras lavarla."
+   },
+   "correcta": "c",
+   "explicacion": "Enjuagar y escupir previene la candidiasis oral.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio (aerosolterapia). Contenido propio; anotar la página al verificar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-aerosoles",
+   "ideas": {
+    "a": "t21-corticoide-sin-enjuague",
+    "b": "t21-aerosol-a-demanda",
+    "d": "t21-mascarilla-otro-paciente"
+   },
+   "leccion": {
+    "porque": "Los restos de corticoide en la boca y la garganta favorecen la candidiasis oral y la ronquera. Enjuagarse con agua y escupir los retira.",
+    "descartes": {
+     "a": "Si no se enjuaga, aumenta el riesgo de hongos y ronquera.",
+     "b": "La dosis la marca la prescripción, no el paciente.",
+     "d": "La cámara espaciadora es de uso individual."
+    },
+    "truco": "Corticoide inhalado: enjuaga y escupe."
+   }
+  },
+  {
+   "id": "t21-p018",
+   "tema": "nebulizador",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "Una sesión de nebulización se da por terminada cuando:",
+   "opciones": {
+    "a": "Deja de salir vapor de la cámara.",
+    "b": "Han pasado dos minutos, aunque siga saliendo vapor.",
+    "c": "El paciente quiere, porque la usa a demanda.",
+    "d": "Cuando parte del líquido sigue en la cámara, para no gastarlo todo."
+   },
+   "correcta": "a",
+   "explicacion": "Sin vapor, la dosis está nebulizada.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio (aerosolterapia). Contenido propio; anotar la página al verificar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-aerosoles",
+   "ideas": {
+    "b": "t21-nebulizador-sin-comprobar",
+    "c": "t21-aerosol-a-demanda",
+    "d": "t21-nebulizador-sin-comprobar"
+   },
+   "leccion": {
+    "porque": "El vapor es el fármaco nebulizado. Cuando deja de salir, se ha administrado la dosis; suele tardar unos 10-15 minutos.",
+    "descartes": {
+     "b": "Si sigue saliendo vapor, aún queda medicación por administrar.",
+     "c": "La pauta la marca la prescripción.",
+     "d": "El líquido que queda en la cámara es dosis que el paciente no recibe."
+    },
+    "truco": "Sin vapor, sesión acabada."
+   }
+  },
+  {
+   "id": "t21-p019",
+   "tema": "terminologia",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "Un paciente con neumonía expulsa al toser sangre roja y espumosa. Esto se denomina:",
+   "opciones": {
+    "a": "Hematemesis.",
+    "b": "Hemoptisis.",
+    "c": "Epistaxis.",
+    "d": "Otorragia."
+   },
+   "correcta": "b",
+   "explicacion": "Sangre al toser, de origen respiratorio: hemoptisis.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio (signos y cuidados). Contenido propio; anotar la página al verificar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-respiratorio",
+   "ideas": {
+    "a": "t21-hemoptisis-hematemesis",
+    "c": "t21-terminos-sangrado",
+    "d": "t21-terminos-sangrado"
+   },
+   "leccion": {
+    "porque": "La sangre que se expulsa con la tos viene de las vías respiratorias: hemoptisis. Suele ser roja y espumosa.",
+    "descartes": {
+     "a": "La hematemesis es sangre vomitada, de origen digestivo.",
+     "c": "La epistaxis es sangrado por la nariz.",
+     "d": "La otorragia es sangrado por el oído."
+    },
+    "truco": "Hemoptisis, tos. Hematemesis, vómito."
+   }
+  },
+  {
+   "id": "t21-p020",
+   "tema": "posicion",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "Un paciente con insuficiencia cardiaca dice que se ahoga al tumbarse y mejora sentado. Esto se llama y se le colocará así:",
+   "opciones": {
+    "a": "Ortopnea; en decúbito supino plano para que descanse.",
+    "b": "Apnea; en Trendelenburg.",
+    "c": "Hemoptisis; en posición de Fowler.",
+    "d": "Ortopnea; en posición de Fowler."
+   },
+   "correcta": "d",
+   "explicacion": "Ortopnea: disnea al tumbarse. Se incorpora al paciente.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio (signos y cuidados). Contenido propio; anotar la página al verificar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-respiratorio",
+   "ideas": {
+    "a": "t21-disnea-tumbado",
+    "b": "t21-disnea-tumbado",
+    "c": "t21-terminos-sangrado"
+   },
+   "leccion": {
+    "porque": "La ortopnea es la disnea que aparece en decúbito y mejora al incorporarse. En Fowler el diafragma baja y el pulmón se expande mejor.",
+    "descartes": {
+     "a": "Tumbado plano el diafragma sube y la disnea empeora.",
+     "b": "Apnea es dejar de respirar; y en Trendelenburg el diafragma sube aún más.",
+     "c": "Hemoptisis es sangre al toser: no describe ahogarse al tumbarse."
+    },
+    "truco": "Le falta el aire: incorpóralo."
+   }
+  },
+  {
+   "id": "t21-p021",
+   "tema": "esputo",
+   "subtema": "",
+   "materia": 21,
+   "enunciado": "Para recoger una muestra de esputo, es correcto:",
+   "opciones": {
+    "a": "Recogerla a primera hora, tras enjuagar la boca con agua y con una tos profunda, en frasco estéril.",
+    "b": "Enjuagar antes la boca con colutorio antiséptico para no contaminarla.",
+    "c": "Aceptar saliva si es abundante.",
+    "d": "Recoger la secreción de la nariz tras sonarse."
+   },
+   "correcta": "a",
+   "explicacion": "Agua, tos profunda, frasco estéril, a primera hora.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio (signos y cuidados). Contenido propio; anotar la página al verificar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t21-respiratorio",
+   "ideas": {
+    "b": "t21-esputo-colutorio",
+    "c": "t21-esputo-colutorio",
+    "d": "t21-esputo-colutorio"
+   },
+   "leccion": {
+    "porque": "El esputo es secreción bronquial. Se recoge a primera hora, tras enjuagar solo con agua, con una inspiración profunda y una tos fuerte, en frasco estéril.",
+    "descartes": {
+     "b": "El antiséptico puede frenar los gérmenes que se quieren cultivar.",
+     "c": "La saliva no es esputo: no viene de los bronquios.",
+     "d": "La secreción nasal no es esputo."
+    },
+    "truco": "Esputo: agua, tos profunda, frasco estéril."
+   }
+  },
+  {
+   "id": "t22-p001",
+   "tema": "enemas",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "Para administrar un enema de limpieza a un adulto, la posición más adecuada es:",
+   "opciones": {
+    "a": "Decúbito prono.",
+    "b": "Sims: decúbito lateral izquierdo con la pierna derecha flexionada.",
+    "c": "Fowler alto.",
+    "d": "Trendelenburg."
+   },
+   "correcta": "b",
+   "explicacion": "Posición de Sims: el líquido sigue el recto, el sigma y el colon descendente, que están a la izquierda.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-enemas",
+   "ideas": {
+    "a": "t22-posicion-enema",
+    "c": "t22-posicion-enema",
+    "d": "t22-posicion-enema"
+   },
+   "leccion": {
+    "porque": "En posición de Sims (lateral izquierdo, pierna derecha flexionada) el líquido entra por gravedad en la dirección del colon descendente.",
+    "descartes": {
+     "a": "Boca abajo no se accede bien ni se controla al paciente; no es la posición del enema.",
+     "c": "Fowler es sentado: el líquido no llegaría al colon y saldría enseguida.",
+     "d": "Trendelenburg (cabeza más baja) no es la posición del enema."
+    },
+    "truco": "Enema: Sims, sobre la izquierda."
+   }
+  },
+  {
+   "id": "t22-p002",
+   "tema": "enemas",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "En un enema de limpieza, el tiempo que se pide al paciente que retenga la solución es aproximadamente:",
+   "opciones": {
+    "a": "De 5 a 15 minutos, lo que pueda.",
+    "b": "Al menos 30 minutos.",
+    "c": "Al menos 2 horas.",
+    "d": "Toda la noche."
+   },
+   "correcta": "a",
+   "explicacion": "El de limpieza actúa por distensión en pocos minutos; los de retención son los que se aguantan más.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-enemas",
+   "ideas": {
+    "b": "t22-retencion-limpieza",
+    "c": "t22-retencion-limpieza",
+    "d": "t22-retencion-limpieza"
+   },
+   "leccion": {
+    "porque": "El enema de limpieza distiende el colon y provoca la evacuación en pocos minutos: se retiene lo que se pueda, unos 5-15 minutos.",
+    "descartes": {
+     "b": "Media hora o más es lo propio de los enemas de retención (oleosos, medicamentosos).",
+     "c": "Ningún enema de limpieza se retiene horas: su fin es evacuar.",
+     "d": "Retener toda la noche no tiene sentido en un enema evacuador."
+    },
+    "truco": "Limpieza: minutos. Retención: media hora o más."
+   }
+  },
+  {
+   "id": "t22-p003",
+   "tema": "enemas",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "Si a un paciente se le han prescrito un enema de limpieza y uno medicamentoso:",
+   "opciones": {
+    "a": "Se pone primero el medicamentoso y a continuación el de limpieza.",
+    "b": "Se ponen a la vez, mezclados.",
+    "c": "Se pone primero el de limpieza y después el medicamentoso.",
+    "d": "El orden es indiferente."
+   },
+   "correcta": "c",
+   "explicacion": "El de limpieza arrastraría el fármaco: primero se limpia y luego se medica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-enemas",
+   "ideas": {
+    "a": "t22-orden-enemas",
+    "b": "t22-orden-enemas",
+    "d": "t22-orden-enemas"
+   },
+   "leccion": {
+    "porque": "El enema de limpieza vacía el colon. Si se pone después del medicamentoso, se lleva el fármaco. Primero se limpia y luego se pone el medicamentoso, que debe retenerse.",
+    "descartes": {
+     "a": "El de limpieza arrastraría fuera el fármaco recién puesto.",
+     "b": "Mezclados, el fármaco saldría con la evacuación.",
+     "d": "El orden importa: el fármaco necesita quedarse dentro para absorberse."
+    },
+    "truco": "Primero limpiar, luego medicar."
+   }
+  },
+  {
+   "id": "t22-p004",
+   "tema": "enemas",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "Está contraindicado administrar un enema de limpieza en un paciente con:",
+   "opciones": {
+    "a": "Estreñimiento de varios días.",
+    "b": "Preparación para una colonoscopia.",
+    "c": "Sospecha de apendicitis aguda.",
+    "d": "Restos de heces tras extraer un fecaloma."
+   },
+   "correcta": "c",
+   "explicacion": "En un abdomen agudo como la apendicitis, el enema puede favorecer la perforación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-enemas",
+   "ideas": {
+    "a": "t22-contraindicacion-enema",
+    "b": "t22-contraindicacion-enema",
+    "d": "t22-contraindicacion-enema"
+   },
+   "leccion": {
+    "porque": "Ante un abdomen agudo (apendicitis, sospecha de perforación u obstrucción) el enema aumenta la presión en el intestino y puede provocar o agravar una perforación.",
+    "descartes": {
+     "a": "El estreñimiento es la indicación más típica del enema de limpieza.",
+     "b": "La preparación para pruebas del colon es otra indicación habitual.",
+     "d": "Tras extraer un fecaloma se puede poner un enema para completar la limpieza."
+    },
+    "truco": "Intestino lleno, enema. Abdomen agudo, nunca."
+   }
+  },
+  {
+   "id": "t22-p005",
+   "tema": "muestras_heces",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "El test de Graham se realiza:",
+   "opciones": {
+    "a": "Por la noche, después del aseo.",
+    "b": "A primera hora de la mañana, antes de lavarse y de defecar.",
+    "c": "Con una muestra de heces de 24 horas.",
+    "d": "Tras un enema de limpieza."
+   },
+   "correcta": "b",
+   "explicacion": "Los huevos de oxiuros se recogen de la piel perianal al despertar, sin lavar la zona.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-muestras",
+   "ideas": {
+    "a": "t22-graham-lavado",
+    "c": "t22-graham-heces",
+    "d": "t22-graham-lavado"
+   },
+   "leccion": {
+    "porque": "Las hembras de oxiuros ponen los huevos de noche en la piel perianal. Se recogen con cinta adhesiva a primera hora, antes de asearse o defecar, que los quitarían.",
+    "descartes": {
+     "a": "Tras el aseo ya no quedan los huevos que se buscan.",
+     "c": "No se usan heces: la cinta se pega a la piel perianal.",
+     "d": "El enema limpiaría la zona y daría un falso negativo."
+    },
+    "truco": "Graham: al despertar, sin agua y con celo."
+   }
+  },
+  {
+   "id": "t22-p006",
+   "tema": "muestras_heces",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "Para un coprocultivo, la muestra de heces se recoge:",
+   "opciones": {
+    "a": "En un recipiente estéril, sin mezclar con orina.",
+    "b": "En cualquier recipiente limpio, con algo de orina para conservarla.",
+    "c": "Del papel higiénico usado.",
+    "d": "En la cuña sin lavar, para no perder muestra."
+   },
+   "correcta": "a",
+   "explicacion": "Es un cultivo: envase estéril y sin contaminar con orina ni papel.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-muestras",
+   "ideas": {
+    "b": "t22-muestra-cualquier-envase",
+    "c": "t22-muestra-cualquier-envase",
+    "d": "t22-muestra-cualquier-envase"
+   },
+   "leccion": {
+    "porque": "En un cultivo todo lo que crezca se atribuye al paciente, así que la muestra va en recipiente estéril, sin orina ni papel, y se envía pronto al laboratorio.",
+    "descartes": {
+     "b": "La orina contamina la muestra y altera el cultivo.",
+     "c": "El papel contamina y puede llevar sustancias que alteran el resultado.",
+     "d": "Una cuña sin limpiar contamina el cultivo."
+    },
+    "truco": "Cultivo = estéril y sin mezclas."
+   }
+  },
+  {
+   "id": "t22-p007",
+   "tema": "muestras_heces",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "La prueba de sangre oculta se realiza en:",
+   "opciones": {
+    "a": "Una muestra de sangre venosa.",
+    "b": "Una muestra de orina.",
+    "c": "Una muestra de heces.",
+    "d": "Una muestra de saliva."
+   },
+   "correcta": "c",
+   "explicacion": "Busca en las heces sangre que no se ve a simple vista.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-muestras",
+   "ideas": {
+    "a": "t22-prueba-heces-en-sangre",
+    "b": "t22-prueba-heces-en-sangre",
+    "d": "t22-prueba-heces-en-sangre"
+   },
+   "leccion": {
+    "porque": "La sangre oculta en heces detecta sangre no visible en las heces; se usa, por ejemplo, en el cribado de cáncer colorrectal.",
+    "descartes": {
+     "a": "No es un análisis de sangre: se busca sangre dentro de las heces.",
+     "b": "La sangre en orina es hematuria, otra prueba distinta.",
+     "d": "La saliva no se usa para esta prueba."
+    },
+    "truco": "Si dice «en heces», la muestra son heces."
+   }
+  },
+  {
+   "id": "t22-p008",
+   "tema": "heces",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "Las heces negras, brillantes y pegajosas por sangre digerida se denominan:",
+   "opciones": {
+    "a": "Rectorragia.",
+    "b": "Melena.",
+    "c": "Acolia.",
+    "d": "Esteatorrea."
+   },
+   "correcta": "b",
+   "explicacion": "Melena: sangre digerida, de un sangrado digestivo alto.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-caracteristicas",
+   "ideas": {
+    "a": "t22-melena-roja",
+    "c": "t22-heces-solo-alimentos",
+    "d": "t22-melena-roja"
+   },
+   "leccion": {
+    "porque": "La melena son heces negras como alquitrán: la sangre de un sangrado alto se ha digerido al recorrer el intestino.",
+    "descartes": {
+     "a": "La rectorragia es sangre roja por el ano, de origen bajo.",
+     "c": "La acolia son heces blancas por falta de bilis.",
+     "d": "La esteatorrea son heces grasas, no negras."
+    },
+    "truco": "Melena negra, de arriba."
+   }
+  },
+  {
+   "id": "t22-p009",
+   "tema": "heces",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "Unas heces de color blanquecino o arcilla (acolia) hacen pensar en:",
+   "opciones": {
+    "a": "Un sangrado digestivo alto.",
+    "b": "Una falta de bilis en el intestino.",
+    "c": "Una dieta rica en fibra.",
+    "d": "Una infección por oxiuros."
+   },
+   "correcta": "b",
+   "explicacion": "El color marrón lo dan los pigmentos biliares; sin bilis, las heces salen blancas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-caracteristicas",
+   "ideas": {
+    "a": "t22-melena-roja",
+    "c": "t22-cantidad-sin-dieta",
+    "d": "t22-graham-heces"
+   },
+   "leccion": {
+    "porque": "Los pigmentos biliares dan el color marrón. Si la bilis no llega al intestino (por ejemplo, por una obstrucción biliar), las heces salen blancas: acolia.",
+    "descartes": {
+     "a": "El sangrado alto da heces negras (melena), no blancas.",
+     "c": "La fibra cambia el volumen y la consistencia, no quita el color.",
+     "d": "Los oxiuros dan picor anal; no cambian el color de las heces."
+    },
+    "truco": "Sin bilis, sin color."
+   }
+  },
+  {
+   "id": "t22-p010",
+   "tema": "vomito",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "Un vómito con aspecto de «posos de café» indica:",
+   "opciones": {
+    "a": "Sangre digerida en el estómago.",
+    "b": "Bilis abundante.",
+    "c": "Contenido fecal por obstrucción.",
+    "d": "Restos de alimentos sin digerir."
+   },
+   "correcta": "a",
+   "explicacion": "La sangre que ha estado en contacto con el ácido del estómago se oscurece.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-caracteristicas",
+   "ideas": {
+    "b": "t22-vomito-un-tipo",
+    "c": "t22-vomito-un-tipo",
+    "d": "t22-vomito-un-tipo"
+   },
+   "leccion": {
+    "porque": "Es una hematemesis con sangre digerida: el ácido del estómago oscurece la sangre y le da aspecto de posos de café.",
+    "descartes": {
+     "b": "La bilis da un vómito verde amarillento.",
+     "c": "El fecaloide huele y parece heces; no es granuloso oscuro.",
+     "d": "Los alimentos sin digerir dan un vómito alimenticio."
+    },
+    "truco": "Posos de café = sangre digerida."
+   }
+  },
+  {
+   "id": "t22-p011",
+   "tema": "anatomia",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "El esfínter que regula el paso del contenido del estómago al duodeno es el:",
+   "opciones": {
+    "a": "Cardias.",
+    "b": "Píloro.",
+    "c": "Fundus.",
+    "d": "Esfínter anal interno."
+   },
+   "correcta": "b",
+   "explicacion": "Píloro: salida del estómago hacia el duodeno.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de anatomía y fisiología del aparato digestivo; anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-anatomia",
+   "ideas": {
+    "a": "t22-cardias-piloro",
+    "c": "t22-cardias-piloro",
+    "d": "t22-delgado-elimina"
+   },
+   "leccion": {
+    "porque": "El píloro es la salida del estómago: regula el paso del contenido gástrico al duodeno.",
+    "descartes": {
+     "a": "El cardias es la entrada del estómago, desde el esófago.",
+     "c": "El fundus es la cúpula superior del estómago, no un esfínter.",
+     "d": "El esfínter anal está al final del intestino grueso."
+    },
+    "truco": "Cardias entrada, píloro salida."
+   }
+  },
+  {
+   "id": "t22-p012",
+   "tema": "anatomia",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "La principal función del intestino grueso es:",
+   "opciones": {
+    "a": "Absorber la mayor parte de los nutrientes.",
+    "b": "Absorber agua y electrolitos y formar las heces.",
+    "c": "Producir bilis.",
+    "d": "Digerir las proteínas."
+   },
+   "correcta": "b",
+   "explicacion": "El grueso absorbe agua y forma y elimina las heces.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de anatomía y fisiología del aparato digestivo; anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-anatomia",
+   "ideas": {
+    "a": "t22-delgado-elimina",
+    "c": "t22-heces-solo-alimentos",
+    "d": "t22-delgado-elimina"
+   },
+   "leccion": {
+    "porque": "Los nutrientes ya se han absorbido en el delgado. El grueso absorbe agua y electrolitos, forma las heces y las elimina.",
+    "descartes": {
+     "a": "Los nutrientes se absorben en el intestino delgado.",
+     "c": "La bilis la produce el hígado.",
+     "d": "Las proteínas se digieren en el estómago y el intestino delgado."
+    },
+    "truco": "Delgado: nutrientes. Grueso: agua."
+   }
+  },
+  {
+   "id": "t22-p013",
+   "tema": "sondaje_rectal",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "Al introducir una sonda rectal en un adulto, ¿qué es correcto?",
+   "opciones": {
+    "a": "Se introduce sin lubricar para que no resbale.",
+    "b": "Si se nota resistencia, se empuja con más fuerza.",
+    "c": "Se lubrica y se introduce con suavidad unos 7-10 cm, con el paciente en Sims.",
+    "d": "Se introduce con el paciente sentado."
+   },
+   "correcta": "c",
+   "explicacion": "Lubricada, suave, sin forzar y en posición de Sims.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-sondaje-rectal",
+   "ideas": {
+    "a": "t22-sonda-rectal-forzar",
+    "b": "t22-sonda-rectal-forzar",
+    "d": "t22-posicion-enema"
+   },
+   "leccion": {
+    "porque": "La sonda rectal se lubrica y se introduce con suavidad, unos 7-10 cm en el adulto, en posición de Sims y pidiendo al paciente que respire hondo. Ante resistencia, se para.",
+    "descartes": {
+     "a": "Sin lubricar se daña la mucosa y duele.",
+     "b": "Forzar puede lesionar o perforar el recto.",
+     "d": "Sentado no se puede introducir bien; la posición es la de Sims."
+    },
+    "truco": "Lubricada, suave y sin forzar."
+   }
+  },
+  {
+   "id": "t22-p014",
+   "tema": "sondaje_rectal",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "La sonda rectal NO se utiliza para:",
+   "opciones": {
+    "a": "Evacuar gases.",
+    "b": "Administrar enemas.",
+    "c": "Administrar nutrición enteral.",
+    "d": "Limpiar el recto en pacientes inconscientes."
+   },
+   "correcta": "c",
+   "explicacion": "La nutrición enteral entra por arriba (sonda nasogástrica, gastrostomía), no por el recto.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-sondaje-rectal",
+   "ideas": {
+    "a": "t22-sonda-rectal-un-uso",
+    "b": "t22-sonda-rectal-un-uso",
+    "d": "t22-sonda-rectal-un-uso"
+   },
+   "leccion": {
+    "porque": "La sonda rectal sirve para evacuar gases y heces, poner enemas y limpiar el recto y el colon. La nutrición enteral va por sonda al estómago o al intestino delgado.",
+    "descartes": {
+     "a": "Evacuar gases es uno de sus usos.",
+     "b": "Los enemas se administran por sonda o cánula rectal.",
+     "d": "Permite limpiar recto y colon aunque el paciente no colabore."
+    },
+    "truco": "Sonda rectal: gases, enemas y limpieza."
+   }
+  },
+  {
+   "id": "t22-p015",
+   "tema": "ostomias",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "Al preparar el disco de una bolsa de ostomía, el orificio se recorta:",
+   "opciones": {
+    "a": "Con un margen de unos 2-3 mm alrededor del estoma.",
+    "b": "Con un margen de 4-5 cm.",
+    "c": "Más pequeño que el estoma, para que ajuste.",
+    "d": "Sin medir el estoma."
+   },
+   "correcta": "a",
+   "explicacion": "Unos milímetros: ni aprieta el estoma ni deja piel expuesta.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-ostomias",
+   "ideas": {
+    "b": "t22-margen-bolsa",
+    "c": "t22-margen-bolsa",
+    "d": "t22-margen-bolsa"
+   },
+   "leccion": {
+    "porque": "Se mide el estoma y se recorta el disco con un margen de unos 2-3 mm: si es más grande, las heces tocan la piel y la irritan; si es más pequeño, aprieta y daña el estoma.",
+    "descartes": {
+     "b": "Con centímetros de margen la piel queda en contacto con las heces.",
+     "c": "Si es más pequeño, comprime el estoma y lo puede lesionar.",
+     "d": "Hay que medirlo: su tamaño cambia, sobre todo las primeras semanas."
+    },
+    "truco": "Milímetros, no centímetros."
+   }
+  },
+  {
+   "id": "t22-p016",
+   "tema": "ostomias",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "Respecto a la ileostomía, es cierto que:",
+   "opciones": {
+    "a": "Las heces son formes y salen una o dos veces al día.",
+    "b": "Las heces son líquidas e irritantes y hay riesgo de deshidratación.",
+    "c": "Se usa siempre bolsa cerrada.",
+    "d": "Es una derivación de la vía urinaria."
+   },
+   "correcta": "b",
+   "explicacion": "Las heces del íleon no han pasado por el colon: salen líquidas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-ostomias",
+   "ideas": {
+    "a": "t22-ileo-colo",
+    "c": "t22-ileo-colo",
+    "d": "t22-ileo-colo"
+   },
+   "leccion": {
+    "porque": "En la ileostomía las heces salen del íleon, sin pasar por el colon que absorbe el agua: son líquidas, continuas e irritantes, con riesgo de deshidratación.",
+    "descartes": {
+     "a": "Así son las heces de una colostomía de colon descendente o sigma.",
+     "c": "La salida es continua: se usa bolsa abierta, que se vacía.",
+     "d": "La derivación urinaria es la urostomía."
+    },
+    "truco": "Íleo: líquido."
+   }
+  },
+  {
+   "id": "t22-p017",
+   "tema": "ostomias",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "¿Cuál de las siguientes es una complicación TARDÍA de un estoma?",
+   "opciones": {
+    "a": "Edema del estoma en los primeros días.",
+    "b": "Necrosis por falta de riego en el postoperatorio inmediato.",
+    "c": "Hernia paraestomal.",
+    "d": "Hemorragia en las primeras horas."
+   },
+   "correcta": "c",
+   "explicacion": "La hernia paraestomal aparece meses después; edema, necrosis y hemorragia son precoces.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-ostomias",
+   "ideas": {
+    "a": "t22-complicaciones-estoma",
+    "b": "t22-complicaciones-estoma",
+    "d": "t22-complicaciones-estoma"
+   },
+   "leccion": {
+    "porque": "Las complicaciones tardías aparecen semanas o meses después: hernia paraestomal, prolapso, estenosis y dermatitis. Edema, necrosis y hemorragia son precoces.",
+    "descartes": {
+     "a": "El edema de los primeros días es una complicación precoz.",
+     "b": "La necrosis del postoperatorio inmediato es precoz.",
+     "d": "La hemorragia de las primeras horas es precoz."
+    },
+    "truco": "Precoces: edema, sangrado, necrosis. Tardías: hernia, prolapso, estenosis."
+   }
+  },
+  {
+   "id": "t22-p018",
+   "tema": "trastornos",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "La inflamación de la mucosa del esófago se denomina:",
+   "opciones": {
+    "a": "Gastritis.",
+    "b": "Esofagitis.",
+    "c": "Enteritis.",
+    "d": "Esofagoma."
+   },
+   "correcta": "b",
+   "explicacion": "Raíz del órgano (esofag-) más -itis (inflamación).",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de trastornos gastrointestinales; anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-trastornos",
+   "ideas": {
+    "a": "t22-itis-organo",
+    "c": "t22-itis-organo",
+    "d": "t22-itis-organo"
+   },
+   "leccion": {
+    "porque": "Esofagitis: esofag- (esófago) más -itis (inflamación). Una causa frecuente es el reflujo gastroesofágico.",
+    "descartes": {
+     "a": "Gastritis es la inflamación del estómago.",
+     "c": "Enteritis es la inflamación del intestino.",
+     "d": "-oma indica tumor, no inflamación."
+    },
+    "truco": "Raíz = órgano; -itis = inflamación."
+   }
+  },
+  {
+   "id": "t22-p019",
+   "tema": "trastornos",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "Las pequeñas herniaciones de la mucosa del intestino grueso se llaman:",
+   "opciones": {
+    "a": "Pólipos.",
+    "b": "Hemorroides.",
+    "c": "Divertículos.",
+    "d": "Gastritis."
+   },
+   "correcta": "c",
+   "explicacion": "Divertículos: sacos de la mucosa que salen hacia fuera de la pared; su inflamación es la diverticulitis.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de trastornos gastrointestinales; anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-trastornos",
+   "ideas": {
+    "a": "t22-itis-organo",
+    "b": "t22-itis-organo",
+    "d": "t22-itis-organo"
+   },
+   "leccion": {
+    "porque": "Los divertículos son pequeñas bolsas de la mucosa que se hernian a través de la pared del colon. Si se inflaman, diverticulitis.",
+    "descartes": {
+     "a": "Los pólipos crecen hacia dentro de la luz intestinal, no hacia fuera.",
+     "b": "Las hemorroides son dilataciones venosas del ano y del recto.",
+     "d": "La gastritis es la inflamación del estómago."
+    },
+    "truco": "Divertículo: saco hacia fuera; pólipo: bulto hacia dentro."
+   }
+  },
+  {
+   "id": "t22-p020",
+   "tema": "defecacion",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "¿Cuál de estos factores favorece el estreñimiento?",
+   "opciones": {
+    "a": "Una dieta rica en fibra con abundantes líquidos.",
+    "b": "El encamamiento prolongado.",
+    "c": "Caminar a diario.",
+    "d": "Responder enseguida al deseo de defecar."
+   },
+   "correcta": "b",
+   "explicacion": "La inmovilidad enlentece el tránsito intestinal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-defecacion",
+   "ideas": {
+    "a": "t22-fibra-sin-agua",
+    "c": "t22-fibra-sin-agua",
+    "d": "t22-fibra-sin-agua"
+   },
+   "leccion": {
+    "porque": "El encamamiento reduce el peristaltismo y dificulta la defecación. La fibra con agua, el ejercicio y no aplazar el deseo de defecar lo previenen.",
+    "descartes": {
+     "a": "Fibra con líquidos previene el estreñimiento.",
+     "c": "La actividad física estimula el intestino.",
+     "d": "Aplazar el deseo de defecar es lo que estriñe; responder a él lo previene."
+    },
+    "truco": "Fibra con agua y movimiento."
+   }
+  },
+  {
+   "id": "t22-p021",
+   "tema": "defecacion",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "Un paciente tratado con morfina presenta con frecuencia:",
+   "opciones": {
+    "a": "Diarrea.",
+    "b": "Estreñimiento.",
+    "c": "Acolia.",
+    "d": "Melena."
+   },
+   "correcta": "b",
+   "explicacion": "Los opiáceos frenan el peristaltismo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-defecacion",
+   "ideas": {
+    "a": "t22-diarrea-solo-infeccion",
+    "c": "t22-melena-roja",
+    "d": "t22-melena-roja"
+   },
+   "leccion": {
+    "porque": "Los opiáceos como la morfina disminuyen el movimiento intestinal y causan estreñimiento; por eso suele asociarse un laxante.",
+    "descartes": {
+     "a": "La diarrea es más propia de antibióticos o laxantes.",
+     "c": "La acolia se debe a la falta de bilis, no a la morfina.",
+     "d": "La melena indica sangrado digestivo alto, no es un efecto de la morfina."
+    },
+    "truco": "Opiáceos estriñen."
+   }
+  },
+  {
+   "id": "t22-p022",
+   "tema": "defecacion",
+   "subtema": "",
+   "materia": 22,
+   "enunciado": "Ante un fecaloma en el recto, y con la prescripción correspondiente, lo indicado es:",
+   "opciones": {
+    "a": "Dar un laxante oral fuerte y esperar.",
+    "b": "Extraerlo manualmente con suavidad, vigilando al paciente, o ablandarlo con un enema.",
+    "c": "Poner un enema opaco.",
+    "d": "Colocar una sonda nasogástrica."
+   },
+   "correcta": "b",
+   "explicacion": "El fecaloma se trata desde abajo, con suavidad y vigilando la respuesta vagal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t22-defecacion",
+   "ideas": {
+    "a": "t22-fecaloma-laxante",
+    "c": "t22-opaco-terapeutico",
+    "d": "t22-fecaloma-laxante"
+   },
+   "leccion": {
+    "porque": "El fecaloma es un tapón de heces duras en el recto: se ablanda con enema oleoso y se extrae manualmente con guante lubricado, con suavidad y vigilando el pulso por la estimulación vagal.",
+    "descartes": {
+     "a": "Un laxante oral empuja contra el tapón y puede causar dolor.",
+     "c": "El enema opaco es una prueba diagnóstica, no trata el fecaloma.",
+     "d": "La sonda nasogástrica no actúa sobre el recto."
+    },
+    "truco": "Fecaloma: desde abajo, con suavidad."
+   }
+  },
+  {
+   "id": "t23-p001",
+   "tema": "dietas",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "A un paciente con diarrea se le pauta una dieta:",
+   "opciones": {
+    "a": "Astringente.",
+    "b": "Laxante.",
+    "c": "Blanda.",
+    "d": "Hiperproteica."
+   },
+   "correcta": "a",
+   "explicacion": "La astringente reduce fibra y residuos y frena el tránsito.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-astringente-laxante",
+    "c": "t23-blanda-mal",
+    "d": "t23-prefijos-dieta"
+   },
+   "leccion": {
+    "porque": "La diarrea pide frenar el tránsito, y eso es lo que hace la dieta astringente al reducir fibra y residuos.",
+    "descartes": {
+     "b": "La laxante es rica en fibra y acelera el tránsito: es para el estreñimiento.",
+     "c": "La blanda busca una digestión fácil, pero no se define por frenar el tránsito.",
+     "d": "Hiperproteica sube las proteínas: es para la desnutrición, no para la diarrea."
+    },
+    "truco": "Astringente aprieta, laxante suelta."
+   }
+  },
+  {
+   "id": "t23-p002",
+   "tema": "dietas",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "Un paciente en dieta absoluta:",
+   "opciones": {
+    "a": "No toma nada por boca, ni sólidos ni líquidos.",
+    "b": "Puede tomar agua e infusiones.",
+    "c": "Toma solo caldos y zumos.",
+    "d": "Toma de todo, pero sin sal."
+   },
+   "correcta": "a",
+   "explicacion": "Absoluta es nada por boca.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-absoluta-liquida",
+    "c": "t23-absoluta-liquida",
+    "d": "t23-prefijos-dieta"
+   },
+   "leccion": {
+    "porque": "En la dieta absoluta no se toma nada por boca. Si hace falta, la hidratación va por vena.",
+    "descartes": {
+     "b": "Si pudiera tomar agua no sería absoluta: los líquidos son la dieta líquida.",
+     "c": "Caldos y zumos son la dieta líquida, el escalón siguiente.",
+     "d": "Comer de todo sin sal es la dieta hiposódica."
+    },
+    "truco": "Absoluta = nada."
+   }
+  },
+  {
+   "id": "t23-p003",
+   "tema": "dietas",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "Tras varios días de dieta absoluta, lo habitual es reiniciar la alimentación con una dieta:",
+   "opciones": {
+    "a": "Líquida.",
+    "b": "Basal.",
+    "c": "Blanda.",
+    "d": "Hipocalórica."
+   },
+   "correcta": "a",
+   "explicacion": "Se progresa por escalones: líquida, semiblanda, blanda, basal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-progresion-salto",
+    "c": "t23-progresion-salto",
+    "d": "t23-prefijos-dieta"
+   },
+   "leccion": {
+    "porque": "La alimentación se reintroduce por escalones, empezando por la líquida, para comprobar la tolerancia.",
+    "descartes": {
+     "b": "La basal es la meta final, no el primer paso.",
+     "c": "La blanda va después de la líquida y la semiblanda.",
+     "d": "Hipocalórica reduce energía; no es un escalón de la progresión."
+    },
+    "truco": "Después de nada, líquidos."
+   }
+  },
+  {
+   "id": "t23-p004",
+   "tema": "dietas",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "La dieta hiposódica restringe sobre todo:",
+   "opciones": {
+    "a": "El sodio, principalmente el de la sal.",
+    "b": "El potasio.",
+    "c": "Los azúcares.",
+    "d": "Las proteínas."
+   },
+   "correcta": "a",
+   "explicacion": "Sódica viene de sodio; la sal es cloruro sódico.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-hiposodica-otra",
+    "c": "t23-prefijos-dieta",
+    "d": "t23-prefijos-dieta"
+   },
+   "leccion": {
+    "porque": "Hiposódica es baja en sodio. La principal fuente es la sal de mesa y los alimentos salados o procesados.",
+    "descartes": {
+     "b": "El potasio no es lo que limita la hiposódica; es otro mineral.",
+     "c": "Restringir azúcares es la dieta para diabéticos.",
+     "d": "Restringir proteínas es la hipoproteica."
+    },
+    "truco": "Hiposódica = sin sal."
+   }
+  },
+  {
+   "id": "t23-p005",
+   "tema": "dietas",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "A un paciente desnutrido con úlceras por presión le conviene una dieta:",
+   "opciones": {
+    "a": "Hiperproteica.",
+    "b": "Hipoproteica.",
+    "c": "Hipocalórica.",
+    "d": "Hiposódica."
+   },
+   "correcta": "a",
+   "explicacion": "Hay tejido que reparar: más proteínas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-prefijos-dieta",
+    "c": "t23-prefijos-dieta",
+    "d": "t23-prefijos-dieta"
+   },
+   "leccion": {
+    "porque": "Las úlceras son tejido que hay que reconstruir y la desnutrición necesita aporte: se sube la proteína.",
+    "descartes": {
+     "b": "Hipoproteica baja la proteína: se usa en la insuficiencia renal, y aquí empeoraría la cicatrización.",
+     "c": "Hipocalórica baja la energía: un desnutrido necesita lo contrario.",
+     "d": "Hiposódica limita la sal; no ayuda a reparar tejido."
+    },
+    "truco": "Úlcera = construir = proteína."
+   }
+  },
+  {
+   "id": "t23-p006",
+   "tema": "dietas",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "Mientras se estudia una hemorragia digestiva alta, la dieta del paciente es:",
+   "opciones": {
+    "a": "Absoluta.",
+    "b": "Blanda.",
+    "c": "Líquida.",
+    "d": "Hiperproteica."
+   },
+   "correcta": "a",
+   "explicacion": "El tubo digestivo en reposo y vacío para la endoscopia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-hemorragia-alimentar",
+    "c": "t23-hemorragia-alimentar",
+    "d": "t23-hemorragia-alimentar"
+   },
+   "leccion": {
+    "porque": "Se deja el tubo digestivo en reposo: no se estimula el sangrado y el estómago está vacío para la endoscopia.",
+    "descartes": {
+     "b": "Aunque sea suave, la blanda hace trabajar al tubo digestivo que sangra.",
+     "c": "Los líquidos también entran en el estómago; se reintroducen cuando el sangrado está controlado.",
+     "d": "Reponer proteínas no es la prioridad mientras sangra; se repone por vena."
+    },
+    "truco": "Sangra el tubo: el tubo descansa."
+   }
+  },
+  {
+   "id": "t23-p007",
+   "tema": "dietas",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "En nutrición, la dieta es:",
+   "opciones": {
+    "a": "La planificación de alimentos y líquidos de cada persona según sus características y necesidades.",
+    "b": "El menú estándar del hospital, igual para todos los pacientes.",
+    "c": "Cualquier régimen para perder peso.",
+    "d": "El documento donde se apunta lo que come cada paciente."
+   },
+   "correcta": "a",
+   "explicacion": "La dieta es individual.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-dieta-definicion",
+    "c": "t23-dieta-definicion",
+    "d": "t23-dieta-definicion"
+   },
+   "leccion": {
+    "porque": "La dieta es la planificación individual de lo que una persona come y bebe, según su edad, actividad, enfermedad y gustos.",
+    "descartes": {
+     "b": "Si fuera igual para todos no habría dietas terapéuticas.",
+     "c": "Adelgazar es solo un objetivo posible; también hay dietas para ganar peso o para enfermedades.",
+     "d": "Ese documento es la planilla de dietas, el registro, no la dieta."
+    },
+    "truco": "Dieta = plan de cada persona."
+   }
+  },
+  {
+   "id": "t23-p008",
+   "tema": "dietas",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "La dieta blanda se caracteriza por:",
+   "opciones": {
+    "a": "Alimentos de fácil digestión, poco grasos y poco condimentados.",
+    "b": "No tener nada de fibra.",
+    "c": "Ir siempre triturada.",
+    "d": "Estar compuesta solo de líquidos."
+   },
+   "correcta": "a",
+   "explicacion": "Blanda = fácil de digerir.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-blanda-mal",
+    "c": "t23-blanda-mal",
+    "d": "t23-blanda-mal"
+   },
+   "leccion": {
+    "porque": "La dieta blanda se define por ser fácil de digerir: cocciones suaves, poca grasa, nada irritante.",
+    "descartes": {
+     "b": "Quitar la fibra define la dieta astringente.",
+     "c": "La comida triturada es la dieta túrmix.",
+     "d": "Solo líquidos es la dieta líquida."
+    },
+    "truco": "Blanda digiere fácil; túrmix tritura; astringente quita fibra."
+   }
+  },
+  {
+   "id": "t23-p009",
+   "tema": "dietas",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "En un brote de enfermedad inflamatoria intestinal con diarrea, en general se recomienda una dieta:",
+   "opciones": {
+    "a": "Pobre en residuos.",
+    "b": "Rica en fibra.",
+    "c": "Laxante.",
+    "d": "Hipoproteica."
+   },
+   "correcta": "a",
+   "explicacion": "En el brote se reducen los residuos para no empeorar la diarrea.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-crohn-fibra",
+    "c": "t23-astringente-laxante",
+    "d": "t23-prefijos-dieta"
+   },
+   "leccion": {
+    "porque": "En el brote se reducen fibra y residuos para no aumentar el tránsito, y se aseguran las proteínas.",
+    "descartes": {
+     "b": "La fibra aumenta el tránsito y los residuos: empeora la diarrea en el brote.",
+     "c": "La laxante es rica en fibra: hace lo contrario de lo que se busca.",
+     "d": "Estos pacientes tienden a desnutrirse: no se les quitan proteínas."
+    },
+    "truco": "Brote: pocos residuos, muchas proteínas."
+   }
+  },
+  {
+   "id": "t23-p010",
+   "tema": "nutrientes",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "La función principal de los hidratos de carbono es:",
+   "opciones": {
+    "a": "Aportar energía.",
+    "b": "Formar y reparar tejidos.",
+    "c": "Regular las reacciones del organismo.",
+    "d": "Formar las enzimas digestivas."
+   },
+   "correcta": "a",
+   "explicacion": "Los hidratos son el combustible principal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: nutrientes, sus funciones y su aporte energético. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "b": "t23-energia-repara",
+    "c": "t23-reguladores-energia",
+    "d": "t23-energia-repara"
+   },
+   "leccion": {
+    "porque": "Los hidratos de carbono son la principal fuente de energía del organismo: función energética.",
+    "descartes": {
+     "b": "Formar y reparar tejidos es la función plástica, de las proteínas.",
+     "c": "Regular reacciones es cosa de vitaminas y minerales.",
+     "d": "Las enzimas son proteínas: las forman las proteínas."
+    },
+    "truco": "Hidratos mueven, proteínas construyen."
+   }
+  },
+  {
+   "id": "t23-p011",
+   "tema": "nutrientes",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "¿Cuántas kilocalorías aporta aproximadamente un gramo de grasa?",
+   "opciones": {
+    "a": "9",
+    "b": "4",
+    "c": "7",
+    "d": "0"
+   },
+   "correcta": "a",
+   "explicacion": "Grasas 9; hidratos y proteínas 4; alcohol 7.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: nutrientes, sus funciones y su aporte energético. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "b": "t23-kcal-gramo",
+    "c": "t23-kcal-gramo",
+    "d": "t23-kcal-gramo"
+   },
+   "leccion": {
+    "porque": "La grasa es el nutriente más concentrado en energía: unas 9 kcal por gramo.",
+    "descartes": {
+     "b": "4 kcal por gramo es lo que dan hidratos y proteínas.",
+     "c": "7 kcal por gramo es lo que da el alcohol.",
+     "d": "Cero es lo que aportan vitaminas y minerales, no las grasas."
+    },
+    "truco": "4, 4, 9 (y el alcohol, 7)."
+   }
+  },
+  {
+   "id": "t23-p012",
+   "tema": "nutrientes",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "Una proteína de alto valor biológico es la que:",
+   "opciones": {
+    "a": "Contiene todos los aminoácidos esenciales en proporción adecuada.",
+    "b": "Procede siempre de un animal.",
+    "c": "Procede solo de legumbres y frutos secos.",
+    "d": "No aporta calorías."
+   },
+   "correcta": "a",
+   "explicacion": "Alto valor biológico = trae todos los esenciales.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: nutrientes, sus funciones y su aporte energético. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "b": "t23-avb-origen",
+    "c": "t23-avb-origen",
+    "d": "t23-kcal-gramo"
+   },
+   "leccion": {
+    "porque": "Lo que la define son los aminoácidos esenciales: los trae todos y en buena proporción. Huevo, leche, carne y pescado son ejemplos.",
+    "descartes": {
+     "b": "La mayoría de las animales lo son, pero también la soja; lo que cuenta son los aminoácidos, no el origen.",
+     "c": "Las legumbres por separado suelen tener déficit de algún aminoácido esencial.",
+     "d": "Todas las proteínas aportan unas 4 kcal por gramo."
+    },
+    "truco": "Todos los esenciales = alto valor biológico."
+   }
+  },
+  {
+   "id": "t23-p013",
+   "tema": "nutrientes",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "La hormona que hace bajar la glucosa en sangre es:",
+   "opciones": {
+    "a": "La insulina.",
+    "b": "El glucagón.",
+    "c": "La adrenalina.",
+    "d": "El cortisol."
+   },
+   "correcta": "a",
+   "explicacion": "La insulina mete la glucosa en las células.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: nutrientes, sus funciones y su aporte energético. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "b": "t23-insulina-glucagon",
+    "c": "t23-insulina-glucagon",
+    "d": "t23-insulina-glucagon"
+   },
+   "leccion": {
+    "porque": "La insulina, del páncreas, aumenta la captación de glucosa por las células y baja la glucemia.",
+    "descartes": {
+     "b": "El glucagón hace lo contrario: libera glucosa de las reservas.",
+     "c": "La adrenalina sube la glucemia en situaciones de estrés.",
+     "d": "El cortisol también tiende a subir la glucosa."
+    },
+    "truco": "Solo una la baja: la insulina."
+   }
+  },
+  {
+   "id": "t23-p014",
+   "tema": "nutrientes",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "Los nutrientes con función reguladora son:",
+   "opciones": {
+    "a": "Las vitaminas y los minerales.",
+    "b": "Los hidratos de carbono.",
+    "c": "Las grasas.",
+    "d": "Las proteínas."
+   },
+   "correcta": "a",
+   "explicacion": "Vitaminas y minerales regulan sin dar energía.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: nutrientes, sus funciones y su aporte energético. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "b": "t23-reguladores-energia",
+    "c": "t23-reguladores-energia",
+    "d": "t23-reguladores-energia"
+   },
+   "leccion": {
+    "porque": "Vitaminas y minerales regulan las reacciones del organismo y apenas dan energía. Abundan en frutas y verduras.",
+    "descartes": {
+     "b": "Los hidratos son energéticos.",
+     "c": "Las grasas son energéticas y de reserva.",
+     "d": "Las proteínas son plásticas: construyen tejidos."
+    },
+    "truco": "Regular: frutas y verduras."
+   }
+  },
+  {
+   "id": "t23-p015",
+   "tema": "sonda_nasogastrica",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "La sonda nasogástrica se coloca con técnica:",
+   "opciones": {
+    "a": "Limpia, con guantes de un solo uso.",
+    "b": "Estéril, con guantes quirúrgicos.",
+    "c": "Estéril, con campo estéril.",
+    "d": "Quirúrgica, en quirófano."
+   },
+   "correcta": "a",
+   "explicacion": "El tubo digestivo no es estéril: técnica limpia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: sondaje nasogástrico (material, posición y técnica). Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-sng",
+   "ideas": {
+    "b": "t23-sng-esteril",
+    "c": "t23-sng-esteril",
+    "d": "t23-sng-esteril"
+   },
+   "leccion": {
+    "porque": "El tubo digestivo tiene flora normal, así que basta una técnica limpia con guantes no estériles.",
+    "descartes": {
+     "b": "Los guantes estériles son para cavidades estériles, como la vejiga.",
+     "c": "No hace falta campo estéril: la cavidad no lo es.",
+     "d": "Se coloca a pie de cama, sin quirófano."
+    },
+    "truco": "Nariz y estómago: limpia."
+   }
+  },
+  {
+   "id": "t23-p016",
+   "tema": "sonda_nasogastrica",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "Para colocar una sonda nasogástrica a un paciente consciente, se le coloca en posición de:",
+   "opciones": {
+    "a": "Fowler alto.",
+    "b": "Decúbito supino.",
+    "c": "Trendelenburg.",
+    "d": "Sims."
+   },
+   "correcta": "a",
+   "explicacion": "Sentado traga mejor y se protege la vía aérea.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: sondaje nasogástrico (material, posición y técnica). Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-sng",
+   "ideas": {
+    "b": "t23-sng-posicion",
+    "c": "t23-sng-posicion",
+    "d": "t23-sng-posicion"
+   },
+   "leccion": {
+    "porque": "En Fowler alto el paciente traga mejor, la sonda baja con la gravedad y, si vomita, no aspira.",
+    "descartes": {
+     "b": "Tumbado boca arriba cuesta más tragar y, si vomita, puede aspirar.",
+     "c": "Con la cabeza más baja que los pies, el contenido gástrico iría hacia la vía aérea.",
+     "d": "Sims es de lado, para exploraciones o enemas rectales."
+    },
+    "truco": "Sonda por la nariz: sentado."
+   }
+  },
+  {
+   "id": "t23-p017",
+   "tema": "sonda_nasogastrica",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "La longitud de sonda nasogástrica que hay que introducir se mide desde:",
+   "opciones": {
+    "a": "La punta de la nariz al lóbulo de la oreja y de ahí al apéndice xifoides.",
+    "b": "La nariz al ombligo.",
+    "c": "La boca al esternón.",
+    "d": "El lóbulo de la oreja al ombligo."
+   },
+   "correcta": "a",
+   "explicacion": "Nariz, oreja, xifoides.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: sondaje nasogástrico (material, posición y técnica). Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-sng",
+   "ideas": {
+    "b": "t23-sng-medida",
+    "c": "t23-sng-medida",
+    "d": "t23-sng-medida"
+   },
+   "leccion": {
+    "porque": "La medida nariz-lóbulo de la oreja-apéndice xifoides aproxima la distancia de la nariz al estómago.",
+    "descartes": {
+     "b": "El ombligo queda demasiado abajo: la sonda pasaría del estómago.",
+     "c": "La sonda entra por la nariz, y el esternón se queda corto.",
+     "d": "Se empieza en la nariz, que es por donde entra."
+    },
+    "truco": "Nariz, oreja, xifoides."
+   }
+  },
+  {
+   "id": "t23-p018",
+   "tema": "sonda_nasogastrica",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "La sonda nasogástrica de doble luz, una de ellas para aireación, es la sonda de:",
+   "opciones": {
+    "a": "Salem.",
+    "b": "Levin.",
+    "c": "Foley.",
+    "d": "Robinson."
+   },
+   "correcta": "a",
+   "explicacion": "Salem, doble luz; Levin, una luz.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: sondaje nasogástrico (material, posición y técnica). Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-sng",
+   "ideas": {
+    "b": "t23-sondas-nombres",
+    "c": "t23-sondas-nombres",
+    "d": "t23-sondas-nombres"
+   },
+   "leccion": {
+    "porque": "La Salem tiene dos luces: una para aspirar o alimentar y otra de aireación.",
+    "descartes": {
+     "b": "La Levin es la nasogástrica de una sola luz.",
+     "c": "La Foley es una sonda vesical con balón.",
+     "d": "La Robinson es una sonda sin balón para sondajes intermitentes."
+    },
+    "truco": "Levin, una; Salem, dos."
+   }
+  },
+  {
+   "id": "t23-p019",
+   "tema": "vias",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "La nutrición que se administra por una sonda de gastrostomía es:",
+   "opciones": {
+    "a": "Enteral.",
+    "b": "Parenteral.",
+    "c": "Parenteral periférica.",
+    "d": "Parenteral central."
+   },
+   "correcta": "a",
+   "explicacion": "Usa el tubo digestivo: enteral.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: vías de alimentación: oral, enteral por sonda u ostomía y parenteral. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-vias",
+   "ideas": {
+    "b": "t23-enteral-parenteral",
+    "c": "t23-enteral-parenteral",
+    "d": "t23-enteral-parenteral"
+   },
+   "leccion": {
+    "porque": "La gastrostomía lleva el alimento al estómago: usa el tubo digestivo, así que es enteral.",
+    "descartes": {
+     "b": "Parenteral es por vena, sin pasar por el tubo digestivo.",
+     "c": "La periférica es parenteral por una vena del brazo.",
+     "d": "La central es parenteral por una vena grande."
+    },
+    "truco": "Si llega al estómago, es enteral."
+   }
+  },
+  {
+   "id": "t23-p020",
+   "tema": "vias",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "La nutrición parenteral total se administra habitualmente por:",
+   "opciones": {
+    "a": "Un catéter en una vena central, como la subclavia.",
+    "b": "Una arteria.",
+    "c": "Una vena fina del dorso de la mano, como un suero normal.",
+    "d": "Una sonda nasogástrica."
+   },
+   "correcta": "a",
+   "explicacion": "Vena grande: subclavia o yugular.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: vías de alimentación: oral, enteral por sonda u ostomía y parenteral. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-vias",
+   "ideas": {
+    "b": "t23-parenteral-acceso",
+    "c": "t23-parenteral-acceso",
+    "d": "t23-enteral-parenteral"
+   },
+   "leccion": {
+    "porque": "Es una mezcla muy concentrada: necesita una vena de gran calibre que la diluya rápido.",
+    "descartes": {
+     "b": "La nutrición no se pone en arterias.",
+     "c": "Las venas finas se irritan con una mezcla tan concentrada; la periférica solo admite preparados menos concentrados.",
+     "d": "Por sonda nasogástrica la nutrición es enteral."
+    },
+    "truco": "Parenteral total: vena central."
+   }
+  },
+  {
+   "id": "t23-p021",
+   "tema": "vias",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "Las siglas PEG corresponden a:",
+   "opciones": {
+    "a": "Gastrostomía endoscópica percutánea.",
+    "b": "Gastrectomía parcial.",
+    "c": "Sonda nasogástrica de doble luz.",
+    "d": "Nutrición parenteral por vía central."
+   },
+   "correcta": "a",
+   "explicacion": "Sonda al estómago a través de la piel, con endoscopio.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: vías de alimentación: oral, enteral por sonda u ostomía y parenteral. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-vias",
+   "ideas": {
+    "b": "t23-ostomia-ectomia",
+    "c": "t23-ostomia-ectomia",
+    "d": "t23-enteral-parenteral"
+   },
+   "leccion": {
+    "porque": "La PEG es una gastrostomía hecha con endoscopio: la sonda va del estómago a la piel del abdomen.",
+    "descartes": {
+     "b": "Gastrectomía es extirpar estómago; la PEG no quita nada.",
+     "c": "La sonda de doble luz es la Salem, y entra por la nariz.",
+     "d": "Por una PEG la nutrición es enteral."
+    },
+    "truco": "-stomía abre, -ectomía quita."
+   }
+  },
+  {
+   "id": "t23-p022",
+   "tema": "nutricion_enteral",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "Durante una toma de nutrición enteral por sonda, el paciente debe estar:",
+   "opciones": {
+    "a": "Incorporado, al menos a 30-45°.",
+    "b": "En decúbito supino.",
+    "c": "En Trendelenburg.",
+    "d": "En decúbito prono."
+   },
+   "correcta": "a",
+   "explicacion": "Incorporado para evitar reflujo y aspiración.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-enteral",
+   "ideas": {
+    "b": "t23-enteral-tumbado",
+    "c": "t23-enteral-tumbado",
+    "d": "t23-enteral-tumbado"
+   },
+   "leccion": {
+    "porque": "Incorporado, el contenido no sube hacia el esófago y la vía aérea. Se mantiene así también después.",
+    "descartes": {
+     "b": "Tumbado boca arriba favorece el reflujo y la aspiración.",
+     "c": "Con la cabeza abajo el contenido gástrico iría hacia la vía aérea.",
+     "d": "Boca abajo se comprime el abdomen y no se vigila la vía aérea."
+    },
+    "truco": "Comida en la sonda: cabecera arriba."
+   }
+  },
+  {
+   "id": "t23-p023",
+   "tema": "nutricion_enteral",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "Al terminar una toma de nutrición enteral por sonda nasogástrica:",
+   "opciones": {
+    "a": "Se lava la sonda con agua, se cierra y el paciente sigue incorporado un rato.",
+    "b": "Se tumba al paciente para que descanse.",
+    "c": "No se lava la sonda, para no aportar líquido de más.",
+    "d": "Se retira la sonda hasta la siguiente toma."
+   },
+   "correcta": "a",
+   "explicacion": "Agua, tapón y cabecera arriba.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-enteral",
+   "ideas": {
+    "b": "t23-enteral-tumbado",
+    "c": "t23-no-lavar-sonda",
+    "d": "t23-no-lavar-sonda"
+   },
+   "leccion": {
+    "porque": "Se lava con agua para que no se obstruya, se cierra para que no entre aire y el paciente sigue incorporado para evitar el reflujo.",
+    "descartes": {
+     "b": "Tumbarlo con el estómago lleno favorece el reflujo y la aspiración.",
+     "c": "Sin lavar, los restos se secan y obstruyen la sonda.",
+     "d": "La sonda se queda puesta; retirarla y volver a ponerla en cada toma no tiene sentido."
+    },
+    "truco": "Toma, agua, tapón."
+   }
+  },
+  {
+   "id": "t23-p024",
+   "tema": "nutricion_enteral",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "Antes de dar una toma por sonda, aspiras y obtienes un residuo gástrico abundante. ¿Qué haces?",
+   "opciones": {
+    "a": "No dar la toma y avisar a enfermería.",
+    "b": "Dar la toma igualmente, pero más despacio.",
+    "c": "Desechar el residuo y dar la toma completa.",
+    "d": "Lavar la sonda con mucha agua y dar la toma."
+   },
+   "correcta": "a",
+   "explicacion": "Residuo alto: no se da y se avisa.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-enteral",
+   "ideas": {
+    "b": "t23-residuo-ignorar",
+    "c": "t23-residuo-ignorar",
+    "d": "t23-enteral-aire-agua"
+   },
+   "leccion": {
+    "porque": "Un residuo abundante indica que el estómago no vacía bien: dar más alimento aumenta el riesgo de vómito y aspiración.",
+    "descartes": {
+     "b": "Ir más despacio no cambia que el estómago siga lleno.",
+     "c": "El problema no es el residuo en sí, sino que el estómago no vacía.",
+     "d": "El agua también llena el estómago y no resuelve el mal vaciamiento."
+    },
+    "truco": "Mucho residuo: no se da, se avisa."
+   }
+  },
+  {
+   "id": "t23-p025",
+   "tema": "nutricion_enteral",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "El preparado de nutrición enteral se administra:",
+   "opciones": {
+    "a": "A temperatura ambiente o tibia.",
+    "b": "Recién sacado de la nevera.",
+    "c": "Caliente, a unos 45 °C.",
+    "d": "Hervido y enfriado a 4 °C."
+   },
+   "correcta": "a",
+   "explicacion": "Ni frío ni caliente.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-enteral",
+   "ideas": {
+    "b": "t23-enteral-temperatura",
+    "c": "t23-enteral-temperatura",
+    "d": "t23-enteral-temperatura"
+   },
+   "leccion": {
+    "porque": "A temperatura ambiente o tibia se tolera bien. Frío da retortijones y diarrea; caliente puede dañar la mucosa.",
+    "descartes": {
+     "b": "Frío de nevera provoca retortijones y diarrea.",
+     "c": "Caliente puede dañar la mucosa y no aporta nada.",
+     "d": "Hervir altera el preparado, y a 4 °C sigue estando frío."
+    },
+    "truco": "Ni nevera ni fuego."
+   }
+  },
+  {
+   "id": "t23-p026",
+   "tema": "disfagia",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "En una persona con disfagia orofaríngea, ¿qué textura tiene más riesgo de aspiración?",
+   "opciones": {
+    "a": "Los líquidos finos, como el agua.",
+    "b": "Los purés homogéneos.",
+    "c": "El yogur.",
+    "d": "Los líquidos espesados a textura pudin."
+   },
+   "correcta": "a",
+   "explicacion": "El agua corre rápido y sin control.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: manejo de la disfagia y dietas de textura modificada. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-disfagia",
+   "ideas": {
+    "b": "t23-liquidos-faciles",
+    "c": "t23-liquidos-faciles",
+    "d": "t23-liquidos-faciles"
+   },
+   "leccion": {
+    "porque": "Los líquidos finos llegan a la faringe antes de que se cierre la vía aérea. Por eso se espesan.",
+    "descartes": {
+     "b": "Un puré homogéneo avanza despacio y de forma cohesiva: es de las texturas más seguras.",
+     "c": "El yogur es homogéneo y espeso: se controla bien.",
+     "d": "La textura pudin es la más espesa: es la de menor riesgo."
+    },
+    "truco": "Agua fina, peligro. Espesa, segura."
+   }
+  },
+  {
+   "id": "t23-p027",
+   "tema": "disfagia",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "Para dar líquidos a una persona con disfagia:",
+   "opciones": {
+    "a": "Se espesan y se dan con cucharilla, en pequeñas cantidades.",
+    "b": "Se dan con pajita para que haga menos esfuerzo.",
+    "c": "Se dan con jeringa para que entren de una vez.",
+    "d": "Se dan fríos y sin espesar, en un vaso lleno."
+   },
+   "correcta": "a",
+   "explicacion": "Espesante y cucharilla.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: manejo de la disfagia y dietas de textura modificada. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-disfagia",
+   "ideas": {
+    "b": "t23-pajita",
+    "c": "t23-pajita",
+    "d": "t23-liquidos-faciles"
+   },
+   "leccion": {
+    "porque": "Espesados y en pequeños volúmenes, con cuchara: se controla cada trago.",
+    "descartes": {
+     "b": "La pajita mete un volumen difícil de controlar y muy rápido.",
+     "c": "Con jeringa el líquido entra de golpe, sin control.",
+     "d": "El líquido fino es justo el de más riesgo."
+    },
+    "truco": "Disfagia: cuchara, no pajita."
+   }
+  },
+  {
+   "id": "t23-p028",
+   "tema": "disfagia",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "Al comer, la persona con disfagia debe estar:",
+   "opciones": {
+    "a": "Sentada, con la espalda recta y la barbilla ligeramente hacia el pecho.",
+    "b": "Sentada, con la cabeza echada hacia atrás.",
+    "c": "Semitumbada, para que el alimento baje solo.",
+    "d": "Tumbada de lado."
+   },
+   "correcta": "a",
+   "explicacion": "Barbilla abajo, espalda recta.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: manejo de la disfagia y dietas de textura modificada. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-disfagia",
+   "ideas": {
+    "b": "t23-cuello-atras",
+    "c": "t23-cuello-atras",
+    "d": "t23-encamado-tumbado"
+   },
+   "leccion": {
+    "porque": "Sentada y con la barbilla hacia el pecho se protege la vía aérea al tragar.",
+    "descartes": {
+     "b": "La cabeza hacia atrás abre la vía aérea: más riesgo de aspiración.",
+     "c": "Semitumbada el bolo no se controla y la vía aérea queda menos protegida.",
+     "d": "Tumbada de lado no es una postura para comer."
+    },
+    "truco": "Barbilla abajo, espalda recta."
+   }
+  },
+  {
+   "id": "t23-p029",
+   "tema": "disfagia",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "La disfagia se clasifica, según dónde está el problema, en:",
+   "opciones": {
+    "a": "Orofaríngea y esofágica.",
+    "b": "Gástrica e intestinal.",
+    "c": "Nasal y oral.",
+    "d": "Alta y gástrica."
+   },
+   "correcta": "a",
+   "explicacion": "Arriba, orofaríngea; abajo, esofágica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: manejo de la disfagia y dietas de textura modificada. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-disfagia",
+   "ideas": {
+    "b": "t23-disfagia-un-tipo",
+    "c": "t23-disfagia-un-tipo",
+    "d": "t23-disfagia-un-tipo"
+   },
+   "leccion": {
+    "porque": "Tragar empieza en boca y faringe y termina en el esófago: ahí están los dos tipos.",
+    "descartes": {
+     "b": "Estómago e intestino quedan después de tragar.",
+     "c": "La nariz no participa en tragar el bolo.",
+     "d": "El estómago no forma parte de la deglución."
+    },
+    "truco": "Arriba, orofaríngea; abajo, esofágica."
+   }
+  },
+  {
+   "id": "t23-p030",
+   "tema": "disfagia",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "La dieta túrmix es:",
+   "opciones": {
+    "a": "Una dieta de textura triturada y homogénea, para problemas de masticación o deglución.",
+    "b": "Una dieta rica en fibra.",
+    "c": "Una dieta sin sal.",
+    "d": "Una dieta para diabéticos."
+   },
+   "correcta": "a",
+   "explicacion": "Túrmix = textura.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: manejo de la disfagia y dietas de textura modificada. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-disfagia",
+   "ideas": {
+    "b": "t23-turmix-composicion",
+    "c": "t23-turmix-composicion",
+    "d": "t23-turmix-composicion"
+   },
+   "leccion": {
+    "porque": "La túrmix es una dieta de textura modificada: todo triturado y homogéneo.",
+    "descartes": {
+     "b": "La rica en fibra es la laxante.",
+     "c": "La sin sal es la hiposódica; una túrmix puede serlo además, pero no la define.",
+     "d": "La de diabéticos controla los hidratos; no se define por la textura."
+    },
+    "truco": "Túrmix = textura, no composición."
+   }
+  },
+  {
+   "id": "t23-p031",
+   "tema": "terminos",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "El dolor al tragar se denomina:",
+   "opciones": {
+    "a": "Odinofagia.",
+    "b": "Disfagia.",
+    "c": "Pirosis.",
+    "d": "Dispepsia."
+   },
+   "correcta": "a",
+   "explicacion": "Odin- es dolor; -fagia, tragar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: terminología de los trastornos digestivos. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-terminos",
+   "ideas": {
+    "b": "t23-disfagia-dispepsia",
+    "c": "t23-pirosis-regurgitacion",
+    "d": "t23-disfagia-dispepsia"
+   },
+   "leccion": {
+    "porque": "Odinofagia: «odin-» (dolor) y «-fagia» (tragar).",
+    "descartes": {
+     "b": "Disfagia es dificultad para tragar, no dolor.",
+     "c": "Pirosis es ardor por reflujo.",
+     "d": "Dispepsia es digestión pesada."
+    },
+    "truco": "Odino duele."
+   }
+  },
+  {
+   "id": "t23-p032",
+   "tema": "terminos",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "El retorno del contenido gástrico a la boca, sin náusea ni esfuerzo, se denomina:",
+   "opciones": {
+    "a": "Regurgitación.",
+    "b": "Pirosis.",
+    "c": "Vómito.",
+    "d": "Aerofagia."
+   },
+   "correcta": "a",
+   "explicacion": "Vuelve solo: regurgitación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: terminología de los trastornos digestivos. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-terminos",
+   "ideas": {
+    "b": "t23-pirosis-regurgitacion",
+    "c": "t23-pirosis-regurgitacion",
+    "d": "t23-pirosis-regurgitacion"
+   },
+   "leccion": {
+    "porque": "Regurgitar es que el contenido vuelva a la boca sin esfuerzo ni náusea.",
+    "descartes": {
+     "b": "Pirosis es el ardor retroesternal.",
+     "c": "El vómito se acompaña de náusea y esfuerzo.",
+     "d": "Aerofagia es tragar aire."
+    },
+    "truco": "Regurgitar = vuelve solo."
+   }
+  },
+  {
+   "id": "t23-p033",
+   "tema": "encamado",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "Para dar de comer a un paciente encamado se le coloca:",
+   "opciones": {
+    "a": "Sentado o en Fowler alto.",
+    "b": "En decúbito supino.",
+    "c": "En decúbito lateral.",
+    "d": "En Trendelenburg."
+   },
+   "correcta": "a",
+   "explicacion": "A comer, sentado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: técnicas para alimentar al paciente encamado o dependiente. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-encamado",
+   "ideas": {
+    "b": "t23-encamado-tumbado",
+    "c": "t23-encamado-tumbado",
+    "d": "t23-encamado-tumbado"
+   },
+   "leccion": {
+    "porque": "Sentado o en Fowler alto se traga mejor y se protege la vía aérea.",
+    "descartes": {
+     "b": "Tumbado boca arriba se traga peor y hay riesgo de aspiración.",
+     "c": "De lado no se come con seguridad ni con comodidad.",
+     "d": "Con la cabeza abajo el riesgo de aspiración es máximo."
+    },
+    "truco": "A comer, sentado."
+   }
+  },
+  {
+   "id": "t23-p034",
+   "tema": "encamado",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "Un paciente encamado puede comer solo, aunque despacio. Lo adecuado es:",
+   "opciones": {
+    "a": "Dejarle comer solo y ayudarle en lo que no pueda.",
+    "b": "Darle de comer para que termine antes.",
+    "c": "Retirar la bandeja a los diez minutos, coma lo que coma.",
+    "d": "Triturarle la comida para que tarde menos."
+   },
+   "correcta": "a",
+   "explicacion": "Autonomía y ritmo propio.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: técnicas para alimentar al paciente encamado o dependiente. Página por anotar al comprobar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-encamado",
+   "ideas": {
+    "b": "t23-encamado-prisa",
+    "c": "t23-encamado-prisa",
+    "d": "t23-encamado-prisa"
+   },
+   "leccion": {
+    "porque": "Se fomenta la autonomía: hacer por él lo que puede hacer solo le hace perder capacidades.",
+    "descartes": {
+     "b": "Hacerle lo que puede hacer reduce su autonomía.",
+     "c": "Hay que respetar su ritmo y registrar lo que come.",
+     "d": "La textura la marca la dieta pautada, no la prisa."
+    },
+    "truco": "Ayuda en lo que no puede."
+   }
+  },
+  {
+   "id": "t23-p035",
+   "tema": "higiene",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "Guardar un alimento en la nevera, por debajo de 5 °C:",
+   "opciones": {
+    "a": "Frena la multiplicación de los microorganismos, pero no los mata.",
+    "b": "Mata los microorganismos.",
+    "c": "Esteriliza el alimento.",
+    "d": "Hace innecesario cocinarlo bien."
+   },
+   "correcta": "a",
+   "explicacion": "Frío conserva, calor mata.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2007",
+    "url": "https://www.who.int/es/publications/i/item/9789241594639"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-higiene",
+   "ideas": {
+    "b": "t23-frio-mata",
+    "c": "t23-frio-mata",
+    "d": "t23-frio-mata"
+   },
+   "leccion": {
+    "porque": "El frío frena el crecimiento de microbios, pero no los elimina. Lo que mata a la mayoría es cocinar bien.",
+    "descartes": {
+     "b": "Si los matara, los alimentos refrigerados no se estropearían.",
+     "c": "Esterilizar es eliminar todos los microorganismos; el frío no lo hace.",
+     "d": "Cocinar completamente sigue siendo necesario."
+    },
+    "truco": "Frío conserva, calor mata."
+   }
+  },
+  {
+   "id": "t23-p036",
+   "tema": "higiene",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "Según la OMS, los alimentos cocinados no deben permanecer a temperatura ambiente más de:",
+   "opciones": {
+    "a": "2 horas.",
+    "b": "8 horas.",
+    "c": "24 horas.",
+    "d": "Ningún límite si están tapados."
+   },
+   "correcta": "a",
+   "explicacion": "Dos horas como máximo.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2007",
+    "url": "https://www.who.int/es/publications/i/item/9789241594639"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-higiene",
+   "ideas": {
+    "b": "t23-temperatura-ambiente",
+    "c": "t23-temperatura-ambiente",
+    "d": "t23-temperatura-ambiente"
+   },
+   "leccion": {
+    "porque": "A temperatura ambiente, entre 5 y 60 °C, las bacterias se multiplican rápido. El límite es de 2 horas.",
+    "descartes": {
+     "b": "Ocho horas es tiempo de sobra para que se multipliquen las bacterias.",
+     "c": "Un día a temperatura ambiente es un riesgo claro.",
+     "d": "Tapar evita la suciedad, no el crecimiento de bacterias."
+    },
+    "truco": "Más de 2 horas fuera: no."
+   }
+  },
+  {
+   "id": "t23-p037",
+   "tema": "higiene",
+   "subtema": "",
+   "materia": 23,
+   "enunciado": "Para evitar la contaminación cruzada en la cocina:",
+   "opciones": {
+    "a": "Se separan los alimentos crudos de los cocinados y se usan utensilios distintos o lavados entre usos.",
+    "b": "Basta con que la tabla se vea limpia.",
+    "c": "Se cocina todo junto para ahorrar tiempo.",
+    "d": "Se guardan crudos y cocinados en el mismo recipiente tapado."
+   },
+   "correcta": "a",
+   "explicacion": "Separar crudo y cocinado.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2007",
+    "url": "https://www.who.int/es/publications/i/item/9789241594639"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t23-higiene",
+   "ideas": {
+    "b": "t23-crudo-cocinado",
+    "c": "t23-crudo-cocinado",
+    "d": "t23-crudo-cocinado"
+   },
+   "leccion": {
+    "porque": "Los microbios del crudo pasan al cocinado por utensilios, superficies y manos. Separarlos lo evita.",
+    "descartes": {
+     "b": "Las bacterias no se ven: una tabla que parece limpia puede llevarlas.",
+     "c": "Cocinar juntos crudos y listos para comer facilita el paso de microbios.",
+     "d": "En el mismo recipiente los crudos contaminan los cocinados."
+    },
+    "truco": "Crudo y cocinado, cada uno con lo suyo."
+   }
+  },
+  {
+   "id": "t24-p001",
+   "tema": "correctos",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "¿Cuál de estos NO es uno de los cinco correctos clásicos de la administración de medicamentos?",
+   "opciones": {
+    "a": "Paciente correcto.",
+    "b": "Vía correcta.",
+    "c": "Hora correcta.",
+    "d": "Turno correcto."
+   },
+   "correcta": "d",
+   "explicacion": "Los cinco correctos clásicos son paciente, fármaco, dosis, vía y hora.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-correctos",
+   "ideas": {
+    "a": "t24-olvida-paciente",
+    "b": "t24-solo-farmaco-dosis",
+    "c": "t24-solo-farmaco-dosis"
+   },
+   "leccion": {
+    "porque": "Los cinco correctos clásicos son paciente, fármaco, dosis, vía y hora. El turno de trabajo no es una comprobación sobre el medicamento.",
+    "descartes": {
+     "a": "El paciente correcto es el primero de los cinco.",
+     "b": "La vía correcta es uno de los cinco: la misma dosis por otra vía puede ser peligrosa.",
+     "c": "La hora correcta es uno de los cinco: respeta la pauta."
+    },
+    "truco": "Quién, qué, cuánto, por dónde y cuándo."
+   }
+  },
+  {
+   "id": "t24-p002",
+   "tema": "correctos",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "Antes de dar la medicación oral, la forma más segura de identificar al paciente es:",
+   "opciones": {
+    "a": "Pedirle que diga su nombre y apellidos y comprobar su pulsera identificativa.",
+    "b": "Comprobar el número de habitación y de cama.",
+    "c": "Preguntarle «¿Es usted el señor García?».",
+    "d": "No hace falta si ya se le conoce de otros días."
+   },
+   "correcta": "a",
+   "explicacion": "Se identifica a la persona con datos propios (nombre y apellidos, fecha de nacimiento) y la pulsera.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-correctos",
+   "ideas": {
+    "b": "t24-identificar-por-contexto",
+    "c": "t24-identificar-por-contexto",
+    "d": "t24-olvida-paciente"
+   },
+   "leccion": {
+    "porque": "Se identifica a la persona con datos propios (nombre y apellidos, fecha de nacimiento) y la pulsera. Pedir que diga su nombre evita el «sí» automático.",
+    "descartes": {
+     "b": "La cama es un sitio: los pacientes cambian de cama.",
+     "c": "A una pregunta cerrada se puede responder «sí» por error.",
+     "d": "Se comprueba siempre: es el primer correcto."
+    },
+    "truco": "La cama no tiene nombre."
+   }
+  },
+  {
+   "id": "t24-p003",
+   "tema": "farmacocinetica",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "El estudio de la liberación, absorción, distribución, metabolismo y excreción de un fármaco corresponde a la:",
+   "opciones": {
+    "a": "Farmacocinética.",
+    "b": "Farmacodinamia.",
+    "c": "Farmacovigilancia.",
+    "d": "Farmacopea."
+   },
+   "correcta": "a",
+   "explicacion": "La farmacocinética sigue el recorrido del fármaco por el organismo, resumido en LADME..",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de conceptos de farmacología"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-farmacologia",
+   "ideas": {
+    "b": "t24-cinetica-dinamica",
+    "c": "t24-otra-rama",
+    "d": "t24-otra-rama"
+   },
+   "leccion": {
+    "porque": "La farmacocinética sigue el recorrido del fármaco por el organismo, resumido en LADME.",
+    "descartes": {
+     "b": "La farmacodinamia estudia lo que el fármaco hace (su acción), no su recorrido.",
+     "c": "La farmacovigilancia vigila las reacciones adversas.",
+     "d": "La farmacopea es el código oficial de calidad de los medicamentos."
+    },
+    "truco": "Cinética, el viaje."
+   }
+  },
+  {
+   "id": "t24-p004",
+   "tema": "farmacodinamia",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "La rama de la farmacología que estudia el mecanismo de acción de los fármacos y sus efectos en el organismo es la:",
+   "opciones": {
+    "a": "Farmacodinamia.",
+    "b": "Farmacocinética.",
+    "c": "Farmacopea.",
+    "d": "Farmacovigilancia."
+   },
+   "correcta": "a",
+   "explicacion": "La farmacodinamia estudia lo que el fármaco hace en el organismo: dónde actúa, cómo y con qué efecto..",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de conceptos de farmacología"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-farmacologia",
+   "ideas": {
+    "b": "t24-cinetica-dinamica",
+    "c": "t24-otra-rama",
+    "d": "t24-otra-rama"
+   },
+   "leccion": {
+    "porque": "La farmacodinamia estudia lo que el fármaco hace en el organismo: dónde actúa, cómo y con qué efecto.",
+    "descartes": {
+     "b": "La farmacocinética estudia lo que el organismo hace con el fármaco: su recorrido.",
+     "c": "La farmacopea fija la calidad de los medicamentos.",
+     "d": "La farmacovigilancia vigila la seguridad tras su uso."
+    },
+    "truco": "Dinamia, la acción."
+   }
+  },
+  {
+   "id": "t24-p005",
+   "tema": "interacciones",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "Tomar un medicamento con un alimento que modifica su efecto es un ejemplo de:",
+   "opciones": {
+    "a": "Interacción.",
+    "b": "Efecto secundario.",
+    "c": "Nada: los alimentos no modifican el efecto de los medicamentos.",
+    "d": "Reacción adversa por sobredosis."
+   },
+   "correcta": "a",
+   "explicacion": "Hay interacción cuando otra sustancia (fármaco, alimento o planta) modifica el efecto de un medicamento..",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de conceptos de farmacología"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-efectos",
+   "ideas": {
+    "b": "t24-interaccion-es-efecto-adverso",
+    "c": "t24-interaccion-solo-farmacos",
+    "d": "t24-interaccion-es-efecto-adverso"
+   },
+   "leccion": {
+    "porque": "Hay interacción cuando otra sustancia (fármaco, alimento o planta) modifica el efecto de un medicamento.",
+    "descartes": {
+     "b": "Un efecto secundario lo produce el fármaco solo, sin otra sustancia.",
+     "c": "Los alimentos sí interaccionan: por eso hay pautas en ayunas o con comida.",
+     "d": "No hay más dosis: hay otra sustancia que cambia el efecto."
+    },
+    "truco": "Fármaco, alimento o planta: todo interacciona."
+   }
+  },
+  {
+   "id": "t24-p006",
+   "tema": "alergia",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "¿Qué rasgo es propio de una reacción alérgica a un medicamento?",
+   "opciones": {
+    "a": "Puede aparecer con una dosis pequeña y no se puede prever.",
+    "b": "Solo aparece con dosis muy altas.",
+    "c": "Solo ocurre con medicamentos nuevos o en ensayo.",
+    "d": "Desaparece sola aunque se siga administrando el fármaco."
+   },
+   "correcta": "a",
+   "explicacion": "La alergia es una respuesta inmunitaria, impredecible e independiente de la dosis..",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de conceptos de farmacología"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-efectos",
+   "ideas": {
+    "b": "t24-alergia-dosis",
+    "c": "t24-alergia-experimental",
+    "d": "t24-alergia-pasa-sola"
+   },
+   "leccion": {
+    "porque": "La alergia es una respuesta inmunitaria, impredecible e independiente de la dosis.",
+    "descartes": {
+     "b": "Depender de la dosis es típico de los efectos secundarios previsibles, no de la alergia.",
+     "c": "Puede pasar con cualquier fármaco, como la penicilina.",
+     "d": "Mientras se siga dando, la reacción puede empeorar: se suspende y se avisa."
+    },
+    "truco": "Alergia: no importa cuánto, importa quién."
+   }
+  },
+  {
+   "id": "t24-p007",
+   "tema": "digestivos",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "A un paciente con estreñimiento se le pautará un:",
+   "opciones": {
+    "a": "Laxante.",
+    "b": "Antidiarreico.",
+    "c": "Carminativo.",
+    "d": "Antiácido."
+   },
+   "correcta": "a",
+   "explicacion": "El laxante facilita la evacuación de las heces..",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de conceptos de farmacología"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-grupos",
+   "ideas": {
+    "b": "t24-laxante-antidiarreico",
+    "c": "t24-digestivos-intercambiables",
+    "d": "t24-digestivos-intercambiables"
+   },
+   "leccion": {
+    "porque": "El laxante facilita la evacuación de las heces.",
+    "descartes": {
+     "b": "El antidiarreico frena el intestino: empeoraría el estreñimiento.",
+     "c": "El carminativo actúa sobre los gases.",
+     "d": "El antiácido neutraliza el ácido del estómago."
+    },
+    "truco": "Laxante suelta; antidiarreico frena."
+   }
+  },
+  {
+   "id": "t24-p008",
+   "tema": "digestivos",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "Los fármacos que se emplean para frenar la diarrea se denominan:",
+   "opciones": {
+    "a": "Antidiarreicos.",
+    "b": "Laxantes.",
+    "c": "Carminativos.",
+    "d": "Antieméticos."
+   },
+   "correcta": "a",
+   "explicacion": "El antidiarreico reduce la frecuencia y la cantidad de las deposiciones..",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de conceptos de farmacología"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-grupos",
+   "ideas": {
+    "b": "t24-laxante-antidiarreico",
+    "c": "t24-digestivos-intercambiables",
+    "d": "t24-digestivos-intercambiables"
+   },
+   "leccion": {
+    "porque": "El antidiarreico reduce la frecuencia y la cantidad de las deposiciones.",
+    "descartes": {
+     "b": "El laxante hace lo contrario: facilita la evacuación.",
+     "c": "El carminativo evita y expulsa los gases.",
+     "d": "El antiemético previene náuseas y vómitos."
+    },
+    "truco": "Lee el nombre: dice para qué es."
+   }
+  },
+  {
+   "id": "t24-p009",
+   "tema": "via_sublingual",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "Un comprimido por vía sublingual se administra:",
+   "opciones": {
+    "a": "Colocándolo debajo de la lengua y dejándolo disolver, sin tragarlo.",
+    "b": "Tragándolo con un vaso de agua.",
+    "c": "Masticándolo y tragándolo después.",
+    "d": "Disolviéndolo antes en un vaso de agua."
+   },
+   "correcta": "a",
+   "explicacion": "Se absorbe por la mucosa de debajo de la lengua, rápido y sin pasar antes por el hígado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de vías de administración"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-vias",
+   "ideas": {
+    "b": "t24-sublingual-tragar",
+    "c": "t24-sublingual-tragar",
+    "d": "t24-sublingual-tragar"
+   },
+   "leccion": {
+    "porque": "Se absorbe por la mucosa de debajo de la lengua, rápido y sin pasar antes por el hígado. Si se traga, se pierde esa vía.",
+    "descartes": {
+     "b": "Tragarlo lo convierte en vía oral y se pierde la absorción por la mucosa.",
+     "c": "Masticarlo y tragarlo también lo lleva al estómago.",
+     "d": "Disolverlo en agua y beberlo es vía oral, no sublingual."
+    },
+    "truco": "Debajo de la lengua, quieto y sin agua."
+   }
+  },
+  {
+   "id": "t24-p010",
+   "tema": "via_parenteral",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "El ángulo de inserción de la aguja en una inyección intramuscular es de:",
+   "opciones": {
+    "a": "90°.",
+    "b": "45°.",
+    "c": "10 a 15°.",
+    "d": "La aguja se introduce paralela a la piel."
+   },
+   "correcta": "a",
+   "explicacion": "Para llegar al músculo, la vía más profunda de las tres, la aguja entra perpendicular a la piel..",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de vías de administración"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-vias",
+   "ideas": {
+    "b": "t24-angulos-vias",
+    "c": "t24-angulos-vias",
+    "d": "t24-angulos-vias"
+   },
+   "leccion": {
+    "porque": "Para llegar al músculo, la vía más profunda de las tres, la aguja entra perpendicular a la piel.",
+    "descartes": {
+     "b": "45° es el ángulo habitual de la subcutánea.",
+     "c": "10 a 15° es el de la intradérmica.",
+     "d": "Paralela no se llega al músculo."
+    },
+    "truco": "Más hondo, más vertical."
+   }
+  },
+  {
+   "id": "t24-p011",
+   "tema": "formas_farmaceuticas",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "Un paciente con dificultad para tragar tiene pautado un comprimido de liberación prolongada. Lo correcto es:",
+   "opciones": {
+    "a": "No triturarlo y avisar a enfermería para que se valore otra forma farmacéutica.",
+    "b": "Triturarlo y mezclarlo con agua.",
+    "c": "Partirlo por la mitad para que lo trague mejor.",
+    "d": "Disolverlo en agua caliente."
+   },
+   "correcta": "a",
+   "explicacion": "Las formas de liberación prolongada liberan el fármaco poco a poco.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de vías de administración"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-vias",
+   "ideas": {
+    "b": "t24-triturar-todo",
+    "c": "t24-triturar-todo",
+    "d": "t24-triturar-todo"
+   },
+   "leccion": {
+    "porque": "Las formas de liberación prolongada liberan el fármaco poco a poco. Romperlas libera toda la dosis de golpe.",
+    "descartes": {
+     "b": "Triturarlo destruye la liberación lenta: riesgo de toxicidad.",
+     "c": "Partirlo también puede romper el sistema de liberación.",
+     "d": "Disolverlo rompe igualmente la forma retard."
+    },
+    "truco": "Retard o entérico: no se tritura sin consultar."
+   }
+  },
+  {
+   "id": "t24-p012",
+   "tema": "via_oral",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "Al administrar la medicación oral a un paciente encamado, el TCAE debe:",
+   "opciones": {
+    "a": "Incorporarlo y quedarse hasta comprobar que la ha tragado.",
+    "b": "Dejarla en la mesilla para que la tome después de comer.",
+    "c": "Dársela al acompañante para que se la dé más tarde.",
+    "d": "Dársela tumbado boca arriba para que no se mueva."
+   },
+   "correcta": "a",
+   "explicacion": "Se da con el paciente incorporado y se comprueba que la toma antes de registrarla..",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de vías de administración"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-vias",
+   "ideas": {
+    "b": "t24-dejar-mesilla",
+    "c": "t24-dejar-mesilla",
+    "d": "t24-postura-tumbado"
+   },
+   "leccion": {
+    "porque": "Se da con el paciente incorporado y se comprueba que la toma antes de registrarla.",
+    "descartes": {
+     "b": "En la mesilla nadie garantiza que la tome ni cuándo.",
+     "c": "El acompañante no es quien administra ni registra.",
+     "d": "Tumbado aumenta el riesgo de atragantamiento."
+    },
+    "truco": "Ver tragar, luego registrar."
+   }
+  },
+  {
+   "id": "t24-p013",
+   "tema": "funciones_tcae",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "Por indicación del personal de enfermería, el TCAE puede administrar medicamentos por vía:",
+   "opciones": {
+    "a": "Oral y rectal.",
+    "b": "Intramuscular.",
+    "c": "Intravenosa.",
+    "d": "Subcutánea."
+   },
+   "correcta": "a",
+   "explicacion": "El TCAE administra medicación por vía oral y rectal por indicación de enfermería, con exclusión de la vía parenteral..",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de vías de administración"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-vias",
+   "ideas": {
+    "b": "t24-tcae-parenteral",
+    "c": "t24-tcae-parenteral",
+    "d": "t24-tcae-parenteral"
+   },
+   "leccion": {
+    "porque": "El TCAE administra medicación por vía oral y rectal por indicación de enfermería, con exclusión de la vía parenteral.",
+    "descartes": {
+     "b": "La intramuscular es parenteral: no corresponde al TCAE.",
+     "c": "La intravenosa es parenteral: no corresponde al TCAE.",
+     "d": "La subcutánea es parenteral: no corresponde al TCAE."
+    },
+    "truco": "TCAE: boca y recto, nunca aguja."
+   }
+  },
+  {
+   "id": "t24-p014",
+   "tema": "termolabiles",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "El termómetro de la nevera de medicación de la planta marca 12 °C. ¿Qué haces?",
+   "opciones": {
+    "a": "Avisar a enfermería: los termolábiles deben estar entre 2 y 8 °C.",
+    "b": "Nada: mientras esté por debajo de 15 °C es frío suficiente.",
+    "c": "Pasar las vacunas al congelador para asegurarlas.",
+    "d": "Nada: solo es un problema si los medicamentos se congelan."
+   },
+   "correcta": "a",
+   "explicacion": "Los termolábiles se conservan entre 2 y 8 °C.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de conservación y almacenaje"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-conservacion",
+   "ideas": {
+    "b": "t24-termolabil-rango",
+    "c": "t24-termolabil-rango",
+    "d": "t24-termolabil-rango"
+   },
+   "leccion": {
+    "porque": "Los termolábiles se conservan entre 2 y 8 °C. Fuera de ese intervalo hay que avisar para valorar si siguen siendo útiles.",
+    "descartes": {
+     "b": "15 °C está fuera del intervalo de 2 a 8 °C.",
+     "c": "Congelar también estropea vacunas e insulinas.",
+     "d": "El calor también los degrada, no solo la congelación."
+    },
+    "truco": "Del 2 al 8: ni hielo ni calor."
+   }
+  },
+  {
+   "id": "t24-p015",
+   "tema": "fotosensibles",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "Un medicamento fotosensible debe guardarse:",
+   "opciones": {
+    "a": "En su envase original, protegido de la luz.",
+    "b": "Fuera del envase, en un recipiente transparente para verlo bien.",
+    "c": "Cerca de una ventana, donde haya buena luz.",
+    "d": "Siempre en el congelador."
+   },
+   "correcta": "a",
+   "explicacion": "La luz degrada los fotosensibles: se conservan en su envase original y a resguardo de la luz..",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de conservación y almacenaje"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-conservacion",
+   "ideas": {
+    "b": "t24-sacar-blister",
+    "c": "t24-fotosensible-mejora",
+    "d": "t24-termolabil-rango"
+   },
+   "leccion": {
+    "porque": "La luz degrada los fotosensibles: se conservan en su envase original y a resguardo de la luz.",
+    "descartes": {
+     "b": "Fuera del envase pierde identificación y protección.",
+     "c": "La luz es justo lo que lo estropea.",
+     "d": "Fotosensible no es termolábil; y congelar estropea muchos medicamentos."
+    },
+    "truco": "Foto-sensible: la luz le hace daño."
+   }
+  },
+  {
+   "id": "t24-p016",
+   "tema": "reposicion",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "Al reponer el botiquín de la planta, los envases recién recibidos se colocan:",
+   "opciones": {
+    "a": "Detrás de los que caducan antes.",
+    "b": "Delante, donde quedan más a mano.",
+    "c": "Mezclados: el orden da igual si no han caducado.",
+    "d": "Encima de los antiguos, en el mismo hueco."
+   },
+   "correcta": "a",
+   "explicacion": "Lo que caduca antes se coloca delante para que se gaste primero..",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de conservación y almacenaje"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-caducidad",
+   "ideas": {
+    "b": "t24-fifo",
+    "c": "t24-fifo",
+    "d": "t24-fifo"
+   },
+   "leccion": {
+    "porque": "Lo que caduca antes se coloca delante para que se gaste primero.",
+    "descartes": {
+     "b": "Si lo nuevo va delante, lo antiguo se queda atrás hasta caducar.",
+     "c": "Sin orden, lo que caduca antes puede quedar olvidado.",
+     "d": "Encima tapa los antiguos, que acaban caducando."
+    },
+    "truco": "Lo que caduca antes, delante."
+   }
+  },
+  {
+   "id": "t24-p017",
+   "tema": "caducados",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "Encuentras en la planta un medicamento caducado con buen aspecto. ¿Qué haces?",
+   "opciones": {
+    "a": "Retirarlo al contenedor habilitado del centro.",
+    "b": "Usarlo si no ha pasado mucho tiempo, porque tiene buen aspecto.",
+    "c": "Tirarlo a la basura común.",
+    "d": "Llevarlo al punto SIGRE de una farmacia."
+   },
+   "correcta": "a",
+   "explicacion": "Un caducado no se usa y se retira al contenedor del centro, sin el cartonaje..",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de conservación y almacenaje"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-caducidad",
+   "ideas": {
+    "b": "t24-caducidad-margen",
+    "c": "t24-caducados-basura",
+    "d": "t24-caducados-sigre"
+   },
+   "leccion": {
+    "porque": "Un caducado no se usa y se retira al contenedor del centro, sin el cartonaje.",
+    "descartes": {
+     "b": "La pérdida de eficacia no se ve: la fecha manda.",
+     "c": "Los medicamentos no van a la basura común.",
+     "d": "SIGRE es para los domicilios, no para los centros sanitarios."
+    },
+    "truco": "Caducado es caducado."
+   }
+  },
+  {
+   "id": "t24-p018",
+   "tema": "alto_riesgo",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "Que un medicamento se considere «de alto riesgo» significa que:",
+   "opciones": {
+    "a": "Si hay un error en su uso, el daño al paciente puede ser grave.",
+    "b": "Con él se cometen más errores que con los demás.",
+    "c": "Es muy caro y hay que controlar su gasto.",
+    "d": "Solo puede usarse en cuidados intensivos."
+   },
+   "correcta": "a",
+   "explicacion": "Son los que, usados incorrectamente, pueden causar daños graves o mortales.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Recomendaciones para el uso seguro de los medicamentos de alto riesgo",
+    "organismo": "Ministerio de Sanidad e ISMP-España",
+    "fecha": "2023",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/practicasSeguras/usoSeguroMedicamentos/docs/Recomendaciones__para_el_Uso_Seguro_Medicamentos_Alto_Riesgo-_2023.pdf"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-alto-riesgo",
+   "ideas": {
+    "b": "t24-alto-riesgo-frecuente",
+    "c": "t24-alto-riesgo-caro",
+    "d": "t24-alto-riesgo-caro"
+   },
+   "leccion": {
+    "porque": "Son los que, usados incorrectamente, pueden causar daños graves o mortales. No es que se falle más, sino que el fallo hace más daño.",
+    "descartes": {
+     "b": "Los errores no son necesariamente más frecuentes; sí más graves.",
+     "c": "El riesgo es para el paciente, no para el presupuesto.",
+     "d": "Se usan en cualquier unidad: insulinas, anticoagulantes, opioides…"
+    },
+    "truco": "Alto riesgo: el error hace mucho daño."
+   }
+  },
+  {
+   "id": "t24-p019",
+   "tema": "estrecho_margen",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "Un medicamento de estrecho margen terapéutico es aquel en que:",
+   "opciones": {
+    "a": "La dosis eficaz y la dosis tóxica están muy próximas.",
+    "b": "Solo se dispensa con un análisis de sangre de las últimas 24 horas.",
+    "c": "Se guarda en la caja fuerte como un estupefaciente.",
+    "d": "Se puede cambiar por cualquier genérico sin consultar."
+   },
+   "correcta": "a",
+   "explicacion": "Hay poco margen entre la dosis que cura y la que intoxica.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Medicamentos no sustituibles",
+    "organismo": "Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
+    "fecha": "consultada el 2026-12-02",
+    "url": "https://www.aemps.gob.es/medicamentos-de-uso-humano/medicamentos-no-sustituibles/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-alto-riesgo",
+   "ideas": {
+    "b": "t24-estrecho-margen-medidas",
+    "c": "t24-estrecho-margen-medidas",
+    "d": "t24-estrecho-sustituible"
+   },
+   "leccion": {
+    "porque": "Hay poco margen entre la dosis que cura y la que intoxica. Por eso no se sustituye sin autorización del prescriptor.",
+    "descartes": {
+     "b": "No se exige un análisis para dispensarlo.",
+     "c": "La caja fuerte es para los estupefacientes.",
+     "d": "Es justo lo contrario: no se sustituye sin el médico."
+    },
+    "truco": "Margen estrecho: no se cambia la marca sin el médico."
+   }
+  },
+  {
+   "id": "t24-p020",
+   "tema": "tarjeta_amarilla",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "Para notificar una reacción adversa mediante el sistema de tarjeta amarilla:",
+   "opciones": {
+    "a": "Basta con sospechar que la ha causado el medicamento.",
+    "b": "Hay que tener confirmado que la causó el medicamento.",
+    "c": "Solo se notifican las reacciones graves.",
+    "d": "Solo puede notificar el médico que lo prescribió."
+   },
+   "correcta": "a",
+   "explicacion": "La notificación espontánea recoge sospechas.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Información para las notificaciones de sospechas de reacciones adversas a medicamentos por parte de profesionales sanitarios",
+    "organismo": "AEMPS",
+    "fecha": "consultada el 2026-12-02",
+    "url": "https://www.aemps.gob.es/medicamentos-de-uso-humano/farmacovigilancia-de-medicamentos-de-uso-humano/notificacion-de-sospechas-de-reacciones-adversas-a-medicamentos-ram-de-uso-humano/notificasospechas-ram-profsanitarios/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-farmacovigilancia",
+   "ideas": {
+    "b": "t24-solo-graves-confirmadas",
+    "c": "t24-solo-graves-confirmadas",
+    "d": "t24-fv-solo-medico"
+   },
+   "leccion": {
+    "porque": "La notificación espontánea recoge sospechas. Se priorizan las graves y las inesperadas, pero cualquiera se puede notificar.",
+    "descartes": {
+     "b": "No hace falta confirmarlo: se notifican sospechas.",
+     "c": "Se priorizan las graves, pero las no graves también se pueden notificar.",
+     "d": "Notifican todos los profesionales sanitarios y los ciudadanos."
+    },
+    "truco": "Ante la duda, se notifica."
+   }
+  },
+  {
+   "id": "t24-p021",
+   "tema": "quien_notifica",
+   "subtema": "",
+   "materia": 24,
+   "enunciado": "En España pueden notificar sospechas de reacciones adversas a medicamentos:",
+   "opciones": {
+    "a": "Los profesionales sanitarios y también los ciudadanos.",
+    "b": "Solo los médicos.",
+    "c": "Solo los laboratorios fabricantes.",
+    "d": "Solo los farmacéuticos."
+   },
+   "correcta": "a",
+   "explicacion": "Notifican todos los profesionales sanitarios y los ciudadanos, al centro autonómico o en notificaRAM..",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Información para las notificaciones de sospechas de reacciones adversas a medicamentos por parte de ciudadanos",
+    "organismo": "AEMPS",
+    "fecha": "consultada el 2026-12-02",
+    "url": "https://www.aemps.gob.es/ciudadania/informacion-para-las-notificaciones-de-sospechas-de-reacciones-adversas-a-medicamentos-por-parte-de-ciudadanos/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t24-farmacovigilancia",
+   "ideas": {
+    "b": "t24-fv-solo-medico",
+    "c": "t24-fv-solo-medico",
+    "d": "t24-fv-solo-medico"
+   },
+   "leccion": {
+    "porque": "Notifican todos los profesionales sanitarios y los ciudadanos, al centro autonómico o en notificaRAM.",
+    "descartes": {
+     "b": "No solo los médicos: también enfermería, TCAE, farmacia…",
+     "c": "Los laboratorios tienen sus obligaciones, pero no son los únicos.",
+     "d": "No solo farmacéuticos."
+    },
+    "truco": "Cualquiera que la vea, la cuenta."
+   }
+  },
+  {
+   "id": "t25-p001",
+   "tema": "registros_graficos",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "El registro gráfico de la actividad eléctrica de los músculos esqueléticos se denomina:",
+   "opciones": {
+    "a": "Electromiograma.",
+    "b": "Electrocardiograma.",
+    "c": "Electroencefalograma.",
+    "d": "Ecografía muscular."
+   },
+   "correcta": "a",
+   "explicacion": "Mio es músculo: electromiograma.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: pruebas funcionales y registros gráficos"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "b": "t25-mio-es-corazon",
+    "c": "t25-electro-intercambiables",
+    "d": "t25-ecg-imagen"
+   },
+   "leccion": {
+    "porque": "Electro (actividad eléctrica), mio (músculo), grama (registro gráfico). Es el electromiograma.",
+    "descartes": {
+     "b": "Cardio es corazón: el electrocardiograma registra el corazón, no los músculos esqueléticos.",
+     "c": "Encéfalo es cerebro: el electroencefalograma registra la actividad cerebral.",
+     "d": "La ecografía da una imagen con ultrasonidos; no registra actividad eléctrica."
+    },
+    "truco": "Lee la palabra por el medio: mio, músculo."
+   }
+  },
+  {
+   "id": "t25-p002",
+   "tema": "gasometria",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "¿Qué prueba requiere una punción arterial, normalmente en la arteria radial?",
+   "opciones": {
+    "a": "Gasometría arterial.",
+    "b": "Espirometría.",
+    "c": "Pulsioximetría.",
+    "d": "Prueba de esfuerzo."
+   },
+   "correcta": "a",
+   "explicacion": "La gasometría arterial analiza sangre de una arteria.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: pruebas funcionales y registros gráficos"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "b": "t25-gaso-espiro",
+    "c": "t25-pulsioximetria-gasometria",
+    "d": "t25-gaso-espiro"
+   },
+   "leccion": {
+    "porque": "La gasometría arterial mide oxígeno, dióxido de carbono y equilibrio ácido-base en sangre arterial; por eso necesita punción, habitualmente en la radial.",
+    "descartes": {
+     "b": "En la espirometría el paciente sopla por una boquilla; no hay punción.",
+     "c": "El pulsioxímetro estima la saturación a través del dedo, sin pinchar.",
+     "d": "La prueba de esfuerzo registra el ECG y la tensión durante el ejercicio; no pincha una arteria."
+    },
+    "truco": "Gaso: te pinchan la arteria."
+   }
+  },
+  {
+   "id": "t25-p003",
+   "tema": "ecg",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "El electrocardiograma registra:",
+   "opciones": {
+    "a": "La actividad eléctrica del corazón.",
+    "b": "Una imagen de las cavidades cardiacas obtenida con ultrasonidos.",
+    "c": "La actividad eléctrica de los músculos esqueléticos.",
+    "d": "Los volúmenes de aire que movilizan los pulmones."
+   },
+   "correcta": "a",
+   "explicacion": "Electro-cardio-grama: actividad eléctrica del corazón.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: pruebas funcionales y registros gráficos"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "b": "t25-ecg-imagen",
+    "c": "t25-mio-es-corazon",
+    "d": "t25-gaso-espiro"
+   },
+   "leccion": {
+    "porque": "El ECG recoge con electrodos la actividad eléctrica del corazón y la dibuja en papel o pantalla.",
+    "descartes": {
+     "b": "Eso es la ecocardiografía, una prueba de imagen.",
+     "c": "Eso es el electromiograma: mio es músculo esquelético.",
+     "d": "Eso es la espirometría."
+    },
+    "truco": "Electro = corriente en líneas. Eco = imagen."
+   }
+  },
+  {
+   "id": "t25-p004",
+   "tema": "espirometria",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "La espirometría mide:",
+   "opciones": {
+    "a": "Los volúmenes y flujos de aire que mueve el pulmón.",
+    "b": "La concentración de oxígeno y dióxido de carbono en sangre arterial.",
+    "c": "La saturación de oxígeno con una pinza en el dedo.",
+    "d": "La actividad eléctrica del diafragma."
+   },
+   "correcta": "a",
+   "explicacion": "Espiro: el paciente sopla.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: pruebas funcionales y registros gráficos"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "b": "t25-gaso-espiro",
+    "c": "t25-pulsioximetria-gasometria",
+    "d": "t25-electro-intercambiables"
+   },
+   "leccion": {
+    "porque": "La espirometría mide la capacidad de ventilación pulmonar: el paciente sopla por una boquilla y se registran volúmenes y flujos.",
+    "descartes": {
+     "b": "Eso es la gasometría arterial, con punción.",
+     "c": "Eso es la pulsioximetría.",
+     "d": "La espirometría no registra actividad eléctrica: mide aire."
+    },
+    "truco": "Espiro: soplas."
+   }
+  },
+  {
+   "id": "t25-p005",
+   "tema": "toracocentesis",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "La extracción de líquido de la cavidad pleural mediante punción se denomina:",
+   "opciones": {
+    "a": "Toracocentesis.",
+    "b": "Paracentesis.",
+    "c": "Pericardiocentesis.",
+    "d": "Artrocentesis."
+   },
+   "correcta": "a",
+   "explicacion": "Toraco: tórax y pleura.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: punciones y toma de muestras"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "b": "t25-para-es-torax",
+    "c": "t25-centesis-cavidad",
+    "d": "t25-centesis-cavidad"
+   },
+   "leccion": {
+    "porque": "La pleura está en el tórax: toracocentesis.",
+    "descartes": {
+     "b": "La paracentesis saca líquido del peritoneo, en el abdomen.",
+     "c": "La pericardiocentesis saca líquido del pericardio, alrededor del corazón.",
+     "d": "La artrocentesis saca líquido de una articulación."
+    },
+    "truco": "Prefijo = cavidad."
+   }
+  },
+  {
+   "id": "t25-p006",
+   "tema": "paaf",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "La punción-aspiración con aguja fina (PAAF) se utiliza para obtener:",
+   "opciones": {
+    "a": "Células para un estudio citológico.",
+    "b": "Grandes volúmenes de líquido para aliviar al paciente.",
+    "c": "Un órgano entero extirpado en quirófano.",
+    "d": "Una muestra de sangre para un hemograma."
+   },
+   "correcta": "a",
+   "explicacion": "Aguja fina, muestra de células.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: punciones y toma de muestras"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "b": "t25-paaf-evacua",
+    "c": "t25-extirpar-es-puncion",
+    "d": "t25-laboratorio-sangre"
+   },
+   "leccion": {
+    "porque": "La PAAF obtiene con una aguja fina unas pocas células de un nódulo o lesión para estudiarlas en una citología.",
+    "descartes": {
+     "b": "Para evacuar líquido están las -centesis, como la paracentesis.",
+     "c": "Extirpar es cirugía (-ectomía), no punción.",
+     "d": "El hemograma se hace con sangre venosa, no con una PAAF."
+    },
+    "truco": "Aguja fina, muestra fina."
+   }
+  },
+  {
+   "id": "t25-p007",
+   "tema": "citologia_biopsia",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "¿Qué diferencia una citología de una biopsia?",
+   "opciones": {
+    "a": "La citología estudia células sueltas; la biopsia, un fragmento de tejido.",
+    "b": "Son la misma prueba con distinto nombre.",
+    "c": "La citología solo estudia células de la sangre.",
+    "d": "La biopsia siempre exige extirpar el órgano entero."
+   },
+   "correcta": "a",
+   "explicacion": "Cito = células sueltas; biopsia = tejido.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: punciones y toma de muestras"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "b": "t25-citologia-biopsia",
+    "c": "t25-laboratorio-sangre",
+    "d": "t25-extirpar-es-puncion"
+   },
+   "leccion": {
+    "porque": "Cito significa célula. La citología mira células sueltas de secreciones, líquidos o superficies; la biopsia mira un fragmento de tejido con su estructura.",
+    "descartes": {
+     "b": "No son lo mismo: cambia lo que se estudia, células sueltas o tejido.",
+     "c": "Las células de la sangre se estudian en el hemograma; la citología estudia secreciones, líquidos y superficies.",
+     "d": "Muchas biopsias se toman con aguja o endoscopio; no hace falta quitar el órgano."
+    },
+    "truco": "Cito = células sueltas. Biopsia = trozo de tejido."
+   }
+  },
+  {
+   "id": "t25-p008",
+   "tema": "puncion_lumbar",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "Mediante la punción lumbar se obtiene:",
+   "opciones": {
+    "a": "Líquido cefalorraquídeo.",
+    "b": "Líquido pleural.",
+    "c": "Líquido peritoneal.",
+    "d": "Líquido sinovial."
+   },
+   "correcta": "a",
+   "explicacion": "Lumbar: canal raquídeo, líquido cefalorraquídeo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: punciones y toma de muestras"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "b": "t25-centesis-cavidad",
+    "c": "t25-para-es-torax",
+    "d": "t25-centesis-cavidad"
+   },
+   "leccion": {
+    "porque": "La punción lumbar entra en el canal raquídeo a la altura lumbar y obtiene líquido cefalorraquídeo.",
+    "descartes": {
+     "b": "El líquido pleural se obtiene con una toracocentesis.",
+     "c": "El líquido peritoneal se obtiene con una paracentesis.",
+     "d": "El líquido sinovial se obtiene con una artrocentesis."
+    },
+    "truco": "Cada cavidad, su punción."
+   }
+  },
+  {
+   "id": "t25-p009",
+   "tema": "gammagrafia",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "La gammagrafía obtiene imágenes a partir de:",
+   "opciones": {
+    "a": "Un isótopo radiactivo administrado al paciente, cuya radiación capta una gammacámara.",
+    "b": "Rayos X y contraste baritado.",
+    "c": "Ultrasonidos.",
+    "d": "Un campo magnético."
+   },
+   "correcta": "a",
+   "explicacion": "Gamma: isótopo y gammacámara.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: técnicas de imagen"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "b": "t25-fuente-imagen",
+    "c": "t25-fuente-imagen",
+    "d": "t25-fuente-imagen"
+   },
+   "leccion": {
+    "porque": "En la gammagrafía se administra un isótopo radiactivo que se fija en el órgano; la gammacámara capta la radiación que emite.",
+    "descartes": {
+     "b": "Rayos X con contraste es una radiografía con contraste.",
+     "c": "Los ultrasonidos son de la ecografía.",
+     "d": "El campo magnético es de la resonancia."
+    },
+    "truco": "Isótopo: gamma."
+   }
+  },
+  {
+   "id": "t25-p010",
+   "tema": "resonancia",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "Antes de una resonancia magnética hay que:",
+   "opciones": {
+    "a": "Retirar los objetos metálicos y preguntar si lleva marcapasos, implantes o prótesis.",
+    "b": "Proteger al paciente con un delantal plomado.",
+    "c": "Darle bario oral en todos los casos.",
+    "d": "Colocar electrodos en el tórax."
+   },
+   "correcta": "a",
+   "explicacion": "La RM es un imán: fuera el metal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: técnicas de imagen"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "b": "t25-rm-radiacion",
+    "c": "t25-rm-radiacion",
+    "d": "t25-ecg-imagen"
+   },
+   "leccion": {
+    "porque": "La resonancia usa un imán muy potente. El metal puede moverse, calentarse o alterar marcapasos e implantes.",
+    "descartes": {
+     "b": "El plomo protege de los rayos X, y la resonancia no los usa.",
+     "c": "El bario es un contraste de radiología digestiva; la RM no lo pide en todos los casos.",
+     "d": "Los electrodos en el tórax son del electrocardiograma."
+    },
+    "truco": "Magnética = imán = fuera el metal."
+   }
+  },
+  {
+   "id": "t25-p011",
+   "tema": "urografia",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "La urografía intravenosa estudia:",
+   "opciones": {
+    "a": "Los riñones y las vías urinarias con contraste yodado intravenoso.",
+    "b": "Los vasos sanguíneos de una extremidad.",
+    "c": "La vesícula y las vías biliares.",
+    "d": "El útero y las trompas."
+   },
+   "correcta": "a",
+   "explicacion": "Uro: vía urinaria.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: técnicas de imagen"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "b": "t25-raices-contraste",
+    "c": "t25-raices-contraste",
+    "d": "t25-raices-contraste"
+   },
+   "leccion": {
+    "porque": "Uro es orina: el contraste yodado se inyecta en vena, el riñón lo elimina y dibuja riñones, uréteres y vejiga.",
+    "descartes": {
+     "b": "Los vasos se estudian con una angiografía.",
+     "c": "La vía biliar se estudia con una colangiografía.",
+     "d": "El útero y las trompas se estudian con una histerosalpingografía."
+    },
+    "truco": "La raíz dice qué tubo se llena de contraste."
+   }
+  },
+  {
+   "id": "t25-p012",
+   "tema": "contraste",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "El sulfato de bario como contraste se administra habitualmente por vía:",
+   "opciones": {
+    "a": "Oral o rectal.",
+    "b": "Intravenosa.",
+    "c": "Intramuscular.",
+    "d": "Tópica."
+   },
+   "correcta": "a",
+   "explicacion": "El bario va por el tubo digestivo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: técnicas de imagen"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "b": "t25-contraste-una-via",
+    "c": "t25-contraste-una-via",
+    "d": "t25-contraste-una-via"
+   },
+   "leccion": {
+    "porque": "El bario dibuja el tubo digestivo: se bebe para esófago y estómago, o se pone como enema para el colon.",
+    "descartes": {
+     "b": "Por vena va el contraste yodado, no el bario.",
+     "c": "Ningún contraste radiológico habitual se pone en el músculo.",
+     "d": "Aplicado sobre la piel no rellenaría ningún órgano."
+    },
+    "truco": "Bario por boca o recto; yodo, también por vena."
+   }
+  },
+  {
+   "id": "t25-p013",
+   "tema": "ecografia",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "La ecografía obtiene las imágenes mediante:",
+   "opciones": {
+    "a": "Ultrasonidos.",
+    "b": "Rayos X.",
+    "c": "Isótopos radiactivos.",
+    "d": "Un campo magnético."
+   },
+   "correcta": "a",
+   "explicacion": "Eco: sonido que rebota.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: técnicas de imagen"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "b": "t25-fuente-imagen",
+    "c": "t25-fuente-imagen",
+    "d": "t25-fuente-imagen"
+   },
+   "leccion": {
+    "porque": "La ecografía emite ultrasonidos que rebotan en los tejidos. No usa radiación ionizante.",
+    "descartes": {
+     "b": "Los rayos X son de la radiografía y el TAC.",
+     "c": "Los isótopos son de la gammagrafía.",
+     "d": "El campo magnético es de la resonancia."
+    },
+    "truco": "Eco = sonido."
+   }
+  },
+  {
+   "id": "t25-p014",
+   "tema": "endoscopia",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "La endoscopia consiste en:",
+   "opciones": {
+    "a": "Ver el interior de una cavidad u órgano con un tubo con luz y cámara.",
+    "b": "Hacer una radiografía con contraste.",
+    "c": "Obtener imágenes por ultrasonidos.",
+    "d": "Registrar la actividad eléctrica de un órgano."
+   },
+   "correcta": "a",
+   "explicacion": "Scopia: mirar dentro.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: técnicas de imagen"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "b": "t25-scopia-grafia",
+    "c": "t25-fuente-imagen",
+    "d": "t25-electro-intercambiables"
+   },
+   "leccion": {
+    "porque": "Endo es dentro y scopia es mirar: un tubo con luz y cámara entra por un orificio natural o una pequeña incisión.",
+    "descartes": {
+     "b": "Eso es una -grafía con contraste.",
+     "c": "Eso es una ecografía.",
+     "d": "Eso es un registro eléctrico, como el ECG."
+    },
+    "truco": "Scopia = miro dentro. Grafía = saco una imagen."
+   }
+  },
+  {
+   "id": "t25-p015",
+   "tema": "anamnesis",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "La anamnesis es:",
+   "opciones": {
+    "a": "La entrevista al paciente sobre sus síntomas, antecedentes y hábitos.",
+    "b": "La primera maniobra de la exploración física.",
+    "c": "El resumen del estudio que se hace al alta.",
+    "d": "Una entrevista que realiza habitualmente el TCAE."
+   },
+   "correcta": "a",
+   "explicacion": "Anamnesis: la entrevista clínica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración: anamnesis y exploración física"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "b": "t25-anamnesis-es-maniobra",
+    "c": "t25-anamnesis-al-final",
+    "d": "t25-anamnesis-tcae"
+   },
+   "leccion": {
+    "porque": "La anamnesis es la entrevista clínica: recoge lo que el paciente cuenta y orienta la exploración y las pruebas.",
+    "descartes": {
+     "b": "Las maniobras de exploración son inspección, palpación, percusión y auscultación; la anamnesis no es una de ellas.",
+     "c": "La anamnesis va al principio del estudio, no al alta.",
+     "d": "La anamnesis clínica la hace el médico."
+    },
+    "truco": "Anamnesis se habla; exploración se mira, toca, golpea y escucha."
+   }
+  },
+  {
+   "id": "t25-p016",
+   "tema": "maniobras",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "¿Qué maniobra de la exploración física se realiza habitualmente con el fonendoscopio?",
+   "opciones": {
+    "a": "Auscultación.",
+    "b": "Percusión.",
+    "c": "Palpación.",
+    "d": "Inspección."
+   },
+   "correcta": "a",
+   "explicacion": "Auscultar es escuchar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración: anamnesis y exploración física"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "b": "t25-maniobras-sentido",
+    "c": "t25-maniobras-sentido",
+    "d": "t25-maniobras-sentido"
+   },
+   "leccion": {
+    "porque": "El fonendoscopio amplifica los sonidos del cuerpo: auscultar es escucharlos.",
+    "descartes": {
+     "b": "La percusión se hace golpeando con los dedos.",
+     "c": "La palpación se hace con las manos.",
+     "d": "La inspección se hace con la vista."
+    },
+    "truco": "Una maniobra por sentido."
+   }
+  },
+  {
+   "id": "t25-p017",
+   "tema": "papel_tcae",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "Al preparar una exploración física, el TCAE:",
+   "opciones": {
+    "a": "Prepara el material, ayuda a colocar al paciente y protege su intimidad.",
+    "b": "Realiza la anamnesis.",
+    "c": "Interpreta los hallazgos de la auscultación.",
+    "d": "Desnuda por completo al paciente para ganar tiempo."
+   },
+   "correcta": "a",
+   "explicacion": "El TCAE prepara y acompaña.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración: anamnesis y exploración física"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "b": "t25-anamnesis-tcae",
+    "c": "t25-anamnesis-tcae",
+    "d": "t25-intimidad-secundaria"
+   },
+   "leccion": {
+    "porque": "El TCAE colabora: prepara material y camilla, coloca al paciente en la posición indicada y cuida su intimidad.",
+    "descartes": {
+     "b": "La anamnesis la hace el médico.",
+     "c": "Interpretar los hallazgos es diagnóstico, tarea del médico.",
+     "d": "Se descubre solo la zona que se explora."
+    },
+    "truco": "El médico explora; el TCAE prepara y protege."
+   }
+  },
+  {
+   "id": "t25-p018",
+   "tema": "anamnesis",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "En la anamnesis se consideran más útiles:",
+   "opciones": {
+    "a": "Las preguntas abiertas, que dejan al paciente contar con sus palabras.",
+    "b": "Las preguntas cerradas, de sí o no.",
+    "c": "Los resultados de las pruebas, sin preguntar al paciente.",
+    "d": "Las preguntas que sugieren la respuesta, para ir más rápido."
+   },
+   "correcta": "a",
+   "explicacion": "Abre para descubrir.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración: anamnesis y exploración física"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "b": "t25-preguntas-cerradas",
+    "c": "t25-anamnesis-al-final",
+    "d": "t25-preguntas-cerradas"
+   },
+   "leccion": {
+    "porque": "Las preguntas abiertas sacan información que no se esperaba. Las cerradas sirven después para concretar.",
+    "descartes": {
+     "b": "Las cerradas limitan lo que el paciente cuenta; sirven para precisar, no para empezar.",
+     "c": "La anamnesis se basa en lo que cuenta el paciente, no en los resultados.",
+     "d": "Sugerir la respuesta sesga lo que dice el paciente."
+    },
+    "truco": "Abre para descubrir; cierra para precisar."
+   }
+  },
+  {
+   "id": "t25-p019",
+   "tema": "penrose",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "El drenaje Penrose funciona:",
+   "opciones": {
+    "a": "De forma pasiva, por capilaridad.",
+    "b": "Por aspiración con vacío.",
+    "c": "Con una bomba eléctrica continua.",
+    "d": "Como sistema cerrado con frasco de vacío."
+   },
+   "correcta": "a",
+   "explicacion": "Penrose: pasivo, capilaridad.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad del paciente quirúrgico: drenajes y catéteres"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-drenajes",
+   "ideas": {
+    "b": "t25-penrose-activo",
+    "c": "t25-penrose-activo",
+    "d": "t25-redon-abierto"
+   },
+   "leccion": {
+    "porque": "El Penrose es un tubo blando y aplanado de látex: el líquido sale por capilaridad, sin aspiración.",
+    "descartes": {
+     "b": "La aspiración con vacío es de los drenajes activos, como el Redón.",
+     "c": "El Penrose no lleva ningún aparato.",
+     "d": "El sistema cerrado con frasco de vacío es el Redón."
+    },
+    "truco": "Penrose, pasivo; Redón, con vacío."
+   }
+  },
+  {
+   "id": "t25-p020",
+   "tema": "cuidados",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "La bolsa colectora de un drenaje por gravedad debe colocarse:",
+   "opciones": {
+    "a": "Por debajo del punto de inserción del drenaje.",
+    "b": "Por encima de la herida.",
+    "c": "A la altura que resulte más cómoda, da igual.",
+    "d": "Sobre el abdomen del paciente."
+   },
+   "correcta": "a",
+   "explicacion": "Por gravedad: bolsa abajo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad del paciente quirúrgico: drenajes y catéteres"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-drenajes",
+   "ideas": {
+    "b": "t25-bolsa-arriba",
+    "c": "t25-bolsa-arriba",
+    "d": "t25-bolsa-arriba"
+   },
+   "leccion": {
+    "porque": "Si el drenaje funciona por gravedad, la bolsa va más baja que la inserción para que drene y lo drenado no vuelva.",
+    "descartes": {
+     "b": "Por encima, el líquido no saldría y podría volver hacia la herida.",
+     "c": "En un drenaje por gravedad la altura sí importa.",
+     "d": "Sobre el abdomen quedaría a la altura de la herida o por encima."
+    },
+    "truco": "Bolsa abajo, siempre."
+   }
+  },
+  {
+   "id": "t25-p021",
+   "tema": "redon",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "En un paciente con drenaje Redón, el TCAE debe:",
+   "opciones": {
+    "a": "Comprobar que el frasco mantiene el vacío y anotar cantidad y aspecto del contenido.",
+    "b": "Dejar el tubo abierto al aire para que drene por gravedad.",
+    "c": "Colocar el frasco por encima de la herida.",
+    "d": "Retirarlo al acabar el turno para que la herida cicatrice."
+   },
+   "correcta": "a",
+   "explicacion": "Redón: vacío y registro.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad del paciente quirúrgico: drenajes y catéteres"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-drenajes",
+   "ideas": {
+    "b": "t25-redon-abierto",
+    "c": "t25-bolsa-arriba",
+    "d": "t25-drenaje-cicatriza"
+   },
+   "leccion": {
+    "porque": "El Redón aspira gracias al vacío del frasco; si lo pierde, deja de drenar. Se vigila el vacío y se anota cantidad y aspecto.",
+    "descartes": {
+     "b": "Abierto al aire pierde el vacío y deja de aspirar.",
+     "c": "El frasco se mantiene por debajo de la herida.",
+     "d": "La retirada la indica el médico; el drenaje sirve para evacuar, no para cerrar."
+    },
+    "truco": "Redón = frasco con vacío y cerrado."
+   }
+  },
+  {
+   "id": "t25-p022",
+   "tema": "finalidad",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "La biopsia quirúrgica de un ganglio para saber qué tipo de linfoma tiene un paciente es una cirugía:",
+   "opciones": {
+    "a": "Diagnóstica o exploratoria.",
+    "b": "Curativa.",
+    "c": "Paliativa.",
+    "d": "Reparadora."
+   },
+   "correcta": "a",
+   "explicacion": "Se opera para saber: diagnóstica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo de clasificación de la cirugía"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-cirugia-tipos",
+   "ideas": {
+    "b": "t25-diagnostica-no-existe",
+    "c": "t25-paliativa-curativa",
+    "d": "t25-diagnostica-no-existe"
+   },
+   "leccion": {
+    "porque": "El fin de esa intervención es obtener el diagnóstico: cirugía diagnóstica o exploratoria.",
+    "descartes": {
+     "b": "Quitar el ganglio no cura el linfoma; solo lo diagnostica.",
+     "c": "Paliativa es aliviar síntomas, y aquí se busca un diagnóstico.",
+     "d": "Reparadora es reconstruir o corregir una estructura."
+    },
+    "truco": "Explorar también es operar."
+   }
+  },
+  {
+   "id": "t25-p023",
+   "tema": "finalidad",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "Una derivación intestinal para aliviar la obstrucción causada por un tumor que no se puede extirpar es una cirugía:",
+   "opciones": {
+    "a": "Paliativa.",
+    "b": "Curativa.",
+    "c": "Estética.",
+    "d": "Exploratoria."
+   },
+   "correcta": "a",
+   "explicacion": "Alivia sin curar: paliativa.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo de clasificación de la cirugía"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-cirugia-tipos",
+   "ideas": {
+    "b": "t25-paliativa-curativa",
+    "c": "t25-paliativa-curativa",
+    "d": "t25-diagnostica-no-existe"
+   },
+   "leccion": {
+    "porque": "El tumor sigue ahí; la operación solo resuelve la obstrucción. Alivia sin curar: es paliativa.",
+    "descartes": {
+     "b": "No cura: el tumor no se quita.",
+     "c": "No busca mejorar el aspecto.",
+     "d": "No busca un diagnóstico: ya se conoce."
+    },
+    "truco": "Paliativa: alivia, no cura."
+   }
+  },
+  {
+   "id": "t25-p024",
+   "tema": "plazo",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "Según el tiempo que puede esperar, la cirugía se clasifica en:",
+   "opciones": {
+    "a": "Urgente y programada.",
+    "b": "Inmediata, mediata y diferida.",
+    "c": "Mayor y menor.",
+    "d": "Curativa y paliativa."
+   },
+   "correcta": "a",
+   "explicacion": "Por plazo: urgente o programada.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo de clasificación de la cirugía"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-cirugia-tipos",
+   "ideas": {
+    "b": "t25-plazo-otras-clases",
+    "c": "t25-plazo-otras-clases",
+    "d": "t25-plazo-otras-clases"
+   },
+   "leccion": {
+    "porque": "Por el plazo, una intervención no puede esperar (urgente) o se planifica (programada).",
+    "descartes": {
+     "b": "No es la clasificación que usa el examen del SCS para el plazo (pregunta oficial de 2024).",
+     "c": "Mayor y menor es por magnitud.",
+     "d": "Curativa y paliativa es por finalidad."
+    },
+    "truco": "Plazo: urgente o programada."
+   }
+  },
+  {
+   "id": "t25-p025",
+   "tema": "zonas",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "La zona blanca del bloque quirúrgico corresponde a:",
+   "opciones": {
+    "a": "El quirófano, donde se exige la máxima asepsia.",
+    "b": "Los vestuarios y el acceso desde el resto del hospital.",
+    "c": "El pasillo limpio y la zona de lavado quirúrgico.",
+    "d": "La zona con mayor contaminación del bloque."
+   },
+   "correcta": "a",
+   "explicacion": "Blanca: quirófano.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo del bloque quirúrgico: zonas y circulación"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-area",
+   "ideas": {
+    "b": "t25-orden-zonas",
+    "c": "t25-orden-zonas",
+    "d": "t25-zona-negra-quirofano"
+   },
+   "leccion": {
+    "porque": "La zona blanca es la más restringida: el quirófano propiamente dicho.",
+    "descartes": {
+     "b": "El acceso es la zona negra.",
+     "c": "El pasillo limpio y el lavado son la zona gris.",
+     "d": "La más contaminada es la negra."
+    },
+    "truco": "Negro es la calle; blanco, el quirófano."
+   }
+  },
+  {
+   "id": "t25-p026",
+   "tema": "lavado",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "Durante el lavado quirúrgico de manos:",
+   "opciones": {
+    "a": "Las manos se mantienen por encima de los codos.",
+    "b": "Las manos se mantienen por debajo de los codos para que escurra el agua.",
+    "c": "Se dedica el mismo tiempo que al lavado higiénico.",
+    "d": "Se empieza por los codos y se termina en las uñas."
+   },
+   "correcta": "a",
+   "explicacion": "Manos arriba.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo del bloque quirúrgico: zonas y circulación"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-area",
+   "ideas": {
+    "b": "t25-lavado-direccion",
+    "c": "t25-lavado-quirurgico-corto",
+    "d": "t25-lavado-direccion"
+   },
+   "leccion": {
+    "porque": "Las manos son lo más limpio: van más altas para que el agua escurra hacia los codos.",
+    "descartes": {
+     "b": "Así el agua de los codos bajaría a las manos.",
+     "c": "El quirúrgico dura varios minutos; el higiénico, alrededor de un minuto.",
+     "d": "Se va de lo más limpio a lo menos: de las manos hacia los codos."
+    },
+    "truco": "Manos arriba, el agua baja al codo."
+   }
+  },
+  {
+   "id": "t25-p027",
+   "tema": "zonas",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "¿En qué zona del bloque quirúrgico se encuentran el acceso desde el resto del hospital y los vestuarios?",
+   "opciones": {
+    "a": "Zona negra.",
+    "b": "Zona gris.",
+    "c": "Zona blanca.",
+    "d": "En ninguna: están fuera del bloque."
+   },
+   "correcta": "a",
+   "explicacion": "Acceso: negra.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo del bloque quirúrgico: zonas y circulación"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-area",
+   "ideas": {
+    "b": "t25-orden-zonas",
+    "c": "t25-orden-zonas",
+    "d": "t25-zona-negra-quirofano"
+   },
+   "leccion": {
+    "porque": "La zona negra es la de acceso, con más potencial de contaminación: allí se cambia la ropa de calle.",
+    "descartes": {
+     "b": "La gris es la intermedia, a la que se pasa ya con pijama.",
+     "c": "La blanca es el quirófano.",
+     "d": "El acceso forma parte del bloque: es su zona negra."
+    },
+    "truco": "Del negro al blanco, pasando por el gris."
+   }
+  },
+  {
+   "id": "t25-p028",
+   "tema": "dieresis",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "El bisturí y las tijeras de Mayo pertenecen al instrumental de:",
+   "opciones": {
+    "a": "Diéresis.",
+    "b": "Hemostasia.",
+    "c": "Síntesis.",
+    "d": "Separación."
+   },
+   "correcta": "a",
+   "explicacion": "Cortar: diéresis.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo de instrumental quirúrgico"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-instrumental",
+   "ideas": {
+    "b": "t25-dieresis-hemostasia",
+    "c": "t25-dieresis-otro-tiempo",
+    "d": "t25-dieresis-otro-tiempo"
+   },
+   "leccion": {
+    "porque": "Bisturí y tijeras cortan: son instrumental de diéresis.",
+    "descartes": {
+     "b": "Hemostasia es detener el sangrado, con pinzas hemostáticas.",
+     "c": "Síntesis es cerrar: portaagujas y suturas.",
+     "d": "Separación es exponer el campo con separadores."
+    },
+    "truco": "Diéresis divide."
+   }
+  },
+  {
+   "id": "t25-p029",
+   "tema": "hemostasia",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "Las pinzas de Kocher y de mosquito se utilizan sobre todo para:",
+   "opciones": {
+    "a": "Pinzar vasos y detener el sangrado.",
+    "b": "Cortar tejidos.",
+    "c": "Sujetar los paños de campo.",
+    "d": "Cerrar la piel."
+   },
+   "correcta": "a",
+   "explicacion": "Kocher y mosquito: hemostasia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo de instrumental quirúrgico"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-instrumental",
+   "ideas": {
+    "b": "t25-dieresis-hemostasia",
+    "c": "t25-campo-hemostasia",
+    "d": "t25-dieresis-otro-tiempo"
+   },
+   "leccion": {
+    "porque": "Son pinzas hemostáticas: se cierran sobre un vaso para detener el sangrado.",
+    "descartes": {
+     "b": "Cortar es diéresis: bisturí y tijeras.",
+     "c": "Los paños se sujetan con pinzas de campo, como las de Backhaus.",
+     "d": "Cerrar es síntesis: portaagujas y sutura."
+    },
+    "truco": "Backhaus, campo; Kocher y mosquito, sangre."
+   }
+  },
+  {
+   "id": "t25-p030",
+   "tema": "campo",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "Las pinzas de Backhaus sirven para:",
+   "opciones": {
+    "a": "Sujetar los paños de campo.",
+    "b": "Pinzar vasos sangrantes.",
+    "c": "Cortar tejidos.",
+    "d": "Cerrar la herida."
+   },
+   "correcta": "a",
+   "explicacion": "Backhaus: pinzas de campo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo de instrumental quirúrgico"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-instrumental",
+   "ideas": {
+    "b": "t25-campo-hemostasia",
+    "c": "t25-dieresis-hemostasia",
+    "d": "t25-dieresis-otro-tiempo"
+   },
+   "leccion": {
+    "porque": "Las Backhaus tienen puntas que se enganchan a la tela: sujetan los paños estériles del campo.",
+    "descartes": {
+     "b": "Pinzar vasos es de las hemostáticas (Kocher, Kelly, mosquito).",
+     "c": "Cortar es diéresis.",
+     "d": "Cerrar es síntesis."
+    },
+    "truco": "Backhaus, campo."
+   }
+  },
+  {
+   "id": "t25-p031",
+   "tema": "trendelenburg",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "En posición de Trendelenburg el paciente está:",
+   "opciones": {
+    "a": "En decúbito supino con la cabeza más baja que los pies.",
+    "b": "En decúbito supino con la cabeza más alta que los pies.",
+    "c": "En decúbito lateral izquierdo con la pierna derecha flexionada.",
+    "d": "Semisentado con la cabecera elevada."
+   },
+   "correcta": "a",
+   "explicacion": "Trendelenburg: cabeza abajo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de posiciones del paciente encamado y para la exploración"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-posiciones",
+   "ideas": {
+    "b": "t25-trendelenburg-invertido",
+    "c": "t25-sims-supino",
+    "d": "t25-fowler-confusion"
+   },
+   "leccion": {
+    "porque": "Trendelenburg es decúbito supino con la cabeza más baja que los pies.",
+    "descartes": {
+     "b": "Eso es el anti-Trendelenburg o Morestin.",
+     "c": "Eso es la posición de Sims.",
+     "d": "Eso es la posición de Fowler."
+    },
+    "truco": "Trendelenburg tumba la cabeza; «anti» la levanta."
+   }
+  },
+  {
+   "id": "t25-p032",
+   "tema": "sims",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "La posición de Sims se utiliza con frecuencia para:",
+   "opciones": {
+    "a": "Exploraciones rectales y administración de enemas.",
+    "b": "Intervenciones de tiroides con el cuello extendido.",
+    "c": "Insertar una sonda nasogástrica.",
+    "d": "Cirugía pélvica con la cabeza más baja que los pies."
+   },
+   "correcta": "a",
+   "explicacion": "Sims: enemas y tacto rectal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de posiciones del paciente encamado y para la exploración"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-posiciones",
+   "ideas": {
+    "b": "t25-sims-supino",
+    "c": "t25-fowler-confusion",
+    "d": "t25-trendelenburg-invertido"
+   },
+   "leccion": {
+    "porque": "En Sims el paciente está de lado izquierdo con la pierna derecha flexionada: queda accesible la zona rectal.",
+    "descartes": {
+     "b": "El cuello extendido es la posición de Rose o Proetz, en decúbito supino.",
+     "c": "La sonda nasogástrica se pone en Fowler alto.",
+     "d": "Cabeza más baja que los pies es Trendelenburg."
+    },
+    "truco": "Sims: de lado izquierdo, pierna derecha doblada."
+   }
+  },
+  {
+   "id": "t25-p033",
+   "tema": "fowler",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "La posición de Fowler consiste en:",
+   "opciones": {
+    "a": "Paciente semisentado, con la cabecera elevada.",
+    "b": "Decúbito supino plano.",
+    "c": "Decúbito lateral izquierdo.",
+    "d": "Decúbito supino con la cabeza más baja que los pies."
+   },
+   "correcta": "a",
+   "explicacion": "Fowler: semisentado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de posiciones del paciente encamado y para la exploración"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-posiciones",
+   "ideas": {
+    "b": "t25-fowler-confusion",
+    "c": "t25-sims-supino",
+    "d": "t25-trendelenburg-invertido"
+   },
+   "leccion": {
+    "porque": "En Fowler la cabecera se eleva y el paciente queda semisentado; en Fowler alto, casi sentado.",
+    "descartes": {
+     "b": "Plano boca arriba es el decúbito supino.",
+     "c": "De lado izquierdo es Sims o decúbito lateral.",
+     "d": "Cabeza más baja que los pies es Trendelenburg."
+    },
+    "truco": "Fowler, sentado."
+   }
+  },
+  {
+   "id": "t25-p034",
+   "tema": "preoperatorio",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "En el preoperatorio inmediato, el TCAE colabora en:",
+   "opciones": {
+    "a": "Retirar joyas, prótesis dentales y esmalte de uñas.",
+    "b": "Dejar puesta la prótesis dental para que el paciente esté cómodo.",
+    "c": "Obtener la firma del consentimiento informado.",
+    "d": "Dar un desayuno ligero si la cirugía es por la tarde."
+   },
+   "correcta": "a",
+   "explicacion": "Al quirófano sin nada que se suelte.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad del paciente quirúrgico: pre, intra y postoperatorio"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-perioperatorio",
+   "ideas": {
+    "b": "t25-joyas-protesis",
+    "c": "t25-consentimiento-tcae",
+    "d": "t25-ayuno-opcional"
+   },
+   "leccion": {
+    "porque": "Se retiran joyas, prótesis y esmalte por seguridad de la vía aérea, del bisturí eléctrico y de la vigilancia.",
+    "descartes": {
+     "b": "La prótesis puede soltarse y obstruir la vía aérea durante la anestesia.",
+     "c": "El consentimiento lo recaba el médico responsable.",
+     "d": "Se respeta el ayuno indicado."
+    },
+    "truco": "Al quirófano, sin nada que se suelte, conduzca o tape."
+   }
+  },
+  {
+   "id": "t25-p035",
+   "tema": "lista_verificacion",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "La lista de verificación de la seguridad quirúrgica se repasa:",
+   "opciones": {
+    "a": "Antes de la inducción anestésica, antes de la incisión y antes de que el paciente salga del quirófano.",
+    "b": "Una sola vez, al terminar la intervención.",
+    "c": "Solo antes de que el paciente entre en el bloque.",
+    "d": "Solo en las intervenciones urgentes."
+   },
+   "correcta": "a",
+   "explicacion": "Antes de dormir, antes de cortar, antes de salir.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Listados de verificación quirúrgica (Proyecto Cirugía Segura del SNS)",
+    "organismo": "Ministerio de Sanidad y Red de Agencias de Evaluación (AQuAS)",
+    "fecha": "2015",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/practicasSeguras/seguridadBloqueQuirurgico/docs/Listados_verificacion_quirurgica_AQuAS_2015_RedAgencias_MinisterioSanidad.pdf"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-perioperatorio",
+   "ideas": {
+    "b": "t25-lista-oms-final",
+    "c": "t25-lista-oms-final",
+    "d": "t25-lista-oms-final"
+   },
+   "leccion": {
+    "porque": "La lista tiene tres momentos: entrada (antes de la anestesia), pausa quirúrgica (antes de la incisión) y salida.",
+    "descartes": {
+     "b": "Al final solo se hace el tercer momento.",
+     "c": "Hay tres momentos, y ninguno es fuera del quirófano.",
+     "d": "Se usa en todas las intervenciones."
+    },
+    "truco": "Antes de dormir, antes de cortar, antes de salir."
+   }
+  },
+  {
+   "id": "t25-p036",
+   "tema": "postoperatorio",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "Un paciente que llega a la unidad aún adormilado tras una anestesia general se coloca, salvo contraindicación:",
+   "opciones": {
+    "a": "De lado o con la cabeza ladeada, para evitar que aspire un vómito.",
+    "b": "Boca arriba y plano.",
+    "c": "Sentado sin apoyo.",
+    "d": "Boca abajo."
+   },
+   "correcta": "a",
+   "explicacion": "Adormilado: cabeza de lado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad del paciente quirúrgico: pre, intra y postoperatorio"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-perioperatorio",
+   "ideas": {
+    "b": "t25-post-boca-arriba",
+    "c": "t25-post-boca-arriba",
+    "d": "t25-post-boca-arriba"
+   },
+   "leccion": {
+    "porque": "Hasta que recupera los reflejos, de lado o con la cabeza ladeada: si vomita, el vómito sale por la boca.",
+    "descartes": {
+     "b": "Boca arriba y plano, un vómito puede ir a la vía aérea.",
+     "c": "Adormilado no puede mantenerse sentado sin apoyo.",
+     "d": "Boca abajo no se vigila bien y dificulta la respiración."
+    },
+    "truco": "Adormilado, cabeza de lado."
+   }
+  },
+  {
+   "id": "t25-p037",
+   "tema": "audiometria",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "La prueba que mide la capacidad de oír los sonidos y cuyo resultado se dibuja en un audiograma es la:",
+   "opciones": {
+    "a": "Audiometría.",
+    "b": "Timpanometría.",
+    "c": "Ortopantomografía.",
+    "d": "Otoscopia."
+   },
+   "correcta": "a",
+   "explicacion": "Audio-metría: medir la audición.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: pruebas funcionales y registros gráficos"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "b": "t25-oto-audicion",
+    "c": "t25-oto-audicion",
+    "d": "t25-scopia-grafia"
+   },
+   "leccion": {
+    "porque": "La audiometría mide la capacidad de oír; su registro gráfico es el audiograma.",
+    "descartes": {
+     "b": "La timpanometría valora el tímpano y el oído medio, no cuánto se oye.",
+     "c": "La ortopantomografía es una radiografía panorámica dental.",
+     "d": "La otoscopia es mirar el conducto y el tímpano con un otoscopio."
+    },
+    "truco": "Audiometría, la prueba; audiograma, su gráfica."
+   }
+  },
+  {
+   "id": "t25-p038",
+   "tema": "maniobras",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "¿Cuál de las siguientes NO forma parte de la exploración física?",
+   "opciones": {
+    "a": "Radiografía de tórax.",
+    "b": "Percusión.",
+    "c": "Palpación.",
+    "d": "Auscultación."
+   },
+   "correcta": "a",
+   "explicacion": "La radiografía es una prueba complementaria.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración: anamnesis y exploración física"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "b": "t25-percusion-no-maniobra",
+    "c": "t25-percusion-no-maniobra",
+    "d": "t25-percusion-no-maniobra"
+   },
+   "leccion": {
+    "porque": "Inspección, palpación, percusión y auscultación son las cuatro maniobras. La radiografía es una prueba complementaria.",
+    "descartes": {
+     "b": "La percusión es una de las cuatro maniobras: golpear y valorar el sonido.",
+     "c": "La palpación es una de las cuatro maniobras: tocar.",
+     "d": "La auscultación es una de las cuatro maniobras: escuchar."
+    },
+    "truco": "Miro, toco, golpeo, escucho; lo demás son pruebas."
+   }
+  },
+  {
+   "id": "t25-p039",
+   "tema": "maniobras",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "La exploración física consiste en:",
+   "opciones": {
+    "a": "Las maniobras que hace el médico con sus sentidos: inspección, palpación, percusión y auscultación.",
+    "b": "El conjunto de análisis y pruebas de imagen del paciente.",
+    "c": "La entrevista sobre síntomas y antecedentes.",
+    "d": "Mirar y auscultar; la palpación es una prueba aparte."
+   },
+   "correcta": "a",
+   "explicacion": "Exploración física: cuatro maniobras.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración: anamnesis y exploración física"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "b": "t25-aparato-es-maniobra",
+    "c": "t25-anamnesis-es-maniobra",
+    "d": "t25-percusion-no-maniobra"
+   },
+   "leccion": {
+    "porque": "La exploración física son las maniobras que el médico hace de forma general, sistemática y minuciosa para estudiar los signos.",
+    "descartes": {
+     "b": "Análisis e imagen son pruebas complementarias.",
+     "c": "La entrevista es la anamnesis.",
+     "d": "La palpación es una de las cuatro maniobras."
+    },
+    "truco": "Con las manos y los sentidos: exploración."
+   }
+  },
+  {
+   "id": "t25-p040",
+   "tema": "citologia",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "Para saber si un líquido pleural contiene células malignas se pide:",
+   "opciones": {
+    "a": "Una citología del líquido.",
+    "b": "Un TAC de tórax.",
+    "c": "Un PET.",
+    "d": "Un hemograma."
+   },
+   "correcta": "a",
+   "explicacion": "Células de un líquido: citología.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: punciones y toma de muestras"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "b": "t25-imagen-ve-celulas",
+    "c": "t25-imagen-ve-celulas",
+    "d": "t25-laboratorio-sangre"
+   },
+   "leccion": {
+    "porque": "Ver cómo son las células exige mirarlas al microscopio: citología del líquido obtenido por toracocentesis.",
+    "descartes": {
+     "b": "El TAC localiza el derrame, pero no ve las células.",
+     "c": "El PET detecta actividad metabólica, no la forma de las células.",
+     "d": "El hemograma estudia células de la sangre, no del líquido pleural."
+    },
+    "truco": "La imagen dice dónde; el microscopio dice qué."
+   }
+  },
+  {
+   "id": "t25-p041",
+   "tema": "contraste",
+   "subtema": "",
+   "materia": 25,
+   "enunciado": "La histerosalpingografía es:",
+   "opciones": {
+    "a": "Una radiografía con contraste del útero y las trompas.",
+    "b": "Una ecografía ginecológica.",
+    "c": "Una prueba que no usa contraste.",
+    "d": "Una endoscopia del útero."
+   },
+   "correcta": "a",
+   "explicacion": "Histero (útero) salpingo (trompas) grafía.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: técnicas de imagen"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "b": "t25-fuente-imagen",
+    "c": "t25-contraste-familia",
+    "d": "t25-scopia-grafia"
+   },
+   "leccion": {
+    "porque": "Se introduce contraste por el cuello del útero y se hacen radiografías: es una radiografía con contraste.",
+    "descartes": {
+     "b": "La ecografía usa ultrasonidos, no contraste radiopaco.",
+     "c": "Sin contraste no se verían el útero y las trompas por dentro.",
+     "d": "La endoscopia del útero es la histeroscopia."
+    },
+    "truco": "Primero la familia (contraste), luego el apellido (la zona)."
    }
   }
  ],

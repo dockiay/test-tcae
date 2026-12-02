@@ -1,0 +1,246 @@
+{
+ "lecciones": [
+  {
+   "id": "t22-p001",
+   "huella": null,
+   "porque": "En posición de Sims (lateral izquierdo, pierna derecha flexionada) el líquido entra por gravedad en la dirección del colon descendente.",
+   "descartes": {
+    "a": "Boca abajo no se accede bien ni se controla al paciente; no es la posición del enema.",
+    "c": "Fowler es sentado: el líquido no llegaría al colon y saldría enseguida.",
+    "d": "Trendelenburg (cabeza más baja) no es la posición del enema."
+   },
+   "truco": "Enema: Sims, sobre la izquierda."
+  },
+  {
+   "id": "t22-p002",
+   "huella": null,
+   "porque": "El enema de limpieza distiende el colon y provoca la evacuación en pocos minutos: se retiene lo que se pueda, unos 5-15 minutos.",
+   "descartes": {
+    "b": "Media hora o más es lo propio de los enemas de retención (oleosos, medicamentosos).",
+    "c": "Ningún enema de limpieza se retiene horas: su fin es evacuar.",
+    "d": "Retener toda la noche no tiene sentido en un enema evacuador."
+   },
+   "truco": "Limpieza: minutos. Retención: media hora o más."
+  },
+  {
+   "id": "t22-p003",
+   "huella": null,
+   "porque": "El enema de limpieza vacía el colon. Si se pone después del medicamentoso, se lleva el fármaco. Primero se limpia y luego se pone el medicamentoso, que debe retenerse.",
+   "descartes": {
+    "a": "El de limpieza arrastraría fuera el fármaco recién puesto.",
+    "b": "Mezclados, el fármaco saldría con la evacuación.",
+    "d": "El orden importa: el fármaco necesita quedarse dentro para absorberse."
+   },
+   "truco": "Primero limpiar, luego medicar."
+  },
+  {
+   "id": "t22-p004",
+   "huella": null,
+   "porque": "Ante un abdomen agudo (apendicitis, sospecha de perforación u obstrucción) el enema aumenta la presión en el intestino y puede provocar o agravar una perforación.",
+   "descartes": {
+    "a": "El estreñimiento es la indicación más típica del enema de limpieza.",
+    "b": "La preparación para pruebas del colon es otra indicación habitual.",
+    "d": "Tras extraer un fecaloma se puede poner un enema para completar la limpieza."
+   },
+   "truco": "Intestino lleno, enema. Abdomen agudo, nunca."
+  },
+  {
+   "id": "t22-p005",
+   "huella": null,
+   "porque": "Las hembras de oxiuros ponen los huevos de noche en la piel perianal. Se recogen con cinta adhesiva a primera hora, antes de asearse o defecar, que los quitarían.",
+   "descartes": {
+    "a": "Tras el aseo ya no quedan los huevos que se buscan.",
+    "c": "No se usan heces: la cinta se pega a la piel perianal.",
+    "d": "El enema limpiaría la zona y daría un falso negativo."
+   },
+   "truco": "Graham: al despertar, sin agua y con celo."
+  },
+  {
+   "id": "t22-p006",
+   "huella": null,
+   "porque": "En un cultivo todo lo que crezca se atribuye al paciente, así que la muestra va en recipiente estéril, sin orina ni papel, y se envía pronto al laboratorio.",
+   "descartes": {
+    "b": "La orina contamina la muestra y altera el cultivo.",
+    "c": "El papel contamina y puede llevar sustancias que alteran el resultado.",
+    "d": "Una cuña sin limpiar contamina el cultivo."
+   },
+   "truco": "Cultivo = estéril y sin mezclas."
+  },
+  {
+   "id": "t22-p007",
+   "huella": null,
+   "porque": "La sangre oculta en heces detecta sangre no visible en las heces; se usa, por ejemplo, en el cribado de cáncer colorrectal.",
+   "descartes": {
+    "a": "No es un análisis de sangre: se busca sangre dentro de las heces.",
+    "b": "La sangre en orina es hematuria, otra prueba distinta.",
+    "d": "La saliva no se usa para esta prueba."
+   },
+   "truco": "Si dice «en heces», la muestra son heces."
+  },
+  {
+   "id": "t22-p008",
+   "huella": null,
+   "porque": "La melena son heces negras como alquitrán: la sangre de un sangrado alto se ha digerido al recorrer el intestino.",
+   "descartes": {
+    "a": "La rectorragia es sangre roja por el ano, de origen bajo.",
+    "c": "La acolia son heces blancas por falta de bilis.",
+    "d": "La esteatorrea son heces grasas, no negras."
+   },
+   "truco": "Melena negra, de arriba."
+  },
+  {
+   "id": "t22-p009",
+   "huella": null,
+   "porque": "Los pigmentos biliares dan el color marrón. Si la bilis no llega al intestino (por ejemplo, por una obstrucción biliar), las heces salen blancas: acolia.",
+   "descartes": {
+    "a": "El sangrado alto da heces negras (melena), no blancas.",
+    "c": "La fibra cambia el volumen y la consistencia, no quita el color.",
+    "d": "Los oxiuros dan picor anal; no cambian el color de las heces."
+   },
+   "truco": "Sin bilis, sin color."
+  },
+  {
+   "id": "t22-p010",
+   "huella": null,
+   "porque": "Es una hematemesis con sangre digerida: el ácido del estómago oscurece la sangre y le da aspecto de posos de café.",
+   "descartes": {
+    "b": "La bilis da un vómito verde amarillento.",
+    "c": "El fecaloide huele y parece heces; no es granuloso oscuro.",
+    "d": "Los alimentos sin digerir dan un vómito alimenticio."
+   },
+   "truco": "Posos de café = sangre digerida."
+  },
+  {
+   "id": "t22-p011",
+   "huella": null,
+   "porque": "El píloro es la salida del estómago: regula el paso del contenido gástrico al duodeno.",
+   "descartes": {
+    "a": "El cardias es la entrada del estómago, desde el esófago.",
+    "c": "El fundus es la cúpula superior del estómago, no un esfínter.",
+    "d": "El esfínter anal está al final del intestino grueso."
+   },
+   "truco": "Cardias entrada, píloro salida."
+  },
+  {
+   "id": "t22-p012",
+   "huella": null,
+   "porque": "Los nutrientes ya se han absorbido en el delgado. El grueso absorbe agua y electrolitos, forma las heces y las elimina.",
+   "descartes": {
+    "a": "Los nutrientes se absorben en el intestino delgado.",
+    "c": "La bilis la produce el hígado.",
+    "d": "Las proteínas se digieren en el estómago y el intestino delgado."
+   },
+   "truco": "Delgado: nutrientes. Grueso: agua."
+  },
+  {
+   "id": "t22-p013",
+   "huella": null,
+   "porque": "La sonda rectal se lubrica y se introduce con suavidad, unos 7-10 cm en el adulto, en posición de Sims y pidiendo al paciente que respire hondo. Ante resistencia, se para.",
+   "descartes": {
+    "a": "Sin lubricar se daña la mucosa y duele.",
+    "b": "Forzar puede lesionar o perforar el recto.",
+    "d": "Sentado no se puede introducir bien; la posición es la de Sims."
+   },
+   "truco": "Lubricada, suave y sin forzar."
+  },
+  {
+   "id": "t22-p014",
+   "huella": null,
+   "porque": "La sonda rectal sirve para evacuar gases y heces, poner enemas y limpiar el recto y el colon. La nutrición enteral va por sonda al estómago o al intestino delgado.",
+   "descartes": {
+    "a": "Evacuar gases es uno de sus usos.",
+    "b": "Los enemas se administran por sonda o cánula rectal.",
+    "d": "Permite limpiar recto y colon aunque el paciente no colabore."
+   },
+   "truco": "Sonda rectal: gases, enemas y limpieza."
+  },
+  {
+   "id": "t22-p015",
+   "huella": null,
+   "porque": "Se mide el estoma y se recorta el disco con un margen de unos 2-3 mm: si es más grande, las heces tocan la piel y la irritan; si es más pequeño, aprieta y daña el estoma.",
+   "descartes": {
+    "b": "Con centímetros de margen la piel queda en contacto con las heces.",
+    "c": "Si es más pequeño, comprime el estoma y lo puede lesionar.",
+    "d": "Hay que medirlo: su tamaño cambia, sobre todo las primeras semanas."
+   },
+   "truco": "Milímetros, no centímetros."
+  },
+  {
+   "id": "t22-p016",
+   "huella": null,
+   "porque": "En la ileostomía las heces salen del íleon, sin pasar por el colon que absorbe el agua: son líquidas, continuas e irritantes, con riesgo de deshidratación.",
+   "descartes": {
+    "a": "Así son las heces de una colostomía de colon descendente o sigma.",
+    "c": "La salida es continua: se usa bolsa abierta, que se vacía.",
+    "d": "La derivación urinaria es la urostomía."
+   },
+   "truco": "Íleo: líquido."
+  },
+  {
+   "id": "t22-p017",
+   "huella": null,
+   "porque": "Las complicaciones tardías aparecen semanas o meses después: hernia paraestomal, prolapso, estenosis y dermatitis. Edema, necrosis y hemorragia son precoces.",
+   "descartes": {
+    "a": "El edema de los primeros días es una complicación precoz.",
+    "b": "La necrosis del postoperatorio inmediato es precoz.",
+    "d": "La hemorragia de las primeras horas es precoz."
+   },
+   "truco": "Precoces: edema, sangrado, necrosis. Tardías: hernia, prolapso, estenosis."
+  },
+  {
+   "id": "t22-p018",
+   "huella": null,
+   "porque": "Esofagitis: esofag- (esófago) más -itis (inflamación). Una causa frecuente es el reflujo gastroesofágico.",
+   "descartes": {
+    "a": "Gastritis es la inflamación del estómago.",
+    "c": "Enteritis es la inflamación del intestino.",
+    "d": "-oma indica tumor, no inflamación."
+   },
+   "truco": "Raíz = órgano; -itis = inflamación."
+  },
+  {
+   "id": "t22-p019",
+   "huella": null,
+   "porque": "Los divertículos son pequeñas bolsas de la mucosa que se hernian a través de la pared del colon. Si se inflaman, diverticulitis.",
+   "descartes": {
+    "a": "Los pólipos crecen hacia dentro de la luz intestinal, no hacia fuera.",
+    "b": "Las hemorroides son dilataciones venosas del ano y del recto.",
+    "d": "La gastritis es la inflamación del estómago."
+   },
+   "truco": "Divertículo: saco hacia fuera; pólipo: bulto hacia dentro."
+  },
+  {
+   "id": "t22-p020",
+   "huella": null,
+   "porque": "El encamamiento reduce el peristaltismo y dificulta la defecación. La fibra con agua, el ejercicio y no aplazar el deseo de defecar lo previenen.",
+   "descartes": {
+    "a": "Fibra con líquidos previene el estreñimiento.",
+    "c": "La actividad física estimula el intestino.",
+    "d": "Aplazar el deseo de defecar es lo que estriñe; responder a él lo previene."
+   },
+   "truco": "Fibra con agua y movimiento."
+  },
+  {
+   "id": "t22-p021",
+   "huella": null,
+   "porque": "Los opiáceos como la morfina disminuyen el movimiento intestinal y causan estreñimiento; por eso suele asociarse un laxante.",
+   "descartes": {
+    "a": "La diarrea es más propia de antibióticos o laxantes.",
+    "c": "La acolia se debe a la falta de bilis, no a la morfina.",
+    "d": "La melena indica sangrado digestivo alto, no es un efecto de la morfina."
+   },
+   "truco": "Opiáceos estriñen."
+  },
+  {
+   "id": "t22-p022",
+   "huella": null,
+   "porque": "El fecaloma es un tapón de heces duras en el recto: se ablanda con enema oleoso y se extrae manualmente con guante lubricado, con suavidad y vigilando el pulso por la estimulación vagal.",
+   "descartes": {
+    "a": "Un laxante oral empuja contra el tapón y puede causar dolor.",
+    "c": "El enema opaco es una prueba diagnóstica, no trata el fecaloma.",
+    "d": "La sonda nasogástrica no actúa sobre el recto."
+   },
+   "truco": "Fecaloma: desde abajo, con suavidad."
+  }
+ ]
+}
