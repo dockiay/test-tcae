@@ -15,7 +15,6 @@
   "Gafas nasales y respiración bucal: la plantilla 2026-080 las da por no indicadas si respira por la boca; algunas guías actuales dicen que aun así aportan algo. El contenido sigue la plantilla.",
   "Mascarilla de nebulización: la plantilla 2026-081 dice dejarla al paciente por si la necesita de nuevo con prescripción; comprobar la limpieza que indica el manual (agua y jabón, aclarado y secado) y si se cambia cada 24 horas.",
   "Bolsa de orina: cuándo se vacía según el manual (al llegar a dos tercios, tres cuartos o por horario) y si pide pinzar la sonda antes de tomar muestra del punto de toma.",
-  "Balón de la Foley: agua destilada estéril (no aire ni suero) y volumen habitual (10 ml en adultos según la sonda).",
   "Recogida de esputo: primera hora, enjuague con agua, frasco estéril; y técnicas de fisioterapia respiratoria (drenaje postural, clapping, vibración, inspirómetro incentivo), que aquí solo se mencionan."
  ],
  "subdestrezas": [
@@ -941,8 +940,11 @@
      "pista": "¿Un globo de aire se hunde o flota en un líquido?",
      "tras": "Un balón con aire flota y se puede desplazar o desinflar. Por eso no se usa aire.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de eliminación urinaria (sondaje vesical). Contenido propio; anotar la página al verificar."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: inserción, cuidados, mantenimiento y retirada de sonda vesical",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/insercion-cuidados-y-mantenimiento-de-dispositivos/insercion-cuidados-mantenimiento-y-retirada-de-sonda-vesical/"
      }
     },
     {
@@ -957,8 +959,11 @@
      "pista": "El suero lleva sal. ¿Qué puede hacer la sal en el canal del balón con el tiempo?",
      "tras": "Se usa agua destilada estéril, en la cantidad que marca la sonda. La sal del suero puede cristalizar y dificultar el desinflado.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de eliminación urinaria (sondaje vesical). Contenido propio; anotar la página al verificar."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: inserción, cuidados, mantenimiento y retirada de sonda vesical",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/insercion-cuidados-y-mantenimiento-de-dispositivos/insercion-cuidados-mantenimiento-y-retirada-de-sonda-vesical/"
      }
     }
    ],
@@ -967,8 +972,11 @@
     "truco": "Balón: agua destilada.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de eliminación urinaria (sondaje vesical). Contenido propio; anotar la página al verificar."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: inserción, cuidados, mantenimiento y retirada de sonda vesical",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/insercion-cuidados-y-mantenimiento-de-dispositivos/insercion-cuidados-mantenimiento-y-retirada-de-sonda-vesical/"
      }
     ]
    }
@@ -1826,5 +1834,6 @@
    },
    "cierre": "Frasco estéril y chorro medio: cada uno cierra una puerta distinta."
   }
- ]
+ ],
+ "verificado": "Ver socratico/VERIFICACION.md (comprobación con fuentes públicas del 2026-12-02)."
 }

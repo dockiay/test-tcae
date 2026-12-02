@@ -43,7 +43,6 @@ NORMAS = {
     "LPRL": "Ley 31/1995, de Prevención de Riesgos Laborales",
     "AMSL": "Acuerdo Marco de salud laboral del Servicio Cántabro de Salud",
     "LAP": "Ley 41/2002, de autonomía del paciente",
-    "LVGCAN": "Ley de Cantabria 13/2007, contra la violencia de género",
     "LOVG": "LO 1/2004, de Medidas de Protección Integral contra la Violencia de Género",
     "LVMCAN": "Ley de Cantabria 1/2004, integral para la prevención de la violencia contra las mujeres",
     "LGSS": "Texto refundido de la Ley General de la Seguridad Social (RDL 8/2015)",
@@ -63,9 +62,12 @@ EXAMENES = {
     "scs-2026": {"nombre": "Examen oficial SCS 2026", "orden": "SAL/55/2023", "preguntas": 150, "reservas": 10, "minutos": 185},
 }
 # Webs admitidas en fuente.url: boletines para las normas y organismos públicos para las guías.
+# Desde la verificación del 2026-12-02 entran también el ERC (guías de reanimación, que publica la revista
+# Resuscitation), MedlinePlus (NIH) y los manuales de procedimientos de dos hospitales públicos.
 URL_NORMA = re.compile(r"^https://(www\.boe\.es|boc\.cantabria\.es)/")
 URL_OFICIAL = re.compile(r"^https://([a-z0-9-]+\.)*(boe\.es|boc\.cantabria\.es|sanidad\.gob\.es|insst\.es|aemps\.gob\.es|aesan\.gob\.es"
-                         r"|miteco\.gob\.es|scsalud\.es|saludcantabria\.es|cantabria\.es|who\.int|cdc\.gov)/")
+                         r"|miteco\.gob\.es|scsalud\.es|saludcantabria\.es|cantabria\.es|who\.int|cdc\.gov"
+                         r"|erc\.edu|resuscitationjournal\.com|medlineplus\.gov|hospitaluvrocio\.es|vallhebron\.com)/")
 ID_CORTO = re.compile(r"^[a-z0-9][a-z0-9-]{1,59}$")
 
 def main():

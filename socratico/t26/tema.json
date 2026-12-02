@@ -1253,8 +1253,11 @@
      "pista": "Si te pones nervioso, ¿es fácil notar un pulso débil en el cuello?",
      "tras": "Por eso las recomendaciones actuales no basan el inicio de la RCP en el pulso para quien no es experto.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
      }
     },
     {
@@ -1269,8 +1272,11 @@
      "pista": "¿Qué se comprueba primero, hablándole y moviéndole, y qué después, mirando el pecho?",
      "tras": "No responde y no respira con normalidad: con eso basta para llamar y empezar a comprimir.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
      }
     },
     {
@@ -1285,18 +1291,24 @@
      "pista": "Si no le llega sangre al cerebro, ¿cuánto puedes permitirte esperar?",
      "tras": "Diez segundos como máximo. Cada segundo sin compresiones cuenta.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
      }
     }
    ],
    "leccion": {
-    "texto": "Las recomendaciones actuales (ERC) piden empezar la RCP cuando la víctima no responde y no respira con normalidad, tras valorarlo en no más de 10 segundos. No se exige comprobar el pulso ni confirmar la parada con un monitor antes de empezar.",
+    "texto": "Las recomendaciones actuales (ERC) piden empezar la RCP cuando la víctima no responde y no respira con normalidad, tras valorarlo en no más de 10 segundos. No se exige comprobar el pulso ni confirmar la parada con un monitor antes de empezar. Las guías ERC 2025 adelantan la llamada: se avisa al 112 ante cualquier persona que no responde y la respiración se valora mientras contestan.",
     "truco": "No responde, no respira normal: comprime.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
      }
     ]
    }
@@ -1319,8 +1331,11 @@
      "pista": "¿Qué palabra usamos para la fase final de la vida?",
      "tras": "Las bocanadas agónicas son un reflejo del cerebro sin oxígeno, no una respiración eficaz.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
      }
     },
     {
@@ -1330,8 +1345,11 @@
      "pista": "¿Esas bocanadas meten suficiente aire para mantenerle vivo?",
      "tras": "La respiración agónica es signo de parada. Por eso la pregunta clave es si respira con normalidad.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
      }
     }
    ],
@@ -1340,8 +1358,11 @@
     "truco": "Bocanadas no es respirar.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
      }
     ]
    }
@@ -1364,8 +1385,11 @@
      "pista": "Si el corazón está parado, ¿quién hace su trabajo?",
      "tras": "Las compresiones sustituyen al corazón. Si son flojas o lentas, la sangre apenas se mueve.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
      }
     },
     {
@@ -1380,8 +1404,11 @@
      "pista": "¿Es más o menos rápido que el pulso normal en reposo?",
      "tras": "De 100 a 120 por minuto: más rápido que el pulso en reposo, para mantener el flujo.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
      }
     },
     {
@@ -1396,8 +1423,11 @@
      "pista": "¿Más o menos lo que mide de ancho la palma de la mano?",
      "tras": "Al menos 5 cm y no más de 6, dejando que el pecho vuelva arriba del todo entre compresión y compresión.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
      }
     }
    ],
@@ -1406,8 +1436,11 @@
     "truco": "Cien a ciento veinte, cinco a seis.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
      }
     ]
    }
@@ -1475,8 +1508,11 @@
      "pista": "Si aprietas sobre un colchón, ¿se hunde el pecho o el colchón?",
      "tras": "Decúbito supino sobre superficie dura: así la fuerza comprime el corazón y no se pierde en el colchón.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
      }
     },
     {
@@ -1486,8 +1522,11 @@
      "pista": "¿Cuánto tarda un traslado? ¿Qué le pasa al cerebro mientras tanto?",
      "tras": "Sin compresiones no llega sangre al cerebro. Se reanima donde está y la ayuda viene a ella.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
      }
     },
     {
@@ -1502,18 +1541,24 @@
      "pista": "En la posición lateral, ¿puedes comprimir el pecho contra el suelo?",
      "tras": "La PLS protege la vía aérea de quien respira. Si se recupera tras la RCP, se le pone en PLS y se le vigila.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
      }
     }
    ],
    "leccion": {
-    "texto": "La RCP se hace en el lugar donde está la víctima (salvo peligro), en decúbito supino sobre una superficie dura. La posición lateral de seguridad es para quien está inconsciente pero respira con normalidad, y el Trendelenburg no tiene papel en la RCP.",
+    "texto": "La RCP se hace en el lugar donde está la víctima (salvo peligro), en decúbito supino sobre una superficie dura. La posición lateral de seguridad es para quien está inconsciente pero respira con normalidad, y el Trendelenburg no tiene papel en la RCP. Si la parada ocurre en la cama, las guías ERC 2025 piden empezar allí mismo, comprimiendo más hondo, en vez de perder tiempo en bajar al paciente al suelo.",
     "truco": "Boca arriba, en duro y donde cae.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
      }
     ]
    }
@@ -1586,8 +1631,11 @@
      "pista": "Si sigue consciente, ¿su corazón late?",
      "tras": "Mientras está consciente, el corazón late: lo que hay que hacer es sacar el objeto, no reanimar.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), obstrucción de la vía aérea por cuerpo extraño; y Recomendaciones ERC 2025 (CERCP), atragantamiento (OVACE) en el adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: First Aid",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00264-3/fulltext"
      }
     },
     {
@@ -1602,18 +1650,24 @@
      "pista": "¿Qué cambia cuando ya no puede sostenerse ni responder?",
      "tras": "Si queda inconsciente, se le tumba en el suelo, se llama al 112 y se empieza la RCP: las compresiones también ayudan a expulsar el objeto.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), obstrucción de la vía aérea por cuerpo extraño; y Recomendaciones ERC 2025 (CERCP), atragantamiento (OVACE) en el adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: First Aid",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00264-3/fulltext"
      }
     }
    ],
    "leccion": {
-    "texto": "En el atragantamiento con víctima consciente no se tumba ni se empieza la RCP: se anima a toser o, si no puede, se dan golpes en la espalda y compresiones abdominales. Solo si pierde la conciencia se le tumba, se avisa al 112 y se empieza la RCP.",
+    "texto": "En el atragantamiento con víctima consciente no se tumba ni se empieza la RCP: se anima a toser o, si no puede, se dan hasta 5 golpes en la espalda y, si no basta, hasta 5 compresiones abdominales, alternando. Solo si pierde la conciencia se le tumba, se avisa al 112 y se empieza la RCP.",
     "truco": "Consciente, desobstruir; inconsciente, RCP.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), obstrucción de la vía aérea por cuerpo extraño; y Recomendaciones ERC 2025 (CERCP), atragantamiento (OVACE) en el adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: First Aid",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00264-3/fulltext"
      }
     ]
    }
@@ -1636,8 +1690,11 @@
      "pista": "Para hablar o toser, ¿hace falta que pase aire?",
      "tras": "Si habla o tose con fuerza, el aire pasa: es una obstrucción leve.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), obstrucción de la vía aérea por cuerpo extraño; y Recomendaciones ERC 2025 (CERCP), atragantamiento (OVACE) en el adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: First Aid",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00264-3/fulltext"
      }
     },
     {
@@ -1652,8 +1709,11 @@
      "pista": "¿Qué es más fuerte para expulsar algo: su tos o tus golpes?",
      "tras": "La tos es lo más eficaz que hay. Se interviene si la tos deja de ser eficaz.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), obstrucción de la vía aérea por cuerpo extraño; y Recomendaciones ERC 2025 (CERCP), atragantamiento (OVACE) en el adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: First Aid",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00264-3/fulltext"
      }
     }
    ],
@@ -1662,8 +1722,11 @@
     "truco": "Si tose, que tosa.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), obstrucción de la vía aérea por cuerpo extraño; y Recomendaciones ERC 2025 (CERCP), atragantamiento (OVACE) en el adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: First Aid",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00264-3/fulltext"
      }
     ]
    }
@@ -1681,8 +1744,11 @@
      "pista": "Si la vía está cerrada, ¿por dónde pasa el agua?",
      "tras": "Lo que entra por la boca se suma al obstáculo o va a la vía aérea. No se da nada de beber ni de comer.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), obstrucción de la vía aérea por cuerpo extraño; y Recomendaciones ERC 2025 (CERCP), atragantamiento (OVACE) en el adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: First Aid",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00264-3/fulltext"
      }
     },
     {
@@ -1692,8 +1758,11 @@
      "pista": "Si no ves el objeto, ¿hacia dónde lo puedes empujar con el dedo?",
      "tras": "El barrido a ciegas puede empujar el objeto más adentro. Solo se retira si se ve en la boca.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), obstrucción de la vía aérea por cuerpo extraño; y Recomendaciones ERC 2025 (CERCP), atragantamiento (OVACE) en el adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: First Aid",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00264-3/fulltext"
      }
     },
     {
@@ -1708,8 +1777,11 @@
      "pista": "Para hacer Valsalva hay que coger aire antes. ¿Puede hacerlo quien no puede respirar?",
      "tras": "La Valsalva aumenta la presión del tórax; no se usa para desobstruir. Para eso están los golpes y las compresiones abdominales (Heimlich).",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), obstrucción de la vía aérea por cuerpo extraño; y Recomendaciones ERC 2025 (CERCP), atragantamiento (OVACE) en el adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: First Aid",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00264-3/fulltext"
      }
     }
    ],
@@ -1718,8 +1790,11 @@
     "truco": "Tos, golpes, Heimlich. Ni agua, ni dedo, ni Valsalva.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), obstrucción de la vía aérea por cuerpo extraño; y Recomendaciones ERC 2025 (CERCP), atragantamiento (OVACE) en el adulto"
+      "tipo": "guia",
+      "titulo": "European Resuscitation Council Guidelines 2025: First Aid",
+      "organismo": "European Resuscitation Council (revista Resuscitation)",
+      "fecha": "2025",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00264-3/fulltext"
      }
     ]
    }
@@ -2788,10 +2863,13 @@
    "id": "t26-r04",
    "subdestreza": "t26-rcp",
    "pregunta": "Ordena los pasos del soporte vital básico del adulto.",
-   "respuesta": "Comprobar la seguridad; ver si responde; pedir ayuda; abrir la vía aérea (frente-mentón); comprobar si respira con normalidad, no más de 10 segundos; avisar al 112 y pedir un DEA; 30 compresiones y 2 ventilaciones; usar el DEA en cuanto llegue. Si recupera la respiración normal: posición lateral de seguridad y vigilar.",
+   "respuesta": "Comprobar la seguridad; ver si responde; si no responde, avisar al 112 con el manos libres y pedir un DEA (guías ERC 2025: se llama ya, sin esperar a confirmar la respiración); abrir la vía aérea (frente-mentón) y comprobar si respira con normalidad, no más de 10 segundos; si no respira con normalidad, 30 compresiones y 2 ventilaciones; usar el DEA en cuanto llegue. Si recupera la respiración normal: posición lateral de seguridad y vigilar.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+    "tipo": "guia",
+    "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+    "organismo": "European Resuscitation Council (revista Resuscitation)",
+    "fecha": "2025",
+    "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
    }
   },
   {
@@ -2810,8 +2888,11 @@
    "pregunta": "¿Qué haces ante un atragantamiento grave en un adulto consciente? ¿Y si pierde la conciencia?",
    "respuesta": "Hasta 5 golpes en la espalda y hasta 5 compresiones abdominales, alternando. Si pierde la conciencia: al suelo, 112 y RCP.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), obstrucción de la vía aérea por cuerpo extraño; y Recomendaciones ERC 2025 (CERCP), atragantamiento (OVACE) en el adulto"
+    "tipo": "guia",
+    "titulo": "European Resuscitation Council Guidelines 2025: First Aid",
+    "organismo": "European Resuscitation Council (revista Resuscitation)",
+    "fecha": "2025",
+    "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00264-3/fulltext"
    }
   },
   {
@@ -2930,8 +3011,11 @@
     "pista": "¿Qué hace el cuerpo de forma natural para expulsar lo que entra en la vía aérea?",
     "tras": "Una tos eficaz es más potente que cualquier maniobra externa. Se vigila y se actúa si deja de ser eficaz.",
     "fuente": {
-     "tipo": "propio",
-     "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), obstrucción de la vía aérea por cuerpo extraño; y Recomendaciones ERC 2025 (CERCP), atragantamiento (OVACE) en el adulto"
+     "tipo": "guia",
+     "titulo": "European Resuscitation Council Guidelines 2025: First Aid",
+     "organismo": "European Resuscitation Council (revista Resuscitation)",
+     "fecha": "2025",
+     "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00264-3/fulltext"
     }
    },
    "cierre": "No es quedarse mirando: es dejar trabajar a la tos y estar preparado para actuar si se agota."
