@@ -8,43 +8,50 @@
    "nombre": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales",
    "ref": "BOE-A-1995-24292",
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292",
-   "version_consultada": "pendiente",
-   "nota": "Citas de los arts. 4 y 15 pendientes de comprobar letra a letra en el BOE."
+   "version_consultada": "2026-12-02",
+   "nota": "Citas cotejadas letra a letra con el texto consolidado del BOE (API de datos abiertos) el 2026-12-02."
   },
   "LGSS": {
    "nombre": "Real Decreto Legislativo 8/2015, de 30 de octubre, texto refundido de la Ley General de la Seguridad Social",
    "ref": "BOE-A-2015-11724",
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
-   "version_consultada": "pendiente",
-   "nota": "Arts. 156 (accidente de trabajo) y 157 (enfermedad profesional). Citas pendientes de comprobar en el BOE."
+   "version_consultada": "2026-12-02",
+   "nota": "Citas cotejadas letra a letra con el texto consolidado del BOE (API de datos abiertos) el 2026-12-02."
   },
   "RDMMC": {
    "nombre": "Real Decreto 487/1997, de 14 de abril, sobre manipulación manual de cargas",
    "ref": "BOE-A-1997-8670",
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-8670",
-   "version_consultada": "pendiente",
-   "nota": "Definición del art. 2. Cita pendiente de comprobar en el BOE."
+   "version_consultada": "2026-12-02",
+   "nota": "Citas cotejadas letra a letra con el texto consolidado del BOE (API de datos abiertos) el 2026-12-02."
   },
   "RDAB": {
    "nombre": "Real Decreto 664/1997, de 12 de mayo, sobre la protección de los trabajadores contra los riesgos relacionados con la exposición a agentes biológicos durante el trabajo",
-   "ref": "BOE-A-1997-11145",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-11145",
-   "version_consultada": "pendiente",
-   "nota": "Grupos de agentes biológicos del art. 3. Cita pendiente de comprobar en el BOE."
+   "ref": "BOE-A-1997-11144",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-11144",
+   "version_consultada": "2026-12-02",
+   "nota": "Citas cotejadas letra a letra con el texto consolidado del BOE (API de datos abiertos) el 2026-12-02."
   },
   "RDLT": {
    "nombre": "Real Decreto 486/1997, de 14 de abril, por el que se establecen las disposiciones mínimas de seguridad y salud en los lugares de trabajo",
    "ref": "BOE-A-1997-8669",
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-8669",
-   "version_consultada": "pendiente",
-   "nota": "Condiciones ambientales del anexo III. Citas pendientes de comprobar en el BOE."
+   "version_consultada": "2026-12-02",
+   "nota": "Citas cotejadas letra a letra con el texto consolidado del BOE (API de datos abiertos) el 2026-12-02."
+  },
+  "RDPR": {
+   "nombre": "Real Decreto 1029/2022, de 20 de diciembre, Reglamento sobre protección de la salud contra los riesgos derivados de la exposición a las radiaciones ionizantes",
+   "ref": "BOE-A-2022-21682",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682",
+   "version_consultada": "2026-12-02",
+   "nota": "Citas cotejadas letra a letra con el texto consolidado del BOE (API de datos abiertos) el 2026-12-02. Sustituye al RD 783/2001."
   },
   "CP": {
    "nombre": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal",
    "ref": "BOE-A-1995-25444",
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
-   "version_consultada": "pendiente",
-   "nota": "Art. 550.1 (atentado contra funcionarios docentes o sanitarios). Cita pendiente de comprobar en el BOE."
+   "version_consultada": "2026-12-02",
+   "nota": "Citas cotejadas letra a letra con el texto consolidado del BOE (API de datos abiertos) el 2026-12-02."
   }
  },
  "comprobado_el": "2026-12-02",
@@ -506,8 +513,8 @@
       "tipo": "norma",
       "norma": "RDAB",
       "articulo": "3.1.a)",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-11145#a3",
-      "cita": "aquél que resulte poco probable que cause enfermedad en el hombre"
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-11144#a3",
+      "cita": "aquél que resulta poco probable que cause una enfermedad en el hombre"
      }
     },
     {
@@ -525,8 +532,8 @@
       "tipo": "norma",
       "norma": "RDAB",
       "articulo": "3.1.a)",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-11145#a3",
-      "cita": "aquél que resulte poco probable que cause enfermedad en el hombre"
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-11144#a3",
+      "cita": "aquél que resulta poco probable que cause una enfermedad en el hombre"
      }
     }
    ],
@@ -538,8 +545,8 @@
       "tipo": "norma",
       "norma": "RDAB",
       "articulo": "3.1.a)",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-11145#a3",
-      "cita": "aquél que resulte poco probable que cause enfermedad en el hombre"
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-11144#a3",
+      "cita": "aquél que resulta poco probable que cause una enfermedad en el hombre"
      }
     ]
    }
@@ -692,8 +699,11 @@
      "pista": "La controlada tiene un color asociado a «paso permitido con control». ¿Cuál será?",
      "tras": "Amarillo: permanencia limitada. Es la respuesta de la plantilla del SCS de 2026.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+      "tipo": "norma",
+      "norma": "RDPR",
+      "articulo": "Anexo IV.3.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#aiv",
+      "cita": "a) Zonas de permanencia limitada: en estas zonas, el trébol será de color amarillo sobre fondo blanco."
      }
     },
     {
@@ -709,8 +719,11 @@
      "pista": "Piensa en un semáforo que va de lo más tranquilo al rojo.",
      "tras": "Gris azulado, verde, amarillo, naranja y rojo: cada color restringe más.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+      "tipo": "norma",
+      "norma": "RDPR",
+      "articulo": "Anexo IV.3.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#aiv",
+      "cita": "a) Zonas de permanencia limitada: en estas zonas, el trébol será de color amarillo sobre fondo blanco."
      }
     }
    ],
@@ -719,8 +732,18 @@
     "truco": "Vigilada gris, controlada verde, limitada amarilla, reglamentada naranja, prohibida roja.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+      "tipo": "norma",
+      "norma": "RDPR",
+      "articulo": "Anexo IV.3.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#aiv",
+      "cita": "a) Zonas de permanencia limitada: en estas zonas, el trébol será de color amarillo sobre fondo blanco."
+     },
+     {
+      "tipo": "norma",
+      "norma": "RDPR",
+      "articulo": "Anexo IV.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#aiv",
+      "cita": "4. Zonas vigiladas: en las zonas vigiladas el trébol será de color gris azulado sobre fondo blanco."
      }
     ]
    }
@@ -743,8 +766,11 @@
      "pista": "¿Qué es lo máximo que puede restringir una señal?",
      "tras": "El rojo es el extremo: acceso prohibido.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+      "tipo": "norma",
+      "norma": "RDPR",
+      "articulo": "Anexo IV.3.c)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#aiv",
+      "cita": "c) Zonas de acceso prohibido: en estas zonas, el trébol será de color rojo sobre fondo blanco."
      }
     },
     {
@@ -759,8 +785,11 @@
      "pista": "Controlada significa que se puede entrar con control. ¿Qué color asocias a «puedes pasar»?",
      "tras": "Verde para la controlada: se trabaja en ella con control dosimétrico.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+      "tipo": "norma",
+      "norma": "RDPR",
+      "articulo": "Anexo IV.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#aiv",
+      "cita": "3. Zonas controladas: en las zonas controladas, dicho trébol será de color verde sobre fondo blanco."
      }
     }
    ],
@@ -769,8 +798,18 @@
     "truco": "Rojo, prohibido; verde, controlada.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+      "tipo": "norma",
+      "norma": "RDPR",
+      "articulo": "Anexo IV.3.c)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#aiv",
+      "cita": "c) Zonas de acceso prohibido: en estas zonas, el trébol será de color rojo sobre fondo blanco."
+     },
+     {
+      "tipo": "norma",
+      "norma": "RDPR",
+      "articulo": "Anexo IV.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#aiv",
+      "cita": "3. Zonas controladas: en las zonas controladas, dicho trébol será de color verde sobre fondo blanco."
      }
     ]
    }
@@ -1857,8 +1896,11 @@
    "pregunta": "¿Qué significa el trébol amarillo en una zona con radiaciones?",
    "respuesta": "Zona de permanencia limitada.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+    "tipo": "norma",
+    "norma": "RDPR",
+    "articulo": "Anexo IV.3.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#aiv",
+    "cita": "a) Zonas de permanencia limitada: en estas zonas, el trébol será de color amarillo sobre fondo blanco."
    }
   },
   {
@@ -1867,8 +1909,11 @@
    "pregunta": "Di los colores de las cinco zonas con radiaciones.",
    "respuesta": "Gris azulado, vigilada; verde, controlada; amarillo, permanencia limitada; naranja, permanencia reglamentada; rojo, acceso prohibido.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+    "tipo": "norma",
+    "norma": "RDPR",
+    "articulo": "Anexo IV.3.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#aiv",
+    "cita": "a) Zonas de permanencia limitada: en estas zonas, el trébol será de color amarillo sobre fondo blanco."
    }
   },
   {
@@ -1971,8 +2016,11 @@
     "pista": "Recuerda la escala: ¿qué color va después del verde?",
     "tras": "Los colores siguen una escala de restricción; el amarillo está a mitad de camino.",
     "fuente": {
-     "tipo": "propio",
-     "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+     "tipo": "norma",
+     "norma": "RDPR",
+     "articulo": "Anexo IV.3.a)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#aiv",
+     "cita": "a) Zonas de permanencia limitada: en estas zonas, el trébol será de color amarillo sobre fondo blanco."
     }
    },
    "cierre": "Que el amarillo sea el color de la radiactividad no lo convierte en zona controlada: en la escala, amarillo es permanencia limitada."

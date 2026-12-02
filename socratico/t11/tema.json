@@ -8,15 +8,15 @@
    "nombre": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
    "ref": "BOE-A-2002-22188",
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188",
-   "version_consultada": "2023-03-01",
-   "nota": "Texto consolidado del BOE (última actualización publicada el 01/03/2023). Citas pendientes de comprobar letra a letra."
+   "version_consultada": "2026-12-02",
+   "nota": "Citas cotejadas letra a letra con el texto consolidado del BOE (API de datos abiertos) el 2026-12-02."
   },
   "CP": {
    "nombre": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal",
    "ref": "BOE-A-1995-25444",
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
-   "version_consultada": "pendiente",
-   "nota": "Cita del art. 199.2 pendiente de comprobar en el texto consolidado."
+   "version_consultada": "2026-12-02",
+   "nota": "Citas cotejadas letra a letra con el texto consolidado del BOE (API de datos abiertos) el 2026-12-02."
   },
   "CE": {
    "nombre": "Constitución Española",
@@ -25,12 +25,26 @@
    "version_consultada": "2024-02-17",
    "nota": "Texto consolidado del BOE."
   },
+  "LOSCAN": {
+   "nombre": "Ley de Cantabria 7/2002, de 10 de diciembre, de Ordenación Sanitaria de Cantabria",
+   "ref": "BOE-A-2003-323",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323",
+   "version_consultada": "2026-12-02",
+   "nota": "Citas cotejadas letra a letra con el texto consolidado del BOE (API de datos abiertos) el 2026-12-02."
+  },
+  "RDTS": {
+   "nombre": "Real Decreto 183/2004, de 30 de enero, por el que se regula la tarjeta sanitaria individual",
+   "ref": "BOE-A-2004-2591",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-2591",
+   "version_consultada": "2026-12-02",
+   "nota": "Citas cotejadas letra a letra con el texto consolidado del BOE (API de datos abiertos) el 2026-12-02."
+  },
   "LCC": {
    "nombre": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
    "ref": "BOE-A-2003-10715",
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715",
-   "version_consultada": "pendiente",
-   "nota": "Cita del art. 57.1 pendiente de comprobar en el texto consolidado."
+   "version_consultada": "2026-12-02",
+   "nota": "Citas cotejadas letra a letra con el texto consolidado del BOE (API de datos abiertos) el 2026-12-02."
   }
  },
  "comprobado_el": "2026-12-02",
@@ -1734,7 +1748,7 @@
      "tipo": "elegir",
      "pregunta": "En Cantabria, ¿ante quién puede formalizarse el documento de voluntades previas?",
      "opciones": [
-      "Ante notario, ante tres testigos o ante personal de la Administración habilitado",
+      "Ante notario, ante tres testigos o ante funcionarios de la Consejería de Sanidad habilitados",
       "Solo ante notario",
       "Solo ante el médico de familia"
      ],
@@ -1742,8 +1756,11 @@
      "pista": "La ley busca que sea fácil hacerlo. ¿Pondría una sola vía?",
      "tras": "Hay tres vías: notario, tres testigos o personal habilitado de la Administración.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "c) Ante los funcionarios de la Consejería competente en materia de sanidad expresamente habilitados para tal función en los términos que reglamentariamente se establezcan."
      }
     },
     {
@@ -1753,18 +1770,24 @@
      "pista": "Recuerda el número de testigos que más se pregunta en Cantabria.",
      "tras": "Tres testigos, con requisitos de no parentesco que conviene repasar en la ley.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "c) Ante los funcionarios de la Consejería competente en materia de sanidad expresamente habilitados para tal función en los términos que reglamentariamente se establezcan."
      }
     }
    ],
    "leccion": {
-    "texto": "En Cantabria el documento de voluntades expresadas con carácter previo puede formalizarse ante notario, ante tres testigos o ante personal al servicio de la Administración habilitado para ello (Ley de Cantabria 7/2002, art. 34). Las tres vías valen.",
+    "texto": "En Cantabria el documento de voluntades expresadas con carácter previo puede formalizarse ante notario, ante tres testigos o ante funcionarios de la Consejería de Sanidad habilitados para ello (Ley de Cantabria 7/2002, art. 34). Las tres vías valen.",
     "truco": "Notario, tres testigos o funcionario: tres puertas.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "c) Ante los funcionarios de la Consejería competente en materia de sanidad expresamente habilitados para tal función en los términos que reglamentariamente se establezcan."
      }
     ]
    }
@@ -1942,8 +1965,11 @@
      "pista": "¿Dónde lo buscaría el profesional que tiene que respetarlo en una urgencia?",
      "tras": "Se incorpora a la historia clínica, para que quien atiende al paciente lo conozca.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "El documento de voluntades se incorporará a la historia clínica del paciente."
      }
     },
     {
@@ -1958,8 +1984,11 @@
      "pista": "¿Puede un documento obligar a hacer algo ilegal o contrario a la buena práctica?",
      "tras": "No se aplican las previsiones contrarias al ordenamiento jurídico o a la buena práctica clínica.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "No se podrán tener en cuenta las voluntades anticipadas que incorporen previsiones contrarias al ordenamiento jurídico o a la buena práctica clínica"
      }
     },
     {
@@ -1969,8 +1998,11 @@
      "pista": "¿Para qué serviría inscribirlas si no obligaran?",
      "tras": "Inscritas, vinculan a los profesionales, dentro de la ley y la buena práctica.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "Las declaraciones de voluntad expresadas con carácter previo serán vinculantes una vez inscritas en el Registro de voluntades adscrito a la Consejería competente en materia de sanidad"
      }
     }
    ],
@@ -1979,8 +2011,18 @@
     "truco": "Voluntades previas: dentro de la historia y dentro de la ley.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "El documento de voluntades se incorporará a la historia clínica del paciente."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "Las declaraciones de voluntad expresadas con carácter previo serán vinculantes una vez inscritas en el Registro de voluntades adscrito a la Consejería competente en materia de sanidad"
      }
     ]
    }
@@ -1998,8 +2040,11 @@
      "pista": "Fíjate en el nombre completo: tarjeta sanitaria…",
      "tras": "Es individual. Cada familiar con derecho a asistencia tiene su propia tarjeta.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro: datos del anverso de la tarjeta sanitaria (nombre y apellidos del titular, CIP-SNS, CIP-AUT…) y entidad que la emite. Comprobar con el Real Decreto 183/2004, de 30 de enero, artículo 2 y anexo, en el BOE."
+      "tipo": "norma",
+      "norma": "RDTS",
+      "articulo": "2.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-2591#a2",
+      "cita": "Las administraciones sanitarias competentes emitirán una tarjeta sanitaria individual a las personas residentes en su ámbito territorial que tengan acreditado el derecho a la asistencia sanitaria pública."
      }
     },
     {
@@ -2014,8 +2059,11 @@
      "pista": "Si cada persona tiene la suya, ¿de quién son los datos?",
      "tras": "Lleva los datos del titular, no los de su familia.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro: datos del anverso de la tarjeta sanitaria (nombre y apellidos del titular, CIP-SNS, CIP-AUT…) y entidad que la emite. Comprobar con el Real Decreto 183/2004, de 30 de enero, artículo 2 y anexo, en el BOE."
+      "tipo": "norma",
+      "norma": "RDTS",
+      "articulo": "2.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-2591#a2",
+      "cita": "Las administraciones sanitarias competentes emitirán una tarjeta sanitaria individual a las personas residentes en su ámbito territorial que tengan acreditado el derecho a la asistencia sanitaria pública."
      }
     }
    ],
@@ -2024,8 +2072,11 @@
     "truco": "Individual: una persona, una tarjeta.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro: datos del anverso de la tarjeta sanitaria (nombre y apellidos del titular, CIP-SNS, CIP-AUT…) y entidad que la emite. Comprobar con el Real Decreto 183/2004, de 30 de enero, artículo 2 y anexo, en el BOE."
+      "tipo": "norma",
+      "norma": "RDTS",
+      "articulo": "2.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-2591#a2",
+      "cita": "Las administraciones sanitarias competentes emitirán una tarjeta sanitaria individual a las personas residentes en su ámbito territorial que tengan acreditado el derecho a la asistencia sanitaria pública."
      }
     ]
    }
@@ -2102,8 +2153,11 @@
      "pista": "Busca el código que termina en «SNS».",
      "tras": "El CIP-SNS es el código de identificación personal único del Sistema Nacional de Salud.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro: datos del anverso de la tarjeta sanitaria (nombre y apellidos del titular, CIP-SNS, CIP-AUT…) y entidad que la emite. Comprobar con el Real Decreto 183/2004, de 30 de enero, artículo 2 y anexo, en el BOE."
+      "tipo": "norma",
+      "norma": "RDTS",
+      "articulo": "3.2.e)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-2591#a3",
+      "cita": "e) Código de identificación personal único del Sistema Nacional de Salud (CIP-SNS)."
      }
     },
     {
@@ -2113,18 +2167,24 @@
      "pista": "¿Pondrías tu domicilio a la vista en una tarjeta que enseñas a menudo?",
      "tras": "El anverso lleva datos de identificación sanitaria, no el domicilio.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro: datos del anverso de la tarjeta sanitaria (nombre y apellidos del titular, CIP-SNS, CIP-AUT…) y entidad que la emite. Comprobar con el Real Decreto 183/2004, de 30 de enero, artículo 2 y anexo, en el BOE."
+      "tipo": "norma",
+      "norma": "RDTS",
+      "articulo": "3.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-2591#a3",
+      "cita": "Los datos básicos a incluir con carácter obligatorio en el anverso de la tarjeta sanitaria en soporte físico y en la imagen de la tarjeta sanitaria en soporte virtual son:"
      }
     }
    ],
    "leccion": {
-    "texto": "Entre los datos obligatorios del anverso están el nombre y apellidos del titular y el código de identificación personal único del Sistema Nacional de Salud (CIP-SNS), además del código autonómico (CIP-AUT). No figuran el domicilio ni el código del médico de familia (Real Decreto 183/2004).",
+    "texto": "Entre los datos obligatorios del anverso están el nombre y apellidos del titular y el código de identificación personal único del Sistema Nacional de Salud (CIP-SNS), además del código autonómico (CIP-AUT) y el código de la administración que la emite (CITE). No figuran el domicilio ni ningún código del médico de familia (Real Decreto 183/2004, art. 3.2).",
     "truco": "En la tarjeta, quién eres para el SNS, no dónde vives.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro: datos del anverso de la tarjeta sanitaria (nombre y apellidos del titular, CIP-SNS, CIP-AUT…) y entidad que la emite. Comprobar con el Real Decreto 183/2004, de 30 de enero, artículo 2 y anexo, en el BOE."
+      "tipo": "norma",
+      "norma": "RDTS",
+      "articulo": "3.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-2591#a3",
+      "cita": "Los datos básicos a incluir con carácter obligatorio en el anverso de la tarjeta sanitaria en soporte físico y en la imagen de la tarjeta sanitaria en soporte virtual son:"
      }
     ]
    }
@@ -2246,10 +2306,13 @@
    "id": "t11-r10",
    "subdestreza": "t11-voluntades",
    "pregunta": "¿Ante quién se formaliza el documento de voluntades previas en Cantabria?",
-   "respuesta": "Ante notario, ante tres testigos o ante personal de la Administración habilitado.",
+   "respuesta": "Ante notario, ante tres testigos o ante funcionarios de la Consejería de Sanidad habilitados.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "34.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+    "cita": "c) Ante los funcionarios de la Consejería competente en materia de sanidad expresamente habilitados para tal función en los términos que reglamentariamente se establezcan."
    }
   },
   {
@@ -2281,8 +2344,11 @@
    "pregunta": "Según el art. 34 de la Ley de Cantabria 7/2002, ¿dónde se incorpora el documento de voluntades previas y qué previsiones no se tienen en cuenta?",
    "respuesta": "Se incorpora a la historia clínica. No se tienen en cuenta las contrarias al ordenamiento jurídico o a la buena práctica clínica.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "34.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+    "cita": "El documento de voluntades se incorporará a la historia clínica del paciente."
    }
   },
   {

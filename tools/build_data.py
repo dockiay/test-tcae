@@ -53,6 +53,8 @@ NORMAS = {
     "CP": "Código Penal (LO 10/1995)",
     "LCC": "Ley 16/2003, de cohesión y calidad del Sistema Nacional de Salud",
     "LRSC": "Ley 7/2022, de residuos y suelos contaminados",
+    "RDTS": "RD 183/2004, tarjeta sanitaria individual",
+    "RDPR": "RD 1029/2022, protección frente a las radiaciones ionizantes",
 }
 # Exámenes oficiales del Servicio Cántabro de Salud con plantilla definitiva publicada.
 EXAMENES = {

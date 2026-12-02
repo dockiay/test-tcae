@@ -1,0 +1,312 @@
+{
+ "lecciones": [
+  {
+   "id": "t2-p001",
+   "huella": null,
+   "porque": "El 1.1 dice que la ley hace efectivo el derecho a la protección de la salud «reconocido en el artículo 43 y concordantes de la Constitución».",
+   "descartes": {
+    "b": "El 45 es el derecho a un medio ambiente adecuado.",
+    "c": "El 41 es el régimen público de Seguridad Social.",
+    "d": "El 149.1.16 es la competencia del Estado en la que se apoya el carácter básico (art. 2.1), no el derecho que desarrolla."
+   },
+   "truco": "El 43 es la salud; el 149.1.16, la competencia."
+  },
+  {
+   "id": "t2-p002",
+   "huella": null,
+   "porque": "El 2.1 exceptúa de la aplicación general los artículos 31.1 b) y c) y 57 a 69, que son derecho supletorio en las comunidades que hayan dictado normas sobre esa materia.",
+   "descartes": {
+    "b": "Sí se aplican: como derecho supletorio donde haya norma autonómica y directamente donde no la haya.",
+    "c": "La ley entera es básica y se aplica en todo el Estado; esos artículos son la excepción, no lo único que se aplica.",
+    "d": "Todas las comunidades tienen Estatuto; el criterio es si han dictado normas sobre esa materia."
+   },
+   "truco": "Supletorio = de repuesto."
+  },
+  {
+   "id": "t2-p003",
+   "huella": null,
+   "porque": "El 1.2 hace titulares a todos los españoles y a los extranjeros que tengan establecida su residencia en España.",
+   "descartes": {
+    "b": "Los extranjeros residentes también son titulares.",
+    "c": "La ley no pone la cotización como requisito: la asistencia se extiende a toda la población (art. 3.2).",
+    "d": "Los extranjeros no residentes tienen el derecho según las leyes y convenios internacionales (1.3), no como titulares del 1.2."
+   },
+   "truco": "Españoles + extranjeros residentes."
+  },
+  {
+   "id": "t2-p004",
+   "huella": null,
+   "porque": "El 2.1 dice que la ley es norma básica en el sentido del artículo 149.1.16, que reserva al Estado las bases y la coordinación general de la sanidad.",
+   "descartes": {
+    "b": "El 148.1.21 es la sanidad e higiene que pueden asumir las comunidades, no las bases del Estado.",
+    "c": "El 43 es el derecho que desarrolla; su carácter básico viene del 149.1.16.",
+    "d": "Los Estatutos atribuyen competencias de desarrollo a las comunidades (2.2); el carácter básico viene de la Constitución."
+   },
+   "truco": "Bases = 149."
+  },
+  {
+   "id": "t2-p005",
+   "huella": null,
+   "porque": "El 3.1 orienta prioritariamente los medios y actuaciones a la promoción de la salud y a la prevención de las enfermedades.",
+   "descartes": {
+    "b": "La curación está garantizada, pero no es la orientación prioritaria: el 6 pide prevenir «y no sólo» curar.",
+    "c": "La asistencia hospitalaria es una parte de la especializada (18.3), no la prioridad del sistema.",
+    "d": "La investigación se fomenta (18.15), pero no es la orientación prioritaria del 3.1."
+   },
+   "truco": "Artículo 3: primero que no enfermes."
+  },
+  {
+   "id": "t2-p006",
+   "huella": null,
+   "porque": "El 7 cita cuatro principios de funcionamiento: eficacia, celeridad, economía y flexibilidad.",
+   "descartes": {
+    "b": "No es la lista del 7. La extensión a toda la población y la igualdad efectiva están en el 3.",
+    "c": "Son principios generales de la Administración, no los del artículo 7.",
+    "d": "Mezcla dos palabras ajenas: ni gratuidad ni igualdad están en el 7."
+   },
+   "truco": "«ECEF»."
+  },
+  {
+   "id": "t2-p007",
+   "huella": null,
+   "porque": "El 3.2 extiende la asistencia pública a toda la población española, con acceso y prestaciones en igualdad efectiva.",
+   "descartes": {
+    "b": "No hay requisito de cotizar: la asistencia es para toda la población.",
+    "c": "La orientación prioritaria es promoción y prevención (3.1).",
+    "d": "Los principios de funcionamiento (art. 7) son eficacia, celeridad, economía y flexibilidad."
+   },
+   "truco": "Toda la población, igualdad efectiva."
+  },
+  {
+   "id": "t2-p008",
+   "huella": null,
+   "porque": "El 11 tiene tres obligaciones: cumplir las prescripciones, cuidar las instalaciones y usar bien las prestaciones. La de la cita no existe.",
+   "descartes": {
+    "b": "Es la primera obligación del 11.",
+    "c": "Es la segunda obligación del 11.",
+    "d": "Es la tercera obligación del 11, que incluye la baja laboral y la incapacidad permanente."
+   },
+   "truco": "Cumplir, cuidar, usar bien."
+  },
+  {
+   "id": "t2-p009",
+   "huella": null,
+   "porque": "El 10.12: «En uno u otro caso deberá recibir respuesta por escrito en los plazos que reglamentariamente se establezcan».",
+   "descartes": {
+    "b": "La respuesta es por escrito.",
+    "c": "«En uno u otro caso»: reclamaciones y sugerencias tienen respuesta.",
+    "d": "El derecho es a usar las vías de reclamación del sistema, con respuesta escrita."
+   },
+   "truco": "Por escrito, siempre."
+  },
+  {
+   "id": "t2-p010",
+   "huella": null,
+   "porque": "El 10.4 exige siempre la autorización previa y por escrito del paciente y la aceptación del médico y de la Dirección del centro, y prohíbe todo peligro adicional.",
+   "descartes": {
+    "b": "Informar no basta: hace falta autorización previa y por escrito.",
+    "c": "Además del médico, la Dirección del centro y el paciente por escrito.",
+    "d": "Debe ser por escrito y en ningún caso puede comportar peligro adicional."
+   },
+   "truco": "Paciente por escrito, médico y Dirección."
+  },
+  {
+   "id": "t2-p011",
+   "huella": null,
+   "porque": "El 14 aplica la elección de médico en la atención primaria del Área; en ciudades de más de 250.000 habitantes, en el conjunto de la ciudad.",
+   "descartes": {
+    "b": "Servicio de Salud hay uno por comunidad (50.1), sea cual sea el tamaño de la ciudad.",
+    "c": "El marco es el Área de Salud o, en esas ciudades, la ciudad; no toda la comunidad.",
+    "d": "A la especializada se accede una vez superadas las posibilidades de la primaria (15.1)."
+   },
+   "truco": "Ciudad grande, eliges en toda la ciudad."
+  },
+  {
+   "id": "t2-p012",
+   "huella": null,
+   "porque": "El 18.3 define la especializada como la que incluye la asistencia domiciliaria, la hospitalización y la rehabilitación.",
+   "descartes": {
+    "b": "Incluye además domicilio y rehabilitación.",
+    "c": "La asistencia domiciliaria sí está; la promoción comunitaria es propia de la primaria integral (18.2).",
+    "d": "La educación sanitaria es una actuación propia (18.1), no parte de la especializada."
+   },
+   "truco": "Especializada «DHR»."
+  },
+  {
+   "id": "t2-p013",
+   "huella": null,
+   "porque": "El 18.2: la atención primaria integral incluye acciones curativas y rehabilitadoras y las de promoción y prevención del individuo y de la comunidad.",
+   "descartes": {
+    "b": "Además de curar, rehabilita, promueve y previene.",
+    "c": "También cura y rehabilita: por eso es integral.",
+    "d": "La hospitalización es de la asistencia especializada (18.3)."
+   },
+   "truco": "Integral = todo."
+  },
+  {
+   "id": "t2-p014",
+   "huella": null,
+   "porque": "El 18.1: adopción sistemática de acciones para la educación sanitaria como elemento primordial para la mejora de la salud individual y comunitaria.",
+   "descartes": {
+    "b": "Es sistemática y primordial, no algo que se hace si sobra.",
+    "c": "Es una actuación de las Administraciones sanitarias a través de sus Servicios de Salud.",
+    "d": "No tiene relación con la Inspección de Trabajo; es actuación del sistema sanitario."
+   },
+   "truco": "La primera del 18 es educar."
+  },
+  {
+   "id": "t2-p015",
+   "huella": null,
+   "porque": "El 18.9 incluye la protección, promoción y mejora de la salud laboral, con especial atención al acoso sexual y al acoso por razón de sexo.",
+   "descartes": {
+    "b": "No es una actuación sanitaria.",
+    "c": "Esa vigilancia corresponde a la Inspección de Trabajo y Seguridad Social (Ley 31/1995, tema 8), no al artículo 18.",
+    "d": "La especializada incluye la asistencia domiciliaria (18.3)."
+   },
+   "truco": "El 18 llega al trabajo."
+  },
+  {
+   "id": "t2-p016",
+   "huella": null,
+   "porque": "El 50.1 manda constituir un Servicio de Salud en cada comunidad, gestionado bajo su responsabilidad.",
+   "descartes": {
+    "b": "Por provincia hay al menos un Área de Salud, no un Servicio.",
+    "c": "Es uno, no dos.",
+    "d": "Las comunidades crean sus Servicios de Salud (4.2) y los gestionan (50.1)."
+   },
+   "truco": "Uno por comunidad."
+  },
+  {
+   "id": "t2-p017",
+   "huella": null,
+   "porque": "El 44.2 define el Sistema Nacional de Salud como el conjunto de los Servicios de Salud del Estado y de las comunidades autónomas.",
+   "descartes": {
+    "b": "No es solo del Estado: incluye los Servicios de Salud de las comunidades.",
+    "c": "Lo integran las estructuras y servicios públicos (44.1); los hospitales privados solo se vinculan por convenio singular.",
+    "d": "No hay Servicios de Salud provinciales: hay uno por comunidad."
+   },
+   "truco": "Nacional = suma de todos."
+  },
+  {
+   "id": "t2-p018",
+   "huella": null,
+   "porque": "El 50.2 permite a cada administración territorial mantener la titularidad de sus centros, con adscripción funcional al Servicio de Salud.",
+   "descartes": {
+    "b": "No cambian de dueño: pueden mantener la titularidad.",
+    "c": "Están integrados en el Servicio de Salud (50.1), por adscripción funcional.",
+    "d": "La adscripción es al Servicio de Salud de la comunidad, no al Ministerio."
+   },
+   "truco": "Integrar no es expropiar."
+  },
+  {
+   "id": "t2-p019",
+   "huella": null,
+   "porque": "El 56.5 fija como regla general una población de entre 200.000 y 250.000 habitantes, con excepciones y al menos un Área por provincia.",
+   "descartes": {
+    "b": "Las cifras son 200.000 y 250.000.",
+    "c": "Hay una regla general de población, aunque admite excepciones.",
+    "d": "La ley no fija población para la zona básica: la delimita con los criterios del 62.2."
+   },
+   "truco": "Doscientos a doscientos cincuenta mil."
+  },
+  {
+   "id": "t2-p020",
+   "huella": null,
+   "porque": "El 57 enumera: participación, Consejo de Salud de Área; dirección, Consejo de Dirección de Área; gestión, Gerente de Área.",
+   "descartes": {
+    "b": "Es el órgano de participación.",
+    "c": "Es el órgano de dirección.",
+    "d": "Es el órgano de participación de toda la comunidad (53.2), no un órgano del Área."
+   },
+   "truco": "P-D-G."
+  },
+  {
+   "id": "t2-p021",
+   "huella": null,
+   "porque": "El 59.2: la comunidad autónoma supone el 60 % del Consejo de Dirección; el resto son representantes de las corporaciones locales.",
+   "descartes": {
+    "b": "El 50 % es la representación ciudadana en el Consejo de Salud (58.2.a).",
+    "c": "El 40 % es el mínimo de las corporaciones locales en el órgano de dirección (56.3).",
+    "d": "El 25 % es el mínimo de los sindicatos en el Consejo de Salud (58.2.b)."
+   },
+   "truco": "Dirección 60/40; Salud 50/25."
+  },
+  {
+   "id": "t2-p022",
+   "huella": null,
+   "porque": "El 60.1: el Gerente es nombrado y cesado por la Dirección del Servicio de Salud de la comunidad, a propuesta del Consejo de Dirección.",
+   "descartes": {
+    "b": "El Consejo de Dirección solo propone, y el Gerente asiste con voz pero sin voto.",
+    "c": "El Consejo de Salud es de participación; no elige al Gerente.",
+    "d": "El Gerente es el órgano de gestión; el de participación es el Consejo de Salud de Área."
+   },
+   "truco": "El Consejo propone, el Servicio nombra."
+  },
+  {
+   "id": "t2-p023",
+   "huella": null,
+   "porque": "El 62.2 da cuatro criterios: distancias y tiempo de recorrido, concentración o dispersión de la población, características epidemiológicas, e instalaciones y recursos sanitarios.",
+   "descartes": {
+    "b": "Los factores climatológicos son para delimitar las Áreas de Salud (56.4).",
+    "c": "Lo socioeconómico y cultural también es del Área (56.4).",
+    "d": "Los hospitales se asignan por Área (65.1); la zona básica tiene centro de salud."
+   },
+   "truco": "Zona: distancia, dispersión, epidemiología, recursos."
+  },
+  {
+   "id": "t2-p024",
+   "huella": null,
+   "porque": "El 63 define la zona básica como el marco territorial de la atención primaria, donde trabajan los Centros de Salud, centros integrales de atención primaria.",
+   "descartes": {
+    "b": "La especializada se organiza en el Área, con su hospital (15.1 y 65.1).",
+    "c": "Esa es la definición del Área de Salud (56.2).",
+    "d": "Es el Área la que debe tener al menos un hospital general (65.1)."
+   },
+   "truco": "Zona básica = primaria."
+  },
+  {
+   "id": "t2-p025",
+   "huella": null,
+   "porque": "El 67 exige convenio singular y asegura la gratuidad de la atención sanitaria a los usuarios del sistema (67.3).",
+   "descartes": {
+    "b": "La atención sanitaria debe ser gratuita y sin lucro (67.3).",
+    "c": "El sector privado vinculado mantiene la titularidad de sus centros (66.3).",
+    "d": "Hace falta solicitarlo, que sea homologable y que haya necesidad y dinero (66.1), y luego un convenio."
+   },
+   "truco": "Convenio singular + gratuidad."
+  },
+  {
+   "id": "t2-p026",
+   "huella": null,
+   "porque": "El 73.1: la coordinación general sanitaria se ejercerá por el Estado.",
+   "descartes": {
+    "b": "En el Consejo Interterritorial se formulan los planes conjuntos (71.1), pero quien coordina es el Estado.",
+    "c": "Las comunidades ordenan sus servicios; la coordinación general es estatal (149.1.16 CE).",
+    "d": "Son órganos de participación de cada Área."
+   },
+   "truco": "Coordina el Estado."
+  },
+  {
+   "id": "t2-p027",
+   "huella": null,
+   "porque": "El 74.1 le da un documento único con todos los planes; el 76.1 atribuye al Gobierno su aprobación definitiva.",
+   "descartes": {
+    "b": "Cada comunidad tiene su Plan de Salud (54); el Integrado los junta todos.",
+    "c": "El Consejo Interterritorial lo conoce y puede hacer observaciones; lo aprueba el Gobierno.",
+    "d": "La ley prevé varias fuentes: cotizaciones, transferencias, tasas, aportaciones y tributos cedidos (79)."
+   },
+   "truco": "Integrado = todos; aprueba el Gobierno."
+  },
+  {
+   "id": "t2-p028",
+   "huella": null,
+   "porque": "El 46.d) fija tres fuentes: recursos de las Administraciones Públicas, cotizaciones y tasas por determinados servicios.",
+   "descartes": {
+    "b": "No solo impuestos: también cotizaciones y tasas.",
+    "c": "Las cotizaciones son una fuente, no la única.",
+    "d": "Las tasas son solo por determinados servicios; la asistencia del sistema es pública y en igualdad efectiva."
+   },
+   "truco": "Tres fuentes: recursos públicos, cotizaciones, tasas."
+  }
+ ]
+}

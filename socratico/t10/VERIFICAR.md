@@ -1,19 +1,14 @@
 # Tema 10: qué falta por comprobar
 
-Contenido escrito el 2026-12-02 desde la nube, sin acceso al BOE, al INSST, a la OMS ni a la web del SCS. Generador: `/mnt/project-files/tcae/autores/autor_t10.py`.
+Contenido escrito el 2026-12-02 desde la nube, sin acceso al INSST, a la OMS ni a la web del SCS. Las citas del BOE se cotejaron el 2026-12-02. Generador: `/mnt/project-files/tcae/autores/autor_t10.py`.
 
-## Citas que esperan comprobación letra a letra en el BOE
+## Citas de normas: comprobadas
 
-- Ley 31/1995 (LPRL, BOE-A-1995-24292): art. 4.1.º, 4.2.º y 4.3.º (prevención, riesgo laboral, daños) y art. 15.1 a), c) y h).
-- RDL 8/2015, LGSS (BOE-A-2015-11724): art. 156.1, 156.2.a), 156.3 y 157.
-- RD 487/1997 (BOE-A-1997-8670): art. 2 (definición de manipulación manual de cargas).
-- RD 664/1997 (BOE-A-1997-11145): art. 3.1.a) (agente biológico del grupo 1). Comprobar mayúsculas y tilde de «aquél».
-- RD 486/1997 (BOE-A-1997-8669): anexo III, temperatura (17-27 °C) y humedad (30-70 %). Comprobar el apartado exacto y el ancla.
-- Código Penal (BOE-A-1995-25444): art. 550.1, segundo párrafo (funcionarios docentes o sanitarios).
+Todas las citas de normas de este tema se cotejaron letra a letra el 2026-12-02 con la versión vigente del texto consolidado del BOE (API de datos abiertos, leída desde el navegador del ordenador de Sergio). Coinciden todas. Se corrigió una: la referencia del RD 664/1997 es BOE-A-1997-11144 (la anterior era la del RD 665/1997) y el art. 3.1.a) dice «aquél que resulta poco probable que cause una enfermedad en el hombre».
 
-## Radiaciones ionizantes
+## Radiaciones ionizantes: comprobado
 
-El RD 783/2001 se derogó y lo sustituye el RD 1029/2022. Comprobar en el RD 1029/2022 que la señalización sigue siendo: gris azulado, vigilada; verde, controlada; amarillo, permanencia limitada; naranja, permanencia reglamentada; rojo, acceso prohibido. La plantilla de `scs-2026-033` da amarillo = permanencia limitada, y las fichas llevan a esa respuesta. Si se confirma, pasar la fuente a tipo norma con la cita.
+El RD 1029/2022 (BOE-A-2022-21682), anexo IV, mantiene los colores: gris azulado, vigilada; verde, controlada; amarillo, permanencia limitada; naranja, permanencia reglamentada; rojo, acceso prohibido. Las fuentes de los colores ya son citas literales de ese anexo. Lo de tiempo, distancia y blindaje sigue como contenido propio.
 
 ## Guías
 
