@@ -10,7 +10,15 @@ Cada tema vive en `socratico/tNN/` con tres ficheros:
 | `preguntas.json` | Preguntas tipo test en el formato de los bancos (versión 2, ver `preguntas/formato-preguntas.md`), con `subdestreza` e `ideas` |
 | `lecciones.json` | Lección de cada pregunta: `porque`, `descartes` (las tres falsas) y `truco`, como `preguntas/lecciones/` |
 
-Las preguntas propias del piloto se moverán a `preguntas/` cuando el validador de la fase 1 admita las normas del tema. Las oficiales del SCS se etiquetan con las mismas subdestrezas e ideas.
+Las preguntas propias se quedan aquí: `tools/build_data.py` lee también `socratico/t*/preguntas.json` y `socratico/t*/lecciones.json` (las lecciones con `huella: null` se sellan con `tools/lecciones.py --sellar` al integrarlas).
+
+Las preguntas oficiales del SCS no se editan en `banco-oficial-*.json`. Se etiquetan en un cuarto fichero, `socratico/tNN/etiquetas.json`, que `build_data.py` aplica encima del banco:
+
+```json
+{ "version": 1, "etiquetas": { "scs-2026-003": { "subdestreza": "t1-derechos", "ideas": { "a": "t1-derecho-por-nombre", "c": "t1-confunde-seccion-1-y-2" } } } }
+```
+
+En las oficiales, `ideas` puede cubrir solo algunas opciones falsas: si la elegida no tiene idea, el motor pasa directo a la lección.
 
 Validación: `python3 -I tools/build_socratico.py`. Termina con error si algo no cumple las reglas de abajo.
 
