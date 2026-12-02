@@ -8,25 +8,25 @@
    "nombre": "Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género",
    "ref": "BOE-A-2004-21760",
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760",
-   "version_consultada": "pendiente",
-   "nota": "Citas escritas sin acceso al BOE (bloqueado desde la nube): pendientes de comprobar letra a letra con el texto consolidado."
+   "version_consultada": "2026-12-02",
+   "nota": "Citas cotejadas letra a letra con el texto consolidado del BOE (API de datos abiertos) el 2026-12-02."
   },
   "LVMCAN": {
    "nombre": "Ley de Cantabria 1/2004, de 1 de abril, Integral para la Prevención de la Violencia contra las Mujeres y la Protección a sus Víctimas",
-   "ref": "pendiente",
-   "url": "https://www.boe.es/buscar/legislacion.php",
-   "version_consultada": "pendiente",
-   "nota": "Referencia BOE/BOC y URL pendientes. La cita del art. 2 coincide con la opción correcta de la pregunta 17 del examen SCS 2024; falta cotejarla con el texto consolidado."
+   "ref": "BOE-A-2004-7685",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
+   "version_consultada": "2026-12-02",
+   "nota": "Citas cotejadas letra a letra con el texto consolidado del BOE (API de datos abiertos) el 2026-12-02."
   },
   "LOI": {
    "nombre": "Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres",
    "ref": "BOE-A-2007-6115",
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115",
-   "version_consultada": "pendiente",
-   "nota": "Citas pendientes de comprobar con el texto consolidado. Comprobar si la LO 2/2024 de representación paritaria cambió la disposición adicional primera."
+   "version_consultada": "2026-12-02",
+   "nota": "Citas cotejadas letra a letra con el texto consolidado del BOE (API de datos abiertos) el 2026-12-02."
   }
  },
- "comprobado_el": null,
+ "comprobado_el": "2026-12-02",
  "tono": "Socrático y pedagógico: tú, frases cortas, sin elogios de relleno. Cada paso pregunta en vez de afirmar; si se falla, da una pista que es otra pregunta y deja intentarlo otra vez; al cerrar, explica el porqué. Reconoce que el error es razonable antes de corregirlo.",
  "subdestrezas": [
   {
@@ -1535,7 +1535,7 @@
       "tipo": "norma",
       "norma": "LVMCAN",
       "articulo": "2.1",
-      "url": "https://www.boe.es/buscar/legislacion.php",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
       "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
      }
     }
@@ -1555,7 +1555,7 @@
       "tipo": "norma",
       "norma": "LVMCAN",
       "articulo": "2.1",
-      "url": "https://www.boe.es/buscar/legislacion.php",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
       "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
      }
     ]
@@ -1636,7 +1636,7 @@
       "tipo": "norma",
       "norma": "LVMCAN",
       "articulo": "2.1",
-      "url": "https://www.boe.es/buscar/legislacion.php",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
       "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
      }
     },
@@ -1650,7 +1650,7 @@
       "tipo": "norma",
       "norma": "LVMCAN",
       "articulo": "2.1",
-      "url": "https://www.boe.es/buscar/legislacion.php",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
       "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
      }
     }
@@ -1663,7 +1663,7 @@
       "tipo": "norma",
       "norma": "LVMCAN",
       "articulo": "2.1",
-      "url": "https://www.boe.es/buscar/legislacion.php",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
       "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
      }
     ]
@@ -1690,7 +1690,7 @@
       "tipo": "norma",
       "norma": "LVMCAN",
       "articulo": "2.1",
-      "url": "https://www.boe.es/buscar/legislacion.php",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
       "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
      }
     },
@@ -1704,7 +1704,7 @@
       "tipo": "norma",
       "norma": "LVMCAN",
       "articulo": "2.1",
-      "url": "https://www.boe.es/buscar/legislacion.php",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
       "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
      }
     }
@@ -1717,7 +1717,7 @@
       "tipo": "norma",
       "norma": "LVMCAN",
       "articulo": "2.1",
-      "url": "https://www.boe.es/buscar/legislacion.php",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
       "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
      },
      {
@@ -1751,7 +1751,7 @@
       "tipo": "norma",
       "norma": "LVMCAN",
       "articulo": "2.1",
-      "url": "https://www.boe.es/buscar/legislacion.php",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
       "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
      }
     },
@@ -1765,7 +1765,7 @@
       "tipo": "norma",
       "norma": "LVMCAN",
       "articulo": "2.1",
-      "url": "https://www.boe.es/buscar/legislacion.php",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
       "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
      }
     }
@@ -1778,7 +1778,7 @@
       "tipo": "norma",
       "norma": "LVMCAN",
       "articulo": "2.1",
-      "url": "https://www.boe.es/buscar/legislacion.php",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
       "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
      }
     ]
@@ -2614,7 +2614,7 @@
     "tipo": "norma",
     "norma": "LVMCAN",
     "articulo": "2.1",
-    "url": "https://www.boe.es/buscar/legislacion.php",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
     "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
    }
   },
@@ -2780,7 +2780,7 @@
      "tipo": "norma",
      "norma": "LVMCAN",
      "articulo": "2.1",
-     "url": "https://www.boe.es/buscar/legislacion.php",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
      "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
     }
    },

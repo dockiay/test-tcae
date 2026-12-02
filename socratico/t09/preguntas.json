@@ -4,15 +4,15 @@
  "normativa_consultada": {
   "LOVG": {
    "ref": "BOE-A-2004-21760",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   },
   "LVMCAN": {
-   "ref": "pendiente",
-   "ultima_actualizacion": "pendiente"
+   "ref": "BOE-A-2004-7685",
+   "ultima_actualizacion": "2026-12-02"
   },
   "LOI": {
    "ref": "BOE-A-2007-6115",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   }
  },
  "preguntas": [
@@ -772,7 +772,7 @@
     "tipo": "norma",
     "norma": "LVMCAN",
     "articulo": "2.1",
-    "url": "https://www.boe.es/buscar/legislacion.php",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
     "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
    },
    "origen": {
@@ -874,7 +874,7 @@
     "tipo": "norma",
     "norma": "LVMCAN",
     "articulo": "2.1",
-    "url": "https://www.boe.es/buscar/legislacion.php",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
     "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
    },
    "origen": {

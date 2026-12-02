@@ -1,13 +1,12 @@
 # Tema 9: qué falta comprobar
 
-Generado con `/mnt/project-files/tcae/autores/autor_t09.py` el 2026-12-02. El BOE y sanidad.gob.es están bloqueados desde la nube, así que nada de esto está cotejado todavía.
+Generado con `/mnt/project-files/tcae/autores/autor_t09.py` el 2026-12-02. Las citas de normas se cotejaron con el BOE el 2026-12-02; las guías y el contenido propio siguen pendientes.
 
-## Citas de normas (cotejar letra a letra con el texto consolidado)
+## Citas de normas: comprobadas
 
-- **LO 1/2004** (BOE-A-2004-21760): arts. 1.1, 1.3, 2 (encabezamiento y letra a) y 15.1. Comprobar también el número de apartado del art. 15 y si la LO 8/2021 cambió la redacción del art. 1.
-- **Ley de Cantabria 1/2004**, de 1 de abril (clave LVMCAN): falta la referencia BOE/BOC y la URL (ahora apunta al buscador del BOE). La cita del art. 2 está tomada de la opción correcta de la pregunta 17 del examen SCS 2024; comprobar si es el apartado 1 y si es literal.
-- **LO 3/2007** (BOE-A-2007-6115): arts. 6.1, 6.2, 7.1, 7.2, 11.1 y disposición adicional primera (40-60 %). Comprobar si la LO 2/2024 de representación paritaria cambió la disposición adicional primera y el ancla de la URL.
-- La bibliografía de la Orden SAL/55/2023 cita «Ley 13/2007, de 26 de noviembre, de Prevención y Protección Integral contra la Violencia de Género (Cantabria)». Esa fecha y número parecen de la ley andaluza; la ley cántabra es la 1/2004. Conviene mirarlo en el BOC de la Orden. La clave LVGCAN de `tools/build_data.py` lleva ese nombre.
+Todas las citas de normas de este tema se cotejaron letra a letra el 2026-12-02 con la versión vigente del texto consolidado del BOE (API de datos abiertos, leída desde el navegador del ordenador de Sergio). Coinciden todas. La Ley de Cantabria 1/2004 es BOE-A-2004-7685; la cita del art. 2 es literal.
+
+- Ojo: la bibliografía de la Orden SAL/55/2023 cita una «Ley 13/2007, de 26 de noviembre» como cántabra, pero en el BOE esa ley es andaluza (BOE-A-2008-2493). La de Cantabria es la 1/2004. La clave LVGCAN de `tools/build_data.py` lleva el nombre equivocado; este tema no la usa.
 
 ## Guías (comprobar URL, fecha y texto)
 
