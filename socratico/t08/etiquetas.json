@@ -1,0 +1,56 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 8 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita.",
+ "etiquetas": {
+  "scs-2023-025": {
+   "subdestreza": "t8-ambito",
+   "ideas": {
+    "a": "t8-ambito-solo-laboral",
+    "b": "t8-ambito-solo-estatutario",
+    "d": "t8-ambito-solo-estatutario"
+   }
+  },
+  "scs-2023-026": {
+   "subdestreza": "t8-ambito",
+   "ideas": {
+    "a": "t8-exclusiones-lista",
+    "c": "t8-exclusiones-lista",
+    "d": "t8-exclusiones-lista"
+   }
+  },
+  "scs-2023-027": {
+   "subdestreza": "t8-politica",
+   "ideas": {
+    "a": "t8-inspeccion-otra",
+    "b": "t8-inspeccion-otra",
+    "d": "t8-inspeccion-otra"
+   }
+  },
+  "scs-2023-028": {
+   "subdestreza": "t8-definiciones",
+   "ideas": {
+    "b": "t8-epi-vs-equipo-trabajo",
+    "c": "t8-epi-vs-condicion",
+    "d": "t8-epi-uniforme"
+   }
+  },
+  "scs-2023-029": {
+   "subdestreza": "t8-vigilancia",
+   "ideas": {}
+  },
+  "scs-2023-030": {
+   "subdestreza": "t8-plan",
+   "ideas": {
+    "b": "t8-plan-solo-direccion",
+    "c": "t8-plan-voluntario",
+    "d": "t8-plan-voluntario"
+   }
+  },
+  "scs-2026-015": {
+   "subdestreza": "t8-principios",
+   "ideas": {
+    "a": "t8-evaluar-evitables"
+   }
+  }
+ }
+}

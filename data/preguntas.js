@@ -12,16 +12,6 @@ window.BANCO = {
    "ref": "BOE-A-1982-635",
    "ultima_actualizacion": "2021-03-25"
   },
-  "LOVG": {
-   "nombre": "LO 1/2004, de Medidas de Protección Integral contra la Violencia de Género",
-   "ref": "BOE-A-2004-21760",
-   "ultima_actualizacion": "pendiente"
-  },
-  "LVMCAN": {
-   "nombre": "Ley de Cantabria 1/2004, integral para la prevención de la violencia contra las mujeres",
-   "ref": "pendiente",
-   "ultima_actualizacion": "pendiente"
-  },
   "LOI": {
    "nombre": "LO 3/2007, para la igualdad efectiva de mujeres y hombres",
    "ref": "BOE-A-2007-6115",
@@ -30,6 +20,21 @@ window.BANCO = {
   "LPRL": {
    "nombre": "Ley 31/1995, de Prevención de Riesgos Laborales",
    "ref": "BOE-A-1995-24292",
+   "ultima_actualizacion": "pendiente"
+  },
+  "AMSL": {
+   "nombre": "Acuerdo Marco de salud laboral del Servicio Cántabro de Salud",
+   "ref": "BOC 27/03/2007 núm. 61",
+   "ultima_actualizacion": "2026-12-02"
+  },
+  "LOVG": {
+   "nombre": "LO 1/2004, de Medidas de Protección Integral contra la Violencia de Género",
+   "ref": "BOE-A-2004-21760",
+   "ultima_actualizacion": "pendiente"
+  },
+  "LVMCAN": {
+   "nombre": "Ley de Cantabria 1/2004, integral para la prevención de la violencia contra las mujeres",
+   "ref": "pendiente",
    "ultima_actualizacion": "pendiente"
   },
   "LGSS": {
@@ -673,6 +678,12 @@ window.BANCO = {
     "numero": 19,
     "reserva": false
    },
+   "subdestreza": "t6-acoso",
+   "ideas": {
+    "b": "t6-acoso-sin-sexual",
+    "c": "t6-acoso-solo-laboral",
+    "d": "t6-acoso-sin-sexual"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -704,6 +715,7 @@ window.BANCO = {
     "numero": 20,
     "reserva": false
    },
+   "subdestreza": "t6-salud",
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -734,6 +746,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 21,
     "reserva": false
+   },
+   "subdestreza": "t6-empleo-publico",
+   "ideas": {
+    "a": "t6-51-acoso-disuasorio",
+    "b": "t6-51-brecha-necesaria",
+    "d": "t6-51-formacion-conciliacion"
    },
    "vigencia": {
     "estado": "vigente",
@@ -844,6 +862,12 @@ window.BANCO = {
     "numero": 25,
     "reserva": false
    },
+   "subdestreza": "t8-ambito",
+   "ideas": {
+    "a": "t8-ambito-solo-laboral",
+    "b": "t8-ambito-solo-estatutario",
+    "d": "t8-ambito-solo-estatutario"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -874,6 +898,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 26,
     "reserva": false
+   },
+   "subdestreza": "t8-ambito",
+   "ideas": {
+    "a": "t8-exclusiones-lista",
+    "c": "t8-exclusiones-lista",
+    "d": "t8-exclusiones-lista"
    },
    "vigencia": {
     "estado": "vigente",
@@ -906,6 +936,12 @@ window.BANCO = {
     "numero": 27,
     "reserva": false
    },
+   "subdestreza": "t8-politica",
+   "ideas": {
+    "a": "t8-inspeccion-otra",
+    "b": "t8-inspeccion-otra",
+    "d": "t8-inspeccion-otra"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -936,6 +972,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 28,
     "reserva": false
+   },
+   "subdestreza": "t8-definiciones",
+   "ideas": {
+    "b": "t8-epi-vs-equipo-trabajo",
+    "c": "t8-epi-vs-condicion",
+    "d": "t8-epi-uniforme"
    },
    "vigencia": {
     "estado": "vigente",
@@ -968,6 +1010,7 @@ window.BANCO = {
     "numero": 29,
     "reserva": false
    },
+   "subdestreza": "t8-vigilancia",
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -998,6 +1041,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 30,
     "reserva": false
+   },
+   "subdestreza": "t8-plan",
+   "ideas": {
+    "b": "t8-plan-solo-direccion",
+    "c": "t8-plan-voluntario",
+    "d": "t8-plan-voluntario"
    },
    "vigencia": {
     "estado": "vigente",
@@ -5392,6 +5441,12 @@ window.BANCO = {
     "numero": 16,
     "reserva": false
    },
+   "subdestreza": "t6-objeto",
+   "ideas": {
+    "b": "t6-ambito-solo-mujeres",
+    "c": "t6-ambito-solo-fisicas",
+    "d": "t6-oportunidades-genero"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -8699,6 +8754,12 @@ window.BANCO = {
     "numero": 11,
     "reserva": false
    },
+   "subdestreza": "t6-conceptos",
+   "ideas": {
+    "a": "t6-embarazo-acoso",
+    "c": "t6-embarazo-indirecta",
+    "d": "t6-embarazo-acoso"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -8807,6 +8868,10 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 15,
     "reserva": false
+   },
+   "subdestreza": "t8-principios",
+   "ideas": {
+    "a": "t8-evaluar-evitables"
    },
    "vigencia": {
     "estado": "vigente",
@@ -14646,6 +14711,2190 @@ window.BANCO = {
      "d": "El artículo 6 reconoce su origen cántabro, pero en ningún caso derechos políticos."
     },
     "truco": "Español + empadronado en Cantabria."
+   }
+  },
+  {
+   "id": "t6-p001",
+   "tema": "objeto",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según el artículo 1.1 de la Ley Orgánica 3/2007, la ley persigue hacer efectivo el derecho de igualdad en el desarrollo de:",
+   "opciones": {
+    "a": "Los artículos 9.2 y 14 de la Constitución.",
+    "b": "Los artículos 35 y 43 de la Constitución.",
+    "c": "Los artículos 14 y 43 de la Constitución.",
+    "d": "El artículo 149.1.1 de la Constitución, exclusivamente."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 1.1: desarrollo de los artículos 9.2 y 14 de la Constitución.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "1.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a1",
+    "cita": "en el desarrollo de los artículos 9.2 y 14 de la Constitución, alcanzar una sociedad más democrática, más justa y más solidaria."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-objeto",
+   "ideas": {
+    "b": "t6-objeto-ce-articulos",
+    "c": "t6-objeto-ce-articulos",
+    "d": "t6-objeto-ce-articulos"
+   },
+   "leccion": {
+    "porque": "El 1.1 dice «en el desarrollo de los artículos 9.2 y 14 de la Constitución»: el 14 proclama la igualdad y el 9.2 obliga a los poderes públicos a hacerla real.",
+    "descartes": {
+     "b": "El 35 (trabajo) y el 43 (salud) aparecen en el contenido, pero no son los artículos que la ley dice desarrollar.",
+     "c": "El 14 sí, pero el otro es el 9.2, no el 43.",
+     "d": "La ley no cita el 149.1.1 en su objeto."
+    },
+    "truco": "9.2 y 14: igualdad real e igualdad ante la ley."
+   }
+  },
+  {
+   "id": "t6-p002",
+   "tema": "objeto",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según el artículo 2.2 de la Ley Orgánica 3/2007, las obligaciones de la ley se aplican a:",
+   "opciones": {
+    "a": "Toda persona, física o jurídica, que se encuentre o actúe en territorio español, cualquiera que fuese su nacionalidad, domicilio o residencia.",
+    "b": "Exclusivamente a las personas físicas de nacionalidad española.",
+    "c": "Exclusivamente a las mujeres que residan en España.",
+    "d": "Exclusivamente a las Administraciones públicas."
+   },
+   "correcta": "a",
+   "explicacion": "Toda persona, física o jurídica, en territorio español.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "2.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a2",
+    "cita": "Las obligaciones establecidas en esta Ley serán de aplicación a toda persona, física o jurídica, que se encuentre o actúe en territorio español, cualquiera que fuese su nacionalidad, domicilio o residencia."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-objeto",
+   "ideas": {
+    "b": "t6-ambito-solo-fisicas",
+    "c": "t6-ambito-solo-mujeres",
+    "d": "t6-ambito-solo-mujeres"
+   },
+   "leccion": {
+    "porque": "El 2.2 extiende las obligaciones a toda persona, física o jurídica, que se encuentre o actúe en España, sea cual sea su nacionalidad, domicilio o residencia.",
+    "descartes": {
+     "b": "Incluye también a las personas jurídicas y a quien no tiene nacionalidad española.",
+     "c": "Las obligaciones son de todos, no solo de las mujeres.",
+     "d": "Obliga también a empresas y particulares, no solo a las Administraciones."
+    },
+    "truco": "Física o jurídica, de aquí o de fuera."
+   }
+  },
+  {
+   "id": "t6-p003",
+   "tema": "objeto",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según el artículo 2.1 de la Ley Orgánica 3/2007, todas las personas gozarán de los derechos derivados del principio de:",
+   "opciones": {
+    "a": "Igualdad de trato y de la prohibición de discriminación por razón de sexo.",
+    "b": "Igualdad de oportunidades y de la prohibición de discriminación por razón de género.",
+    "c": "Igualdad salarial y de la prohibición de despido por razón de sexo.",
+    "d": "Igualdad de oportunidades y de la prohibición de discriminación por razón de estado civil."
+   },
+   "correcta": "a",
+   "explicacion": "Igualdad de trato y prohibición de discriminación por razón de sexo.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "2.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a2",
+    "cita": "Todas las personas gozarán de los derechos derivados del principio de igualdad de trato y de la prohibición de discriminación por razón de sexo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-objeto",
+   "ideas": {
+    "b": "t6-oportunidades-genero",
+    "c": "t6-oportunidades-genero",
+    "d": "t6-oportunidades-genero"
+   },
+   "leccion": {
+    "porque": "El 2.1 usa dos expresiones exactas: «igualdad de trato» y «prohibición de discriminación por razón de sexo».",
+    "descartes": {
+     "b": "Cambia «trato» por «oportunidades» y «sexo» por «género».",
+     "c": "El 2.1 no habla de igualdad salarial ni de despido.",
+     "d": "El estado civil aparece en el artículo 3, no como motivo en el 2.1."
+    },
+    "truco": "Artículo 2: trato y sexo."
+   }
+  },
+  {
+   "id": "t6-p004",
+   "tema": "conceptos",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según la Ley Orgánica 3/2007, la situación en que una persona es tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable, se considera:",
+   "opciones": {
+    "a": "Discriminación directa por razón de sexo.",
+    "b": "Discriminación indirecta por razón de sexo.",
+    "c": "Acoso por razón de sexo.",
+    "d": "Acción positiva."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 6.1: discriminación directa.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "6.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a6",
+    "cita": "Se considera discriminación directa por razón de sexo la situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-conceptos",
+   "ideas": {
+    "b": "t6-directa-vs-indirecta",
+    "c": "t6-sexual-vs-razon-sexo",
+    "d": "t6-acciones-positivas-permanentes"
+   },
+   "leccion": {
+    "porque": "Es la definición del 6.1: trato menos favorable en atención al sexo, comparado con otra persona en situación comparable.",
+    "descartes": {
+     "b": "La indirecta parte de un criterio aparentemente neutro (6.2).",
+     "c": "El acoso exige un atentado contra la dignidad y un entorno intimidatorio (7.2).",
+     "d": "La acción positiva favorece a las mujeres para corregir desigualdades; no es un trato menos favorable por el sexo."
+    },
+    "truco": "Sexo a la vista + peor trato = directa."
+   }
+  },
+  {
+   "id": "t6-p005",
+   "tema": "conceptos",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según el artículo 6.2 de la Ley Orgánica 3/2007, la discriminación indirecta por razón de sexo se produce cuando:",
+   "opciones": {
+    "a": "Una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro, salvo justificación objetiva.",
+    "b": "Una persona discrimina sin intención de hacerlo.",
+    "c": "Se discrimina a una persona por su relación con otra de distinto sexo.",
+    "d": "Se ordena a otra persona que discrimine, sin llegar a hacerlo uno mismo."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 6.2: criterio aparentemente neutro que pone en desventaja.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "6.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a6",
+    "cita": "Se considera discriminación indirecta por razón de sexo la situación en que una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-conceptos",
+   "ideas": {
+    "b": "t6-directa-vs-indirecta",
+    "c": "t6-directa-vs-indirecta",
+    "d": "t6-directa-vs-indirecta"
+   },
+   "leccion": {
+    "porque": "Lo indirecto es la forma de la regla: aparentemente neutra, pero con efecto de desventaja para un sexo, salvo justificación objetiva con medios necesarios y adecuados.",
+    "descartes": {
+     "b": "La ley no distingue por la intención.",
+     "c": "No es la definición del 6.2.",
+     "d": "La orden de discriminar es discriminatoria en sí misma (6.3), no es la definición de indirecta."
+    },
+    "truco": "Indirecta: la regla parece neutra."
+   }
+  },
+  {
+   "id": "t6-p006",
+   "tema": "conceptos",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según la Ley Orgánica 3/2007, el trato desfavorable a las mujeres relacionado con la maternidad constituye:",
+   "opciones": {
+    "a": "Discriminación directa por razón de sexo.",
+    "b": "Discriminación indirecta por razón de sexo.",
+    "c": "Acoso por razón de sexo.",
+    "d": "Una diferencia de trato justificada por un requisito profesional."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 8: discriminación directa.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "8",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a8",
+    "cita": "Constituye discriminación directa por razón de sexo todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-conceptos",
+   "ideas": {
+    "b": "t6-embarazo-indirecta",
+    "c": "t6-embarazo-acoso",
+    "d": "t6-requisito-profesional"
+   },
+   "leccion": {
+    "porque": "El artículo 8 dice que todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad constituye discriminación directa por razón de sexo.",
+    "descartes": {
+     "b": "No es un criterio neutro: solo afecta a mujeres.",
+     "c": "El acoso es otra figura (artículo 7).",
+     "d": "El requisito profesional del artículo 5 no ampara tratar peor por maternidad."
+    },
+    "truco": "Embarazo o maternidad: directa, artículo 8."
+   }
+  },
+  {
+   "id": "t6-p007",
+   "tema": "conceptos",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según el artículo 3 de la Ley Orgánica 3/2007, el principio de igualdad de trato supone la ausencia de toda discriminación por razón de sexo y, especialmente, las derivadas de:",
+   "opciones": {
+    "a": "La maternidad, la asunción de obligaciones familiares y el estado civil.",
+    "b": "La edad, la nacionalidad y la religión.",
+    "c": "La orientación sexual, la discapacidad y la edad.",
+    "d": "El nivel de estudios, la categoría profesional y el estado civil."
+   },
+   "correcta": "a",
+   "explicacion": "Maternidad, obligaciones familiares y estado civil.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a3",
+    "cita": "El principio de igualdad de trato entre mujeres y hombres supone la ausencia de toda discriminación, directa o indirecta, por razón de sexo, y, especialmente, las derivadas de la maternidad, la asunción de obligaciones familiares y el estado civil."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-conceptos",
+   "ideas": {
+    "b": "t6-igualdad-trato-sin-familia",
+    "c": "t6-igualdad-trato-sin-familia",
+    "d": "t6-igualdad-trato-sin-familia"
+   },
+   "leccion": {
+    "porque": "El 3 cita especialmente las discriminaciones derivadas de la maternidad, la asunción de obligaciones familiares y el estado civil.",
+    "descartes": {
+     "b": "Son motivos de discriminación de otras normas, no los que destaca el artículo 3.",
+     "c": "Tampoco son los que nombra el artículo 3.",
+     "d": "Solo acierta el estado civil."
+    },
+    "truco": "Maternidad, familia, estado civil."
+   }
+  },
+  {
+   "id": "t6-p008",
+   "tema": "conceptos",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según el artículo 5 de la Ley Orgánica 3/2007, no constituirá discriminación en el acceso al empleo una diferencia de trato basada en una característica relacionada con el sexo cuando:",
+   "opciones": {
+    "a": "Constituya un requisito profesional esencial y determinante, siempre que el objetivo sea legítimo y el requisito proporcionado.",
+    "b": "Lo acuerde el convenio colectivo.",
+    "c": "Lo justifique la empresa por razones económicas.",
+    "d": "En ningún caso: toda diferencia de trato por el sexo es discriminación."
+   },
+   "correcta": "a",
+   "explicacion": "Requisito profesional esencial y determinante.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "5",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a5",
+    "cita": "dicha característica constituya un requisito profesional esencial y determinante, siempre y cuando el objetivo sea legítimo y el requisito proporcionado."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-conceptos",
+   "ideas": {
+    "b": "t6-requisito-profesional",
+    "c": "t6-requisito-profesional",
+    "d": "t6-requisito-profesional"
+   },
+   "leccion": {
+    "porque": "El 5 admite la diferencia de trato si la característica es un requisito profesional esencial y determinante, con objetivo legítimo y requisito proporcionado.",
+    "descartes": {
+     "b": "Un convenio no puede crear excepciones a la igualdad por sí solo.",
+     "c": "Las razones económicas no son la excepción del 5.",
+     "d": "Sí hay excepción: la del requisito profesional esencial y determinante."
+    },
+    "truco": "Esencial, determinante, legítimo, proporcionado."
+   }
+  },
+  {
+   "id": "t6-p009",
+   "tema": "acoso",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según el artículo 7.1 de la Ley Orgánica 3/2007, constituye acoso sexual:",
+   "opciones": {
+    "a": "Cualquier comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona.",
+    "b": "Cualquier comportamiento verbal o no verbal que intimide u ofenda a una persona en el trabajo.",
+    "c": "Cualquier comportamiento realizado en función del sexo de una persona que cree un entorno intimidatorio.",
+    "d": "El comportamiento de naturaleza sexual que tenga, a la vez, el propósito y el efecto de atentar contra la dignidad de una persona."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 7.1: verbal o físico, de naturaleza sexual, propósito o efecto.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "7.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a7",
+    "cita": "Sin perjuicio de lo establecido en el Código Penal, a los efectos de esta Ley constituye acoso sexual cualquier comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona, en particular cuando se crea un entorno intimidatorio, degradante u ofensivo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-acoso",
+   "ideas": {
+    "b": "t6-acoso-sin-sexual",
+    "c": "t6-sexual-vs-razon-sexo",
+    "d": "t6-acoso-proposito-efecto"
+   },
+   "leccion": {
+    "porque": "El 7.1 exige un comportamiento verbal o físico de naturaleza sexual con el propósito o el efecto de atentar contra la dignidad.",
+    "descartes": {
+     "b": "Falta la naturaleza sexual y añade un límite laboral que la ley no pone.",
+     "c": "Es la idea del acoso por razón de sexo (7.2).",
+     "d": "Basta con uno de los dos: propósito o efecto."
+    },
+    "truco": "Verbal o físico + sexual + dignidad."
+   }
+  },
+  {
+   "id": "t6-p010",
+   "tema": "acoso",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según el artículo 7.2 de la Ley Orgánica 3/2007, constituye acoso por razón de sexo:",
+   "opciones": {
+    "a": "Cualquier comportamiento realizado en función del sexo de una persona, con el propósito o el efecto de atentar contra su dignidad y de crear un entorno intimidatorio, degradante u ofensivo.",
+    "b": "Cualquier comportamiento de naturaleza sexual que atente contra la dignidad de una persona.",
+    "c": "El trato desfavorable a las mujeres relacionado con el embarazo.",
+    "d": "El hostigamiento laboral reiterado, con independencia de su motivo."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 7.2: en función del sexo, dignidad y entorno.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "7.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a7",
+    "cita": "Constituye acoso por razón de sexo cualquier comportamiento realizado en función del sexo de una persona, con el propósito o el efecto de atentar contra su dignidad y de crear un entorno intimidatorio, degradante u ofensivo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-acoso",
+   "ideas": {
+    "b": "t6-sexual-vs-razon-sexo",
+    "c": "t6-embarazo-acoso",
+    "d": "t6-acoso-sin-sexual"
+   },
+   "leccion": {
+    "porque": "El acoso por razón de sexo es un comportamiento realizado en función del sexo de la persona, con propósito o efecto de atentar contra su dignidad y de crear un entorno intimidatorio, degradante u ofensivo.",
+    "descartes": {
+     "b": "Esa es la idea del acoso sexual (7.1).",
+     "c": "Eso es discriminación directa (artículo 8).",
+     "d": "Sin relación con el sexo no es acoso por razón de sexo."
+    },
+    "truco": "Por razón de sexo: por ser mujer u hombre, no por contenido sexual."
+   }
+  },
+  {
+   "id": "t6-p011",
+   "tema": "acoso",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según la Ley Orgánica 3/2007, condicionar un derecho a la aceptación de una situación de acoso sexual:",
+   "opciones": {
+    "a": "Se considerará también acto de discriminación por razón de sexo.",
+    "b": "Solo tiene consecuencias penales, no es discriminación.",
+    "c": "Es discriminación indirecta.",
+    "d": "Solo es relevante si se produce en el ámbito laboral."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 7.4: también discriminación por razón de sexo.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "7.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a7",
+    "cita": "El condicionamiento de un derecho o de una expectativa de derecho a la aceptación de una situación constitutiva de acoso sexual o de acoso por razón de sexo se considerará también acto de discriminación por razón de sexo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-acoso",
+   "ideas": {
+    "b": "t6-acoso-no-discriminatorio",
+    "c": "t6-directa-vs-indirecta",
+    "d": "t6-acoso-solo-laboral"
+   },
+   "leccion": {
+    "porque": "El 7.4 dice que el condicionamiento de un derecho o una expectativa de derecho a aceptar el acoso se considera también acto de discriminación por razón de sexo.",
+    "descartes": {
+     "b": "La ley lo considera discriminación, sin perjuicio del Código Penal.",
+     "c": "La ley no lo califica de indirecta.",
+     "d": "La ley no limita el 7.4 al trabajo."
+    },
+    "truco": "Chantaje sexual = discriminación."
+   }
+  },
+  {
+   "id": "t6-p012",
+   "tema": "acoso",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según la Ley Orgánica 3/2007, el acoso sexual y el acoso por razón de sexo:",
+   "opciones": {
+    "a": "Se considerarán en todo caso discriminatorios.",
+    "b": "Solo son discriminatorios si se repiten.",
+    "c": "Solo son discriminatorios si la víctima es mujer.",
+    "d": "Son discriminatorios solo cuando hay intención de atentar contra la dignidad."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 7.3: en todo caso discriminatorios.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "7.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a7",
+    "cita": "Se considerarán en todo caso discriminatorios el acoso sexual y el acoso por razón de sexo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-acoso",
+   "ideas": {
+    "b": "t6-acoso-no-discriminatorio",
+    "c": "t6-acoso-solo-laboral",
+    "d": "t6-acoso-proposito-efecto"
+   },
+   "leccion": {
+    "porque": "El 7.3 es tajante: se considerarán en todo caso discriminatorios.",
+    "descartes": {
+     "b": "La ley no exige repetición.",
+     "c": "La protección es de todas las personas (2.1).",
+     "d": "Basta con el efecto; y son discriminatorios en todo caso."
+    },
+    "truco": "Acoso: siempre discriminatorio."
+   }
+  },
+  {
+   "id": "t6-p013",
+   "tema": "tutela",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según el artículo 12.3 de la Ley Orgánica 3/2007, en los litigios sobre acoso sexual y acoso por razón de sexo:",
+   "opciones": {
+    "a": "La persona acosada será la única legitimada.",
+    "b": "Puede demandar cualquier persona con interés legítimo.",
+    "c": "Están legitimados los sindicatos aunque la persona acosada no quiera.",
+    "d": "Solo puede actuar el Ministerio Fiscal."
+   },
+   "correcta": "a",
+   "explicacion": "La persona acosada es la única legitimada.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "12.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a12",
+    "cita": "La persona acosada será la única legitimada en los litigios sobre acoso sexual y acoso por razón de sexo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-tutela",
+   "ideas": {
+    "b": "t6-legitimacion-acoso",
+    "c": "t6-legitimacion-acoso",
+    "d": "t6-legitimacion-acoso"
+   },
+   "leccion": {
+    "porque": "El 12.3 reserva la legitimación en los litigios sobre acoso a la persona acosada.",
+    "descartes": {
+     "b": "La regla del interés legítimo (12.2) es para los demás procesos de igualdad, no para el acoso.",
+     "c": "No pueden actuar en contra de la voluntad de la persona acosada.",
+     "d": "La ley no lo atribuye al Ministerio Fiscal."
+    },
+    "truco": "Acoso: solo la persona acosada."
+   }
+  },
+  {
+   "id": "t6-p014",
+   "tema": "tutela",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según el artículo 13 de la Ley Orgánica 3/2007, en los procedimientos en que se alegan actuaciones discriminatorias por razón de sexo:",
+   "opciones": {
+    "a": "Corresponderá a la persona demandada probar la ausencia de discriminación, salvo en los procesos penales.",
+    "b": "Corresponderá a la persona demandante probar la discriminación en todos los procesos.",
+    "c": "Corresponderá a la persona demandada probar la ausencia de discriminación, también en los procesos penales.",
+    "d": "Corresponderá al juez investigar de oficio la discriminación."
+   },
+   "correcta": "a",
+   "explicacion": "Prueba la parte demandada, salvo en lo penal.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "13.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a13",
+    "cita": "corresponderá a la persona demandada probar la ausencia de discriminación en las medidas adoptadas y su proporcionalidad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-tutela",
+   "ideas": {
+    "b": "t6-prueba-victima",
+    "c": "t6-prueba-victima",
+    "d": "t6-prueba-victima"
+   },
+   "leccion": {
+    "porque": "El 13.1 pone la carga en la persona demandada, que debe probar la ausencia de discriminación y la proporcionalidad; el 13.2 excluye los procesos penales.",
+    "descartes": {
+     "b": "La carga se invierte: no prueba quien demanda.",
+     "c": "Los procesos penales están excluidos (13.2).",
+     "d": "El juez puede pedir informes a instancia de parte, pero la carga es de la demandada."
+    },
+    "truco": "Prueba la demandada, salvo en lo penal."
+   }
+  },
+  {
+   "id": "t6-p015",
+   "tema": "tutela",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según la Ley Orgánica 3/2007, las acciones positivas que adopten los poderes públicos en favor de las mujeres:",
+   "opciones": {
+    "a": "Serán aplicables en tanto subsistan las situaciones de desigualdad y habrán de ser razonables y proporcionadas.",
+    "b": "Tendrán carácter permanente.",
+    "c": "Solo pueden adoptarlas los poderes públicos, nunca las personas privadas.",
+    "d": "Deben aprobarse por ley orgánica en cada caso."
+   },
+   "correcta": "a",
+   "explicacion": "Temporales, razonables y proporcionadas.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "11.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a11",
+    "cita": "Tales medidas, que serán aplicables en tanto subsistan dichas situaciones, habrán de ser razonables y proporcionadas en relación con el objetivo perseguido en cada caso."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-tutela",
+   "ideas": {
+    "b": "t6-acciones-positivas-permanentes",
+    "c": "t6-acciones-positivas-permanentes",
+    "d": "t6-acciones-positivas-permanentes"
+   },
+   "leccion": {
+    "porque": "El 11.1 las hace aplicables mientras subsistan las situaciones de desigualdad y exige que sean razonables y proporcionadas.",
+    "descartes": {
+     "b": "Son temporales: mientras subsista la desigualdad.",
+     "c": "El 11.2 permite que las adopten también personas físicas y jurídicas privadas.",
+     "d": "La ley no exige una ley orgánica para cada una."
+    },
+    "truco": "Temporal, razonable, proporcionada."
+   }
+  },
+  {
+   "id": "t6-p016",
+   "tema": "tutela",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según la Ley Orgánica 3/2007, el trato adverso que sufre una persona por haber presentado una reclamación destinada a impedir su discriminación:",
+   "opciones": {
+    "a": "Se considera también discriminación por razón de sexo.",
+    "b": "Solo es relevante si la reclamación prospera.",
+    "c": "Es una infracción laboral, pero no discriminación.",
+    "d": "Se considera acoso por razón de sexo."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 9: indemnidad frente a represalias.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "9",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a9",
+    "cita": "También se considerará discriminación por razón de sexo cualquier trato adverso o efecto negativo que se produzca en una persona como consecuencia de la presentación por su parte de queja, reclamación, denuncia, demanda o recurso, de cualquier tipo"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-tutela",
+   "ideas": {
+    "b": "t6-represalias-no-discriminacion",
+    "c": "t6-represalias-no-discriminacion",
+    "d": "t6-sexual-vs-razon-sexo"
+   },
+   "leccion": {
+    "porque": "El 9 considera discriminación por razón de sexo cualquier trato adverso o efecto negativo por presentar queja, reclamación, denuncia, demanda o recurso para impedir la discriminación.",
+    "descartes": {
+     "b": "La ley no exige que la reclamación prospere.",
+     "c": "La ley lo califica de discriminación.",
+     "d": "No es la definición de acoso del 7.2."
+    },
+    "truco": "Represalia = discriminación."
+   }
+  },
+  {
+   "id": "t6-p017",
+   "tema": "politicas",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según la Ley Orgánica 3/2007, se entiende por composición equilibrada la presencia de mujeres y hombres de forma que las personas de cada sexo:",
+   "opciones": {
+    "a": "No superen el sesenta por ciento ni sean menos del cuarenta por ciento.",
+    "b": "Sean exactamente el cincuenta por ciento.",
+    "c": "No superen el setenta por ciento ni sean menos del treinta por ciento.",
+    "d": "No sean menos del cincuenta por ciento en los puestos directivos."
+   },
+   "correcta": "a",
+   "explicacion": "Disposición adicional primera: 60/40.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "Disposición adicional primera",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#daprimera",
+    "cita": "se entenderá por composición equilibrada la presencia de mujeres y hombres de forma que, en el conjunto a que se refiera, las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-politicas",
+   "ideas": {
+    "b": "t6-equilibrada-50",
+    "c": "t6-equilibrada-50",
+    "d": "t6-equilibrada-50"
+   },
+   "leccion": {
+    "porque": "La disposición adicional primera define la composición equilibrada como ni más del 60 % ni menos del 40 % de cada sexo.",
+    "descartes": {
+     "b": "No exige un 50 % exacto.",
+     "c": "El margen es 60/40, no 70/30.",
+     "d": "No hay una regla del 50 % para los directivos."
+    },
+    "truco": "Equilibrio = 60/40."
+   }
+  },
+  {
+   "id": "t6-p018",
+   "tema": "politicas",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según la Ley Orgánica 3/2007, el Plan Estratégico de Igualdad de Oportunidades lo aprueba periódicamente:",
+   "opciones": {
+    "a": "El Gobierno, en las materias de competencia del Estado.",
+    "b": "Las Cortes Generales.",
+    "c": "Cada comunidad autónoma, en su territorio.",
+    "d": "El Consejo Interterritorial del Sistema Nacional de Salud."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 17: el Gobierno.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "17",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a17",
+    "cita": "El Gobierno, en las materias que sean de la competencia del Estado, aprobará periódicamente un Plan Estratégico de Igualdad de Oportunidades"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-politicas",
+   "ideas": {
+    "b": "t6-plan-informe-quien",
+    "c": "t6-plan-informe-quien",
+    "d": "t6-plan-informe-quien"
+   },
+   "leccion": {
+    "porque": "El 17 atribuye al Gobierno la aprobación periódica del Plan Estratégico de Igualdad de Oportunidades, en las materias de competencia del Estado.",
+    "descartes": {
+     "b": "A las Cortes se les da cuenta del informe periódico (18), no aprueban el plan.",
+     "c": "El plan del 17 es estatal.",
+     "d": "Ese órgano no aparece en la ley para el plan."
+    },
+    "truco": "Plan: Gobierno."
+   }
+  },
+  {
+   "id": "t6-p019",
+   "tema": "politicas",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según la Ley Orgánica 3/2007, en la elaboración de sus estudios y estadísticas, los poderes públicos deberán:",
+   "opciones": {
+    "a": "Incluir sistemáticamente la variable de sexo en las estadísticas, encuestas y recogida de datos que lleven a cabo.",
+    "b": "Incluir la variable de sexo solo en las estadísticas de empleo.",
+    "c": "Incluir la variable de sexo cuando lo pida el Instituto de las Mujeres.",
+    "d": "Sustituir la variable de sexo por la de género."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 20.a): sistemáticamente.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "20.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a20",
+    "cita": "Incluir sistemáticamente la variable de sexo en las estadísticas, encuestas y recogida de datos que lleven a cabo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-politicas",
+   "ideas": {
+    "b": "t6-estadisticas-opcional",
+    "c": "t6-estadisticas-opcional",
+    "d": "t6-oportunidades-genero"
+   },
+   "leccion": {
+    "porque": "El 20.a) obliga a incluir sistemáticamente la variable de sexo en estadísticas, encuestas y recogida de datos.",
+    "descartes": {
+     "b": "Es en todas, no solo en las de empleo.",
+     "c": "Es sistemático, no a petición.",
+     "d": "La ley habla de la variable de sexo."
+    },
+    "truco": "Variable de sexo: siempre."
+   }
+  },
+  {
+   "id": "t6-p020",
+   "tema": "politicas",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según la Ley Orgánica 3/2007, ¿cuál de estos es un criterio general de actuación de los poderes públicos del artículo 14?",
+   "opciones": {
+    "a": "La implantación de un lenguaje no sexista en el ámbito administrativo.",
+    "b": "La obligación de que todas las empresas tengan plantillas al 50 %.",
+    "c": "La gratuidad de las escuelas infantiles.",
+    "d": "La prohibición de los anuncios con personas de un solo sexo."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 14.11: lenguaje no sexista.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "14.11",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a14",
+    "cita": "La implantación de un lenguaje no sexista en el ámbito administrativo y su fomento en la totalidad de las relaciones sociales, culturales y artísticas."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-politicas",
+   "ideas": {
+    "b": "t6-equilibrada-50",
+    "c": "t6-criterios-14",
+    "d": "t6-criterios-14"
+   },
+   "leccion": {
+    "porque": "El 14.11 recoge la implantación de un lenguaje no sexista en el ámbito administrativo y su fomento en las relaciones sociales, culturales y artísticas.",
+    "descartes": {
+     "b": "La ley no impone plantillas al 50 %; y su equilibrio es 60/40.",
+     "c": "No es uno de los doce criterios.",
+     "d": "No es uno de los doce criterios."
+    },
+    "truco": "Criterio 11: lenguaje no sexista."
+   }
+  },
+  {
+   "id": "t6-p021",
+   "tema": "salud",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según el artículo 27.3 de la Ley Orgánica 3/2007, las Administraciones públicas, a través de sus Servicios de Salud, desarrollarán:",
+   "opciones": {
+    "a": "La obtención y el tratamiento desagregados por sexo, siempre que sea posible, de los datos de los sistemas de información médica y sanitaria.",
+    "b": "La obtención de datos desagregados por sexo solo en los estudios de salud reproductiva.",
+    "c": "La sustitución de los datos por sexo por datos anónimos.",
+    "d": "La obtención de datos desagregados por sexo en todo caso y sin excepción."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 27.3.f): siempre que sea posible.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "27.3.f)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a27",
+    "cita": "La obtención y el tratamiento desagregados por sexo, siempre que sea posible, de los datos contenidos en registros, encuestas, estadísticas u otros sistemas de información médica y sanitaria."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-salud",
+   "ideas": {
+    "b": "t6-estadisticas-opcional",
+    "c": "t6-salud-lista-27",
+    "d": "t6-estadisticas-opcional"
+   },
+   "leccion": {
+    "porque": "El 27.3.f) pide la obtención y el tratamiento desagregados por sexo, siempre que sea posible, de los datos de registros, encuestas, estadísticas y sistemas de información médica y sanitaria.",
+    "descartes": {
+     "b": "No se limita a la salud reproductiva.",
+     "c": "La ley pide desagregar por sexo, no suprimirlo.",
+     "d": "El 27.3.f) dice «siempre que sea posible»."
+    },
+    "truco": "Datos sanitarios por sexo: siempre que sea posible."
+   }
+  },
+  {
+   "id": "t6-p022",
+   "tema": "salud",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según el artículo 27.3 de la Ley Orgánica 3/2007, es una actuación que deben desarrollar las Administraciones públicas en la política de salud:",
+   "opciones": {
+    "a": "La presencia equilibrada de mujeres y hombres en los puestos directivos y de responsabilidad profesional del conjunto del Sistema Nacional de Salud.",
+    "b": "La reserva a las mujeres de la mitad de las plazas de medicina.",
+    "c": "La creación de hospitales separados para mujeres y hombres.",
+    "d": "La exclusión de la salud laboral de las medidas de igualdad."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 27.3.e).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "27.3.e)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a27",
+    "cita": "La presencia equilibrada de mujeres y hombres en los puestos directivos y de responsabilidad profesional del conjunto del Sistema Nacional de Salud."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-salud",
+   "ideas": {
+    "b": "t6-equilibrada-50",
+    "c": "t6-salud-igual-sin-diferencias",
+    "d": "t6-salud-lista-27"
+   },
+   "leccion": {
+    "porque": "La letra e) del 27.3 pide presencia equilibrada de mujeres y hombres en puestos directivos y de responsabilidad del SNS.",
+    "descartes": {
+     "b": "No hay reserva de plazas en el 27.",
+     "c": "La ley integra necesidades distintas, no separa centros.",
+     "d": "Al contrario: el 27.3.c) incluye el acoso en la salud laboral."
+    },
+    "truco": "Directivos del SNS: presencia equilibrada."
+   }
+  },
+  {
+   "id": "t6-p023",
+   "tema": "salud",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según el artículo 27 de la Ley Orgánica 3/2007, las Administraciones públicas garantizarán un igual derecho a la salud de mujeres y hombres evitando que:",
+   "opciones": {
+    "a": "Por sus diferencias biológicas o por los estereotipos sociales asociados se produzcan discriminaciones entre unas y otros.",
+    "b": "Se tengan en cuenta las diferencias biológicas en los tratamientos.",
+    "c": "Existan programas de salud específicos para mujeres.",
+    "d": "Se investiguen las diferencias entre mujeres y hombres."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 27.2.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "27.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a27",
+    "cita": "Las Administraciones públicas garantizarán un igual derecho a la salud de las mujeres y hombres, a través de la integración activa, en los objetivos y en las actuaciones de la política de salud, del principio de igualdad de trato, evitando que por sus diferencias biológicas o por los estereotipos sociales asociados, se produzcan discriminaciones entre unas y otros."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-salud",
+   "ideas": {
+    "b": "t6-salud-igual-sin-diferencias",
+    "c": "t6-salud-igual-sin-diferencias",
+    "d": "t6-salud-lista-27"
+   },
+   "leccion": {
+    "porque": "El 27.2 pide evitar que las diferencias biológicas o los estereotipos produzcan discriminaciones.",
+    "descartes": {
+     "b": "El 27.1 pide integrar las distintas necesidades: tenerlas en cuenta.",
+     "c": "El 27.3.a) prevé promoción específica de la salud de las mujeres.",
+     "d": "El 27.3.b) fomenta esa investigación."
+    },
+    "truco": "No ignorar diferencias: que no discriminen."
+   }
+  },
+  {
+   "id": "t6-p024",
+   "tema": "empleo-publico",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según el artículo 51 de la Ley Orgánica 3/2007, las Administraciones públicas deberán:",
+   "opciones": {
+    "a": "Establecer medidas efectivas de protección frente al acoso sexual y al acoso por razón de sexo.",
+    "b": "Evitar el acoso sexual mediante medidas disuasorias.",
+    "c": "Compensar las brechas retributivas que el género necesariamente produce.",
+    "d": "Fomentar la formación en técnicas de conciliación."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 51.e).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "51.e)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a51",
+    "cita": "Establecer medidas efectivas de protección frente al acoso sexual y al acoso por razón de sexo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-empleo-publico",
+   "ideas": {
+    "b": "t6-51-acoso-disuasorio",
+    "c": "t6-51-brecha-necesaria",
+    "d": "t6-51-formacion-conciliacion"
+   },
+   "leccion": {
+    "porque": "La letra e) del 51 dice: establecer medidas efectivas de protección frente al acoso sexual y al acoso por razón de sexo.",
+    "descartes": {
+     "b": "No es el texto del 51: el verbo es «establecer» y el adjetivo, «efectivas».",
+     "c": "El 51.f) habla de eliminar cualquier discriminación retributiva, no de compensar brechas inevitables.",
+     "d": "El 51.c) habla de formación en igualdad."
+    },
+    "truco": "51: establecer medidas efectivas."
+   }
+  },
+  {
+   "id": "t6-p025",
+   "tema": "empleo-publico",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según el artículo 51 de la Ley Orgánica 3/2007, las Administraciones públicas deberán promover la presencia equilibrada de mujeres y hombres en:",
+   "opciones": {
+    "a": "Los órganos de selección y valoración.",
+    "b": "Todas las categorías profesionales, al cincuenta por ciento.",
+    "c": "Los sindicatos con representación en la Administración.",
+    "d": "Las listas de espera de los centros sanitarios."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 51.d).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "51.d)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a51",
+    "cita": "Promover la presencia equilibrada de mujeres y hombres en los órganos de selección y valoración."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-empleo-publico",
+   "ideas": {
+    "b": "t6-51-seleccion",
+    "c": "t6-51-seleccion",
+    "d": "t6-51-seleccion"
+   },
+   "leccion": {
+    "porque": "El 51.d) habla de los órganos de selección y valoración.",
+    "descartes": {
+     "b": "No impone plantillas al 50 % por categoría.",
+     "c": "No es lo que dice el 51.",
+     "d": "No tiene relación con el 51."
+    },
+    "truco": "Presencia equilibrada: órganos de selección."
+   }
+  },
+  {
+   "id": "t6-p026",
+   "tema": "empleo-publico",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según el artículo 51 de la Ley Orgánica 3/2007, las Administraciones públicas deberán fomentar la formación en igualdad:",
+   "opciones": {
+    "a": "Tanto en el acceso al empleo público como a lo largo de la carrera profesional.",
+    "b": "Solo durante el periodo de prácticas.",
+    "c": "Solo para el personal directivo.",
+    "d": "Solo cuando lo solicite la persona interesada."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 51.c).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "51.c)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a51",
+    "cita": "Fomentar la formación en igualdad, tanto en el acceso al empleo público como a lo largo de la carrera profesional."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-empleo-publico",
+   "ideas": {
+    "b": "t6-51-formacion-conciliacion",
+    "c": "t6-51-formacion-conciliacion",
+    "d": "t6-51-formacion-conciliacion"
+   },
+   "leccion": {
+    "porque": "El 51.c) pide fomentar la formación en igualdad, en el acceso al empleo público y a lo largo de la carrera profesional.",
+    "descartes": {
+     "b": "Es en el acceso y durante toda la carrera.",
+     "c": "Es para todo el personal.",
+     "d": "Es un deber de fomento de la Administración."
+    },
+    "truco": "Formación en igualdad: en el acceso y durante toda la carrera."
+   }
+  },
+  {
+   "id": "t6-p027",
+   "tema": "politicas",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según el artículo 22 de la Ley Orgánica 3/2007, con el fin de avanzar hacia un reparto equitativo de los tiempos entre mujeres y hombres:",
+   "opciones": {
+    "a": "Las corporaciones locales podrán establecer Planes Municipales de organización del tiempo de la ciudad.",
+    "b": "El Estado deberá aprobar Planes Municipales de organización del tiempo para cada ciudad.",
+    "c": "Las comunidades autónomas deberán imponer horarios comerciales iguales.",
+    "d": "Las corporaciones locales deberán establecer, en todo caso, un Plan Municipal del tiempo."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 22: las corporaciones locales podrán.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "22",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a22",
+    "cita": "las corporaciones locales podrán establecer Planes Municipales de organización del tiempo de la ciudad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-politicas",
+   "ideas": {
+    "b": "t6-planes-tiempo",
+    "c": "t6-planes-tiempo",
+    "d": "t6-planes-tiempo"
+   },
+   "leccion": {
+    "porque": "El 22 permite a las corporaciones locales establecer Planes Municipales de organización del tiempo de la ciudad; el Estado puede prestar asistencia técnica.",
+    "descartes": {
+     "b": "El Estado solo puede prestar asistencia técnica.",
+     "c": "No es lo que dice el 22.",
+     "d": "Es una posibilidad («podrán»), no una obligación."
+    },
+    "truco": "Tiempo de la ciudad: los ayuntamientos podrán."
+   }
+  },
+  {
+   "id": "t6-p028",
+   "tema": "salud",
+   "subtema": "",
+   "materia": 6,
+   "enunciado": "Según el artículo 27.3 de la Ley Orgánica 3/2007, las actuaciones para integrar la igualdad en la política de salud las desarrollan las Administraciones públicas a través de:",
+   "opciones": {
+    "a": "Sus Servicios de Salud y de los órganos competentes en cada caso.",
+    "b": "El Instituto de las Mujeres, en exclusiva.",
+    "c": "Los colegios profesionales sanitarios.",
+    "d": "Las mutuas colaboradoras con la Seguridad Social."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 27.3: Servicios de Salud y órganos competentes.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "27.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a27",
+    "cita": "Las Administraciones públicas, a través de sus Servicios de Salud y de los órganos competentes en cada caso, desarrollarán, de acuerdo con el principio de igualdad de oportunidades, las siguientes actuaciones:"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t6-salud",
+   "ideas": {
+    "b": "t6-salud-quien",
+    "c": "t6-salud-quien",
+    "d": "t6-salud-quien"
+   },
+   "leccion": {
+    "porque": "El encabezado del 27.3 encarga las actuaciones a las Administraciones públicas, a través de sus Servicios de Salud y de los órganos competentes en cada caso.",
+    "descartes": {
+     "b": "La ley no se lo atribuye en exclusiva.",
+     "c": "No son Administraciones públicas que ejecuten la política de salud.",
+     "d": "No aparecen en el 27."
+    },
+    "truco": "Política de salud: los Servicios de Salud."
+   }
+  },
+  {
+   "id": "t8-p001",
+   "tema": "ambito",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 3.1 de la Ley 31/1995, de Prevención de Riesgos Laborales, la ley se aplica al personal estatutario de los servicios de salud:",
+   "opciones": {
+    "a": "Sí, con las peculiaridades que se contemplan en la ley o en sus normas de desarrollo.",
+    "b": "No, solo se aplica a las relaciones laborales del Estatuto de los Trabajadores.",
+    "c": "Sí, pero entonces no se aplica en ningún caso al personal laboral de esas mismas instituciones.",
+    "d": "No, porque el personal estatutario está excluido en el artículo 3.2."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 3.1: también relaciones administrativas o estatutarias.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "3.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+    "cita": "Esta Ley y sus normas de desarrollo serán de aplicación tanto en el ámbito de las relaciones laborales reguladas en el texto refundido de la Ley del Estatuto de los Trabajadores, como en el de las relaciones de carácter administrativo o estatutario del personal al servicio de las Administraciones Públicas, con las peculiaridades que, en este caso, se contemplan en la presente Ley o en sus normas de desarrollo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-ambito",
+   "ideas": {
+    "b": "t8-ambito-solo-laboral",
+    "c": "t8-ambito-solo-estatutario",
+    "d": "t8-exclusiones-lista"
+   },
+   "leccion": {
+    "porque": "El 3.1 aplica la ley tanto a las relaciones laborales como a las de carácter administrativo o estatutario, con las peculiaridades que prevea la ley.",
+    "descartes": {
+     "b": "Incluye también al personal administrativo y estatutario.",
+     "c": "Se aplica a los dos ámbitos a la vez: laborales y estatutarios.",
+     "d": "El 3.2 excluye solo tres funciones públicas, no al personal estatutario."
+    },
+    "truco": "«Tanto… como»: laborales y estatutarios."
+   }
+  },
+  {
+   "id": "t8-p002",
+   "tema": "ambito",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 3.2 de la Ley 31/1995, la ley NO será de aplicación en las actividades cuyas particularidades lo impidan en el ámbito de las funciones públicas de:",
+   "opciones": {
+    "a": "Policía, seguridad y resguardo aduanero.",
+    "b": "Personal de enfermería de los servicios de urgencias.",
+    "c": "Administración de Justicia.",
+    "d": "Personal docente de la enseñanza pública."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 3.2: policía, seguridad y resguardo aduanero.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "3.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+    "cita": "–Policía, seguridad y resguardo aduanero."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-ambito",
+   "ideas": {
+    "b": "t8-exclusiones-lista",
+    "c": "t8-exclusiones-lista",
+    "d": "t8-exclusiones-lista"
+   },
+   "leccion": {
+    "porque": "Es la primera de las tres funciones públicas excluidas por el 3.2.",
+    "descartes": {
+     "b": "El personal sanitario está incluido.",
+     "c": "No aparece entre las exclusiones.",
+     "d": "No aparece entre las exclusiones."
+    },
+    "truco": "Fuera: policía, protección civil en catástrofe y militares."
+   }
+  },
+  {
+   "id": "t8-p003",
+   "tema": "ambito",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 3.2 de la Ley 31/1995, respecto de las actividades excluidas de su aplicación:",
+   "opciones": {
+    "a": "La ley inspirará la normativa específica que regule la protección de la seguridad y salud de esos trabajadores.",
+    "b": "Esos trabajadores carecen de toda protección en materia de prevención.",
+    "c": "Se les aplica la ley íntegramente en todo caso.",
+    "d": "Su protección se regula por convenio colectivo, sin referencia a la ley."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 3.2: la ley inspirará su normativa específica.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "3.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+    "cita": "No obstante, esta Ley inspirará la normativa específica que se dicte para regular la protección de la seguridad y la salud de los trabajadores que prestan sus servicios en las indicadas actividades."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-ambito",
+   "ideas": {
+    "b": "t8-excluidos-sin-proteccion",
+    "c": "t8-excluidos-sin-proteccion",
+    "d": "t8-convenio-rebaja"
+   },
+   "leccion": {
+    "porque": "El 3.2 termina diciendo que la ley inspirará la normativa específica de esas actividades.",
+    "descartes": {
+     "b": "Tienen normativa específica inspirada por la ley.",
+     "c": "Precisamente están excluidas cuando sus particularidades lo impiden.",
+     "d": "La ley no remite a los convenios en este punto."
+    },
+    "truco": "Excluidos, pero inspirados."
+   }
+  },
+  {
+   "id": "t8-p004",
+   "tema": "ambito",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 2.2 de la Ley 31/1995, las disposiciones de carácter laboral de la ley y sus normas reglamentarias tienen el carácter de:",
+   "opciones": {
+    "a": "Derecho necesario mínimo indisponible, pudiendo ser mejoradas y desarrolladas en los convenios colectivos.",
+    "b": "Derecho supletorio de los convenios colectivos.",
+    "c": "Derecho dispositivo, que los convenios pueden rebajar.",
+    "d": "Recomendaciones sin carácter obligatorio."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 2.2: derecho necesario mínimo indisponible.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "2.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a2",
+    "cita": "Las disposiciones de carácter laboral contenidas en esta Ley y en sus normas reglamentarias tendrán en todo caso el carácter de Derecho necesario mínimo indisponible, pudiendo ser mejoradas y desarrolladas en los convenios colectivos."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-ambito",
+   "ideas": {
+    "b": "t8-convenio-rebaja",
+    "c": "t8-convenio-rebaja",
+    "d": "t8-convenio-rebaja"
+   },
+   "leccion": {
+    "porque": "Las disposiciones laborales de la ley son un suelo: derecho necesario mínimo indisponible, mejorable por convenio.",
+    "descartes": {
+     "b": "No son supletorias: son un mínimo obligatorio.",
+     "c": "Los convenios pueden mejorarlas, no rebajarlas.",
+     "d": "Son obligatorias."
+    },
+    "truco": "La ley es el suelo."
+   }
+  },
+  {
+   "id": "t8-p005",
+   "tema": "definiciones",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 4 de la Ley 31/1995, se entenderá como «equipo de trabajo»:",
+   "opciones": {
+    "a": "Cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo.",
+    "b": "Cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de uno o varios riesgos.",
+    "c": "Las características generales de los locales, instalaciones, equipos y productos del centro.",
+    "d": "El uniforme facilitado por la empresa."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 4.6.º.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+    "cita": "Se entenderá como «equipo de trabajo» cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-definiciones",
+   "ideas": {
+    "b": "t8-epi-vs-equipo-trabajo",
+    "c": "t8-epi-vs-condicion",
+    "d": "t8-epi-uniforme"
+   },
+   "leccion": {
+    "porque": "Equipo de trabajo es cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo.",
+    "descartes": {
+     "b": "Esa es la definición de equipo de protección individual (4.8.º).",
+     "c": "Forma parte de la condición de trabajo (4.7.º).",
+     "d": "La ley no define así ningún equipo."
+    },
+    "truco": "Con él trabajas: equipo de trabajo."
+   }
+  },
+  {
+   "id": "t8-p006",
+   "tema": "definiciones",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 4 de la Ley 31/1995, para calificar un riesgo desde el punto de vista de su gravedad se valorarán conjuntamente:",
+   "opciones": {
+    "a": "La probabilidad de que se produzca el daño y la severidad del mismo.",
+    "b": "Solo la probabilidad de que se produzca el daño.",
+    "c": "El número de trabajadores expuestos y el coste de las medidas.",
+    "d": "La duración de la exposición y la edad del trabajador."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 4.2.º: probabilidad y severidad.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+    "cita": "Para calificar un riesgo desde el punto de vista de su gravedad, se valorarán conjuntamente la probabilidad de que se produzca el daño y la severidad del mismo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-definiciones",
+   "ideas": {
+    "b": "t8-gravedad-solo-probabilidad",
+    "c": "t8-gravedad-solo-probabilidad",
+    "d": "t8-gravedad-solo-probabilidad"
+   },
+   "leccion": {
+    "porque": "La gravedad del riesgo se califica valorando conjuntamente la probabilidad del daño y su severidad.",
+    "descartes": {
+     "b": "Falta la severidad.",
+     "c": "No son los criterios del 4.2.º.",
+     "d": "No son los criterios del 4.2.º."
+    },
+    "truco": "Probabilidad y severidad."
+   }
+  },
+  {
+   "id": "t8-p007",
+   "tema": "definiciones",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 4 de la Ley 31/1995, en caso de exposición a agentes susceptibles de causar daños graves, existe riesgo grave e inminente cuando sea probable racionalmente que se materialice en un futuro inmediato una exposición de la que puedan derivarse daños graves:",
+   "opciones": {
+    "a": "Aun cuando éstos no se manifiesten de forma inmediata.",
+    "b": "Solo si los daños se manifiestan de forma inmediata.",
+    "c": "Solo si la exposición ya ha causado una enfermedad profesional.",
+    "d": "Solo si lo declara la autoridad sanitaria."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 4.4.º, segundo párrafo.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+    "cita": "se considerará que existe un riesgo grave e inminente cuando sea probable racionalmente que se materialice en un futuro inmediato una exposición a dichos agentes de la que puedan derivarse daños graves para la salud, aun cuando éstos no se manifiesten de forma inmediata."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-definiciones",
+   "ideas": {
+    "b": "t8-inminente-dano-inmediato",
+    "c": "t8-inminente-dano-inmediato",
+    "d": "t8-inminente-dano-inmediato"
+   },
+   "leccion": {
+    "porque": "Con estos agentes basta que la exposición sea inminente, aunque los daños no se manifiesten de forma inmediata.",
+    "descartes": {
+     "b": "La ley dice lo contrario: aunque no se manifiesten de forma inmediata.",
+     "c": "Se trata de prevenir, no de esperar al daño.",
+     "d": "La definición no exige declaración de nadie."
+    },
+    "truco": "Inminente es la exposición."
+   }
+  },
+  {
+   "id": "t8-p008",
+   "tema": "definiciones",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 4 de la Ley 31/1995, se entenderá por «prevención»:",
+   "opciones": {
+    "a": "El conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa con el fin de evitar o disminuir los riesgos derivados del trabajo.",
+    "b": "Las medidas adoptadas tras un accidente para evitar que se repita.",
+    "c": "La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo.",
+    "d": "Las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 4.1.º.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+    "cita": "Se entenderá por «prevención» el conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa con el fin de evitar o disminuir los riesgos derivados del trabajo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-definiciones",
+   "ideas": {
+    "b": "t8-prevencion-tras-accidente",
+    "c": "t8-gravedad-solo-probabilidad",
+    "d": "t8-prevencion-tras-accidente"
+   },
+   "leccion": {
+    "porque": "La prevención abarca todas las fases de actividad de la empresa, para evitar o disminuir los riesgos.",
+    "descartes": {
+     "b": "No es solo después del accidente: es en todas las fases.",
+     "c": "Esa es la definición de riesgo laboral (4.2.º).",
+     "d": "Esa es la definición de daños derivados del trabajo (4.3.º)."
+    },
+    "truco": "Prevención: en todas las fases."
+   }
+  },
+  {
+   "id": "t8-p009",
+   "tema": "politica",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según la Ley 31/1995, cuando la Inspección de Trabajo y Seguridad Social comprueba una infracción en materia de prevención:",
+   "opciones": {
+    "a": "Propone a la autoridad laboral competente la sanción correspondiente.",
+    "b": "Impone directamente la sanción.",
+    "c": "Lo comunica al Instituto Nacional de Seguridad e Higiene en el Trabajo para que sancione.",
+    "d": "Lo traslada al comité de seguridad y salud para que decida."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 9.1.a): propone la sanción.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "9.1.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a9",
+    "cita": "proponiendo a la autoridad laboral competente la sanción correspondiente, cuando comprobase una infracción a la normativa sobre prevención de riesgos laborales"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-politica",
+   "ideas": {
+    "b": "t8-inspeccion-sanciona",
+    "c": "t8-inspeccion-sanciona",
+    "d": "t8-inspeccion-sanciona"
+   },
+   "leccion": {
+    "porque": "La Inspección propone la sanción a la autoridad laboral competente.",
+    "descartes": {
+     "b": "La impone la autoridad laboral.",
+     "c": "El Instituto es un órgano científico técnico, no sancionador.",
+     "d": "El comité es de participación, no sanciona."
+    },
+    "truco": "Inspección propone; autoridad laboral sanciona."
+   }
+  },
+  {
+   "id": "t8-p010",
+   "tema": "politica",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 9.1 de la Ley 31/1995, la Inspección de Trabajo y Seguridad Social puede ordenar la paralización inmediata de trabajos:",
+   "opciones": {
+    "a": "Cuando, a juicio del inspector, se advierta la existencia de riesgo grave e inminente para la seguridad o salud de los trabajadores.",
+    "b": "Solo con autorización judicial previa.",
+    "c": "Nunca: solo puede proponerla a la autoridad laboral.",
+    "d": "Solo si lo pide el comité de seguridad y salud."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 9.1.f).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "9.1.f)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a9",
+    "cita": "Ordenar la paralización inmediata de trabajos cuando, a juicio del inspector, se advierta la existencia de riesgo grave e inminente para la seguridad o salud de los trabajadores."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-politica",
+   "ideas": {
+    "b": "t8-inspeccion-otra",
+    "c": "t8-inspeccion-sanciona",
+    "d": "t8-paralizacion-quien"
+   },
+   "leccion": {
+    "porque": "La Inspección puede ordenar la paralización inmediata si el inspector advierte riesgo grave e inminente.",
+    "descartes": {
+     "b": "No necesita autorización judicial.",
+     "c": "Para la paralización tiene facultad propia.",
+     "d": "No depende de la petición del comité."
+    },
+    "truco": "Riesgo grave e inminente: el inspector paraliza."
+   }
+  },
+  {
+   "id": "t8-p011",
+   "tema": "politica",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según la Ley 31/1995, el Instituto Nacional de Seguridad e Higiene en el Trabajo es:",
+   "opciones": {
+    "a": "El órgano científico técnico especializado de la Administración General del Estado.",
+    "b": "El órgano que vigila y sanciona el cumplimiento de la normativa de prevención.",
+    "c": "El órgano de participación de los sindicatos en cada empresa.",
+    "d": "El órgano que aprueba los reglamentos de prevención."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 8.1.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "8.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a8",
+    "cita": "El Instituto Nacional de Seguridad e Higiene en el Trabajo es el órgano científico técnico especializado de la Administración General del Estado"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-politica",
+   "ideas": {
+    "b": "t8-inspeccion-sanciona",
+    "c": "t8-reglamentos-sin-consulta",
+    "d": "t8-reglamentos-sin-consulta"
+   },
+   "leccion": {
+    "porque": "El Instituto es el órgano científico técnico especializado de la Administración General del Estado.",
+    "descartes": {
+     "b": "Vigilar y controlar corresponde a la Inspección de Trabajo (9.1).",
+     "c": "La participación en la empresa es de delegados y comités.",
+     "d": "Los reglamentos los aprueba el Gobierno, previa consulta (6.1)."
+    },
+    "truco": "Instituto: ciencia y técnica."
+   }
+  },
+  {
+   "id": "t8-p012",
+   "tema": "principios",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 15 de la Ley 31/1995, es un principio de la acción preventiva:",
+   "opciones": {
+    "a": "Evaluar los riesgos que no se puedan evitar.",
+    "b": "Evaluar los riesgos que se puedan evitar.",
+    "c": "Anteponer la protección individual a la colectiva.",
+    "d": "Adaptar la persona al trabajo."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 15.1.b).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "15.1.b)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+    "cita": "Evaluar los riesgos que no se puedan evitar."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-principios",
+   "ideas": {
+    "b": "t8-evaluar-evitables",
+    "c": "t8-individual-antes",
+    "d": "t8-adaptar-persona"
+   },
+   "leccion": {
+    "porque": "Lo que se puede evitar, se evita (a); lo que no, se evalúa (b).",
+    "descartes": {
+     "b": "Es la trampa: el texto dice «que no se puedan evitar».",
+     "c": "Al revés: la colectiva va antes (15.1.h).",
+     "d": "Al revés: el trabajo se adapta a la persona (15.1.d)."
+    },
+    "truco": "Lo evitable se evita; lo inevitable se evalúa."
+   }
+  },
+  {
+   "id": "t8-p013",
+   "tema": "principios",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 15 de la Ley 31/1995, el empresario aplicará las medidas preventivas con arreglo, entre otros, al principio de:",
+   "opciones": {
+    "a": "Combatir los riesgos en su origen.",
+    "b": "Combatir los riesgos cuando produzcan efectos.",
+    "c": "Evitar únicamente los riesgos graves.",
+    "d": "Trasladar al trabajador el coste de los equipos de protección."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 15.1.c).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "15.1.c)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+    "cita": "Combatir los riesgos en su origen."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-principios",
+   "ideas": {
+    "b": "t8-adaptar-persona",
+    "c": "t8-evaluar-evitables",
+    "d": "t8-coste-trabajador"
+   },
+   "leccion": {
+    "porque": "La letra c) pide combatir los riesgos en su origen.",
+    "descartes": {
+     "b": "La ley dice «en su origen», no en sus efectos.",
+     "c": "La letra a) dice «evitar los riesgos», sin limitarlo a los graves.",
+     "d": "El coste no puede recaer sobre los trabajadores (14.5)."
+    },
+    "truco": "Al riesgo, en su origen."
+   }
+  },
+  {
+   "id": "t8-p014",
+   "tema": "principios",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 15 de la Ley 31/1995, la efectividad de las medidas preventivas:",
+   "opciones": {
+    "a": "Deberá prever las distracciones o imprudencias no temerarias que pudiera cometer el trabajador.",
+    "b": "No tiene que prever ninguna distracción del trabajador.",
+    "c": "Deberá prever también las imprudencias temerarias.",
+    "d": "Depende solo del cumplimiento de las instrucciones por el trabajador."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 15.4.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "15.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+    "cita": "La efectividad de las medidas preventivas deberá prever las distracciones o imprudencias no temerarias que pudiera cometer el trabajador."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-principios",
+   "ideas": {
+    "b": "t8-imprudencias",
+    "c": "t8-imprudencias",
+    "d": "t8-imprudencias"
+   },
+   "leccion": {
+    "porque": "Las medidas deben prever las distracciones o imprudencias no temerarias.",
+    "descartes": {
+     "b": "Sí debe preverlas.",
+     "c": "Solo las no temerarias.",
+     "d": "La eficacia de la medida no puede depender solo de que nadie se equivoque."
+    },
+    "truco": "Cuenta con el despiste, no con la temeridad."
+   }
+  },
+  {
+   "id": "t8-p015",
+   "tema": "principios",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 14 de la Ley 31/1995, el coste de las medidas relativas a la seguridad y la salud en el trabajo:",
+   "opciones": {
+    "a": "No deberá recaer en modo alguno sobre los trabajadores.",
+    "b": "Se repartirá a partes iguales entre empresario y trabajadores.",
+    "c": "Recaerá sobre los trabajadores cuando se trate de equipos de protección individual.",
+    "d": "Lo asumirá la mutua en todo caso."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 14.5.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "14.5",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a14",
+    "cita": "El coste de las medidas relativas a la seguridad y la salud en el trabajo no deberá recaer en modo alguno sobre los trabajadores."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-principios",
+   "ideas": {
+    "b": "t8-coste-trabajador",
+    "c": "t8-coste-trabajador",
+    "d": "t8-coste-trabajador"
+   },
+   "leccion": {
+    "porque": "El 14.5 dice que el coste no deberá recaer en modo alguno sobre los trabajadores.",
+    "descartes": {
+     "b": "No hay reparto: no recae en el trabajador.",
+     "c": "Tampoco los EPI: el empresario debe proporcionarlos (17.2).",
+     "d": "La ley no dice eso."
+    },
+    "truco": "Prevención gratis para el trabajador."
+   }
+  },
+  {
+   "id": "t8-p016",
+   "tema": "plan",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 16.1 de la Ley 31/1995, el plan de prevención de riesgos laborales deberá incluir:",
+   "opciones": {
+    "a": "La estructura organizativa, las responsabilidades, las funciones, las prácticas, los procedimientos, los procesos y los recursos necesarios.",
+    "b": "Solo el calendario de las actividades formativas voluntarias.",
+    "c": "Únicamente la relación de delegados de Prevención.",
+    "d": "Solo los acuerdos del consejo de administración en la materia."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 16.1, segundo párrafo.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "16.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a16",
+    "cita": "Este plan de prevención de riesgos laborales deberá incluir la estructura organizativa, las responsabilidades, las funciones, las prácticas, los procedimientos, los procesos y los recursos necesarios para realizar la acción de prevención de riesgos en la empresa"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-plan",
+   "ideas": {
+    "b": "t8-plan-voluntario",
+    "c": "t8-plan-voluntario",
+    "d": "t8-plan-solo-direccion"
+   },
+   "leccion": {
+    "porque": "El plan incluye estructura organizativa, responsabilidades, funciones, prácticas, procedimientos, procesos y recursos.",
+    "descartes": {
+     "b": "La formación es una parte, no el plan.",
+     "c": "Los delegados participan, pero no son el contenido del plan.",
+     "d": "La prevención no es un asunto solo de la dirección."
+    },
+    "truco": "Plan: estructura, responsabilidades, funciones, prácticas, procedimientos, procesos, recursos."
+   }
+  },
+  {
+   "id": "t8-p017",
+   "tema": "plan",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 16.2 de la Ley 31/1995, los instrumentos esenciales para la gestión y aplicación del plan de prevención son:",
+   "opciones": {
+    "a": "La evaluación de riesgos laborales y la planificación de la actividad preventiva.",
+    "b": "La vigilancia de la salud y la entrega de equipos de protección individual.",
+    "c": "La formación y la información de los trabajadores.",
+    "d": "Las auditorías y las sanciones."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 16.2.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "16.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a16",
+    "cita": "Los instrumentos esenciales para la gestión y aplicación del plan de prevención de riesgos, que podrán ser llevados a cabo por fases de forma programada, son la evaluación de riesgos laborales y la planificación de la actividad preventiva"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-plan",
+   "ideas": {
+    "b": "t8-instrumentos-plan",
+    "c": "t8-instrumentos-plan",
+    "d": "t8-instrumentos-plan"
+   },
+   "leccion": {
+    "porque": "Los instrumentos esenciales son la evaluación de riesgos y la planificación de la actividad preventiva.",
+    "descartes": {
+     "b": "Son actividades preventivas, pero no los instrumentos esenciales del plan.",
+     "c": "Son derechos de los trabajadores (18 y 19), no los instrumentos del 16.2.",
+     "d": "No son los instrumentos del 16.2."
+    },
+    "truco": "Evaluar y planificar."
+   }
+  },
+  {
+   "id": "t8-p018",
+   "tema": "plan",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 17 de la Ley 31/1995, los equipos de protección individual deberán utilizarse:",
+   "opciones": {
+    "a": "Cuando los riesgos no se puedan evitar o no puedan limitarse suficientemente por medios técnicos de protección colectiva o por la organización del trabajo.",
+    "b": "Siempre, antes de cualquier otra medida.",
+    "c": "Solo cuando el trabajador lo pida.",
+    "d": "Solo en los puestos con riesgo biológico."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 17.2.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "17.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a17",
+    "cita": "Los equipos de protección individual deberán utilizarse cuando los riesgos no se puedan evitar o no puedan limitarse suficientemente por medios técnicos de protección colectiva o mediante medidas, métodos o procedimientos de organización del trabajo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-plan",
+   "ideas": {
+    "b": "t8-individual-antes",
+    "c": "t8-incumplimiento-sin-consecuencia",
+    "d": "t8-individual-antes"
+   },
+   "leccion": {
+    "porque": "El EPI es el último escalón: cuando la protección colectiva o la organización no bastan.",
+    "descartes": {
+     "b": "La protección colectiva va antes (15.1.h).",
+     "c": "Usarlos correctamente es obligación del trabajador (29.2).",
+     "d": "Se usan frente a cualquier riesgo que lo requiera."
+    },
+    "truco": "El EPI, al final."
+   }
+  },
+  {
+   "id": "t8-p019",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 19 de la Ley 31/1995, la formación de los trabajadores en materia preventiva:",
+   "opciones": {
+    "a": "Deberá impartirse, siempre que sea posible, dentro de la jornada de trabajo, y su coste no recaerá en ningún caso sobre los trabajadores.",
+    "b": "Se impartirá fuera de la jornada, a cargo del trabajador.",
+    "c": "Es voluntaria para el empresario.",
+    "d": "Solo se da al inicio del contrato y nunca se repite."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 19.2.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "19.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a19",
+    "cita": "La formación a que se refiere el apartado anterior deberá impartirse, siempre que sea posible, dentro de la jornada de trabajo o, en su defecto, en otras horas pero con el descuento en aquélla del tiempo invertido en la misma."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-derechos",
+   "ideas": {
+    "b": "t8-formacion-fuera-jornada",
+    "c": "t8-plan-voluntario",
+    "d": "t8-formacion-fuera-jornada"
+   },
+   "leccion": {
+    "porque": "La formación se da dentro de la jornada siempre que sea posible, y su coste no recae en ningún caso sobre los trabajadores.",
+    "descartes": {
+     "b": "Dentro de la jornada y sin coste para el trabajador.",
+     "c": "Es un deber del empresario.",
+     "d": "Se repite periódicamente si es necesario y cuando cambian funciones o equipos."
+    },
+    "truco": "Formación: en jornada y gratis."
+   }
+  },
+  {
+   "id": "t8-p020",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 21 de la Ley 31/1995, cuando los representantes de los trabajadores acuerdan la paralización de la actividad por riesgo grave e inminente, la autoridad laboral:",
+   "opciones": {
+    "a": "Anulará o ratificará la paralización en el plazo de veinticuatro horas.",
+    "b": "Anulará o ratificará la paralización en el plazo de un mes.",
+    "c": "No interviene: solo decide el empresario.",
+    "d": "Debe pedir informe previo a la Inspección de Salud Pública."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 21.3.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "21.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a21",
+    "cita": "Tal acuerdo será comunicado de inmediato a la empresa y a la autoridad laboral, la cual, en el plazo de veinticuatro horas, anulará o ratificará la paralización acordada."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-derechos",
+   "ideas": {
+    "b": "t8-paralizacion-quien",
+    "c": "t8-paralizacion-quien",
+    "d": "t8-inspeccion-otra"
+   },
+   "leccion": {
+    "porque": "El acuerdo se comunica a la empresa y a la autoridad laboral, que en veinticuatro horas lo anula o ratifica.",
+    "descartes": {
+     "b": "El plazo es de veinticuatro horas.",
+     "c": "La autoridad laboral sí interviene.",
+     "d": "La ley no lo exige."
+    },
+    "truco": "24 horas."
+   }
+  },
+  {
+   "id": "t8-p021",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 29 de la Ley 31/1995, el incumplimiento por el personal estatutario de sus obligaciones en materia de prevención:",
+   "opciones": {
+    "a": "Podrá constituir falta conforme a su régimen disciplinario.",
+    "b": "No tiene ninguna consecuencia, porque las obligaciones son del empresario.",
+    "c": "Solo tiene consecuencias si causa un accidente.",
+    "d": "Se sanciona por la Inspección de Trabajo directamente."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 29.3.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "29.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a29",
+    "cita": "o de falta, en su caso, conforme a lo establecido en la correspondiente normativa sobre régimen disciplinario de los funcionarios públicos o del personal estatutario al servicio de las Administraciones públicas."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-derechos",
+   "ideas": {
+    "b": "t8-incumplimiento-sin-consecuencia",
+    "c": "t8-incumplimiento-sin-consecuencia",
+    "d": "t8-inspeccion-sanciona"
+   },
+   "leccion": {
+    "porque": "Para funcionarios y estatutarios, el incumplimiento puede ser falta según su régimen disciplinario.",
+    "descartes": {
+     "b": "El trabajador también tiene obligaciones (29).",
+     "c": "El 29.3 no exige que haya accidente.",
+     "d": "La Inspección no sanciona directamente; y aquí se aplica el régimen disciplinario."
+    },
+    "truco": "Deberes del trabajador: incumplirlos es falta."
+   }
+  },
+  {
+   "id": "t8-p022",
+   "tema": "vigilancia",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 22 de la Ley 31/1995, la vigilancia de la salud de los trabajadores:",
+   "opciones": {
+    "a": "Es voluntaria, salvo los supuestos exceptuados, previo informe de los representantes de los trabajadores.",
+    "b": "Es voluntaria sin ninguna excepción.",
+    "c": "Es obligatoria en todo caso.",
+    "d": "Es obligatoria solo cuando lo decida el empresario."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 22.1.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "22.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+    "cita": "Esta vigilancia sólo podrá llevarse a cabo cuando el trabajador preste su consentimiento. De este carácter voluntario sólo se exceptuarán, previo informe de los representantes de los trabajadores"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-vigilancia",
+   "ideas": {
+    "b": "t8-vigilancia-sin-excepcion",
+    "c": "t8-vigilancia-sin-excepcion",
+    "d": "t8-vigilancia-sin-excepcion"
+   },
+   "leccion": {
+    "porque": "La regla es el consentimiento; hay excepciones tasadas, previo informe de los representantes.",
+    "descartes": {
+     "b": "Hay excepciones.",
+     "c": "La regla es la voluntariedad.",
+     "d": "Las excepciones las fija la ley, no el empresario."
+    },
+    "truco": "Voluntaria, con excepciones."
+   }
+  },
+  {
+   "id": "t8-p023",
+   "tema": "vigilancia",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 22 de la Ley 31/1995, el empresario será informado, respecto de los reconocimientos:",
+   "opciones": {
+    "a": "De las conclusiones relativas a la aptitud del trabajador para el puesto o a la necesidad de mejorar las medidas de protección.",
+    "b": "De toda la información médica de carácter personal.",
+    "c": "Del diagnóstico de cada trabajador, sin necesidad de consentimiento.",
+    "d": "De nada en absoluto."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 22.4, tercer párrafo.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "22.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+    "cita": "el empresario y las personas u órganos con responsabilidades en materia de prevención serán informados de las conclusiones que se deriven de los reconocimientos efectuados en relación con la aptitud del trabajador para el desempeño del puesto de trabajo"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-vigilancia",
+   "ideas": {
+    "b": "t8-empresario-datos",
+    "c": "t8-empresario-datos",
+    "d": "t8-empresario-datos"
+   },
+   "leccion": {
+    "porque": "El empresario conoce las conclusiones sobre aptitud y necesidad de mejorar la prevención, no los datos médicos.",
+    "descartes": {
+     "b": "La información médica personal se limita al personal médico y a las autoridades sanitarias.",
+     "c": "No sin consentimiento expreso del trabajador.",
+     "d": "Sí recibe las conclusiones de aptitud."
+    },
+    "truco": "Empresario: «apto o no»."
+   }
+  },
+  {
+   "id": "t8-p024",
+   "tema": "vigilancia",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 22 de la Ley 31/1995, las medidas de vigilancia y control de la salud se llevarán a cabo por:",
+   "opciones": {
+    "a": "Personal sanitario con competencia técnica, formación y capacidad acreditada.",
+    "b": "Cualquier profesional sanitario del centro.",
+    "c": "El mando intermedio de cada unidad.",
+    "d": "Los delegados de Prevención."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 22.6.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "22.6",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+    "cita": "Las medidas de vigilancia y control de la salud de los trabajadores se llevarán a cabo por personal sanitario con competencia técnica, formación y capacidad acreditada."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-vigilancia",
+   "ideas": {
+    "b": "t8-vigilancia-quien",
+    "c": "t8-vigilancia-quien",
+    "d": "t8-vigilancia-quien"
+   },
+   "leccion": {
+    "porque": "Personal sanitario con competencia técnica, formación y capacidad acreditada.",
+    "descartes": {
+     "b": "Se exige capacidad acreditada.",
+     "c": "No es personal sanitario acreditado.",
+     "d": "Los delegados vigilan el cumplimiento de la normativa, no la salud de los trabajadores."
+    },
+    "truco": "Vigilancia: personal sanitario acreditado."
+   }
+  },
+  {
+   "id": "t8-p025",
+   "tema": "vigilancia",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el artículo 22 de la Ley 31/1995, los datos relativos a la vigilancia de la salud de los trabajadores:",
+   "opciones": {
+    "a": "No podrán ser usados con fines discriminatorios ni en perjuicio del trabajador.",
+    "b": "Pueden usarse para decidir despidos por ineptitud.",
+    "c": "Son públicos dentro de la empresa.",
+    "d": "Se entregan íntegros al empresario."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 22.4.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "22.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+    "cita": "Los datos relativos a la vigilancia de la salud de los trabajadores no podrán ser usados con fines discriminatorios ni en perjuicio del trabajador."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-vigilancia",
+   "ideas": {
+    "b": "t8-vigilancia-intimidad",
+    "c": "t8-vigilancia-intimidad",
+    "d": "t8-empresario-datos"
+   },
+   "leccion": {
+    "porque": "Los datos no pueden usarse con fines discriminatorios ni en perjuicio del trabajador.",
+    "descartes": {
+     "b": "No pueden usarse en su perjuicio.",
+     "c": "Rige la confidencialidad (22.2).",
+     "d": "El empresario solo recibe conclusiones de aptitud."
+    },
+    "truco": "Datos de salud: nunca en contra."
+   }
+  },
+  {
+   "id": "t8-p026",
+   "tema": "acuerdo-scs",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el Acuerdo Marco en salud laboral del Servicio Cántabro de Salud, se constituirá un Comité de Seguridad y Salud:",
+   "opciones": {
+    "a": "En las Gerencias que cuenten con 50 o más trabajadores.",
+    "b": "En cada centro de salud, sea cual sea su plantilla.",
+    "c": "Solo en el Hospital Universitario Marqués de Valdecilla.",
+    "d": "En las Gerencias que cuenten con 500 o más trabajadores."
+   },
+   "correcta": "a",
+   "explicacion": "Apartado 18.2 del Acuerdo Marco.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "AMSL",
+    "articulo": "18.2",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+    "cita": "Se constituirá un Comité de Seguridad y Salud en las Gerencias que cuenten con 50 o más trabajadores."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-acuerdo-scs",
+   "ideas": {
+    "b": "t8-amsl-comite",
+    "c": "t8-amsl-ambito",
+    "d": "t8-amsl-comite"
+   },
+   "leccion": {
+    "porque": "Se constituye un Comité en las Gerencias con 50 o más trabajadores.",
+    "descartes": {
+     "b": "Es por Gerencia, no por centro de salud.",
+     "c": "El Acuerdo se aplica a todas las Gerencias.",
+     "d": "La cifra es 50."
+    },
+    "truco": "Comité: Gerencia con 50 o más."
+   }
+  },
+  {
+   "id": "t8-p027",
+   "tema": "acuerdo-scs",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el Acuerdo Marco en salud laboral del Servicio Cántabro de Salud, los delegados de Prevención:",
+   "opciones": {
+    "a": "Son designados por las organizaciones sindicales presentes en las Juntas de Personal y el Comité de Empresa, en proporción a sus resultados electorales.",
+    "b": "Son elegidos directamente por los trabajadores de cada unidad en votación.",
+    "c": "Los nombra el director gerente de cada Gerencia.",
+    "d": "Deben ser siempre miembros de la Junta de Personal."
+   },
+   "correcta": "a",
+   "explicacion": "Apartado 17.2 del Acuerdo Marco.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "AMSL",
+    "articulo": "17.2",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+    "cita": "Los delegados de Prevención serán designados por las organizaciones sindicales presentes en los órganos de representación unitaria, Juntas de Personal y Comité de Empresa, en proporción directa a los resultados electorales de su elección en dichos órganos de representación."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-acuerdo-scs",
+   "ideas": {
+    "b": "t8-amsl-delegados",
+    "c": "t8-amsl-responsable",
+    "d": "t8-amsl-delegados"
+   },
+   "leccion": {
+    "porque": "Los designan las organizaciones sindicales en proporción a sus resultados electorales.",
+    "descartes": {
+     "b": "No hay votación directa: los designan los sindicatos.",
+     "c": "La dirección no los nombra.",
+     "d": "Puede designarse a cualquier trabajador con doce meses de antigüedad, sea o no representante."
+    },
+    "truco": "Delegados del SCS: los designa el sindicato."
+   }
+  },
+  {
+   "id": "t8-p028",
+   "tema": "acuerdo-scs",
+   "subtema": "",
+   "materia": 8,
+   "enunciado": "Según el Acuerdo Marco en salud laboral del Servicio Cántabro de Salud, la Comisión de Coordinación de Salud Laboral está presidida por:",
+   "opciones": {
+    "a": "El director gerente del Servicio Cántabro de Salud, o persona en quien delegue.",
+    "b": "El consejero competente en materia de sanidad.",
+    "c": "El responsable del servicio de prevención de Valdecilla.",
+    "d": "Un delegado de Prevención elegido por la propia Comisión."
+   },
+   "correcta": "a",
+   "explicacion": "Apartado 7.2 del Acuerdo Marco.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "AMSL",
+    "articulo": "7.2",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+    "cita": "La Comisión de Coordinación de Salud Laboral estará presidida por el director gerente del Servicio Cántabro de Salud, o persona en quien delegue."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t8-acuerdo-scs",
+   "ideas": {
+    "b": "t8-amsl-organos",
+    "c": "t8-amsl-organos",
+    "d": "t8-amsl-delegados"
+   },
+   "leccion": {
+    "porque": "La preside el director gerente del SCS o persona en quien delegue.",
+    "descartes": {
+     "b": "No es el consejero.",
+     "c": "Los encargados de los servicios de prevención son vocales.",
+     "d": "Los delegados no forman parte de esta Comisión."
+    },
+    "truco": "Comisión de Coordinación: director gerente del SCS."
    }
   },
   {

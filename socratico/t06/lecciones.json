@@ -1,0 +1,312 @@
+{
+ "lecciones": [
+  {
+   "id": "t6-p001",
+   "huella": null,
+   "porque": "El 1.1 dice «en el desarrollo de los artículos 9.2 y 14 de la Constitución»: el 14 proclama la igualdad y el 9.2 obliga a los poderes públicos a hacerla real.",
+   "descartes": {
+    "b": "El 35 (trabajo) y el 43 (salud) aparecen en el contenido, pero no son los artículos que la ley dice desarrollar.",
+    "c": "El 14 sí, pero el otro es el 9.2, no el 43.",
+    "d": "La ley no cita el 149.1.1 en su objeto."
+   },
+   "truco": "9.2 y 14: igualdad real e igualdad ante la ley."
+  },
+  {
+   "id": "t6-p002",
+   "huella": null,
+   "porque": "El 2.2 extiende las obligaciones a toda persona, física o jurídica, que se encuentre o actúe en España, sea cual sea su nacionalidad, domicilio o residencia.",
+   "descartes": {
+    "b": "Incluye también a las personas jurídicas y a quien no tiene nacionalidad española.",
+    "c": "Las obligaciones son de todos, no solo de las mujeres.",
+    "d": "Obliga también a empresas y particulares, no solo a las Administraciones."
+   },
+   "truco": "Física o jurídica, de aquí o de fuera."
+  },
+  {
+   "id": "t6-p003",
+   "huella": null,
+   "porque": "El 2.1 usa dos expresiones exactas: «igualdad de trato» y «prohibición de discriminación por razón de sexo».",
+   "descartes": {
+    "b": "Cambia «trato» por «oportunidades» y «sexo» por «género».",
+    "c": "El 2.1 no habla de igualdad salarial ni de despido.",
+    "d": "El estado civil aparece en el artículo 3, no como motivo en el 2.1."
+   },
+   "truco": "Artículo 2: trato y sexo."
+  },
+  {
+   "id": "t6-p004",
+   "huella": null,
+   "porque": "Es la definición del 6.1: trato menos favorable en atención al sexo, comparado con otra persona en situación comparable.",
+   "descartes": {
+    "b": "La indirecta parte de un criterio aparentemente neutro (6.2).",
+    "c": "El acoso exige un atentado contra la dignidad y un entorno intimidatorio (7.2).",
+    "d": "La acción positiva favorece a las mujeres para corregir desigualdades; no es un trato menos favorable por el sexo."
+   },
+   "truco": "Sexo a la vista + peor trato = directa."
+  },
+  {
+   "id": "t6-p005",
+   "huella": null,
+   "porque": "Lo indirecto es la forma de la regla: aparentemente neutra, pero con efecto de desventaja para un sexo, salvo justificación objetiva con medios necesarios y adecuados.",
+   "descartes": {
+    "b": "La ley no distingue por la intención.",
+    "c": "No es la definición del 6.2.",
+    "d": "La orden de discriminar es discriminatoria en sí misma (6.3), no es la definición de indirecta."
+   },
+   "truco": "Indirecta: la regla parece neutra."
+  },
+  {
+   "id": "t6-p006",
+   "huella": null,
+   "porque": "El artículo 8 dice que todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad constituye discriminación directa por razón de sexo.",
+   "descartes": {
+    "b": "No es un criterio neutro: solo afecta a mujeres.",
+    "c": "El acoso es otra figura (artículo 7).",
+    "d": "El requisito profesional del artículo 5 no ampara tratar peor por maternidad."
+   },
+   "truco": "Embarazo o maternidad: directa, artículo 8."
+  },
+  {
+   "id": "t6-p007",
+   "huella": null,
+   "porque": "El 3 cita especialmente las discriminaciones derivadas de la maternidad, la asunción de obligaciones familiares y el estado civil.",
+   "descartes": {
+    "b": "Son motivos de discriminación de otras normas, no los que destaca el artículo 3.",
+    "c": "Tampoco son los que nombra el artículo 3.",
+    "d": "Solo acierta el estado civil."
+   },
+   "truco": "Maternidad, familia, estado civil."
+  },
+  {
+   "id": "t6-p008",
+   "huella": null,
+   "porque": "El 5 admite la diferencia de trato si la característica es un requisito profesional esencial y determinante, con objetivo legítimo y requisito proporcionado.",
+   "descartes": {
+    "b": "Un convenio no puede crear excepciones a la igualdad por sí solo.",
+    "c": "Las razones económicas no son la excepción del 5.",
+    "d": "Sí hay excepción: la del requisito profesional esencial y determinante."
+   },
+   "truco": "Esencial, determinante, legítimo, proporcionado."
+  },
+  {
+   "id": "t6-p009",
+   "huella": null,
+   "porque": "El 7.1 exige un comportamiento verbal o físico de naturaleza sexual con el propósito o el efecto de atentar contra la dignidad.",
+   "descartes": {
+    "b": "Falta la naturaleza sexual y añade un límite laboral que la ley no pone.",
+    "c": "Es la idea del acoso por razón de sexo (7.2).",
+    "d": "Basta con uno de los dos: propósito o efecto."
+   },
+   "truco": "Verbal o físico + sexual + dignidad."
+  },
+  {
+   "id": "t6-p010",
+   "huella": null,
+   "porque": "El acoso por razón de sexo es un comportamiento realizado en función del sexo de la persona, con propósito o efecto de atentar contra su dignidad y de crear un entorno intimidatorio, degradante u ofensivo.",
+   "descartes": {
+    "b": "Esa es la idea del acoso sexual (7.1).",
+    "c": "Eso es discriminación directa (artículo 8).",
+    "d": "Sin relación con el sexo no es acoso por razón de sexo."
+   },
+   "truco": "Por razón de sexo: por ser mujer u hombre, no por contenido sexual."
+  },
+  {
+   "id": "t6-p011",
+   "huella": null,
+   "porque": "El 7.4 dice que el condicionamiento de un derecho o una expectativa de derecho a aceptar el acoso se considera también acto de discriminación por razón de sexo.",
+   "descartes": {
+    "b": "La ley lo considera discriminación, sin perjuicio del Código Penal.",
+    "c": "La ley no lo califica de indirecta.",
+    "d": "La ley no limita el 7.4 al trabajo."
+   },
+   "truco": "Chantaje sexual = discriminación."
+  },
+  {
+   "id": "t6-p012",
+   "huella": null,
+   "porque": "El 7.3 es tajante: se considerarán en todo caso discriminatorios.",
+   "descartes": {
+    "b": "La ley no exige repetición.",
+    "c": "La protección es de todas las personas (2.1).",
+    "d": "Basta con el efecto; y son discriminatorios en todo caso."
+   },
+   "truco": "Acoso: siempre discriminatorio."
+  },
+  {
+   "id": "t6-p013",
+   "huella": null,
+   "porque": "El 12.3 reserva la legitimación en los litigios sobre acoso a la persona acosada.",
+   "descartes": {
+    "b": "La regla del interés legítimo (12.2) es para los demás procesos de igualdad, no para el acoso.",
+    "c": "No pueden actuar en contra de la voluntad de la persona acosada.",
+    "d": "La ley no lo atribuye al Ministerio Fiscal."
+   },
+   "truco": "Acoso: solo la persona acosada."
+  },
+  {
+   "id": "t6-p014",
+   "huella": null,
+   "porque": "El 13.1 pone la carga en la persona demandada, que debe probar la ausencia de discriminación y la proporcionalidad; el 13.2 excluye los procesos penales.",
+   "descartes": {
+    "b": "La carga se invierte: no prueba quien demanda.",
+    "c": "Los procesos penales están excluidos (13.2).",
+    "d": "El juez puede pedir informes a instancia de parte, pero la carga es de la demandada."
+   },
+   "truco": "Prueba la demandada, salvo en lo penal."
+  },
+  {
+   "id": "t6-p015",
+   "huella": null,
+   "porque": "El 11.1 las hace aplicables mientras subsistan las situaciones de desigualdad y exige que sean razonables y proporcionadas.",
+   "descartes": {
+    "b": "Son temporales: mientras subsista la desigualdad.",
+    "c": "El 11.2 permite que las adopten también personas físicas y jurídicas privadas.",
+    "d": "La ley no exige una ley orgánica para cada una."
+   },
+   "truco": "Temporal, razonable, proporcionada."
+  },
+  {
+   "id": "t6-p016",
+   "huella": null,
+   "porque": "El 9 considera discriminación por razón de sexo cualquier trato adverso o efecto negativo por presentar queja, reclamación, denuncia, demanda o recurso para impedir la discriminación.",
+   "descartes": {
+    "b": "La ley no exige que la reclamación prospere.",
+    "c": "La ley lo califica de discriminación.",
+    "d": "No es la definición de acoso del 7.2."
+   },
+   "truco": "Represalia = discriminación."
+  },
+  {
+   "id": "t6-p017",
+   "huella": null,
+   "porque": "La disposición adicional primera define la composición equilibrada como ni más del 60 % ni menos del 40 % de cada sexo.",
+   "descartes": {
+    "b": "No exige un 50 % exacto.",
+    "c": "El margen es 60/40, no 70/30.",
+    "d": "No hay una regla del 50 % para los directivos."
+   },
+   "truco": "Equilibrio = 60/40."
+  },
+  {
+   "id": "t6-p018",
+   "huella": null,
+   "porque": "El 17 atribuye al Gobierno la aprobación periódica del Plan Estratégico de Igualdad de Oportunidades, en las materias de competencia del Estado.",
+   "descartes": {
+    "b": "A las Cortes se les da cuenta del informe periódico (18), no aprueban el plan.",
+    "c": "El plan del 17 es estatal.",
+    "d": "Ese órgano no aparece en la ley para el plan."
+   },
+   "truco": "Plan: Gobierno."
+  },
+  {
+   "id": "t6-p019",
+   "huella": null,
+   "porque": "El 20.a) obliga a incluir sistemáticamente la variable de sexo en estadísticas, encuestas y recogida de datos.",
+   "descartes": {
+    "b": "Es en todas, no solo en las de empleo.",
+    "c": "Es sistemático, no a petición.",
+    "d": "La ley habla de la variable de sexo."
+   },
+   "truco": "Variable de sexo: siempre."
+  },
+  {
+   "id": "t6-p020",
+   "huella": null,
+   "porque": "El 14.11 recoge la implantación de un lenguaje no sexista en el ámbito administrativo y su fomento en las relaciones sociales, culturales y artísticas.",
+   "descartes": {
+    "b": "La ley no impone plantillas al 50 %; y su equilibrio es 60/40.",
+    "c": "No es uno de los doce criterios.",
+    "d": "No es uno de los doce criterios."
+   },
+   "truco": "Criterio 11: lenguaje no sexista."
+  },
+  {
+   "id": "t6-p021",
+   "huella": null,
+   "porque": "El 27.3.f) pide la obtención y el tratamiento desagregados por sexo, siempre que sea posible, de los datos de registros, encuestas, estadísticas y sistemas de información médica y sanitaria.",
+   "descartes": {
+    "b": "No se limita a la salud reproductiva.",
+    "c": "La ley pide desagregar por sexo, no suprimirlo.",
+    "d": "El 27.3.f) dice «siempre que sea posible»."
+   },
+   "truco": "Datos sanitarios por sexo: siempre que sea posible."
+  },
+  {
+   "id": "t6-p022",
+   "huella": null,
+   "porque": "La letra e) del 27.3 pide presencia equilibrada de mujeres y hombres en puestos directivos y de responsabilidad del SNS.",
+   "descartes": {
+    "b": "No hay reserva de plazas en el 27.",
+    "c": "La ley integra necesidades distintas, no separa centros.",
+    "d": "Al contrario: el 27.3.c) incluye el acoso en la salud laboral."
+   },
+   "truco": "Directivos del SNS: presencia equilibrada."
+  },
+  {
+   "id": "t6-p023",
+   "huella": null,
+   "porque": "El 27.2 pide evitar que las diferencias biológicas o los estereotipos produzcan discriminaciones.",
+   "descartes": {
+    "b": "El 27.1 pide integrar las distintas necesidades: tenerlas en cuenta.",
+    "c": "El 27.3.a) prevé promoción específica de la salud de las mujeres.",
+    "d": "El 27.3.b) fomenta esa investigación."
+   },
+   "truco": "No ignorar diferencias: que no discriminen."
+  },
+  {
+   "id": "t6-p024",
+   "huella": null,
+   "porque": "La letra e) del 51 dice: establecer medidas efectivas de protección frente al acoso sexual y al acoso por razón de sexo.",
+   "descartes": {
+    "b": "No es el texto del 51: el verbo es «establecer» y el adjetivo, «efectivas».",
+    "c": "El 51.f) habla de eliminar cualquier discriminación retributiva, no de compensar brechas inevitables.",
+    "d": "El 51.c) habla de formación en igualdad."
+   },
+   "truco": "51: establecer medidas efectivas."
+  },
+  {
+   "id": "t6-p025",
+   "huella": null,
+   "porque": "El 51.d) habla de los órganos de selección y valoración.",
+   "descartes": {
+    "b": "No impone plantillas al 50 % por categoría.",
+    "c": "No es lo que dice el 51.",
+    "d": "No tiene relación con el 51."
+   },
+   "truco": "Presencia equilibrada: órganos de selección."
+  },
+  {
+   "id": "t6-p026",
+   "huella": null,
+   "porque": "El 51.c) pide fomentar la formación en igualdad, en el acceso al empleo público y a lo largo de la carrera profesional.",
+   "descartes": {
+    "b": "Es en el acceso y durante toda la carrera.",
+    "c": "Es para todo el personal.",
+    "d": "Es un deber de fomento de la Administración."
+   },
+   "truco": "Formación en igualdad: en el acceso y durante toda la carrera."
+  },
+  {
+   "id": "t6-p027",
+   "huella": null,
+   "porque": "El 22 permite a las corporaciones locales establecer Planes Municipales de organización del tiempo de la ciudad; el Estado puede prestar asistencia técnica.",
+   "descartes": {
+    "b": "El Estado solo puede prestar asistencia técnica.",
+    "c": "No es lo que dice el 22.",
+    "d": "Es una posibilidad («podrán»), no una obligación."
+   },
+   "truco": "Tiempo de la ciudad: los ayuntamientos podrán."
+  },
+  {
+   "id": "t6-p028",
+   "huella": null,
+   "porque": "El encabezado del 27.3 encarga las actuaciones a las Administraciones públicas, a través de sus Servicios de Salud y de los órganos competentes en cada caso.",
+   "descartes": {
+    "b": "La ley no se lo atribuye en exclusiva.",
+    "c": "No son Administraciones públicas que ejecuten la política de salud.",
+    "d": "No aparecen en el 27."
+   },
+   "truco": "Política de salud: los Servicios de Salud."
+  }
+ ]
+}

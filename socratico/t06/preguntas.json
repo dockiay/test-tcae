@@ -1,0 +1,964 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 6. Prioridad según el análisis de frecuencia: definiciones de acoso sexual y discriminación directa (2 de 3 exámenes), igualdad en la política de salud y criterios de las Administraciones (artículos 27 y 51) y ámbito del artículo 2. La disposición adicional primera (composición equilibrada) se añade porque explica la «presencia equilibrada» que piden los artículos 16, 27 y 51.",
+ "normativa_consultada": {
+  "LOI": {
+   "ref": "BOE-A-2007-6115",
+   "ultima_actualizacion": "2024-08-22"
+  }
+ },
+ "preguntas": [
+  {
+   "id": "t6-p001",
+   "materia": 6,
+   "tema": "objeto",
+   "enunciado": "Según el artículo 1.1 de la Ley Orgánica 3/2007, la ley persigue hacer efectivo el derecho de igualdad en el desarrollo de:",
+   "opciones": {
+    "a": "Los artículos 9.2 y 14 de la Constitución.",
+    "b": "Los artículos 35 y 43 de la Constitución.",
+    "c": "Los artículos 14 y 43 de la Constitución.",
+    "d": "El artículo 149.1.1 de la Constitución, exclusivamente."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 1.1: desarrollo de los artículos 9.2 y 14 de la Constitución.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "1.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a1",
+    "cita": "en el desarrollo de los artículos 9.2 y 14 de la Constitución, alcanzar una sociedad más democrática, más justa y más solidaria."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-objeto",
+   "ideas": {
+    "b": "t6-objeto-ce-articulos",
+    "c": "t6-objeto-ce-articulos",
+    "d": "t6-objeto-ce-articulos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p002",
+   "materia": 6,
+   "tema": "objeto",
+   "enunciado": "Según el artículo 2.2 de la Ley Orgánica 3/2007, las obligaciones de la ley se aplican a:",
+   "opciones": {
+    "a": "Toda persona, física o jurídica, que se encuentre o actúe en territorio español, cualquiera que fuese su nacionalidad, domicilio o residencia.",
+    "b": "Exclusivamente a las personas físicas de nacionalidad española.",
+    "c": "Exclusivamente a las mujeres que residan en España.",
+    "d": "Exclusivamente a las Administraciones públicas."
+   },
+   "correcta": "a",
+   "explicacion": "Toda persona, física o jurídica, en territorio español.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "2.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a2",
+    "cita": "Las obligaciones establecidas en esta Ley serán de aplicación a toda persona, física o jurídica, que se encuentre o actúe en territorio español, cualquiera que fuese su nacionalidad, domicilio o residencia."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-objeto",
+   "ideas": {
+    "b": "t6-ambito-solo-fisicas",
+    "c": "t6-ambito-solo-mujeres",
+    "d": "t6-ambito-solo-mujeres"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p003",
+   "materia": 6,
+   "tema": "objeto",
+   "enunciado": "Según el artículo 2.1 de la Ley Orgánica 3/2007, todas las personas gozarán de los derechos derivados del principio de:",
+   "opciones": {
+    "a": "Igualdad de trato y de la prohibición de discriminación por razón de sexo.",
+    "b": "Igualdad de oportunidades y de la prohibición de discriminación por razón de género.",
+    "c": "Igualdad salarial y de la prohibición de despido por razón de sexo.",
+    "d": "Igualdad de oportunidades y de la prohibición de discriminación por razón de estado civil."
+   },
+   "correcta": "a",
+   "explicacion": "Igualdad de trato y prohibición de discriminación por razón de sexo.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "2.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a2",
+    "cita": "Todas las personas gozarán de los derechos derivados del principio de igualdad de trato y de la prohibición de discriminación por razón de sexo."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-objeto",
+   "ideas": {
+    "b": "t6-oportunidades-genero",
+    "c": "t6-oportunidades-genero",
+    "d": "t6-oportunidades-genero"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p004",
+   "materia": 6,
+   "tema": "conceptos",
+   "enunciado": "Según la Ley Orgánica 3/2007, la situación en que una persona es tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable, se considera:",
+   "opciones": {
+    "a": "Discriminación directa por razón de sexo.",
+    "b": "Discriminación indirecta por razón de sexo.",
+    "c": "Acoso por razón de sexo.",
+    "d": "Acción positiva."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 6.1: discriminación directa.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "6.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a6",
+    "cita": "Se considera discriminación directa por razón de sexo la situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-conceptos",
+   "ideas": {
+    "b": "t6-directa-vs-indirecta",
+    "c": "t6-sexual-vs-razon-sexo",
+    "d": "t6-acciones-positivas-permanentes"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p005",
+   "materia": 6,
+   "tema": "conceptos",
+   "enunciado": "Según el artículo 6.2 de la Ley Orgánica 3/2007, la discriminación indirecta por razón de sexo se produce cuando:",
+   "opciones": {
+    "a": "Una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro, salvo justificación objetiva.",
+    "b": "Una persona discrimina sin intención de hacerlo.",
+    "c": "Se discrimina a una persona por su relación con otra de distinto sexo.",
+    "d": "Se ordena a otra persona que discrimine, sin llegar a hacerlo uno mismo."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 6.2: criterio aparentemente neutro que pone en desventaja.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "6.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a6",
+    "cita": "Se considera discriminación indirecta por razón de sexo la situación en que una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-conceptos",
+   "ideas": {
+    "b": "t6-directa-vs-indirecta",
+    "c": "t6-directa-vs-indirecta",
+    "d": "t6-directa-vs-indirecta"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p006",
+   "materia": 6,
+   "tema": "conceptos",
+   "enunciado": "Según la Ley Orgánica 3/2007, el trato desfavorable a las mujeres relacionado con la maternidad constituye:",
+   "opciones": {
+    "a": "Discriminación directa por razón de sexo.",
+    "b": "Discriminación indirecta por razón de sexo.",
+    "c": "Acoso por razón de sexo.",
+    "d": "Una diferencia de trato justificada por un requisito profesional."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 8: discriminación directa.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "8",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a8",
+    "cita": "Constituye discriminación directa por razón de sexo todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-conceptos",
+   "ideas": {
+    "b": "t6-embarazo-indirecta",
+    "c": "t6-embarazo-acoso",
+    "d": "t6-requisito-profesional"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p007",
+   "materia": 6,
+   "tema": "conceptos",
+   "enunciado": "Según el artículo 3 de la Ley Orgánica 3/2007, el principio de igualdad de trato supone la ausencia de toda discriminación por razón de sexo y, especialmente, las derivadas de:",
+   "opciones": {
+    "a": "La maternidad, la asunción de obligaciones familiares y el estado civil.",
+    "b": "La edad, la nacionalidad y la religión.",
+    "c": "La orientación sexual, la discapacidad y la edad.",
+    "d": "El nivel de estudios, la categoría profesional y el estado civil."
+   },
+   "correcta": "a",
+   "explicacion": "Maternidad, obligaciones familiares y estado civil.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a3",
+    "cita": "El principio de igualdad de trato entre mujeres y hombres supone la ausencia de toda discriminación, directa o indirecta, por razón de sexo, y, especialmente, las derivadas de la maternidad, la asunción de obligaciones familiares y el estado civil."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-conceptos",
+   "ideas": {
+    "b": "t6-igualdad-trato-sin-familia",
+    "c": "t6-igualdad-trato-sin-familia",
+    "d": "t6-igualdad-trato-sin-familia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p008",
+   "materia": 6,
+   "tema": "conceptos",
+   "enunciado": "Según el artículo 5 de la Ley Orgánica 3/2007, no constituirá discriminación en el acceso al empleo una diferencia de trato basada en una característica relacionada con el sexo cuando:",
+   "opciones": {
+    "a": "Constituya un requisito profesional esencial y determinante, siempre que el objetivo sea legítimo y el requisito proporcionado.",
+    "b": "Lo acuerde el convenio colectivo.",
+    "c": "Lo justifique la empresa por razones económicas.",
+    "d": "En ningún caso: toda diferencia de trato por el sexo es discriminación."
+   },
+   "correcta": "a",
+   "explicacion": "Requisito profesional esencial y determinante.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "5",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a5",
+    "cita": "dicha característica constituya un requisito profesional esencial y determinante, siempre y cuando el objetivo sea legítimo y el requisito proporcionado."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-conceptos",
+   "ideas": {
+    "b": "t6-requisito-profesional",
+    "c": "t6-requisito-profesional",
+    "d": "t6-requisito-profesional"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p009",
+   "materia": 6,
+   "tema": "acoso",
+   "enunciado": "Según el artículo 7.1 de la Ley Orgánica 3/2007, constituye acoso sexual:",
+   "opciones": {
+    "a": "Cualquier comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona.",
+    "b": "Cualquier comportamiento verbal o no verbal que intimide u ofenda a una persona en el trabajo.",
+    "c": "Cualquier comportamiento realizado en función del sexo de una persona que cree un entorno intimidatorio.",
+    "d": "El comportamiento de naturaleza sexual que tenga, a la vez, el propósito y el efecto de atentar contra la dignidad de una persona."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 7.1: verbal o físico, de naturaleza sexual, propósito o efecto.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "7.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a7",
+    "cita": "Sin perjuicio de lo establecido en el Código Penal, a los efectos de esta Ley constituye acoso sexual cualquier comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona, en particular cuando se crea un entorno intimidatorio, degradante u ofensivo."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-acoso",
+   "ideas": {
+    "b": "t6-acoso-sin-sexual",
+    "c": "t6-sexual-vs-razon-sexo",
+    "d": "t6-acoso-proposito-efecto"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p010",
+   "materia": 6,
+   "tema": "acoso",
+   "enunciado": "Según el artículo 7.2 de la Ley Orgánica 3/2007, constituye acoso por razón de sexo:",
+   "opciones": {
+    "a": "Cualquier comportamiento realizado en función del sexo de una persona, con el propósito o el efecto de atentar contra su dignidad y de crear un entorno intimidatorio, degradante u ofensivo.",
+    "b": "Cualquier comportamiento de naturaleza sexual que atente contra la dignidad de una persona.",
+    "c": "El trato desfavorable a las mujeres relacionado con el embarazo.",
+    "d": "El hostigamiento laboral reiterado, con independencia de su motivo."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 7.2: en función del sexo, dignidad y entorno.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "7.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a7",
+    "cita": "Constituye acoso por razón de sexo cualquier comportamiento realizado en función del sexo de una persona, con el propósito o el efecto de atentar contra su dignidad y de crear un entorno intimidatorio, degradante u ofensivo."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-acoso",
+   "ideas": {
+    "b": "t6-sexual-vs-razon-sexo",
+    "c": "t6-embarazo-acoso",
+    "d": "t6-acoso-sin-sexual"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p011",
+   "materia": 6,
+   "tema": "acoso",
+   "enunciado": "Según la Ley Orgánica 3/2007, condicionar un derecho a la aceptación de una situación de acoso sexual:",
+   "opciones": {
+    "a": "Se considerará también acto de discriminación por razón de sexo.",
+    "b": "Solo tiene consecuencias penales, no es discriminación.",
+    "c": "Es discriminación indirecta.",
+    "d": "Solo es relevante si se produce en el ámbito laboral."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 7.4: también discriminación por razón de sexo.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "7.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a7",
+    "cita": "El condicionamiento de un derecho o de una expectativa de derecho a la aceptación de una situación constitutiva de acoso sexual o de acoso por razón de sexo se considerará también acto de discriminación por razón de sexo."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-acoso",
+   "ideas": {
+    "b": "t6-acoso-no-discriminatorio",
+    "c": "t6-directa-vs-indirecta",
+    "d": "t6-acoso-solo-laboral"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p012",
+   "materia": 6,
+   "tema": "acoso",
+   "enunciado": "Según la Ley Orgánica 3/2007, el acoso sexual y el acoso por razón de sexo:",
+   "opciones": {
+    "a": "Se considerarán en todo caso discriminatorios.",
+    "b": "Solo son discriminatorios si se repiten.",
+    "c": "Solo son discriminatorios si la víctima es mujer.",
+    "d": "Son discriminatorios solo cuando hay intención de atentar contra la dignidad."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 7.3: en todo caso discriminatorios.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "7.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a7",
+    "cita": "Se considerarán en todo caso discriminatorios el acoso sexual y el acoso por razón de sexo."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-acoso",
+   "ideas": {
+    "b": "t6-acoso-no-discriminatorio",
+    "c": "t6-acoso-solo-laboral",
+    "d": "t6-acoso-proposito-efecto"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p013",
+   "materia": 6,
+   "tema": "tutela",
+   "enunciado": "Según el artículo 12.3 de la Ley Orgánica 3/2007, en los litigios sobre acoso sexual y acoso por razón de sexo:",
+   "opciones": {
+    "a": "La persona acosada será la única legitimada.",
+    "b": "Puede demandar cualquier persona con interés legítimo.",
+    "c": "Están legitimados los sindicatos aunque la persona acosada no quiera.",
+    "d": "Solo puede actuar el Ministerio Fiscal."
+   },
+   "correcta": "a",
+   "explicacion": "La persona acosada es la única legitimada.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "12.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a12",
+    "cita": "La persona acosada será la única legitimada en los litigios sobre acoso sexual y acoso por razón de sexo."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-tutela",
+   "ideas": {
+    "b": "t6-legitimacion-acoso",
+    "c": "t6-legitimacion-acoso",
+    "d": "t6-legitimacion-acoso"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p014",
+   "materia": 6,
+   "tema": "tutela",
+   "enunciado": "Según el artículo 13 de la Ley Orgánica 3/2007, en los procedimientos en que se alegan actuaciones discriminatorias por razón de sexo:",
+   "opciones": {
+    "a": "Corresponderá a la persona demandada probar la ausencia de discriminación, salvo en los procesos penales.",
+    "b": "Corresponderá a la persona demandante probar la discriminación en todos los procesos.",
+    "c": "Corresponderá a la persona demandada probar la ausencia de discriminación, también en los procesos penales.",
+    "d": "Corresponderá al juez investigar de oficio la discriminación."
+   },
+   "correcta": "a",
+   "explicacion": "Prueba la parte demandada, salvo en lo penal.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "13.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a13",
+    "cita": "corresponderá a la persona demandada probar la ausencia de discriminación en las medidas adoptadas y su proporcionalidad."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-tutela",
+   "ideas": {
+    "b": "t6-prueba-victima",
+    "c": "t6-prueba-victima",
+    "d": "t6-prueba-victima"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p015",
+   "materia": 6,
+   "tema": "tutela",
+   "enunciado": "Según la Ley Orgánica 3/2007, las acciones positivas que adopten los poderes públicos en favor de las mujeres:",
+   "opciones": {
+    "a": "Serán aplicables en tanto subsistan las situaciones de desigualdad y habrán de ser razonables y proporcionadas.",
+    "b": "Tendrán carácter permanente.",
+    "c": "Solo pueden adoptarlas los poderes públicos, nunca las personas privadas.",
+    "d": "Deben aprobarse por ley orgánica en cada caso."
+   },
+   "correcta": "a",
+   "explicacion": "Temporales, razonables y proporcionadas.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "11.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a11",
+    "cita": "Tales medidas, que serán aplicables en tanto subsistan dichas situaciones, habrán de ser razonables y proporcionadas en relación con el objetivo perseguido en cada caso."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-tutela",
+   "ideas": {
+    "b": "t6-acciones-positivas-permanentes",
+    "c": "t6-acciones-positivas-permanentes",
+    "d": "t6-acciones-positivas-permanentes"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p016",
+   "materia": 6,
+   "tema": "tutela",
+   "enunciado": "Según la Ley Orgánica 3/2007, el trato adverso que sufre una persona por haber presentado una reclamación destinada a impedir su discriminación:",
+   "opciones": {
+    "a": "Se considera también discriminación por razón de sexo.",
+    "b": "Solo es relevante si la reclamación prospera.",
+    "c": "Es una infracción laboral, pero no discriminación.",
+    "d": "Se considera acoso por razón de sexo."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 9: indemnidad frente a represalias.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "9",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a9",
+    "cita": "También se considerará discriminación por razón de sexo cualquier trato adverso o efecto negativo que se produzca en una persona como consecuencia de la presentación por su parte de queja, reclamación, denuncia, demanda o recurso, de cualquier tipo"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-tutela",
+   "ideas": {
+    "b": "t6-represalias-no-discriminacion",
+    "c": "t6-represalias-no-discriminacion",
+    "d": "t6-sexual-vs-razon-sexo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p017",
+   "materia": 6,
+   "tema": "politicas",
+   "enunciado": "Según la Ley Orgánica 3/2007, se entiende por composición equilibrada la presencia de mujeres y hombres de forma que las personas de cada sexo:",
+   "opciones": {
+    "a": "No superen el sesenta por ciento ni sean menos del cuarenta por ciento.",
+    "b": "Sean exactamente el cincuenta por ciento.",
+    "c": "No superen el setenta por ciento ni sean menos del treinta por ciento.",
+    "d": "No sean menos del cincuenta por ciento en los puestos directivos."
+   },
+   "correcta": "a",
+   "explicacion": "Disposición adicional primera: 60/40.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "Disposición adicional primera",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#daprimera",
+    "cita": "se entenderá por composición equilibrada la presencia de mujeres y hombres de forma que, en el conjunto a que se refiera, las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-politicas",
+   "ideas": {
+    "b": "t6-equilibrada-50",
+    "c": "t6-equilibrada-50",
+    "d": "t6-equilibrada-50"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p018",
+   "materia": 6,
+   "tema": "politicas",
+   "enunciado": "Según la Ley Orgánica 3/2007, el Plan Estratégico de Igualdad de Oportunidades lo aprueba periódicamente:",
+   "opciones": {
+    "a": "El Gobierno, en las materias de competencia del Estado.",
+    "b": "Las Cortes Generales.",
+    "c": "Cada comunidad autónoma, en su territorio.",
+    "d": "El Consejo Interterritorial del Sistema Nacional de Salud."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 17: el Gobierno.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "17",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a17",
+    "cita": "El Gobierno, en las materias que sean de la competencia del Estado, aprobará periódicamente un Plan Estratégico de Igualdad de Oportunidades"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-politicas",
+   "ideas": {
+    "b": "t6-plan-informe-quien",
+    "c": "t6-plan-informe-quien",
+    "d": "t6-plan-informe-quien"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p019",
+   "materia": 6,
+   "tema": "politicas",
+   "enunciado": "Según la Ley Orgánica 3/2007, en la elaboración de sus estudios y estadísticas, los poderes públicos deberán:",
+   "opciones": {
+    "a": "Incluir sistemáticamente la variable de sexo en las estadísticas, encuestas y recogida de datos que lleven a cabo.",
+    "b": "Incluir la variable de sexo solo en las estadísticas de empleo.",
+    "c": "Incluir la variable de sexo cuando lo pida el Instituto de las Mujeres.",
+    "d": "Sustituir la variable de sexo por la de género."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 20.a): sistemáticamente.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "20.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a20",
+    "cita": "Incluir sistemáticamente la variable de sexo en las estadísticas, encuestas y recogida de datos que lleven a cabo."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-politicas",
+   "ideas": {
+    "b": "t6-estadisticas-opcional",
+    "c": "t6-estadisticas-opcional",
+    "d": "t6-oportunidades-genero"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p020",
+   "materia": 6,
+   "tema": "politicas",
+   "enunciado": "Según la Ley Orgánica 3/2007, ¿cuál de estos es un criterio general de actuación de los poderes públicos del artículo 14?",
+   "opciones": {
+    "a": "La implantación de un lenguaje no sexista en el ámbito administrativo.",
+    "b": "La obligación de que todas las empresas tengan plantillas al 50 %.",
+    "c": "La gratuidad de las escuelas infantiles.",
+    "d": "La prohibición de los anuncios con personas de un solo sexo."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 14.11: lenguaje no sexista.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "14.11",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a14",
+    "cita": "La implantación de un lenguaje no sexista en el ámbito administrativo y su fomento en la totalidad de las relaciones sociales, culturales y artísticas."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-politicas",
+   "ideas": {
+    "b": "t6-equilibrada-50",
+    "c": "t6-criterios-14",
+    "d": "t6-criterios-14"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p021",
+   "materia": 6,
+   "tema": "salud",
+   "enunciado": "Según el artículo 27.3 de la Ley Orgánica 3/2007, las Administraciones públicas, a través de sus Servicios de Salud, desarrollarán:",
+   "opciones": {
+    "a": "La obtención y el tratamiento desagregados por sexo, siempre que sea posible, de los datos de los sistemas de información médica y sanitaria.",
+    "b": "La obtención de datos desagregados por sexo solo en los estudios de salud reproductiva.",
+    "c": "La sustitución de los datos por sexo por datos anónimos.",
+    "d": "La obtención de datos desagregados por sexo en todo caso y sin excepción."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 27.3.f): siempre que sea posible.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "27.3.f)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a27",
+    "cita": "La obtención y el tratamiento desagregados por sexo, siempre que sea posible, de los datos contenidos en registros, encuestas, estadísticas u otros sistemas de información médica y sanitaria."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-salud",
+   "ideas": {
+    "b": "t6-estadisticas-opcional",
+    "c": "t6-salud-lista-27",
+    "d": "t6-estadisticas-opcional"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p022",
+   "materia": 6,
+   "tema": "salud",
+   "enunciado": "Según el artículo 27.3 de la Ley Orgánica 3/2007, es una actuación que deben desarrollar las Administraciones públicas en la política de salud:",
+   "opciones": {
+    "a": "La presencia equilibrada de mujeres y hombres en los puestos directivos y de responsabilidad profesional del conjunto del Sistema Nacional de Salud.",
+    "b": "La reserva a las mujeres de la mitad de las plazas de medicina.",
+    "c": "La creación de hospitales separados para mujeres y hombres.",
+    "d": "La exclusión de la salud laboral de las medidas de igualdad."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 27.3.e).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "27.3.e)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a27",
+    "cita": "La presencia equilibrada de mujeres y hombres en los puestos directivos y de responsabilidad profesional del conjunto del Sistema Nacional de Salud."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-salud",
+   "ideas": {
+    "b": "t6-equilibrada-50",
+    "c": "t6-salud-igual-sin-diferencias",
+    "d": "t6-salud-lista-27"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p023",
+   "materia": 6,
+   "tema": "salud",
+   "enunciado": "Según el artículo 27 de la Ley Orgánica 3/2007, las Administraciones públicas garantizarán un igual derecho a la salud de mujeres y hombres evitando que:",
+   "opciones": {
+    "a": "Por sus diferencias biológicas o por los estereotipos sociales asociados se produzcan discriminaciones entre unas y otros.",
+    "b": "Se tengan en cuenta las diferencias biológicas en los tratamientos.",
+    "c": "Existan programas de salud específicos para mujeres.",
+    "d": "Se investiguen las diferencias entre mujeres y hombres."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 27.2.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "27.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a27",
+    "cita": "Las Administraciones públicas garantizarán un igual derecho a la salud de las mujeres y hombres, a través de la integración activa, en los objetivos y en las actuaciones de la política de salud, del principio de igualdad de trato, evitando que por sus diferencias biológicas o por los estereotipos sociales asociados, se produzcan discriminaciones entre unas y otros."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-salud",
+   "ideas": {
+    "b": "t6-salud-igual-sin-diferencias",
+    "c": "t6-salud-igual-sin-diferencias",
+    "d": "t6-salud-lista-27"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p024",
+   "materia": 6,
+   "tema": "empleo-publico",
+   "enunciado": "Según el artículo 51 de la Ley Orgánica 3/2007, las Administraciones públicas deberán:",
+   "opciones": {
+    "a": "Establecer medidas efectivas de protección frente al acoso sexual y al acoso por razón de sexo.",
+    "b": "Evitar el acoso sexual mediante medidas disuasorias.",
+    "c": "Compensar las brechas retributivas que el género necesariamente produce.",
+    "d": "Fomentar la formación en técnicas de conciliación."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 51.e).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "51.e)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a51",
+    "cita": "Establecer medidas efectivas de protección frente al acoso sexual y al acoso por razón de sexo."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-empleo-publico",
+   "ideas": {
+    "b": "t6-51-acoso-disuasorio",
+    "c": "t6-51-brecha-necesaria",
+    "d": "t6-51-formacion-conciliacion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p025",
+   "materia": 6,
+   "tema": "empleo-publico",
+   "enunciado": "Según el artículo 51 de la Ley Orgánica 3/2007, las Administraciones públicas deberán promover la presencia equilibrada de mujeres y hombres en:",
+   "opciones": {
+    "a": "Los órganos de selección y valoración.",
+    "b": "Todas las categorías profesionales, al cincuenta por ciento.",
+    "c": "Los sindicatos con representación en la Administración.",
+    "d": "Las listas de espera de los centros sanitarios."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 51.d).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "51.d)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a51",
+    "cita": "Promover la presencia equilibrada de mujeres y hombres en los órganos de selección y valoración."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-empleo-publico",
+   "ideas": {
+    "b": "t6-51-seleccion",
+    "c": "t6-51-seleccion",
+    "d": "t6-51-seleccion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p026",
+   "materia": 6,
+   "tema": "empleo-publico",
+   "enunciado": "Según el artículo 51 de la Ley Orgánica 3/2007, las Administraciones públicas deberán fomentar la formación en igualdad:",
+   "opciones": {
+    "a": "Tanto en el acceso al empleo público como a lo largo de la carrera profesional.",
+    "b": "Solo durante el periodo de prácticas.",
+    "c": "Solo para el personal directivo.",
+    "d": "Solo cuando lo solicite la persona interesada."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 51.c).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "51.c)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a51",
+    "cita": "Fomentar la formación en igualdad, tanto en el acceso al empleo público como a lo largo de la carrera profesional."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-empleo-publico",
+   "ideas": {
+    "b": "t6-51-formacion-conciliacion",
+    "c": "t6-51-formacion-conciliacion",
+    "d": "t6-51-formacion-conciliacion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p027",
+   "materia": 6,
+   "tema": "politicas",
+   "enunciado": "Según el artículo 22 de la Ley Orgánica 3/2007, con el fin de avanzar hacia un reparto equitativo de los tiempos entre mujeres y hombres:",
+   "opciones": {
+    "a": "Las corporaciones locales podrán establecer Planes Municipales de organización del tiempo de la ciudad.",
+    "b": "El Estado deberá aprobar Planes Municipales de organización del tiempo para cada ciudad.",
+    "c": "Las comunidades autónomas deberán imponer horarios comerciales iguales.",
+    "d": "Las corporaciones locales deberán establecer, en todo caso, un Plan Municipal del tiempo."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 22: las corporaciones locales podrán.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "22",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a22",
+    "cita": "las corporaciones locales podrán establecer Planes Municipales de organización del tiempo de la ciudad."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-politicas",
+   "ideas": {
+    "b": "t6-planes-tiempo",
+    "c": "t6-planes-tiempo",
+    "d": "t6-planes-tiempo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t6-p028",
+   "materia": 6,
+   "tema": "salud",
+   "enunciado": "Según el artículo 27.3 de la Ley Orgánica 3/2007, las actuaciones para integrar la igualdad en la política de salud las desarrollan las Administraciones públicas a través de:",
+   "opciones": {
+    "a": "Sus Servicios de Salud y de los órganos competentes en cada caso.",
+    "b": "El Instituto de las Mujeres, en exclusiva.",
+    "c": "Los colegios profesionales sanitarios.",
+    "d": "Las mutuas colaboradoras con la Seguridad Social."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 27.3: Servicios de Salud y órganos competentes.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "27.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a27",
+    "cita": "Las Administraciones públicas, a través de sus Servicios de Salud y de los órganos competentes en cada caso, desarrollarán, de acuerdo con el principio de igualdad de oportunidades, las siguientes actuaciones:"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t6-salud",
+   "ideas": {
+    "b": "t6-salud-quien",
+    "c": "t6-salud-quien",
+    "d": "t6-salud-quien"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 6. Cita comprobada contra el texto consolidado el 2026-12-02."
+  }
+ ]
+}

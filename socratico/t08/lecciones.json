@@ -1,0 +1,312 @@
+{
+ "lecciones": [
+  {
+   "id": "t8-p001",
+   "huella": null,
+   "porque": "El 3.1 aplica la ley tanto a las relaciones laborales como a las de carácter administrativo o estatutario, con las peculiaridades que prevea la ley.",
+   "descartes": {
+    "b": "Incluye también al personal administrativo y estatutario.",
+    "c": "Se aplica a los dos ámbitos a la vez: laborales y estatutarios.",
+    "d": "El 3.2 excluye solo tres funciones públicas, no al personal estatutario."
+   },
+   "truco": "«Tanto… como»: laborales y estatutarios."
+  },
+  {
+   "id": "t8-p002",
+   "huella": null,
+   "porque": "Es la primera de las tres funciones públicas excluidas por el 3.2.",
+   "descartes": {
+    "b": "El personal sanitario está incluido.",
+    "c": "No aparece entre las exclusiones.",
+    "d": "No aparece entre las exclusiones."
+   },
+   "truco": "Fuera: policía, protección civil en catástrofe y militares."
+  },
+  {
+   "id": "t8-p003",
+   "huella": null,
+   "porque": "El 3.2 termina diciendo que la ley inspirará la normativa específica de esas actividades.",
+   "descartes": {
+    "b": "Tienen normativa específica inspirada por la ley.",
+    "c": "Precisamente están excluidas cuando sus particularidades lo impiden.",
+    "d": "La ley no remite a los convenios en este punto."
+   },
+   "truco": "Excluidos, pero inspirados."
+  },
+  {
+   "id": "t8-p004",
+   "huella": null,
+   "porque": "Las disposiciones laborales de la ley son un suelo: derecho necesario mínimo indisponible, mejorable por convenio.",
+   "descartes": {
+    "b": "No son supletorias: son un mínimo obligatorio.",
+    "c": "Los convenios pueden mejorarlas, no rebajarlas.",
+    "d": "Son obligatorias."
+   },
+   "truco": "La ley es el suelo."
+  },
+  {
+   "id": "t8-p005",
+   "huella": null,
+   "porque": "Equipo de trabajo es cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo.",
+   "descartes": {
+    "b": "Esa es la definición de equipo de protección individual (4.8.º).",
+    "c": "Forma parte de la condición de trabajo (4.7.º).",
+    "d": "La ley no define así ningún equipo."
+   },
+   "truco": "Con él trabajas: equipo de trabajo."
+  },
+  {
+   "id": "t8-p006",
+   "huella": null,
+   "porque": "La gravedad del riesgo se califica valorando conjuntamente la probabilidad del daño y su severidad.",
+   "descartes": {
+    "b": "Falta la severidad.",
+    "c": "No son los criterios del 4.2.º.",
+    "d": "No son los criterios del 4.2.º."
+   },
+   "truco": "Probabilidad y severidad."
+  },
+  {
+   "id": "t8-p007",
+   "huella": null,
+   "porque": "Con estos agentes basta que la exposición sea inminente, aunque los daños no se manifiesten de forma inmediata.",
+   "descartes": {
+    "b": "La ley dice lo contrario: aunque no se manifiesten de forma inmediata.",
+    "c": "Se trata de prevenir, no de esperar al daño.",
+    "d": "La definición no exige declaración de nadie."
+   },
+   "truco": "Inminente es la exposición."
+  },
+  {
+   "id": "t8-p008",
+   "huella": null,
+   "porque": "La prevención abarca todas las fases de actividad de la empresa, para evitar o disminuir los riesgos.",
+   "descartes": {
+    "b": "No es solo después del accidente: es en todas las fases.",
+    "c": "Esa es la definición de riesgo laboral (4.2.º).",
+    "d": "Esa es la definición de daños derivados del trabajo (4.3.º)."
+   },
+   "truco": "Prevención: en todas las fases."
+  },
+  {
+   "id": "t8-p009",
+   "huella": null,
+   "porque": "La Inspección propone la sanción a la autoridad laboral competente.",
+   "descartes": {
+    "b": "La impone la autoridad laboral.",
+    "c": "El Instituto es un órgano científico técnico, no sancionador.",
+    "d": "El comité es de participación, no sanciona."
+   },
+   "truco": "Inspección propone; autoridad laboral sanciona."
+  },
+  {
+   "id": "t8-p010",
+   "huella": null,
+   "porque": "La Inspección puede ordenar la paralización inmediata si el inspector advierte riesgo grave e inminente.",
+   "descartes": {
+    "b": "No necesita autorización judicial.",
+    "c": "Para la paralización tiene facultad propia.",
+    "d": "No depende de la petición del comité."
+   },
+   "truco": "Riesgo grave e inminente: el inspector paraliza."
+  },
+  {
+   "id": "t8-p011",
+   "huella": null,
+   "porque": "El Instituto es el órgano científico técnico especializado de la Administración General del Estado.",
+   "descartes": {
+    "b": "Vigilar y controlar corresponde a la Inspección de Trabajo (9.1).",
+    "c": "La participación en la empresa es de delegados y comités.",
+    "d": "Los reglamentos los aprueba el Gobierno, previa consulta (6.1)."
+   },
+   "truco": "Instituto: ciencia y técnica."
+  },
+  {
+   "id": "t8-p012",
+   "huella": null,
+   "porque": "Lo que se puede evitar, se evita (a); lo que no, se evalúa (b).",
+   "descartes": {
+    "b": "Es la trampa: el texto dice «que no se puedan evitar».",
+    "c": "Al revés: la colectiva va antes (15.1.h).",
+    "d": "Al revés: el trabajo se adapta a la persona (15.1.d)."
+   },
+   "truco": "Lo evitable se evita; lo inevitable se evalúa."
+  },
+  {
+   "id": "t8-p013",
+   "huella": null,
+   "porque": "La letra c) pide combatir los riesgos en su origen.",
+   "descartes": {
+    "b": "La ley dice «en su origen», no en sus efectos.",
+    "c": "La letra a) dice «evitar los riesgos», sin limitarlo a los graves.",
+    "d": "El coste no puede recaer sobre los trabajadores (14.5)."
+   },
+   "truco": "Al riesgo, en su origen."
+  },
+  {
+   "id": "t8-p014",
+   "huella": null,
+   "porque": "Las medidas deben prever las distracciones o imprudencias no temerarias.",
+   "descartes": {
+    "b": "Sí debe preverlas.",
+    "c": "Solo las no temerarias.",
+    "d": "La eficacia de la medida no puede depender solo de que nadie se equivoque."
+   },
+   "truco": "Cuenta con el despiste, no con la temeridad."
+  },
+  {
+   "id": "t8-p015",
+   "huella": null,
+   "porque": "El 14.5 dice que el coste no deberá recaer en modo alguno sobre los trabajadores.",
+   "descartes": {
+    "b": "No hay reparto: no recae en el trabajador.",
+    "c": "Tampoco los EPI: el empresario debe proporcionarlos (17.2).",
+    "d": "La ley no dice eso."
+   },
+   "truco": "Prevención gratis para el trabajador."
+  },
+  {
+   "id": "t8-p016",
+   "huella": null,
+   "porque": "El plan incluye estructura organizativa, responsabilidades, funciones, prácticas, procedimientos, procesos y recursos.",
+   "descartes": {
+    "b": "La formación es una parte, no el plan.",
+    "c": "Los delegados participan, pero no son el contenido del plan.",
+    "d": "La prevención no es un asunto solo de la dirección."
+   },
+   "truco": "Plan: estructura, responsabilidades, funciones, prácticas, procedimientos, procesos, recursos."
+  },
+  {
+   "id": "t8-p017",
+   "huella": null,
+   "porque": "Los instrumentos esenciales son la evaluación de riesgos y la planificación de la actividad preventiva.",
+   "descartes": {
+    "b": "Son actividades preventivas, pero no los instrumentos esenciales del plan.",
+    "c": "Son derechos de los trabajadores (18 y 19), no los instrumentos del 16.2.",
+    "d": "No son los instrumentos del 16.2."
+   },
+   "truco": "Evaluar y planificar."
+  },
+  {
+   "id": "t8-p018",
+   "huella": null,
+   "porque": "El EPI es el último escalón: cuando la protección colectiva o la organización no bastan.",
+   "descartes": {
+    "b": "La protección colectiva va antes (15.1.h).",
+    "c": "Usarlos correctamente es obligación del trabajador (29.2).",
+    "d": "Se usan frente a cualquier riesgo que lo requiera."
+   },
+   "truco": "El EPI, al final."
+  },
+  {
+   "id": "t8-p019",
+   "huella": null,
+   "porque": "La formación se da dentro de la jornada siempre que sea posible, y su coste no recae en ningún caso sobre los trabajadores.",
+   "descartes": {
+    "b": "Dentro de la jornada y sin coste para el trabajador.",
+    "c": "Es un deber del empresario.",
+    "d": "Se repite periódicamente si es necesario y cuando cambian funciones o equipos."
+   },
+   "truco": "Formación: en jornada y gratis."
+  },
+  {
+   "id": "t8-p020",
+   "huella": null,
+   "porque": "El acuerdo se comunica a la empresa y a la autoridad laboral, que en veinticuatro horas lo anula o ratifica.",
+   "descartes": {
+    "b": "El plazo es de veinticuatro horas.",
+    "c": "La autoridad laboral sí interviene.",
+    "d": "La ley no lo exige."
+   },
+   "truco": "24 horas."
+  },
+  {
+   "id": "t8-p021",
+   "huella": null,
+   "porque": "Para funcionarios y estatutarios, el incumplimiento puede ser falta según su régimen disciplinario.",
+   "descartes": {
+    "b": "El trabajador también tiene obligaciones (29).",
+    "c": "El 29.3 no exige que haya accidente.",
+    "d": "La Inspección no sanciona directamente; y aquí se aplica el régimen disciplinario."
+   },
+   "truco": "Deberes del trabajador: incumplirlos es falta."
+  },
+  {
+   "id": "t8-p022",
+   "huella": null,
+   "porque": "La regla es el consentimiento; hay excepciones tasadas, previo informe de los representantes.",
+   "descartes": {
+    "b": "Hay excepciones.",
+    "c": "La regla es la voluntariedad.",
+    "d": "Las excepciones las fija la ley, no el empresario."
+   },
+   "truco": "Voluntaria, con excepciones."
+  },
+  {
+   "id": "t8-p023",
+   "huella": null,
+   "porque": "El empresario conoce las conclusiones sobre aptitud y necesidad de mejorar la prevención, no los datos médicos.",
+   "descartes": {
+    "b": "La información médica personal se limita al personal médico y a las autoridades sanitarias.",
+    "c": "No sin consentimiento expreso del trabajador.",
+    "d": "Sí recibe las conclusiones de aptitud."
+   },
+   "truco": "Empresario: «apto o no»."
+  },
+  {
+   "id": "t8-p024",
+   "huella": null,
+   "porque": "Personal sanitario con competencia técnica, formación y capacidad acreditada.",
+   "descartes": {
+    "b": "Se exige capacidad acreditada.",
+    "c": "No es personal sanitario acreditado.",
+    "d": "Los delegados vigilan el cumplimiento de la normativa, no la salud de los trabajadores."
+   },
+   "truco": "Vigilancia: personal sanitario acreditado."
+  },
+  {
+   "id": "t8-p025",
+   "huella": null,
+   "porque": "Los datos no pueden usarse con fines discriminatorios ni en perjuicio del trabajador.",
+   "descartes": {
+    "b": "No pueden usarse en su perjuicio.",
+    "c": "Rige la confidencialidad (22.2).",
+    "d": "El empresario solo recibe conclusiones de aptitud."
+   },
+   "truco": "Datos de salud: nunca en contra."
+  },
+  {
+   "id": "t8-p026",
+   "huella": null,
+   "porque": "Se constituye un Comité en las Gerencias con 50 o más trabajadores.",
+   "descartes": {
+    "b": "Es por Gerencia, no por centro de salud.",
+    "c": "El Acuerdo se aplica a todas las Gerencias.",
+    "d": "La cifra es 50."
+   },
+   "truco": "Comité: Gerencia con 50 o más."
+  },
+  {
+   "id": "t8-p027",
+   "huella": null,
+   "porque": "Los designan las organizaciones sindicales en proporción a sus resultados electorales.",
+   "descartes": {
+    "b": "No hay votación directa: los designan los sindicatos.",
+    "c": "La dirección no los nombra.",
+    "d": "Puede designarse a cualquier trabajador con doce meses de antigüedad, sea o no representante."
+   },
+   "truco": "Delegados del SCS: los designa el sindicato."
+  },
+  {
+   "id": "t8-p028",
+   "huella": null,
+   "porque": "La preside el director gerente del SCS o persona en quien delegue.",
+   "descartes": {
+    "b": "No es el consejero.",
+    "c": "Los encargados de los servicios de prevención son vocales.",
+    "d": "Los delegados no forman parte de esta Comisión."
+   },
+   "truco": "Comisión de Coordinación: director gerente del SCS."
+  }
+ ]
+}

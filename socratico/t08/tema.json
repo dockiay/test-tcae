@@ -1,0 +1,2476 @@
+{
+ "version": 1,
+ "tema": 8,
+ "titulo": "Ley 31/1995, de Prevención de Riesgos Laborales, y Acuerdo Marco de salud laboral del SCS",
+ "temario": "Tema 8. Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales: Capítulo I Objeto, ámbito de aplicación y definiciones, Capítulo II Política en materia de prevención de riesgos para proteger la seguridad y la salud en el trabajo y Capítulo III Derechos y obligaciones. Acuerdo del Consejo de Gobierno por el que se aprueba el Acuerdo Marco en salud laboral y participación de los trabajadores en materia de prevención de riesgos laborales en el Servicio Cántabro de Salud.",
+ "normas": {
+  "LPRL": {
+   "nombre": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales",
+   "ref": "BOE-A-1995-24292",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292",
+   "version_consultada": "2026-04-10",
+   "nota": "Texto consolidado del BOE, API de datos abiertos, leído el 2026-12-02."
+  },
+  "AMSL": {
+   "nombre": "Acuerdo Marco en salud laboral y participación de los trabajadores en materia de prevención de riesgos laborales en el Servicio Cántabro de Salud",
+   "ref": "BOC 27/03/2007 núm. 61",
+   "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+   "version_consultada": "2026-12-02",
+   "nota": "Texto del BOC núm. 61, de 27 de marzo de 2007, extraído de un PDF a dos columnas y leído el 2026-12-02. Solo se citan frases completas comprobadas en el texto."
+  }
+ },
+ "comprobado_el": "2026-12-02",
+ "tono": "Socrático y pedagógico: tú, frases cortas, sin elogios de relleno. Cada paso pregunta en vez de afirmar; si se falla, da una pista que es otra pregunta y deja intentarlo otra vez; al cerrar, explica el porqué. Reconoce que el error es razonable antes de corregirlo.",
+ "subdestrezas": [
+  {
+   "id": "t8-ambito",
+   "nombre": "Objeto, carácter y ámbito de aplicación",
+   "objetivo": "Saber que la ley se aplica a laborales y también a personal administrativo y estatutario, que es derecho necesario mínimo y qué tres funciones públicas quedan fuera (policía, protección civil y peritaje forense en catástrofe, Fuerzas Armadas y actividades militares de la Guardia Civil). Cayó en 2023 (dos preguntas).",
+   "articulos": [
+    "LPRL 1",
+    "LPRL 2",
+    "LPRL 3"
+   ]
+  },
+  {
+   "id": "t8-definiciones",
+   "nombre": "Definiciones del artículo 4",
+   "objetivo": "Distinguir equipo de protección individual, equipo de trabajo y condición de trabajo, y saber cómo se califica un riesgo y qué es un riesgo grave e inminente. Cayó en 2023.",
+   "articulos": [
+    "LPRL 4"
+   ]
+  },
+  {
+   "id": "t8-politica",
+   "nombre": "Política de prevención y sus órganos",
+   "objetivo": "Saber quién vigila y controla la normativa (la Inspección de Trabajo y Seguridad Social), qué puede hacer y qué papel tienen el Gobierno, el Instituto Nacional de Seguridad e Higiene en el Trabajo y la Comisión Nacional. Cayó en 2023.",
+   "articulos": [
+    "LPRL 5 a 13"
+   ]
+  },
+  {
+   "id": "t8-principios",
+   "nombre": "Derecho a la protección y principios de la acción preventiva",
+   "objetivo": "Recitar los principios del artículo 15 con sus palabras exactas: evitar, evaluar los que no se puedan evitar, combatir en el origen, adaptar el trabajo a la persona, sustituir lo peligroso, protección colectiva antes que individual. Cayó en 2026.",
+   "articulos": [
+    "LPRL 14",
+    "LPRL 15"
+   ]
+  },
+  {
+   "id": "t8-plan",
+   "nombre": "Plan de prevención, evaluación y equipos de protección",
+   "objetivo": "Saber que la prevención se integra en el sistema general de gestión y en todos los niveles jerárquicos mediante un plan, cuyos instrumentos esenciales son la evaluación y la planificación; y cuándo se usan los EPI. Cayó en 2023.",
+   "articulos": [
+    "LPRL 16",
+    "LPRL 17"
+   ]
+  },
+  {
+   "id": "t8-derechos",
+   "nombre": "Formación, riesgo grave e inminente y obligaciones de los trabajadores",
+   "objetivo": "Conocer cómo se da la formación (dentro de la jornada, sin coste para el trabajador), qué pasa ante un riesgo grave e inminente (interrumpir, paralizar, 24 horas) y qué obligaciones tiene cada trabajador.",
+   "articulos": [
+    "LPRL 18 a 21",
+    "LPRL 29"
+   ]
+  },
+  {
+   "id": "t8-vigilancia",
+   "nombre": "Vigilancia de la salud",
+   "objetivo": "Saber que la vigilancia es voluntaria con excepciones tasadas, que respeta intimidad y confidencialidad, que los resultados se comunican al trabajador, que el empresario solo conoce las conclusiones de aptitud y quién la realiza. Cayó en 2023.",
+   "articulos": [
+    "LPRL 22"
+   ]
+  },
+  {
+   "id": "t8-acuerdo-scs",
+   "nombre": "Acuerdo Marco de salud laboral del Servicio Cántabro de Salud",
+   "objetivo": "Conocer el ámbito del Acuerdo, quién responde de la prevención en cada Gerencia, la Comisión de Coordinación, los servicios de prevención propios, los delegados de Prevención y los Comités de Seguridad y Salud.",
+   "articulos": [
+    "AMSL 1 a 19"
+   ]
+  }
+ ],
+ "diagnostico": [
+  "t8-p001",
+  "t8-p005",
+  "t8-p012",
+  "t8-p016",
+  "t8-p022",
+  "t8-p026"
+ ],
+ "ideas": [
+  {
+   "id": "t8-ambito-solo-laboral",
+   "subdestreza": "t8-ambito",
+   "creencia": "La Ley de Prevención solo se aplica a los trabajadores con contrato laboral; el personal estatutario o funcionario queda fuera.",
+   "por_que_tienta": "Es una ley «laboral» y habla de «trabajadores» y «empresarios», palabras que suenan a contrato de trabajo.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "La ley se aplica también a las relaciones de carácter administrativo o estatutario del personal al servicio de las Administraciones públicas.",
+     "correcta": true,
+     "pista": "Una TCAE del Servicio Cántabro de Salud es personal estatutario. ¿Tendría sentido que no la protegiera la ley de prevención?",
+     "tras": "Se aplica a los dos ámbitos: laboral y administrativo o estatutario, con las peculiaridades que prevea la ley.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "3.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+      "cita": "Esta Ley y sus normas de desarrollo serán de aplicación tanto en el ámbito de las relaciones laborales reguladas en el texto refundido de la Ley del Estatuto de los Trabajadores, como en el de las relaciones de carácter administrativo o estatutario del personal al servicio de las Administraciones Públicas, con las peculiaridades que, en este caso, se contemplan en la presente Ley o en sus normas de desarrollo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "El deber de protección frente a los riesgos laborales es también un deber de las Administraciones públicas respecto de su personal.",
+     "correcta": true,
+     "pista": "Si la Administración es «empresario» de su personal, ¿qué deber tiene?",
+     "tras": "El 14.1 lo dice expresamente: es un deber de las Administraciones respecto del personal a su servicio.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "14.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a14",
+      "cita": "Este deber de protección constituye, igualmente, un deber de las Administraciones públicas respecto del personal a su servicio."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 3.1 aplica la ley tanto a las relaciones laborales del Estatuto de los Trabajadores como a las relaciones de carácter administrativo o estatutario del personal de las Administraciones públicas, con las peculiaridades que prevea la propia ley o sus normas de desarrollo. Por eso el personal estatutario del SCS está incluido.",
+    "truco": "Laborales Y estatutarios: «tanto… como».",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "3.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+      "cita": "Esta Ley y sus normas de desarrollo serán de aplicación tanto en el ámbito de las relaciones laborales reguladas en el texto refundido de la Ley del Estatuto de los Trabajadores, como en el de las relaciones de carácter administrativo o estatutario del personal al servicio de las Administraciones Públicas, con las peculiaridades que, en este caso, se contemplan en la presente Ley o en sus normas de desarrollo."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "14.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a14",
+      "cita": "Este deber de protección constituye, igualmente, un deber de las Administraciones públicas respecto del personal a su servicio."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-ambito-solo-estatutario",
+   "subdestreza": "t8-ambito",
+   "creencia": "En el sector público la ley solo se aplica al personal estatutario o administrativo, y no a los laborales.",
+   "por_que_tienta": "Al pensar en sanidad pública se piensa en estatutarios, y se olvida que también hay personal laboral.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "Esta Ley será de aplicación {} en el ámbito de las relaciones laborales como en el de las relaciones de carácter administrativo o estatutario.",
+     "opciones": [
+      "tanto",
+      "solo",
+      "ni"
+     ],
+     "correcta": 0,
+     "pista": "¿La frase suma los dos ámbitos o elige uno?",
+     "tras": "«Tanto… como»: suma los dos. Ninguno queda fuera «en ningún caso».",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "3.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+      "cita": "Esta Ley y sus normas de desarrollo serán de aplicación tanto en el ámbito de las relaciones laborales reguladas en el texto refundido de la Ley del Estatuto de los Trabajadores, como en el de las relaciones de carácter administrativo o estatutario del personal al servicio de las Administraciones Públicas, con las peculiaridades que, en este caso, se contemplan en la presente Ley o en sus normas de desarrollo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Una opción que diga que la ley no se aplica «en ningún caso» a uno de los dos ámbitos contradice el 3.1.",
+     "correcta": true,
+     "pista": "¿El 3.1 excluye alguno de los dos ámbitos?",
+     "tras": "No excluye ninguno: los incluye a ambos.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "3.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+      "cita": "Esta Ley y sus normas de desarrollo serán de aplicación tanto en el ámbito de las relaciones laborales reguladas en el texto refundido de la Ley del Estatuto de los Trabajadores, como en el de las relaciones de carácter administrativo o estatutario del personal al servicio de las Administraciones Públicas, con las peculiaridades que, en este caso, se contemplan en la presente Ley o en sus normas de desarrollo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 3.1 no elige: incluye las relaciones laborales y las administrativas o estatutarias. Las opciones de examen que dicen «no resultando de aplicación en ningún caso» a uno de los dos grupos son falsas.",
+    "truco": "«Tanto… como»: si la opción dice «en ningún caso», es falsa.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "3.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+      "cita": "Esta Ley y sus normas de desarrollo serán de aplicación tanto en el ámbito de las relaciones laborales reguladas en el texto refundido de la Ley del Estatuto de los Trabajadores, como en el de las relaciones de carácter administrativo o estatutario del personal al servicio de las Administraciones Públicas, con las peculiaridades que, en este caso, se contemplan en la presente Ley o en sus normas de desarrollo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-exclusiones-lista",
+   "subdestreza": "t8-ambito",
+   "creencia": "La ley excluye a colectivos públicos como el personal sanitario estatutario, el personal administrativo o la Administración de Justicia.",
+   "por_que_tienta": "Se recuerda que hay exclusiones en el sector público, pero no cuáles, y cualquier colectivo público parece candidato.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuál de estas funciones públicas aparece en el 3.2 como excluida cuando sus particularidades lo impidan?",
+     "opciones": [
+      "Fuerzas Armadas y actividades militares de la Guardia Civil",
+      "Personal estatutario de instituciones sanitarias",
+      "Administración de Justicia"
+     ],
+     "correcta": 0,
+     "pista": "Las exclusiones son actividades de seguridad y emergencia con riesgo inevitable. ¿Cuál encaja?",
+     "tras": "Fuerzas Armadas y actividades militares de la Guardia Civil.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "3.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+      "cita": "–Fuerzas Armadas y actividades militares de la Guardia Civil."
+     }
+    },
+    {
+     "tipo": "ordenar",
+     "pregunta": "Ordena las tres funciones públicas excluidas del 3.2 como aparecen en la ley.",
+     "elementos": [
+      "Policía, seguridad y resguardo aduanero",
+      "Protección civil y peritaje forense en grave riesgo, catástrofe y calamidad",
+      "Fuerzas Armadas y actividades militares de la Guardia Civil"
+     ],
+     "pista": "Empieza por la seguridad civil y termina por lo militar.",
+     "tras": "Policía; protección civil y peritaje forense en catástrofe; Fuerzas Armadas y actividades militares de la Guardia Civil.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "3.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+      "cita": "La presente Ley no será de aplicación en aquellas actividades cuyas particularidades lo impidan en el ámbito de las funciones públicas de:"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "El personal estatutario sanitario está excluido de la Ley de Prevención.",
+     "correcta": false,
+     "pista": "¿Recuerdas qué dice el 3.1 de las relaciones de carácter estatutario?",
+     "tras": "Está incluido por el 3.1. Las exclusiones del 3.2 son solo tres funciones públicas concretas.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "3.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+      "cita": "Esta Ley y sus normas de desarrollo serán de aplicación tanto en el ámbito de las relaciones laborales reguladas en el texto refundido de la Ley del Estatuto de los Trabajadores, como en el de las relaciones de carácter administrativo o estatutario del personal al servicio de las Administraciones Públicas, con las peculiaridades que, en este caso, se contemplan en la presente Ley o en sus normas de desarrollo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 3.2 excluye la ley solo en las actividades cuyas particularidades lo impidan dentro de tres funciones públicas: policía, seguridad y resguardo aduanero; servicios operativos de protección civil y peritaje forense en casos de grave riesgo, catástrofe y calamidad pública; y Fuerzas Armadas y actividades militares de la Guardia Civil. El personal sanitario, el administrativo y la Justicia están incluidos.",
+    "truco": "Fuera: policía, protección civil en catástrofe, militares. Nadie más.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "3.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+      "cita": "La presente Ley no será de aplicación en aquellas actividades cuyas particularidades lo impidan en el ámbito de las funciones públicas de:"
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "3.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+      "cita": "–Fuerzas Armadas y actividades militares de la Guardia Civil."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-excluidos-sin-proteccion",
+   "subdestreza": "t8-ambito",
+   "creencia": "Los colectivos excluidos del 3.2 no tienen ninguna protección en materia de prevención, y en un cuartel no se aplica nada de la ley.",
+   "por_que_tienta": "«No será de aplicación» suena a vacío total.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Para las actividades excluidas, la ley inspirará la normativa específica que regule su protección.",
+     "correcta": true,
+     "pista": "¿El 3.2 termina con un «No obstante»? ¿Qué añade?",
+     "tras": "Añade que la ley inspira la normativa específica de esos colectivos: no quedan desprotegidos.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "3.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+      "cita": "No obstante, esta Ley inspirará la normativa específica que se dicte para regular la protección de la seguridad y la salud de los trabajadores que prestan sus servicios en las indicadas actividades."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "En los centros y establecimientos militares se aplica la ley, con las particularidades de su normativa específica.",
+     "correcta": true,
+     "pista": "¿Es lo mismo una actividad militar operativa que el centro militar donde trabaja personal civil?",
+     "tras": "No: en los centros y establecimientos militares la ley sí se aplica, con particularidades (3.3).",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "3.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+      "cita": "En los centros y establecimientos militares será de aplicación lo dispuesto en la presente Ley, con las particularidades previstas en su normativa específica."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La exclusión del 3.2 no deja a nadie sin protección: la ley inspira la normativa específica de esas actividades. Además, el 3.3 aplica la ley en los centros y establecimientos militares, con particularidades, y adapta algunas actividades de los establecimientos penitenciarios.",
+    "truco": "Excluidos, pero inspirados: la ley sirve de modelo.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "3.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+      "cita": "No obstante, esta Ley inspirará la normativa específica que se dicte para regular la protección de la seguridad y la salud de los trabajadores que prestan sus servicios en las indicadas actividades."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "3.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+      "cita": "En los centros y establecimientos militares será de aplicación lo dispuesto en la presente Ley, con las particularidades previstas en su normativa específica."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-convenio-rebaja",
+   "subdestreza": "t8-ambito",
+   "creencia": "Un convenio colectivo puede rebajar las medidas de prevención de la ley si lo pactan empresa y trabajadores.",
+   "por_que_tienta": "Los convenios regulan muchas condiciones de trabajo y parecen poder cambiarlo todo.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "Las disposiciones laborales de esta Ley tendrán en todo caso el carácter de Derecho necesario {}, pudiendo ser mejoradas y desarrolladas en los convenios colectivos.",
+     "opciones": [
+      "mínimo indisponible",
+      "supletorio",
+      "dispositivo"
+     ],
+     "correcta": 0,
+     "pista": "Si se pueden mejorar pero no empeorar, ¿cómo se llama un mínimo del que no se puede disponer?",
+     "tras": "Derecho necesario mínimo indisponible: los convenios pueden mejorarlo, nunca rebajarlo.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "2.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a2",
+      "cita": "Las disposiciones de carácter laboral contenidas en esta Ley y en sus normas reglamentarias tendrán en todo caso el carácter de Derecho necesario mínimo indisponible, pudiendo ser mejoradas y desarrolladas en los convenios colectivos."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Un convenio colectivo puede mejorar y desarrollar lo que dice la ley.",
+     "correcta": true,
+     "pista": "Mínimo quiere decir suelo. ¿Se puede construir por encima del suelo?",
+     "tras": "Sí: mejorar y desarrollar está permitido.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "2.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a2",
+      "cita": "Las disposiciones de carácter laboral contenidas en esta Ley y en sus normas reglamentarias tendrán en todo caso el carácter de Derecho necesario mínimo indisponible, pudiendo ser mejoradas y desarrolladas en los convenios colectivos."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 2.2 da a las disposiciones laborales de la ley y sus reglamentos el carácter de Derecho necesario mínimo indisponible: son un suelo. Los convenios colectivos pueden mejorarlas y desarrollarlas, pero no rebajarlas.",
+    "truco": "La ley es el suelo: el convenio sube, no baja.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "2.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a2",
+      "cita": "Las disposiciones de carácter laboral contenidas en esta Ley y en sus normas reglamentarias tendrán en todo caso el carácter de Derecho necesario mínimo indisponible, pudiendo ser mejoradas y desarrolladas en los convenios colectivos."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "2.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a2",
+      "cita": "La presente Ley tiene por objeto promover la seguridad y la salud de los trabajadores mediante la aplicación de medidas y el desarrollo de las actividades necesarias para la prevención de riesgos derivados del trabajo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-epi-vs-equipo-trabajo",
+   "subdestreza": "t8-definiciones",
+   "creencia": "Un equipo de protección individual es cualquier máquina, aparato o instrumento utilizado en el trabajo.",
+   "por_que_tienta": "Las dos definiciones llevan la palabra «equipo» y van seguidas en el artículo 4.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuál es la definición de «equipo de trabajo» del artículo 4?",
+     "opciones": [
+      "Cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo",
+      "Cualquier equipo destinado a ser llevado o sujetado por el trabajador para protegerle",
+      "Las características de los locales del centro"
+     ],
+     "correcta": 0,
+     "pista": "Una grúa de pacientes, ¿la llevas puesta o la usas para trabajar?",
+     "tras": "Equipo de trabajo es lo que se usa para trabajar: máquinas, aparatos, instrumentos o instalaciones.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Se entenderá como «equipo de trabajo» cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Unos guantes de nitrilo son un equipo de protección individual porque los lleva el trabajador para protegerse de un riesgo.",
+     "correcta": true,
+     "pista": "¿Qué dos rasgos pide la definición de EPI: llevarlo o sujetarlo, y…?",
+     "tras": "Llevado o sujetado por el trabajador y destinado a protegerle de uno o varios riesgos.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Se entenderá por «equipo de protección individual» cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de uno o varios riesgos que puedan amenazar su seguridad o su salud en el trabajo, así como cualquier complemento o accesorio destinado a tal fin."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Equipo de trabajo (4.6.º): cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo. Equipo de protección individual (4.8.º): cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de uno o varios riesgos, y sus complementos o accesorios. Uno sirve para trabajar; el otro, para protegerse.",
+    "truco": "Equipo de trabajo: con él trabajas. EPI: lo llevas para protegerte.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Se entenderá como «equipo de trabajo» cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Se entenderá por «equipo de protección individual» cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de uno o varios riesgos que puedan amenazar su seguridad o su salud en el trabajo, así como cualquier complemento o accesorio destinado a tal fin."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-epi-vs-condicion",
+   "subdestreza": "t8-definiciones",
+   "creencia": "Los locales, instalaciones, equipos y productos del centro son equipos de protección individual.",
+   "por_que_tienta": "Esa lista aparece en el artículo 4, muy cerca de la definición de EPI.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿A qué definición pertenece «las características generales de los locales, instalaciones, equipos, productos y demás útiles existentes en el centro de trabajo»?",
+     "opciones": [
+      "A la de condición de trabajo",
+      "A la de equipo de protección individual",
+      "A la de daño derivado del trabajo"
+     ],
+     "correcta": 0,
+     "pista": "Es una lista de cosas del centro que pueden influir en los riesgos. ¿Cuál de las definiciones habla de influencia en los riesgos?",
+     "tras": "Es la letra a) de «condición de trabajo».",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Las características generales de los locales, instalaciones, equipos, productos y demás útiles existentes en el centro de trabajo."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Se entenderá como condición de trabajo cualquier característica del mismo que pueda tener una influencia {} en la generación de riesgos.",
+     "opciones": [
+      "significativa",
+      "directa",
+      "exclusiva"
+     ],
+     "correcta": 0,
+     "pista": "No basta cualquier influencia mínima. ¿Qué adjetivo marca que sea relevante?",
+     "tras": "Influencia significativa.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Se entenderá como «condición de trabajo» cualquier característica del mismo que pueda tener una influencia significativa en la generación de riesgos para la seguridad y la salud del trabajador."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La condición de trabajo (4.7.º) es cualquier característica del trabajo con influencia significativa en la generación de riesgos, e incluye los locales, instalaciones, equipos y productos del centro, los agentes físicos, químicos y biológicos, sus procedimientos de uso y la organización del trabajo. No es un EPI.",
+    "truco": "Locales, instalaciones, agentes, organización: condiciones de trabajo.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Se entenderá como «condición de trabajo» cualquier característica del mismo que pueda tener una influencia significativa en la generación de riesgos para la seguridad y la salud del trabajador."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Las características generales de los locales, instalaciones, equipos, productos y demás útiles existentes en el centro de trabajo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-epi-uniforme",
+   "subdestreza": "t8-definiciones",
+   "creencia": "El uniforme de trabajo es, por sí mismo, un equipo de protección individual.",
+   "por_que_tienta": "Se lleva puesto, lo da la empresa y se usa solo en el trabajo; parece encajar.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué le falta a un uniforme corriente para ser un EPI según el 4.8.º?",
+     "opciones": [
+      "Estar destinado a proteger al trabajador de uno o varios riesgos",
+      "Ser de un color concreto",
+      "Llevar el logotipo del centro"
+     ],
+     "correcta": 0,
+     "pista": "La definición dice «destinado a… que le proteja». ¿Para qué está hecho un uniforme corriente?",
+     "tras": "Un uniforme corriente identifica o sustituye a la ropa; un EPI está destinado a proteger de un riesgo.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Se entenderá por «equipo de protección individual» cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de uno o varios riesgos que puedan amenazar su seguridad o su salud en el trabajo, así como cualquier complemento o accesorio destinado a tal fin."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Un complemento o accesorio destinado a proteger de un riesgo también entra en la definición de EPI.",
+     "correcta": true,
+     "pista": "¿Cómo termina la definición del 4.8.º?",
+     "tras": "«Así como cualquier complemento o accesorio destinado a tal fin».",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Se entenderá por «equipo de protección individual» cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de uno o varios riesgos que puedan amenazar su seguridad o su salud en el trabajo, así como cualquier complemento o accesorio destinado a tal fin."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Lo que hace que algo sea EPI no es llevarlo puesto, sino que esté destinado a ser llevado o sujetado por el trabajador para protegerle de uno o varios riesgos. Un uniforme que no tiene esa finalidad no es EPI. Los complementos o accesorios destinados a proteger sí lo son.",
+    "truco": "EPI = llevado + destinado a proteger. El uniforme solo cumple lo primero.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Se entenderá por «equipo de protección individual» cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de uno o varios riesgos que puedan amenazar su seguridad o su salud en el trabajo, así como cualquier complemento o accesorio destinado a tal fin."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-gravedad-solo-probabilidad",
+   "subdestreza": "t8-definiciones",
+   "creencia": "La gravedad de un riesgo se mide solo por la probabilidad de que ocurra el daño.",
+   "por_que_tienta": "Al hablar de riesgo se piensa en «lo probable que es».",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "Para calificar un riesgo desde el punto de vista de su gravedad, se valorarán conjuntamente la probabilidad de que se produzca el daño y {} del mismo.",
+     "opciones": [
+      "la severidad",
+      "el coste",
+      "la duración"
+     ],
+     "correcta": 0,
+     "pista": "Un pinchazo con aguja usada es poco probable pero puede ser muy serio. ¿Qué segundo factor importa?",
+     "tras": "La severidad del daño, valorada junto con la probabilidad.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Para calificar un riesgo desde el punto de vista de su gravedad, se valorarán conjuntamente la probabilidad de que se produzca el daño y la severidad del mismo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Riesgo laboral es la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo.",
+     "correcta": true,
+     "pista": "¿El riesgo es el daño o la posibilidad de sufrirlo?",
+     "tras": "La posibilidad. El daño es otra definición (4.3.º).",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Se entenderá como «riesgo laboral» la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 4.2.º define el riesgo laboral como la posibilidad de que un trabajador sufra un daño derivado del trabajo, y para calificar su gravedad se valoran conjuntamente la probabilidad del daño y su severidad.",
+    "truco": "Gravedad = probabilidad × severidad.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Se entenderá como «riesgo laboral» la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Para calificar un riesgo desde el punto de vista de su gravedad, se valorarán conjuntamente la probabilidad de que se produzca el daño y la severidad del mismo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-inminente-dano-inmediato",
+   "subdestreza": "t8-definiciones",
+   "creencia": "Un riesgo es grave e inminente solo si el daño se va a notar de inmediato.",
+   "por_que_tienta": "«Inminente» suena a que el daño aparece ya.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Con agentes que pueden causar daños graves, hay riesgo grave e inminente aunque los daños no se manifiesten de forma inmediata.",
+     "correcta": true,
+     "pista": "Una exposición a un agente cancerígeno, ¿causa el daño hoy o años después? ¿Deja por eso de ser urgente evitarla?",
+     "tras": "Lo inminente es la exposición, no el daño: basta que la exposición sea probable en un futuro inmediato.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "se considerará que existe un riesgo grave e inminente cuando sea probable racionalmente que se materialice en un futuro inmediato una exposición a dichos agentes de la que puedan derivarse daños graves para la salud, aun cuando éstos no se manifiesten de forma inmediata."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Riesgo grave e inminente: aquel que resulte probable {} que se materialice en un futuro inmediato y pueda suponer un daño grave.",
+     "opciones": [
+      "racionalmente",
+      "absolutamente",
+      "estadísticamente"
+     ],
+     "correcta": 0,
+     "pista": "¿Exige la ley certeza, o un juicio razonable?",
+     "tras": "«Probable racionalmente»: un juicio razonable, no certeza.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Se entenderá como «riesgo laboral grave e inminente» aquel que resulte probable racionalmente que se materialice en un futuro inmediato y pueda suponer un daño grave para la salud de los trabajadores."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 4.4.º define el riesgo grave e inminente como el que resulta probable racionalmente que se materialice en un futuro inmediato y pueda suponer un daño grave. Con agentes que pueden causar daños graves, basta que la exposición sea inminente, aunque los daños no se manifiesten de forma inmediata.",
+    "truco": "Inminente es la exposición; el daño puede tardar.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Se entenderá como «riesgo laboral grave e inminente» aquel que resulte probable racionalmente que se materialice en un futuro inmediato y pueda suponer un daño grave para la salud de los trabajadores."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "se considerará que existe un riesgo grave e inminente cuando sea probable racionalmente que se materialice en un futuro inmediato una exposición a dichos agentes de la que puedan derivarse daños graves para la salud, aun cuando éstos no se manifiesten de forma inmediata."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-prevencion-tras-accidente",
+   "subdestreza": "t8-definiciones",
+   "creencia": "La prevención son las medidas que se toman después de un accidente para que no se repita.",
+   "por_que_tienta": "Muchas medidas se adoptan tras un incidente, y eso se queda como la imagen de la prevención.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "Prevención es el conjunto de actividades o medidas adoptadas o previstas en {} de actividad de la empresa con el fin de evitar o disminuir los riesgos.",
+     "opciones": [
+      "todas las fases",
+      "la fase final",
+      "la fase posterior al accidente"
+     ],
+     "correcta": 0,
+     "pista": "¿Prevenir es actuar antes o después? ¿En qué momentos de la actividad?",
+     "tras": "En todas las fases de actividad de la empresa: antes, durante y después.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Se entenderá por «prevención» el conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa con el fin de evitar o disminuir los riesgos derivados del trabajo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Los daños derivados del trabajo incluyen enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo.",
+     "correcta": true,
+     "pista": "¿Solo los accidentes cuentan como daño, o también una enfermedad?",
+     "tras": "Enfermedades, patologías o lesiones: todo daño con motivo u ocasión del trabajo.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Se considerarán como «daños derivados del trabajo» las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La prevención (4.1.º) es el conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa para evitar o disminuir los riesgos. No es solo reaccionar tras un daño. Los daños derivados del trabajo (4.3.º) son enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo.",
+    "truco": "Prevenir: en todas las fases, no solo después.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Se entenderá por «prevención» el conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa con el fin de evitar o disminuir los riesgos derivados del trabajo."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+      "cita": "Se considerarán como «daños derivados del trabajo» las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-inspeccion-otra",
+   "subdestreza": "t8-politica",
+   "creencia": "La vigilancia y control de la normativa de prevención corresponde a la Inspección de Salud Pública o a la Inspección General de Servicios.",
+   "por_que_tienta": "Hay muchas inspecciones públicas, y la de salud pública suena cercana a la salud laboral.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿A quién atribuye el 9.1 la vigilancia y control de la normativa sobre prevención de riesgos laborales?",
+     "opciones": [
+      "A la Inspección de Trabajo y Seguridad Social",
+      "A la Inspección de Salud Pública",
+      "A la Inspección General de Servicios"
+     ],
+     "correcta": 0,
+     "pista": "La prevención de riesgos es normativa laboral. ¿Qué inspección vigila el cumplimiento de las normas laborales?",
+     "tras": "La Inspección de Trabajo y Seguridad Social.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "9.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a9",
+      "cita": "Corresponde a la Inspección de Trabajo y Seguridad Social la función de la vigilancia y control de la normativa sobre prevención de riesgos laborales."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La Inspección de Trabajo y Seguridad Social puede ordenar la paralización inmediata de trabajos si el inspector advierte un riesgo grave e inminente.",
+     "correcta": true,
+     "pista": "Si un inspector ve un riesgo grave e inminente, ¿tiene que esperar a una sanción?",
+     "tras": "No: puede ordenar la paralización inmediata (9.1.f).",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "9.1.f)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a9",
+      "cita": "Ordenar la paralización inmediata de trabajos cuando, a juicio del inspector, se advierta la existencia de riesgo grave e inminente para la seguridad o salud de los trabajadores."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 9.1 atribuye a la Inspección de Trabajo y Seguridad Social la vigilancia y control de la normativa de prevención. Entre sus funciones: vigilar y proponer sanciones, asesorar, informar a los Juzgados de lo Social y a la autoridad laboral, comprobar a los servicios de prevención y ordenar la paralización inmediata ante riesgo grave e inminente.",
+    "truco": "Prevención laboral → Inspección de Trabajo.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "9.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a9",
+      "cita": "Corresponde a la Inspección de Trabajo y Seguridad Social la función de la vigilancia y control de la normativa sobre prevención de riesgos laborales."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "9.1.f)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a9",
+      "cita": "Ordenar la paralización inmediata de trabajos cuando, a juicio del inspector, se advierta la existencia de riesgo grave e inminente para la seguridad o salud de los trabajadores."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-inspeccion-sanciona",
+   "subdestreza": "t8-politica",
+   "creencia": "La Inspección de Trabajo impone ella misma las sanciones en prevención de riesgos.",
+   "por_que_tienta": "Quien inspecciona parece quien sanciona.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Cuando comprueba una infracción, la Inspección propone a la autoridad laboral competente la sanción correspondiente.",
+     "correcta": true,
+     "pista": "¿Qué verbo usa el 9.1.a): «imponer» o «proponer»?",
+     "tras": "Propone. La sanción la impone la autoridad laboral.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "9.1.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a9",
+      "cita": "proponiendo a la autoridad laboral competente la sanción correspondiente, cuando comprobase una infracción a la normativa sobre prevención de riesgos laborales"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué naturaleza tiene el Instituto Nacional de Seguridad e Higiene en el Trabajo?",
+     "opciones": [
+      "Órgano científico técnico especializado de la Administración General del Estado",
+      "Órgano de inspección y sanción",
+      "Órgano de representación de los trabajadores"
+     ],
+     "correcta": 0,
+     "pista": "¿Quién estudia las condiciones de seguridad: un inspector o un órgano técnico?",
+     "tras": "Es el órgano científico técnico especializado: estudia y asesora, no sanciona.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "8.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a8",
+      "cita": "El Instituto Nacional de Seguridad e Higiene en el Trabajo es el órgano científico técnico especializado de la Administración General del Estado"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La Inspección vigila y, si comprueba una infracción, propone la sanción a la autoridad laboral competente (9.1.a). El Instituto Nacional de Seguridad e Higiene en el Trabajo es el órgano científico técnico especializado de la Administración General del Estado (8.1). La Comisión Nacional de Seguridad y Salud en el Trabajo es el órgano colegiado asesor y de participación institucional (13.1).",
+    "truco": "Inspección propone; autoridad laboral sanciona; Instituto estudia.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "9.1.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a9",
+      "cita": "proponiendo a la autoridad laboral competente la sanción correspondiente, cuando comprobase una infracción a la normativa sobre prevención de riesgos laborales"
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "8.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a8",
+      "cita": "El Instituto Nacional de Seguridad e Higiene en el Trabajo es el órgano científico técnico especializado de la Administración General del Estado"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-reglamentos-sin-consulta",
+   "subdestreza": "t8-politica",
+   "creencia": "El Gobierno dicta las normas reglamentarias de prevención por su cuenta, sin consultar a nadie.",
+   "por_que_tienta": "Los reglamentos son del Gobierno y no pasan por las Cortes.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El Gobierno regula por reglamento las materias del artículo 6 previa consulta a las organizaciones sindicales y empresariales más representativas.",
+     "correcta": true,
+     "pista": "¿Quién conoce mejor los riesgos de un oficio: el Gobierno solo, o también sindicatos y empresarios?",
+     "tras": "Por eso la ley exige consulta previa a las organizaciones más representativas.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "6.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a6",
+      "cita": "El Gobierno, a través de las correspondientes normas reglamentarias y previa consulta a las organizaciones sindicales y empresariales más representativas, regulará las materias que a continuación se relacionan:"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué es la Comisión Nacional de Seguridad y Salud en el Trabajo?",
+     "opciones": [
+      "Un órgano colegiado asesor de las Administraciones y de participación institucional",
+      "Un órgano que sanciona a las empresas",
+      "El servicio de prevención del Estado"
+     ],
+     "correcta": 0,
+     "pista": "Una «comisión» con Administraciones, empresarios y sindicatos, ¿para qué sirve?",
+     "tras": "Asesora y sirve de participación institucional.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "13.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a13",
+      "cita": "Se crea la Comisión Nacional de Seguridad y Salud en el Trabajo como órgano colegiado asesor de las Administraciones públicas en la formulación de las políticas de prevención y órgano de participación institucional en materia de seguridad y salud en el trabajo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El artículo 6 encarga al Gobierno las normas reglamentarias de prevención, previa consulta a las organizaciones sindicales y empresariales más representativas. La participación se completa con la Comisión Nacional de Seguridad y Salud en el Trabajo, órgano colegiado asesor y de participación institucional (13).",
+    "truco": "Reglamento: Gobierno, previa consulta a sindicatos y empresarios.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "6.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a6",
+      "cita": "El Gobierno, a través de las correspondientes normas reglamentarias y previa consulta a las organizaciones sindicales y empresariales más representativas, regulará las materias que a continuación se relacionan:"
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "13.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a13",
+      "cita": "Se crea la Comisión Nacional de Seguridad y Salud en el Trabajo como órgano colegiado asesor de las Administraciones públicas en la formulación de las políticas de prevención y órgano de participación institucional en materia de seguridad y salud en el trabajo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-evaluar-evitables",
+   "subdestreza": "t8-principios",
+   "creencia": "Un principio de la acción preventiva es «evaluar los riesgos que se puedan evitar».",
+   "por_que_tienta": "La frase se parece mucho al texto real y solo cambia un «no».",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "Principios de la acción preventiva: a) Evitar los riesgos. b) Evaluar los riesgos que {} se puedan evitar.",
+     "opciones": [
+      "no",
+      "sí",
+      "ya"
+     ],
+     "correcta": 0,
+     "pista": "Si un riesgo se puede evitar, ¿qué manda la letra a)? ¿Hace falta entonces evaluarlo?",
+     "tras": "Lo que se puede evitar, se evita; solo se evalúa lo que no se puede evitar.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "15.1.b)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+      "cita": "Evaluar los riesgos que no se puedan evitar."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Sustituir lo peligroso por lo que entrañe poco o ningún peligro es un principio del artículo 15.",
+     "correcta": true,
+     "pista": "Cambiar un desinfectante tóxico por otro inocuo, ¿es prevenir?",
+     "tras": "Sí: es la letra f).",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "15.1.f)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+      "cita": "Sustituir lo peligroso por lo que entrañe poco o ningún peligro."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Evitar los riesgos es el primer principio de la acción preventiva.",
+     "correcta": true,
+     "pista": "¿Qué es lo primero que harías con un riesgo, si puedes?",
+     "tras": "Evitarlo: es la letra a).",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "15.1.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+      "cita": "Evitar los riesgos."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los principios del 15.1 siguen una lógica: a) evitar los riesgos; b) evaluar los que no se puedan evitar; c) combatirlos en su origen; d) adaptar el trabajo a la persona; e) tener en cuenta la evolución de la técnica; f) sustituir lo peligroso por lo que entrañe poco o ningún peligro; g) planificar; h) anteponer la protección colectiva a la individual; i) dar instrucciones. «Evaluar los que se puedan evitar» es la trampa: lo evitable se evita.",
+    "truco": "Lo evitable se evita; lo inevitable se evalúa.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "15.1.b)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+      "cita": "Evaluar los riesgos que no se puedan evitar."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "15.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+      "cita": "El empresario aplicará las medidas que integran el deber general de prevención previsto en el artículo anterior, con arreglo a los siguientes principios generales:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-individual-antes",
+   "subdestreza": "t8-principios",
+   "creencia": "Lo primero en prevención es dar a cada trabajador su equipo de protección individual.",
+   "por_que_tienta": "Los EPI son lo más visible de la prevención en un hospital: guantes, mascarillas, batas.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "Adoptar medidas que antepongan la protección {} a la individual.",
+     "opciones": [
+      "colectiva",
+      "personal",
+      "sanitaria"
+     ],
+     "correcta": 0,
+     "pista": "Una campana de flujo protege a todos los que están en la sala; una mascarilla, solo a quien la lleva. ¿Cuál va antes?",
+     "tras": "La colectiva va antes que la individual.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "15.1.h)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+      "cita": "Adoptar medidas que antepongan la protección colectiva a la individual."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Los EPI deben utilizarse cuando los riesgos no se puedan evitar o limitar suficientemente por protección colectiva u organización del trabajo.",
+     "correcta": true,
+     "pista": "Si los EPI van después de la protección colectiva, ¿cuándo se usan?",
+     "tras": "Cuando lo anterior no basta: son el último recurso.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "17.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a17",
+      "cita": "Los equipos de protección individual deberán utilizarse cuando los riesgos no se puedan evitar o no puedan limitarse suficientemente por medios técnicos de protección colectiva o mediante medidas, métodos o procedimientos de organización del trabajo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 15.1.h) manda anteponer la protección colectiva a la individual, y el 17.2 lo concreta: los EPI se usan cuando los riesgos no se puedan evitar o no puedan limitarse suficientemente por medios técnicos de protección colectiva o por la organización del trabajo. El EPI es el último escalón, no el primero.",
+    "truco": "Primero lo colectivo; el EPI, al final.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "15.1.h)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+      "cita": "Adoptar medidas que antepongan la protección colectiva a la individual."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "17.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a17",
+      "cita": "Los equipos de protección individual deberán utilizarse cuando los riesgos no se puedan evitar o no puedan limitarse suficientemente por medios técnicos de protección colectiva o mediante medidas, métodos o procedimientos de organización del trabajo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-adaptar-persona",
+   "subdestreza": "t8-principios",
+   "creencia": "Uno de los principios es adaptar la persona al puesto de trabajo y combatir los riesgos cuando aparezcan.",
+   "por_que_tienta": "En la práctica, suele ser el trabajador quien se adapta a su puesto.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "Adaptar {}, en particular en lo que respecta a la concepción de los puestos de trabajo.",
+     "opciones": [
+      "el trabajo a la persona",
+      "la persona al trabajo",
+      "el horario al servicio"
+     ],
+     "correcta": 0,
+     "pista": "¿Quién debe ajustarse: la camilla a la altura de quien trabaja, o al revés?",
+     "tras": "El trabajo a la persona: el puesto se diseña para quien lo ocupa.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "15.1.d)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+      "cita": "Adaptar el trabajo a la persona, en particular en lo que respecta a la concepción de los puestos de trabajo"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Combatir los riesgos en {}.",
+     "opciones": [
+      "su origen",
+      "sus efectos",
+      "el hospital"
+     ],
+     "correcta": 0,
+     "pista": "¿Dónde es más eficaz cortar un riesgo: donde nace o donde hace daño?",
+     "tras": "En su origen.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "15.1.c)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+      "cita": "Combatir los riesgos en su origen."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 15.1 pide adaptar el trabajo a la persona (concepción de los puestos, equipos y métodos, atenuar el trabajo monótono y repetitivo) y combatir los riesgos en su origen. Al revés no es el principio.",
+    "truco": "El trabajo se adapta a la persona; el riesgo se ataca en su origen.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "15.1.d)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+      "cita": "Adaptar el trabajo a la persona, en particular en lo que respecta a la concepción de los puestos de trabajo"
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "15.1.c)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+      "cita": "Combatir los riesgos en su origen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-coste-trabajador",
+   "subdestreza": "t8-principios",
+   "creencia": "Si el trabajador quiere un EPI mejor o un curso de prevención, puede tener que pagarlo él.",
+   "por_que_tienta": "En algunos trabajos el trabajador se compra su material.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El coste de las medidas de seguridad y salud en el trabajo no deberá recaer en modo alguno sobre los trabajadores.",
+     "correcta": true,
+     "pista": "Si la protección es un deber del empresario, ¿quién debe pagarla?",
+     "tras": "El empresario: el coste no recae en modo alguno sobre los trabajadores.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "14.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a14",
+      "cita": "El coste de las medidas relativas a la seguridad y la salud en el trabajo no deberá recaer en modo alguno sobre los trabajadores."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Los trabajadores tienen derecho a una protección eficaz en materia de seguridad y salud en el trabajo.",
+     "correcta": true,
+     "pista": "¿Qué adjetivo usa el 14.1 para la protección?",
+     "tras": "Eficaz. Y a ese derecho corresponde un deber del empresario.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "14.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a14",
+      "cita": "Los trabajadores tienen derecho a una protección eficaz en materia de seguridad y salud en el trabajo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 14.1 reconoce el derecho a una protección eficaz, con su correlativo deber del empresario. El 14.5 añade que el coste de las medidas de seguridad y salud no debe recaer en modo alguno sobre los trabajadores, y el 19.2 lo repite para la formación.",
+    "truco": "Protección eficaz y gratis para el trabajador.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "14.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a14",
+      "cita": "Los trabajadores tienen derecho a una protección eficaz en materia de seguridad y salud en el trabajo."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "14.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a14",
+      "cita": "El coste de las medidas relativas a la seguridad y la salud en el trabajo no deberá recaer en modo alguno sobre los trabajadores."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-imprudencias",
+   "subdestreza": "t8-principios",
+   "creencia": "Si un trabajador se lesiona por un despiste, la medida preventiva no tenía por qué contemplarlo.",
+   "por_que_tienta": "Parece justo que cada uno responda de sus propios descuidos.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "La efectividad de las medidas preventivas deberá prever las distracciones o imprudencias no temerarias del trabajador.",
+     "correcta": true,
+     "pista": "Las personas se distraen. ¿Es eficaz una medida que solo funciona si nadie se distrae nunca?",
+     "tras": "No: la ley exige que las medidas prevean distracciones o imprudencias no temerarias.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "15.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+      "cita": "La efectividad de las medidas preventivas deberá prever las distracciones o imprudencias no temerarias que pudiera cometer el trabajador."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Cada trabajador debe velar, según sus posibilidades, por su propia seguridad y salud cumpliendo las medidas de prevención.",
+     "correcta": true,
+     "pista": "¿Prever los despistes libera al trabajador de toda obligación?",
+     "tras": "No: el trabajador también tiene obligaciones (artículo 29).",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "29.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a29",
+      "cita": "Corresponde a cada trabajador velar, según sus posibilidades y mediante el cumplimiento de las medidas de prevención que en cada caso sean adoptadas, por su propia seguridad y salud en el trabajo"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 15.4 obliga a que las medidas preventivas prevean las distracciones o imprudencias no temerarias que pudiera cometer el trabajador. Eso no le quita sus obligaciones: el 29 le pide velar por su seguridad y la de los demás cumpliendo las medidas adoptadas.",
+    "truco": "Las medidas cuentan con el despiste; no con la temeridad.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "15.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+      "cita": "La efectividad de las medidas preventivas deberá prever las distracciones o imprudencias no temerarias que pudiera cometer el trabajador."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "29.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a29",
+      "cita": "Corresponde a cada trabajador velar, según sus posibilidades y mediante el cumplimiento de las medidas de prevención que en cada caso sean adoptadas, por su propia seguridad y salud en el trabajo"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-plan-solo-direccion",
+   "subdestreza": "t8-plan",
+   "creencia": "La prevención es cosa de la dirección de la empresa y se trata en el consejo de administración.",
+   "por_que_tienta": "El plan de prevención lo aprueba la empresa, así que parece un asunto de directivos.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "La prevención deberá integrarse en el sistema general de gestión de la empresa, tanto en el conjunto de sus actividades como en {} de ésta.",
+     "opciones": [
+      "todos los niveles jerárquicos",
+      "el consejo de administración",
+      "la dirección"
+     ],
+     "correcta": 0,
+     "pista": "Si la prevención se «integra», ¿se queda arriba o baja por toda la organización?",
+     "tras": "Todos los niveles jerárquicos: de la gerencia al último puesto.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "16.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a16",
+      "cita": "La prevención de riesgos laborales deberá integrarse en el sistema general de gestión de la empresa, tanto en el conjunto de sus actividades como en todos los niveles jerárquicos de ésta, a través de la implantación y aplicación de un plan de prevención de riesgos laborales"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "En el SCS, la integración de la prevención se efectúa en todos los niveles jerárquicos.",
+     "correcta": true,
+     "pista": "¿El Acuerdo Marco sigue la misma idea que el 16.1?",
+     "tras": "Sí: atribuye actividades de prevención a directores, jefes de unidad, mandos intermedios y demás trabajadores.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "3.1",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "La integración de la prevención se efectuará en todos los niveles jerárquicos"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 16.1 obliga a integrar la prevención en el sistema general de gestión de la empresa, en el conjunto de sus actividades y en todos los niveles jerárquicos, mediante la implantación y aplicación de un plan de prevención. No es un asunto exclusivo de la dirección. El Acuerdo Marco del SCS aplica la misma idea.",
+    "truco": "Plan de prevención: en todo y en todos los niveles.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "16.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a16",
+      "cita": "La prevención de riesgos laborales deberá integrarse en el sistema general de gestión de la empresa, tanto en el conjunto de sus actividades como en todos los niveles jerárquicos de ésta, a través de la implantación y aplicación de un plan de prevención de riesgos laborales"
+     },
+     {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "3.1",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "La integración de la prevención se efectuará en todos los niveles jerárquicos"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-plan-voluntario",
+   "subdestreza": "t8-plan",
+   "creencia": "La prevención la implantan los sindicatos o los propios trabajadores mediante actividades formativas voluntarias.",
+   "por_que_tienta": "La formación y los delegados son muy visibles, y se confunde la participación con la responsabilidad.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "La integración de la prevención se hace a través de la implantación y aplicación de un plan de prevención de riesgos laborales.",
+     "correcta": true,
+     "pista": "¿Qué herramienta nombra el 16.1: un plan o unos cursos voluntarios?",
+     "tras": "Un plan de prevención, que es obligación del empresario.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "16.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a16",
+      "cita": "La prevención de riesgos laborales deberá integrarse en el sistema general de gestión de la empresa, tanto en el conjunto de sus actividades como en todos los niveles jerárquicos de ésta, a través de la implantación y aplicación de un plan de prevención de riesgos laborales"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué debe incluir el plan de prevención según el 16.1?",
+     "opciones": [
+      "La estructura organizativa, responsabilidades, funciones, prácticas, procedimientos, procesos y recursos",
+      "Solo un calendario de cursos voluntarios",
+      "Solo la lista de delegados sindicales"
+     ],
+     "correcta": 0,
+     "pista": "Un plan que integra la prevención en toda la empresa, ¿cabe en un calendario de cursos?",
+     "tras": "Incluye estructura, responsabilidades, funciones, prácticas, procedimientos, procesos y recursos.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "16.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a16",
+      "cita": "Este plan de prevención de riesgos laborales deberá incluir la estructura organizativa, las responsabilidades, las funciones, las prácticas, los procedimientos, los procesos y los recursos necesarios para realizar la acción de prevención de riesgos en la empresa"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La prevención no se deja a la voluntad de sindicatos ni trabajadores: se integra mediante un plan de prevención que incluye la estructura organizativa, las responsabilidades, las funciones, las prácticas, los procedimientos, los procesos y los recursos. Sindicatos y trabajadores participan, pero el deber es del empresario.",
+    "truco": "Plan, no voluntariado.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "16.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a16",
+      "cita": "La prevención de riesgos laborales deberá integrarse en el sistema general de gestión de la empresa, tanto en el conjunto de sus actividades como en todos los niveles jerárquicos de ésta, a través de la implantación y aplicación de un plan de prevención de riesgos laborales"
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "16.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a16",
+      "cita": "Este plan de prevención de riesgos laborales deberá incluir la estructura organizativa, las responsabilidades, las funciones, las prácticas, los procedimientos, los procesos y los recursos necesarios para realizar la acción de prevención de riesgos en la empresa"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-instrumentos-plan",
+   "subdestreza": "t8-plan",
+   "creencia": "Los instrumentos esenciales del plan de prevención son la vigilancia de la salud y los EPI.",
+   "por_que_tienta": "Son las actividades de prevención que más se ven en el día a día.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "Los instrumentos esenciales para la gestión y aplicación del plan de prevención son la evaluación de riesgos laborales y {}.",
+     "opciones": [
+      "la planificación de la actividad preventiva",
+      "la vigilancia de la salud",
+      "la entrega de EPI"
+     ],
+     "correcta": 0,
+     "pista": "Primero se evalúan los riesgos. ¿Qué se hace después con lo evaluado?",
+     "tras": "Se planifica la actividad preventiva.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "16.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a16",
+      "cita": "Los instrumentos esenciales para la gestión y aplicación del plan de prevención de riesgos, que podrán ser llevados a cabo por fases de forma programada, son la evaluación de riesgos laborales y la planificación de la actividad preventiva"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La evaluación y la planificación pueden llevarse a cabo por fases de forma programada.",
+     "correcta": true,
+     "pista": "¿Hay que hacerlo todo de golpe?",
+     "tras": "No: el 16.2 permite hacerlo por fases de forma programada.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "16.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a16",
+      "cita": "Los instrumentos esenciales para la gestión y aplicación del plan de prevención de riesgos, que podrán ser llevados a cabo por fases de forma programada, son la evaluación de riesgos laborales y la planificación de la actividad preventiva"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 16.2 nombra los dos instrumentos esenciales del plan: la evaluación de riesgos laborales y la planificación de la actividad preventiva. Pueden hacerse por fases de forma programada.",
+    "truco": "Evaluar y planificar: los dos pilares del plan.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "16.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a16",
+      "cita": "Los instrumentos esenciales para la gestión y aplicación del plan de prevención de riesgos, que podrán ser llevados a cabo por fases de forma programada, son la evaluación de riesgos laborales y la planificación de la actividad preventiva"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-formacion-fuera-jornada",
+   "subdestreza": "t8-derechos",
+   "creencia": "La formación en prevención se da fuera de la jornada y su coste puede repartirse con el trabajador.",
+   "por_que_tienta": "Muchos cursos se hacen por la tarde, fuera del turno.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "La formación deberá impartirse, siempre que sea posible, {} o, en su defecto, en otras horas con el descuento del tiempo invertido.",
+     "opciones": [
+      "dentro de la jornada de trabajo",
+      "fuera de la jornada",
+      "en días festivos"
+     ],
+     "correcta": 0,
+     "pista": "Si la formación es parte del deber de protección, ¿en qué tiempo debería hacerse?",
+     "tras": "Dentro de la jornada; si no se puede, en otras horas descontando ese tiempo.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "19.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a19",
+      "cita": "La formación a que se refiere el apartado anterior deberá impartirse, siempre que sea posible, dentro de la jornada de trabajo o, en su defecto, en otras horas pero con el descuento en aquélla del tiempo invertido en la misma."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "El coste de la formación en prevención no recaerá en ningún caso sobre los trabajadores.",
+     "correcta": true,
+     "pista": "¿Quién paga lo que es un deber del empresario?",
+     "tras": "El empresario: en ningún caso el trabajador.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "19.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a19",
+      "cita": "y su coste no recaerá en ningún caso sobre los trabajadores."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 19 obliga al empresario a dar formación teórica y práctica, suficiente y adecuada, al contratar y cuando cambian funciones o equipos. Se imparte dentro de la jornada siempre que sea posible o, si no, en otras horas descontando el tiempo, y su coste no recae en ningún caso sobre los trabajadores.",
+    "truco": "Formación: en jornada y gratis.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "19.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a19",
+      "cita": "La formación a que se refiere el apartado anterior deberá impartirse, siempre que sea posible, dentro de la jornada de trabajo o, en su defecto, en otras horas pero con el descuento en aquélla del tiempo invertido en la misma."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "19.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a19",
+      "cita": "y su coste no recaerá en ningún caso sobre los trabajadores."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-paralizacion-quien",
+   "subdestreza": "t8-derechos",
+   "creencia": "Ante un riesgo grave e inminente, solo el empresario o la Inspección pueden parar la actividad.",
+   "por_que_tienta": "Parar un servicio parece una decisión que corresponde a quien manda.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El trabajador tiene derecho a interrumpir su actividad y abandonar el lugar de trabajo si considera que entraña un riesgo grave e inminente para su vida o su salud.",
+     "correcta": true,
+     "pista": "Si tu vida corre peligro ahora mismo, ¿tienes que esperar permiso?",
+     "tras": "No: es un derecho del trabajador (21.2).",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "21.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a21",
+      "cita": "el trabajador tendrá derecho a interrumpir su actividad y abandonar el lugar de trabajo, en caso necesario, cuando considere que dicha actividad entraña un riesgo grave e inminente para su vida o su salud."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Acordada la paralización por los representantes, la autoridad laboral, en el plazo de {}, anulará o ratificará la paralización.",
+     "opciones": [
+      "veinticuatro horas",
+      "tres días",
+      "una semana"
+     ],
+     "correcta": 0,
+     "pista": "Una paralización afecta al servicio y a la seguridad. ¿Puede esperar días la decisión?",
+     "tras": "Veinticuatro horas.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "21.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a21",
+      "cita": "Tal acuerdo será comunicado de inmediato a la empresa y a la autoridad laboral, la cual, en el plazo de veinticuatro horas, anulará o ratificará la paralización acordada."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Los representantes legales de los trabajadores pueden acordar por mayoría la paralización si el empresario no adopta las medidas necesarias.",
+     "correcta": true,
+     "pista": "¿Qué pasa si el empresario no actúa ante el riesgo?",
+     "tras": "Los representantes pueden acordar la paralización por mayoría.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "21.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a21",
+      "cita": "los representantes legales de éstos podrán acordar, por mayoría de sus miembros, la paralización de la actividad de los trabajadores afectados por dicho riesgo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Ante un riesgo grave e inminente: el trabajador puede interrumpir su actividad y abandonar el lugar de trabajo (21.2); si el empresario no adopta las medidas, los representantes pueden acordar por mayoría la paralización, que se comunica a la empresa y a la autoridad laboral, y esta la anula o ratifica en veinticuatro horas (21.3). La Inspección también puede ordenar la paralización (9.1.f).",
+    "truco": "Paralización: trabajador, representantes o inspector; la autoridad laboral decide en 24 horas.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "21.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a21",
+      "cita": "el trabajador tendrá derecho a interrumpir su actividad y abandonar el lugar de trabajo, en caso necesario, cuando considere que dicha actividad entraña un riesgo grave e inminente para su vida o su salud."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "21.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a21",
+      "cita": "Tal acuerdo será comunicado de inmediato a la empresa y a la autoridad laboral, la cual, en el plazo de veinticuatro horas, anulará o ratificará la paralización acordada."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-incumplimiento-sin-consecuencia",
+   "subdestreza": "t8-derechos",
+   "creencia": "Las obligaciones de prevención son del empresario; si el trabajador no usa el EPI, no tiene consecuencias para él.",
+   "por_que_tienta": "Se ve la prevención como un deber de la empresa hacia el trabajador.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Utilizar correctamente los medios y equipos de protección facilitados por el empresario es una obligación del trabajador.",
+     "correcta": true,
+     "pista": "¿Sirve de algo que el empresario dé guantes si nadie los usa?",
+     "tras": "Por eso es obligación del trabajador usarlos correctamente (29.2.2.º).",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "29.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a29",
+      "cita": "Utilizar correctamente los medios y equipos de protección facilitados por el empresario, de acuerdo con las instrucciones recibidas de éste."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Para el personal estatutario, incumplir sus obligaciones de prevención puede ser falta conforme a su régimen disciplinario.",
+     "correcta": true,
+     "pista": "¿Qué consecuencia prevé el 29.3 para funcionarios y estatutarios?",
+     "tras": "Puede ser falta según su régimen disciplinario; para laborales, incumplimiento laboral.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "29.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a29",
+      "cita": "o de falta, en su caso, conforme a lo establecido en la correspondiente normativa sobre régimen disciplinario de los funcionarios públicos o del personal estatutario al servicio de las Administraciones públicas."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El artículo 29 obliga a cada trabajador a velar por su seguridad y la de otros, usar adecuadamente máquinas y medios, utilizar correctamente los EPI, no anular dispositivos de seguridad, informar de los riesgos y cooperar. El incumplimiento es incumplimiento laboral o, para funcionarios y estatutarios, falta según su régimen disciplinario.",
+    "truco": "El trabajador también tiene deberes; incumplirlos es falta.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "29.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a29",
+      "cita": "Utilizar correctamente los medios y equipos de protección facilitados por el empresario, de acuerdo con las instrucciones recibidas de éste."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "29.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a29",
+      "cita": "o de falta, en su caso, conforme a lo establecido en la correspondiente normativa sobre régimen disciplinario de los funcionarios públicos o del personal estatutario al servicio de las Administraciones públicas."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-vigilancia-sin-excepcion",
+   "subdestreza": "t8-vigilancia",
+   "creencia": "La vigilancia de la salud es voluntaria siempre, sin ninguna excepción.",
+   "por_que_tienta": "La ley insiste en el consentimiento y en la intimidad, y parece que no cabe obligarla nunca.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "La vigilancia de la salud solo podrá llevarse a cabo con el consentimiento del trabajador, sin ninguna excepción.",
+     "correcta": false,
+     "pista": "Lee lo que sigue a «consentimiento»: ¿empieza la frase siguiente por «De este carácter voluntario sólo se exceptuarán…»?",
+     "tras": "Hay excepciones, previo informe de los representantes de los trabajadores.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "22.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+      "cita": "Esta vigilancia sólo podrá llevarse a cabo cuando el trabajador preste su consentimiento. De este carácter voluntario sólo se exceptuarán, previo informe de los representantes de los trabajadores"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuándo puede ser obligatorio un reconocimiento según el 22.1?",
+     "opciones": [
+      "Cuando sea imprescindible para evaluar los efectos de las condiciones de trabajo, para ver si el estado de salud supone un peligro, o lo establezca una disposición legal",
+      "Cuando lo decida el empresario",
+      "Nunca"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué pasa si la salud de un trabajador puede poner en peligro a otros?",
+     "tras": "Esos son los supuestos de excepción, siempre previo informe de los representantes.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "22.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+      "cita": "Esta vigilancia sólo podrá llevarse a cabo cuando el trabajador preste su consentimiento. De este carácter voluntario sólo se exceptuarán, previo informe de los representantes de los trabajadores"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "En todo caso deben elegirse los reconocimientos que causen las menores molestias y sean proporcionales al riesgo.",
+     "correcta": true,
+     "pista": "Aunque sea obligatorio, ¿vale cualquier prueba?",
+     "tras": "No: las de menor molestia y proporcionales al riesgo.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "22.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+      "cita": "En todo caso se deberá optar por la realización de aquellos reconocimientos o pruebas que causen las menores molestias al trabajador y que sean proporcionales al riesgo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La vigilancia de la salud (22.1) es voluntaria como regla, pero se exceptúan, previo informe de los representantes de los trabajadores, los casos en que sea imprescindible para evaluar los efectos de las condiciones de trabajo, para verificar si el estado de salud del trabajador puede ser un peligro para él o para otros, o cuando lo establezca una disposición legal para riesgos específicos. Siempre con las pruebas de menor molestia y proporcionadas al riesgo.",
+    "truco": "Voluntaria, salvo tres excepciones y previo informe de los representantes.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "22.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+      "cita": "Esta vigilancia sólo podrá llevarse a cabo cuando el trabajador preste su consentimiento. De este carácter voluntario sólo se exceptuarán, previo informe de los representantes de los trabajadores"
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "22.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+      "cita": "En todo caso se deberá optar por la realización de aquellos reconocimientos o pruebas que causen las menores molestias al trabajador y que sean proporcionales al riesgo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-empresario-datos",
+   "subdestreza": "t8-vigilancia",
+   "creencia": "El empresario recibe el informe médico completo del reconocimiento de cada trabajador.",
+   "por_que_tienta": "Es quien paga la vigilancia de la salud y parece lógico que vea los resultados.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El acceso a la información médica de carácter personal se limita al personal médico y a las autoridades sanitarias que hacen la vigilancia.",
+     "correcta": true,
+     "pista": "¿Por qué la ley protege la intimidad del trabajador frente al propio empresario?",
+     "tras": "Para que la información no se use en su perjuicio: solo la ven el personal médico y las autoridades sanitarias.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "22.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+      "cita": "El acceso a la información médica de carácter personal se limitará al personal médico y a las autoridades sanitarias que lleven a cabo la vigilancia de la salud de los trabajadores, sin que pueda facilitarse al empresario o a otras personas sin consentimiento expreso del trabajador."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué conoce el empresario de los reconocimientos?",
+     "opciones": [
+      "Las conclusiones sobre la aptitud del trabajador para el puesto o la necesidad de mejorar las medidas de protección",
+      "Todo el historial clínico",
+      "Nada en absoluto"
+     ],
+     "correcta": 0,
+     "pista": "Para organizar el trabajo, ¿qué necesita saber el empresario: el diagnóstico o si la persona es apta?",
+     "tras": "Las conclusiones de aptitud y de mejora de la prevención, no los datos médicos.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "22.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+      "cita": "el empresario y las personas u órganos con responsabilidades en materia de prevención serán informados de las conclusiones que se deriven de los reconocimientos efectuados en relación con la aptitud del trabajador para el desempeño del puesto de trabajo"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Los resultados de la vigilancia se comunican a los trabajadores afectados.",
+     "correcta": true,
+     "pista": "¿Quién tiene más derecho a conocer sus resultados?",
+     "tras": "El propio trabajador (22.3).",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "22.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+      "cita": "Los resultados de la vigilancia a que se refiere el apartado anterior serán comunicados a los trabajadores afectados."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los resultados se comunican al trabajador (22.3); los datos no pueden usarse con fines discriminatorios ni en su perjuicio (22.4); la información médica personal solo la ven el personal médico y las autoridades sanitarias, salvo consentimiento expreso; y el empresario solo recibe las conclusiones sobre la aptitud para el puesto o la necesidad de mejorar la protección.",
+    "truco": "Datos médicos: médico y autoridad sanitaria. Empresario: solo «apto o no».",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "22.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+      "cita": "El acceso a la información médica de carácter personal se limitará al personal médico y a las autoridades sanitarias que lleven a cabo la vigilancia de la salud de los trabajadores, sin que pueda facilitarse al empresario o a otras personas sin consentimiento expreso del trabajador."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "22.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+      "cita": "el empresario y las personas u órganos con responsabilidades en materia de prevención serán informados de las conclusiones que se deriven de los reconocimientos efectuados en relación con la aptitud del trabajador para el desempeño del puesto de trabajo"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-vigilancia-quien",
+   "subdestreza": "t8-vigilancia",
+   "creencia": "La vigilancia de la salud la puede hacer cualquier profesional sanitario o el propio mando del servicio.",
+   "por_que_tienta": "En un hospital todos son sanitarios, y parece que cualquiera vale.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "La vigilancia de la salud se llevará a cabo por personal sanitario con competencia técnica, formación y {}.",
+     "opciones": [
+      "capacidad acreditada",
+      "antigüedad suficiente",
+      "categoría de facultativo"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué se exige: experiencia en años o una capacidad que se pueda demostrar?",
+     "tras": "Capacidad acreditada, además de competencia técnica y formación.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "22.6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+      "cita": "Las medidas de vigilancia y control de la salud de los trabajadores se llevarán a cabo por personal sanitario con competencia técnica, formación y capacidad acreditada."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "En el SCS, la vigilancia de la salud corresponde exclusivamente a profesionales de la medicina y de enfermería del trabajo con formación y capacidad acreditada.",
+     "correcta": true,
+     "pista": "¿Qué especialidades son las del trabajo en medicina y enfermería?",
+     "tras": "Medicina del trabajo y enfermería del trabajo, según el Acuerdo Marco.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "10.h",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "La ejecución de esta función corresponde exclusivamente a los profesionales de la medicina y de enfermería del trabajo con la formación y capacidad acreditada con arreglo a la normativa vigente."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 22.6 exige personal sanitario con competencia técnica, formación y capacidad acreditada. En el SCS, el Acuerdo Marco atribuye esta función exclusivamente a los profesionales de la medicina y de la enfermería del trabajo de los servicios de prevención.",
+    "truco": "Vigilancia: personal sanitario acreditado; en el SCS, medicina y enfermería del trabajo.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "22.6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+      "cita": "Las medidas de vigilancia y control de la salud de los trabajadores se llevarán a cabo por personal sanitario con competencia técnica, formación y capacidad acreditada."
+     },
+     {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "10.h",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "La ejecución de esta función corresponde exclusivamente a los profesionales de la medicina y de enfermería del trabajo con la formación y capacidad acreditada con arreglo a la normativa vigente."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-vigilancia-intimidad",
+   "subdestreza": "t8-vigilancia",
+   "creencia": "Los datos de la vigilancia de la salud pueden usarse para decidir despidos o traslados forzosos.",
+   "por_que_tienta": "Si un dato dice que alguien no es apto, parece que la empresa puede actuar con él como quiera.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Los datos de la vigilancia de la salud no podrán ser usados con fines discriminatorios ni en perjuicio del trabajador.",
+     "correcta": true,
+     "pista": "¿Para qué existe la vigilancia: para proteger al trabajador o para perjudicarle?",
+     "tras": "Para protegerle: los datos no pueden usarse en su perjuicio.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "22.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+      "cita": "Los datos relativos a la vigilancia de la salud de los trabajadores no podrán ser usados con fines discriminatorios ni en perjuicio del trabajador."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La vigilancia respeta siempre la intimidad, la dignidad y la confidencialidad de la información de salud.",
+     "correcta": true,
+     "pista": "¿Qué tres valores nombra el 22.2?",
+     "tras": "Intimidad, dignidad y confidencialidad.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "22.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+      "cita": "Las medidas de vigilancia y control de la salud de los trabajadores se llevarán a cabo respetando siempre el derecho a la intimidad y a la dignidad de la persona del trabajador y la confidencialidad de toda la información relacionada con su estado de salud."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 22.2 exige respetar siempre la intimidad y la dignidad del trabajador y la confidencialidad de la información de salud. El 22.4 prohíbe usar los datos con fines discriminatorios o en perjuicio del trabajador.",
+    "truco": "Vigilancia: intimidad, dignidad, confidencialidad; nunca en contra.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "22.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+      "cita": "Las medidas de vigilancia y control de la salud de los trabajadores se llevarán a cabo respetando siempre el derecho a la intimidad y a la dignidad de la persona del trabajador y la confidencialidad de toda la información relacionada con su estado de salud."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LPRL",
+      "articulo": "22.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+      "cita": "Los datos relativos a la vigilancia de la salud de los trabajadores no podrán ser usados con fines discriminatorios ni en perjuicio del trabajador."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-amsl-ambito",
+   "subdestreza": "t8-acuerdo-scs",
+   "creencia": "El Acuerdo Marco de salud laboral solo se aplica a los hospitales del SCS.",
+   "por_que_tienta": "La prevención se asocia al hospital, donde hay más riesgos visibles.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El Acuerdo Marco se aplica a todos los centros e instituciones sanitarias del Servicio Cántabro de Salud.",
+     "correcta": true,
+     "pista": "¿Un centro de salud de atención primaria tiene riesgos laborales?",
+     "tras": "Sí, y el Acuerdo se aplica a todos los centros e instituciones del SCS.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "2.1",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "El presente Acuerdo extiende su aplicación a todos los centros e instituciones sanitarias del Servicio Cántabro de Salud."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "En el ámbito personal, el Acuerdo se aplica a todo el personal de las Gerencias de Atención Primaria y Especializada.",
+     "correcta": true,
+     "pista": "¿Distingue el Acuerdo por categorías o se aplica a todo el personal?",
+     "tras": "A todo el personal de las Gerencias de Primaria y Especializada.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "2.2",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "este acuerdo es de aplicación a todo el personal que presta sus servicios en las Gerencias de Atención Primaria y Especializada del Servicio Cántabro de Salud."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El apartado 2 del Acuerdo Marco lo extiende a todos los centros e instituciones sanitarias del SCS y a todo el personal de las Gerencias de Atención Primaria y Especializada.",
+    "truco": "Acuerdo Marco: todos los centros, todo el personal.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "2.1",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "El presente Acuerdo extiende su aplicación a todos los centros e instituciones sanitarias del Servicio Cántabro de Salud."
+     },
+     {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "2.2",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "este acuerdo es de aplicación a todo el personal que presta sus servicios en las Gerencias de Atención Primaria y Especializada del Servicio Cántabro de Salud."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-amsl-responsable",
+   "subdestreza": "t8-acuerdo-scs",
+   "creencia": "En el SCS, el responsable de la prevención en cada centro es el servicio de prevención.",
+   "por_que_tienta": "Es el servicio especializado, y parece que quien sabe es quien responde.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Los directores gerentes de atención primaria y especializada son los responsables de que se adopten las medidas necesarias de seguridad y salud en sus centros.",
+     "correcta": true,
+     "pista": "¿Quién tiene el presupuesto y el mando para que las medidas se ejecuten?",
+     "tras": "Los directores gerentes: el servicio de prevención asesora y ejecuta funciones técnicas.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "3.2",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "los directores gerentes de atención primaria y especializada serán los responsables de que se adopten las medidas necesarias para la aplicación de las actividades dirigidas a la mejora de la seguridad y la salud de los trabajadores de sus centros."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "El plan de prevención del SCS está integrado por los planes específicos de cada Gerencia.",
+     "correcta": true,
+     "pista": "¿Hay un único plan para todo el SCS, o se compone de los de cada Gerencia?",
+     "tras": "Se compone de los planes específicos de cada Gerencia.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "4.4",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "El plan de prevención del Servicio Cántabro de Salud está integrado por cada uno de los planes específicos de cada Gerencia."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El Acuerdo hace responsables a los directores gerentes de atención primaria y especializada de que se adopten las medidas de seguridad y salud en sus centros. El plan de prevención del SCS está formado por los planes específicos de cada Gerencia, que se remiten a los Comités de Seguridad y Salud y a la Comisión de Coordinación.",
+    "truco": "Responde el director gerente; el servicio de prevención asesora.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "3.2",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "los directores gerentes de atención primaria y especializada serán los responsables de que se adopten las medidas necesarias para la aplicación de las actividades dirigidas a la mejora de la seguridad y la salud de los trabajadores de sus centros."
+     },
+     {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "4.4",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "El plan de prevención del Servicio Cántabro de Salud está integrado por cada uno de los planes específicos de cada Gerencia."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-amsl-organos",
+   "subdestreza": "t8-acuerdo-scs",
+   "creencia": "La Comisión de Coordinación de Salud Laboral la preside el consejero de Sanidad y el SCS contrata servicios de prevención ajenos.",
+   "por_que_tienta": "Son órganos de alto nivel y parece que los encabeza la consejería.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Quién preside la Comisión de Coordinación de Salud Laboral del SCS?",
+     "opciones": [
+      "El director gerente del Servicio Cántabro de Salud o persona en quien delegue",
+      "El consejero de Sanidad",
+      "El jefe del servicio de prevención de Valdecilla"
+     ],
+     "correcta": 0,
+     "pista": "Es una comisión del propio Servicio Cántabro de Salud. ¿Quién está a su cabeza?",
+     "tras": "El director gerente del SCS.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "7.2",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "La Comisión de Coordinación de Salud Laboral estará presidida por el director gerente del Servicio Cántabro de Salud, o persona en quien delegue."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "El SCS opta por constituir servicios de prevención propios.",
+     "correcta": true,
+     "pista": "¿Contrata fuera o tiene sus propios servicios en las Gerencias?",
+     "tras": "Propios, en varias Gerencias; los ajenos solo se usan cuando falten medios o profesionales.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "8.1",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "el Servicio Cántabro de Salud opta por constituir servicios de prevención propios."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La Comisión de Coordinación de Salud Laboral, que fija los objetivos anuales en seguridad y salud del SCS, la preside el director gerente del SCS o persona en quien delegue. El SCS opta por servicios de prevención propios, constituidos en varias Gerencias.",
+    "truco": "Comisión: director gerente del SCS. Servicios: propios.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "7.2",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "La Comisión de Coordinación de Salud Laboral estará presidida por el director gerente del Servicio Cántabro de Salud, o persona en quien delegue."
+     },
+     {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "8.1",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "el Servicio Cántabro de Salud opta por constituir servicios de prevención propios."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-amsl-delegados",
+   "subdestreza": "t8-acuerdo-scs",
+   "creencia": "Los delegados de Prevención del SCS los eligen directamente los trabajadores en votación y deben ser representantes sindicales.",
+   "por_que_tienta": "En la Ley de Prevención los delegados se designan entre los representantes, y se generaliza.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "En el SCS, los delegados de Prevención los designan las organizaciones sindicales presentes en las Juntas de Personal y el Comité de Empresa, en proporción a sus resultados electorales.",
+     "correcta": true,
+     "pista": "¿Quién designa: los trabajadores uno a uno, o los sindicatos según sus votos?",
+     "tras": "Las organizaciones sindicales, en proporción directa a sus resultados electorales.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "17.2",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "Los delegados de Prevención serán designados por las organizaciones sindicales presentes en los órganos de representación unitaria, Juntas de Personal y Comité de Empresa, en proporción directa a los resultados electorales de su elección en dichos órganos de representación."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Puede ser designado cualquier trabajador del Centro de Gestión, sea o no representante, siempre que tenga una antigüedad en el SCS de, al menos, {}.",
+     "opciones": [
+      "doce meses",
+      "seis meses",
+      "dos años"
+     ],
+     "correcta": 0,
+     "pista": "¿Es más o menos de un año?",
+     "tras": "Doce meses.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "17.2",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "siempre que tenga una antigüedad en los establecimientos sanitarios del Servicio Cántabro de Salud de, al menos, doce meses."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "La duración de la representación de los delegados de Prevención será de {}.",
+     "opciones": [
+      "cuatro años",
+      "dos años",
+      "un año"
+     ],
+     "correcta": 0,
+     "pista": "¿Coincide con el mandato habitual de la representación sindical?",
+     "tras": "Cuatro años.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "17.8",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "La duración de la representación de los delegados de Prevención será de cuatro años"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "En el SCS, los delegados de Prevención los designan las organizaciones sindicales presentes en las Juntas de Personal y el Comité de Empresa, en proporción a sus resultados electorales. Puede designarse a cualquier trabajador, sea o no representante, con al menos doce meses de antigüedad en el SCS. Su mandato dura cuatro años, y sus informes de consulta se entregan en quince días.",
+    "truco": "Delegados del SCS: los designa el sindicato; 12 meses de antigüedad; 4 años.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "17.2",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "Los delegados de Prevención serán designados por las organizaciones sindicales presentes en los órganos de representación unitaria, Juntas de Personal y Comité de Empresa, en proporción directa a los resultados electorales de su elección en dichos órganos de representación."
+     },
+     {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "17.2",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "siempre que tenga una antigüedad en los establecimientos sanitarios del Servicio Cántabro de Salud de, al menos, doce meses."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t8-amsl-comite",
+   "subdestreza": "t8-acuerdo-scs",
+   "creencia": "Hay un Comité de Seguridad y Salud en cada centro de salud, formado solo por delegados, y se reúne cada mes.",
+   "por_que_tienta": "Se mezclan los datos de los distintos órganos: comités, comisión de coordinación y comisión de seguimiento.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "Se constituirá un Comité de Seguridad y Salud en las Gerencias que cuenten con {} trabajadores.",
+     "opciones": [
+      "50 o más",
+      "100 o más",
+      "10 o más"
+     ],
+     "correcta": 0,
+     "pista": "Es la misma cifra que la Ley de Prevención usa para los comités. ¿Cuál es?",
+     "tras": "50 o más trabajadores, en cada Gerencia.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "18.2",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "Se constituirá un Comité de Seguridad y Salud en las Gerencias que cuenten con 50 o más trabajadores."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "El Comité está formado por los delegados de Prevención y, en igual número, por representantes de la Administración.",
+     "correcta": true,
+     "pista": "El 18.1 lo llama «paritario». ¿Qué quiere decir?",
+     "tras": "Mismo número de cada parte.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "18.2",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "El Comité estará formado por los delegados de Prevención y, en igual número, por los representantes de la Administración que se designen por el director gerente del Servicio Cántabro de Salud."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "El Comité de Seguridad y Salud de cada Gerencia se reunirá {} y siempre que lo solicite alguna de las partes.",
+     "opciones": [
+      "trimestralmente",
+      "mensualmente",
+      "semestralmente"
+     ],
+     "correcta": 0,
+     "pista": "La Comisión de Coordinación se reúne cada tres meses y la de seguimiento cada seis. ¿Y el Comité?",
+     "tras": "Trimestralmente.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "18.4",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "El Comité de Seguridad y Salud de cada Gerencia se reunirá trimestralmente y siempre que lo solicite alguna de las dos partes que lo componen."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los Comités de Seguridad y Salud son órganos paritarios y colegiados de participación. Se constituyen en las Gerencias con 50 o más trabajadores, con los delegados de Prevención y el mismo número de representantes de la Administración, y se reúnen trimestralmente y siempre que lo pida una de las partes. La comisión de seguimiento del Acuerdo se reúne cada seis meses.",
+    "truco": "Comité: por Gerencia, 50 o más, paritario, cada tres meses.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "18.1",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "Los Comités de Seguridad y Salud son los órganos paritarios y colegiados de participación, destinados a la consulta regular y periódica de las actuaciones de las Gerencias del Servicio Cántabro de Salud en materia de prevención de riesgos derivados del trabajo."
+     },
+     {
+      "tipo": "norma",
+      "norma": "AMSL",
+      "articulo": "18.4",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+      "cita": "El Comité de Seguridad y Salud de cada Gerencia se reunirá trimestralmente y siempre que lo solicite alguna de las dos partes que lo componen."
+     }
+    ]
+   }
+  }
+ ],
+ "recuerdo": [
+  {
+   "id": "t8-r01",
+   "subdestreza": "t8-ambito",
+   "pregunta": "¿A qué relaciones se aplica la Ley de Prevención según el 3.1?",
+   "respuesta": "Tanto a las relaciones laborales como a las de carácter administrativo o estatutario del personal de las Administraciones públicas, con sus peculiaridades.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "3.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+    "cita": "Esta Ley y sus normas de desarrollo serán de aplicación tanto en el ámbito de las relaciones laborales reguladas en el texto refundido de la Ley del Estatuto de los Trabajadores, como en el de las relaciones de carácter administrativo o estatutario del personal al servicio de las Administraciones Públicas, con las peculiaridades que, en este caso, se contemplan en la presente Ley o en sus normas de desarrollo."
+   }
+  },
+  {
+   "id": "t8-r02",
+   "subdestreza": "t8-ambito",
+   "pregunta": "Di las tres funciones públicas del 3.2 en las que la ley no se aplica cuando sus particularidades lo impidan.",
+   "respuesta": "Policía, seguridad y resguardo aduanero; servicios operativos de protección civil y peritaje forense en grave riesgo, catástrofe y calamidad pública; Fuerzas Armadas y actividades militares de la Guardia Civil.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "3.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+    "cita": "La presente Ley no será de aplicación en aquellas actividades cuyas particularidades lo impidan en el ámbito de las funciones públicas de:"
+   }
+  },
+  {
+   "id": "t8-r03",
+   "subdestreza": "t8-definiciones",
+   "pregunta": "Define «equipo de protección individual».",
+   "respuesta": "Cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de uno o varios riesgos que puedan amenazar su seguridad o su salud en el trabajo, y cualquier complemento o accesorio destinado a tal fin (4.8.º).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+    "cita": "Se entenderá por «equipo de protección individual» cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de uno o varios riesgos que puedan amenazar su seguridad o su salud en el trabajo, así como cualquier complemento o accesorio destinado a tal fin."
+   }
+  },
+  {
+   "id": "t8-r04",
+   "subdestreza": "t8-definiciones",
+   "pregunta": "¿Qué dos factores se valoran para calificar la gravedad de un riesgo?",
+   "respuesta": "La probabilidad de que se produzca el daño y su severidad (4.2.º).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+    "cita": "Para calificar un riesgo desde el punto de vista de su gravedad, se valorarán conjuntamente la probabilidad de que se produzca el daño y la severidad del mismo."
+   }
+  },
+  {
+   "id": "t8-r05",
+   "subdestreza": "t8-politica",
+   "pregunta": "¿A quién corresponde la vigilancia y control de la normativa de prevención?",
+   "respuesta": "A la Inspección de Trabajo y Seguridad Social (9.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "9.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a9",
+    "cita": "Corresponde a la Inspección de Trabajo y Seguridad Social la función de la vigilancia y control de la normativa sobre prevención de riesgos laborales."
+   }
+  },
+  {
+   "id": "t8-r06",
+   "subdestreza": "t8-principios",
+   "pregunta": "Di los principios de la acción preventiva del 15.1.",
+   "respuesta": "Evitar los riesgos; evaluar los que no se puedan evitar; combatirlos en su origen; adaptar el trabajo a la persona; tener en cuenta la evolución de la técnica; sustituir lo peligroso; planificar la prevención; anteponer la protección colectiva a la individual; dar instrucciones.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "15.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+    "cita": "El empresario aplicará las medidas que integran el deber general de prevención previsto en el artículo anterior, con arreglo a los siguientes principios generales:"
+   }
+  },
+  {
+   "id": "t8-r07",
+   "subdestreza": "t8-plan",
+   "pregunta": "¿Cómo debe integrarse la prevención según el 16.1?",
+   "respuesta": "En el sistema general de gestión de la empresa, en el conjunto de sus actividades y en todos los niveles jerárquicos, mediante un plan de prevención.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "16.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a16",
+    "cita": "La prevención de riesgos laborales deberá integrarse en el sistema general de gestión de la empresa, tanto en el conjunto de sus actividades como en todos los niveles jerárquicos de ésta, a través de la implantación y aplicación de un plan de prevención de riesgos laborales"
+   }
+  },
+  {
+   "id": "t8-r08",
+   "subdestreza": "t8-derechos",
+   "pregunta": "¿En qué plazo anula o ratifica la autoridad laboral una paralización acordada por los representantes?",
+   "respuesta": "En veinticuatro horas (21.3).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "21.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a21",
+    "cita": "Tal acuerdo será comunicado de inmediato a la empresa y a la autoridad laboral, la cual, en el plazo de veinticuatro horas, anulará o ratificará la paralización acordada."
+   }
+  },
+  {
+   "id": "t8-r09",
+   "subdestreza": "t8-vigilancia",
+   "pregunta": "¿Es voluntaria la vigilancia de la salud?",
+   "respuesta": "Sí, como regla; con excepciones tasadas, previo informe de los representantes de los trabajadores (22.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "22.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+    "cita": "Esta vigilancia sólo podrá llevarse a cabo cuando el trabajador preste su consentimiento. De este carácter voluntario sólo se exceptuarán, previo informe de los representantes de los trabajadores"
+   }
+  },
+  {
+   "id": "t8-r10",
+   "subdestreza": "t8-vigilancia",
+   "pregunta": "¿Quién puede acceder a la información médica personal de la vigilancia de la salud?",
+   "respuesta": "El personal médico y las autoridades sanitarias que la realizan; el empresario solo, con consentimiento expreso del trabajador, o las conclusiones de aptitud.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "22.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+    "cita": "El acceso a la información médica de carácter personal se limitará al personal médico y a las autoridades sanitarias que lleven a cabo la vigilancia de la salud de los trabajadores, sin que pueda facilitarse al empresario o a otras personas sin consentimiento expreso del trabajador."
+   }
+  },
+  {
+   "id": "t8-r11",
+   "subdestreza": "t8-acuerdo-scs",
+   "pregunta": "En el SCS, ¿con qué periodicidad se reúne el Comité de Seguridad y Salud de cada Gerencia?",
+   "respuesta": "Trimestralmente, y siempre que lo solicite alguna de las dos partes.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "AMSL",
+    "articulo": "18.4",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+    "cita": "El Comité de Seguridad y Salud de cada Gerencia se reunirá trimestralmente y siempre que lo solicite alguna de las dos partes que lo componen."
+   }
+  },
+  {
+   "id": "t8-r12",
+   "subdestreza": "t8-acuerdo-scs",
+   "pregunta": "¿Qué antigüedad se exige en el SCS para ser designado delegado de Prevención?",
+   "respuesta": "Al menos doce meses en los establecimientos sanitarios del SCS.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "AMSL",
+    "articulo": "17.2",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+    "cita": "siempre que tenga una antigüedad en los establecimientos sanitarios del Servicio Cántabro de Salud de, al menos, doce meses."
+   }
+  },
+  {
+   "id": "t8-r13",
+   "subdestreza": "t8-acuerdo-scs",
+   "pregunta": "¿Qué tipo de servicios de prevención tiene el SCS?",
+   "respuesta": "Servicios de prevención propios.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "AMSL",
+    "articulo": "8.1",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+    "cita": "el Servicio Cántabro de Salud opta por constituir servicios de prevención propios."
+   }
+  }
+ ],
+ "objeciones": [
+  {
+   "id": "t8-o01",
+   "subdestreza": "t8-principios",
+   "tras_pregunta": "t8-p012",
+   "planteamiento": "Pero evaluar siempre es bueno: ¿por qué no evaluar también los riesgos que se pueden evitar?",
+   "paso": {
+    "tipo": "vf",
+    "afirmacion": "El primer principio es evitar los riesgos; solo los que no se pueden evitar pasan a evaluarse.",
+    "correcta": true,
+    "pista": "Si un riesgo se puede evitar, ¿qué te pide la letra a)?",
+    "tras": "Evitarlo. Evaluar es lo que toca con lo que queda.",
+    "fuente": {
+     "tipo": "norma",
+     "norma": "LPRL",
+     "articulo": "15.1.b)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+     "cita": "Evaluar los riesgos que no se puedan evitar."
+    }
+   },
+   "cierre": "La pregunta pide la letra de la ley: «evaluar los riesgos que no se puedan evitar»."
+  },
+  {
+   "id": "t8-o02",
+   "subdestreza": "t8-ambito",
+   "tras_pregunta": "t8-p002",
+   "planteamiento": "La Guardia Civil hace también tráfico y otras tareas civiles. ¿Está toda la Guardia Civil excluida?",
+   "paso": {
+    "tipo": "vf",
+    "afirmacion": "El 3.2 excluye las actividades militares de la Guardia Civil y solo cuando sus particularidades lo impidan.",
+    "correcta": true,
+    "pista": "¿Dice «Guardia Civil» a secas, o «actividades militares de la Guardia Civil»?",
+    "tras": "Solo las actividades militares, y solo cuando sus particularidades lo impidan.",
+    "fuente": {
+     "tipo": "norma",
+     "norma": "LPRL",
+     "articulo": "3.2",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+     "cita": "–Fuerzas Armadas y actividades militares de la Guardia Civil."
+    }
+   },
+   "cierre": "La exclusión es de actividades concretas, no de colectivos enteros."
+  },
+  {
+   "id": "t8-o03",
+   "subdestreza": "t8-vigilancia",
+   "tras_pregunta": "t8-p022",
+   "planteamiento": "Si la ley insiste tanto en el consentimiento y la intimidad, ¿cómo puede ser obligatoria la vigilancia?",
+   "paso": {
+    "tipo": "vf",
+    "afirmacion": "La ley admite excepciones a la voluntariedad, previo informe de los representantes, cuando el reconocimiento es imprescindible o lo exige una disposición legal.",
+    "correcta": true,
+    "pista": "¿Qué pasa si la salud de un trabajador pone en peligro a los pacientes o a otros compañeros?",
+    "tras": "Ese es uno de los supuestos de excepción.",
+    "fuente": {
+     "tipo": "norma",
+     "norma": "LPRL",
+     "articulo": "22.1",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+     "cita": "Esta vigilancia sólo podrá llevarse a cabo cuando el trabajador preste su consentimiento. De este carácter voluntario sólo se exceptuarán, previo informe de los representantes de los trabajadores"
+    }
+   },
+   "cierre": "Consentimiento como regla; excepciones tasadas para proteger al trabajador y a terceros."
+  }
+ ]
+}

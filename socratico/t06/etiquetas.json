@@ -1,0 +1,42 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 6 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita.",
+ "etiquetas": {
+  "scs-2023-019": {
+   "subdestreza": "t6-acoso",
+   "ideas": {
+    "b": "t6-acoso-sin-sexual",
+    "c": "t6-acoso-solo-laboral",
+    "d": "t6-acoso-sin-sexual"
+   }
+  },
+  "scs-2023-020": {
+   "subdestreza": "t6-salud",
+   "ideas": {}
+  },
+  "scs-2023-021": {
+   "subdestreza": "t6-empleo-publico",
+   "ideas": {
+    "a": "t6-51-acoso-disuasorio",
+    "b": "t6-51-brecha-necesaria",
+    "d": "t6-51-formacion-conciliacion"
+   }
+  },
+  "scs-2024-016": {
+   "subdestreza": "t6-objeto",
+   "ideas": {
+    "b": "t6-ambito-solo-mujeres",
+    "c": "t6-ambito-solo-fisicas",
+    "d": "t6-oportunidades-genero"
+   }
+  },
+  "scs-2026-011": {
+   "subdestreza": "t6-conceptos",
+   "ideas": {
+    "a": "t6-embarazo-acoso",
+    "c": "t6-embarazo-indirecta",
+    "d": "t6-embarazo-acoso"
+   }
+  }
+ }
+}

@@ -54,6 +54,108 @@ window.SOCRATICO = Object.assign(window.SOCRATICO || {}, { temas: {
    }
   ]
  },
+ "6": {
+  "titulo": "Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres",
+  "fichero": "data/socratico/t06.js",
+  "subdestrezas": [
+   {
+    "id": "t6-objeto",
+    "nombre": "Objeto y ámbito de la ley",
+    "objetivo": "Decir qué artículos de la Constitución desarrolla la ley (9.2 y 14), qué derechos tienen todas las personas (igualdad de trato, por razón de sexo) y a quién obliga: toda persona física o jurídica que esté o actúe en España. Cayó en 2024.",
+    "preguntas": 4
+   },
+   {
+    "id": "t6-conceptos",
+    "nombre": "Igualdad de trato y discriminación directa e indirecta",
+    "objetivo": "Distinguir discriminación directa (trato menos favorable por el sexo) de indirecta (criterio aparentemente neutro), y saber que el trato desfavorable por embarazo o maternidad es directa. Cayó en 2026.",
+    "preguntas": 6
+   },
+   {
+    "id": "t6-acoso",
+    "nombre": "Acoso sexual y acoso por razón de sexo",
+    "objetivo": "Dar la definición literal de acoso sexual (comportamiento de naturaleza sexual, verbal o físico, con propósito o efecto de atentar contra la dignidad) y distinguirla del acoso por razón de sexo. Cayó en 2023.",
+    "preguntas": 5
+   },
+   {
+    "id": "t6-tutela",
+    "nombre": "Tutela contra la discriminación",
+    "objetivo": "Saber que las represalias también son discriminación, que lo discriminatorio es nulo, qué son las acciones positivas, quién puede demandar por acoso y a quién toca probar.",
+    "preguntas": 4
+   },
+   {
+    "id": "t6-politicas",
+    "nombre": "Políticas públicas: criterios generales e instrumentos",
+    "objetivo": "Reconocer los criterios generales del artículo 14, la transversalidad, el Plan Estratégico, los informes de impacto de género, las estadísticas con variable de sexo y qué es una composición equilibrada (60/40).",
+    "preguntas": 5
+   },
+   {
+    "id": "t6-salud",
+    "nombre": "Igualdad en la política de salud",
+    "objetivo": "Enumerar las actuaciones del artículo 27.3 que desarrollan los Servicios de Salud: educación sanitaria, investigación, acoso en salud laboral, formación del personal, presencia equilibrada en puestos directivos y datos desagregados por sexo. Cayó en 2023.",
+    "preguntas": 5
+   },
+   {
+    "id": "t6-empleo-publico",
+    "nombre": "Criterios de actuación de las Administraciones públicas",
+    "objetivo": "Reconocer las siete letras del artículo 51 con sus palabras exactas, sobre todo la conciliación «sin menoscabo de la promoción profesional», la formación en igualdad y la protección frente al acoso. Cayó en 2023.",
+    "preguntas": 4
+   }
+  ]
+ },
+ "8": {
+  "titulo": "Ley 31/1995, de Prevención de Riesgos Laborales, y Acuerdo Marco de salud laboral del SCS",
+  "fichero": "data/socratico/t08.js",
+  "subdestrezas": [
+   {
+    "id": "t8-ambito",
+    "nombre": "Objeto, carácter y ámbito de aplicación",
+    "objetivo": "Saber que la ley se aplica a laborales y también a personal administrativo y estatutario, que es derecho necesario mínimo y qué tres funciones públicas quedan fuera (policía, protección civil y peritaje forense en catástrofe, Fuerzas Armadas y actividades militares de la Guardia Civil). Cayó en 2023 (dos preguntas).",
+    "preguntas": 6
+   },
+   {
+    "id": "t8-definiciones",
+    "nombre": "Definiciones del artículo 4",
+    "objetivo": "Distinguir equipo de protección individual, equipo de trabajo y condición de trabajo, y saber cómo se califica un riesgo y qué es un riesgo grave e inminente. Cayó en 2023.",
+    "preguntas": 5
+   },
+   {
+    "id": "t8-politica",
+    "nombre": "Política de prevención y sus órganos",
+    "objetivo": "Saber quién vigila y controla la normativa (la Inspección de Trabajo y Seguridad Social), qué puede hacer y qué papel tienen el Gobierno, el Instituto Nacional de Seguridad e Higiene en el Trabajo y la Comisión Nacional. Cayó en 2023.",
+    "preguntas": 4
+   },
+   {
+    "id": "t8-principios",
+    "nombre": "Derecho a la protección y principios de la acción preventiva",
+    "objetivo": "Recitar los principios del artículo 15 con sus palabras exactas: evitar, evaluar los que no se puedan evitar, combatir en el origen, adaptar el trabajo a la persona, sustituir lo peligroso, protección colectiva antes que individual. Cayó en 2026.",
+    "preguntas": 5
+   },
+   {
+    "id": "t8-plan",
+    "nombre": "Plan de prevención, evaluación y equipos de protección",
+    "objetivo": "Saber que la prevención se integra en el sistema general de gestión y en todos los niveles jerárquicos mediante un plan, cuyos instrumentos esenciales son la evaluación y la planificación; y cuándo se usan los EPI. Cayó en 2023.",
+    "preguntas": 4
+   },
+   {
+    "id": "t8-derechos",
+    "nombre": "Formación, riesgo grave e inminente y obligaciones de los trabajadores",
+    "objetivo": "Conocer cómo se da la formación (dentro de la jornada, sin coste para el trabajador), qué pasa ante un riesgo grave e inminente (interrumpir, paralizar, 24 horas) y qué obligaciones tiene cada trabajador.",
+    "preguntas": 3
+   },
+   {
+    "id": "t8-vigilancia",
+    "nombre": "Vigilancia de la salud",
+    "objetivo": "Saber que la vigilancia es voluntaria con excepciones tasadas, que respeta intimidad y confidencialidad, que los resultados se comunican al trabajador, que el empresario solo conoce las conclusiones de aptitud y quién la realiza. Cayó en 2023.",
+    "preguntas": 5
+   },
+   {
+    "id": "t8-acuerdo-scs",
+    "nombre": "Acuerdo Marco de salud laboral del Servicio Cántabro de Salud",
+    "objetivo": "Conocer el ámbito del Acuerdo, quién responde de la prevención en cada Gerencia, la Comisión de Coordinación, los servicios de prevención propios, los delegados de Prevención y los Comités de Seguridad y Salud.",
+    "preguntas": 3
+   }
+  ]
+ },
  "9": {
   "titulo": "Salud y enfermedad, promoción, prevención, igualdad y violencia de género",
   "fichero": "data/socratico/t09.js",
