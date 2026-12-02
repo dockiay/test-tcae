@@ -8,10 +8,7 @@
  "tono": "Socrático y pedagógico: tú, frases cortas, sin elogios de relleno. Cada paso pregunta en vez de afirmar; si se falla, da una pista que es otra pregunta y deja intentarlo otra vez; al cerrar, explica el porqué. Reconoce que el error es razonable antes de corregirlo.",
  "por_verificar": [
   "Cifras de diuresis: normal en torno a 1.500 ml/24 h; oliguria por debajo de 400 o 500 ml/24 h (según manual); anuria por debajo de 100 ml/24 h (algunos dicen 50); poliuria por encima de 2.500 ml/24 h.",
-  "Gafas nasales: flujo de 1 a 4-6 l/min y concentración aproximada del 24 al 40 %; sonda nasal hasta un 40 % aproximado (la plantilla 2026-080 da por buena «sonda nasal para menos del 40 %»).",
-  "Mascarilla Venturi: porcentajes seleccionables (24, 28, 31, 35, 40, 50 %) y flujo que indica cada pieza.",
-  "Mascarilla simple: 5-8 l/min, 35-50 % aproximado. Mascarilla con reservorio: 10-15 l/min, por encima del 60 %, con la bolsa inflada.",
-  "A partir de qué flujo se humidifica el oxígeno (se suele decir más de 4 l/min o siempre con mascarilla) y que el humidificador lleva agua destilada estéril.",
+  "Flujos en l/min de cada dispositivo (gafas 1 a 4-6, mascarilla simple 5-8, reservorio 10-15): las concentraciones y la humidificación están comprobadas (Preevid, Servicio Murciano de Salud); los litros por minuto, solo en resúmenes de buscador.",
   "Gafas nasales y respiración bucal: la plantilla 2026-080 las da por no indicadas si respira por la boca; algunas guías actuales dicen que aun así aportan algo. El contenido sigue la plantilla.",
   "Mascarilla de nebulización: la plantilla 2026-081 dice dejarla al paciente por si la necesita de nuevo con prescripción; comprobar la limpieza que indica el manual (agua y jabón, aclarado y secado) y si se cambia cada 24 horas.",
   "Bolsa de orina: cuándo se vacía según el manual (al llegar a dos tercios, tres cuartos o por horario) y si pide pinzar la sonda antes de tomar muestra del punto de toma.",
@@ -999,8 +996,11 @@
      "pista": "Si la mezcla la fija el dispositivo y no la respiración del paciente, ¿cambia o se mantiene?",
      "tras": "La pieza de la Venturi fija la mezcla: la concentración es precisa y estable.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio y oxigenoterapia. Contenido propio; anotar la página al verificar."
+      "tipo": "guia",
+      "titulo": "Preevid: A una persona con oxigenoterapia, ¿es necesario humidificar el oxígeno durante todo el tiempo? (concentraciones de cada dispositivo y humidificación según la British Thoracic Society)",
+      "organismo": "Servicio Murciano de Salud (Murciasalud, Biblioteca Virtual)",
+      "fecha": "2019-11-26",
+      "url": "https://www.murciasalud.es/preevid/23308"
      }
     },
     {
@@ -1015,8 +1015,11 @@
      "pista": "¿Cuál deja elegir el porcentaje con una pieza o un regulador?",
      "tras": "La Venturi permite seleccionar porcentajes concretos, por ejemplo 24, 28, 31, 35, 40 o 50 %.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio y oxigenoterapia. Contenido propio; anotar la página al verificar."
+      "tipo": "guia",
+      "titulo": "Preevid: A una persona con oxigenoterapia, ¿es necesario humidificar el oxígeno durante todo el tiempo? (concentraciones de cada dispositivo y humidificación según la British Thoracic Society)",
+      "organismo": "Servicio Murciano de Salud (Murciasalud, Biblioteca Virtual)",
+      "fecha": "2019-11-26",
+      "url": "https://www.murciasalud.es/preevid/23308"
      }
     }
    ],
@@ -1025,8 +1028,11 @@
     "truco": "¿Porcentaje exacto? Venturi.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio y oxigenoterapia. Contenido propio; anotar la página al verificar."
+      "tipo": "guia",
+      "titulo": "Preevid: A una persona con oxigenoterapia, ¿es necesario humidificar el oxígeno durante todo el tiempo? (concentraciones de cada dispositivo y humidificación según la British Thoracic Society)",
+      "organismo": "Servicio Murciano de Salud (Murciasalud, Biblioteca Virtual)",
+      "fecha": "2019-11-26",
+      "url": "https://www.murciasalud.es/preevid/23308"
      }
     ]
    }
@@ -1049,8 +1055,11 @@
      "pista": "El aire de la habitación tiene un 21 % de oxígeno. ¿Qué pasa al mezclarlo?",
      "tras": "El aire ambiente diluye el oxígeno: con gafas o sonda nasal se llega como mucho a un 40 % aproximado.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio y oxigenoterapia. Contenido propio; anotar la página al verificar."
+      "tipo": "guia",
+      "titulo": "Preevid: A una persona con oxigenoterapia, ¿es necesario humidificar el oxígeno durante todo el tiempo? (concentraciones de cada dispositivo y humidificación según la British Thoracic Society)",
+      "organismo": "Servicio Murciano de Salud (Murciasalud, Biblioteca Virtual)",
+      "fecha": "2019-11-26",
+      "url": "https://www.murciasalud.es/preevid/23308"
      }
     },
     {
@@ -1065,18 +1074,24 @@
      "pista": "¿Cuál guarda oxígeno puro en una bolsa para que el paciente lo inspire?",
      "tras": "La mascarilla con reservorio, a 10-15 l/min y con la bolsa inflada, alcanza las concentraciones más altas.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio y oxigenoterapia. Contenido propio; anotar la página al verificar."
+      "tipo": "guia",
+      "titulo": "Preevid: A una persona con oxigenoterapia, ¿es necesario humidificar el oxígeno durante todo el tiempo? (concentraciones de cada dispositivo y humidificación según la British Thoracic Society)",
+      "organismo": "Servicio Murciano de Salud (Murciasalud, Biblioteca Virtual)",
+      "fecha": "2019-11-26",
+      "url": "https://www.murciasalud.es/preevid/23308"
      }
     }
    ],
    "leccion": {
-    "texto": "Gafas y sonda nasal: bajo flujo, concentración baja-moderada (hasta un 40 % aproximado). Mascarilla simple: moderada. Venturi: precisa. Mascarilla con reservorio: alta, con la bolsa siempre inflada.",
+    "texto": "Gafas y sonda nasal: bajo flujo, concentración baja-moderada (del 24 al 36 % aproximado, sin pasar de un 40 %). Mascarilla simple: moderada (40-60 %). Venturi: precisa (24-50 %). Mascarilla con reservorio: alta (60-100 % la de no reinhalación), con la bolsa siempre inflada.",
     "truco": "Gafas, poco; Venturi, exacto; reservorio, mucho.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio y oxigenoterapia. Contenido propio; anotar la página al verificar."
+      "tipo": "guia",
+      "titulo": "Preevid: A una persona con oxigenoterapia, ¿es necesario humidificar el oxígeno durante todo el tiempo? (concentraciones de cada dispositivo y humidificación según la British Thoracic Society)",
+      "organismo": "Servicio Murciano de Salud (Murciasalud, Biblioteca Virtual)",
+      "fecha": "2019-11-26",
+      "url": "https://www.murciasalud.es/preevid/23308"
      }
     ]
    }
@@ -1222,7 +1237,7 @@
     }
    ],
    "leccion": {
-    "texto": "El oxígeno es un medicamento: se da con prescripción (dispositivo, flujo o porcentaje) y se comprueba el caudalímetro. Es comburente: no fumar, nada de llamas ni grasas cerca. A flujos altos se humidifica con agua destilada estéril.",
+    "texto": "El oxígeno es un medicamento: se da con prescripción (dispositivo, flujo o porcentaje) y se comprueba el caudalímetro. Es comburente: no fumar, nada de llamas ni grasas cerca. Con gafas a flujo bajo (hasta unos 4 l/min) no hace falta humidificar; se humidifica con flujos altos mantenidos, si la sequedad molesta o en la traqueotomía, y el humidificador lleva agua destilada estéril.",
     "truco": "Oxígeno: receta, nada de fuego y nada de grasa.",
     "fuentes": [
      {
@@ -1696,8 +1711,11 @@
    "pregunta": "¿Qué dispositivo da una concentración de oxígeno precisa y cuál la más alta?",
    "respuesta": "Precisa: mascarilla Venturi. Más alta: mascarilla con reservorio.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio y oxigenoterapia. Contenido propio; anotar la página al verificar."
+    "tipo": "guia",
+    "titulo": "Preevid: A una persona con oxigenoterapia, ¿es necesario humidificar el oxígeno durante todo el tiempo? (concentraciones de cada dispositivo y humidificación según la British Thoracic Society)",
+    "organismo": "Servicio Murciano de Salud (Murciasalud, Biblioteca Virtual)",
+    "fecha": "2019-11-26",
+    "url": "https://www.murciasalud.es/preevid/23308"
    }
   },
   {
@@ -1810,8 +1828,11 @@
     "pista": "¿De qué depende el porcentaje que llega con gafas?",
     "tras": "Con gafas el porcentaje depende de cómo respira el paciente; con Venturi lo fija el dispositivo.",
     "fuente": {
-     "tipo": "propio",
-     "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio y oxigenoterapia. Contenido propio; anotar la página al verificar."
+     "tipo": "guia",
+     "titulo": "Preevid: A una persona con oxigenoterapia, ¿es necesario humidificar el oxígeno durante todo el tiempo? (concentraciones de cada dispositivo y humidificación según la British Thoracic Society)",
+     "organismo": "Servicio Murciano de Salud (Murciasalud, Biblioteca Virtual)",
+     "fecha": "2019-11-26",
+     "url": "https://www.murciasalud.es/preevid/23308"
     }
    },
    "cierre": "Más o menos no es lo pautado. Cuando la pauta es un porcentaje exacto, Venturi."

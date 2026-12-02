@@ -265,8 +265,11 @@
    "correcta": "a",
    "explicacion": "Semi-Fowler, unos 30 grados.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+    "tipo": "guia",
+    "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: movilización del paciente (posiciones)",
+    "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/movilizacion-del-paciente/"
    },
    "origen": {
     "tipo": "propia"
@@ -358,8 +361,11 @@
    "correcta": "a",
    "explicacion": "Trendelenburg: cabeza abajo.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+    "tipo": "guia",
+    "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: movilización del paciente (posiciones)",
+    "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/movilizacion-del-paciente/"
    },
    "origen": {
     "tipo": "propia"
@@ -637,8 +643,11 @@
    "correcta": "a",
    "explicacion": "Mano del lado sano; avanza con la pierna afectada.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+    "tipo": "guia",
+    "titulo": "Uso de un bastón (MedlinePlus, enciclopedia médica)",
+    "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000343.htm"
    },
    "origen": {
     "tipo": "propia"
@@ -668,8 +677,11 @@
    "correcta": "a",
    "explicacion": "Sube la buena; baja la mala.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+    "tipo": "guia",
+    "titulo": "Uso de un bastón (MedlinePlus, enciclopedia médica)",
+    "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000343.htm"
    },
    "origen": {
     "tipo": "propia"
@@ -699,8 +711,11 @@
    "correcta": "a",
    "explicacion": "Carga la mano, nunca la axila.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+    "tipo": "guia",
+    "titulo": "Uso de muletas (MedlinePlus, enciclopedia médica)",
+    "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000344.htm"
    },
    "origen": {
     "tipo": "propia"
@@ -714,7 +729,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 18. La distancia entre almohadilla y axila varía entre manuales (2-3 o 3-4 traveses de dedo, unos 5 cm)."
+   "notas_revision": "Pregunta propia del tema 18. La distancia entre almohadilla y axila varía entre manuales (de dos a cuatro traveses de dedo); MedlinePlus da 2,5-4 cm."
   },
   {
    "id": "t18-p024",

@@ -102,8 +102,11 @@
      "pista": "¿Está más cerca de la bahía de Santander o de la costa oriental?",
      "tras": "Liencres está en Piélagos, al lado de Santander: es del Área I.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), recursos asistenciales para el trastorno mental grave. Coincide con la plantilla oficial de scs-2026-136"
+      "tipo": "guia",
+      "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+      "fecha": "2022-12-28",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
      }
     },
     {
@@ -113,8 +116,11 @@
      "pista": "Si Liencres es del Área I, ¿dónde queda Padre Menni, que está en Santander?",
      "tras": "Los tres están en el Área I. Laredo y Torrelavega-Reinosa aparecen en la lista como áreas, sin esos centros.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), recursos asistenciales para el trastorno mental grave. Coincide con la plantilla oficial de scs-2026-136"
+      "tipo": "guia",
+      "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+      "fecha": "2022-12-28",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
      }
     }
    ],
@@ -123,12 +129,11 @@
     "truco": "Los tres nombres propios, en Santander.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), recursos asistenciales para el trastorno mental grave. Coincide con la plantilla oficial de scs-2026-136"
-     },
-     {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Ley de Cantabria 7/2002, de Ordenación Sanitaria, y mapa sanitario de Cantabria (Área I Santander, II Laredo, III Reinosa, IV Torrelavega)"
+      "tipo": "guia",
+      "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+      "fecha": "2022-12-28",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
      }
     ]
    }
@@ -196,8 +201,11 @@
      "pista": "¿Dice la plantilla «equipo específico» o «equipo general»?",
      "tras": "Es un equipo específico, con formación en TCA.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), atención a los trastornos de la conducta alimentaria por áreas. Coincide con la plantilla oficial de scs-2026-137"
+      "tipo": "guia",
+      "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+      "fecha": "2022-12-28",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
      }
     },
     {
@@ -211,8 +219,11 @@
      "pista": "Un TCA en una niña de 12 años y en una mujer de 30, ¿se abordan igual?",
      "tras": "Sí: con diferenciación por grupos de edad. Es lo que da por bueno la plantilla de 2026.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), atención a los trastornos de la conducta alimentaria por áreas. Coincide con la plantilla oficial de scs-2026-137"
+      "tipo": "guia",
+      "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+      "fecha": "2022-12-28",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
      }
     }
    ],
@@ -221,8 +232,11 @@
     "truco": "Torrelavega-Reinosa: equipo específico y por edades.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), atención a los trastornos de la conducta alimentaria por áreas. Coincide con la plantilla oficial de scs-2026-137"
+      "tipo": "guia",
+      "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+      "fecha": "2022-12-28",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
      }
     ]
    }
@@ -245,8 +259,11 @@
      "pista": "Son las dos áreas que el Plan agrupa como «IV-III».",
      "tras": "Torrelavega y Reinosa: las áreas que el Plan suele nombrar juntas.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), atención a los trastornos de la conducta alimentaria por áreas. Coincide con la plantilla oficial de scs-2026-137"
+      "tipo": "guia",
+      "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+      "fecha": "2022-12-28",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
      }
     },
     {
@@ -256,18 +273,24 @@
      "pista": "¿Qué dice el Plan del equipo de Torrelavega-Reinosa: general o específico?",
      "tras": "Falso: Torrelavega y Reinosa tienen equipo específico con formación en TCA.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), atención a los trastornos de la conducta alimentaria por áreas. Coincide con la plantilla oficial de scs-2026-137"
+      "tipo": "guia",
+      "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+      "fecha": "2022-12-28",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
      }
     }
    ],
    "leccion": {
-    "texto": "La pregunta de 2026 sobre TCA se centra en Torrelavega y Reinosa: allí la atención ambulatoria la hace un equipo específico con formación en TCA y por grupos de edad. No es un recurso solo de Santander ni de Laredo.",
+    "texto": "La pregunta de 2026 sobre TCA se centra en Torrelavega y Reinosa: allí la atención ambulatoria la hace un equipo específico con formación en TCA y por grupos de edad (mayores de 18 en las unidades de salud mental, menores en salud mental infanto-juvenil). Santander y Laredo tienen otra cosa: una unidad específica (UTCA) sin diferenciación por edades.",
     "truco": "TCA: busca «Torrelavega y Reinosa» y «por edades».",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), atención a los trastornos de la conducta alimentaria por áreas. Coincide con la plantilla oficial de scs-2026-137"
+      "tipo": "guia",
+      "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+      "fecha": "2022-12-28",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
      }
     ]
    }
@@ -290,8 +313,11 @@
      "pista": "¿Qué se vigila en la Atención Temprana: el desarrollo del niño o los síntomas de un adulto?",
      "tras": "De 0 a 6 años: es un programa infanto-juvenil.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), programas de salud mental infanto-juvenil. Coincide con la plantilla oficial de scs-2026-138"
+      "tipo": "guia",
+      "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+      "fecha": "2022-12-28",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
      }
     },
     {
@@ -306,8 +332,11 @@
      "pista": "¿Qué cambia más deprisa entre los 0 y los 6 años?",
      "tras": "El desarrollo: por eso la Atención Temprana trabaja con niños pequeños.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), programas de salud mental infanto-juvenil. Coincide con la plantilla oficial de scs-2026-138"
+      "tipo": "guia",
+      "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+      "fecha": "2022-12-28",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
      }
     }
    ],
@@ -316,8 +345,11 @@
     "truco": "Temprana = de 0 a 6 años, desarrollo.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), programas de salud mental infanto-juvenil. Coincide con la plantilla oficial de scs-2026-138"
+      "tipo": "guia",
+      "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+      "fecha": "2022-12-28",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
      }
     ]
    }
@@ -335,8 +367,11 @@
      "pista": "¿Se puede hablar de personalidad ya formada en un niño de 3 años?",
      "tras": "Falso: la personalidad no está formada a esa edad. Esa opción mezcla un programa con una edad que no le corresponde.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), programas de salud mental infanto-juvenil. Coincide con la plantilla oficial de scs-2026-138"
+      "tipo": "guia",
+      "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+      "fecha": "2022-12-28",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
      }
     },
     {
@@ -351,8 +386,11 @@
      "pista": "¿Cuál de los tres nombra una edad infantil en su definición?",
      "tras": "Atención Temprana, de 0 a 6 años. Los otros no son los específicos infanto-juveniles en la plantilla.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), programas de salud mental infanto-juvenil. Coincide con la plantilla oficial de scs-2026-138"
+      "tipo": "guia",
+      "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+      "fecha": "2022-12-28",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
      }
     }
    ],
@@ -361,8 +399,11 @@
     "truco": "Infanto-juvenil en el Plan: la que dice 0-6 años y desarrollo.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), programas de salud mental infanto-juvenil. Coincide con la plantilla oficial de scs-2026-138"
+      "tipo": "guia",
+      "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+      "fecha": "2022-12-28",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
      }
     ]
    }
@@ -1736,8 +1777,11 @@
    "pregunta": "¿Qué tres centros sitúa el Plan de Salud Mental de Cantabria 2022-2026 en el Área I para el trastorno mental grave?",
    "respuesta": "Hospital Universitario Marqués de Valdecilla, Hospital de Liencres y Centro Hospitalario Padre Menni.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), recursos asistenciales para el trastorno mental grave. Coincide con la plantilla oficial de scs-2026-136"
+    "tipo": "guia",
+    "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+    "fecha": "2022-12-28",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
    }
   },
   {
@@ -1756,8 +1800,11 @@
    "pregunta": "¿A qué edades y con qué fin se dirige la Atención Temprana del Plan?",
    "respuesta": "De 0 a 6 años, para prevenir y detectar de forma precoz alteraciones del desarrollo.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), programas de salud mental infanto-juvenil. Coincide con la plantilla oficial de scs-2026-138"
+    "tipo": "guia",
+    "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+    "fecha": "2022-12-28",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
    }
   },
   {
@@ -1766,8 +1813,11 @@
    "pregunta": "¿Cómo se atienden los TCA de forma ambulatoria en Torrelavega y Reinosa?",
    "respuesta": "Con un equipo específico de profesionales con formación en TCA, con diferenciación por grupos de edad.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), atención a los trastornos de la conducta alimentaria por áreas. Coincide con la plantilla oficial de scs-2026-137"
+    "tipo": "guia",
+    "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+    "fecha": "2022-12-28",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
    }
   },
   {

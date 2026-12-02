@@ -62,18 +62,62 @@ Además, `tools/build_data.py` ya no lleva la clave `LVGCAN` («Ley de Cantabria
 
 `scs-2023-064` (ojos del externo al lagrimal), `scs-2026-045` (mascarilla quirúrgica en el aislamiento respiratorio), `scs-2024-r08` (RCP con «ausencia de pulso»), `scs-2024-079` (Heimlich), `scs-2023-042` (envases opacos) y `scs-2023-043` (dos grupos de residuos). Ya tenían nota `scs-2024-025`, `scs-2024-031` y `scs-2024-076`.
 
+## Segunda tanda (2026-12-02, noche)
+
+### Fuentes leídas
+
+| Clave | Fuente | Dirección |
+|---|---|---|
+| PREEVID | Servicio Murciano de Salud, Preevid 23308: humidificación y concentraciones de oxígeno (26-11-2019, recoge la guía de la British Thoracic Society) | https://www.murciasalud.es/preevid/23308 |
+| HUVR-OX, HUVR-MOV, HUVR-CAÍDAS | HUVR, procedimientos de oxigenoterapia, movilización del paciente y prevención de caídas | https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/ |
+| HUVR-PED | HUVR, *Manual Clínico de Urgencias de Pediatría*: deshidratación neonatal e ictericia neonatal | https://manualclinico.hospitaluvrocio.es/urgencias-de-pediatria/neonatologia/ |
+| ML | MedlinePlus en español: bastón (000343), muletas (000344), ictericia (001559), cambios al nacer (002395), pulso (003399), Apgar (003402), glucemia en el embarazo (007562), signos vitales (002341), úlceras por presión | https://medlineplus.gov/spanish/ |
+| PSM | *Plan de Salud Mental de Cantabria 2022-2026*, BOC n.º 247 de 28-12-2022 (CVE-2022-9903), aprobado por el Consejo de Gobierno el 10-11-2022; y su página en scsalud.es | https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767 |
+| PNCP | Ministerio de Sanidad, *Plan Nacional de Cuidados Paliativos. Bases para su desarrollo* (2001) | https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/cuidadosPaliativos/docs/opsc_est7.pdf.pdf |
+| ECP-2026 | Ministerio de Sanidad, página de la Estrategia en Cuidados Paliativos, y nota de La Moncloa de 9-4-2026 sobre el Documento 2026-2030 | https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/cuidadosPaliativos/home.htm |
+| LCC | Ley 16/2003, de cohesión y calidad del SNS, arts. 12 y 13 (BOE, texto consolidado) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715 |
+| UPP | ÚLCERAS.net, monográfico de prevención de úlceras por presión (web divulgativa; no se usa como fuente en las fichas, solo para contrastar) | https://ulceras.net/monografico/ulceras-por-presion-prevencion/ |
+
+### Corregido o precisado
+
+- **Oxígeno (t21).** Preevid da las concentraciones de cada dispositivo: gafas nasales 24-36 %, mascarilla simple 40-60 %, Venturi 24-50 %, reservorio sin reinhalación 60-100 %. La lección de bajo y alto flujo lleva ahora esas cifras. Sobre la humidificación, la British Thoracic Society (recogida en Preevid) dice que no hace falta con bajo flujo ni con alto flujo a corto plazo, y que es razonable con alto flujo durante más de 24 horas, con sequedad molesta o en la traqueotomía; la AARC fija en 4 l/min el límite de las gafas. La ficha decía solo «a flujos altos se humidifica»: ahora lo explica así.
+- **Muletas (t18).** MedlinePlus: la parte de arriba queda a 2,5-4 cm de la axila y los mangos a la altura de la cadera, con el peso en las manos. La ficha decía 3-4 traveses de dedo; ahora dice 2,5-4 cm, un par de traveses.
+- **Posición de Fowler (t18).** El manual del Virgen del Rocío eleva la cabecera 45-60º en la Fowler y por debajo de 30º en la semi-Fowler. La ficha mantiene 45 y 30 (lo que dan los exámenes) y añade el rango.
+- **TCA en Cantabria (t28).** El Plan confirma la respuesta de scs-2026-137 y añade el contraste que faltaba: Santander y Laredo tienen una unidad específica (UTCA) sin diferenciación por edades; en Torrelavega y Reinosa, un equipo específico con diferenciación (mayores de 18 en las unidades de salud mental, menores en salud mental infanto-juvenil).
+- **Cuidados paliativos (t29).** El Consejo Interterritorial aprobó el 9 de abril de 2026 el Documento 2026-2030 de la Estrategia de Cuidados Paliativos: los paliativos ya no se limitan a pacientes con un pronóstico inferior a seis meses, sino que los activa el sufrimiento y las necesidades paliativas. La definición clásica de enfermedad terminal (seis meses) sigue siendo la del Plan Nacional de 2001 y la de los exámenes; la ficha añade el cambio y la oficial scs-2023-136 lleva una nota.
+
+### Confirmado sin cambios
+
+- **Plan de Salud Mental de Cantabria (t28):** seis líneas (atención primaria y comunidad; trastorno mental grave; persona mayor o frágil; infancia y adolescencia; conductas adictivas; necesidades específicas, con programas de conducta suicida, trastornos de la personalidad, violencia de género, TCA, depresión resistente, psicosis temprana y psicosexualidad). Recursos para el trastorno mental grave en el Área I: Valdecilla, Hospital de Liencres (media estancia y hospital de día, ingresos de más de un mes de todas las áreas) y Padre Menni (30 plazas concertadas, estancias de hasta seis meses). Atención Temprana: población de 0 a 6 años, para prevenir y detectar de forma precoz alteraciones del desarrollo. El CARS es para adultos del Área I, no un programa infanto-juvenil. Las plantillas scs-2026-136, 137 y 138 coinciden con el texto.
+- **Bastón (t18):** en la mano contraria a la pierna débil, mango a la altura de la muñeca; se sube con la pierna buena y se baja con la mala (MedlinePlus).
+- **Posiciones (t18):** Trendelenburg con la cabeza más baja que los pies; antitrendelenburg al revés (HUVR).
+- **Úlceras por presión (t19):** cambios posturales cada 2-3 horas en encamados (MedlinePlus dice cada dos horas), decúbito lateral a no más de 30º, cabecera a no más de 30º y el menor tiempo posible, sin flotadores ni masajes sobre prominencias (ÚLCERAS.net).
+- **Recién nacido (t30):** pérdida fisiológica de peso de hasta un 10 % en los primeros 4-7 días (HUVR); ictericia fisiológica a partir de las 24 horas, patológica si empieza antes de las 24 horas o dura más de una semana (HUVR); meconio negro o verde y pegajoso, de líquido amniótico, moco, lanugo, bilis y células (MedlinePlus); el Apgar se hace al minuto y a los cinco minutos y una frecuencia cardíaca por debajo de 100 solo puntúa 1 (MedlinePlus); cribado de diabetes gestacional entre las semanas 24 y 28 con una bebida de glucosa y glucemia a la hora, y confirmación con una sobrecarga de 100 g (MedlinePlus).
+- **Paliativos (t29):** enfermedad avanzada, progresiva e incurable, sin respuesta razonable al tratamiento específico, con síntomas intensos y cambiantes, gran impacto emocional y pronóstico generalmente inferior a seis meses; el enfermo y su familia son la unidad a tratar; la claudicación familiar aparece entre las necesidades de la familia (PNCP).
+- **Tema 12:** atención primaria como nivel básico e inicial, en la consulta y en el domicilio, y atención especializada cuando se superan sus posibilidades, en coordinación con ella (Ley 16/2003, arts. 12 y 13). Las 14 necesidades de Henderson (la 8.ª es la higiene y protección de la piel) y los 11 patrones de Gordon coinciden con la Wikipedia en español; no se cita como fuente porque no es oficial.
+- **Ancianos (t27):** la vacuna de la gripe se recomienda por temporadas (el Ministerio publica cada año las recomendaciones; la vigente es la de 2026-2027).
+- **Estrategia de Salud Mental del SNS 2022-2026 (t28):** la dirección de la fuente sigue activa en sanidad.gob.es.
+
+### Discrepancias que se dejan como están
+
+- **Frecuencia respiratoria del adulto (t20):** la ficha dice 12-20; MedlinePlus dice 12-18. Los manuales españoles suelen dar 12-20 y se deja así.
+- **Frecuencia cardíaca del recién nacido (t30):** MedlinePlus da 70-190 en reposo para el primer mes (incluye el sueño). La ficha sigue con «más de 100 y hasta unos 160», que es lo que dan las plantillas del SCS, y con que por debajo de 100 se comunica (en el Apgar puntúa 1).
+- **Sedestación (t19):** la ficha pide cambios cada hora sentado; ÚLCERAS.net dice «con la misma frecuencia que en los encamados». Cada hora es más prudente y se deja.
+
 ## Lo que sigue sin comprobar
 
 No se encontró una fuente pública legible para estos puntos, o no dio tiempo a leerla. Siguen como contenido propio:
 
-- **Oxigenoterapia (tema 21):** flujos y concentraciones de gafas nasales, mascarilla simple, Venturi y reservorio. La página del HUVR no da cifras y los protocolos con tablas están en PDF que no se pudieron leer. Solo hay resúmenes de buscador (reservorio 10-15 l/min; no humidificar por debajo de 4 l/min).
-- **Tema 12 completo** (modelos de enfermería, PAE, equipo, comunicación) y la parte de almacén del tema 13: no hay guía pública que lo cubra.
+- **Oxigenoterapia (tema 21):** los litros por minuto de cada dispositivo (gafas 1 a 4-6, mascarilla simple 5-8, reservorio 10-15). Las concentraciones y la humidificación ya están comprobadas.
+- **Tema 12:** modelos de Orem, Roy, Nightingale y Peplau, PAE, equipo (fases de integración), comunicación y estilos. Solo se ha comprobado lo de atención primaria y especializada y, de forma no oficial, Henderson y Gordon. También la parte de almacén del tema 13.
 - **Tema 9:** determinantes de Lalonde, índice de Swaroop e indicadores; Carta de Ottawa y Constitución de la OMS (who.int no se consultó).
 - **Tema 10:** NTP del INSST y plan de agresiones del SCS.
 - **Tema 14:** definiciones de la OMS, SiNASP y porcentaje de evitables del ENEAS.
-- **Temas 18 a 20:** grados de las posiciones, muletas y bastón, escala de caídas del SCS, Norton, Braden y GNEAUPP (solo resúmenes de buscador, que coinciden con la ficha), frío y calor, balance hídrico.
-- **Temas 27 a 29 enteros** y, del 30, frecuencia cardíaca del recién nacido, pérdida de peso, meconio, ictericia y O'Sullivan.
-- **Plan de Salud Mental de Cantabria 2022-2026:** está en saludcantabria.es en PDF; no se leyó.
+- **Temas 18 a 20:** Fowler alta a 90º, silla de ruedas, escala de caídas que usa el SCS, cortes de Norton y Braden (solo resúmenes de buscador, que coinciden con la ficha y con las plantillas), frío y calor, balance hídrico. La guía rápida del GNEAUPP de 2019 es un PDF protegido que no se pudo leer.
+- **Tema 27:** definición de Binet y Bourlière, edades, artrosis, presbiacusia, escalas de Barthel, Lawton y Zarit, pérdida de talla.
+- **Tema 28:** distimia, comunidad terapéutica, agitación y sujeción, emoción expresada y mitos del suicidio.
+- **Tema 29:** escalera analgésica, vía subcutánea, fases de Kübler-Ross, signos de agonía y de muerte, tipos de duelo.
+- **Tema 30:** expulsión del meconio en 24-48 horas y los 50 g del test de O'Sullivan (solo resúmenes de buscador), temperatura del recién nacido y fontanelas.
 - La cita literal del Estatuto de 1973 (el PDF del BOE es una imagen con mal reconocimiento de texto).
 
 Los generadores de `/mnt/project-files/tcae/` no se han tocado: desde esta verificación mandan los JSON del repositorio.
