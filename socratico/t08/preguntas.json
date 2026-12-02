@@ -1,0 +1,968 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 8. Prioridad según el análisis de frecuencia: artículos 15 y 16 (2 de 3 exámenes), ámbito y exclusiones del artículo 3, definiciones del artículo 4 (EPI), Inspección de Trabajo (artículo 9) y vigilancia de la salud (artículo 22). Se añaden preguntas del Acuerdo Marco del SCS, que está en el temario aunque aún no ha caído.",
+ "normativa_consultada": {
+  "LPRL": {
+   "ref": "BOE-A-1995-24292",
+   "ultima_actualizacion": "2026-04-10"
+  },
+  "AMSL": {
+   "ref": "BOC 27/03/2007 núm. 61",
+   "ultima_actualizacion": "2026-12-02"
+  }
+ },
+ "preguntas": [
+  {
+   "id": "t8-p001",
+   "materia": 8,
+   "tema": "ambito",
+   "enunciado": "Según el artículo 3.1 de la Ley 31/1995, de Prevención de Riesgos Laborales, la ley se aplica al personal estatutario de los servicios de salud:",
+   "opciones": {
+    "a": "Sí, con las peculiaridades que se contemplan en la ley o en sus normas de desarrollo.",
+    "b": "No, solo se aplica a las relaciones laborales del Estatuto de los Trabajadores.",
+    "c": "Sí, pero entonces no se aplica en ningún caso al personal laboral de esas mismas instituciones.",
+    "d": "No, porque el personal estatutario está excluido en el artículo 3.2."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 3.1: también relaciones administrativas o estatutarias.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "3.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+    "cita": "Esta Ley y sus normas de desarrollo serán de aplicación tanto en el ámbito de las relaciones laborales reguladas en el texto refundido de la Ley del Estatuto de los Trabajadores, como en el de las relaciones de carácter administrativo o estatutario del personal al servicio de las Administraciones Públicas, con las peculiaridades que, en este caso, se contemplan en la presente Ley o en sus normas de desarrollo."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-ambito",
+   "ideas": {
+    "b": "t8-ambito-solo-laboral",
+    "c": "t8-ambito-solo-estatutario",
+    "d": "t8-exclusiones-lista"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p002",
+   "materia": 8,
+   "tema": "ambito",
+   "enunciado": "Según el artículo 3.2 de la Ley 31/1995, la ley NO será de aplicación en las actividades cuyas particularidades lo impidan en el ámbito de las funciones públicas de:",
+   "opciones": {
+    "a": "Policía, seguridad y resguardo aduanero.",
+    "b": "Personal de enfermería de los servicios de urgencias.",
+    "c": "Administración de Justicia.",
+    "d": "Personal docente de la enseñanza pública."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 3.2: policía, seguridad y resguardo aduanero.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "3.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+    "cita": "–Policía, seguridad y resguardo aduanero."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-ambito",
+   "ideas": {
+    "b": "t8-exclusiones-lista",
+    "c": "t8-exclusiones-lista",
+    "d": "t8-exclusiones-lista"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p003",
+   "materia": 8,
+   "tema": "ambito",
+   "enunciado": "Según el artículo 3.2 de la Ley 31/1995, respecto de las actividades excluidas de su aplicación:",
+   "opciones": {
+    "a": "La ley inspirará la normativa específica que regule la protección de la seguridad y salud de esos trabajadores.",
+    "b": "Esos trabajadores carecen de toda protección en materia de prevención.",
+    "c": "Se les aplica la ley íntegramente en todo caso.",
+    "d": "Su protección se regula por convenio colectivo, sin referencia a la ley."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 3.2: la ley inspirará su normativa específica.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "3.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a3",
+    "cita": "No obstante, esta Ley inspirará la normativa específica que se dicte para regular la protección de la seguridad y la salud de los trabajadores que prestan sus servicios en las indicadas actividades."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-ambito",
+   "ideas": {
+    "b": "t8-excluidos-sin-proteccion",
+    "c": "t8-excluidos-sin-proteccion",
+    "d": "t8-convenio-rebaja"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p004",
+   "materia": 8,
+   "tema": "ambito",
+   "enunciado": "Según el artículo 2.2 de la Ley 31/1995, las disposiciones de carácter laboral de la ley y sus normas reglamentarias tienen el carácter de:",
+   "opciones": {
+    "a": "Derecho necesario mínimo indisponible, pudiendo ser mejoradas y desarrolladas en los convenios colectivos.",
+    "b": "Derecho supletorio de los convenios colectivos.",
+    "c": "Derecho dispositivo, que los convenios pueden rebajar.",
+    "d": "Recomendaciones sin carácter obligatorio."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 2.2: derecho necesario mínimo indisponible.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "2.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a2",
+    "cita": "Las disposiciones de carácter laboral contenidas en esta Ley y en sus normas reglamentarias tendrán en todo caso el carácter de Derecho necesario mínimo indisponible, pudiendo ser mejoradas y desarrolladas en los convenios colectivos."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-ambito",
+   "ideas": {
+    "b": "t8-convenio-rebaja",
+    "c": "t8-convenio-rebaja",
+    "d": "t8-convenio-rebaja"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p005",
+   "materia": 8,
+   "tema": "definiciones",
+   "enunciado": "Según el artículo 4 de la Ley 31/1995, se entenderá como «equipo de trabajo»:",
+   "opciones": {
+    "a": "Cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo.",
+    "b": "Cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de uno o varios riesgos.",
+    "c": "Las características generales de los locales, instalaciones, equipos y productos del centro.",
+    "d": "El uniforme facilitado por la empresa."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 4.6.º.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+    "cita": "Se entenderá como «equipo de trabajo» cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-definiciones",
+   "ideas": {
+    "b": "t8-epi-vs-equipo-trabajo",
+    "c": "t8-epi-vs-condicion",
+    "d": "t8-epi-uniforme"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p006",
+   "materia": 8,
+   "tema": "definiciones",
+   "enunciado": "Según el artículo 4 de la Ley 31/1995, para calificar un riesgo desde el punto de vista de su gravedad se valorarán conjuntamente:",
+   "opciones": {
+    "a": "La probabilidad de que se produzca el daño y la severidad del mismo.",
+    "b": "Solo la probabilidad de que se produzca el daño.",
+    "c": "El número de trabajadores expuestos y el coste de las medidas.",
+    "d": "La duración de la exposición y la edad del trabajador."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 4.2.º: probabilidad y severidad.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+    "cita": "Para calificar un riesgo desde el punto de vista de su gravedad, se valorarán conjuntamente la probabilidad de que se produzca el daño y la severidad del mismo."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-definiciones",
+   "ideas": {
+    "b": "t8-gravedad-solo-probabilidad",
+    "c": "t8-gravedad-solo-probabilidad",
+    "d": "t8-gravedad-solo-probabilidad"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p007",
+   "materia": 8,
+   "tema": "definiciones",
+   "enunciado": "Según el artículo 4 de la Ley 31/1995, en caso de exposición a agentes susceptibles de causar daños graves, existe riesgo grave e inminente cuando sea probable racionalmente que se materialice en un futuro inmediato una exposición de la que puedan derivarse daños graves:",
+   "opciones": {
+    "a": "Aun cuando éstos no se manifiesten de forma inmediata.",
+    "b": "Solo si los daños se manifiestan de forma inmediata.",
+    "c": "Solo si la exposición ya ha causado una enfermedad profesional.",
+    "d": "Solo si lo declara la autoridad sanitaria."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 4.4.º, segundo párrafo.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+    "cita": "se considerará que existe un riesgo grave e inminente cuando sea probable racionalmente que se materialice en un futuro inmediato una exposición a dichos agentes de la que puedan derivarse daños graves para la salud, aun cuando éstos no se manifiesten de forma inmediata."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-definiciones",
+   "ideas": {
+    "b": "t8-inminente-dano-inmediato",
+    "c": "t8-inminente-dano-inmediato",
+    "d": "t8-inminente-dano-inmediato"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p008",
+   "materia": 8,
+   "tema": "definiciones",
+   "enunciado": "Según el artículo 4 de la Ley 31/1995, se entenderá por «prevención»:",
+   "opciones": {
+    "a": "El conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa con el fin de evitar o disminuir los riesgos derivados del trabajo.",
+    "b": "Las medidas adoptadas tras un accidente para evitar que se repita.",
+    "c": "La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo.",
+    "d": "Las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 4.1.º.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+    "cita": "Se entenderá por «prevención» el conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa con el fin de evitar o disminuir los riesgos derivados del trabajo."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-definiciones",
+   "ideas": {
+    "b": "t8-prevencion-tras-accidente",
+    "c": "t8-gravedad-solo-probabilidad",
+    "d": "t8-prevencion-tras-accidente"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p009",
+   "materia": 8,
+   "tema": "politica",
+   "enunciado": "Según la Ley 31/1995, cuando la Inspección de Trabajo y Seguridad Social comprueba una infracción en materia de prevención:",
+   "opciones": {
+    "a": "Propone a la autoridad laboral competente la sanción correspondiente.",
+    "b": "Impone directamente la sanción.",
+    "c": "Lo comunica al Instituto Nacional de Seguridad e Higiene en el Trabajo para que sancione.",
+    "d": "Lo traslada al comité de seguridad y salud para que decida."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 9.1.a): propone la sanción.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "9.1.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a9",
+    "cita": "proponiendo a la autoridad laboral competente la sanción correspondiente, cuando comprobase una infracción a la normativa sobre prevención de riesgos laborales"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-politica",
+   "ideas": {
+    "b": "t8-inspeccion-sanciona",
+    "c": "t8-inspeccion-sanciona",
+    "d": "t8-inspeccion-sanciona"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p010",
+   "materia": 8,
+   "tema": "politica",
+   "enunciado": "Según el artículo 9.1 de la Ley 31/1995, la Inspección de Trabajo y Seguridad Social puede ordenar la paralización inmediata de trabajos:",
+   "opciones": {
+    "a": "Cuando, a juicio del inspector, se advierta la existencia de riesgo grave e inminente para la seguridad o salud de los trabajadores.",
+    "b": "Solo con autorización judicial previa.",
+    "c": "Nunca: solo puede proponerla a la autoridad laboral.",
+    "d": "Solo si lo pide el comité de seguridad y salud."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 9.1.f).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "9.1.f)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a9",
+    "cita": "Ordenar la paralización inmediata de trabajos cuando, a juicio del inspector, se advierta la existencia de riesgo grave e inminente para la seguridad o salud de los trabajadores."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-politica",
+   "ideas": {
+    "b": "t8-inspeccion-otra",
+    "c": "t8-inspeccion-sanciona",
+    "d": "t8-paralizacion-quien"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p011",
+   "materia": 8,
+   "tema": "politica",
+   "enunciado": "Según la Ley 31/1995, el Instituto Nacional de Seguridad e Higiene en el Trabajo es:",
+   "opciones": {
+    "a": "El órgano científico técnico especializado de la Administración General del Estado.",
+    "b": "El órgano que vigila y sanciona el cumplimiento de la normativa de prevención.",
+    "c": "El órgano de participación de los sindicatos en cada empresa.",
+    "d": "El órgano que aprueba los reglamentos de prevención."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 8.1.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "8.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a8",
+    "cita": "El Instituto Nacional de Seguridad e Higiene en el Trabajo es el órgano científico técnico especializado de la Administración General del Estado"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-politica",
+   "ideas": {
+    "b": "t8-inspeccion-sanciona",
+    "c": "t8-reglamentos-sin-consulta",
+    "d": "t8-reglamentos-sin-consulta"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p012",
+   "materia": 8,
+   "tema": "principios",
+   "enunciado": "Según el artículo 15 de la Ley 31/1995, es un principio de la acción preventiva:",
+   "opciones": {
+    "a": "Evaluar los riesgos que no se puedan evitar.",
+    "b": "Evaluar los riesgos que se puedan evitar.",
+    "c": "Anteponer la protección individual a la colectiva.",
+    "d": "Adaptar la persona al trabajo."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 15.1.b).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "15.1.b)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+    "cita": "Evaluar los riesgos que no se puedan evitar."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-principios",
+   "ideas": {
+    "b": "t8-evaluar-evitables",
+    "c": "t8-individual-antes",
+    "d": "t8-adaptar-persona"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p013",
+   "materia": 8,
+   "tema": "principios",
+   "enunciado": "Según el artículo 15 de la Ley 31/1995, el empresario aplicará las medidas preventivas con arreglo, entre otros, al principio de:",
+   "opciones": {
+    "a": "Combatir los riesgos en su origen.",
+    "b": "Combatir los riesgos cuando produzcan efectos.",
+    "c": "Evitar únicamente los riesgos graves.",
+    "d": "Trasladar al trabajador el coste de los equipos de protección."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 15.1.c).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "15.1.c)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+    "cita": "Combatir los riesgos en su origen."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-principios",
+   "ideas": {
+    "b": "t8-adaptar-persona",
+    "c": "t8-evaluar-evitables",
+    "d": "t8-coste-trabajador"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p014",
+   "materia": 8,
+   "tema": "principios",
+   "enunciado": "Según el artículo 15 de la Ley 31/1995, la efectividad de las medidas preventivas:",
+   "opciones": {
+    "a": "Deberá prever las distracciones o imprudencias no temerarias que pudiera cometer el trabajador.",
+    "b": "No tiene que prever ninguna distracción del trabajador.",
+    "c": "Deberá prever también las imprudencias temerarias.",
+    "d": "Depende solo del cumplimiento de las instrucciones por el trabajador."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 15.4.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "15.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+    "cita": "La efectividad de las medidas preventivas deberá prever las distracciones o imprudencias no temerarias que pudiera cometer el trabajador."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-principios",
+   "ideas": {
+    "b": "t8-imprudencias",
+    "c": "t8-imprudencias",
+    "d": "t8-imprudencias"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p015",
+   "materia": 8,
+   "tema": "principios",
+   "enunciado": "Según el artículo 14 de la Ley 31/1995, el coste de las medidas relativas a la seguridad y la salud en el trabajo:",
+   "opciones": {
+    "a": "No deberá recaer en modo alguno sobre los trabajadores.",
+    "b": "Se repartirá a partes iguales entre empresario y trabajadores.",
+    "c": "Recaerá sobre los trabajadores cuando se trate de equipos de protección individual.",
+    "d": "Lo asumirá la mutua en todo caso."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 14.5.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "14.5",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a14",
+    "cita": "El coste de las medidas relativas a la seguridad y la salud en el trabajo no deberá recaer en modo alguno sobre los trabajadores."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-principios",
+   "ideas": {
+    "b": "t8-coste-trabajador",
+    "c": "t8-coste-trabajador",
+    "d": "t8-coste-trabajador"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p016",
+   "materia": 8,
+   "tema": "plan",
+   "enunciado": "Según el artículo 16.1 de la Ley 31/1995, el plan de prevención de riesgos laborales deberá incluir:",
+   "opciones": {
+    "a": "La estructura organizativa, las responsabilidades, las funciones, las prácticas, los procedimientos, los procesos y los recursos necesarios.",
+    "b": "Solo el calendario de las actividades formativas voluntarias.",
+    "c": "Únicamente la relación de delegados de Prevención.",
+    "d": "Solo los acuerdos del consejo de administración en la materia."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 16.1, segundo párrafo.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "16.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a16",
+    "cita": "Este plan de prevención de riesgos laborales deberá incluir la estructura organizativa, las responsabilidades, las funciones, las prácticas, los procedimientos, los procesos y los recursos necesarios para realizar la acción de prevención de riesgos en la empresa"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-plan",
+   "ideas": {
+    "b": "t8-plan-voluntario",
+    "c": "t8-plan-voluntario",
+    "d": "t8-plan-solo-direccion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p017",
+   "materia": 8,
+   "tema": "plan",
+   "enunciado": "Según el artículo 16.2 de la Ley 31/1995, los instrumentos esenciales para la gestión y aplicación del plan de prevención son:",
+   "opciones": {
+    "a": "La evaluación de riesgos laborales y la planificación de la actividad preventiva.",
+    "b": "La vigilancia de la salud y la entrega de equipos de protección individual.",
+    "c": "La formación y la información de los trabajadores.",
+    "d": "Las auditorías y las sanciones."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 16.2.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "16.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a16",
+    "cita": "Los instrumentos esenciales para la gestión y aplicación del plan de prevención de riesgos, que podrán ser llevados a cabo por fases de forma programada, son la evaluación de riesgos laborales y la planificación de la actividad preventiva"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-plan",
+   "ideas": {
+    "b": "t8-instrumentos-plan",
+    "c": "t8-instrumentos-plan",
+    "d": "t8-instrumentos-plan"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p018",
+   "materia": 8,
+   "tema": "plan",
+   "enunciado": "Según el artículo 17 de la Ley 31/1995, los equipos de protección individual deberán utilizarse:",
+   "opciones": {
+    "a": "Cuando los riesgos no se puedan evitar o no puedan limitarse suficientemente por medios técnicos de protección colectiva o por la organización del trabajo.",
+    "b": "Siempre, antes de cualquier otra medida.",
+    "c": "Solo cuando el trabajador lo pida.",
+    "d": "Solo en los puestos con riesgo biológico."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 17.2.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "17.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a17",
+    "cita": "Los equipos de protección individual deberán utilizarse cuando los riesgos no se puedan evitar o no puedan limitarse suficientemente por medios técnicos de protección colectiva o mediante medidas, métodos o procedimientos de organización del trabajo."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-plan",
+   "ideas": {
+    "b": "t8-individual-antes",
+    "c": "t8-incumplimiento-sin-consecuencia",
+    "d": "t8-individual-antes"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p019",
+   "materia": 8,
+   "tema": "derechos",
+   "enunciado": "Según el artículo 19 de la Ley 31/1995, la formación de los trabajadores en materia preventiva:",
+   "opciones": {
+    "a": "Deberá impartirse, siempre que sea posible, dentro de la jornada de trabajo, y su coste no recaerá en ningún caso sobre los trabajadores.",
+    "b": "Se impartirá fuera de la jornada, a cargo del trabajador.",
+    "c": "Es voluntaria para el empresario.",
+    "d": "Solo se da al inicio del contrato y nunca se repite."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 19.2.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "19.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a19",
+    "cita": "La formación a que se refiere el apartado anterior deberá impartirse, siempre que sea posible, dentro de la jornada de trabajo o, en su defecto, en otras horas pero con el descuento en aquélla del tiempo invertido en la misma."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-derechos",
+   "ideas": {
+    "b": "t8-formacion-fuera-jornada",
+    "c": "t8-plan-voluntario",
+    "d": "t8-formacion-fuera-jornada"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p020",
+   "materia": 8,
+   "tema": "derechos",
+   "enunciado": "Según el artículo 21 de la Ley 31/1995, cuando los representantes de los trabajadores acuerdan la paralización de la actividad por riesgo grave e inminente, la autoridad laboral:",
+   "opciones": {
+    "a": "Anulará o ratificará la paralización en el plazo de veinticuatro horas.",
+    "b": "Anulará o ratificará la paralización en el plazo de un mes.",
+    "c": "No interviene: solo decide el empresario.",
+    "d": "Debe pedir informe previo a la Inspección de Salud Pública."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 21.3.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "21.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a21",
+    "cita": "Tal acuerdo será comunicado de inmediato a la empresa y a la autoridad laboral, la cual, en el plazo de veinticuatro horas, anulará o ratificará la paralización acordada."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-derechos",
+   "ideas": {
+    "b": "t8-paralizacion-quien",
+    "c": "t8-paralizacion-quien",
+    "d": "t8-inspeccion-otra"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p021",
+   "materia": 8,
+   "tema": "derechos",
+   "enunciado": "Según el artículo 29 de la Ley 31/1995, el incumplimiento por el personal estatutario de sus obligaciones en materia de prevención:",
+   "opciones": {
+    "a": "Podrá constituir falta conforme a su régimen disciplinario.",
+    "b": "No tiene ninguna consecuencia, porque las obligaciones son del empresario.",
+    "c": "Solo tiene consecuencias si causa un accidente.",
+    "d": "Se sanciona por la Inspección de Trabajo directamente."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 29.3.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "29.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a29",
+    "cita": "o de falta, en su caso, conforme a lo establecido en la correspondiente normativa sobre régimen disciplinario de los funcionarios públicos o del personal estatutario al servicio de las Administraciones públicas."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-derechos",
+   "ideas": {
+    "b": "t8-incumplimiento-sin-consecuencia",
+    "c": "t8-incumplimiento-sin-consecuencia",
+    "d": "t8-inspeccion-sanciona"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p022",
+   "materia": 8,
+   "tema": "vigilancia",
+   "enunciado": "Según el artículo 22 de la Ley 31/1995, la vigilancia de la salud de los trabajadores:",
+   "opciones": {
+    "a": "Es voluntaria, salvo los supuestos exceptuados, previo informe de los representantes de los trabajadores.",
+    "b": "Es voluntaria sin ninguna excepción.",
+    "c": "Es obligatoria en todo caso.",
+    "d": "Es obligatoria solo cuando lo decida el empresario."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 22.1.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "22.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+    "cita": "Esta vigilancia sólo podrá llevarse a cabo cuando el trabajador preste su consentimiento. De este carácter voluntario sólo se exceptuarán, previo informe de los representantes de los trabajadores"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-vigilancia",
+   "ideas": {
+    "b": "t8-vigilancia-sin-excepcion",
+    "c": "t8-vigilancia-sin-excepcion",
+    "d": "t8-vigilancia-sin-excepcion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p023",
+   "materia": 8,
+   "tema": "vigilancia",
+   "enunciado": "Según el artículo 22 de la Ley 31/1995, el empresario será informado, respecto de los reconocimientos:",
+   "opciones": {
+    "a": "De las conclusiones relativas a la aptitud del trabajador para el puesto o a la necesidad de mejorar las medidas de protección.",
+    "b": "De toda la información médica de carácter personal.",
+    "c": "Del diagnóstico de cada trabajador, sin necesidad de consentimiento.",
+    "d": "De nada en absoluto."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 22.4, tercer párrafo.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "22.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+    "cita": "el empresario y las personas u órganos con responsabilidades en materia de prevención serán informados de las conclusiones que se deriven de los reconocimientos efectuados en relación con la aptitud del trabajador para el desempeño del puesto de trabajo"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-vigilancia",
+   "ideas": {
+    "b": "t8-empresario-datos",
+    "c": "t8-empresario-datos",
+    "d": "t8-empresario-datos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p024",
+   "materia": 8,
+   "tema": "vigilancia",
+   "enunciado": "Según el artículo 22 de la Ley 31/1995, las medidas de vigilancia y control de la salud se llevarán a cabo por:",
+   "opciones": {
+    "a": "Personal sanitario con competencia técnica, formación y capacidad acreditada.",
+    "b": "Cualquier profesional sanitario del centro.",
+    "c": "El mando intermedio de cada unidad.",
+    "d": "Los delegados de Prevención."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 22.6.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "22.6",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+    "cita": "Las medidas de vigilancia y control de la salud de los trabajadores se llevarán a cabo por personal sanitario con competencia técnica, formación y capacidad acreditada."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-vigilancia",
+   "ideas": {
+    "b": "t8-vigilancia-quien",
+    "c": "t8-vigilancia-quien",
+    "d": "t8-vigilancia-quien"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p025",
+   "materia": 8,
+   "tema": "vigilancia",
+   "enunciado": "Según el artículo 22 de la Ley 31/1995, los datos relativos a la vigilancia de la salud de los trabajadores:",
+   "opciones": {
+    "a": "No podrán ser usados con fines discriminatorios ni en perjuicio del trabajador.",
+    "b": "Pueden usarse para decidir despidos por ineptitud.",
+    "c": "Son públicos dentro de la empresa.",
+    "d": "Se entregan íntegros al empresario."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 22.4.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "22.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a22",
+    "cita": "Los datos relativos a la vigilancia de la salud de los trabajadores no podrán ser usados con fines discriminatorios ni en perjuicio del trabajador."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-vigilancia",
+   "ideas": {
+    "b": "t8-vigilancia-intimidad",
+    "c": "t8-vigilancia-intimidad",
+    "d": "t8-empresario-datos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p026",
+   "materia": 8,
+   "tema": "acuerdo-scs",
+   "enunciado": "Según el Acuerdo Marco en salud laboral del Servicio Cántabro de Salud, se constituirá un Comité de Seguridad y Salud:",
+   "opciones": {
+    "a": "En las Gerencias que cuenten con 50 o más trabajadores.",
+    "b": "En cada centro de salud, sea cual sea su plantilla.",
+    "c": "Solo en el Hospital Universitario Marqués de Valdecilla.",
+    "d": "En las Gerencias que cuenten con 500 o más trabajadores."
+   },
+   "correcta": "a",
+   "explicacion": "Apartado 18.2 del Acuerdo Marco.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "AMSL",
+    "articulo": "18.2",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+    "cita": "Se constituirá un Comité de Seguridad y Salud en las Gerencias que cuenten con 50 o más trabajadores."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-acuerdo-scs",
+   "ideas": {
+    "b": "t8-amsl-comite",
+    "c": "t8-amsl-ambito",
+    "d": "t8-amsl-comite"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p027",
+   "materia": 8,
+   "tema": "acuerdo-scs",
+   "enunciado": "Según el Acuerdo Marco en salud laboral del Servicio Cántabro de Salud, los delegados de Prevención:",
+   "opciones": {
+    "a": "Son designados por las organizaciones sindicales presentes en las Juntas de Personal y el Comité de Empresa, en proporción a sus resultados electorales.",
+    "b": "Son elegidos directamente por los trabajadores de cada unidad en votación.",
+    "c": "Los nombra el director gerente de cada Gerencia.",
+    "d": "Deben ser siempre miembros de la Junta de Personal."
+   },
+   "correcta": "a",
+   "explicacion": "Apartado 17.2 del Acuerdo Marco.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "AMSL",
+    "articulo": "17.2",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+    "cita": "Los delegados de Prevención serán designados por las organizaciones sindicales presentes en los órganos de representación unitaria, Juntas de Personal y Comité de Empresa, en proporción directa a los resultados electorales de su elección en dichos órganos de representación."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-acuerdo-scs",
+   "ideas": {
+    "b": "t8-amsl-delegados",
+    "c": "t8-amsl-responsable",
+    "d": "t8-amsl-delegados"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t8-p028",
+   "materia": 8,
+   "tema": "acuerdo-scs",
+   "enunciado": "Según el Acuerdo Marco en salud laboral del Servicio Cántabro de Salud, la Comisión de Coordinación de Salud Laboral está presidida por:",
+   "opciones": {
+    "a": "El director gerente del Servicio Cántabro de Salud, o persona en quien delegue.",
+    "b": "El consejero competente en materia de sanidad.",
+    "c": "El responsable del servicio de prevención de Valdecilla.",
+    "d": "Un delegado de Prevención elegido por la propia Comisión."
+   },
+   "correcta": "a",
+   "explicacion": "Apartado 7.2 del Acuerdo Marco.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "AMSL",
+    "articulo": "7.2",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=113316",
+    "cita": "La Comisión de Coordinación de Salud Laboral estará presidida por el director gerente del Servicio Cántabro de Salud, o persona en quien delegue."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t8-acuerdo-scs",
+   "ideas": {
+    "b": "t8-amsl-organos",
+    "c": "t8-amsl-organos",
+    "d": "t8-amsl-delegados"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 8. Cita comprobada contra el texto consolidado el 2026-12-02."
+  }
+ ]
+}
