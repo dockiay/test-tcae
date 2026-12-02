@@ -731,11 +731,35 @@
     if (!p) return finPractica(s);
     if (p.ej) return pintarEjercicio(s, p, recien);
     const elegida = s.resp[p.id], corregida = elegida != null, hechas = Object.keys(s.resp).length, o = ordenDe(p);
+    // Una extensión (App.alElegir) puede pedir algo entre elegir y corregir (la seguridad, por ejemplo):
+    // mientras tanto la opción queda marcada, se puede cambiar y la barra de abajo es la de la extensión.
+    const eligiendo = !corregida && s.eligiendo && s.eligiendo.id === p.id ? s.eligiendo : null;
     const elegir = k => {
+      if (s.resp[p.id]) return;
+      if (eligiendo) { eligiendo.k = k; return pintarPractica(s, true); }
+      for (const fn of ALELEGIR) {
+        const nuevo = { id: p.id, k };
+        const confirmar = () => { if (s.eligiendo === nuevo && sesion === s) { s.eligiendo = null; corregir(nuevo.k); } };
+        let x = null;
+        try { x = fn({ p, modo: s.modo, sesion: s, confirmar }); } catch (e) { console.error(e); }
+        if (x && x.barra) { s.eligiendo = Object.assign(nuevo, { barra: x.barra, teclas: x.teclas || {} }); return pintarPractica(s, true); }
+      }
+      corregir(k);
+    };
+    const corregir = k => {
       if (s.resp[p.id]) return;
       s.resp[p.id] = k;
       const ok = k === p.correcta; if (ok) s.aciertos++;
       registrar(p, ok);
+      if (ok) for (const fn of ALACERTAR) {
+        // La extensión pinta en contenedor, debajo de la corrección. Con { retener: true } no se puede
+        // continuar hasta que llame a liberar().
+        const extra = { id: p.id, contenedor: h("div", { class: "al-acertar" }), libre: true };
+        const liberar = () => { if (s.extra === extra && !extra.libre) { extra.libre = true; if (sesion === s) pintarPractica(s, true); } };
+        let x = null;
+        try { x = fn({ p, modo: s.modo, sesion: s, orden: o, contenedor: extra.contenedor, liberar }); } catch (e) { console.error(e); }
+        if (x) { extra.libre = !x.retener; s.extra = extra; break; }
+      }
       if (!ok && ALFALLAR.length) {
         const contenedor = h("div", { class: "al-fallar" });
         const continuar = () => { if (s.pendiente === p.id) { s.pendiente = null; s.contenedor = null; s.sinPregunta = false; s.botonPendiente = null; if (sesion === s) pintarPractica(s, true); } };
@@ -751,7 +775,8 @@
       }
       trasResponder(s, ok);
     };
-    const seguir = () => { if (s.resp[p.id] && s.pendiente !== p.id) { s.i++; guardarEnCurso(s); pintarPractica(s); } };
+    const extra = corregida && s.extra && s.extra.id === p.id ? s.extra : null, retenida = !!extra && !extra.libre;
+    const seguir = () => { if (s.resp[p.id] && s.pendiente !== p.id && !retenida) { s.extra = null; s.i++; guardarEnCurso(s); pintarPractica(s); } };
     const acerto = corregida && elegida === p.correcta;
     // Una extensión (App.alFallar) se ha quedado el turno tras el fallo: pinta su bloque y, cuando
     // llame a continuar(), se muestra la corrección de siempre.
@@ -766,10 +791,12 @@
       atras: { texto: "Terminar", icono: false, accion: () => hechas ? finPractica(s) : (sesion = null, cerrarEnCurso(s), location.hash = s.vuelta, ruta()) },
       feedback: corregida ? { ok: acerto, titulo: acerto ? (s.frase || "¡Correcto!") : "No es esa",
         detalle: acerto ? (s.seguidas >= 3 ? `${s.seguidas} aciertos seguidos` : null) : `La correcta es la ${letraVista(p, p.correcta, o)}. Lee la explicación.` } : null,
-      barra: [h("button", { class: "boton" + (corregida ? (acerto ? " verde" : " rojo") : ""), disabled: !corregida, onclick: seguir }, corregida ? (s.i < n - 1 ? "Continuar" : "Ver resultado") : "Elige una respuesta")],
-      teclas: { ...teclasOpciones(o, elegir), enter: seguir, arrowright: seguir } },
+      barra: eligiendo ? eligiendo.barra : [h("button", { class: "boton" + (corregida ? (acerto ? " verde" : " rojo") : ""), disabled: !corregida || retenida, onclick: seguir },
+        retenida ? "Responde para continuar" : corregida ? (s.i < n - 1 ? "Continuar" : "Ver resultado") : "Elige una respuesta")],
+      // Con la opción marcada y la barra de la extensión, las letras cambian de opción y el resto de teclas son suyas.
+      teclas: eligiendo ? Object.assign({}, ...o.map((k, i) => ({ ["abcd"[i]]: () => elegir(k) })), eligiendo.teclas) : { ...teclasOpciones(o, elegir), enter: seguir, arrowright: seguir } },
       avance(`Pregunta ${s.i + 1} de ${n}`, `${plural(s.aciertos, "acierto", "aciertos")} · ${plural(hechas - s.aciertos, "fallo", "fallos")}`, s.i + (corregida ? 1 : 0), n),
-      pregunta(p, elegida, corregida, elegir, recien, o));
+      pregunta(p, eligiendo ? eligiendo.k : elegida, corregida, elegir, recien, o), extra ? extra.contenedor : null);
   }
   // Ejercicio que no es tipo test (camino-ejercicios.js): p.ej = { crear(op), cabecera(), explicar(r), alResponder(ok) }.
   // Se guarda como si fuera una pregunta: s.resp[p.id] = p.correcta si acierta y otra letra si falla.
@@ -1110,7 +1137,7 @@
 
   // ---------- Rutas ----------
   let sesion = null;
-  const RUTAS = {}, INICIO = { destacado: [], arriba: [], practicar: [], abajo: [] }, LATERAL = [], ALFALLAR = [];
+  const RUTAS = {}, INICIO = { destacado: [], arriba: [], practicar: [], abajo: [] }, LATERAL = [], ALFALLAR = [], ALELEGIR = [], ALACERTAR = [];
   function extrasInicio(lugar) {
     return INICIO[lugar].map(fn => { try { return fn(); } catch (e) { console.error(e); return null; } });
   }
@@ -1173,6 +1200,12 @@
     // devuelve true si se queda el turno; entonces pinta en contenedor y llama a continuar() para ver la corrección.
     // Mientras tanto puede dejar en pantalla solo su bloque (ocultarPregunta) y poner el botón de la barra (boton).
     alFallar(fn) { ALFALLAR.push(fn); },
+    // Al elegir una opción en práctica, antes de corregir: fn({ p, modo, sesion, confirmar }) devuelve { barra, teclas }
+    // si quiere preguntar algo antes (los nodos de la barra de abajo y sus teclas) y llama a confirmar() para corregir.
+    alElegir(fn) { ALELEGIR.push(fn); },
+    // Tras un acierto en práctica: fn({ p, modo, sesion, orden, contenedor, liberar }) pinta en contenedor (sale bajo la
+    // corrección) y devuelve {} o { retener: true }; con retener no se puede continuar hasta que llame a liberar().
+    alAcertar(fn) { ALACERTAR.push(fn); },
     // Ejercicios que no son preguntas del banco: fn(id) devuelve el objeto que va en la lista de practicar (con p.ej) o null.
     items(fn) { ITEMS.push(fn); },
     registrar,
