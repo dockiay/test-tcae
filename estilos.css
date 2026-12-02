@@ -1,4 +1,4 @@
-/* Estilo propio "Carretera": colores vivos de señal de tráfico, tarjetas y botones con relieve
+/* Estilo propio "Planta": paleta sanitaria (verde azulado de uniforme y pasillo de hospital), tarjetas y botones con relieve
    que se hunden al pulsarlos, tipografía redondeada y respuestas con animación y sonido.
    Mantiene objetivos táctiles de 44 px, modo oscuro, áreas seguras, contraste AA y "reducir movimiento". */
 @font-face {
@@ -7,36 +7,36 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 :root {
-  --fondo: #f4f6fb; --celda: #ffffff; --celda-pulsada: #eef2fa; --borde: #dfe4ee; --relleno: #eef1f7; --relleno-fuerte: #e1e6f0;
-  --texto: #1b2232; --texto2: #5f6b84; --texto3: #8a94aa; --separador: #e4e8f0;
-  --tinte: #2563eb; --tinte-borde: #1a46b0; --tinte-texto: #1d4ed8; --tinte-suave: #e8efff; --sobre-tinte: #ffffff;
+  --fondo: #f2f7f7; --celda: #ffffff; --celda-pulsada: #eaf3f3; --borde: #d8e4e5; --relleno: #ebf2f3; --relleno-fuerte: #dbe6e8;
+  --texto: #15262b; --texto2: #546a70; --texto3: #81959a; --separador: #e0eaeb;
+  --tinte: #0b7a82; --tinte-borde: #065a60; --tinte-texto: #076b73; --tinte-suave: #daf1f0; --sobre-tinte: #ffffff;
   --verde: #12943f; --verde-borde: #0c6e2e; --verde-texto: #136c33; --verde-suave: #e3f7e9; --verde-claro: #58d68d;
   --rojo: #dc2f37; --rojo-borde: #a8222a; --rojo-texto: #b4232b; --rojo-suave: #fde7e8;
   --ambar: #f5a000; --ambar-borde: #c98300; --ambar-texto: #7a4b00; --ambar-suave: #fff1d6;
   --violeta: #7c3aed; --violeta-borde: #5b21b6; --naranja: #ea6a0a; --naranja-borde: #b65105; --naranja-texto: #9a4204; --naranja-suave: #ffeddc;
-  --gris: #6b7690; --gris-borde: #4f5970;
-  --barra: rgba(244,246,251,.88); --sombra: 0 18px 50px rgba(20,30,60,.22); --segmento: #ffffff;
+  --gris: #64787d; --gris-borde: #4a5c61;
+  --barra: rgba(242,247,247,.88); --sombra: 0 18px 50px rgba(10,40,45,.22); --segmento: #ffffff;
   --radio: 16px; --margen: 16px; --relieve: 4px;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --fondo: #10141c; --celda: #1a2030; --celda-pulsada: #222a3d; --borde: #2c3549; --relleno: #232b3d; --relleno-fuerte: #2e374c;
-    --texto: #f1f4fa; --texto2: #a4afc6; --texto3: #7a859c; --separador: #2a3245;
-    --tinte-texto: #7aa7ff; --tinte-suave: #1b2a4d; --verde-texto: #5ee08f; --verde-suave: #143322; --rojo-texto: #ff8a8f; --rojo-suave: #3b1a1f;
+    --fondo: #0c1517; --celda: #152328; --celda-pulsada: #1c2e34; --borde: #263a40; --relleno: #1d2f35; --relleno-fuerte: #283d44;
+    --texto: #eef6f6; --texto2: #9db4b9; --texto3: #768d92; --separador: #233539;
+    --tinte-texto: #5fd3cb; --tinte-suave: #10393c; --verde-texto: #5ee08f; --verde-suave: #143322; --rojo-texto: #ff8a8f; --rojo-suave: #3b1a1f;
     --ambar-texto: #ffc95c; --ambar-suave: #3a2c0f; --naranja-texto: #ffa463; --naranja-suave: #3a2412;
-    --tinte-borde: #163a92; --verde-borde: #0a5a26; --rojo-borde: #8a1b22;
-    --barra: rgba(16,20,28,.88); --sombra: 0 18px 50px rgba(0,0,0,.6); --segmento: #3a4560;
+    --tinte-borde: #05454a; --verde-borde: #0a5a26; --rojo-borde: #8a1b22;
+    --barra: rgba(12,21,23,.88); --sombra: 0 18px 50px rgba(0,0,0,.6); --segmento: #33494f;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --fondo: #10141c; --celda: #1a2030; --celda-pulsada: #222a3d; --borde: #2c3549; --relleno: #232b3d; --relleno-fuerte: #2e374c;
-  --texto: #f1f4fa; --texto2: #a4afc6; --texto3: #7a859c; --separador: #2a3245;
-  --tinte-texto: #7aa7ff; --tinte-suave: #1b2a4d; --verde-texto: #5ee08f; --verde-suave: #143322; --rojo-texto: #ff8a8f; --rojo-suave: #3b1a1f;
+  --fondo: #0c1517; --celda: #152328; --celda-pulsada: #1c2e34; --borde: #263a40; --relleno: #1d2f35; --relleno-fuerte: #283d44;
+  --texto: #eef6f6; --texto2: #9db4b9; --texto3: #768d92; --separador: #233539;
+  --tinte-texto: #5fd3cb; --tinte-suave: #10393c; --verde-texto: #5ee08f; --verde-suave: #143322; --rojo-texto: #ff8a8f; --rojo-suave: #3b1a1f;
   --ambar-texto: #ffc95c; --ambar-suave: #3a2c0f; --naranja-texto: #ffa463; --naranja-suave: #3a2412;
-  --tinte-borde: #163a92; --verde-borde: #0a5a26; --rojo-borde: #8a1b22;
-  --barra: rgba(16,20,28,.88); --sombra: 0 18px 50px rgba(0,0,0,.6); --segmento: #3a4560;
+  --tinte-borde: #05454a; --verde-borde: #0a5a26; --rojo-borde: #8a1b22;
+  --barra: rgba(12,21,23,.88); --sombra: 0 18px 50px rgba(0,0,0,.6); --segmento: #33494f;
   color-scheme: dark;
 }
 

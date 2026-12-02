@@ -1,0 +1,866 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del piloto del tema 1. Se moverán a preguntas/ cuando el validador de la fase 1 admita CE y EAC. Las oficiales del tema 1 se etiquetarán con estas subdestrezas e ideas cuando esté su texto.",
+ "normativa_consultada": {
+  "CE": {
+   "ref": "BOE-A-1978-31229",
+   "ultima_actualizacion": "2024-02-17"
+  },
+  "EAC": {
+   "ref": "BOE-A-1982-635",
+   "ultima_actualizacion": "2021-03-25"
+  }
+ },
+ "preguntas": [
+  {
+   "id": "t1-p001",
+   "materia": 1,
+   "tema": "estructura",
+   "enunciado": "La Constitución Española de 1978 se estructura en:",
+   "opciones": {
+    "a": "Un Título Preliminar y diez títulos.",
+    "b": "Once títulos numerados, el primero de los cuales es el Título Preliminar.",
+    "c": "Un Título Preliminar y nueve títulos.",
+    "d": "Diez títulos, el primero de los cuales trata de la Corona."
+   },
+   "correcta": "a",
+   "explicacion": "Título Preliminar sin número y después los títulos I a X.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CE",
+    "articulo": "Título X",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#tx",
+    "cita": "TÍTULO X De la reforma constitucional"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-estructura",
+   "ideas": {
+    "b": "t1-preliminar-numerado",
+    "c": "t1-preliminar-numerado",
+    "d": "t1-orden-titulos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p002",
+   "materia": 1,
+   "tema": "estructura",
+   "enunciado": "Las secciones «De los derechos fundamentales y de las libertades públicas» y «De los derechos y deberes de los ciudadanos» se encuentran en:",
+   "opciones": {
+    "a": "El capítulo segundo del Título I.",
+    "b": "El capítulo primero del Título I.",
+    "c": "El capítulo tercero del Título I.",
+    "d": "Dos capítulos distintos del Título I."
+   },
+   "correcta": "a",
+   "explicacion": "Las dos secciones dividen el capítulo segundo, «Derechos y libertades».",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CE",
+    "articulo": "Título I, capítulo II",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#csegundo",
+    "cita": "CAPÍTULO SEGUNDO Derechos y libertades"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-estructura",
+   "ideas": {
+    "b": "t1-capitulos-titulo-i",
+    "c": "t1-capitulos-titulo-i",
+    "d": "t1-seccion-es-capitulo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p003",
+   "materia": 1,
+   "tema": "preliminar",
+   "enunciado": "Según el artículo 1.1 de la Constitución, son valores superiores del ordenamiento jurídico:",
+   "opciones": {
+    "a": "La libertad, la justicia, la igualdad y el pluralismo político.",
+    "b": "La libertad, la justicia, la igualdad y la seguridad jurídica.",
+    "c": "La dignidad, la libertad, la igualdad y el pluralismo político.",
+    "d": "La libertad, la igualdad, la solidaridad y el pluralismo político."
+   },
+   "correcta": "a",
+   "explicacion": "Libertad, justicia, igualdad y pluralismo político.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CE",
+    "articulo": "1.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1",
+    "cita": "España se constituye en un Estado social y democrático de Derecho, que propugna como valores superiores de su ordenamiento jurídico la libertad, la justicia, la igualdad y el pluralismo político."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-preliminar",
+   "ideas": {
+    "b": "t1-seguridad-juridica-como-valor",
+    "c": "t1-dignidad-como-valor",
+    "d": "t1-solidaridad-como-valor"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p004",
+   "materia": 1,
+   "tema": "preliminar",
+   "enunciado": "Según la Constitución, la soberanía nacional reside en:",
+   "opciones": {
+    "a": "El pueblo español.",
+    "b": "Las Cortes Generales.",
+    "c": "El Rey, como Jefe del Estado.",
+    "d": "La Nación española."
+   },
+   "correcta": "a",
+   "explicacion": "Reside en el pueblo español, del que emanan los poderes del Estado.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CE",
+    "articulo": "1.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1",
+    "cita": "La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-preliminar",
+   "ideas": {
+    "b": "t1-soberania-en-un-organo",
+    "c": "t1-soberania-en-un-organo",
+    "d": "t1-nacion-y-pueblo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p005",
+   "materia": 1,
+   "tema": "preliminar",
+   "enunciado": "La forma política del Estado español es:",
+   "opciones": {
+    "a": "La Monarquía parlamentaria.",
+    "b": "El Estado social y democrático de Derecho.",
+    "c": "La Monarquía constitucional.",
+    "d": "El Estado autonómico."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 1.3: Monarquía parlamentaria.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CE",
+    "articulo": "1.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1",
+    "cita": "La forma política del Estado español es la Monarquía parlamentaria."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-preliminar",
+   "ideas": {
+    "b": "t1-forma-politica",
+    "c": "t1-forma-politica",
+    "d": "t1-forma-politica"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p006",
+   "materia": 1,
+   "tema": "preliminar",
+   "enunciado": "El artículo 9.3 de la Constitución garantiza la irretroactividad de:",
+   "opciones": {
+    "a": "Las disposiciones sancionadoras no favorables o restrictivas de derechos individuales.",
+    "b": "Todas las normas, sin excepción.",
+    "c": "Solo las leyes penales.",
+    "d": "Las disposiciones sancionadoras favorables."
+   },
+   "correcta": "a",
+   "explicacion": "Solo lo sancionador desfavorable y lo restrictivo de derechos individuales.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CE",
+    "articulo": "9.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9",
+    "cita": "La Constitución garantiza el principio de legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-preliminar",
+   "ideas": {
+    "b": "t1-irretroactividad-total",
+    "c": "t1-irretroactividad-solo-penal",
+    "d": "t1-irretroactividad-invertida"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p007",
+   "materia": 1,
+   "tema": "derechos",
+   "enunciado": "El derecho a la protección de la salud se reconoce en la Constitución:",
+   "opciones": {
+    "a": "En el capítulo III del Título I, entre los principios rectores de la política social y económica.",
+    "b": "En la sección 1.ª del capítulo II del Título I, como derecho fundamental.",
+    "c": "En la sección 2.ª del capítulo II del Título I, entre los derechos y deberes de los ciudadanos.",
+    "d": "En el Título VIII, al repartir las competencias de sanidad."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 43, capítulo III: principio rector.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CE",
+    "articulo": "43.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a43",
+    "cita": "Se reconoce el derecho a la protección de la salud."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-derechos",
+   "ideas": {
+    "b": "t1-derecho-por-nombre",
+    "c": "t1-derecho-por-nombre",
+    "d": "t1-salud-como-competencia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p008",
+   "materia": 1,
+   "tema": "derechos",
+   "enunciado": "¿Cuál de estos derechos es un derecho fundamental de la sección 1.ª del capítulo II del Título I?",
+   "opciones": {
+    "a": "El derecho a la huelga.",
+    "b": "El derecho al trabajo.",
+    "c": "El derecho a la protección de la salud.",
+    "d": "El derecho a una vivienda digna."
+   },
+   "correcta": "a",
+   "explicacion": "La huelga está en el 28.2, dentro de la sección 1.ª.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CE",
+    "articulo": "28.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a28",
+    "cita": "Se reconoce el derecho a la huelga de los trabajadores para la defensa de sus intereses."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-derechos",
+   "ideas": {
+    "b": "t1-confunde-seccion-1-y-2",
+    "c": "t1-derecho-por-nombre",
+    "d": "t1-derecho-por-nombre"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p009",
+   "materia": 1,
+   "tema": "derechos",
+   "enunciado": "El derecho a la huelga de los trabajadores para la defensa de sus intereses se reconoce:",
+   "opciones": {
+    "a": "En la sección 1.ª del capítulo II del Título I.",
+    "b": "En la sección 2.ª del capítulo II del Título I, junto al derecho al trabajo.",
+    "c": "En el capítulo III del Título I, entre los principios rectores.",
+    "d": "En el artículo 37, junto a la negociación colectiva."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 28.2, sección 1.ª.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CE",
+    "articulo": "28.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a28",
+    "cita": "Se reconoce el derecho a la huelga de los trabajadores para la defensa de sus intereses."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-derechos",
+   "ideas": {
+    "b": "t1-huelga-con-trabajo",
+    "c": "t1-derecho-por-nombre",
+    "d": "t1-huelga-con-trabajo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p010",
+   "materia": 1,
+   "tema": "derechos",
+   "enunciado": "Según el artículo 43.2 de la Constitución, organizar y tutelar la salud pública compete:",
+   "opciones": {
+    "a": "A los poderes públicos.",
+    "b": "Al Ministerio de Sanidad.",
+    "c": "Exclusivamente a las comunidades autónomas.",
+    "d": "Al régimen público de Seguridad Social."
+   },
+   "correcta": "a",
+   "explicacion": "Compete a los poderes públicos, con medidas preventivas y prestaciones y servicios.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CE",
+    "articulo": "43.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a43",
+    "cita": "Compete a los poderes públicos organizar y tutelar la salud pública a través de medidas preventivas y de las prestaciones y servicios necesarios."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-derechos",
+   "ideas": {
+    "b": "t1-salud-solo-un-nivel",
+    "c": "t1-salud-solo-un-nivel",
+    "d": "t1-confunde-43-y-41"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p011",
+   "materia": 1,
+   "tema": "derechos",
+   "enunciado": "El derecho a la educación se reconoce en la Constitución:",
+   "opciones": {
+    "a": "En el artículo 27, dentro de la sección 1.ª, como derecho fundamental.",
+    "b": "En el capítulo III, como principio rector, igual que la salud.",
+    "c": "En el artículo 43, junto a la educación sanitaria.",
+    "d": "En la sección 2.ª, junto al derecho al trabajo."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 27, sección 1.ª.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CE",
+    "articulo": "27.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27",
+    "cita": "Todos tienen el derecho a la educación."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-derechos",
+   "ideas": {
+    "b": "t1-educacion-principio-rector",
+    "c": "t1-educacion-principio-rector",
+    "d": "t1-confunde-seccion-1-y-2"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p012",
+   "materia": 1,
+   "tema": "garantias",
+   "enunciado": "Según el artículo 53.2 de la Constitución, el recurso de amparo ante el Tribunal Constitucional protege:",
+   "opciones": {
+    "a": "El artículo 14, la sección 1.ª del capítulo II y la objeción de conciencia del artículo 30.",
+    "b": "Todos los derechos del Título I.",
+    "c": "Todos los derechos del capítulo II, en sus dos secciones.",
+    "d": "El artículo 14 y la sección 1.ª del capítulo II, pero no la objeción de conciencia."
+   },
+   "correcta": "a",
+   "explicacion": "Igualdad (14), sección 1.ª y objeción de conciencia (30).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CE",
+    "articulo": "53.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
+    "cita": "Cualquier ciudadano podrá recabar la tutela de las libertades y derechos reconocidos en el artículo 14 y la Sección primera del Capítulo segundo ante los Tribunales ordinarios por un procedimiento basado en los principios de preferencia y sumariedad y, en su caso, a través del recurso de amparo ante el Tribunal Constitucional. Este último recurso será aplicable a la objeción de conciencia reconocida en el artículo 30."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-garantias",
+   "ideas": {
+    "b": "t1-amparo-todo-titulo-i",
+    "c": "t1-amparo-todo-capitulo-ii",
+    "d": "t1-olvida-objecion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p013",
+   "materia": 1,
+   "tema": "garantias",
+   "enunciado": "Los principios reconocidos en el capítulo III del Título I:",
+   "opciones": {
+    "a": "Solo pueden alegarse ante la jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen.",
+    "b": "Pueden defenderse mediante recurso de amparo ante el Tribunal Constitucional.",
+    "c": "Solo pueden regularse por ley que respete su contenido esencial, y vinculan a todos los poderes públicos.",
+    "d": "No tienen ningún efecto jurídico."
+   },
+   "correcta": "a",
+   "explicacion": "Informan a los poderes públicos y se alegan según las leyes que los desarrollen.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CE",
+    "articulo": "53.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
+    "cita": "El reconocimiento, el respeto y la protección de los principios reconocidos en el Capítulo tercero informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos. Sólo podrán ser alegados ante la Jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-garantias",
+   "ideas": {
+    "b": "t1-amparo-todo-titulo-i",
+    "c": "t1-confunde-53-1-y-53-3",
+    "d": "t1-principios-sin-efecto"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p014",
+   "materia": 1,
+   "tema": "garantias",
+   "enunciado": "El Defensor del Pueblo es, según el artículo 54 de la Constitución:",
+   "opciones": {
+    "a": "Alto comisionado de las Cortes Generales.",
+    "b": "Alto comisionado del Gobierno.",
+    "c": "Un órgano del Tribunal Constitucional.",
+    "d": "Un órgano del Consejo General del Poder Judicial."
+   },
+   "correcta": "a",
+   "explicacion": "Alto comisionado de las Cortes Generales, que lo designan.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CE",
+    "articulo": "54",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54",
+    "cita": "Una ley orgánica regulará la institución del Defensor del Pueblo, como alto comisionado de las Cortes Generales, designado por éstas para la defensa de los derechos comprendidos en este Título"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-garantias",
+   "ideas": {
+    "b": "t1-defensor-no-de-cortes",
+    "c": "t1-defensor-no-de-cortes",
+    "d": "t1-defensor-no-de-cortes"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p015",
+   "materia": 1,
+   "tema": "territorial",
+   "enunciado": "Según el artículo 137 de la Constitución, el Estado se organiza territorialmente en:",
+   "opciones": {
+    "a": "Municipios, provincias y comunidades autónomas.",
+    "b": "Municipios, comarcas y comunidades autónomas.",
+    "c": "Comunidades autónomas y municipios.",
+    "d": "Comunidades autónomas, que son las únicas entidades con autonomía."
+   },
+   "correcta": "a",
+   "explicacion": "Municipios, provincias y comunidades autónomas, todas con autonomía.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CE",
+    "articulo": "137",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137",
+    "cita": "El Estado se organiza territorialmente en municipios, en provincias y en las Comunidades Autónomas que se constituyan. Todas estas entidades gozan de autonomía para la gestión de sus respectivos intereses."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-territorial",
+   "ideas": {
+    "b": "t1-comarca-constitucional",
+    "c": "t1-olvida-provincia",
+    "d": "t1-autonomia-solo-ccaa"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p016",
+   "materia": 1,
+   "tema": "territorial",
+   "enunciado": "Según el artículo 149.1.16.ª de la Constitución, es competencia exclusiva del Estado:",
+   "opciones": {
+    "a": "La sanidad exterior, las bases y coordinación general de la sanidad y la legislación sobre productos farmacéuticos.",
+    "b": "La sanidad e higiene.",
+    "c": "La gestión de la asistencia sanitaria de la Seguridad Social.",
+    "d": "Toda la sanidad, sin que las comunidades autónomas puedan asumir competencias en ella."
+   },
+   "correcta": "a",
+   "explicacion": "Sanidad exterior, bases y coordinación general, y legislación de productos farmacéuticos.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CE",
+    "articulo": "149.1.16.ª",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
+    "cita": "16.ª Sanidad exterior. Bases y coordinación general de la sanidad. Legislación sobre productos farmacéuticos."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-territorial",
+   "ideas": {
+    "b": "t1-confunde-148-y-149",
+    "c": "t1-gestion-es-estatal",
+    "d": "t1-sanidad-toda-estatal"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p017",
+   "materia": 1,
+   "tema": "territorial",
+   "enunciado": "Respecto de las relaciones entre comunidades autónomas, la Constitución establece que:",
+   "opciones": {
+    "a": "En ningún caso se admitirá la federación de comunidades autónomas.",
+    "b": "Pueden federarse con autorización de las Cortes Generales.",
+    "c": "Pueden federarse si lo prevén sus Estatutos.",
+    "d": "Los Estatutos de autonomía pueden reformarse sin intervención de las Cortes Generales."
+   },
+   "correcta": "a",
+   "explicacion": "La federación está prohibida en todo caso (145.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CE",
+    "articulo": "145.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a145",
+    "cita": "En ningún caso se admitirá la federación de Comunidades Autónomas."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-territorial",
+   "ideas": {
+    "b": "t1-ccaa-pueden-federarse",
+    "c": "t1-ccaa-pueden-federarse",
+    "d": "t1-estatuto-ley-autonomica"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p018",
+   "materia": 1,
+   "tema": "territorial",
+   "enunciado": "Según el artículo 147 de la Constitución, los Estatutos de autonomía:",
+   "opciones": {
+    "a": "Son la norma institucional básica de cada comunidad autónoma, dentro de los términos de la Constitución.",
+    "b": "Son leyes que aprueba y reforma el parlamento autonómico sin intervención de las Cortes.",
+    "c": "Prevalecen sobre la Constitución en el territorio de la comunidad.",
+    "d": "Son reglamentos que aprueba el Gobierno de la Nación."
+   },
+   "correcta": "a",
+   "explicacion": "Norma institucional básica, dentro de la Constitución.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CE",
+    "articulo": "147.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a147",
+    "cita": "Dentro de los términos de la presente Constitución, los Estatutos serán la norma institucional básica de cada Comunidad Autónoma"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-territorial",
+   "ideas": {
+    "b": "t1-estatuto-ley-autonomica",
+    "c": "t1-estatuto-sobre-ce",
+    "d": "t1-estatuto-ley-autonomica"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p019",
+   "materia": 1,
+   "tema": "eac_instituciones",
+   "enunciado": "Según el artículo 7 del Estatuto de Autonomía para Cantabria, las instituciones de autogobierno de la Comunidad Autónoma son:",
+   "opciones": {
+    "a": "El Parlamento, el Gobierno y el Presidente.",
+    "b": "La Asamblea Regional, la Diputación Regional y el Presidente.",
+    "c": "El Parlamento, el Gobierno, el Presidente y el Defensor del Pueblo Cántabro.",
+    "d": "El Parlamento, el Gobierno y el Tribunal Superior de Justicia de Cantabria."
+   },
+   "correcta": "a",
+   "explicacion": "Parlamento, Gobierno y Presidente (EAC 7.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EAC",
+    "articulo": "7.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a7",
+    "cita": "Los poderes de la Comunidad Autónoma de Cantabria se ejercerán a través de sus instituciones de autogobierno, que son el Parlamento, el Gobierno y el Presidente."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-eac-instituciones",
+   "ideas": {
+    "b": "t1-eac-nombres-antiguos",
+    "c": "t1-eac-defensor-institucion",
+    "d": "t1-eac-tsj-institucion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p020",
+   "materia": 1,
+   "tema": "eac_instituciones",
+   "enunciado": "El Presidente de la Comunidad Autónoma de Cantabria:",
+   "opciones": {
+    "a": "Es elegido por el Parlamento de entre sus miembros y nombrado por el Rey.",
+    "b": "Es elegido directamente por los ciudadanos en las elecciones autonómicas.",
+    "c": "Es elegido por el Parlamento y nombrado por el Presidente del Parlamento.",
+    "d": "Es nombrado por el Gobierno de la Nación."
+   },
+   "correcta": "a",
+   "explicacion": "Lo elige el Parlamento de entre sus miembros y lo nombra el Rey (EAC 17.3).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EAC",
+    "articulo": "17.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a17",
+    "cita": "El Presidente de la Comunidad Autónoma será elegido por el Parlamento de entre sus miembros y nombrado por el Rey."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-eac-instituciones",
+   "ideas": {
+    "b": "t1-presidente-eleccion-directa",
+    "c": "t1-presidente-nombramiento",
+    "d": "t1-presidente-nombramiento"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p021",
+   "materia": 1,
+   "tema": "eac_instituciones",
+   "enunciado": "Según el Estatuto de Autonomía para Cantabria, la moción de censura:",
+   "opciones": {
+    "a": "Requiere mayoría absoluta, la propone al menos el 15 % de los diputados y debe incluir un candidato a la Presidencia.",
+    "b": "Se aprueba por mayoría simple de los diputados.",
+    "c": "Basta con que la proponga el 15 % de los diputados, sin incluir candidato.",
+    "d": "Se aprueba por mayoría simple y debe incluir un candidato."
+   },
+   "correcta": "a",
+   "explicacion": "Mayoría absoluta, 15 % de los diputados y candidato alternativo (EAC 22.3).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EAC",
+    "articulo": "22.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a22",
+    "cita": "El Parlamento puede exigir la responsabilidad política del Presidente o del Gobierno mediante la adopción por mayoría absoluta de la moción de censura. Ésta habrá de ser propuesta, al menos, por un 15 por 100 de los Diputados y Diputadas y habrá de incluir un candidato o candidata a la Presidencia de Cantabria."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-eac-instituciones",
+   "ideas": {
+    "b": "t1-mocion-mayoria-simple",
+    "c": "t1-mocion-sin-candidato",
+    "d": "t1-mocion-mayoria-simple"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p022",
+   "materia": 1,
+   "tema": "eac_instituciones",
+   "enunciado": "Las leyes de Cantabria, salvo que ellas mismas establezcan otro plazo, entran en vigor:",
+   "opciones": {
+    "a": "A los veinte días de su publicación en el Boletín Oficial de Cantabria.",
+    "b": "A los veinte días de su publicación en el Boletín Oficial del Estado.",
+    "c": "Al día siguiente de que las promulgue el Rey.",
+    "d": "A los veinte días de su aprobación por el Parlamento."
+   },
+   "correcta": "a",
+   "explicacion": "Veinte días desde su publicación en el BOC (EAC 15.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EAC",
+    "articulo": "15.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a15",
+    "cita": "Las leyes de Cantabria serán promulgadas, en nombre del Rey, por el Presidente de la Comunidad Autónoma y publicadas en el «Boletín Oficial de Cantabria» y en el «Boletín Oficial del Estado». Entrarán en vigor a los veinte días de su publicación en el «Boletín Oficial de Cantabria», salvo que la propia ley establezca otro plazo."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-eac-instituciones",
+   "ideas": {
+    "b": "t1-leyes-vigor-boe",
+    "c": "t1-leyes-vigor-boe",
+    "d": "t1-leyes-vigor-boe"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p023",
+   "materia": 1,
+   "tema": "eac_competencias",
+   "enunciado": "En materia de sanidad e higiene, promoción, prevención y restauración de la salud, la Comunidad Autónoma de Cantabria tiene:",
+   "opciones": {
+    "a": "El desarrollo legislativo y la ejecución, en el marco de la legislación básica del Estado.",
+    "b": "Competencia exclusiva.",
+    "c": "Solo la función ejecutiva.",
+    "d": "Ninguna competencia: es exclusiva del Estado."
+   },
+   "correcta": "a",
+   "explicacion": "Desarrollo legislativo y ejecución (EAC 25.3).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EAC",
+    "articulo": "25.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a25",
+    "cita": "3. Sanidad e higiene, promoción, prevención y restauración de la salud. Coordinación hospitalaria en general, incluida la de la Seguridad Social."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-eac-competencias",
+   "ideas": {
+    "b": "t1-eac-sanidad-exclusiva",
+    "c": "t1-eac-confunde-25-y-26",
+    "d": "t1-sanidad-toda-estatal"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p024",
+   "materia": 1,
+   "tema": "eac_competencias",
+   "enunciado": "La gestión de la asistencia sanitaria de la Seguridad Social corresponde a Cantabria como:",
+   "opciones": {
+    "a": "Función ejecutiva, reservándose el Estado la alta inspección.",
+    "b": "Competencia exclusiva.",
+    "c": "Desarrollo legislativo y ejecución.",
+    "d": "Ninguna: la gestiona el Estado."
+   },
+   "correcta": "a",
+   "explicacion": "Función ejecutiva con alta inspección del Estado (EAC 26.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EAC",
+    "articulo": "26.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a26",
+    "cita": "1. Gestión de la asistencia sanitaria de la Seguridad Social, de acuerdo con lo previsto en el número 17 del apartado 1 del artículo 149 de la Constitución, reservándose el Estado la alta inspección conducente al cumplimiento de la función a que se refiere este precepto."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-eac-competencias",
+   "ideas": {
+    "b": "t1-eac-sanidad-exclusiva",
+    "c": "t1-eac-confunde-25-y-26",
+    "d": "t1-gestion-es-estatal"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  },
+  {
+   "id": "t1-p025",
+   "materia": 1,
+   "tema": "eac_competencias",
+   "enunciado": "En materia de ordenación farmacéutica, la Comunidad Autónoma de Cantabria tiene:",
+   "opciones": {
+    "a": "El desarrollo legislativo y la ejecución.",
+    "b": "Solo la función ejecutiva, como en productos farmacéuticos.",
+    "c": "Competencia exclusiva.",
+    "d": "Ninguna competencia: es exclusiva del Estado."
+   },
+   "correcta": "a",
+   "explicacion": "Desarrollo legislativo y ejecución (EAC 25.4).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EAC",
+    "articulo": "25.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a25",
+    "cita": "4. Ordenación farmacéutica."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t1-eac-competencias",
+   "ideas": {
+    "b": "t1-eac-farmacia-mezcla",
+    "c": "t1-eac-sanidad-exclusiva",
+    "d": "t1-sanidad-toda-estatal"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del piloto del tema 1."
+  }
+ ]
+}

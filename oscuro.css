@@ -5,9 +5,9 @@
   :root:not([data-theme="light"]) {
     /* Bordes y pistas un punto más claros, para que el relieve de tarjetas y botones se siga viendo;
        el texto terciario sube hasta contraste AA sobre las tarjetas. */
-    --borde: #333d55; --relleno-fuerte: #353f58; --texto3: #8d98af; --separador: #2c3549;
+    --borde: #2f454c; --relleno-fuerte: #31474e; --texto3: #87a0a5; --separador: #283c42;
     /* Superficie elevada (hojas y ventanas), un paso más clara que las tarjetas. */
-    --elevada: #212839;
+    --elevada: #1b2c32;
   }
 
   /* ---- Imágenes de las preguntas ---- */
@@ -29,11 +29,12 @@
   :root:not([data-theme="light"]) .opcion.apagada .texto, :root:not([data-theme="light"]) .opcion.apagada .letra { opacity: .62; }
 
   /* ---- Camino ---- */
-  /* La carretera casi no se distinguía del fondo: arcén y asfalto más claros y línea central blanca. */
-  :root:not([data-theme="light"]) .camino-via .arcen { stroke: color-mix(in srgb, var(--u) 26%, #46516b); }
-  :root:not([data-theme="light"]) .camino-via .asfalto { stroke: color-mix(in srgb, var(--u) 10%, #2b3347); }
-  :root:not([data-theme="light"]) .camino-via .recorrido { stroke: color-mix(in srgb, var(--u) 62%, var(--celda)); }
-  :root:not([data-theme="light"]) .camino-via .linea { stroke: rgba(255, 255, 255, .5); opacity: 1; }
+  /* El pasillo casi no se distinguía del fondo: zócalo y suelo más claros, juntas suaves y línea guía viva. */
+  :root:not([data-theme="light"]) .camino-via .arcen { stroke: color-mix(in srgb, var(--u) 30%, #3a5057); }
+  :root:not([data-theme="light"]) .camino-via .asfalto { stroke: color-mix(in srgb, var(--u) 8%, #22353b); }
+  :root:not([data-theme="light"]) .camino-via .juntas { stroke: rgba(255, 255, 255, .07); }
+  :root:not([data-theme="light"]) .camino-via .recorrido { stroke: color-mix(in srgb, var(--u) 45%, var(--celda)); }
+  :root:not([data-theme="light"]) .camino-via .linea { stroke: color-mix(in srgb, var(--u) 55%, #ffffff); opacity: 1; }
   :root:not([data-theme="light"]) .unidad.legendaria .camino-via .recorrido { stroke: color-mix(in srgb, var(--ambar) 62%, var(--celda)); }
   /* Niveles sin fallos: el oro brilla un poco sobre el fondo oscuro para que no se confunda con el ámbar del cofre. */
   :root:not([data-theme="light"]) .nodo.nivel.perfecto .nodo-disco { box-shadow: 0 5px 0 var(--ambar-borde), 0 0 0 5px var(--panel, var(--fondo)), 0 0 0 8px color-mix(in srgb, var(--ambar) 45%, var(--panel, var(--fondo))), 0 0 22px rgba(255, 190, 40, .35); }
@@ -50,5 +51,5 @@
   :root:not([data-theme="light"]) .ej-lienzo svg [stroke="#5f646b"] { stroke: #3a3f47; }
   /* Cartas y fichas con señal: la misma placa clara que en las preguntas, en vez de blanco puro. */
   :root:not([data-theme="light"]) .emp-item.con-senal, :root:not([data-theme="light"]) .cl-carta.con-senal, :root:not([data-theme="light"]) .cl-grupo li img { background: #f1f3f8; }
-  :root:not([data-theme="light"]) .emp-item.con-senal[aria-pressed="true"] { background: #dfe8ff; }
+  :root:not([data-theme="light"]) .emp-item.con-senal[aria-pressed="true"] { background: #d4eeec; }
 }
