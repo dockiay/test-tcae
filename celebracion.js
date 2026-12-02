@@ -1,6 +1,6 @@
 /* Celebración al terminar una lección o un examen.
    Secuencia de recompensa en pantallas cortas, cada una con su «Continuar»:
-     1. El coche entra, salta y suena la fanfarria; título y tres cifras que aparecen una a una y suben
+     1. El personaje entra andando, salta y suena la fanfarria; título y tres cifras que aparecen una a una y suben
         contando (aciertos, precisión y tiempo).
      2. Si la racha ha subido o se acaba de cumplir el objetivo del día: llama grande, el número cambia
         al nuevo y el día de hoy se rellena en la semana.
@@ -61,28 +61,30 @@
     t.innerHTML = `<svg xmlns="${NS}" class="${clase}" aria-hidden="true" focusable="false">${marcado}</svg>`;
     return t.content.firstChild;
   }
-  // El coche de la autoescuela: carrocería redondeada, ojos en el parabrisas y ruedas que giran.
-  function coche(humor) {
-    const boca = humor === "animo" ? `<path d="M74 63q6 4 12 0" class="c-boca"/>` : `<path d="M71 61q9 9 18 0" class="c-boca"/>`;
+  // El personaje: un muñeco redondo con uniforme verde azulado de sanitario, cofia y zuecos. Entra andando,
+  // derrapa con un chirrido de zuecos, da saltitos y saluda (con ánimo, solo asiente).
+  function personaje(humor) {
+    const boca = humor === "animo" ? `<path d="M74 70q6-3 12 0" class="c-boca"/>` : `<path d="M71 66q9 9 18 0" class="c-boca"/>`;
+    const brazo = (d, cls) => `<g class="${cls}"><path class="c-brazo-borde" d="${d}"/><path class="c-brazo" d="${d}"/></g>`;
     const s = svg(`
-      <g class="c-sombra"><ellipse cx="80" cy="113" rx="54" ry="6"/></g>
-      <g class="c-salta"><g class="c-cuerpo">
-        <path class="c-carroceria" d="M22 86c0-12 7-19 19-21l14-22c3-5 8-8 14-8h26c6 0 11 3 14 8l12 21c14 1 21 9 21 22v6c0 4-3 7-7 7H29c-4 0-7-3-7-7z"/>
-        <path class="c-cristal" d="M60 46c2-3 4-4 8-4h24c4 0 6 1 8 4l10 19H50z"/>
-        <path class="c-brillo" d="M62 49l-6 11h8l8-14h-7c-1 0-2 1-3 3z"/>
-        <circle class="c-ojo" cx="68" cy="54" r="5.5"/><circle class="c-ojo" cx="92" cy="54" r="5.5"/>
-        <circle class="c-pupila" cx="69.5" cy="55" r="2.6"/><circle class="c-pupila" cx="93.5" cy="55" r="2.6"/>
+      <g class="c-sombra"><ellipse cx="80" cy="113" rx="42" ry="6"/></g>
+      <g class="c-salta">
+      <ellipse class="c-pie" cx="67" cy="107" rx="10" ry="5.5"/><ellipse class="c-pie c-pie2" cx="93" cy="107" rx="10" ry="5.5"/>
+      <g class="c-cuerpo">
+        ${brazo("M44 80q-9 4-11 14", "c-brazo-izq")}
+        ${brazo(humor === "animo" ? "M116 80q9 4 11 14" : "M116 78q10-4 13-15", "c-brazo-der")}
+        <path class="c-piel" d="M80 24c27 0 42 19 42 45 0 24-17 38-42 38S38 93 38 69c0-26 15-45 42-45z"/>
+        <path class="c-uniforme" d="M40.5 80c3 17 18 27 39.5 27s36.5-10 39.5-27H97l-17 13-17-13z"/>
+        <path class="c-bolsillo" d="M96 89h12v8.5a3 3 0 01-3 3h-6a3 3 0 01-3-3z"/><path class="c-boli" d="M100 86.5v5"/>
+        <path class="c-cofia" d="M57 33c7-10 39-10 46 0l-3 8c-12-5-28-5-40 0z"/>
+        <path class="c-cruz" d="M78.2 27.5h3.6v2.7h2.7v3.6h-2.7v2.7h-3.6v-2.7h-2.7v-3.6h2.7z"/>
+        <g class="c-ojos"><ellipse class="c-ojo" cx="68" cy="56" rx="4.6" ry="5.6"/><ellipse class="c-ojo" cx="92" cy="56" rx="4.6" ry="5.6"/>
+        <circle class="c-brillo" cx="69.6" cy="54" r="1.7"/><circle class="c-brillo" cx="93.6" cy="54" r="1.7"/></g>
         ${boca}
-        <rect class="c-faro" x="122" y="76" width="12" height="7" rx="3.5"/>
-        <rect class="c-piloto" x="24" y="76" width="9" height="7" rx="3.5"/>
-        <rect class="c-placa" x="62" y="84" width="36" height="11" rx="3"/>
-        <text class="c-l" x="80" y="92.6" text-anchor="middle">L</text>
-        <path class="c-moflete" d="M58 63h.1M102 63h.1"/>
+        <path class="c-moflete" d="M59 66h.1M101 66h.1"/>
       </g>
-      <g class="c-rueda" style="transform-origin:48px 101px"><circle cx="48" cy="101" r="12"/><path d="M48 92v18M39 101h18"/></g>
-      <g class="c-rueda" style="transform-origin:112px 101px"><circle cx="112" cy="101" r="12"/><path d="M112 92v18M103 101h18"/></g>
       </g>
-      <g class="c-humo"><circle cx="12" cy="98" r="5"/><circle cx="4" cy="92" r="3.5"/></g>`, "coche humor-" + humor);
+      <g class="c-humo"><circle cx="34" cy="104" r="5"/><circle cx="25" cy="98" r="3.5"/></g>`, "personaje humor-" + humor);
     s.setAttribute("viewBox", "0 0 160 122");
     return s;
   }
@@ -160,7 +162,7 @@
         h("span", { class: "cel-cabecera", "aria-hidden": "true" }, c.cab),
         h("span", { class: "cel-cuerpo", "aria-hidden": "true" }, icono(c.ic), val));
     });
-    const heroe = h("div", { class: "cel-heroe humor-" + t.humor }, h("div", { class: "cel-rayos", "aria-hidden": "true" }), coche(t.humor), t.humor !== "animo" ? destellos() : null);
+    const heroe = h("div", { class: "cel-heroe humor-" + t.humor }, h("div", { class: "cel-rayos", "aria-hidden": "true" }), personaje(t.humor), t.humor !== "animo" ? destellos() : null);
     const nodo = h("div", { class: "cel-paso cel-resumen" },
       heroe,
       h("h1", { id: "cel-titulo", class: "cel-titulo" }, t.titulo),
@@ -172,7 +174,7 @@
       const fanfarria = () => { sonar(buena ? "fanfarria" : "toque"); if (buena) { An.confeti(t.humor === "perfecto" ? 170 : 120); An.vibrar([18, 50, 18]); } };
       if (sinMovimiento()) despues(380, fanfarria);
       else {
-        // Los sonidos del coche y la fanfarria salen de los propios eventos de la animación CSS, así van a su compás
+        // Los sonidos del personaje y la fanfarria salen de los propios eventos de la animación CSS, así van a su compás
         // aunque el móvil vaya lento o la animación cambie de tiempos.
         let sonada = false;
         const dur = el => parseFloat(getComputedStyle(el).animationDuration) || undefined;
