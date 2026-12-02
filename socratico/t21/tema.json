@@ -8,7 +8,6 @@
  "tono": "Socrático y pedagógico: tú, frases cortas, sin elogios de relleno. Cada paso pregunta en vez de afirmar; si se falla, da una pista que es otra pregunta y deja intentarlo otra vez; al cerrar, explica el porqué. Reconoce que el error es razonable antes de corregirlo.",
  "por_verificar": [
   "Cifras de diuresis: normal en torno a 1.500 ml/24 h; oliguria por debajo de 400 o 500 ml/24 h (según manual); anuria por debajo de 100 ml/24 h (algunos dicen 50); poliuria por encima de 2.500 ml/24 h.",
-  "Flujos en l/min de cada dispositivo (gafas 1 a 4-6, mascarilla simple 5-8, reservorio 10-15): las concentraciones y la humidificación están comprobadas (Preevid, Servicio Murciano de Salud); los litros por minuto, solo en resúmenes de buscador.",
   "Gafas nasales y respiración bucal: la plantilla 2026-080 las da por no indicadas si respira por la boca; algunas guías actuales dicen que aun así aportan algo. El contenido sigue la plantilla.",
   "Mascarilla de nebulización: la plantilla 2026-081 dice dejarla al paciente por si la necesita de nuevo con prescripción; comprobar la limpieza que indica el manual (agua y jabón, aclarado y secado) y si se cambia cada 24 horas.",
   "Bolsa de orina: cuándo se vacía según el manual (al llegar a dos tercios, tres cuartos o por horario) y si pide pinzar la sonda antes de tomar muestra del punto de toma.",
@@ -1033,6 +1032,13 @@
       "organismo": "Servicio Murciano de Salud (Murciasalud, Biblioteca Virtual)",
       "fecha": "2019-11-26",
       "url": "https://www.murciasalud.es/preevid/23308"
+     },
+     {
+      "tipo": "guia",
+      "titulo": "Oxigenoterapia (Anales de Pediatría, vol. 105, n.º 5; tabla de flujos y FiO2 de cada dispositivo en el adulto)",
+      "organismo": "Asociación Española de Pediatría (revista Anales de Pediatría)",
+      "fecha": "2026-11",
+      "url": "https://www.analesdepediatria.org/es-oxigenoterapia-articulo-S1695403326001876"
      }
     ]
    }
@@ -1083,7 +1089,7 @@
     }
    ],
    "leccion": {
-    "texto": "Gafas y sonda nasal: bajo flujo, concentración baja-moderada (del 24 al 36 % aproximado, sin pasar de un 40 %). Mascarilla simple: moderada (40-60 %). Venturi: precisa (24-50 %). Mascarilla con reservorio: alta (60-100 % la de no reinhalación), con la bolsa siempre inflada.",
+    "texto": "Gafas y sonda nasal: bajo flujo (1-4 l/min, nunca más de 6), concentración baja-moderada (del 24 al 36 % aproximado, sin pasar de un 40 %). Mascarilla simple: moderada (40-60 %, a 5-8 l/min). Venturi: precisa (24-50 %, con el flujo que marca cada pieza). Mascarilla con reservorio: alta (más del 80 %, a 10-15 l/min), con la bolsa siempre inflada.",
     "truco": "Gafas, poco; Venturi, exacto; reservorio, mucho.",
     "fuentes": [
      {
@@ -1092,6 +1098,13 @@
       "organismo": "Servicio Murciano de Salud (Murciasalud, Biblioteca Virtual)",
       "fecha": "2019-11-26",
       "url": "https://www.murciasalud.es/preevid/23308"
+     },
+     {
+      "tipo": "guia",
+      "titulo": "Oxigenoterapia (Anales de Pediatría, vol. 105, n.º 5; tabla de flujos y FiO2 de cada dispositivo en el adulto)",
+      "organismo": "Asociación Española de Pediatría (revista Anales de Pediatría)",
+      "fecha": "2026-11",
+      "url": "https://www.analesdepediatria.org/es-oxigenoterapia-articulo-S1695403326001876"
      }
     ]
    }
