@@ -1,0 +1,286 @@
+<meta charset="utf-8">
+<title>Tutor tema 1</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Source+Serif+4:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: estudio diario, tranquilo y claro
+   IDEA una tarjeta de estudio sobre la mesa, con la cita del BOE impresa como en el boletín
+   PICTURE la propia tarjeta de pregunta y su escalera de pasos, grande y centrada
+   COLOUR blanco, tinta casi negra, verde sanitario dominante, coral para el fallo, ámbar para la duda
+   TYPE Figtree para la interfaz + Source Serif 4 para el texto de la ley
+   LAYOUT portátil: tarjeta a la izquierda (60 %), mapa de subdestrezas a la derecha; móvil: tarjeta y debajo el mapa */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1513);--ink:light-dark(#141a18,#e9efec);--soft:light-dark(#5b6763,#a5b2ad);--line:light-dark(#dfe5e2,#2a3532);--panel:light-dark(#f3f7f5,#17201d);--g:light-dark(#0b6b52,#3fc79c);--gfill:light-dark(#e1f2eb,#163a2f);--bad:light-dark(#d1432a,#ff7a5c);--badfill:light-dark(#fbe6e1,#3d1f19);--amb:light-dark(#b9770e,#f0b44c)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header.band{background:var(--g);color:#fff;padding-block:22px 18px}
+header h1{font-size:clamp(28px,4vw,40px);line-height:1.05;letter-spacing:-.02em;margin:0 0 6px;font-weight:800}
+header p{margin:0;max-width:62ch;opacity:.92}
+nav{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+nav button{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6);border-radius:999px;padding:8px 16px;font:600 15px Figtree,sans-serif;cursor:pointer;min-height:40px}
+nav button[aria-pressed=true]{background:#fff;color:var(--g)}
+.wrap{max-width:1240px;margin:0 auto}
+.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px);background:var(--bg)}
+.meta{color:var(--soft);font-size:14px;margin:0 0 10px}
+.q{font-size:clamp(19px,2.2vw,23px);line-height:1.3;font-weight:600;margin:0 0 18px}
+.ops{display:grid;gap:10px}
+.op{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:12px 14px;font:16px/1.4 Figtree,sans-serif;cursor:pointer;min-height:48px}
+.op:hover:not(:disabled){border-color:var(--g)}
+.op b{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--panel);font-size:14px}
+.op.sel{border-color:var(--ink)}
+.op.ok{border-color:var(--g);background:var(--gfill)}
+.op.no{border-color:var(--bad);background:var(--badfill)}
+.op:disabled{cursor:default}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;align-items:center}
+.btn{border:0;border-radius:10px;padding:11px 18px;font:600 16px Figtree,sans-serif;cursor:pointer;min-height:44px;background:var(--g);color:#fff}
+.btn.alt{background:var(--panel);color:var(--ink);border:1px solid var(--line)}
+.btn.seg{background:var(--g)}.btn.dudo{background:var(--amb)}.btn.ni{background:var(--soft)}
+.say{margin:18px 0 0;padding:14px 16px;border-radius:12px;background:var(--panel)}
+.say.ok{background:var(--gfill)}.say.no{background:var(--badfill)}
+.say p{margin:0 0 6px}.say p:last-child{margin:0}
+.step{border-left:4px solid var(--g);padding:4px 0 4px 16px;margin-top:20px}
+.step .k{font-size:13px;color:var(--g);font-weight:800;margin:0 0 4px}
+.law{font-family:"Source Serif 4",Georgia,serif;font-size:15px;line-height:1.5;border-left:2px solid var(--line);padding-left:12px;margin:8px 0 0;color:var(--soft)}
+.law a{color:var(--g)}
+details{margin-top:10px}summary{cursor:pointer;color:var(--soft);font-size:14px}
+.truco{font-weight:600}
+.ordered{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;min-height:44px;padding:8px;border:1.5px dashed var(--line);border-radius:12px}
+.chip{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:7px 14px;font:15px Figtree,sans-serif;cursor:pointer;min-height:40px}
+.chip.on{background:var(--g);color:#fff;border-color:var(--g)}
+aside h2,.rev h2{font-size:20px;margin:0 0 4px;letter-spacing:-.01em}
+.sub{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:12px 0;border-top:1px solid var(--line);cursor:pointer;background:none;border-left:0;border-right:0;border-bottom:0;width:100%;text-align:left;color:var(--ink);font:inherit}
+.sub:hover .nm{color:var(--g)}
+.nm{font-weight:600;font-size:15px}.lv{font-size:14px;color:var(--soft);white-space:nowrap}
+.bar{grid-column:1/-1;height:8px;border-radius:4px;background:var(--panel);display:grid;grid-template-columns:repeat(5,1fr);gap:2px;overflow:hidden}
+.bar i{background:var(--line)}.bar i.f{background:var(--g)}.bar i.c{background:var(--amb)}
+.small{font-size:14px;color:var(--soft)}
+.rev .sb{margin-top:28px}
+.idea{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-top:10px}
+.idea summary{color:var(--ink);font-weight:600;font-size:16px}
+.idea ol{padding-left:20px}
+.idea li{margin:8px 0}
+.right{color:var(--g);font-weight:600}
+</style>
+
+<header class="band"><div class="wrap">
+  <h1>Tutor socrático · Tema 1</h1>
+  <p>Constitución y Estatuto de Cantabria. Si fallas, no te da la respuesta: te hace preguntas más pequeñas hasta que la veas. Prototipo para juzgar el tono, sin guardar nada.</p>
+  <nav><button id="tPract" aria-pressed="true">Practicar</button><button id="tRev" aria-pressed="false">Revisar el contenido</button></nav>
+</div></header>
+
+<main class="band"><div class="wrap">
+  <section id="vPract" class="grid">
+    <div class="card" id="stage"><p class="meta">Cargando el tema…</p></div>
+    <aside>
+      <h2>Mapa del tema</h2>
+      <p class="small">Si fallas una pregunta guía, te doy una pista y lo intentas otra vez. Toca una subdestreza para practicarla. Con tipo test se llega como mucho al nivel 3; el 4 y el 5 piden responder sin opciones. Ámbar: lo que has demostrado sin opciones.</p>
+      <div id="map"></div>
+      <div class="row"><button class="btn alt" id="bDiag">Empezar el diagnóstico</button></div>
+    </aside>
+  </section>
+  <section id="vRev" class="rev" hidden></section>
+</div></main>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+let T, P, L, IDEA = {}, PQ = {}, SUB = {};
+const st = { cola: [], vistas: new Set(), reg: {}, recuerdo: {} };
+const stage = () => $("#stage");
+
+function ley(f) {
+  if (!f) return "";
+  const n = T.normas[f.norma]; const nombre = f.norma === "CE" ? "Constitución" : "Estatuto de Cantabria";
+  return `<p class="law">«${esc(f.cita)}» <a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(nombre)}, ${/^\d/.test(f.articulo) ? "art. " : ""}${esc(f.articulo)}</a></p>`;
+}
+function nivel(id) {
+  const r = st.reg[id] || []; const prim = r.filter(x => x.primera).length; const last = r[r.length - 1];
+  let n = 0; if (r.some(x => x.ok)) n = 1; if (prim >= 1 && r.filter(x => x.ok).length >= 2) n = 2; if (prim >= 3 && last && last.ok) n = 3;
+  const rc = st.recuerdo[id] || 0; return { n, rc: Math.min(2, rc), total: n + (n >= 3 ? Math.min(2, rc) : 0) };
+}
+function pintarMapa() {
+  $("#map").innerHTML = T.subdestrezas.map(s => {
+    const v = nivel(s.id); const cells = [1,2,3,4,5].map(i => `<i class="${i <= v.n ? "f" : (i > 3 && i <= 3 + (v.n >= 3 ? v.rc : 0)) ? "c" : ""}"></i>`).join("");
+    return `<button class="sub" data-s="${esc(s.id)}"><span class="nm">${esc(s.nombre)}</span><span class="lv">nivel ${v.total}</span><span class="bar">${cells}</span></button>`;
+  }).join("");
+  document.querySelectorAll(".sub").forEach(b => b.onclick = () => practicar(b.dataset.s));
+}
+function practicar(sub) {
+  const ids = P.filter(p => p.subdestreza === sub).map(p => p.id);
+  const nuevas = ids.filter(i => !st.vistas.has(i));
+  st.cola = shuffle(nuevas.length ? nuevas : ids);
+  if (nivel(sub).n >= 3) { recuerdo(sub); return; }
+  siguiente();
+}
+function diagnostico() { st.cola = T.diagnostico.slice(); siguiente(); }
+function siguiente() {
+  const id = st.cola.shift();
+  if (!id) { stage().innerHTML = `<p class="meta">Fin de la tanda</p><p class="q">Mira el mapa: elige la subdestreza más floja y sigue por ahí.</p>`; return; }
+  pregunta(PQ[id], { primera: true });
+}
+function hermana(p) {
+  const c = P.filter(x => x.subdestreza === p.subdestreza && x.id !== p.id && !st.vistas.has(x.id));
+  const otra = c.length ? c[0] : P.find(x => x.subdestreza === p.subdestreza && x.id !== p.id);
+  if (otra && !st.cola.includes(otra.id)) st.cola.unshift(otra.id);
+  return otra;
+}
+
+function pregunta(p, o) {
+  st.vistas.add(p.id);
+  const orden = shuffle(Object.keys(p.opciones));
+  const sub = SUB[p.subdestreza];
+  stage().innerHTML = `<p class="meta">${esc(sub.nombre)}${o.reintento ? " · segundo intento" : ""}</p>
+    <p class="q">${esc(p.enunciado)}</p>
+    <div class="ops">${orden.map((k, i) => `<button class="op" data-k="${k}"><b>${"ABCD"[i]}</b><span>${esc(p.opciones[k])}</span></button>`).join("")}</div>
+    <div id="after"></div>`;
+  let elegida = null;
+  const ops = [...document.querySelectorAll(".op")];
+  ops.forEach(b => b.onclick = () => {
+    if (elegida) return; elegida = b.dataset.k; b.classList.add("sel");
+    if (o.reintento) return corregir(p, elegida, null, o);
+    $("#after").innerHTML = `<div class="say"><p><b>¿Cuánta seguridad tienes?</b></p><div class="row" style="margin-top:8px">
+      <button class="btn seg" data-c="segura">Segura</button><button class="btn dudo" data-c="dudo">Dudo</button><button class="btn ni" data-c="ni">Ni idea</button></div></div>`;
+    document.querySelectorAll("[data-c]").forEach(c => c.onclick = () => corregir(p, elegida, c.dataset.c, o));
+  });
+}
+function corregir(p, k, conf, o) {
+  const ok = k === p.correcta; const lec = L[p.id];
+  document.querySelectorAll(".op").forEach(b => { b.disabled = true; if (b.dataset.k === k) b.classList.add(ok ? "ok" : "no"); if (ok && b.dataset.k === p.correcta) b.classList.add("ok"); });
+  (st.reg[p.subdestreza] ||= []).push({ ok, primera: !!o.primera, conf });
+  pintarMapa();
+  const after = $("#after");
+  if (ok) {
+    const nota = conf === "ni" ? "<p>Has acertado diciendo «Ni idea»: cuenta, pero no te fíes todavía.</p>" : conf === "dudo" ? "<p>Bien. Era razonable dudar; repásalo con la explicación.</p>" : "";
+    after.innerHTML = `<div class="say ok"><p><b>${o.reintento ? "Eso es." : "Correcto."}</b> ${esc(lec.porque)}</p>${nota}${lec.truco ? `<p class="truco">${esc(lec.truco)}</p>` : ""}${ley(p.fuente)}</div><div id="obj"></div>
+      <div class="row" id="nx"><button class="btn" id="bNext">Siguiente</button></div>`;
+    $("#bNext").onclick = siguiente;
+    const ob = T.objeciones.find(x => x.tras_pregunta === p.id);
+    if (ob && conf === "segura") objecion(ob);
+    return;
+  }
+  if (o.reintento) {
+    const idea = IDEA[p.ideas[k]];
+    document.querySelectorAll(".op").forEach(b => { if (b.dataset.k === p.correcta) b.classList.add("ok"); });
+    const otra = hermana(p);
+    after.innerHTML = `<div class="say no"><p><b>Aún no.</b> Te lo explico y probamos con otra de la misma subdestreza.</p></div>
+      <div class="say"><p><b>La idea que te ha despistado:</b> ${esc(idea.creencia)}</p><p>Es razonable: ${esc(idea.por_que_tienta.charAt(0).toLowerCase() + idea.por_que_tienta.slice(1))}</p><p>${esc(idea.leccion.texto)}</p>${idea.leccion.truco ? `<p class="truco">${esc(idea.leccion.truco)}</p>` : ""}
+      <details><summary>Fuentes</summary>${idea.leccion.fuentes.map(ley).join("")}</details></div>
+      <div class="say"><p><b>Y esta opción:</b> ${esc(lec.descartes[k])}</p></div>
+      <div class="row"><button class="btn" id="bNext">${otra ? "Otra de la misma" : "Siguiente"}</button></div>`;
+    $("#bNext").onclick = siguiente; return;
+  }
+  const idea = IDEA[p.ideas[k]];
+  after.innerHTML = `<div class="say no"><p><b>No es esa.</b> No te doy la respuesta todavía. Te hago unas preguntas más pequeñas y la vas a encontrar tú.</p></div><div id="esc"></div>`;
+  escalera(idea.escalera, 0, $("#esc"), () => {
+    const r = document.createElement("div"); r.className = "row";
+    r.innerHTML = `<button class="btn" id="bVolver">Vuelve a la pregunta</button>`; $("#esc").append(r);
+    $("#bVolver").onclick = () => pregunta(p, { reintento: true });
+    r.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  });
+}
+function escalera(pasos, i, cont, fin) {
+  if (i >= pasos.length) return fin();
+  const d = document.createElement("div"); d.className = "step"; cont.append(d);
+  paso(pasos[i], d, `Pregunta guía ${i + 1} de ${pasos.length}`, () => escalera(pasos, i + 1, cont, fin));
+  d.scrollIntoView({ block: "nearest", behavior: "smooth" });
+}
+function paso(s, d, rot, fin) {
+  let html = `<p class="k">${esc(rot)}</p>`, buenas;
+  if (s.tipo === "elegir" || s.tipo === "completar") {
+    const txt = s.tipo === "elegir" ? esc(s.pregunta) : esc(s.texto).replace("{}", "<b>____</b>");
+    const ord = shuffle(s.opciones.map((t, j) => j));
+    html += `<p class="q" style="font-size:18px;margin-bottom:12px">${txt}</p><div class="ops">${ord.map(j => `<button class="op" data-j="${j}"><span>${esc(s.opciones[j])}</span></button>`).join("")}</div>`;
+    buenas = j => +j === s.correcta;
+  } else if (s.tipo === "vf") {
+    html += `<p class="q" style="font-size:18px;margin-bottom:12px">${esc(s.afirmacion)}</p><div class="row" style="margin-top:0"><button class="op" style="width:auto" data-j="1"><span>Verdadero</span></button><button class="op" style="width:auto" data-j="0"><span>Falso</span></button></div>`;
+    buenas = j => (j === "1") === s.correcta;
+  } else if (s.tipo === "ordenar") {
+    html += `<p class="q" style="font-size:18px;margin-bottom:8px">${esc(s.pregunta)}</p><p class="small" style="margin:0">Tócalos en orden.</p><div class="ordered"></div><div class="row" style="margin-top:0">${shuffle(s.elementos).map(t => `<button class="chip">${esc(t)}</button>`).join("")}</div>`;
+  }
+  d.innerHTML = html + `<div class="res"></div>`;
+  const res = d.querySelector(".res");
+  let intentos = 0;
+  const cerrar = ok => {
+    d.querySelectorAll("button").forEach(b => b.disabled = true);
+    const sol = s.tipo === "elegir" || s.tipo === "completar" ? s.opciones[s.correcta] : s.tipo === "vf" ? (s.correcta ? "Verdadero" : "Falso") : s.elementos.join(" → ");
+    res.innerHTML = `<div class="say ${ok ? "ok" : ""}"><p><b>${ok ? "Eso es." : "Era: " + esc(sol) + "."}</b> ${esc(s.tras || "")}</p>${ley(s.fuente)}</div><div class="row"><button class="btn alt">Seguir</button></div>`;
+    res.querySelector(".btn").onclick = e => { e.target.parentNode.remove(); fin(); };
+  };
+  // Primer fallo: pista (otra pregunta) y segundo intento. Segundo fallo: respuesta y porqué.
+  const fallo = reintentar => {
+    intentos++;
+    if (intentos >= 2 || !s.pista) return cerrar(false);
+    res.innerHTML = `<div class="say no"><p><b>Todavía no.</b> ${esc(s.pista)}</p></div>`;
+    reintentar();
+  };
+  if (s.tipo === "ordenar") {
+    const box = d.querySelector(".ordered"); let sel = [];
+    const chips = [...d.querySelectorAll(".chip")];
+    const reset = () => { sel = []; box.innerHTML = ""; chips.forEach(c => c.classList.remove("on")); };
+    chips.forEach(c => c.onclick = () => {
+      if (c.classList.contains("on")) return; c.classList.add("on"); sel.push(c.textContent);
+      const e = document.createElement("span"); e.className = "chip on"; e.textContent = sel.length + ". " + c.textContent; box.append(e);
+      if (sel.length === s.elementos.length) { if (sel.every((t, i) => t === s.elementos[i])) cerrar(true); else fallo(reset); }
+    });
+  } else d.querySelectorAll(".op").forEach(b => b.onclick = () => {
+    const ok = buenas(b.dataset.j); b.classList.add(ok ? "ok" : "no");
+    if (ok) return cerrar(true);
+    fallo(() => { b.disabled = true; });
+  });
+}
+function objecion(ob) {
+  const c = $("#obj"); $("#nx").hidden = true;
+  c.innerHTML = `<div class="say"><p><b>Abogado del diablo.</b> ${esc(ob.planteamiento)}</p></div><div id="obp"></div>`;
+  const d = document.createElement("div"); d.className = "step"; $("#obp").append(d);
+  paso(ob.paso, d, "Defiende tu respuesta", () => { c.insertAdjacentHTML("beforeend", `<div class="say ok"><p>${esc(ob.cierre)}</p></div>`); $("#nx").hidden = false; });
+}
+function recuerdo(sub) {
+  const rs = T.recuerdo.filter(r => r.subdestreza === sub);
+  const r = rs[(st.recuerdo[sub] || 0) % rs.length];
+  stage().innerHTML = `<p class="meta">${esc(SUB[sub].nombre)} · sin opciones (niveles 4 y 5)</p><p class="q">${esc(r.pregunta)}</p>
+    <p class="small">Respóndela en voz alta o en un papel antes de mirar.</p><div class="row"><button class="btn" id="bVer">Ver la respuesta</button></div><div id="after"></div>`;
+  $("#bVer").onclick = () => {
+    $("#bVer").parentNode.remove();
+    $("#after").innerHTML = `<div class="say"><p><b>${esc(r.respuesta)}</b></p>${ley(r.fuente)}</div><div class="row"><button class="btn" id="bSi">La sabía entera</button><button class="btn alt" id="bNo">Me faltaba algo</button></div>`;
+    $("#bSi").onclick = () => { st.recuerdo[sub] = (st.recuerdo[sub] || 0) + 1; pintarMapa(); siguiente(); };
+    $("#bNo").onclick = () => { const g = st.reg[sub]; if (g) g.push({ ok: false, primera: true }); pintarMapa(); practicarTest(sub); };
+  };
+}
+function practicarTest(sub) { st.cola = shuffle(P.filter(p => p.subdestreza === sub).map(p => p.id)); siguiente(); }
+
+function pintarRevision() {
+  const sol = s => s.tipo === "vf" ? (s.correcta ? "Verdadero" : "Falso") : s.tipo === "ordenar" ? s.elementos.join(" → ") : s.opciones[s.correcta];
+  const enun = s => s.tipo === "elegir" ? s.pregunta : s.tipo === "completar" ? s.texto.replace("{}", "____") : s.tipo === "vf" ? s.afirmacion : s.pregunta;
+  $("#vRev").innerHTML = `<h2>Todo el contenido del tema</h2><p class="small">${T.subdestrezas.length} subdestrezas, ${T.ideas.length} ideas equivocadas con su escalera, ${P.length} preguntas propias. Cada cita está comprobada letra a letra con el texto consolidado del BOE (${esc(T.comprobado_el)}).</p>` +
+    T.subdestrezas.map(s => {
+      const ideas = T.ideas.filter(i => i.subdestreza === s.id);
+      return `<div class="sb"><h2>${esc(s.nombre)}</h2><p class="small">${esc(s.objetivo)}</p>` + ideas.map(i => {
+        const qs = P.filter(p => Object.values(p.ideas).includes(i.id)).map(p => p.id.replace("t1-p", "P")).join(", ");
+        return `<details class="idea"><summary>${esc(i.creencia)}</summary><p class="small">Por qué tienta: ${esc(i.por_que_tienta)} · La delatan: ${esc(qs)}</p>
+          <ol>${i.escalera.map(s => `<li>${esc(enun(s))}<br><span class="right">${esc(sol(s))}</span><br><span class="small">Pista: ${esc(s.pista)}</span><br><span class="small">Porqué: ${esc(s.tras)}</span></li>`).join("")}</ol>
+          <div class="say"><p>${esc(i.leccion.texto)}</p>${i.leccion.truco ? `<p class="truco">${esc(i.leccion.truco)}</p>` : ""}</div></details>`;
+      }).join("") + `</div>`;
+    }).join("");
+}
+function vista(rev) {
+  $("#vPract").hidden = rev; $("#vRev").hidden = !rev;
+  $("#tPract").setAttribute("aria-pressed", !rev); $("#tRev").setAttribute("aria-pressed", rev);
+  if (rev && !$("#vRev").innerHTML) pintarRevision();
+}
+$("#tPract").onclick = () => vista(false); $("#tRev").onclick = () => vista(true); $("#bDiag").onclick = diagnostico;
+
+const leer = f => fetch(f).then(r => r.ok ? r.json() : Promise.reject()).catch(() => fetch("../t01/" + f).then(r => r.json()));
+Promise.all(["tema.json", "preguntas.json", "lecciones.json"].map(leer)).then(([t, p, l]) => {
+  T = t; P = p.preguntas; L = Object.fromEntries(l.lecciones.map(x => [x.id, x]));
+  T.ideas.forEach(i => IDEA[i.id] = i); P.forEach(q => PQ[q.id] = q); T.subdestrezas.forEach(s => SUB[s.id] = s);
+  pintarMapa(); diagnostico();
+}).catch(() => { stage().innerHTML = `<p class="q">No se ha podido cargar el contenido del tema.</p>`; });
+}
+</script>
