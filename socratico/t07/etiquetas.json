@@ -1,0 +1,54 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 7 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita.",
+ "etiquetas": {
+  "scs-2023-022": {
+   "subdestreza": "t7-areas",
+   "ideas": {
+    "b": "t7-numeracion-areas",
+    "c": "t7-area-especial",
+    "d": "t7-zona-area-santander"
+   }
+  },
+  "scs-2023-023": {
+   "subdestreza": "t7-areas",
+   "ideas": {
+    "a": "t7-area-especial",
+    "b": "t7-area-especial",
+    "d": "t7-area-especial"
+   }
+  },
+  "scs-2023-024": {
+   "subdestreza": "t7-zonas-municipios",
+   "ideas": {
+    "b": "t7-localidad-sigue-municipio",
+    "c": "t7-miera-ason",
+    "d": "t7-localidad-sigue-municipio"
+   }
+  },
+  "scs-2026-012": {
+   "subdestreza": "t7-zonas-municipios",
+   "ideas": {
+    "b": "t7-castro-norte",
+    "c": "t7-castro-norte",
+    "d": "t7-castro-norte"
+   }
+  },
+  "scs-2026-013": {
+   "subdestreza": "t7-zonas-centro",
+   "ideas": {
+    "a": "t7-centro-cudeyo",
+    "c": "t7-centro-cudeyo",
+    "d": "t7-centro-cudeyo"
+   }
+  },
+  "scs-2026-014": {
+   "subdestreza": "t7-gerente",
+   "ideas": {
+    "b": "t7-vacaciones-consejero",
+    "c": "t7-vacaciones-consejero",
+    "d": "t7-vacaciones-consejero"
+   }
+  }
+ }
+}

@@ -1,0 +1,323 @@
+{
+ "lecciones": [
+  {
+   "id": "t7-p001",
+   "huella": null,
+   "porque": "El artículo 1 crea el SCS como organismo público con carácter de organismo autónomo, con personalidad jurídica, plena capacidad de obrar y patrimonio propio.",
+   "descartes": {
+    "b": "Está adscrito a la Consejería, pero tiene personalidad jurídica propia.",
+    "c": "Es un organismo de la Comunidad Autónoma de Cantabria, no del Estado.",
+    "d": "Gestiona la asistencia sanitaria; el órgano consultivo es su Consejo Asesor de Salud."
+   },
+   "truco": "Organismo autónomo."
+  },
+  {
+   "id": "t7-p002",
+   "huella": null,
+   "porque": "El artículo 3 lo adscribe a la Consejería de Sanidad (en la ley, «de Sanidad, Consumo y Servicios Sociales»), que tiene su dirección estratégica, evaluación y control.",
+   "descartes": {
+    "b": "Es un organismo autonómico.",
+    "c": "La adscripción es a la Consejería de Sanidad.",
+    "d": "El Parlamento no es una administración a la que se adscriban organismos."
+   },
+   "truco": "La Consejería marca el rumbo."
+  },
+  {
+   "id": "t7-p003",
+   "huella": null,
+   "porque": "La letra c) del 3.1 atribuye al SCS la asistencia sanitaria en el ámbito primario y especializado.",
+   "descartes": {
+    "b": "También la primaria: los centros de salud son del SCS.",
+    "c": "La política sanitaria la fija la Consejería; el SCS se somete a sus criterios (3.2).",
+    "d": "El Estatuto lo aprobó la ley de creación en su anexo."
+   },
+   "truco": "Del centro de salud al hospital."
+  },
+  {
+   "id": "t7-p004",
+   "huella": null,
+   "porque": "La disposición adicional primera de la Ley 10/2001 aprueba el Estatuto que se contiene en su anexo.",
+   "descartes": {
+    "b": "Lo aprueba la propia ley; el Gobierno puede modificar algunos artículos por decreto.",
+    "c": "El Decreto 27/2011 es el mapa sanitario.",
+    "d": "Existe y se rige por él y por su ley de creación (Estatuto, art. 1)."
+   },
+   "truco": "Ley delante, Estatuto en el anexo."
+  },
+  {
+   "id": "t7-p005",
+   "huella": null,
+   "porque": "El 5.4: «Es órgano de participación el Consejo Asesor de Salud».",
+   "descartes": {
+    "b": "Es órgano de dirección.",
+    "c": "Era un órgano de dirección y está derogado desde 2015.",
+    "d": "Son órganos de dirección (5.2)."
+   },
+   "truco": "Participa el Consejo Asesor."
+  },
+  {
+   "id": "t7-p006",
+   "huella": null,
+   "porque": "El 9.1 del Estatuto: lo nombra el Gobierno de Cantabria a propuesta del Consejero.",
+   "descartes": {
+    "b": "El Consejero propone; nombra el Gobierno.",
+    "c": "El Parlamento no interviene.",
+    "d": "El Consejo Asesor asesora; no nombra."
+   },
+   "truco": "El Consejero propone, el Gobierno nombra."
+  },
+  {
+   "id": "t7-p007",
+   "huella": null,
+   "porque": "El 9.2 le da la consideración de alto cargo con rango de Director General.",
+   "descartes": {
+    "b": "Es alto cargo; si fuera funcionario, pasaría a servicios especiales (9.4).",
+    "c": "El Consejo Asesor lo preside el Consejero.",
+    "d": "Es el primero de los órganos de dirección."
+   },
+   "truco": "Gerente = rango de Director General."
+  },
+  {
+   "id": "t7-p008",
+   "huella": null,
+   "porque": "El 13.1 da la presidencia al Consejero y el 15.1 fija dos reuniones ordinarias al año.",
+   "descartes": {
+    "b": "Lo preside el Consejero y se reúne dos veces al año en ordinaria.",
+    "c": "Conoce e informa la memoria y conoce la propuesta de presupuestos; no los aprueba.",
+    "d": "Es el órgano de participación."
+   },
+   "truco": "Preside el Consejero; dos al año."
+  },
+  {
+   "id": "t7-p009",
+   "huella": null,
+   "porque": "El 18.1 del Estatuto atribuye al Director Gerente la competencia en vacaciones, licencias y permisos del personal del SCS.",
+   "descartes": {
+    "b": "No es del Consejero: es del Director Gerente, que tiene la jefatura inmediata del personal.",
+    "c": "El Gobierno no decide las vacaciones del personal.",
+    "d": "Es un órgano de participación, sin competencias de personal."
+   },
+   "truco": "Vacaciones, licencias y permisos: el Gerente."
+  },
+  {
+   "id": "t7-p010",
+   "huella": null,
+   "porque": "La ley (8.2) y el Estatuto (22.1) hacen al Director Gerente órgano de contratación, con autorización previa del Consejero o del Gobierno según cuantías.",
+   "descartes": {
+    "b": "El Consejero autoriza en algunos casos; contrata el Gerente.",
+    "c": "No tiene funciones de contratación.",
+    "d": "Los letrados defienden en juicio al SCS; no contratan."
+   },
+   "truco": "Contrata el Gerente."
+  },
+  {
+   "id": "t7-p011",
+   "huella": null,
+   "porque": "El 28.2 del Estatuto: alzada ante el Director Gerente contra los actos de los restantes órganos del SCS.",
+   "descartes": {
+    "b": "Ante el Consejero van las alzadas contra los actos del propio Director Gerente (28.1).",
+    "c": "El Gobierno revisa de oficio los actos nulos (30), no resuelve estas alzadas.",
+    "d": "Defienden en juicio; no resuelven recursos."
+   },
+   "truco": "Un escalón más arriba."
+  },
+  {
+   "id": "t7-p012",
+   "huella": null,
+   "porque": "El 27.2 reparte: hasta el límite legal, el Director Gerente; en los demás casos, el Gobierno.",
+   "descartes": {
+    "b": "Hay un límite; por encima, el Gobierno.",
+    "c": "El Consejero no aparece en el 27.2.",
+    "d": "No resuelve procedimientos."
+   },
+   "truco": "Hasta el límite, el Gerente."
+  },
+  {
+   "id": "t7-p013",
+   "huella": null,
+   "porque": "El artículo 31 del Estatuto atribuye la representación y defensa en juicio a los letrados del Servicio Jurídico.",
+   "descartes": {
+    "b": "El Director Gerente tiene la representación legal, no la defensa en juicio.",
+    "c": "El Consejero no defiende en juicio al SCS.",
+    "d": "Son órganos de dirección; no defienden en juicio."
+   },
+   "truco": "El Gerente representa; los letrados defienden."
+  },
+  {
+   "id": "t7-p014",
+   "huella": null,
+   "porque": "El apartado 1 del anexo nombra el «Área III: (Especial) Reinosa».",
+   "descartes": {
+    "b": "Santander es el Área I, sin calificativo.",
+    "c": "Torrelavega es el Área IV, sin calificativo.",
+    "d": "La III es Especial."
+   },
+   "truco": "Reinosa, la Especial."
+  },
+  {
+   "id": "t7-p015",
+   "huella": null,
+   "porque": "El mapa delimita cuatro Áreas: Santander, Laredo, Reinosa y Torrelavega.",
+   "descartes": {
+    "b": "Son cuatro: falta la de Reinosa.",
+    "c": "Cuarenta y dos son las zonas básicas.",
+    "d": "El mapa delimita cuatro Áreas; la idea de Área Única es de la Ley 7/2002 para casos concretos (tema 3)."
+   },
+   "truco": "Cuatro áreas, 42 zonas."
+  },
+  {
+   "id": "t7-p016",
+   "huella": null,
+   "porque": "Nueva Montaña es la zona I.10: el número romano I indica el Área de Santander.",
+   "descartes": {
+    "b": "El Área II es la del oriente (Laredo, Castro, Asón).",
+    "c": "El Área III tiene una sola zona, Campoo-Los Valles.",
+    "d": "Nueva Montaña es un barrio de Santander."
+   },
+   "truco": "I.x = Santander."
+  },
+  {
+   "id": "t7-p017",
+   "huella": null,
+   "porque": "Gama es la zona II.9, del Área II Laredo.",
+   "descartes": {
+    "b": "Está en la costa oriental, que es Área II.",
+    "c": "Torrelavega es el occidente.",
+    "d": "Reinosa tiene una sola zona."
+   },
+   "truco": "Oriente = II."
+  },
+  {
+   "id": "t7-p018",
+   "huella": null,
+   "porque": "La disposición adicional única añadida en 2017 exige resolución del titular de la Consejería publicada en el BOC.",
+   "descartes": {
+    "b": "Basta una resolución del Consejero.",
+    "c": "Hace falta resolución publicada.",
+    "d": "No hace falta una ley."
+   },
+   "truco": "Nombre del centro por resolución."
+  },
+  {
+   "id": "t7-p019",
+   "huella": null,
+   "porque": "La entrada IV.11 dice: «Zona de Salud Nansa. Centro de Salud: Puentenansa».",
+   "descartes": {
+    "b": "Nansa es el valle, no un pueblo con centro de salud.",
+    "c": "Es el centro de la zona Saja.",
+    "d": "Es el centro de la zona Liébana."
+   },
+   "truco": "Zona = valle; centro = pueblo."
+  },
+  {
+   "id": "t7-p020",
+   "huella": null,
+   "porque": "II.6: «Zona de Salud Alto Asón. Centro de Salud: Ramales».",
+   "descartes": {
+    "b": "Ampuero es el centro de Bajo Asón.",
+    "c": "Liérganes es el centro de Miera.",
+    "d": "Colindres tiene su propia zona."
+   },
+   "truco": "Alto = Ramales."
+  },
+  {
+   "id": "t7-p021",
+   "huella": null,
+   "porque": "IV.8: «Zona de Salud Altamira. Centro de Salud: Puente San Miguel».",
+   "descartes": {
+    "b": "Santillana del Mar es un municipio de la zona, no su centro.",
+    "c": "Altamira es la cueva que da nombre a la zona.",
+    "d": "Es el centro de la zona Saja."
+   },
+   "truco": "Altamira: Puente San Miguel."
+  },
+  {
+   "id": "t7-p022",
+   "huella": null,
+   "porque": "El Decreto 75/2017 redacta de nuevo la zona II.3 con el Centro de Salud La Barrera.",
+   "descartes": {
+    "b": "Era su nombre hasta 2017.",
+    "c": "Cotolino es hoy el centro de Castro Urdiales Sur.",
+    "d": "El centro no se llama como la ciudad."
+   },
+   "truco": "Norte La Barrera, Sur Cotolino."
+  },
+  {
+   "id": "t7-p023",
+   "huella": null,
+   "porque": "I.20: «Zona de Salud Alto Pas. Centro de Salud Ontaneda».",
+   "descartes": {
+    "b": "Vega de Pas es un municipio de la zona, no su centro.",
+    "c": "Renedo de Piélagos es el centro de Bajo Pas.",
+    "d": "Sarón es el centro de Pisueña-Cayón."
+   },
+   "truco": "Pas: Ontaneda arriba, Renedo abajo."
+  },
+  {
+   "id": "t7-p024",
+   "huella": null,
+   "porque": "I.14 Astillero comprende El Astillero, Villaescusa y la localidad de San Salvador, del municipio de Medio Cudeyo.",
+   "descartes": {
+    "b": "Medio Cudeyo es de Cudeyo «salvo San Salvador».",
+    "c": "A Miera van Calseca y Valdició.",
+    "d": "A Nansa va Carmona."
+   },
+   "truco": "San Salvador salta a Astillero."
+  },
+  {
+   "id": "t7-p025",
+   "huella": null,
+   "porque": "I.11 Bezana comprende el municipio de Bezana y los lugares de Liencres y Mortera de Piélagos.",
+   "descartes": {
+    "b": "Piélagos es de Bajo Pas, salvo Liencres y Mortera.",
+    "c": "Polanco es del Área IV, con Polanco y Miengo.",
+    "d": "Alto Pas es el interior: Toranzo, Luena, Vega de Pas."
+   },
+   "truco": "Liencres y Mortera saltan a Bezana."
+  },
+  {
+   "id": "t7-p026",
+   "huella": null,
+   "porque": "El Decreto 75/2017 redacta la zona II.1 Laredo con los municipios de Laredo y Liendo.",
+   "descartes": {
+    "b": "Valle de Villaverde pasó a Castro Urdiales Norte en 2017.",
+    "c": "Colindres es una zona aparte (II.2).",
+    "d": "Guriezo es de Castro Urdiales Norte."
+   },
+   "truco": "Laredo = Laredo + Liendo."
+  },
+  {
+   "id": "t7-p027",
+   "huella": null,
+   "porque": "III.1 Campoo-Los Valles, centro de salud Reinosa, comprende todos los municipios del Área III.",
+   "descartes": {
+    "b": "Los Corrales es el centro de Besaya (Área IV).",
+    "c": "El Área III tiene una sola zona.",
+    "d": "El centro está en Reinosa."
+   },
+   "truco": "Campoo-Los Valles = toda el Área III."
+  },
+  {
+   "id": "t7-p028",
+   "huella": null,
+   "porque": "IV.12 Liébana, centro en Potes, comprende Cabezón de Liébana entre sus municipios.",
+   "descartes": {
+    "b": "Ese es el otro Cabezón, el de la Sal.",
+    "c": "Nansa recibe a Carmona, no a Cabezón de Liébana.",
+    "d": "San Vicente es la costa occidental."
+   },
+   "truco": "Cada Cabezón con su apellido."
+  },
+  {
+   "id": "t7-p029",
+   "huella": null,
+   "porque": "La entrada I.15 dice: «Zona de Salud Cudeyo: Centro de Salud: Cudeyo».",
+   "descartes": {
+    "b": "Medio Cudeyo es un municipio de la zona, no el nombre del centro.",
+    "c": "Marina de Cudeyo es otro municipio de la zona.",
+    "d": "Entrambasaguas es un municipio de la zona, no su centro."
+   },
+   "truco": "Zona Cudeyo, centro Cudeyo."
+  }
+ ]
+}
