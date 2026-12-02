@@ -1,0 +1,301 @@
+{
+ "lecciones": [
+  {
+   "id": "t11-p001",
+   "huella": null,
+   "porque": "Los cuatro principios son autonomía, beneficencia, no maleficencia y justicia.",
+   "descartes": {
+    "b": "La dependencia es una situación del paciente, no un principio.",
+    "c": "No hacer daño y hacer el bien son dos principios distintos.",
+    "d": "Falta la justicia y sobra la dependencia, que no es un principio."
+   },
+   "truco": "«A-B-N-J»: autonomía, beneficencia, no maleficencia, justicia."
+  },
+  {
+   "id": "t11-p002",
+   "huella": null,
+   "porque": "La autonomía protege la decisión del paciente capaz. La Ley 41/2002 reconoce su derecho a negarse al tratamiento, que consta por escrito.",
+   "descartes": {
+    "b": "La beneficencia no permite tratar contra la voluntad de un paciente capaz.",
+    "c": "La dependencia no es un principio de la bioética.",
+    "d": "Mientras sea capaz, decide el paciente, también en fase terminal."
+   },
+   "truco": "Capaz e informado: decide él."
+  },
+  {
+   "id": "t11-p003",
+   "huella": null,
+   "porque": "El comité de ética asistencial es consultivo e interdisciplinar, y asesora en los conflictos éticos de la asistencia.",
+   "descartes": {
+    "b": "Ese comité evalúa ensayos e investigación, no conflictos de la asistencia diaria.",
+    "c": "La comisión de calidad mejora procesos, no resuelve dilemas éticos.",
+    "d": "La seguridad del paciente trata de evitar daños por la asistencia, no de dilemas éticos."
+   },
+   "truco": "Asistencia: CEA. Investigación: CEIm."
+  },
+  {
+   "id": "t11-p004",
+   "huella": null,
+   "porque": "El comité es consultivo: sus informes aconsejan, pero la decisión y la responsabilidad siguen en el profesional y el paciente.",
+   "descartes": {
+    "b": "Un órgano consultivo no obliga.",
+    "c": "El comité no juzga ni sanciona.",
+    "d": "Los ensayos son del comité de ética de la investigación."
+   },
+   "truco": "El CEA aconseja; no manda ni castiga."
+  },
+  {
+   "id": "t11-p005",
+   "huella": null,
+   "porque": "El secreto cubre todo lo referente al paciente que se conoce o descubre ejerciendo la profesión, se haya confiado o no.",
+   "descartes": {
+    "b": "También cubre lo que se ve o se deduce, aunque no se cuente.",
+    "c": "No depende de quién lo cuente: cubre todo lo que se sabe por el trabajo.",
+    "d": "Obliga a todo el que accede a la información clínica, también al TCAE."
+   },
+   "truco": "Conocido o descubierto."
+  },
+  {
+   "id": "t11-p006",
+   "huella": null,
+   "porque": "El secreto solo cede en los casos previstos por la ley, como declarar ante el juez en un juicio.",
+   "descartes": {
+    "b": "La familia se informa si el paciente lo permite; pedirlo no basta.",
+    "c": "La dirección no puede crear excepciones al secreto.",
+    "d": "Una petición policial, por sí sola, no levanta el secreto."
+   },
+   "truco": "Rompe el secreto la ley o el juez, no el cargo."
+  },
+  {
+   "id": "t11-p007",
+   "huella": null,
+   "porque": "El secreto obliga a todo el que conoce la información por su trabajo y no termina con el alta ni con la muerte. Revelarlo puede ser delito.",
+   "descartes": {
+    "b": "El secreto no caduca al morir el paciente.",
+    "c": "Obliga a todo el que accede a la información clínica.",
+    "d": "El Código Penal castiga la revelación de secretos por un profesional."
+   },
+   "truco": "El secreto no tiene fecha de caducidad."
+  },
+  {
+   "id": "t11-p008",
+   "huella": null,
+   "porque": "La regla general es informar de palabra y dejar constancia en la historia clínica.",
+   "descartes": {
+    "b": "Lo escrito con firma es propio del consentimiento en ciertos casos, no de la información.",
+    "c": "La regla general es verbal.",
+    "d": "Verbal sí, pero con constancia en la historia clínica."
+   },
+   "truco": "Se informa de palabra y se apunta en la historia."
+  },
+  {
+   "id": "t11-p009",
+   "huella": null,
+   "porque": "El paciente puede renunciar, pero la renuncia está limitada por el interés de su salud, de terceros, de la colectividad y por las exigencias terapéuticas.",
+   "descartes": {
+    "b": "La ley reconoce el derecho a no ser informado.",
+    "c": "La renuncia se hace constar documentalmente.",
+    "d": "No exige enfermedad terminal ni depende de la familia."
+   },
+   "truco": "Renuncia con límites y por escrito."
+  },
+  {
+   "id": "t11-p010",
+   "huella": null,
+   "porque": "Solo la necesidad terapéutica acreditada limita la información, y el médico la deja razonada en la historia.",
+   "descartes": {
+    "b": "La petición de la familia no limita el derecho del paciente.",
+    "c": "La edad no es un límite.",
+    "d": "Existe un límite: la necesidad terapéutica."
+   },
+   "truco": "Solo calla la necesidad terapéutica."
+  },
+  {
+   "id": "t11-p011",
+   "huella": null,
+   "porque": "El titular es el paciente. Las personas vinculadas se informan en la medida en que él lo permita.",
+   "descartes": {
+    "b": "La familia se informa si el paciente lo permite.",
+    "c": "El médico garantiza la información, pero no es su titular.",
+    "d": "El representante actúa solo cuando el paciente no puede; el titular sigue siendo el paciente."
+   },
+   "truco": "La información es del paciente."
+  },
+  {
+   "id": "t11-p012",
+   "huella": null,
+   "porque": "El consentimiento es verbal por regla general y escrito en la intervención quirúrgica, en los procedimientos invasores y en los de riesgo notorio.",
+   "descartes": {
+    "b": "La regla general es el consentimiento verbal.",
+    "c": "La forma depende de la actuación, no de la edad.",
+    "d": "Solo los procedimientos diagnósticos invasores o de riesgo exigen escrito."
+   },
+   "truco": "Verbal por defecto; escrito si es quirófano, invasivo o arriesgado."
+  },
+  {
+   "id": "t11-p013",
+   "huella": null,
+   "porque": "Son las dos excepciones del 9.2: riesgo para la salud pública y riesgo inmediato grave para el enfermo cuando no se puede obtener su autorización.",
+   "descartes": {
+    "b": "La falta de familia no es una excepción.",
+    "c": "Con un menor consiente él o su representante.",
+    "d": "Hay dos excepciones en el 9.2."
+   },
+   "truco": "Sin consentimiento solo en dos: salud pública y urgencia grave."
+  },
+  {
+   "id": "t11-p014",
+   "huella": null,
+   "porque": "El paciente puede revocar libremente por escrito su consentimiento en cualquier momento.",
+   "descartes": {
+    "b": "Lo firmado se puede revocar.",
+    "c": "No necesita permiso del médico.",
+    "d": "La decisión es del paciente capaz, no de su familia."
+   },
+   "truco": "Lo que se firma, se puede desfirmar."
+  },
+  {
+   "id": "t11-p015",
+   "huella": null,
+   "porque": "Todo paciente tiene derecho a negarse al tratamiento, salvo en los casos de la ley, y su negativa constará por escrito.",
+   "descartes": {
+    "b": "Que sea beneficioso no permite imponerlo a un paciente capaz.",
+    "c": "La negativa debe constar por escrito.",
+    "d": "La decide el paciente capaz."
+   },
+   "truco": "Decir no es un derecho, y queda por escrito."
+  },
+  {
+   "id": "t11-p016",
+   "huella": null,
+   "porque": "A partir de los 16 años, si es capaz y no hay grave riesgo, no cabe el consentimiento por representación: consiente la propia paciente.",
+   "descartes": {
+    "b": "Desde los 16 años y capaz no cabe la representación, salvo grave riesgo.",
+    "c": "La forma depende de la actuación, no de la edad.",
+    "d": "Ser menor no elimina el consentimiento."
+   },
+   "truco": "16 años y capaz: decide ella."
+  },
+  {
+   "id": "t11-p017",
+   "huella": null,
+   "porque": "La historia clínica comprende el conjunto de documentos de los procesos asistenciales de cada paciente, con la identificación de los profesionales.",
+   "descartes": {
+    "b": "La documentación clínica es cualquier soporte con datos asistenciales.",
+    "c": "El certificado es una declaración del estado de salud en un momento.",
+    "d": "La información clínica es cualquier dato sobre la salud."
+   },
+   "truco": "Dato: información. Soporte: documentación. Conjunto del paciente: historia."
+  },
+  {
+   "id": "t11-p018",
+   "huella": null,
+   "porque": "El personal de administración y gestión solo puede acceder a los datos de la historia relacionados con sus propias funciones.",
+   "descartes": {
+    "b": "Trabajar en el centro no da acceso a toda la historia.",
+    "c": "Acceden los profesionales asistenciales y, en lo suyo, administración y gestión.",
+    "d": "El permiso de un facultativo no amplía el acceso que da la ley."
+   },
+   "truco": "Se mira la historia para trabajar, no por curiosidad."
+  },
+  {
+   "id": "t11-p019",
+   "huella": null,
+   "porque": "La ley permite ese acceso solo por razones epidemiológicas o de protección de la salud pública, a través de alguien sujeto a secreto y previa motivación de la Administración.",
+   "descartes": {
+    "b": "Las razones sociales no están previstas.",
+    "c": "Las razones demográficas no están previstas.",
+    "d": "La Administración debe motivar su petición."
+   },
+   "truco": "Salud pública, sí; sin motivo, no."
+  },
+  {
+   "id": "t11-p020",
+   "huella": null,
+   "porque": "Como mínimo cinco años contados desde la fecha del alta de cada proceso asistencial.",
+   "descartes": {
+    "b": "Se conserva después del alta.",
+    "c": "El mínimo son cinco años y se cuentan desde el alta.",
+    "d": "El plazo se cuenta desde el alta, no desde la muerte."
+   },
+   "truco": "Cinco años desde el alta."
+  },
+  {
+   "id": "t11-p021",
+   "huella": null,
+   "porque": "Hay tres vías: notario, tres testigos o personal de la Administración habilitado.",
+   "descartes": {
+    "b": "El notario es una de las tres vías, no la única.",
+    "c": "El médico de familia no es una de las vías.",
+    "d": "No hace falta un juez."
+   },
+   "truco": "Tres puertas: notario, testigos o funcionario."
+  },
+  {
+   "id": "t11-p022",
+   "huella": null,
+   "porque": "El registro inscribe, recopila y custodia los documentos y se coordina con el registro nacional.",
+   "descartes": {
+    "b": "Lo consultan los profesionales que atienden al paciente, no la familia a voluntad.",
+    "c": "La coordinación busca que el documento sea conocido en todo el Estado.",
+    "d": "El registro existe en Cantabria."
+   },
+   "truco": "Registro: inscribe, recopila y custodia."
+  },
+  {
+   "id": "t11-p023",
+   "huella": null,
+   "porque": "Las instrucciones previas las otorga una persona mayor de edad, capaz y libre, esté o no enferma.",
+   "descartes": {
+    "b": "Se exige la mayoría de edad.",
+    "c": "No hace falta estar enfermo.",
+    "d": "Es una voluntad propia: no la otorga la familia."
+   },
+   "truco": "Mayor, capaz y libre."
+  },
+  {
+   "id": "t11-p024",
+   "huella": null,
+   "porque": "Las instrucciones previas pueden revocarse libremente en cualquier momento, dejando constancia por escrito.",
+   "descartes": {
+    "b": "Se pueden revocar cuando se quiera.",
+    "c": "Basta con dejar constancia por escrito.",
+    "d": "No caducan solas."
+   },
+   "truco": "Se hacen y se deshacen por escrito."
+  },
+  {
+   "id": "t11-p025",
+   "huella": null,
+   "porque": "La tarjeta sanitaria individual facilita el acceso a las prestaciones sanitarias del Sistema Nacional de Salud.",
+   "descartes": {
+    "b": "Es individual: lleva los datos del titular.",
+    "c": "El acceso a la historia lo regula la Ley 41/2002.",
+    "d": "No sustituye al DNI."
+   },
+   "truco": "Tarjeta: la puerta a las prestaciones."
+  },
+  {
+   "id": "t11-p026",
+   "huella": null,
+   "porque": "El anverso lleva, entre otros, el nombre y apellidos del titular y su CIP-SNS.",
+   "descartes": {
+    "b": "Solo van los datos del titular.",
+    "c": "El domicilio no figura en el anverso.",
+    "d": "El código del médico no figura en el anverso."
+   },
+   "truco": "En la tarjeta, quién eres para el SNS."
+  },
+  {
+   "id": "t11-p027",
+   "huella": null,
+   "porque": "El documento de voluntades previas se incorpora a la historia clínica del paciente. Las otras tres afirmaciones recogen el artículo 34.",
+   "descartes": {
+    "b": "Es cierto: se exige mayoría de edad y plena capacidad de obrar.",
+    "c": "Es cierto: inscritas en el Registro, son vinculantes.",
+    "d": "Es cierto: no se aplican las previsiones contrarias a la ley o a la buena práctica."
+   },
+   "truco": "Voluntades previas: dentro de la historia y dentro de la ley."
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 15 etiquetadas con las subdestrezas e ideas de tema.json. Las de «todas son correctas» llevan solo subdestreza.",
+ "etiquetas": {
+  "scs-2023-049": {
+   "subdestreza": "t15-limpieza",
+   "ideas": {
+    "c": "t15-esterilizar-sin-limpiar"
+   }
+  },
+  "scs-2023-050": {
+   "subdestreza": "t15-antisepticos",
+   "ideas": {
+    "a": "t15-antiseptico-solo-bacterias"
+   }
+  },
+  "scs-2023-051": {
+   "subdestreza": "t15-conceptos",
+   "ideas": {
+    "a": "t15-descontaminar-es-esterilizar",
+    "b": "t15-esporas-no-separan",
+    "d": "t15-terminos-sinonimos"
+   }
+  },
+  "scs-2023-052": {
+   "subdestreza": "t15-central",
+   "ideas": {
+    "a": "t15-lavado-zona-limpia",
+    "c": "t15-lavado-zona-limpia",
+    "d": "t15-lavado-zona-limpia"
+   }
+  },
+  "scs-2023-053": {
+   "subdestreza": "t15-metodos"
+  },
+  "scs-2023-057": {
+   "subdestreza": "t15-metodos",
+   "ideas": {
+    "b": "t15-autoclave-gas-quimico",
+    "c": "t15-autoclave-gas-quimico",
+    "d": "t15-autoclave-gas-quimico"
+   }
+  },
+  "scs-2023-059": {
+   "subdestreza": "t15-conceptos",
+   "ideas": {
+    "a": "t15-asepsia-es-eliminar",
+    "b": "t15-antisepsia-objetos",
+    "d": "t15-esporas-no-separan"
+   }
+  },
+  "scs-2024-067": {
+   "subdestreza": "t15-desinfeccion",
+   "ideas": {
+    "b": "t15-fisico-o-quimico",
+    "c": "t15-ebullicion-esteriliza",
+    "d": "t15-pasteurizacion-solo-alimentos"
+   }
+  },
+  "scs-2026-037": {
+   "subdestreza": "t15-limpieza",
+   "ideas": {
+    "b": "t15-limpieza-en-seco",
+    "c": "t15-sentido-limpieza"
+   }
+  },
+  "scs-2026-038": {
+   "subdestreza": "t15-limpieza",
+   "ideas": {
+    "a": "t15-ultrasonido-todo-vale",
+    "c": "t15-ultrasonido-todo-vale",
+    "d": "t15-ultrasonido-cualquier-material"
+   }
+  },
+  "scs-2026-039": {
+   "subdestreza": "t15-antisepticos",
+   "ideas": {
+    "a": "t15-antiseptico-igual-desinfectante",
+    "c": "t15-antiseptico-igual-desinfectante",
+    "d": "t15-antiseptico-igual-desinfectante"
+   }
+  },
+  "scs-2026-040": {
+   "subdestreza": "t15-conceptos",
+   "ideas": {
+    "b": "t15-esterilizar-es-reducir",
+    "c": "t15-esterilizar-es-limpiar",
+    "d": "t15-esterilizar-es-reducir"
+   }
+  },
+  "scs-2026-041": {
+   "subdestreza": "t15-metodos",
+   "ideas": {
+    "b": "t15-autoclave-calor-seco",
+    "d": "t15-filtracion-solidos"
+   }
+  },
+  "scs-2026-108": {
+   "subdestreza": "t15-desinfeccion",
+   "ideas": {
+    "b": "t15-spaulding-mucosa-esteril",
+    "c": "t15-spaulding-por-pinchar"
+   }
+  },
+  "scs-2026-116": {
+   "subdestreza": "t15-limpieza",
+   "ideas": {
+    "a": "t15-esterilizar-sin-limpiar"
+   }
+  }
+ }
+}

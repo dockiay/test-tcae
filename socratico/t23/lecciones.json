@@ -1,0 +1,411 @@
+{
+ "lecciones": [
+  {
+   "id": "t23-p001",
+   "huella": null,
+   "porque": "La diarrea pide frenar el tránsito, y eso es lo que hace la dieta astringente al reducir fibra y residuos.",
+   "descartes": {
+    "b": "La laxante es rica en fibra y acelera el tránsito: es para el estreñimiento.",
+    "c": "La blanda busca una digestión fácil, pero no se define por frenar el tránsito.",
+    "d": "Hiperproteica sube las proteínas: es para la desnutrición, no para la diarrea."
+   },
+   "truco": "Astringente aprieta, laxante suelta."
+  },
+  {
+   "id": "t23-p002",
+   "huella": null,
+   "porque": "En la dieta absoluta no se toma nada por boca. Si hace falta, la hidratación va por vena.",
+   "descartes": {
+    "b": "Si pudiera tomar agua no sería absoluta: los líquidos son la dieta líquida.",
+    "c": "Caldos y zumos son la dieta líquida, el escalón siguiente.",
+    "d": "Comer de todo sin sal es la dieta hiposódica."
+   },
+   "truco": "Absoluta = nada."
+  },
+  {
+   "id": "t23-p003",
+   "huella": null,
+   "porque": "La alimentación se reintroduce por escalones, empezando por la líquida, para comprobar la tolerancia.",
+   "descartes": {
+    "b": "La basal es la meta final, no el primer paso.",
+    "c": "La blanda va después de la líquida y la semiblanda.",
+    "d": "Hipocalórica reduce energía; no es un escalón de la progresión."
+   },
+   "truco": "Después de nada, líquidos."
+  },
+  {
+   "id": "t23-p004",
+   "huella": null,
+   "porque": "Hiposódica es baja en sodio. La principal fuente es la sal de mesa y los alimentos salados o procesados.",
+   "descartes": {
+    "b": "El potasio no es lo que limita la hiposódica; es otro mineral.",
+    "c": "Restringir azúcares es la dieta para diabéticos.",
+    "d": "Restringir proteínas es la hipoproteica."
+   },
+   "truco": "Hiposódica = sin sal."
+  },
+  {
+   "id": "t23-p005",
+   "huella": null,
+   "porque": "Las úlceras son tejido que hay que reconstruir y la desnutrición necesita aporte: se sube la proteína.",
+   "descartes": {
+    "b": "Hipoproteica baja la proteína: se usa en la insuficiencia renal, y aquí empeoraría la cicatrización.",
+    "c": "Hipocalórica baja la energía: un desnutrido necesita lo contrario.",
+    "d": "Hiposódica limita la sal; no ayuda a reparar tejido."
+   },
+   "truco": "Úlcera = construir = proteína."
+  },
+  {
+   "id": "t23-p006",
+   "huella": null,
+   "porque": "Se deja el tubo digestivo en reposo: no se estimula el sangrado y el estómago está vacío para la endoscopia.",
+   "descartes": {
+    "b": "Aunque sea suave, la blanda hace trabajar al tubo digestivo que sangra.",
+    "c": "Los líquidos también entran en el estómago; se reintroducen cuando el sangrado está controlado.",
+    "d": "Reponer proteínas no es la prioridad mientras sangra; se repone por vena."
+   },
+   "truco": "Sangra el tubo: el tubo descansa."
+  },
+  {
+   "id": "t23-p007",
+   "huella": null,
+   "porque": "La dieta es la planificación individual de lo que una persona come y bebe, según su edad, actividad, enfermedad y gustos.",
+   "descartes": {
+    "b": "Si fuera igual para todos no habría dietas terapéuticas.",
+    "c": "Adelgazar es solo un objetivo posible; también hay dietas para ganar peso o para enfermedades.",
+    "d": "Ese documento es la planilla de dietas, el registro, no la dieta."
+   },
+   "truco": "Dieta = plan de cada persona."
+  },
+  {
+   "id": "t23-p008",
+   "huella": null,
+   "porque": "La dieta blanda se define por ser fácil de digerir: cocciones suaves, poca grasa, nada irritante.",
+   "descartes": {
+    "b": "Quitar la fibra define la dieta astringente.",
+    "c": "La comida triturada es la dieta túrmix.",
+    "d": "Solo líquidos es la dieta líquida."
+   },
+   "truco": "Blanda digiere fácil; túrmix tritura; astringente quita fibra."
+  },
+  {
+   "id": "t23-p009",
+   "huella": null,
+   "porque": "En el brote se reducen fibra y residuos para no aumentar el tránsito, y se aseguran las proteínas.",
+   "descartes": {
+    "b": "La fibra aumenta el tránsito y los residuos: empeora la diarrea en el brote.",
+    "c": "La laxante es rica en fibra: hace lo contrario de lo que se busca.",
+    "d": "Estos pacientes tienden a desnutrirse: no se les quitan proteínas."
+   },
+   "truco": "Brote: pocos residuos, muchas proteínas."
+  },
+  {
+   "id": "t23-p010",
+   "huella": null,
+   "porque": "Los hidratos de carbono son la principal fuente de energía del organismo: función energética.",
+   "descartes": {
+    "b": "Formar y reparar tejidos es la función plástica, de las proteínas.",
+    "c": "Regular reacciones es cosa de vitaminas y minerales.",
+    "d": "Las enzimas son proteínas: las forman las proteínas."
+   },
+   "truco": "Hidratos mueven, proteínas construyen."
+  },
+  {
+   "id": "t23-p011",
+   "huella": null,
+   "porque": "La grasa es el nutriente más concentrado en energía: unas 9 kcal por gramo.",
+   "descartes": {
+    "b": "4 kcal por gramo es lo que dan hidratos y proteínas.",
+    "c": "7 kcal por gramo es lo que da el alcohol.",
+    "d": "Cero es lo que aportan vitaminas y minerales, no las grasas."
+   },
+   "truco": "4, 4, 9 (y el alcohol, 7)."
+  },
+  {
+   "id": "t23-p012",
+   "huella": null,
+   "porque": "Lo que la define son los aminoácidos esenciales: los trae todos y en buena proporción. Huevo, leche, carne y pescado son ejemplos.",
+   "descartes": {
+    "b": "La mayoría de las animales lo son, pero también la soja; lo que cuenta son los aminoácidos, no el origen.",
+    "c": "Las legumbres por separado suelen tener déficit de algún aminoácido esencial.",
+    "d": "Todas las proteínas aportan unas 4 kcal por gramo."
+   },
+   "truco": "Todos los esenciales = alto valor biológico."
+  },
+  {
+   "id": "t23-p013",
+   "huella": null,
+   "porque": "La insulina, del páncreas, aumenta la captación de glucosa por las células y baja la glucemia.",
+   "descartes": {
+    "b": "El glucagón hace lo contrario: libera glucosa de las reservas.",
+    "c": "La adrenalina sube la glucemia en situaciones de estrés.",
+    "d": "El cortisol también tiende a subir la glucosa."
+   },
+   "truco": "Solo una la baja: la insulina."
+  },
+  {
+   "id": "t23-p014",
+   "huella": null,
+   "porque": "Vitaminas y minerales regulan las reacciones del organismo y apenas dan energía. Abundan en frutas y verduras.",
+   "descartes": {
+    "b": "Los hidratos son energéticos.",
+    "c": "Las grasas son energéticas y de reserva.",
+    "d": "Las proteínas son plásticas: construyen tejidos."
+   },
+   "truco": "Regular: frutas y verduras."
+  },
+  {
+   "id": "t23-p015",
+   "huella": null,
+   "porque": "El tubo digestivo tiene flora normal, así que basta una técnica limpia con guantes no estériles.",
+   "descartes": {
+    "b": "Los guantes estériles son para cavidades estériles, como la vejiga.",
+    "c": "No hace falta campo estéril: la cavidad no lo es.",
+    "d": "Se coloca a pie de cama, sin quirófano."
+   },
+   "truco": "Nariz y estómago: limpia."
+  },
+  {
+   "id": "t23-p016",
+   "huella": null,
+   "porque": "En Fowler alto el paciente traga mejor, la sonda baja con la gravedad y, si vomita, no aspira.",
+   "descartes": {
+    "b": "Tumbado boca arriba cuesta más tragar y, si vomita, puede aspirar.",
+    "c": "Con la cabeza más baja que los pies, el contenido gástrico iría hacia la vía aérea.",
+    "d": "Sims es de lado, para exploraciones o enemas rectales."
+   },
+   "truco": "Sonda por la nariz: sentado."
+  },
+  {
+   "id": "t23-p017",
+   "huella": null,
+   "porque": "La medida nariz-lóbulo de la oreja-apéndice xifoides aproxima la distancia de la nariz al estómago.",
+   "descartes": {
+    "b": "El ombligo queda demasiado abajo: la sonda pasaría del estómago.",
+    "c": "La sonda entra por la nariz, y el esternón se queda corto.",
+    "d": "Se empieza en la nariz, que es por donde entra."
+   },
+   "truco": "Nariz, oreja, xifoides."
+  },
+  {
+   "id": "t23-p018",
+   "huella": null,
+   "porque": "La Salem tiene dos luces: una para aspirar o alimentar y otra de aireación.",
+   "descartes": {
+    "b": "La Levin es la nasogástrica de una sola luz.",
+    "c": "La Foley es una sonda vesical con balón.",
+    "d": "La Robinson es una sonda sin balón para sondajes intermitentes."
+   },
+   "truco": "Levin, una; Salem, dos."
+  },
+  {
+   "id": "t23-p019",
+   "huella": null,
+   "porque": "La gastrostomía lleva el alimento al estómago: usa el tubo digestivo, así que es enteral.",
+   "descartes": {
+    "b": "Parenteral es por vena, sin pasar por el tubo digestivo.",
+    "c": "La periférica es parenteral por una vena del brazo.",
+    "d": "La central es parenteral por una vena grande."
+   },
+   "truco": "Si llega al estómago, es enteral."
+  },
+  {
+   "id": "t23-p020",
+   "huella": null,
+   "porque": "Es una mezcla muy concentrada: necesita una vena de gran calibre que la diluya rápido.",
+   "descartes": {
+    "b": "La nutrición no se pone en arterias.",
+    "c": "Las venas finas se irritan con una mezcla tan concentrada; la periférica solo admite preparados menos concentrados.",
+    "d": "Por sonda nasogástrica la nutrición es enteral."
+   },
+   "truco": "Parenteral total: vena central."
+  },
+  {
+   "id": "t23-p021",
+   "huella": null,
+   "porque": "La PEG es una gastrostomía hecha con endoscopio: la sonda va del estómago a la piel del abdomen.",
+   "descartes": {
+    "b": "Gastrectomía es extirpar estómago; la PEG no quita nada.",
+    "c": "La sonda de doble luz es la Salem, y entra por la nariz.",
+    "d": "Por una PEG la nutrición es enteral."
+   },
+   "truco": "-stomía abre, -ectomía quita."
+  },
+  {
+   "id": "t23-p022",
+   "huella": null,
+   "porque": "Incorporado, el contenido no sube hacia el esófago y la vía aérea. Se mantiene así también después.",
+   "descartes": {
+    "b": "Tumbado boca arriba favorece el reflujo y la aspiración.",
+    "c": "Con la cabeza abajo el contenido gástrico iría hacia la vía aérea.",
+    "d": "Boca abajo se comprime el abdomen y no se vigila la vía aérea."
+   },
+   "truco": "Comida en la sonda: cabecera arriba."
+  },
+  {
+   "id": "t23-p023",
+   "huella": null,
+   "porque": "Se lava con agua para que no se obstruya, se cierra para que no entre aire y el paciente sigue incorporado para evitar el reflujo.",
+   "descartes": {
+    "b": "Tumbarlo con el estómago lleno favorece el reflujo y la aspiración.",
+    "c": "Sin lavar, los restos se secan y obstruyen la sonda.",
+    "d": "La sonda se queda puesta; retirarla y volver a ponerla en cada toma no tiene sentido."
+   },
+   "truco": "Toma, agua, tapón."
+  },
+  {
+   "id": "t23-p024",
+   "huella": null,
+   "porque": "Un residuo abundante indica que el estómago no vacía bien: dar más alimento aumenta el riesgo de vómito y aspiración.",
+   "descartes": {
+    "b": "Ir más despacio no cambia que el estómago siga lleno.",
+    "c": "El problema no es el residuo en sí, sino que el estómago no vacía.",
+    "d": "El agua también llena el estómago y no resuelve el mal vaciamiento."
+   },
+   "truco": "Mucho residuo: no se da, se avisa."
+  },
+  {
+   "id": "t23-p025",
+   "huella": null,
+   "porque": "A temperatura ambiente o tibia se tolera bien. Frío da retortijones y diarrea; caliente puede dañar la mucosa.",
+   "descartes": {
+    "b": "Frío de nevera provoca retortijones y diarrea.",
+    "c": "Caliente puede dañar la mucosa y no aporta nada.",
+    "d": "Hervir altera el preparado, y a 4 °C sigue estando frío."
+   },
+   "truco": "Ni nevera ni fuego."
+  },
+  {
+   "id": "t23-p026",
+   "huella": null,
+   "porque": "Los líquidos finos llegan a la faringe antes de que se cierre la vía aérea. Por eso se espesan.",
+   "descartes": {
+    "b": "Un puré homogéneo avanza despacio y de forma cohesiva: es de las texturas más seguras.",
+    "c": "El yogur es homogéneo y espeso: se controla bien.",
+    "d": "La textura pudin es la más espesa: es la de menor riesgo."
+   },
+   "truco": "Agua fina, peligro. Espesa, segura."
+  },
+  {
+   "id": "t23-p027",
+   "huella": null,
+   "porque": "Espesados y en pequeños volúmenes, con cuchara: se controla cada trago.",
+   "descartes": {
+    "b": "La pajita mete un volumen difícil de controlar y muy rápido.",
+    "c": "Con jeringa el líquido entra de golpe, sin control.",
+    "d": "El líquido fino es justo el de más riesgo."
+   },
+   "truco": "Disfagia: cuchara, no pajita."
+  },
+  {
+   "id": "t23-p028",
+   "huella": null,
+   "porque": "Sentada y con la barbilla hacia el pecho se protege la vía aérea al tragar.",
+   "descartes": {
+    "b": "La cabeza hacia atrás abre la vía aérea: más riesgo de aspiración.",
+    "c": "Semitumbada el bolo no se controla y la vía aérea queda menos protegida.",
+    "d": "Tumbada de lado no es una postura para comer."
+   },
+   "truco": "Barbilla abajo, espalda recta."
+  },
+  {
+   "id": "t23-p029",
+   "huella": null,
+   "porque": "Tragar empieza en boca y faringe y termina en el esófago: ahí están los dos tipos.",
+   "descartes": {
+    "b": "Estómago e intestino quedan después de tragar.",
+    "c": "La nariz no participa en tragar el bolo.",
+    "d": "El estómago no forma parte de la deglución."
+   },
+   "truco": "Arriba, orofaríngea; abajo, esofágica."
+  },
+  {
+   "id": "t23-p030",
+   "huella": null,
+   "porque": "La túrmix es una dieta de textura modificada: todo triturado y homogéneo.",
+   "descartes": {
+    "b": "La rica en fibra es la laxante.",
+    "c": "La sin sal es la hiposódica; una túrmix puede serlo además, pero no la define.",
+    "d": "La de diabéticos controla los hidratos; no se define por la textura."
+   },
+   "truco": "Túrmix = textura, no composición."
+  },
+  {
+   "id": "t23-p031",
+   "huella": null,
+   "porque": "Odinofagia: «odin-» (dolor) y «-fagia» (tragar).",
+   "descartes": {
+    "b": "Disfagia es dificultad para tragar, no dolor.",
+    "c": "Pirosis es ardor por reflujo.",
+    "d": "Dispepsia es digestión pesada."
+   },
+   "truco": "Odino duele."
+  },
+  {
+   "id": "t23-p032",
+   "huella": null,
+   "porque": "Regurgitar es que el contenido vuelva a la boca sin esfuerzo ni náusea.",
+   "descartes": {
+    "b": "Pirosis es el ardor retroesternal.",
+    "c": "El vómito se acompaña de náusea y esfuerzo.",
+    "d": "Aerofagia es tragar aire."
+   },
+   "truco": "Regurgitar = vuelve solo."
+  },
+  {
+   "id": "t23-p033",
+   "huella": null,
+   "porque": "Sentado o en Fowler alto se traga mejor y se protege la vía aérea.",
+   "descartes": {
+    "b": "Tumbado boca arriba se traga peor y hay riesgo de aspiración.",
+    "c": "De lado no se come con seguridad ni con comodidad.",
+    "d": "Con la cabeza abajo el riesgo de aspiración es máximo."
+   },
+   "truco": "A comer, sentado."
+  },
+  {
+   "id": "t23-p034",
+   "huella": null,
+   "porque": "Se fomenta la autonomía: hacer por él lo que puede hacer solo le hace perder capacidades.",
+   "descartes": {
+    "b": "Hacerle lo que puede hacer reduce su autonomía.",
+    "c": "Hay que respetar su ritmo y registrar lo que come.",
+    "d": "La textura la marca la dieta pautada, no la prisa."
+   },
+   "truco": "Ayuda en lo que no puede."
+  },
+  {
+   "id": "t23-p035",
+   "huella": null,
+   "porque": "El frío frena el crecimiento de microbios, pero no los elimina. Lo que mata a la mayoría es cocinar bien.",
+   "descartes": {
+    "b": "Si los matara, los alimentos refrigerados no se estropearían.",
+    "c": "Esterilizar es eliminar todos los microorganismos; el frío no lo hace.",
+    "d": "Cocinar completamente sigue siendo necesario."
+   },
+   "truco": "Frío conserva, calor mata."
+  },
+  {
+   "id": "t23-p036",
+   "huella": null,
+   "porque": "A temperatura ambiente, entre 5 y 60 °C, las bacterias se multiplican rápido. El límite es de 2 horas.",
+   "descartes": {
+    "b": "Ocho horas es tiempo de sobra para que se multipliquen las bacterias.",
+    "c": "Un día a temperatura ambiente es un riesgo claro.",
+    "d": "Tapar evita la suciedad, no el crecimiento de bacterias."
+   },
+   "truco": "Más de 2 horas fuera: no."
+  },
+  {
+   "id": "t23-p037",
+   "huella": null,
+   "porque": "Los microbios del crudo pasan al cocinado por utensilios, superficies y manos. Separarlos lo evita.",
+   "descartes": {
+    "b": "Las bacterias no se ven: una tabla que parece limpia puede llevarlas.",
+    "c": "Cocinar juntos crudos y listos para comer facilita el paso de microbios.",
+    "d": "En el mismo recipiente los crudos contaminan los cocinados."
+   },
+   "truco": "Crudo y cocinado, cada uno con lo suyo."
+  }
+ ]
+}

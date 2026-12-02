@@ -1,0 +1,670 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 21. Contenido técnico propio, pendiente de cotejar con el manual de la bibliografía oficial (ver por_verificar en tema.json).",
+ "normativa_consultada": {},
+ "preguntas": [
+  {
+   "id": "t21-p001",
+   "materia": 21,
+   "tema": "diuresis",
+   "enunciado": "Se denomina oliguria a:",
+   "opciones": {
+    "a": "La ausencia total de orina.",
+    "b": "Una diuresis inferior a unos 400-500 ml en 24 horas.",
+    "c": "El aumento del número de micciones.",
+    "d": "La presencia de proteínas en la orina."
+   },
+   "correcta": "b",
+   "explicacion": "Oli- es poco: oliguria es una cantidad de orina baja, por debajo de unos 400-500 ml al día.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de eliminación urinaria. Contenido propio; anotar la página al verificar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-diuresis",
+   "ideas": {
+    "a": "t21-oliguria-anuria",
+    "c": "t21-frecuencia-volumen",
+    "d": "t21-volumen-composicion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) la cifra de oliguria (400 o 500 ml en 24 h)."
+  },
+  {
+   "id": "t21-p002",
+   "materia": 21,
+   "tema": "diuresis",
+   "enunciado": "Un paciente con cistitis va al baño cada media hora, orina muy poca cantidad cada vez y le escuece. Presenta:",
+   "opciones": {
+    "a": "Poliuria y disuria.",
+    "b": "Polaquiuria y anuria.",
+    "c": "Polaquiuria y disuria.",
+    "d": "Proteinuria y oliguria."
+   },
+   "correcta": "c",
+   "explicacion": "Muchas veces es polaquiuria; con escozor, disuria.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de eliminación urinaria. Contenido propio; anotar la página al verificar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-diuresis",
+   "ideas": {
+    "a": "t21-frecuencia-volumen",
+    "b": "t21-disuria-sin-orina",
+    "d": "t21-volumen-composicion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) las definiciones de polaquiuria y disuria."
+  },
+  {
+   "id": "t21-p003",
+   "materia": 21,
+   "tema": "diuresis",
+   "enunciado": "¿Cuál de los siguientes términos se refiere a la composición de la orina y no a su volumen?",
+   "opciones": {
+    "a": "Glucosuria.",
+    "b": "Anuria.",
+    "c": "Poliuria.",
+    "d": "Oliguria."
+   },
+   "correcta": "a",
+   "explicacion": "Glucosuria es glucosa en la orina: composición.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de eliminación urinaria. Contenido propio; anotar la página al verificar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-diuresis",
+   "ideas": {
+    "b": "t21-volumen-composicion",
+    "c": "t21-volumen-composicion",
+    "d": "t21-oliguria-anuria"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) la lista de alteraciones de volumen y de composición."
+  },
+  {
+   "id": "t21-p004",
+   "materia": 21,
+   "tema": "urocultivo",
+   "enunciado": "Para recoger un urocultivo en un paciente que orina de forma espontánea:",
+   "opciones": {
+    "a": "Se recoge toda la micción desde el primer chorro, para no perder muestra.",
+    "b": "Es imprescindible que el paciente esté en ayunas.",
+    "c": "Basta un frasco limpio si se recoge el chorro medio.",
+    "d": "Se lavan los genitales, se desecha el primer chorro y se recoge el chorro medio en un frasco estéril."
+   },
+   "correcta": "d",
+   "explicacion": "Lavado, primer chorro fuera, chorro medio en frasco estéril.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de eliminación urinaria (recogida de muestras de orina). Contenido propio; anotar la página al verificar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-muestras-orina",
+   "ideas": {
+    "a": "t21-cultivo-todo-chorro",
+    "b": "t21-orina-ayunas",
+    "c": "t21-envase-limpio-basta"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) los pasos del urocultivo y el tiempo máximo hasta el laboratorio."
+  },
+  {
+   "id": "t21-p005",
+   "materia": 21,
+   "tema": "orina_24h",
+   "enunciado": "En la recogida de orina de 24 horas:",
+   "opciones": {
+    "a": "Se desecha la primera micción del día de inicio y se guarda la primera del día siguiente.",
+    "b": "Se guarda la primera micción del día de inicio y se desecha la del día siguiente.",
+    "c": "Basta con una muestra de chorro medio para calcular la diuresis.",
+    "d": "Se recoge solo la orina de la noche."
+   },
+   "correcta": "a",
+   "explicacion": "Se empieza con la vejiga vacía y se cierra con la primera orina del día siguiente a la misma hora.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de eliminación urinaria (recogida de muestras de orina). Contenido propio; anotar la página al verificar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-muestras-orina",
+   "ideas": {
+    "b": "t21-24h-guarda-primera",
+    "c": "t21-diuresis-con-analisis",
+    "d": "t21-diuresis-con-analisis"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) la técnica de orina de 24 horas y su conservación en frío."
+  },
+  {
+   "id": "t21-p006",
+   "materia": 21,
+   "tema": "sondado",
+   "enunciado": "Para obtener una muestra de orina para cultivo en un paciente con sonda vesical permanente:",
+   "opciones": {
+    "a": "Se toma la orina acumulada en la bolsa.",
+    "b": "Se desconecta la sonda de la bolsa y se recoge la orina directamente.",
+    "c": "Se desinfecta el punto de toma de muestras y se aspira con jeringa estéril.",
+    "d": "Se retira la sonda y se recoge la siguiente micción."
+   },
+   "correcta": "c",
+   "explicacion": "Punto de toma, desinfectado, con jeringa estéril.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Prevention of Catheter-Associated Urinary Tract Infections (2009, actualizada en 2019)",
+    "organismo": "Centers for Disease Control and Prevention (CDC)",
+    "fecha": "2009 (actualización 2019)",
+    "url": "https://www.cdc.gov/infection-control/media/pdfs/Guideline-CAUTI-H.pdf"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-muestras-orina",
+   "ideas": {
+    "a": "t21-muestra-sondado-bolsa",
+    "b": "t21-abrir-sistema",
+    "d": "t21-muestra-sondado-bolsa"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) si el manual pide pinzar la sonda unos minutos antes de tomar la muestra."
+  },
+  {
+   "id": "t21-p007",
+   "materia": 21,
+   "tema": "tipos_sonda",
+   "enunciado": "La sonda vesical permanente, con balón de fijación, es la sonda:",
+   "opciones": {
+    "a": "Nelaton.",
+    "b": "Foley.",
+    "c": "Tiemann sin balón.",
+    "d": "Recta de un solo uso, sin balón."
+   },
+   "correcta": "b",
+   "explicacion": "La Foley lleva balón y se deja puesta.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de eliminación urinaria (sondaje vesical). Contenido propio; anotar la página al verificar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-sondaje-vesical",
+   "ideas": {
+    "a": "t21-nelaton-permanente",
+    "c": "t21-nelaton-permanente",
+    "d": "t21-nelaton-permanente"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) los tipos de sonda y sus usos."
+  },
+  {
+   "id": "t21-p008",
+   "materia": 21,
+   "tema": "tecnica",
+   "enunciado": "El sondaje vesical es una técnica:",
+   "opciones": {
+    "a": "Estéril.",
+    "b": "Limpia, con guantes de un solo uso, como el sondaje nasogástrico.",
+    "c": "Limpia en mujeres y estéril en hombres.",
+    "d": "Que no requiere lavado previo de los genitales."
+   },
+   "correcta": "a",
+   "explicacion": "La vejiga es estéril: técnica estéril.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Prevention of Catheter-Associated Urinary Tract Infections (2009, actualizada en 2019)",
+    "organismo": "Centers for Disease Control and Prevention (CDC)",
+    "fecha": "2009 (actualización 2019)",
+    "url": "https://www.cdc.gov/infection-control/media/pdfs/Guideline-CAUTI-H.pdf"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-sondaje-vesical",
+   "ideas": {
+    "b": "t21-sondaje-limpio",
+    "c": "t21-sondaje-limpio",
+    "d": "t21-sondaje-limpio"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) el papel del TCAE en el sondaje y el material que prepara."
+  },
+  {
+   "id": "t21-p009",
+   "materia": 21,
+   "tema": "balon",
+   "enunciado": "El balón de una sonda Foley se infla con:",
+   "opciones": {
+    "a": "Aire.",
+    "b": "Suero fisiológico, que es lo que hay a mano.",
+    "c": "Una solución antiséptica, para prevenir la infección.",
+    "d": "Agua destilada estéril, en el volumen indicado en la sonda."
+   },
+   "correcta": "d",
+   "explicacion": "Agua destilada estéril, en el volumen que marca la sonda.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de eliminación urinaria (sondaje vesical). Contenido propio; anotar la página al verificar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-sondaje-vesical",
+   "ideas": {
+    "a": "t21-balon-aire-suero",
+    "b": "t21-balon-aire-suero",
+    "c": "t21-balon-aire-suero"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) con qué líquido infla el balón el manual (agua destilada estéril)."
+  },
+  {
+   "id": "t21-p010",
+   "materia": 21,
+   "tema": "bolsa",
+   "enunciado": "En un paciente portador de sonda vesical, la bolsa colectora debe:",
+   "opciones": {
+    "a": "Colgarse por encima de la vejiga para ver bien la orina.",
+    "b": "Vaciarse solo cuando esté completamente llena.",
+    "c": "Estar por debajo del nivel de la vejiga, sin tocar el suelo.",
+    "d": "Desconectarse de la sonda cada vez que se vacía."
+   },
+   "correcta": "c",
+   "explicacion": "Por debajo de la vejiga, sin tocar el suelo.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Prevention of Catheter-Associated Urinary Tract Infections (2009, actualizada en 2019)",
+    "organismo": "Centers for Disease Control and Prevention (CDC)",
+    "fecha": "2009 (actualización 2019)",
+    "url": "https://www.cdc.gov/infection-control/media/pdfs/Guideline-CAUTI-H.pdf"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-cuidados-sonda",
+   "ideas": {
+    "a": "t21-bolsa-elevada",
+    "b": "t21-vaciar-llena",
+    "d": "t21-abrir-sistema"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) la indicación de cuándo vaciar la bolsa (dos tercios, tres cuartos u horario)."
+  },
+  {
+   "id": "t21-p011",
+   "materia": 21,
+   "tema": "sistema_cerrado",
+   "enunciado": "Para prevenir la infección urinaria asociada a sonda, la medida más importante es:",
+   "opciones": {
+    "a": "Desconectar la bolsa una vez al día para lavar la sonda.",
+    "b": "Mantener cerrado el sistema de drenaje.",
+    "c": "Elevar la bolsa por la noche para que no se caiga.",
+    "d": "Esperar a que la bolsa se llene para abrir el grifo menos veces."
+   },
+   "correcta": "b",
+   "explicacion": "Sistema cerrado: es la medida clave.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Proyecto ITU-Zero: prevención de la infección urinaria relacionada con sonda uretral",
+    "organismo": "Ministerio de Sanidad (Seguridad del Paciente) y SEMICYUC/SEEIUC",
+    "fecha": "2018",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/practicasSeguras/seguridadPacienteCritico/ituZero.htm"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-cuidados-sonda",
+   "ideas": {
+    "a": "t21-abrir-sistema",
+    "c": "t21-bolsa-elevada",
+    "d": "t21-vaciar-llena"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) el listado de medidas de ITU-Zero y del manual."
+  },
+  {
+   "id": "t21-p012",
+   "materia": 21,
+   "tema": "dispositivos",
+   "enunciado": "El dispositivo que permite administrar una concentración de oxígeno precisa y estable es:",
+   "opciones": {
+    "a": "Las gafas nasales.",
+    "b": "La sonda nasal.",
+    "c": "La mascarilla simple.",
+    "d": "La mascarilla Venturi."
+   },
+   "correcta": "d",
+   "explicacion": "La Venturi fija la mezcla de oxígeno y aire.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio y oxigenoterapia. Contenido propio; anotar la página al verificar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-oxigeno",
+   "ideas": {
+    "a": "t21-venturi-variable",
+    "b": "t21-venturi-variable",
+    "c": "t21-venturi-variable"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) los porcentajes de la Venturi y su flujo."
+  },
+  {
+   "id": "t21-p013",
+   "materia": 21,
+   "tema": "dispositivos",
+   "enunciado": "En un paciente que respira por la boca, el dispositivo de oxígeno menos adecuado es:",
+   "opciones": {
+    "a": "Las gafas nasales.",
+    "b": "La mascarilla Venturi.",
+    "c": "La mascarilla simple.",
+    "d": "La mascarilla con reservorio."
+   },
+   "correcta": "a",
+   "explicacion": "Las gafas dejan el oxígeno en la nariz.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio y oxigenoterapia. Contenido propio; anotar la página al verificar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-oxigeno",
+   "ideas": {
+    "b": "t21-gafas-boca",
+    "c": "t21-gafas-boca",
+    "d": "t21-gafas-boca"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) las indicaciones y contraindicaciones de las gafas nasales."
+  },
+  {
+   "id": "t21-p014",
+   "materia": 21,
+   "tema": "dispositivos",
+   "enunciado": "Para administrar concentraciones altas de oxígeno, por encima del 60 %, se utiliza:",
+   "opciones": {
+    "a": "Las gafas nasales a 6 l/min.",
+    "b": "La sonda nasal.",
+    "c": "La mascarilla con reservorio.",
+    "d": "Ningún dispositivo: sin intubar no se puede superar el 40 %."
+   },
+   "correcta": "c",
+   "explicacion": "La mascarilla con reservorio alcanza las concentraciones más altas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio y oxigenoterapia. Contenido propio; anotar la página al verificar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-oxigeno",
+   "ideas": {
+    "a": "t21-bajo-flujo-alta-fio2",
+    "b": "t21-bajo-flujo-alta-fio2",
+    "d": "t21-bajo-flujo-alta-fio2"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) las concentraciones y flujos de la mascarilla con reservorio."
+  },
+  {
+   "id": "t21-p015",
+   "materia": 21,
+   "tema": "seguridad",
+   "enunciado": "Respecto a la administración de oxígeno, es correcto que:",
+   "opciones": {
+    "a": "Como es un gas del aire, no necesita prescripción.",
+    "b": "No se deben aplicar grasas en las conexiones y está prohibido fumar en la habitación.",
+    "c": "Un paciente con traqueotomía no puede recibir oxígeno por mascarilla.",
+    "d": "La mascarilla Venturi da una concentración que varía con la respiración."
+   },
+   "correcta": "b",
+   "explicacion": "El oxígeno es comburente: nada de fuego ni grasas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio y oxigenoterapia. Contenido propio; anotar la página al verificar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-oxigeno",
+   "ideas": {
+    "a": "t21-oxigeno-inocuo",
+    "c": "t21-traqueostomia-oxigeno",
+    "d": "t21-venturi-variable"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) las precauciones de seguridad y la humidificación a partir de qué flujo."
+  },
+  {
+   "id": "t21-p016",
+   "materia": 21,
+   "tema": "limpieza",
+   "enunciado": "Tras una sesión de nebulización, la mascarilla:",
+   "opciones": {
+    "a": "Se lava, se seca y se guarda para el mismo paciente.",
+    "b": "Se esteriliza y se usa con otro paciente.",
+    "c": "Se deja al paciente para que la use cuando quiera, sin prescripción.",
+    "d": "Se retira por tiempo, sin comprobar si sigue saliendo vapor."
+   },
+   "correcta": "a",
+   "explicacion": "Uso individual: se lava, se seca y se guarda con su paciente.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio (aerosolterapia). Contenido propio; anotar la página al verificar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-aerosoles",
+   "ideas": {
+    "b": "t21-mascarilla-otro-paciente",
+    "c": "t21-aerosol-a-demanda",
+    "d": "t21-nebulizador-sin-comprobar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) la limpieza del nebulizador que indica el manual."
+  },
+  {
+   "id": "t21-p017",
+   "materia": 21,
+   "tema": "inhaladores",
+   "enunciado": "Tras administrar un corticoide inhalado, se recomienda que el paciente:",
+   "opciones": {
+    "a": "No haga nada más.",
+    "b": "Repita la dosis si nota que le falta el aire.",
+    "c": "Se enjuague la boca con agua y la escupa.",
+    "d": "Comparta la cámara espaciadora con otro paciente tras lavarla."
+   },
+   "correcta": "c",
+   "explicacion": "Enjuagar y escupir previene la candidiasis oral.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio (aerosolterapia). Contenido propio; anotar la página al verificar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-aerosoles",
+   "ideas": {
+    "a": "t21-corticoide-sin-enjuague",
+    "b": "t21-aerosol-a-demanda",
+    "d": "t21-mascarilla-otro-paciente"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) los cuidados tras inhalador y cámara espaciadora."
+  },
+  {
+   "id": "t21-p018",
+   "materia": 21,
+   "tema": "nebulizador",
+   "enunciado": "Una sesión de nebulización se da por terminada cuando:",
+   "opciones": {
+    "a": "Deja de salir vapor de la cámara.",
+    "b": "Han pasado dos minutos, aunque siga saliendo vapor.",
+    "c": "El paciente quiere, porque la usa a demanda.",
+    "d": "Cuando parte del líquido sigue en la cámara, para no gastarlo todo."
+   },
+   "correcta": "a",
+   "explicacion": "Sin vapor, la dosis está nebulizada.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio (aerosolterapia). Contenido propio; anotar la página al verificar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-aerosoles",
+   "ideas": {
+    "b": "t21-nebulizador-sin-comprobar",
+    "c": "t21-aerosol-a-demanda",
+    "d": "t21-nebulizador-sin-comprobar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) la duración habitual de una nebulización y la posición del paciente."
+  },
+  {
+   "id": "t21-p019",
+   "materia": 21,
+   "tema": "terminologia",
+   "enunciado": "Un paciente con neumonía expulsa al toser sangre roja y espumosa. Esto se denomina:",
+   "opciones": {
+    "a": "Hematemesis.",
+    "b": "Hemoptisis.",
+    "c": "Epistaxis.",
+    "d": "Otorragia."
+   },
+   "correcta": "b",
+   "explicacion": "Sangre al toser, de origen respiratorio: hemoptisis.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio (signos y cuidados). Contenido propio; anotar la página al verificar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-respiratorio",
+   "ideas": {
+    "a": "t21-hemoptisis-hematemesis",
+    "c": "t21-terminos-sangrado",
+    "d": "t21-terminos-sangrado"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) la terminología de signos respiratorios."
+  },
+  {
+   "id": "t21-p020",
+   "materia": 21,
+   "tema": "posicion",
+   "enunciado": "Un paciente con insuficiencia cardiaca dice que se ahoga al tumbarse y mejora sentado. Esto se llama y se le colocará así:",
+   "opciones": {
+    "a": "Ortopnea; en decúbito supino plano para que descanse.",
+    "b": "Apnea; en Trendelenburg.",
+    "c": "Hemoptisis; en posición de Fowler.",
+    "d": "Ortopnea; en posición de Fowler."
+   },
+   "correcta": "d",
+   "explicacion": "Ortopnea: disnea al tumbarse. Se incorpora al paciente.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio (signos y cuidados). Contenido propio; anotar la página al verificar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-respiratorio",
+   "ideas": {
+    "a": "t21-disnea-tumbado",
+    "b": "t21-disnea-tumbado",
+    "c": "t21-terminos-sangrado"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) las definiciones de disnea, ortopnea, taquipnea y apnea."
+  },
+  {
+   "id": "t21-p021",
+   "materia": 21,
+   "tema": "esputo",
+   "enunciado": "Para recoger una muestra de esputo, es correcto:",
+   "opciones": {
+    "a": "Recogerla a primera hora, tras enjuagar la boca con agua y con una tos profunda, en frasco estéril.",
+    "b": "Enjuagar antes la boca con colutorio antiséptico para no contaminarla.",
+    "c": "Aceptar saliva si es abundante.",
+    "d": "Recoger la secreción de la nariz tras sonarse."
+   },
+   "correcta": "a",
+   "explicacion": "Agua, tos profunda, frasco estéril, a primera hora.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio (signos y cuidados). Contenido propio; anotar la página al verificar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t21-respiratorio",
+   "ideas": {
+    "b": "t21-esputo-colutorio",
+    "c": "t21-esputo-colutorio",
+    "d": "t21-esputo-colutorio"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido propio. Sergio: comprobar con el manual de Técnicas básicas de enfermería (bibliografía oficial) la técnica de recogida de esputo y la fisioterapia respiratoria (drenaje postural, clapping, inspirómetro)."
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "lecciones": [
+  {
+   "id": "t15-p001",
+   "huella": null,
+   "porque": "Esterilizar es destruir todas las formas de vida microbiana, patógenas o no, incluidas las esporas, que son la forma más resistente.",
+   "descartes": {
+    "a": "Reducir la carga hasta un nivel seguro es descontaminar.",
+    "b": "Eliminar los patógenos salvo las esporas es desinfectar.",
+    "d": "Quitar la suciedad y la materia orgánica es limpiar, y va antes de esterilizar."
+   },
+   "truco": "Estéril no admite «casi»: ni una espora."
+  },
+  {
+   "id": "t15-p002",
+   "huella": null,
+   "porque": "La antisepsia destruye o inhibe los microorganismos sobre tejidos vivos, como la piel y las mucosas, mediante antisépticos.",
+   "descartes": {
+    "a": "La asepsia busca que los microorganismos no lleguen; no consiste en aplicar un producto sobre la piel.",
+    "b": "La desinfección se hace sobre objetos y superficies inanimados.",
+    "c": "La esterilización destruye toda forma de vida, esporas incluidas, y no se aplica sobre la piel."
+   },
+   "truco": "Antiséptico, a la piel; desinfectante, a la cosa."
+  },
+  {
+   "id": "t15-p003",
+   "huella": null,
+   "porque": "Descontaminar reduce la carga microbiana hasta un nivel que permite manipular el material con seguridad. No lo deja estéril.",
+   "descartes": {
+    "b": "Eliminarlo todo, esporas incluidas, es esterilizar.",
+    "c": "Impedir que los microorganismos lleguen es la asepsia.",
+    "d": "Descontaminar no es esterilizar, ni con calor ni con química: solo reduce la carga."
+   },
+   "truco": "Descontaminar: reducir para tocar."
+  },
+  {
+   "id": "t15-p004",
+   "huella": null,
+   "porque": "La asepsia es la ausencia de microorganismos patógenos y las medidas para mantenerla; la antisepsia los destruye o inhibe sobre la piel y las mucosas.",
+   "descartes": {
+    "a": "Son tres procesos distintos: prevenir la llegada, actuar sobre tejido vivo y actuar sobre objetos.",
+    "b": "Destruir microorganismos de la piel con productos químicos es antisepsia, no asepsia.",
+    "d": "Sobre instrumental y superficies se habla de desinfección."
+   },
+   "truco": "A-sepsia: que no lleguen. Anti-sepsia: contra los que están, en la piel."
+  },
+  {
+   "id": "t15-p005",
+   "huella": null,
+   "porque": "Se va de lo limpio a lo sucio para no llevar gérmenes a lo limpio, de arriba abajo porque la suciedad cae, y de dentro hacia fuera para terminar en la puerta.",
+   "descartes": {
+    "a": "Empezar por lo sucio lleva sus gérmenes, con la bayeta, a lo que se limpie después.",
+    "b": "En el hospital no se barre en seco ni se usa bayeta seca: levantan el polvo con los gérmenes.",
+    "c": "Lo que cae de las superficies altas ensuciaría el suelo ya limpio."
+   },
+   "truco": "Siempre hacia el cubo y hacia la puerta."
+  },
+  {
+   "id": "t15-p006",
+   "huella": null,
+   "porque": "La limpieza húmeda atrapa el polvo; barrer o quitar el polvo en seco lo levanta con los microorganismos que lleva.",
+   "descartes": {
+    "a": "El plumero levanta el polvo y dispersa los gérmenes.",
+    "c": "Empezar por el baño lleva sus gérmenes al resto de la habitación: se va de lo limpio a lo sucio.",
+    "d": "La limpieza va siempre antes: la suciedad protege a los microorganismos del desinfectante."
+   },
+   "truco": "En el hospital el polvo no se mueve: se atrapa con agua."
+  },
+  {
+   "id": "t15-p007",
+   "huella": null,
+   "porque": "La sangre se coagula con el calor y se fija al secarse. Por eso se sumerge cuanto antes en agua fría o tibia con detergente enzimático.",
+   "descartes": {
+    "a": "El agua muy caliente coagula las proteínas de la sangre y las pega al instrumental.",
+    "b": "El autoclave no limpia: la sangre seca protege a los microorganismos y puede hacer fallar la esterilización.",
+    "d": "En la cubeta, el instrumental va abierto y totalmente sumergido; si no, la cavitación no llega."
+   },
+   "truco": "Sangre, con agua fría y cuanto antes."
+  },
+  {
+   "id": "t15-p008",
+   "huella": null,
+   "porque": "Las ondas producen en el líquido microburbujas que estallan y despegan la suciedad (cavitación). Para que llegue a todas las superficies, el instrumental va sumergido del todo y abierto.",
+   "descartes": {
+    "b": "Al salir de la cubeta hay que aclararlo y secarlo.",
+    "c": "El material elástico absorbe la vibración y las ópticas pueden dañarse; solo van si el fabricante lo permite.",
+    "d": "Los ultrasonidos limpian, no esterilizan: después viene el empaquetado y la esterilización."
+   },
+   "truco": "Sumergido, abierto y, al salir, aclarado."
+  },
+  {
+   "id": "t15-p009",
+   "huella": null,
+   "porque": "Los procedimientos físicos de desinfección usan una forma de energía: calor (ebullición, pasteurización), radiación ultravioleta o ultrasonidos.",
+   "descartes": {
+    "a": "El alcohol y la clorhexidina son sustancias: son procedimientos químicos.",
+    "b": "La pasteurización también es un procedimiento físico de desinfección.",
+    "c": "Son métodos de esterilización, no de desinfección; y el óxido de etileno, además, es químico."
+   },
+   "truco": "Energía, físico; sustancia, químico."
+  },
+  {
+   "id": "t15-p010",
+   "huella": null,
+   "porque": "A 100 ºC mueren las formas vegetativas, pero algunas esporas resisten. La ebullición es un procedimiento físico de desinfección.",
+   "descartes": {
+    "a": "Por mucho que dure, a 100 ºC no se garantiza destruir las esporas.",
+    "b": "El agente es el calor: es un procedimiento físico.",
+    "c": "Algunas esporas sobreviven a 100 ºC; por eso el autoclave trabaja a 121-134 ºC con presión."
+   },
+   "truco": "Hervir desinfecta; esterilizar pide presión y más de 100 ºC."
+  },
+  {
+   "id": "t15-p011",
+   "huella": null,
+   "porque": "Spaulding clasifica por el tejido que se toca. Lo que contacta con mucosas es semicrítico y necesita, como mínimo, desinfección de alto nivel.",
+   "descartes": {
+    "a": "Crítico es lo que entra en tejido estéril o en el sistema vascular; las mucosas no son estériles.",
+    "c": "La categoría la decide el contacto, no si corta o pincha.",
+    "d": "El alcohol es de nivel intermedio: no basta para el material semicrítico."
+   },
+   "truco": "Sangre o estéril, crítico; mucosa, semicrítico; piel sana, no crítico."
+  },
+  {
+   "id": "t15-p012",
+   "huella": null,
+   "porque": "Lo que solo toca piel intacta es no crítico: la piel es una barrera eficaz y basta con limpiar y desinfectar con un producto de bajo nivel entre pacientes.",
+   "descartes": {
+    "a": "Semicrítico es lo que toca mucosas o piel no intacta.",
+    "b": "Que pase de paciente en paciente no lo hace crítico: crítico es lo que entra en tejido estéril o vascular.",
+    "d": "Esterilizar es lo que exige el material crítico; para el no crítico es excesivo."
+   },
+   "truco": "Piel sana, desinfección de bajo nivel."
+  },
+  {
+   "id": "t15-p013",
+   "huella": null,
+   "porque": "Los dos destruyen o inhiben microorganismos, pero el antiséptico se aplica sobre piel y mucosas y debe tolerarse; el desinfectante es para objetos y superficies.",
+   "descartes": {
+    "b": "Se diferencian por dónde se aplican: un desinfectante como la lejía no sirve para la piel.",
+    "c": "Los antisépticos también pueden ser fungicidas y viricidas.",
+    "d": "Los dos actúan químicamente; el arrastre es propio del lavado con agua y jabón."
+   },
+   "truco": "La lejía, al suelo; la clorhexidina, a la piel."
+  },
+  {
+   "id": "t15-p014",
+   "huella": null,
+   "porque": "Bacteriostático significa que frena el crecimiento y la multiplicación de las bacterias sin matarlas; el efecto puede revertir al retirar el producto.",
+   "descartes": {
+    "a": "Destruir las bacterias es acción bactericida; destruir esporas, esporicida.",
+    "b": "Los antisépticos actúan por mecanismos químicos, no por arrastre.",
+    "d": "Un mismo producto puede ser bacteriostático y además actuar sobre hongos o virus."
+   },
+   "truco": "-cida, mata; -stático, para."
+  },
+  {
+   "id": "t15-p015",
+   "huella": null,
+   "porque": "El alcohol mata desnaturalizando proteínas, y para eso necesita agua. Al 70 % es más eficaz que al 96 %, que además se evapora antes de actuar.",
+   "descartes": {
+    "a": "El muy concentrado desnaturaliza peor y se evapora antes: es menos eficaz.",
+    "b": "El alcohol no destruye esporas; es de nivel intermedio.",
+    "c": "Actúa químicamente, desnaturalizando proteínas."
+   },
+   "truco": "Alcohol al 70: ni puro ni aguado."
+  },
+  {
+   "id": "t15-p016",
+   "huella": null,
+   "porque": "La central se organiza en un circuito de un solo sentido, de la zona sucia (recepción y lavado) a la limpia (preparación y empaquetado) y a la estéril (almacén), sin cruces.",
+   "descartes": {
+    "a": "Volver atrás o cruzarse mezcla lo sucio con lo procesado: el circuito es unidireccional.",
+    "c": "El material usado se recibe y se lava en la zona sucia.",
+    "d": "Se esteriliza después de limpiar: la suciedad impide que la esterilización funcione."
+   },
+   "truco": "En la central, siempre hacia delante."
+  },
+  {
+   "id": "t15-p017",
+   "huella": null,
+   "porque": "El agente esterilizante tiene que contactar con todas las superficies, también las de la articulación: el instrumental articulado va abierto o desbloqueado.",
+   "descartes": {
+    "a": "Cerrado, las superficies apretadas entre sí no quedan expuestas al agente.",
+    "b": "El envoltorio depende del método: el plasma de peróxido de hidrógeno no admite papel.",
+    "c": "Todo se limpia, se seca y se revisa antes de empaquetar."
+   },
+   "truco": "Lo que se esteriliza, abierto."
+  },
+  {
+   "id": "t15-p018",
+   "huella": null,
+   "porque": "Lo que no aguanta el calor se esteriliza con métodos de baja temperatura: plasma de peróxido de hidrógeno, óxido de etileno o vapor a baja temperatura con formaldehído.",
+   "descartes": {
+    "a": "A 134 ºC el material termosensible se deforma o se estropea.",
+    "c": "El calor seco necesita aún más temperatura que el autoclave.",
+    "d": "El plasma no admite celulosa (papel, algodón): usa envoltorios sintéticos."
+   },
+   "truco": "Si aguanta el calor, autoclave; si no, baja temperatura."
+  },
+  {
+   "id": "t15-p019",
+   "huella": null,
+   "porque": "El autoclave esteriliza por calor húmedo: vapor de agua saturado a presión, a 121 ºC o 134 ºC. Es un método físico.",
+   "descartes": {
+    "a": "El aire caliente es el calor seco del Poupinel.",
+    "c": "El vapor solo transporta el calor; los gases químicos son otro grupo de métodos.",
+    "d": "La filtración se usa para líquidos y aire, no para el material del autoclave."
+   },
+   "truco": "Autoclave, agua; Poupinel, horno."
+  },
+  {
+   "id": "t15-p020",
+   "huella": null,
+   "porque": "El vapor tiene que tocar todas las superficies. El aire que queda forma bolsas a las que el vapor no llega; por eso se extrae antes (prevacío).",
+   "descartes": {
+    "b": "Una bolsa de aire impide que el vapor llegue a esa zona, que queda sin esterilizar.",
+    "c": "En el autoclave esteriliza el vapor, no el aire caliente.",
+    "d": "La Bowie-Dick es un control químico de la extracción del aire; no lleva esporas."
+   },
+   "truco": "Donde hay aire, no hay vapor."
+  },
+  {
+   "id": "t15-p021",
+   "huella": null,
+   "porque": "Temperatura y tiempo van en sentido contrario: a 134 ºC basta con unos minutos de meseta; a 121 ºC hacen falta unos 15-20.",
+   "descartes": {
+    "a": "A más temperatura los microorganismos mueren antes: hace falta menos tiempo.",
+    "b": "Cambian la presión, la temperatura y, con ellas, el tiempo.",
+    "c": "El aire impide que el vapor llegue a todas las superficies, sea cual sea la temperatura."
+   },
+   "truco": "Más calor, menos reloj."
+  },
+  {
+   "id": "t15-p022",
+   "huella": null,
+   "porque": "El óxido de etileno es un gas tóxico, inflamable y cancerígeno que el material absorbe; por eso necesita aireación antes de usarse.",
+   "descartes": {
+    "b": "El material retiene gas y debe airearse antes de llegar al paciente.",
+    "c": "Es un método químico: actúa por alquilación, a baja temperatura.",
+    "d": "Los líquidos que no aguantan el calor se esterilizan por filtración."
+   },
+   "truco": "Óxido de etileno: esterilizar y airear."
+  },
+  {
+   "id": "t15-p023",
+   "huella": null,
+   "porque": "La cinta es un indicador químico externo de proceso: distingue los paquetes procesados de los no procesados, pero no dice qué pasó dentro.",
+   "descartes": {
+    "a": "Solo informa del exterior del paquete; no garantiza que el agente llegara dentro.",
+    "c": "El único control que demuestra la destrucción de microorganismos es el biológico.",
+    "d": "La Bowie-Dick es una prueba aparte, con su propio paquete y la cámara vacía."
+   },
+   "truco": "Cinta virada: «he pasado», no «estoy estéril»."
+  },
+  {
+   "id": "t15-p024",
+   "huella": null,
+   "porque": "Llevan esporas no patógenas muy resistentes al agente; si tras el ciclo no crecen al incubarlas, el ciclo fue eficaz. Es el único control que lo demuestra.",
+   "descartes": {
+    "a": "Se usan esporas, la forma más resistente: si mueren ellas, mueren todos.",
+    "b": "Los controles físicos miden la cámara, no el interior de cada paquete; se combinan con los demás.",
+    "c": "La Bowie-Dick es un control químico de la extracción del aire."
+   },
+   "truco": "Biológico es esporas."
+  },
+  {
+   "id": "t15-p025",
+   "huella": null,
+   "porque": "Se abre primero la solapa más alejada, hacia fuera; después las laterales y por último la más cercana, hacia uno. Así no se pasa el brazo por encima del contenido.",
+   "descartes": {
+    "b": "Abrir la primera hacia uno obliga luego a cruzar el brazo sobre el contenido estéril.",
+    "c": "El exterior y los bordes del envoltorio no son estériles: solo se toca por fuera y por el orden correcto.",
+    "d": "Un paquete húmedo se considera contaminado, haya virado o no la cinta."
+   },
+   "truco": "Primero lejos; al final, hacia ti."
+  },
+  {
+   "id": "t15-p026",
+   "huella": null,
+   "porque": "Hay que comprobarlo todo: envoltorio íntegro y seco, indicador virado y caducidad vigente. Si falla algo, el paquete no se usa y se reprocesa.",
+   "descartes": {
+    "a": "Un paquete húmedo se considera contaminado aunque esté en fecha.",
+    "b": "La cinta solo indica que el paquete pasó por el proceso.",
+    "d": "La caducidad depende del envoltorio y del almacenamiento, y siempre se comprueba."
+   },
+   "truco": "Mojado o roto, contaminado."
+  },
+  {
+   "id": "t15-p027",
+   "huella": null,
+   "porque": "La esterilidad se pierde por sucesos (humedad, polvo, roturas, manipulación). Por eso la caducidad la marcan el envoltorio y las condiciones de almacenamiento y manipulación.",
+   "descartes": {
+    "a": "El método no protege al paquete una vez guardado: lo hace el envoltorio.",
+    "c": "Un envoltorio se va degradando y expuesto; por eso se fija una caducidad.",
+    "d": "La cinta solo indica que el paquete pasó por el proceso; no dice nada de cuánto dura."
+   },
+   "truco": "Caduca por lo que le pasa, no por cómo se esterilizó."
+  }
+ ]
+}

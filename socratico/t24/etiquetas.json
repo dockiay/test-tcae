@@ -1,0 +1,126 @@
+{
+ "version": 1,
+ "nota": "Etiquetas de las 15 preguntas oficiales del tema 24 (SCS 2023, 2024 y 2026).",
+ "etiquetas": {
+  "scs-2023-100": {
+   "subdestreza": "t24-farmacologia",
+   "ideas": {
+    "a": "t24-absorcion-un-factor",
+    "b": "t24-absorcion-un-factor",
+    "c": "t24-absorcion-un-factor"
+   }
+  },
+  "scs-2023-101": {
+   "subdestreza": "t24-efectos",
+   "ideas": {
+    "a": "t24-interaccion-es-efecto-adverso",
+    "b": "t24-interaccion-es-efecto-adverso",
+    "c": "t24-interaccion-es-efecto-adverso"
+   }
+  },
+  "scs-2023-102": {
+   "subdestreza": "t24-correctos",
+   "ideas": {
+    "a": "t24-turno-profesional",
+    "c": "t24-turno-profesional",
+    "d": "t24-turno-profesional"
+   }
+  },
+  "scs-2023-103": {
+   "subdestreza": "t24-conservacion",
+   "ideas": {
+    "a": "t24-fotosensible-mejora",
+    "b": "t24-fotosensible-mejora",
+    "d": "t24-fotosensible-mejora"
+   }
+  },
+  "scs-2024-064": {
+   "subdestreza": "t24-correctos",
+   "ideas": {
+    "a": "t24-olvida-paciente",
+    "c": "t24-identificar-por-contexto",
+    "d": "t24-olvida-paciente"
+   }
+  },
+  "scs-2024-065": {
+   "subdestreza": "t24-farmacologia",
+   "ideas": {
+    "b": "t24-cinetica-dinamica",
+    "c": "t24-otra-rama",
+    "d": "t24-otra-rama"
+   }
+  },
+  "scs-2024-066": {
+   "subdestreza": "t24-grupos",
+   "ideas": {
+    "a": "t24-digestivos-intercambiables",
+    "b": "t24-digestivos-intercambiables",
+    "d": "t24-digestivos-intercambiables"
+   }
+  },
+  "scs-2024-r07": {
+   "subdestreza": "t24-conservacion",
+   "ideas": {
+    "a": "t24-termolabil-rango",
+    "c": "t24-termolabil-rango",
+    "d": "t24-termolabil-rango"
+   }
+  },
+  "scs-2026-032": {
+   "subdestreza": "t24-caducidad",
+   "ideas": {
+    "a": "t24-caducados-sigre",
+    "b": "t24-caducados-basura",
+    "c": "t24-caducados-basura"
+   }
+  },
+  "scs-2026-099": {
+   "subdestreza": "t24-farmacovigilancia",
+   "ideas": {
+    "a": "t24-fv-quien",
+    "b": "t24-fv-quien",
+    "d": "t24-fv-quien"
+   }
+  },
+  "scs-2026-100": {
+   "subdestreza": "t24-alto-riesgo",
+   "ideas": {
+    "a": "t24-alto-riesgo-caro",
+    "b": "t24-alto-riesgo-caro",
+    "d": "t24-alto-riesgo-caro"
+   }
+  },
+  "scs-2026-101": {
+   "subdestreza": "t24-alto-riesgo",
+   "ideas": {
+    "a": "t24-estrecho-margen-medidas",
+    "b": "t24-estrecho-margen-medidas",
+    "d": "t24-estrecho-margen-medidas"
+   }
+  },
+  "scs-2026-102": {
+   "subdestreza": "t24-efectos",
+   "ideas": {
+    "a": "t24-alergia-dosis",
+    "b": "t24-alergia-experimental",
+    "d": "t24-alergia-pasa-sola"
+   }
+  },
+  "scs-2026-104": {
+   "subdestreza": "t24-efectos",
+   "ideas": {
+    "a": "t24-interaccion-es-efecto-adverso",
+    "b": "t24-todo-es-interaccion",
+    "d": "t24-todo-es-interaccion"
+   }
+  },
+  "scs-2026-r04": {
+   "subdestreza": "t24-conservacion",
+   "ideas": {
+    "a": "t24-sacar-blister",
+    "b": "t24-termolabil-rango",
+    "d": "t24-fotosensible-mejora"
+   }
+  }
+ }
+}

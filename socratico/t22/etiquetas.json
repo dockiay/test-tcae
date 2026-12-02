@@ -1,0 +1,118 @@
+{
+ "version": 1,
+ "nota": "Etiquetas de las 14 preguntas oficiales del SCS del tema 22 (2023, 2024 y 2026). Ninguna anulada.",
+ "etiquetas": {
+  "scs-2023-083": {
+   "subdestreza": "t22-enemas",
+   "ideas": {
+    "a": "t22-contraindicacion-enema",
+    "b": "t22-contraindicacion-enema",
+    "d": "t22-contraindicacion-enema"
+   }
+  },
+  "scs-2023-084": {
+   "subdestreza": "t22-muestras",
+   "ideas": {
+    "a": "t22-prueba-heces-en-sangre",
+    "b": "t22-prueba-heces-en-sangre",
+    "c": "t22-prueba-heces-en-sangre"
+   }
+  },
+  "scs-2023-085": {
+   "subdestreza": "t22-sondaje-rectal",
+   "ideas": {
+    "a": "t22-sonda-rectal-un-uso",
+    "b": "t22-sonda-rectal-un-uso",
+    "c": "t22-sonda-rectal-un-uso"
+   }
+  },
+  "scs-2023-086": {
+   "subdestreza": "t22-muestras",
+   "ideas": {
+    "a": "t22-vomito-inconsciente",
+    "c": "t22-muestra-cualquier-envase",
+    "d": "t22-muestra-cualquier-envase"
+   }
+  },
+  "scs-2023-087": {
+   "subdestreza": "t22-caracteristicas",
+   "ideas": {
+    "a": "t22-vomito-un-tipo",
+    "b": "t22-vomito-un-tipo",
+    "c": "t22-vomito-un-tipo"
+   }
+  },
+  "scs-2023-088": {
+   "subdestreza": "t22-trastornos",
+   "ideas": {
+    "a": "t22-itis-organo",
+    "c": "t22-itis-organo",
+    "d": "t22-itis-organo"
+   }
+  },
+  "scs-2023-r04": {
+   "subdestreza": "t22-muestras",
+   "ideas": {
+    "b": "t22-graham-lavado",
+    "c": "t22-graham-heces",
+    "d": "t22-graham-heces"
+   }
+  },
+  "scs-2023-r10": {
+   "subdestreza": "t22-anatomia",
+   "ideas": {
+    "b": "t22-cardias-piloro",
+    "c": "t22-cardias-piloro",
+    "d": "t22-cardias-piloro"
+   }
+  },
+  "scs-2024-054": {
+   "subdestreza": "t22-caracteristicas",
+   "ideas": {
+    "a": "t22-cantidad-sin-dieta",
+    "c": "t22-heces-solo-alimentos",
+    "d": "t22-heces-solo-alimentos"
+   }
+  },
+  "scs-2024-058": {
+   "subdestreza": "t22-anatomia",
+   "ideas": {
+    "a": "t22-delgado-elimina",
+    "b": "t22-delgado-elimina",
+    "d": "t22-delgado-elimina"
+   }
+  },
+  "scs-2024-r05": {
+   "subdestreza": "t22-enemas",
+   "ideas": {
+    "b": "t22-retencion-limpieza",
+    "c": "t22-posicion-enema",
+    "d": "t22-orden-enemas"
+   }
+  },
+  "scs-2026-083": {
+   "subdestreza": "t22-ostomias",
+   "ideas": {
+    "a": "t22-complicaciones-estoma",
+    "c": "t22-complicaciones-estoma",
+    "d": "t22-complicaciones-estoma"
+   }
+  },
+  "scs-2026-084": {
+   "subdestreza": "t22-enemas",
+   "ideas": {
+    "b": "t22-opaco-terapeutico",
+    "c": "t22-opaco-terapeutico",
+    "d": "t22-opaco-terapeutico"
+   }
+  },
+  "scs-2026-086": {
+   "subdestreza": "t22-ostomias",
+   "ideas": {
+    "a": "t22-limpieza-estoma-agresiva",
+    "b": "t22-limpieza-estoma-agresiva",
+    "d": "t22-limpieza-estoma-agresiva"
+   }
+  }
+ }
+}

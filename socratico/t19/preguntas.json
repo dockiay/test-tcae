@@ -1,0 +1,874 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 19 (úlceras por presión). Fuentes de tipo propio: comprobar con el manual citado.",
+ "preguntas": [
+  {
+   "id": "t19-p001",
+   "materia": 19,
+   "tema": "upp_formacion",
+   "enunciado": "En la formación de una úlcera por presión, la secuencia correcta es:",
+   "opciones": {
+    "a": "Presión mantenida, isquemia, necrosis y úlcera.",
+    "b": "Presión mantenida, necrosis, isquemia y úlcera.",
+    "c": "Isquemia, presión mantenida, úlcera y necrosis.",
+    "d": "Presión mantenida, úlcera, isquemia y necrosis."
+   },
+   "correcta": "a",
+   "explicacion": "La presión corta el riego (isquemia), el tejido muere (necrosis) y se forma la úlcera.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "b": "t19-isquemia-es-la-lesion",
+    "c": "t19-isquemia-es-la-lesion",
+    "d": "t19-isquemia-es-la-lesion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p002",
+   "materia": 19,
+   "tema": "upp_formacion",
+   "enunciado": "Respecto a la presión y el tiempo en la formación de una UPP, es correcto que:",
+   "opciones": {
+    "a": "Solo las presiones muy intensas producen UPP, aunque duren poco.",
+    "b": "Una presión baja mantenida mucho tiempo puede producir la lesión.",
+    "c": "Si la presión es baja, no importa cuánto tiempo dure.",
+    "d": "Si la piel se ve sana, la presión no ha dañado los tejidos."
+   },
+   "correcta": "b",
+   "explicacion": "Cuentan la intensidad y el tiempo: una presión baja pero mantenida también lesiona.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-presion-tiempo",
+    "c": "t19-presion-tiempo",
+    "d": "t19-upp-solo-superficial"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19. La cifra de presión capilar (unos 32 mmHg) varía entre manuales; no se pregunta aquí."
+  },
+  {
+   "id": "t19-p003",
+   "materia": 19,
+   "tema": "upp_formacion",
+   "enunciado": "Las zonas con más riesgo de UPP son aquellas en las que hay:",
+   "opciones": {
+    "a": "Más grasa acumulada bajo la piel.",
+    "b": "Articulaciones muy móviles, como muñecas y dedos.",
+    "c": "Una prominencia ósea con poco tejido blando que amortigüe.",
+    "d": "Sudor abundante, aunque no soporten presión."
+   },
+   "correcta": "c",
+   "explicacion": "Las UPP salen sobre prominencias óseas que cargan peso y tienen poco tejido que amortigüe.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-grasa-causa",
+    "b": "t19-loc-muneca",
+    "d": "t19-upp-solo-superficial"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p004",
+   "materia": 19,
+   "tema": "upp_formacion",
+   "enunciado": "En decúbito supino, ¿cuál de estas zonas tiene más riesgo de úlcera por presión?",
+   "opciones": {
+    "a": "Trocánter mayor.",
+    "b": "Muñeca.",
+    "c": "Cara anterior de las rodillas.",
+    "d": "Sacro."
+   },
+   "correcta": "d",
+   "explicacion": "En supino apoyan occipital, escápulas, codos, sacro y talones.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-loc-segun-posicion",
+    "b": "t19-loc-muneca",
+    "c": "t19-loc-segun-posicion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p005",
+   "materia": 19,
+   "tema": "upp_formacion",
+   "enunciado": "En decúbito lateral, son zonas de riesgo de UPP:",
+   "opciones": {
+    "a": "Sacro, occipital y talones.",
+    "b": "Trocánter, maléolos y pabellón auricular.",
+    "c": "Muñecas y dorso de la mano.",
+    "d": "Frente, pómulos y mamas."
+   },
+   "correcta": "b",
+   "explicacion": "De lado cargan oreja, hombro, costillas, trocánter, rodillas y maléolos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-loc-segun-posicion",
+    "c": "t19-loc-muneca",
+    "d": "t19-loc-segun-posicion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p006",
+   "materia": 19,
+   "tema": "upp_formacion",
+   "enunciado": "La placa negra, seca y dura que recubre algunas úlceras por presión es:",
+   "opciones": {
+    "a": "Una costra protectora que conviene conservar siempre.",
+    "b": "Un eritema.",
+    "c": "Tejido necrótico (escara).",
+    "d": "Un edema endurecido."
+   },
+   "correcta": "c",
+   "explicacion": "Es una escara: tejido necrótico seco.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-necrosis-se-deja",
+    "b": "t19-escara-eritema",
+    "d": "t19-escara-otra-lesion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p007",
+   "materia": 19,
+   "tema": "upp_escalas",
+   "enunciado": "La escala de Norton valora:",
+   "opciones": {
+    "a": "Estado físico general, estado mental, actividad, movilidad e incontinencia.",
+    "b": "Percepción sensorial, exposición a la humedad, actividad, movilidad, nutrición, y roce y peligro de lesiones.",
+    "c": "Apertura ocular, respuesta verbal y respuesta motora.",
+    "d": "Caídas previas, medicación, déficits sensoriales, estado mental y deambulación."
+   },
+   "correcta": "a",
+   "explicacion": "Norton tiene cinco apartados: estado físico, estado mental, actividad, movilidad e incontinencia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-escalas",
+   "ideas": {
+    "b": "t19-norton-items",
+    "c": "t19-escala-confundida",
+    "d": "t19-escala-confundida"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p008",
+   "materia": 19,
+   "tema": "upp_escalas",
+   "enunciado": "Un paciente obtiene 10 puntos en la escala de Braden. Esto indica que:",
+   "opciones": {
+    "a": "No tiene riesgo, porque la puntuación es baja.",
+    "b": "Tiene un riesgo bajo de UPP.",
+    "c": "Tiene alto riesgo de caídas.",
+    "d": "Tiene alto riesgo de desarrollar UPP."
+   },
+   "correcta": "d",
+   "explicacion": "En la Braden, menos puntos es más riesgo; 12 o menos es riesgo alto.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-escalas",
+   "ideas": {
+    "a": "t19-mas-puntos-mas-riesgo",
+    "b": "t19-mas-puntos-mas-riesgo",
+    "c": "t19-escala-confundida"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19. Puntos de corte de la Braden según los manuales: 12 o menos, riesgo alto; 13-14, moderado; 15-16, bajo (hasta 18 en mayores de 75). Comprobar."
+  },
+  {
+   "id": "t19-p009",
+   "materia": 19,
+   "tema": "upp_escalas",
+   "enunciado": "La valoración del riesgo de UPP con una escala debe hacerse:",
+   "opciones": {
+    "a": "Solo al ingreso.",
+    "b": "Solo cuando ya ha aparecido una lesión.",
+    "c": "Al ingreso y de nuevo de forma periódica y siempre que cambie el estado del paciente.",
+    "d": "Solo al alta, para el informe de continuidad de cuidados."
+   },
+   "correcta": "c",
+   "explicacion": "Al ingreso, periódicamente y cuando cambie la situación del paciente.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-escalas",
+   "ideas": {
+    "a": "t19-valorar-solo-ingreso",
+    "b": "t19-valorar-solo-ingreso",
+    "d": "t19-valorar-solo-ingreso"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p010",
+   "materia": 19,
+   "tema": "upp_escalas",
+   "enunciado": "¿Cuál de estos apartados aparece en la escala de Braden y no en la de Norton?",
+   "opciones": {
+    "a": "Nutrición.",
+    "b": "Movilidad.",
+    "c": "Actividad.",
+    "d": "Estado mental."
+   },
+   "correcta": "a",
+   "explicacion": "La nutrición es un apartado de la Braden; la Norton no lo tiene.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-escalas",
+   "ideas": {
+    "b": "t19-norton-items",
+    "c": "t19-norton-items",
+    "d": "t19-norton-items"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p011",
+   "materia": 19,
+   "tema": "upp_escalas",
+   "enunciado": "En la escala de Norton se considera que el paciente tiene riesgo de UPP con una puntuación:",
+   "opciones": {
+    "a": "Superior a 14.",
+    "b": "Igual o inferior a 14.",
+    "c": "Igual o superior a 16.",
+    "d": "Igual a 20."
+   },
+   "correcta": "b",
+   "explicacion": "Norton va de 5 a 20; 14 o menos indica riesgo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-escalas",
+   "ideas": {
+    "a": "t19-mas-puntos-mas-riesgo",
+    "c": "t19-mas-puntos-mas-riesgo",
+    "d": "t19-mas-puntos-mas-riesgo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19. Corte de Norton: 14 o menos, riesgo (en la Norton modificada: 5-9 muy alto, 10-12 alto, 13-14 medio). Comprobar."
+  },
+  {
+   "id": "t19-p012",
+   "materia": 19,
+   "tema": "upp_factores",
+   "enunciado": "Es un factor extrínseco de riesgo de UPP:",
+   "opciones": {
+    "a": "La desnutrición.",
+    "b": "La edad avanzada.",
+    "c": "La alteración de la sensibilidad.",
+    "d": "La humedad por incontinencia."
+   },
+   "correcta": "d",
+   "explicacion": "La humedad actúa sobre la piel desde fuera: es extrínseca.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-factores",
+   "ideas": {
+    "a": "t19-intrinseco-extrinseco",
+    "b": "t19-intrinseco-extrinseco",
+    "c": "t19-intrinseco-extrinseco"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19. Algunos manuales clasifican la incontinencia como intrínseca (es del paciente) y la humedad que produce como extrínseca. El enunciado habla de la humedad."
+  },
+  {
+   "id": "t19-p013",
+   "materia": 19,
+   "tema": "upp_factores",
+   "enunciado": "La fricción se diferencia del cizallamiento en que:",
+   "opciones": {
+    "a": "Son el mismo fenómeno con dos nombres.",
+    "b": "En la fricción la piel roza contra una superficie; en el cizallamiento la piel queda fija y se desplazan los planos profundos.",
+    "c": "El cizallamiento solo aparece en decúbito prono.",
+    "d": "La fricción daña los planos profundos y el cizallamiento solo la superficie."
+   },
+   "correcta": "b",
+   "explicacion": "Fricción: roza la piel. Cizalla: la piel queda fija y se mueve lo de dentro.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-factores",
+   "ideas": {
+    "a": "t19-cizalla-es-friccion",
+    "c": "t19-cizalla-por-postura",
+    "d": "t19-cizalla-es-friccion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p014",
+   "materia": 19,
+   "tema": "upp_factores",
+   "enunciado": "¿Puede aparecer una lesión por presión en un paciente que no está encamado?",
+   "opciones": {
+    "a": "No, solo aparecen en encamados.",
+    "b": "Solo si ya ha tenido otra úlcera antes.",
+    "c": "Solo si el paciente es obeso.",
+    "d": "Sí, por ejemplo en sedestación prolongada o por dispositivos como sondas o mascarillas."
+   },
+   "correcta": "d",
+   "explicacion": "Hay riesgo allí donde haya presión mantenida: en la cama, en el sillón o bajo un dispositivo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-factores",
+   "ideas": {
+    "a": "t19-solo-encamados",
+    "b": "t19-solo-encamados",
+    "c": "t19-grasa-causa"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p015",
+   "materia": 19,
+   "tema": "upp_piel",
+   "enunciado": "La capa más externa de la piel, que no tiene vasos sanguíneos, es:",
+   "opciones": {
+    "a": "La epidermis.",
+    "b": "La dermis.",
+    "c": "La hipodermis.",
+    "d": "El tejido celular subcutáneo."
+   },
+   "correcta": "a",
+   "explicacion": "La epidermis es la capa externa y no tiene vasos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-piel",
+   "ideas": {
+    "b": "t19-capas-mezcla",
+    "c": "t19-capas-orden-inverso",
+    "d": "t19-capas-orden-inverso"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p016",
+   "materia": 19,
+   "tema": "upp_piel",
+   "enunciado": "El tejido celular subcutáneo, rico en grasa, corresponde a:",
+   "opciones": {
+    "a": "La dermis.",
+    "b": "La epidermis.",
+    "c": "La hipodermis.",
+    "d": "Ninguna capa de la piel: es tejido muscular."
+   },
+   "correcta": "c",
+   "explicacion": "Hipodermis y tejido celular subcutáneo son lo mismo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-piel",
+   "ideas": {
+    "a": "t19-capas-mezcla",
+    "b": "t19-capas-orden-inverso",
+    "d": "t19-hipodermis-no-es-piel"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p017",
+   "materia": 19,
+   "tema": "upp_piel",
+   "enunciado": "Una lesión elevada que contiene líquido claro y mide menos de medio centímetro es una:",
+   "opciones": {
+    "a": "Pápula.",
+    "b": "Roncha o habón.",
+    "c": "Nódulo.",
+    "d": "Vesícula."
+   },
+   "correcta": "d",
+   "explicacion": "Elevación pequeña con líquido: vesícula.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-piel",
+   "ideas": {
+    "a": "t19-elevadas-iguales",
+    "b": "t19-elevadas-iguales",
+    "c": "t19-elevadas-iguales"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19. El límite entre vesícula y ampolla (0,5 cm) varía según el manual (algunos dan 1 cm). Comprobar."
+  },
+  {
+   "id": "t19-p018",
+   "materia": 19,
+   "tema": "upp_lecho",
+   "enunciado": "El desbridamiento autolítico consiste en:",
+   "opciones": {
+    "a": "Favorecer, con apósitos que mantienen un ambiente húmedo, que las enzimas del propio organismo degraden el tejido necrótico.",
+    "b": "Aplicar una pomada con enzimas como la colagenasa.",
+    "c": "Retirar el tejido necrótico con bisturí.",
+    "d": "Dejar la herida al aire para que se forme costra."
+   },
+   "correcta": "a",
+   "explicacion": "Autolítico: el propio organismo, en ambiente húmedo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-lecho",
+   "ideas": {
+    "b": "t19-autolitico-es-enzimatico",
+    "c": "t19-desbridamiento-un-metodo",
+    "d": "t19-cura-seca"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p019",
+   "materia": 19,
+   "tema": "upp_lecho",
+   "enunciado": "Para limpiar el lecho de una úlcera por presión se recomienda, en general:",
+   "opciones": {
+    "a": "Povidona yodada en cada cura.",
+    "b": "Suero fisiológico, con la mínima fuerza mecánica.",
+    "c": "Agua oxigenada para arrastrar los restos.",
+    "d": "Alcohol de 70º."
+   },
+   "correcta": "b",
+   "explicacion": "Suero fisiológico; los antisépticos no se usan de rutina.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-lecho",
+   "ideas": {
+    "a": "t19-antisepticos-rutina",
+    "c": "t19-antisepticos-rutina",
+    "d": "t19-antisepticos-rutina"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p020",
+   "materia": 19,
+   "tema": "upp_lecho",
+   "enunciado": "Una úlcera por presión cicatriza mejor si:",
+   "opciones": {
+    "a": "Se deja al aire hasta que forme costra.",
+    "b": "Se conserva siempre la escara para proteger el lecho.",
+    "c": "Se mantiene el lecho húmedo, con el exudado controlado y la piel de alrededor seca.",
+    "d": "Se cubre con gasa seca que se retira pegada en cada cura."
+   },
+   "correcta": "c",
+   "explicacion": "Cura en ambiente húmedo: lecho húmedo, bordes secos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-lecho",
+   "ideas": {
+    "a": "t19-cura-seca",
+    "b": "t19-necrosis-se-deja",
+    "d": "t19-cura-seca"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p021",
+   "materia": 19,
+   "tema": "upp_categorias",
+   "enunciado": "La categoría I de las úlceras por presión se caracteriza por:",
+   "opciones": {
+    "a": "Eritema que no palidece al presionar, con la piel íntegra.",
+    "b": "Eritema que palidece al presionar y desaparece al aliviar la presión.",
+    "c": "Una ampolla intacta o rota llena de suero.",
+    "d": "Una úlcera abierta poco profunda, con pérdida de la epidermis."
+   },
+   "correcta": "a",
+   "explicacion": "Categoría I: eritema no blanqueable con la piel íntegra.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-categorias",
+   "ideas": {
+    "b": "t19-cat1-blanqueable",
+    "c": "t19-categoria-corrida",
+    "d": "t19-categoria-corrida"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p022",
+   "materia": 19,
+   "tema": "upp_categorias",
+   "enunciado": "Una úlcera por presión de categoría IV puede llegar a afectar:",
+   "opciones": {
+    "a": "Solo a la epidermis.",
+    "b": "Solo a la epidermis y la dermis.",
+    "c": "Hasta el tejido celular subcutáneo, nunca más allá.",
+    "d": "Al músculo, el tendón y el hueso."
+   },
+   "correcta": "d",
+   "explicacion": "Categoría IV: pérdida total del espesor de los tejidos, con hueso, tendón o músculo expuestos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-categorias",
+   "ideas": {
+    "a": "t19-upp-solo-superficial",
+    "b": "t19-upp-solo-superficial",
+    "c": "t19-categoria-corrida"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p023",
+   "materia": 19,
+   "tema": "upp_categorias",
+   "enunciado": "Una úlcera cuyo lecho está cubierto por completo por una escara que impide ver su profundidad:",
+   "opciones": {
+    "a": "Es siempre de categoría IV.",
+    "b": "Es de categoría I, porque no hay herida abierta.",
+    "c": "Se registra como no estadiable (sin clasificar) hasta que se pueda ver el lecho.",
+    "d": "Es de categoría II."
+   },
+   "correcta": "c",
+   "explicacion": "Si no se ve el fondo, no se puede asignar categoría: no estadiable.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-categorias",
+   "ideas": {
+    "a": "t19-necrosis-se-gradua",
+    "b": "t19-necrosis-se-gradua",
+    "d": "t19-necrosis-se-gradua"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19. La terminología (no estadiable, sin clasificar, inclasificable) varía entre manuales y versiones del GNEAUPP."
+  },
+  {
+   "id": "t19-p024",
+   "materia": 19,
+   "tema": "upp_prevencion",
+   "enunciado": "En la prevención de UPP, sobre las prominencias óseas enrojecidas:",
+   "opciones": {
+    "a": "Se recomienda un masaje enérgico para activar la circulación.",
+    "b": "No se debe hacer masaje.",
+    "c": "Se recomienda friccionar con alcohol de romero.",
+    "d": "Se coloca un flotador o rosco para que no apoyen."
+   },
+   "correcta": "b",
+   "explicacion": "No se masajean las prominencias: se alivia la presión.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-prevencion",
+   "ideas": {
+    "a": "t19-masaje-prominencias",
+    "c": "t19-alcohol-talco-piel",
+    "d": "t19-flotador"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p025",
+   "materia": 19,
+   "tema": "upp_prevencion",
+   "enunciado": "Un colchón de aire alternante (superficie especial de manejo de la presión) en un paciente de alto riesgo:",
+   "opciones": {
+    "a": "Hace innecesarios los cambios posturales.",
+    "b": "Solo se usa cuando ya hay una úlcera.",
+    "c": "Puede sustituirse por un flotador si no hay colchón disponible.",
+    "d": "Complementa los cambios posturales, que hay que seguir haciendo."
+   },
+   "correcta": "d",
+   "explicacion": "La superficie especial complementa los cambios posturales; no los sustituye.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-prevencion",
+   "ideas": {
+    "a": "t19-medida-sustituye-cambios",
+    "b": "t19-prevencion-solo-con-herida",
+    "c": "t19-flotador"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  },
+  {
+   "id": "t19-p026",
+   "materia": 19,
+   "tema": "upp_posturales",
+   "enunciado": "En un paciente encamado sin superficie especial, como pauta general, los cambios posturales se hacen:",
+   "opciones": {
+    "a": "Cada 2-3 horas, según un plan individualizado y rotatorio.",
+    "b": "Una vez por turno.",
+    "c": "Una vez al día, aprovechando el aseo.",
+    "d": "Solo cuando el paciente lo pide."
+   },
+   "correcta": "a",
+   "explicacion": "Cada 2-3 horas, con una rotación programada y ajustada al paciente.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-posturales",
+   "ideas": {
+    "b": "t19-cambios-por-turno",
+    "c": "t19-cambios-por-turno",
+    "d": "t19-cambios-por-turno"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19. Frecuencia: los manuales de TCAE dan cada 2-3 horas; las guías actuales piden individualizar (con SEMP puede espaciarse). Comprobar."
+  },
+  {
+   "id": "t19-p027",
+   "materia": 19,
+   "tema": "upp_posturales",
+   "enunciado": "La posición lateral recomendada para prevenir las UPP es:",
+   "opciones": {
+    "a": "Decúbito lateral a 90º, apoyado sobre el trocánter.",
+    "b": "Decúbito lateral con el cabecero elevado a 60º.",
+    "c": "Decúbito lateral a 30º, con almohadas en la espalda y entre las piernas.",
+    "d": "Decúbito lateral con los talones apoyados sobre una almohada."
+   },
+   "correcta": "c",
+   "explicacion": "Lateral oblicuo a 30º, sin apoyar ni sacro ni trocánter.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-posturales",
+   "ideas": {
+    "a": "t19-lateral-90",
+    "b": "t19-cabecero-alto",
+    "d": "t19-talon-apoyado"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19. Ángulo del lateral (30º) y del cabecero (30º): son los valores más aceptados; algunos manuales antiguos dan otros. Comprobar."
+  },
+  {
+   "id": "t19-p028",
+   "materia": 19,
+   "tema": "upp_posturales",
+   "enunciado": "Para subir hacia el cabecero a un paciente que se ha deslizado en la cama, lo correcto es:",
+   "opciones": {
+    "a": "Tirar de él por las axilas deslizándolo sobre la sábana.",
+    "b": "Levantarlo entre dos personas con una entremetida, sin arrastrarlo.",
+    "c": "Subir el cabecero a 60º para que no vuelva a resbalar.",
+    "d": "Dejarlo así hasta el cambio de turno."
+   },
+   "correcta": "b",
+   "explicacion": "Se levanta con una entremetida, sin arrastrar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t19-posturales",
+   "ideas": {
+    "a": "t19-arrastrar",
+    "c": "t19-cabecero-alto",
+    "d": "t19-cambios-por-turno"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 19."
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "lecciones": [
+  {
+   "id": "t24-p001",
+   "huella": null,
+   "porque": "Los cinco correctos clásicos son paciente, fármaco, dosis, vía y hora. El turno de trabajo no es una comprobación sobre el medicamento.",
+   "descartes": {
+    "a": "El paciente correcto es el primero de los cinco.",
+    "b": "La vía correcta es uno de los cinco: la misma dosis por otra vía puede ser peligrosa.",
+    "c": "La hora correcta es uno de los cinco: respeta la pauta."
+   },
+   "truco": "Quién, qué, cuánto, por dónde y cuándo."
+  },
+  {
+   "id": "t24-p002",
+   "huella": null,
+   "porque": "Se identifica a la persona con datos propios (nombre y apellidos, fecha de nacimiento) y la pulsera. Pedir que diga su nombre evita el «sí» automático.",
+   "descartes": {
+    "b": "La cama es un sitio: los pacientes cambian de cama.",
+    "c": "A una pregunta cerrada se puede responder «sí» por error.",
+    "d": "Se comprueba siempre: es el primer correcto."
+   },
+   "truco": "La cama no tiene nombre."
+  },
+  {
+   "id": "t24-p003",
+   "huella": null,
+   "porque": "La farmacocinética sigue el recorrido del fármaco por el organismo, resumido en LADME.",
+   "descartes": {
+    "b": "La farmacodinamia estudia lo que el fármaco hace (su acción), no su recorrido.",
+    "c": "La farmacovigilancia vigila las reacciones adversas.",
+    "d": "La farmacopea es el código oficial de calidad de los medicamentos."
+   },
+   "truco": "Cinética, el viaje."
+  },
+  {
+   "id": "t24-p004",
+   "huella": null,
+   "porque": "La farmacodinamia estudia lo que el fármaco hace en el organismo: dónde actúa, cómo y con qué efecto.",
+   "descartes": {
+    "b": "La farmacocinética estudia lo que el organismo hace con el fármaco: su recorrido.",
+    "c": "La farmacopea fija la calidad de los medicamentos.",
+    "d": "La farmacovigilancia vigila la seguridad tras su uso."
+   },
+   "truco": "Dinamia, la acción."
+  },
+  {
+   "id": "t24-p005",
+   "huella": null,
+   "porque": "Hay interacción cuando otra sustancia (fármaco, alimento o planta) modifica el efecto de un medicamento.",
+   "descartes": {
+    "b": "Un efecto secundario lo produce el fármaco solo, sin otra sustancia.",
+    "c": "Los alimentos sí interaccionan: por eso hay pautas en ayunas o con comida.",
+    "d": "No hay más dosis: hay otra sustancia que cambia el efecto."
+   },
+   "truco": "Fármaco, alimento o planta: todo interacciona."
+  },
+  {
+   "id": "t24-p006",
+   "huella": null,
+   "porque": "La alergia es una respuesta inmunitaria, impredecible e independiente de la dosis.",
+   "descartes": {
+    "b": "Depender de la dosis es típico de los efectos secundarios previsibles, no de la alergia.",
+    "c": "Puede pasar con cualquier fármaco, como la penicilina.",
+    "d": "Mientras se siga dando, la reacción puede empeorar: se suspende y se avisa."
+   },
+   "truco": "Alergia: no importa cuánto, importa quién."
+  },
+  {
+   "id": "t24-p007",
+   "huella": null,
+   "porque": "El laxante facilita la evacuación de las heces.",
+   "descartes": {
+    "b": "El antidiarreico frena el intestino: empeoraría el estreñimiento.",
+    "c": "El carminativo actúa sobre los gases.",
+    "d": "El antiácido neutraliza el ácido del estómago."
+   },
+   "truco": "Laxante suelta; antidiarreico frena."
+  },
+  {
+   "id": "t24-p008",
+   "huella": null,
+   "porque": "El antidiarreico reduce la frecuencia y la cantidad de las deposiciones.",
+   "descartes": {
+    "b": "El laxante hace lo contrario: facilita la evacuación.",
+    "c": "El carminativo evita y expulsa los gases.",
+    "d": "El antiemético previene náuseas y vómitos."
+   },
+   "truco": "Lee el nombre: dice para qué es."
+  },
+  {
+   "id": "t24-p009",
+   "huella": null,
+   "porque": "Se absorbe por la mucosa de debajo de la lengua, rápido y sin pasar antes por el hígado. Si se traga, se pierde esa vía.",
+   "descartes": {
+    "b": "Tragarlo lo convierte en vía oral y se pierde la absorción por la mucosa.",
+    "c": "Masticarlo y tragarlo también lo lleva al estómago.",
+    "d": "Disolverlo en agua y beberlo es vía oral, no sublingual."
+   },
+   "truco": "Debajo de la lengua, quieto y sin agua."
+  },
+  {
+   "id": "t24-p010",
+   "huella": null,
+   "porque": "Para llegar al músculo, la vía más profunda de las tres, la aguja entra perpendicular a la piel.",
+   "descartes": {
+    "b": "45° es el ángulo habitual de la subcutánea.",
+    "c": "10 a 15° es el de la intradérmica.",
+    "d": "Paralela no se llega al músculo."
+   },
+   "truco": "Más hondo, más vertical."
+  },
+  {
+   "id": "t24-p011",
+   "huella": null,
+   "porque": "Las formas de liberación prolongada liberan el fármaco poco a poco. Romperlas libera toda la dosis de golpe.",
+   "descartes": {
+    "b": "Triturarlo destruye la liberación lenta: riesgo de toxicidad.",
+    "c": "Partirlo también puede romper el sistema de liberación.",
+    "d": "Disolverlo rompe igualmente la forma retard."
+   },
+   "truco": "Retard o entérico: no se tritura sin consultar."
+  },
+  {
+   "id": "t24-p012",
+   "huella": null,
+   "porque": "Se da con el paciente incorporado y se comprueba que la toma antes de registrarla.",
+   "descartes": {
+    "b": "En la mesilla nadie garantiza que la tome ni cuándo.",
+    "c": "El acompañante no es quien administra ni registra.",
+    "d": "Tumbado aumenta el riesgo de atragantamiento."
+   },
+   "truco": "Ver tragar, luego registrar."
+  },
+  {
+   "id": "t24-p013",
+   "huella": null,
+   "porque": "El TCAE administra medicación por vía oral y rectal por indicación de enfermería, con exclusión de la vía parenteral.",
+   "descartes": {
+    "b": "La intramuscular es parenteral: no corresponde al TCAE.",
+    "c": "La intravenosa es parenteral: no corresponde al TCAE.",
+    "d": "La subcutánea es parenteral: no corresponde al TCAE."
+   },
+   "truco": "TCAE: boca y recto, nunca aguja."
+  },
+  {
+   "id": "t24-p014",
+   "huella": null,
+   "porque": "Los termolábiles se conservan entre 2 y 8 °C. Fuera de ese intervalo hay que avisar para valorar si siguen siendo útiles.",
+   "descartes": {
+    "b": "15 °C está fuera del intervalo de 2 a 8 °C.",
+    "c": "Congelar también estropea vacunas e insulinas.",
+    "d": "El calor también los degrada, no solo la congelación."
+   },
+   "truco": "Del 2 al 8: ni hielo ni calor."
+  },
+  {
+   "id": "t24-p015",
+   "huella": null,
+   "porque": "La luz degrada los fotosensibles: se conservan en su envase original y a resguardo de la luz.",
+   "descartes": {
+    "b": "Fuera del envase pierde identificación y protección.",
+    "c": "La luz es justo lo que lo estropea.",
+    "d": "Fotosensible no es termolábil; y congelar estropea muchos medicamentos."
+   },
+   "truco": "Foto-sensible: la luz le hace daño."
+  },
+  {
+   "id": "t24-p016",
+   "huella": null,
+   "porque": "Lo que caduca antes se coloca delante para que se gaste primero.",
+   "descartes": {
+    "b": "Si lo nuevo va delante, lo antiguo se queda atrás hasta caducar.",
+    "c": "Sin orden, lo que caduca antes puede quedar olvidado.",
+    "d": "Encima tapa los antiguos, que acaban caducando."
+   },
+   "truco": "Lo que caduca antes, delante."
+  },
+  {
+   "id": "t24-p017",
+   "huella": null,
+   "porque": "Un caducado no se usa y se retira al contenedor del centro, sin el cartonaje.",
+   "descartes": {
+    "b": "La pérdida de eficacia no se ve: la fecha manda.",
+    "c": "Los medicamentos no van a la basura común.",
+    "d": "SIGRE es para los domicilios, no para los centros sanitarios."
+   },
+   "truco": "Caducado es caducado."
+  },
+  {
+   "id": "t24-p018",
+   "huella": null,
+   "porque": "Son los que, usados incorrectamente, pueden causar daños graves o mortales. No es que se falle más, sino que el fallo hace más daño.",
+   "descartes": {
+    "b": "Los errores no son necesariamente más frecuentes; sí más graves.",
+    "c": "El riesgo es para el paciente, no para el presupuesto.",
+    "d": "Se usan en cualquier unidad: insulinas, anticoagulantes, opioides…"
+   },
+   "truco": "Alto riesgo: el error hace mucho daño."
+  },
+  {
+   "id": "t24-p019",
+   "huella": null,
+   "porque": "Hay poco margen entre la dosis que cura y la que intoxica. Por eso no se sustituye sin autorización del prescriptor.",
+   "descartes": {
+    "b": "No se exige un análisis para dispensarlo.",
+    "c": "La caja fuerte es para los estupefacientes.",
+    "d": "Es justo lo contrario: no se sustituye sin el médico."
+   },
+   "truco": "Margen estrecho: no se cambia la marca sin el médico."
+  },
+  {
+   "id": "t24-p020",
+   "huella": null,
+   "porque": "La notificación espontánea recoge sospechas. Se priorizan las graves y las inesperadas, pero cualquiera se puede notificar.",
+   "descartes": {
+    "b": "No hace falta confirmarlo: se notifican sospechas.",
+    "c": "Se priorizan las graves, pero las no graves también se pueden notificar.",
+    "d": "Notifican todos los profesionales sanitarios y los ciudadanos."
+   },
+   "truco": "Ante la duda, se notifica."
+  },
+  {
+   "id": "t24-p021",
+   "huella": null,
+   "porque": "Notifican todos los profesionales sanitarios y los ciudadanos, al centro autonómico o en notificaRAM.",
+   "descartes": {
+    "b": "No solo los médicos: también enfermería, TCAE, farmacia…",
+    "c": "Los laboratorios tienen sus obligaciones, pero no son los únicos.",
+    "d": "No solo farmacéuticos."
+   },
+   "truco": "Cualquiera que la vea, la cuenta."
+  }
+ ]
+}

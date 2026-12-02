@@ -1,0 +1,312 @@
+{
+ "lecciones": [
+  {
+   "id": "t16-p001",
+   "huella": null,
+   "porque": "El reservorio es el lugar (persona, animal, suelo, agua) donde el agente vive y se multiplica. Puede coincidir con la fuente de infección o no.",
+   "descartes": {
+    "b": "Eso define la fuente de infección, que puede ser distinta del reservorio.",
+    "c": "La persona con defensas bajas es el huésped susceptible.",
+    "d": "Eso es la puerta de salida."
+   },
+   "truco": "Reservorio = casa del microbio."
+  },
+  {
+   "id": "t16-p002",
+   "huella": null,
+   "porque": "Los manuales de TCAE describen tres eslabones: fuente de infección (con su reservorio), mecanismo de transmisión y huésped susceptible. Las puertas de salida y de entrada son caminos dentro de esos eslabones.",
+   "descartes": {
+    "b": "Las puertas son caminos: la de salida pertenece a la fuente y la de entrada al huésped.",
+    "c": "La puerta de entrada no es el eslabón final: lo es el huésped susceptible.",
+    "d": "El vector es solo una forma de transmisión; el eslabón es el mecanismo de transmisión en conjunto."
+   },
+   "truco": "Quién da, cómo viaja, quién recibe."
+  },
+  {
+   "id": "t16-p003",
+   "huella": null,
+   "porque": "La fuente de infección puede ser un enfermo o un portador. El portador alberga el agente y lo elimina sin síntomas.",
+   "descartes": {
+    "b": "Los portadores transmiten sin síntomas: por eso son una fuente difícil de detectar.",
+    "c": "La inmunodepresión hace a alguien huésped susceptible, no fuente.",
+    "d": "Vector es un ser vivo, normalmente un artrópodo, que transporta el agente; una persona portadora es fuente."
+   },
+   "truco": "Sin síntomas no es sin microbios."
+  },
+  {
+   "id": "t16-p004",
+   "huella": null,
+   "porque": "Los objetos inanimados contaminados (instrumental, ropa, vajilla, cuñas) son fómites, y la transmisión que producen es indirecta.",
+   "descartes": {
+    "b": "Directa es sin intermediarios; aquí hay un objeto en medio.",
+    "c": "Los vectores son seres vivos, como los insectos.",
+    "d": "La cuña solo vehicula la bacteria; no es su hábitat habitual."
+   },
+   "truco": "Objeto en medio = fómite."
+  },
+  {
+   "id": "t16-p005",
+   "huella": null,
+   "porque": "La epidemiología estudia la frecuencia, distribución y determinantes de la salud y la enfermedad en la población, y su evolución en el tiempo, tanto de las enfermedades transmisibles como de las no transmisibles.",
+   "descartes": {
+    "b": "El diagnóstico individual es tarea de la clínica.",
+    "c": "También estudia enfermedades no transmisibles, como las cardiovasculares o el cáncer.",
+    "d": "El tratamiento de cada enfermo es clínica; la epidemiología estudia el brote como fenómeno colectivo."
+   },
+   "truco": "Clínica: una persona. Epidemiología: la población."
+  },
+  {
+   "id": "t16-p006",
+   "huella": null,
+   "porque": "Quien tiene las defensas disminuidas y puede infectarse con facilidad es el huésped susceptible, el último eslabón de la cadena.",
+   "descartes": {
+    "b": "Para ser fuente hay que albergar el agente; su problema es recibirlo.",
+    "c": "La puerta de entrada es la vía (herida, catéter, mucosa), no la persona.",
+    "d": "Portador es quien alberga el agente sin síntomas; el riesgo de infectarse define al huésped."
+   },
+   "truco": "Defensas bajas = huésped."
+  },
+  {
+   "id": "t16-p007",
+   "huella": null,
+   "porque": "Es nosocomial la infección adquirida durante la asistencia, que no estaba presente ni incubándose al ingreso. Se toma como referencia que aparezca pasadas 48-72 horas del ingreso, o tras el alta si se relaciona con la asistencia.",
+   "descartes": {
+    "b": "Si ya la incubaba al ingresar, la adquirió fuera.",
+    "c": "También la puede adquirir el personal.",
+    "d": "En las primeras 24 horas lo habitual es que ya se estuviera incubando al ingreso."
+   },
+   "truco": "Ni presente ni incubándose al entrar."
+  },
+  {
+   "id": "t16-p008",
+   "huella": null,
+   "porque": "El sondaje es la principal causa de infección urinaria nosocomial. Se previene con una indicación justificada, técnica aséptica, sistema de drenaje cerrado, bolsa por debajo de la vejiga y retirada precoz.",
+   "descartes": {
+    "b": "La técnica y el manejo pesan más que el material.",
+    "c": "El estado del paciente influye, pero la mayor parte del riesgo depende de la técnica y la duración.",
+    "d": "Los cambios innecesarios suponen más manipulación y más ocasiones de contaminar."
+   },
+   "truco": "La sonda infecta por cómo se pone y cuánto dura."
+  },
+  {
+   "id": "t16-p009",
+   "huella": null,
+   "porque": "Las infecciones nosocomiales prolongan la estancia, aumentan los costes, causan morbilidad y mortalidad y favorecen las resistencias. Son un problema de salud pública.",
+   "descartes": {
+    "b": "Además del gasto, aumentan la mortalidad.",
+    "c": "El personal también puede adquirirlas.",
+    "d": "Una parte importante se puede prevenir con higiene de manos, asepsia y precauciones."
+   },
+   "truco": "Cuesta dinero, días y vidas."
+  },
+  {
+   "id": "t16-p010",
+   "huella": null,
+   "porque": "La OMS considera la fricción con solución hidroalcohólica la técnica de elección cuando las manos no están visiblemente sucias. Dura de 20 a 30 segundos.",
+   "descartes": {
+    "b": "Con suciedad visible se lavan con agua y jabón.",
+    "c": "Los guantes no sustituyen la higiene de manos: se hace también al quitarlos.",
+    "d": "La fricción dura de 20 a 30 segundos, hasta que las manos se secan."
+   },
+   "truco": "Manos limpias, alcohol; sucias, agua y jabón."
+  },
+  {
+   "id": "t16-p011",
+   "huella": null,
+   "porque": "Los cinco momentos son: antes del contacto con el paciente, antes de una tarea limpia o aséptica, después del riesgo de exposición a fluidos, después del contacto con el paciente y después del contacto con su entorno.",
+   "descartes": {
+    "b": "También hay momentos antes, para proteger al paciente.",
+    "c": "Los guantes no sustituyen la higiene de manos en ningún momento.",
+    "d": "Tocar el entorno del paciente es el quinto momento."
+   },
+   "truco": "Dos antes, tres después."
+  },
+  {
+   "id": "t16-p012",
+   "huella": null,
+   "porque": "Se retira primero lo más contaminado: guantes, luego gafas o pantalla, bata y, al final, la mascarilla, para no tocarse la cara con nada sucio. Después, higiene de manos.",
+   "descartes": {
+    "b": "Los guantes, lo más sucio, se quitan primero.",
+    "c": "La higiene de manos al final es obligatoria, con guantes rotos o no, y la mascarilla va la última.",
+    "d": "Los guantes van primero y la higiene de manos no se omite."
+   },
+   "truco": "Lo que más tocó, lo primero que sale."
+  },
+  {
+   "id": "t16-p013",
+   "huella": null,
+   "porque": "Las precauciones estándar se aplican a todos los pacientes con independencia de su diagnóstico, porque muchas infecciones se desconocen.",
+   "descartes": {
+    "b": "Muchas infecciones no están diagnosticadas: por eso se aplican a todos.",
+    "c": "Cubren también fluidos, secreciones, excreciones, mucosas y piel no íntegra.",
+    "d": "No se seleccionan pacientes de riesgo: se aplican a todos."
+   },
+   "truco": "Estándar = a todos."
+  },
+  {
+   "id": "t16-p014",
+   "huella": null,
+   "porque": "Las estándar amplían las antiguas precauciones universales: consideran potencialmente infecciosos la sangre, todos los fluidos, secreciones y excreciones salvo el sudor, la piel no íntegra y las mucosas.",
+   "descartes": {
+    "b": "Eso era lo central de las antiguas precauciones universales; las estándar van más allá.",
+    "c": "Se aplican a todos los pacientes, se conozca o no su infección.",
+    "d": "El riesgo está en el fluido, no en el lugar ni en la técnica."
+   },
+   "truco": "Todo menos el sudor."
+  },
+  {
+   "id": "t16-p015",
+   "huella": null,
+   "porque": "Los cortopunzantes los desecha quien los usa, en el momento, sin reencapuchar, en un contenedor rígido cercano que no se llena por encima de su línea.",
+   "descartes": {
+    "b": "Reencapuchar con las dos manos es causa frecuente de pinchazos.",
+    "c": "Cuanto más tiempo está fuera del contenedor, más ocasiones de pincharse.",
+    "d": "Un contenedor lleno no se fuerza: se cierra y se cambia."
+   },
+   "truco": "Aguja usada, al contenedor sin capuchón."
+  },
+  {
+   "id": "t16-p016",
+   "huella": null,
+   "porque": "El aislamiento inverso protege a pacientes con las defensas muy bajas (neutropénicos, trasplantados, grandes quemados) de los gérmenes del exterior.",
+   "descartes": {
+    "b": "La tuberculosis pulmonar requiere aislamiento por vía aérea (respiratorio).",
+    "c": "Clostridioides difficile requiere precauciones de contacto (entérico).",
+    "d": "El aislamiento se elige por la vía de transmisión, no por la gravedad."
+   },
+   "truco": "Inverso: el peligro viene de fuera."
+  },
+  {
+   "id": "t16-p017",
+   "huella": null,
+   "porque": "La hepatitis A se transmite por vía fecal-oral (agua, alimentos, manos). En la clasificación clásica le corresponde el aislamiento entérico; hoy, precauciones de contacto si el paciente es incontinente o lleva pañal.",
+   "descartes": {
+    "b": "Las hepatitis de transmisión sanguínea son las B y C.",
+    "c": "No se transmite por el aire.",
+    "d": "El aislamiento protector es para pacientes inmunodeprimidos, no para contagiosos."
+   },
+   "truco": "A de alimentos: fecal-oral."
+  },
+  {
+   "id": "t16-p018",
+   "huella": null,
+   "porque": "La varicela se transmite por vía aérea y por contacto con las lesiones. Requiere habitación individual con puerta cerrada, protección respiratoria, bata y guantes: el aislamiento estricto.",
+   "descartes": {
+    "b": "También se transmite por el aire.",
+    "c": "Las estándar no bastan cuando hay transmisión aérea.",
+    "d": "El inverso protege al paciente; aquí hay que proteger a los demás."
+   },
+   "truco": "Varicela: aire + contacto = estricto."
+  },
+  {
+   "id": "t16-p019",
+   "huella": null,
+   "porque": "El aislamiento estricto se aplica a enfermedades muy transmisibles por aire y por contacto (varicela, herpes zóster diseminado, difteria faríngea). Reúne habitación individual con puerta cerrada, mascarilla, bata y guantes.",
+   "descartes": {
+    "b": "Lo que decide el aislamiento es la vía de transmisión, no la gravedad.",
+    "c": "Eso es el aislamiento protector o inverso.",
+    "d": "Las barreras son limpias, no estériles."
+   },
+   "truco": "Estricto = todas las barreras."
+  },
+  {
+   "id": "t16-p020",
+   "huella": null,
+   "porque": "Las gotas de Pflügge son partículas de más de 5 micras que se proyectan al toser, estornudar o hablar y caen a corta distancia, en torno a un metro. Basta la mascarilla quirúrgica para el personal.",
+   "descartes": {
+    "b": "Eso describe la transmisión aérea, con núcleos goticulares de 5 micras o menos.",
+    "c": "FFP2 y presión negativa son para la transmisión aérea.",
+    "d": "Tocar objetos contaminados es transmisión indirecta por fómites."
+   },
+   "truco": "Gota cae; aerosol flota."
+  },
+  {
+   "id": "t16-p021",
+   "huella": null,
+   "porque": "La tuberculosis pulmonar bacilífera se transmite por vía aérea: el personal usa protección respiratoria FFP2 o superior, puesta y ajustada antes de entrar, y la desecha al salir.",
+   "descartes": {
+    "b": "La quirúrgica no protege a quien la lleva frente a aerosoles.",
+    "c": "Se pone antes de entrar: el agente está en el aire de toda la habitación.",
+    "d": "Se desecha al salir; guardarla contamina manos y ropa."
+   },
+   "truco": "Aire: FFP2 antes de la puerta."
+  },
+  {
+   "id": "t16-p022",
+   "huella": null,
+   "porque": "En las precauciones de contacto se usan guantes y bata al entrar, material de uso exclusivo y habitación individual o cohorte. Se retiran antes de salir, con higiene de manos.",
+   "descartes": {
+    "b": "La ropa también transporta gérmenes: hace falta bata.",
+    "c": "Los guantes son limpios, no estériles, salvo para técnicas estériles.",
+    "d": "La vía es el contacto: la mascarilla FFP2 no la corta."
+   },
+   "truco": "Contacto: manos y ropa protegidas."
+  },
+  {
+   "id": "t16-p023",
+   "huella": null,
+   "porque": "Para el urocultivo se recoge el chorro medio de la primera orina de la mañana, tras lavar los genitales, en frasco estéril, y se envía enseguida o se refrigera.",
+   "descartes": {
+    "b": "El primer chorro arrastra la flora de la uretra y contamina el cultivo.",
+    "c": "Sin lavado y sin frasco estéril el cultivo sale contaminado.",
+    "d": "La orina de 24 horas es para determinaciones bioquímicas, no para cultivo."
+   },
+   "truco": "Lava, tira el primero, guarda el medio."
+  },
+  {
+   "id": "t16-p024",
+   "huella": null,
+   "porque": "El LCR para cultivo se mantiene a temperatura ambiente o en estufa a 37 °C: gérmenes como el meningococo mueren con el frío.",
+   "descartes": {
+    "b": "El frío puede matar a los gérmenes que se buscan.",
+    "c": "Congelar tampoco sirve para el cultivo.",
+    "d": "Una muestra sin identificar no se procesa."
+   },
+   "truco": "LCR: nunca a la nevera."
+  },
+  {
+   "id": "t16-p025",
+   "huella": null,
+   "porque": "La muestra se identifica en el cuerpo del recipiente, en el momento de recogerla y junto al paciente, y viaja con su volante de petición.",
+   "descartes": {
+    "b": "La tapa se separa del frasco al abrirlo.",
+    "c": "El volante se puede separar del frasco: el recipiente debe ir identificado.",
+    "d": "Se identifica en la recogida, la lleve quien la lleve."
+   },
+   "truco": "Etiqueta en el frasco, no en la tapa."
+  },
+  {
+   "id": "t16-p026",
+   "huella": null,
+   "porque": "Tras un pinchazo se deja sangrar sin exprimir, se lava con agua y jabón, se aplica un antiséptico y se notifica de inmediato, porque la profilaxis postexposición es más eficaz cuanto antes empieza.",
+   "descartes": {
+    "b": "Exprimir y aplicar lejía dañan el tejido y no reducen el riesgo.",
+    "c": "La profilaxis puede necesitarse en las primeras horas, y las infecciones del paciente pueden no conocerse.",
+    "d": "No existe vacuna frente a la hepatitis C."
+   },
+   "truco": "Sangra, lava, desinfecta y avisa ya."
+  },
+  {
+   "id": "t16-p027",
+   "huella": null,
+   "porque": "Los agentes biológicos se clasifican en cuatro grupos de riesgo, del 1 al 4, según su capacidad de causar enfermedad, de propagarse y de tener profilaxis o tratamiento eficaz.",
+   "descartes": {
+    "b": "Son cuatro grupos numerados.",
+    "c": "El 4 es el más peligroso, no el 1.",
+    "d": "La clasificación tiene cuatro grupos."
+   },
+   "truco": "Del 1 al 4, de menos a más."
+  },
+  {
+   "id": "t16-p028",
+   "huella": null,
+   "porque": "Los residuos sanitarios se separan en origen según su riesgo. Una gran parte son asimilables a urbanos o sanitarios no específicos; solo los biosanitarios de riesgo, citotóxicos y químicos requieren gestión especial.",
+   "descartes": {
+    "b": "La procedencia no decide: decide el riesgo.",
+    "c": "Los cortopunzantes van siempre en contenedor rígido.",
+    "d": "Se cierra al llegar a su línea de llenado, en torno a tres cuartos."
+   },
+   "truco": "Separa por riesgo, no por procedencia."
+  }
+ ]
+}
