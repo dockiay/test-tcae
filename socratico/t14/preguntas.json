@@ -21,7 +21,7 @@
     "titulo": "Marco conceptual de la Clasificación Internacional para la Seguridad del Paciente",
     "organismo": "Organización Mundial de la Salud",
     "fecha": "2009",
-    "url": "https://www.who.int/"
+    "url": "https://www.who.int/publications/i/item/the-conceptual-framework-for-the-international-classification-for-patient-safety-(icps)"
    },
    "origen": {
     "tipo": "propia"
@@ -55,7 +55,7 @@
     "titulo": "Marco conceptual de la Clasificación Internacional para la Seguridad del Paciente",
     "organismo": "Organización Mundial de la Salud",
     "fecha": "2009",
-    "url": "https://www.who.int/"
+    "url": "https://www.who.int/publications/i/item/the-conceptual-framework-for-the-international-classification-for-patient-safety-(icps)"
    },
    "origen": {
     "tipo": "propia"
@@ -293,7 +293,7 @@
     "titulo": "Soluciones para la seguridad del paciente. Solución 2: identificación de pacientes",
     "organismo": "Organización Mundial de la Salud",
     "fecha": "2007",
-    "url": "https://www.who.int/"
+    "url": "https://www.who.int/teams/integrated-health-services/patient-safety/research/patient-safety-solutions"
    },
    "origen": {
     "tipo": "propia"
@@ -327,7 +327,7 @@
     "titulo": "Soluciones para la seguridad del paciente. Solución 2: identificación de pacientes",
     "organismo": "Organización Mundial de la Salud",
     "fecha": "2007",
-    "url": "https://www.who.int/"
+    "url": "https://www.who.int/teams/integrated-health-services/patient-safety/research/patient-safety-solutions"
    },
    "origen": {
     "tipo": "propia"
@@ -392,7 +392,7 @@
     "titulo": "Soluciones para la seguridad del paciente. Solución 2: identificación de pacientes",
     "organismo": "Organización Mundial de la Salud",
     "fecha": "2007",
-    "url": "https://www.who.int/"
+    "url": "https://www.who.int/teams/integrated-health-services/patient-safety/research/patient-safety-solutions"
    },
    "origen": {
     "tipo": "propia"
@@ -494,7 +494,7 @@
     "titulo": "Directrices de la OMS sobre higiene de las manos en la atención sanitaria (los cinco momentos)",
     "organismo": "Organización Mundial de la Salud",
     "fecha": "2009",
-    "url": "https://www.who.int/"
+    "url": "https://www.who.int/publications/i/item/9789241597906"
    },
    "origen": {
     "tipo": "propia"
@@ -682,8 +682,11 @@
    "correcta": "a",
    "explicacion": "Satisfacción, continuidad, bioseguridad y práctica clínica.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro: líneas de trabajo del área de Calidad asistencial del Servicio Cántabro de Salud (satisfacción y calidad percibida, continuidad asistencial, bioseguridad ambiental, mejora de la práctica clínica, seguridad del paciente). Comprobar en la web del SCS (scsalud.es)."
+    "tipo": "guia",
+    "titulo": "Calidad y seguridad del paciente (Área de Calidad Asistencial del SCS: principales líneas de trabajo)",
+    "organismo": "Servicio Cántabro de Salud",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://scsalud.es/es/calidad-y-seguridad-del-paciente"
    },
    "origen": {
     "tipo": "propia"

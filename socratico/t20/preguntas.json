@@ -544,10 +544,10 @@
    "explicacion": "SpO2 y pulso, de forma no invasiva.",
    "fuente": {
     "tipo": "guia",
-    "titulo": "Pulse Oximetry Training Manual",
+    "titulo": "Pulse Oximetry Training Manual (programa «La cirugía segura salva vidas»)",
     "organismo": "Organización Mundial de la Salud",
     "fecha": "2011",
-    "url": "https://www.who.int/"
+    "url": "https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery"
    },
    "origen": {
     "tipo": "propia"

@@ -24364,7 +24364,7 @@ window.BANCO = {
     "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
     "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
     "fecha": "2012",
-    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSan_2012.pdf",
     "pagina": "Funciones del personal sanitario (recomendaciones de la OMS)"
    },
    "imagen": null,
@@ -24404,7 +24404,7 @@ window.BANCO = {
     "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
     "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
     "fecha": "2012",
-    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSan_2012.pdf",
     "pagina": "Indicadores de sospecha"
    },
    "imagen": null,
@@ -24444,7 +24444,7 @@ window.BANCO = {
     "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
     "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
     "fecha": "2012",
-    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSan_2012.pdf",
     "pagina": "Indicadores de sospecha"
    },
    "imagen": null,
@@ -24484,7 +24484,7 @@ window.BANCO = {
     "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
     "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
     "fecha": "2012",
-    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSan_2012.pdf",
     "pagina": "Funciones del personal sanitario (recomendaciones de la OMS)"
    },
    "imagen": null,
@@ -25322,10 +25322,10 @@ window.BANCO = {
    "explicacion": "Rodillas flexionadas, espalda recta, carga cerca.",
    "fuente": {
     "tipo": "guia",
-    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relativos a la manipulación manual de cargas",
+    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relativos a la manipulación manual de cargas (edición de 2003; el INSST publicó una nueva en 2024)",
     "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
     "fecha": "2003",
-    "url": "https://www.insst.es/documentacion/catalogo-de-publicaciones/guias-tecnicas"
+    "url": "https://insst.es/documents/94886/96076/manipulacion+manual+de+cargas/d52f7502-cd7f-4e15-adf9-191307c689a9"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -25361,10 +25361,10 @@ window.BANCO = {
    "explicacion": "Coordinar cómo y cuándo.",
    "fuente": {
     "tipo": "guia",
-    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relativos a la manipulación manual de cargas",
+    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relativos a la manipulación manual de cargas (edición de 2003; el INSST publicó una nueva en 2024)",
     "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
     "fecha": "2003",
-    "url": "https://www.insst.es/documentacion/catalogo-de-publicaciones/guias-tecnicas"
+    "url": "https://insst.es/documents/94886/96076/manipulacion+manual+de+cargas/d52f7502-cd7f-4e15-adf9-191307c689a9"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -25436,10 +25436,10 @@ window.BANCO = {
    "explicacion": "25 kg en condiciones ideales.",
    "fuente": {
     "tipo": "guia",
-    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relativos a la manipulación manual de cargas",
+    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relativos a la manipulación manual de cargas (edición de 2024, pesos de referencia en condiciones ideales)",
     "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
-    "fecha": "2003",
-    "url": "https://www.insst.es/documentacion/catalogo-de-publicaciones/guias-tecnicas"
+    "fecha": "2024-09",
+    "url": "https://www.insst.es/documentacion/catalogo-de-publicaciones/guia-tecnica-para-la-evaluacion-y-prevencion-de-los-riesgos-relativos-a-la-manipulacion-manual-de-cargas"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -25517,7 +25517,7 @@ window.BANCO = {
     "titulo": "NTP 704: Síndrome de estar quemado por el trabajo o «burnout» (I): definición y proceso de generación",
     "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
     "fecha": "2005",
-    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/20-serie-ntp-numeros-681-a-715-ano-2005/ntp-704-sindrome-de-estar-quemado-por-el-trabajo-o-burnout-i-definicion-y-proceso-de-generacion"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -25592,7 +25592,7 @@ window.BANCO = {
     "titulo": "NTP 476: El hostigamiento psicológico en el trabajo: mobbing",
     "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
     "fecha": "1998",
-    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-476-el-hostigamiento-psicologico-en-el-trabajo-mobbing"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -25631,7 +25631,7 @@ window.BANCO = {
     "titulo": "NTP 704: Síndrome de estar quemado por el trabajo o «burnout» (I): definición y proceso de generación",
     "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
     "fecha": "2005",
-    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/20-serie-ntp-numeros-681-a-715-ano-2005/ntp-704-sindrome-de-estar-quemado-por-el-trabajo-o-burnout-i-definicion-y-proceso-de-generacion"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -25667,10 +25667,10 @@ window.BANCO = {
    "explicacion": "El plan se dirige al profesional.",
    "fuente": {
     "tipo": "guia",
-    "titulo": "Plan de prevención y atención ante incidentes violentos en el ámbito sanitario público de Cantabria",
-    "organismo": "Servicio Cántabro de Salud",
-    "fecha": "pendiente de comprobar",
-    "url": "https://www.scsalud.es/"
+    "titulo": "Plan de prevención y atención ante incidentes violentos en el ámbito sanitario público de Cantabria (nota de presentación del plan)",
+    "organismo": "Consejería de Sanidad y Servicios Sociales de Cantabria y Servicio Cántabro de Salud",
+    "fecha": "2014-03-18",
+    "url": "https://www.scsalud.es/w/sanidad-pone-en-marcha-el-plan-de-prevenci%C3%B3n-y-atenci%C3%B3n-ante-incidentes-violentos-en-el-sistema-sanitario-p%C3%BAblico"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -25706,10 +25706,10 @@ window.BANCO = {
    "explicacion": "Lo verbal también se notifica.",
    "fuente": {
     "tipo": "guia",
-    "titulo": "Plan de prevención y atención ante incidentes violentos en el ámbito sanitario público de Cantabria",
-    "organismo": "Servicio Cántabro de Salud",
-    "fecha": "pendiente de comprobar",
-    "url": "https://www.scsalud.es/"
+    "titulo": "Plan de prevención y atención ante incidentes violentos en el ámbito sanitario público de Cantabria (nota de presentación del plan)",
+    "organismo": "Consejería de Sanidad y Servicios Sociales de Cantabria y Servicio Cántabro de Salud",
+    "fecha": "2014-03-18",
+    "url": "https://www.scsalud.es/w/sanidad-pone-en-marcha-el-plan-de-prevenci%C3%B3n-y-atenci%C3%B3n-ante-incidentes-violentos-en-el-sistema-sanitario-p%C3%BAblico"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -28319,7 +28319,7 @@ window.BANCO = {
     "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
     "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
     "fecha": "2006",
-    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/21-serie-ntp-numeros-716-a-750-ano-2006/ntp-740-exposicion-laboral-a-citostaticos-en-el-ambito-sanitario"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -28358,7 +28358,7 @@ window.BANCO = {
     "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
     "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
     "fecha": "2006",
-    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/21-serie-ntp-numeros-716-a-750-ano-2006/ntp-740-exposicion-laboral-a-citostaticos-en-el-ambito-sanitario"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -28397,7 +28397,7 @@ window.BANCO = {
     "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
     "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
     "fecha": "2006",
-    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/21-serie-ntp-numeros-716-a-750-ano-2006/ntp-740-exposicion-laboral-a-citostaticos-en-el-ambito-sanitario"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -28436,7 +28436,7 @@ window.BANCO = {
     "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
     "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
     "fecha": "2006",
-    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/21-serie-ntp-numeros-716-a-750-ano-2006/ntp-740-exposicion-laboral-a-citostaticos-en-el-ambito-sanitario"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -28475,7 +28475,7 @@ window.BANCO = {
     "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
     "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
     "fecha": "2006",
-    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/21-serie-ntp-numeros-716-a-750-ano-2006/ntp-740-exposicion-laboral-a-citostaticos-en-el-ambito-sanitario"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -28514,7 +28514,7 @@ window.BANCO = {
     "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
     "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
     "fecha": "2006",
-    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/21-serie-ntp-numeros-716-a-750-ano-2006/ntp-740-exposicion-laboral-a-citostaticos-en-el-ambito-sanitario"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -28805,7 +28805,7 @@ window.BANCO = {
     "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
     "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
     "fecha": "2006",
-    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/21-serie-ntp-numeros-716-a-750-ano-2006/ntp-740-exposicion-laboral-a-citostaticos-en-el-ambito-sanitario"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -28844,7 +28844,7 @@ window.BANCO = {
     "titulo": "Marco conceptual de la Clasificación Internacional para la Seguridad del Paciente",
     "organismo": "Organización Mundial de la Salud",
     "fecha": "2009",
-    "url": "https://www.who.int/"
+    "url": "https://www.who.int/publications/i/item/the-conceptual-framework-for-the-international-classification-for-patient-safety-(icps)"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -28883,7 +28883,7 @@ window.BANCO = {
     "titulo": "Marco conceptual de la Clasificación Internacional para la Seguridad del Paciente",
     "organismo": "Organización Mundial de la Salud",
     "fecha": "2009",
-    "url": "https://www.who.int/"
+    "url": "https://www.who.int/publications/i/item/the-conceptual-framework-for-the-international-classification-for-patient-safety-(icps)"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -29156,7 +29156,7 @@ window.BANCO = {
     "titulo": "Soluciones para la seguridad del paciente. Solución 2: identificación de pacientes",
     "organismo": "Organización Mundial de la Salud",
     "fecha": "2007",
-    "url": "https://www.who.int/"
+    "url": "https://www.who.int/teams/integrated-health-services/patient-safety/research/patient-safety-solutions"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -29195,7 +29195,7 @@ window.BANCO = {
     "titulo": "Soluciones para la seguridad del paciente. Solución 2: identificación de pacientes",
     "organismo": "Organización Mundial de la Salud",
     "fecha": "2007",
-    "url": "https://www.who.int/"
+    "url": "https://www.who.int/teams/integrated-health-services/patient-safety/research/patient-safety-solutions"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -29270,7 +29270,7 @@ window.BANCO = {
     "titulo": "Soluciones para la seguridad del paciente. Solución 2: identificación de pacientes",
     "organismo": "Organización Mundial de la Salud",
     "fecha": "2007",
-    "url": "https://www.who.int/"
+    "url": "https://www.who.int/teams/integrated-health-services/patient-safety/research/patient-safety-solutions"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -29387,7 +29387,7 @@ window.BANCO = {
     "titulo": "Directrices de la OMS sobre higiene de las manos en la atención sanitaria (los cinco momentos)",
     "organismo": "Organización Mundial de la Salud",
     "fecha": "2009",
-    "url": "https://www.who.int/"
+    "url": "https://www.who.int/publications/i/item/9789241597906"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -29605,8 +29605,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Satisfacción, continuidad, bioseguridad y práctica clínica.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro: líneas de trabajo del área de Calidad asistencial del Servicio Cántabro de Salud (satisfacción y calidad percibida, continuidad asistencial, bioseguridad ambiental, mejora de la práctica clínica, seguridad del paciente). Comprobar en la web del SCS (scsalud.es)."
+    "tipo": "guia",
+    "titulo": "Calidad y seguridad del paciente (Área de Calidad Asistencial del SCS: principales líneas de trabajo)",
+    "organismo": "Servicio Cántabro de Salud",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://scsalud.es/es/calidad-y-seguridad-del-paciente"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -29645,7 +29648,7 @@ window.BANCO = {
     "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
     "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
     "fecha": "2011",
-    "url": "https://www.sanidad.gob.es/"
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/excelenciaClinica/docs/Central_de_Esterilizacion.pdf"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -29720,7 +29723,7 @@ window.BANCO = {
     "titulo": "Decontamination and Reprocessing of Medical Devices for Health-care Facilities",
     "organismo": "Organización Mundial de la Salud y Organización Panamericana de la Salud",
     "fecha": "2016",
-    "url": "https://www.who.int/"
+    "url": "https://www.who.int/publications/i/item/9789241549851"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -29903,7 +29906,7 @@ window.BANCO = {
     "titulo": "Decontamination and Reprocessing of Medical Devices for Health-care Facilities",
     "organismo": "Organización Mundial de la Salud y Organización Panamericana de la Salud",
     "fecha": "2016",
-    "url": "https://www.who.int/"
+    "url": "https://www.who.int/publications/i/item/9789241549851"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -30203,7 +30206,7 @@ window.BANCO = {
     "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
     "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
     "fecha": "2011",
-    "url": "https://www.sanidad.gob.es/"
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/excelenciaClinica/docs/Central_de_Esterilizacion.pdf"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -30242,7 +30245,7 @@ window.BANCO = {
     "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
     "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
     "fecha": "2011",
-    "url": "https://www.sanidad.gob.es/"
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/excelenciaClinica/docs/Central_de_Esterilizacion.pdf"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -30281,7 +30284,7 @@ window.BANCO = {
     "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
     "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
     "fecha": "2011",
-    "url": "https://www.sanidad.gob.es/"
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/excelenciaClinica/docs/Central_de_Esterilizacion.pdf"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -30320,7 +30323,7 @@ window.BANCO = {
     "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
     "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
     "fecha": "2011",
-    "url": "https://www.sanidad.gob.es/"
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/excelenciaClinica/docs/Central_de_Esterilizacion.pdf"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -30359,7 +30362,7 @@ window.BANCO = {
     "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
     "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
     "fecha": "2011",
-    "url": "https://www.sanidad.gob.es/"
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/excelenciaClinica/docs/Central_de_Esterilizacion.pdf"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -30476,7 +30479,7 @@ window.BANCO = {
     "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
     "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
     "fecha": "2011",
-    "url": "https://www.sanidad.gob.es/"
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/excelenciaClinica/docs/Central_de_Esterilizacion.pdf"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -30590,7 +30593,7 @@ window.BANCO = {
     "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
     "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
     "fecha": "2011",
-    "url": "https://www.sanidad.gob.es/"
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/excelenciaClinica/docs/Central_de_Esterilizacion.pdf"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -30629,7 +30632,7 @@ window.BANCO = {
     "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
     "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
     "fecha": "2011",
-    "url": "https://www.sanidad.gob.es/"
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/excelenciaClinica/docs/Central_de_Esterilizacion.pdf"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -30992,7 +30995,7 @@ window.BANCO = {
     "titulo": "Manual técnico de referencia para la higiene de las manos",
     "organismo": "Organización Mundial de la Salud",
     "fecha": "2009",
-    "url": "https://www.who.int/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/practicasSeguras/higieneDeManos/docs/manual_tecnico.pdf"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -31031,7 +31034,7 @@ window.BANCO = {
     "titulo": "Manual técnico de referencia para la higiene de las manos",
     "organismo": "Organización Mundial de la Salud",
     "fecha": "2009",
-    "url": "https://www.who.int/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/practicasSeguras/higieneDeManos/docs/manual_tecnico.pdf"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -31184,10 +31187,10 @@ window.BANCO = {
    "explicacion": "Sin reencapuchar, al contenedor rígido, en el momento.",
    "fuente": {
     "tipo": "guia",
-    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relacionados con la exposición a agentes biológicos",
+    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relacionados con la exposición a agentes biológicos (edición de 2014; el INSST la actualizó en 2024)",
     "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
     "fecha": "2014",
-    "url": "https://www.insst.es/"
+    "url": "https://www.insst.es/documentacion/catalogo-de-publicaciones/guia-tecnica-para-la-evaluacion-y-prevencion-de-los-riesgos-relacionados-con-la-exposicion-a-agentes-biologicos"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -31634,10 +31637,10 @@ window.BANCO = {
    "explicacion": "Cuatro grupos, de menos (1) a más riesgo (4).",
    "fuente": {
     "tipo": "guia",
-    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relacionados con la exposición a agentes biológicos",
+    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relacionados con la exposición a agentes biológicos (edición de 2014; el INSST la actualizó en 2024)",
     "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
     "fecha": "2014",
-    "url": "https://www.insst.es/"
+    "url": "https://www.insst.es/documentacion/catalogo-de-publicaciones/guia-tecnica-para-la-evaluacion-y-prevencion-de-los-riesgos-relacionados-con-la-exposicion-a-agentes-biologicos"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -35360,10 +35363,10 @@ window.BANCO = {
    "explicacion": "SpO2 y pulso, de forma no invasiva.",
    "fuente": {
     "tipo": "guia",
-    "titulo": "Pulse Oximetry Training Manual",
+    "titulo": "Pulse Oximetry Training Manual (programa «La cirugía segura salva vidas»)",
     "organismo": "Organización Mundial de la Salud",
     "fecha": "2011",
-    "url": "https://www.who.int/"
+    "url": "https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",

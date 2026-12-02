@@ -132,14 +132,40 @@ Lo que sigue no tiene una fuente oficial legible, pero es contenido estándar de
 - **Tema 30:** la mayoría de los recién nacidos a término expulsan el meconio en las primeras 24 horas, y pasadas 48 horas se considera un retraso. El test de O'Sullivan usa 50 g de glucosa, sin ayuno, con glucemia a la hora (punto de corte habitual, 140 mg/dl). Temperatura normal del recién nacido, 36,5-37,5 °C. La fontanela anterior es la mayor y la que más tarda en cerrarse.
 - **Temas 9 y 13:** determinantes de Lalonde (biología, medio ambiente, estilos de vida y sistema sanitario), índice de Swaroop (porcentaje de defunciones de 50 años o más) y gestión de almacén (stock mínimo, máximo y de seguridad, punto de pedido, rotación con lo nuevo detrás y cadena de frío de 2 a 8 °C).
 
+## Cuarta tanda (2026-12-02, noche): búsqueda web de los documentos del SCS, INSST y OMS
+
+### Fuentes leídas
+
+| Clave | Fuente | Dirección |
+|---|---|---|
+| SCS-AGR | SCS, nota de presentación del *Plan de prevención y atención ante incidentes violentos en el ámbito sanitario público de Cantabria* (18-3-2014) | https://www.scsalud.es/w/sanidad-pone-en-marcha-el-plan-de-prevenci%C3%B3n-y-atenci%C3%B3n-ante-incidentes-violentos-en-el-sistema-sanitario-p%C3%BAblico |
+| SCS-CAL | SCS, página *Calidad y seguridad del paciente* (líneas del Área de Calidad Asistencial) | https://scsalud.es/es/calidad-y-seguridad-del-paciente |
+| MMC-2024 | INSST, *Guía técnica de manipulación manual de cargas*, edición de septiembre de 2024 (PDF leído hasta la pág. 29) | https://www.insst.es/documentacion/catalogo-de-publicaciones/guia-tecnica-para-la-evaluacion-y-prevencion-de-los-riesgos-relativos-a-la-manipulacion-manual-de-cargas |
+| PC-2012 | Ministerio de Sanidad, *Protocolo común para la actuación sanitaria ante la violencia de género 2012* (PDF leído hasta la pág. 48) | https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSan_2012.pdf |
+| OMS | Constitución (página en español), Carta de Ottawa, nota del burnout en la CIE-11 (28-5-2019), nueve soluciones para la seguridad del paciente (2-5-2007) | https://www.who.int/ |
+| INSST-NTP | Fichas de las NTP 476, 704, 740 y 907 y de la guía de agentes biológicos | https://www.insst.es/ |
+| ESP-2025 | *Estrategia de Seguridad del Paciente del SNS 2025-2035* (PDF accesible; leído en parte) | https://seguridaddelpaciente.sanidad.gob.es/informacion/publicaciones/2026/home.htm |
+
+### Corregido o precisado
+
+- **Tema 10, pesos de referencia:** la guía del INSST de 2024 mantiene los 25 kg en condiciones ideales, pero solo para hombres de 20 a 45 años; da 20 kg para mujeres de esa edad y 15 kg para las menores de 20 o mayores de 45. La ficha decía «15 kg para proteger a la mayoría», que era la cifra de la edición de 2003. También confirma que las cargas de 3 kg o más pueden ser fuente de riesgo. La respuesta (25 kg) no cambia.
+- **Tema 10, plan de agresiones:** el plan se presentó el 18-3-2014; los incidentes se registran en la hoja de registro de incidentes violentos, y en 2013 el 91 % de los notificados fueron verbales. Confirma que el plan se dirige al profesional.
+- **Tema 14, calidad asistencial del SCS:** la web del SCS da siete líneas; la ficha tenía cinco. Se añaden fomentar la excelencia e indicadores de calidad asistencial, y la fuente pasa de «propio» a la web del SCS.
+- **Tema 9, Protocolo común:** el documento no habla de «zonas ocultas»; dice hematomas o contusiones en zonas sospechosas (cara y cabeza, brazos o muslos) y lesiones en genitales. Además, la dirección del PDF de las fichas daba error 404: la buena es `ProtComActSan_2012.pdf`.
+- **Direcciones exactas** en lugar de la portada para: NTP 476, 704, 740 y 907; guías del INSST de cargas y de agentes biológicos (con nota de que hay edición de 2024); OMS (marco conceptual de la CISP, directrices de higiene de manos, soluciones para la seguridad del paciente, descontaminación de dispositivos, manual de oximetría); manual técnico de higiene de manos en español (Ministerio); Unidad central de esterilización (Ministerio); Plan de Alzheimer 2019-2023; Estrategia de Seguridad del Paciente 2025-2035 en el tema 18.
+- **Tema 13:** se quita la nota que decía que el Decreto 68/2010 no se había podido leer.
+
+### Confirmado sin cambios
+
+- **Protocolo común 2012:** funciones del personal sanitario según la OMS (pág. 38: preguntar con regularidad a todas las mujeres, atención integral registrada en la historia, informar y remitir a los recursos, privacidad y confidencialidad) e indicadores de sospecha en el uso de servicios (pág. 47: hiperfrecuentación y abandono, incumplimiento de citas, urgencias repetidas, hospitalizaciones frecuentes, acudir con la pareja). La pareja que quiere estar presente y contesta siempre él, según el resumen de la tabla 6b.
+- **OMS:** Constitución adoptada el 22-7-1946 y en vigor desde el 7-4-1948, con la definición de salud; Carta de Ottawa, 21-11-1986; burnout en la CIE-11 como fenómeno ocupacional, no como enfermedad; la identificación de pacientes es la segunda de las nueve soluciones de 2007.
+- **Estrategia 2025-2035:** el objetivo 2.5 es promover la identificación inequívoca del paciente, de las muestras y de la documentación clínica.
+
 ## Lo que sigue sin comprobar
 
-Solo quedan documentos concretos que no se han podido leer:
-
-- **Documentos del SCS:** qué escala de caídas usa, el plan de prevención y atención ante incidentes violentos, las líneas del área de calidad asistencial y el protocolo de identificación de pacientes.
-- **INSST:** las direcciones directas de las NTP 704, 476 y 740 y de la guía de manipulación manual de cargas.
-- **OMS:** Constitución (definición de salud), Carta de Ottawa, nota sobre el burnout en la CIE-11 y documentos de seguridad del paciente (who.int no se consultó).
-- **Protocolo común de violencia de género (2012):** dirección del PDF y listas de funciones e indicadores.
+- **Documentos internos del SCS:** qué escala de caídas usa el SCS y su protocolo de identificación de pacientes no están publicados en la web. Las fichas no dicen nada propio del SCS sobre esto: nombran la escala de Downton como una de las que se usan y siguen las recomendaciones generales de la OMS y del Ministerio.
+- El texto completo del plan de agresiones del SCS (solo se ha leído la nota de presentación).
+- La técnica de levantamiento (rodillas flexionadas) no aparece en las páginas leídas de la guía de cargas de 2024; se mantiene citada a la edición de 2003.
 - La cita literal del Estatuto de 1973 (el PDF del BOE es una imagen con mal reconocimiento de texto).
 
 Los generadores de `/mnt/project-files/tcae/` no se han tocado: desde esta verificación mandan los JSON del repositorio.
