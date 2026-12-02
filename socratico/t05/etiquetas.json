@@ -1,0 +1,94 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 5 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita.",
+ "etiquetas": {
+  "scs-2023-010": {
+   "subdestreza": "t5-disciplinario",
+   "ideas": {
+    "a": "t5-separacion-temporal",
+    "c": "t5-separacion-grave",
+    "d": "t5-separacion-temporal"
+   }
+  },
+  "scs-2023-014": {
+   "subdestreza": "t5-seleccion",
+   "ideas": {
+    "a": "t5-principios-27",
+    "b": "t5-principios-27",
+    "c": "t5-principios-27"
+   }
+  },
+  "scs-2023-015": {
+   "subdestreza": "t5-movilidad",
+   "ideas": {
+    "a": "t5-traslados-contenido",
+    "b": "t5-traslados-contenido",
+    "c": "t5-traslados-contenido"
+   }
+  },
+  "scs-2023-016": {
+   "subdestreza": "t5-situaciones",
+   "ideas": {
+    "a": "t5-alta-direccion",
+    "c": "t5-alta-direccion",
+    "d": "t5-alta-direccion"
+   }
+  },
+  "scs-2023-018": {
+   "subdestreza": "t5-disciplinario",
+   "ideas": {
+    "a": "t5-prescripcion-lpec",
+    "b": "t5-prescripcion-lpec",
+    "d": "t5-prescripcion-lpec"
+   }
+  },
+  "scs-2024-012": {
+   "subdestreza": "t5-retribuciones",
+   "ideas": {
+    "b": "t5-basicas-lista",
+    "c": "t5-basicas-lista",
+    "d": "t5-pagas-basicas"
+   }
+  },
+  "scs-2024-013": {
+   "subdestreza": "t5-excedencias",
+   "ideas": {
+    "a": "t5-cuidado-tres",
+    "b": "t5-cuidado-computa",
+    "d": "t5-cuidado-individual"
+   }
+  },
+  "scs-2024-015": {
+   "subdestreza": "t5-excedencias",
+   "ideas": {
+    "a": "t5-cuidado-tres",
+    "c": "t5-cuidado-tres",
+    "d": "t5-cuidado-tres"
+   }
+  },
+  "scs-2024-018": {
+   "subdestreza": "t5-seleccion",
+   "ideas": {
+    "a": "t5-sistema-oposicion",
+    "b": "t5-sistema-oposicion",
+    "c": "t5-sistema-oposicion"
+   }
+  },
+  "scs-2024-019": {
+   "subdestreza": "t5-carrera",
+   "ideas": {
+    "a": "t5-grados-anos",
+    "b": "t5-grados-anos",
+    "d": "t5-grados-anos"
+   }
+  },
+  "scs-2026-010": {
+   "subdestreza": "t5-situaciones",
+   "ideas": {
+    "a": "t5-otra-categoria",
+    "b": "t5-alta-direccion",
+    "d": "t5-otra-categoria"
+   }
+  }
+ }
+}

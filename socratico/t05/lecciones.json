@@ -1,0 +1,400 @@
+{
+ "lecciones": [
+  {
+   "id": "t5-p001",
+   "huella": null,
+   "porque": "El 29.1 fija el concurso-oposición como sistema general; la oposición y el concurso se usan en supuestos concretos (29.2 y 29.3).",
+   "descartes": {
+    "b": "La oposición cabe en los supuestos del Estatuto Marco, no como regla general.",
+    "c": "El concurso es para tareas o cualificaciones muy específicas.",
+    "d": "La libre designación es un procedimiento de provisión de puestos directivos y jefaturas, no de selección."
+   },
+   "truco": "Regla: concurso-oposición."
+  },
+  {
+   "id": "t5-p002",
+   "huella": null,
+   "porque": "El 27.2 añade transparencia, imparcialidad y discrecionalidad técnica, adecuación de pruebas, agilidad y negociación. La antigüedad no está.",
+   "descartes": {
+    "b": "La transparencia es el primero (27.2.a).",
+    "c": "La agilidad está en el 27.2.d).",
+    "d": "La negociación está en el 27.2.e)."
+   },
+   "truco": "Cinco propios: transparencia, imparcialidad, adecuación, agilidad, negociación."
+  },
+  {
+   "id": "t5-p003",
+   "huella": null,
+   "porque": "El 33.2 exige no menos de cinco componentes, incluidas presidencia y secretaría, y otros tantos suplentes.",
+   "descartes": {
+    "b": "El mínimo es cinco.",
+    "c": "Sus miembros deben ser personal fijo de una Administración, con titulación igual o superior a la exigida (33.2).",
+    "d": "No pueden proponer más aspirantes que plazas (33.4)."
+   },
+   "truco": "Tribunal: 5 o más, fijos, no más aprobados que plazas."
+  },
+  {
+   "id": "t5-p004",
+   "huella": null,
+   "porque": "El 28.3 reserva al menos el siete por ciento y, dentro de él, al menos el dos por ciento para discapacidad intelectual.",
+   "descartes": {
+    "b": "El cinco por ciento es el mínimo del Estatuto Marco (30.6); Cantabria fija siete.",
+    "c": "El treinta y tres por ciento es el grado de discapacidad, no el cupo.",
+    "d": "El dos por ciento es la parte para discapacidad intelectual dentro del cupo, y el objetivo de efectivos totales."
+   },
+   "truco": "Cantabria: 7 %, con 2 % intelectual."
+  },
+  {
+   "id": "t5-p005",
+   "huella": null,
+   "porque": "El 34.2 admite títulos de igual o superior nivel, «sin perjuicio del número de niveles existentes entre ambos».",
+   "descartes": {
+    "b": "También vale igual nivel.",
+    "c": "No hay límite de niveles.",
+    "d": "Debe ser igual o superior."
+   },
+   "truco": "Promoción: igual o superior, sin tope de saltos."
+  },
+  {
+   "id": "t5-p006",
+   "huella": null,
+   "porque": "El 34.4 pide titulación, servicio activo y dos años como fijo en la categoría de procedencia.",
+   "descartes": {
+    "b": "Los cinco años son del 34.5, para quien accede sin la titulación a ciertas categorías de gestión y servicios.",
+    "c": "Son dos años.",
+    "d": "Sí hay tiempo mínimo: dos años."
+   },
+   "truco": "Título, activo y 2 años."
+  },
+  {
+   "id": "t5-p007",
+   "huella": null,
+   "porque": "El 54.2: servicio activo en origen; retribuciones de las funciones desempeñadas salvo trienios, que son los de origen.",
+   "descartes": {
+    "b": "Cobra las de las funciones que desempeña.",
+    "c": "Los trienios son los de su categoría de origen.",
+    "d": "No consolida derecho retributivo alguno (54.4)."
+   },
+   "truco": "Cobras lo que haces, menos los trienios."
+  },
+  {
+   "id": "t5-p008",
+   "huella": null,
+   "porque": "El 40 exige las cuatro cosas, y la convocatoria se publica en el Boletín Oficial de Cantabria.",
+   "descartes": {
+    "b": "Son cuatro contenidos, no uno.",
+    "c": "Los méritos deben estar relacionados con el contenido funcional de las plazas (40.d).",
+    "d": "Se publica en el Boletín Oficial de Cantabria y lleva los cuatro contenidos."
+   },
+   "truco": "Traslados: categorías, plazas, requisitos, méritos."
+  },
+  {
+   "id": "t5-p009",
+   "huella": null,
+   "porque": "El 41.2 los declara irrenunciables salvo plaza obtenida en otra movilidad voluntaria de otra Administración.",
+   "descartes": {
+    "b": "No hay plazo de renuncia: son irrenunciables.",
+    "c": "Lo mismo: solo cabe la excepción del 41.2.",
+    "d": "La toma de posesión es en tres días, o un mes si se viene de otra comunidad (42.2)."
+   },
+   "truco": "Traslado obtenido, traslado aceptado."
+  },
+  {
+   "id": "t5-p010",
+   "huella": null,
+   "porque": "Tres días desde el cese; un mes si se viene de otra comunidad autónoma.",
+   "descartes": {
+    "b": "El mes es solo para quien viene de otra comunidad.",
+    "c": "El plazo es de tres días.",
+    "d": "Al día siguiente de la publicación es para cuando no hay cambio efectivo de puesto."
+   },
+   "truco": "Dentro: 3 días. Desde fuera: 1 mes."
+  },
+  {
+   "id": "t5-p011",
+   "huella": null,
+   "porque": "El 43.1 garantiza no cobrar menos que en origen; el 43.2 mantiene el servicio activo con reserva del puesto.",
+   "descartes": {
+    "b": "Cobra lo del puesto desempeñado, salvo que sea inferior.",
+    "c": "Mantiene la reserva de su puesto de origen (43.2).",
+    "d": "La comisión forzosa no puede durar más de seis meses (43.7)."
+   },
+   "truco": "Comisión: reserva y nunca menos."
+  },
+  {
+   "id": "t5-p012",
+   "huella": null,
+   "porque": "El 57 fija 5, 10, 15 y 22 años de servicios en el Sistema Nacional de Salud.",
+   "descartes": {
+    "b": "No van de cuatro en cuatro.",
+    "c": "El cuarto grado no sigue el salto de cinco: son 22.",
+    "d": "Los plazos son mucho más largos."
+   },
+   "truco": "5-10-15 y 22."
+  },
+  {
+   "id": "t5-p013",
+   "huella": null,
+   "porque": "El 56.2 enumera las notas del sistema: individualizado, voluntario, homologable, transparente, independiente del puesto, revisable y no limitativo.",
+   "descartes": {
+    "b": "No limita el número de profesionales.",
+    "c": "Es voluntario.",
+    "d": "Es independiente del puesto o plaza."
+   },
+   "truco": "Carrera: individual, voluntaria, sin cupo."
+  },
+  {
+   "id": "t5-p014",
+   "huella": null,
+   "porque": "El 60 enumera dos: el sueldo según el título y los trienios por cada tres años.",
+   "descartes": {
+    "b": "El específico es complementario (61.2.b).",
+    "c": "La productividad es complementaria (61.2.c).",
+    "d": "La carrera es complementaria (61.2.e) y las pagas se regulan aparte (59.1)."
+   },
+   "truco": "Básicas: sueldo y trienios."
+  },
+  {
+   "id": "t5-p015",
+   "huella": null,
+   "porque": "El 61.2.c) lo dedica al rendimiento, el interés, la iniciativa y los objetivos, y dice que no origina derecho a su mantenimiento.",
+   "descartes": {
+    "b": "No se consolida.",
+    "c": "Es complementaria.",
+    "d": "Las guardias se pagan con la atención continuada."
+   },
+   "truco": "Productividad: no se consolida."
+  },
+  {
+   "id": "t5-p016",
+   "huella": null,
+   "porque": "El 68 dice que su retribución se hace a través del complemento de atención continuada.",
+   "descartes": {
+    "b": "La productividad premia el rendimiento.",
+    "c": "La jornada complementaria no es hora extraordinaria (48.3 del Estatuto Marco).",
+    "d": "El específico retribuye condiciones del puesto, como la penosidad."
+   },
+   "truco": "Guardia = atención continuada."
+  },
+  {
+   "id": "t5-p017",
+   "huella": null,
+   "porque": "El 51.2 fija 12 horas de descanso ininterrumpido entre jornadas.",
+   "descartes": {
+    "b": "Son 12, no 8.",
+    "c": "24 horas es la media del descanso semanal (52.1).",
+    "d": "Son 12."
+   },
+   "truco": "12 horas entre jornadas."
+  },
+  {
+   "id": "t5-p018",
+   "huella": null,
+   "porque": "El 48.2 limita la suma a 48 horas semanales de promedio en cómputo semestral.",
+   "descartes": {
+    "b": "Las 40 horas no son el límite del Estatuto Marco.",
+    "c": "Tampoco: ese es un ejemplo de jornada ordinaria pactada, no el máximo conjunto.",
+    "d": "Que no sean horas extra no significa que no tengan límite: 48 de promedio."
+   },
+   "truco": "48 de promedio en el semestre."
+  },
+  {
+   "id": "t5-p019",
+   "huella": null,
+   "porque": "El 53.1 fija al menos 30 días naturales; el 53.3 solo admite compensación económica al finalizar los servicios.",
+   "descartes": {
+    "b": "El Estatuto Marco cuenta en días naturales: 30.",
+    "c": "Solo al acabar la prestación de servicios.",
+    "d": "Son naturales, no laborables."
+   },
+   "truco": "30 naturales y no se venden."
+  },
+  {
+   "id": "t5-p020",
+   "huella": null,
+   "porque": "El 67.2 fija el tope en el 75 % de la jornada ordinaria en cómputo anual.",
+   "descartes": {
+    "b": "Puede pasar de la mitad, hasta el 75 %.",
+    "c": "El máximo es el 75 %.",
+    "d": "Hay un límite legal del 75 %."
+   },
+   "truco": "Parcial: hasta tres cuartos."
+  },
+  {
+   "id": "t5-p021",
+   "huella": null,
+   "porque": "El 73.1 incluye expresamente en servicios especiales al fijo que pasa a un puesto directivo con contrato de alta dirección.",
+   "descartes": {
+    "b": "Esa situación es para quien acepta trabajar en centros con nuevas fórmulas de gestión (74).",
+    "c": "La forzosa viene de la expectativa de destino o de una suspensión sin reingreso (77).",
+    "d": "En servicios especiales se reserva la plaza y se cuentan trienios; en la voluntaria, no."
+   },
+   "truco": "Directivo: servicios especiales."
+  },
+  {
+   "id": "t5-p022",
+   "huella": null,
+   "porque": "El 66.1.a) cubre a quien presta servicios en otra categoría estatutaria sin autorización de compatibilidad.",
+   "descartes": {
+    "b": "No deja lo público por interés particular: pasa a otra categoría pública.",
+    "c": "Servicios especiales es para puestos directivos, cargos públicos, residencia y casos similares.",
+    "d": "La suspensión es una sanción o pena, no una consecuencia de cambiar de categoría."
+   },
+   "truco": "Otra categoría pública: excedencia por sector público."
+  },
+  {
+   "id": "t5-p023",
+   "huella": null,
+   "porque": "El 66.3: no devenga retribuciones y se le reconoce el tiempo para trienios y carrera cuando reingrese.",
+   "descartes": {
+    "b": "No devenga retribuciones: cobra en su nuevo puesto.",
+    "c": "Sí computa para trienios y carrera.",
+    "d": "No hay reserva de plaza; la reserva es propia de servicios especiales o del cuidado de familiares."
+   },
+   "truco": "Sector público: sin sueldo, el tiempo cuenta."
+  },
+  {
+   "id": "t5-p024",
+   "huella": null,
+   "porque": "El 79.1 fija hasta tres años desde el nacimiento o la resolución judicial o administrativa.",
+   "descartes": {
+    "b": "Son tres.",
+    "c": "No llega a cuatro.",
+    "d": "Son tres."
+   },
+   "truco": "Cuidado de familiares: 3 años."
+  },
+  {
+   "id": "t5-p025",
+   "huella": null,
+   "porque": "El 79.7 reserva el mismo puesto o plaza durante los tres años.",
+   "descartes": {
+    "b": "Es computable para trienios, carrera y Seguridad Social (79.5).",
+    "c": "Es un derecho individual; solo se puede limitar el ejercicio simultáneo (79.4).",
+    "d": "La reserva dura los tres años."
+   },
+   "truco": "Tres de excedencia, tres de reserva, todo computa."
+  },
+  {
+   "id": "t5-p026",
+   "huella": null,
+   "porque": "El 67.1.a) exige cinco años de servicios previos; además la permanencia mínima es de dos años y el tiempo no computa.",
+   "descartes": {
+    "b": "Exige cinco años previos.",
+    "c": "No computa ni para trienios ni para carrera (67.3).",
+    "d": "No se concede con expediente disciplinario abierto."
+   },
+   "truco": "Voluntaria: 5 previos, 2 mínimos, nada computa."
+  },
+  {
+   "id": "t5-p027",
+   "huella": null,
+   "porque": "El 80 elimina requisitos de tiempo, reserva el puesto seis meses (prorrogables hasta dieciocho) y paga íntegras las retribuciones de los dos primeros meses.",
+   "descartes": {
+    "b": "No hay tiempo mínimo previo (80.1).",
+    "c": "Son seis meses, prorrogables por periodos de tres hasta dieciocho (80.3).",
+    "d": "Los dos primeros meses se cobran íntegros (80.4)."
+   },
+   "truco": "2 meses cobrando, 6 de reserva, hasta 18."
+  },
+  {
+   "id": "t5-p028",
+   "huella": null,
+   "porque": "El 76.2 fija un año de máximo; después, excedencia forzosa.",
+   "descartes": {
+    "b": "Pasa a forzosa, no a voluntaria.",
+    "c": "El plazo es de un año.",
+    "d": "Servicios especiales no tiene que ver con la reasignación de efectivos."
+   },
+   "truco": "Expectativa: 1 año y forzosa."
+  },
+  {
+   "id": "t5-p029",
+   "huella": null,
+   "porque": "El 85.4 de la ley cántabra fija tres años para las muy graves, dos para las graves y seis meses para las leves.",
+   "descartes": {
+    "b": "Cuatro años es la cifra del Estatuto Marco (72.6); la ley de Cantabria dice tres.",
+    "c": "Seis años es el límite de la suspensión, no la prescripción.",
+    "d": "Las graves prescriben a los dos años y las leves a los seis meses."
+   },
+   "truco": "Cantabria: 3 - 2 - 6 meses."
+  },
+  {
+   "id": "t5-p030",
+   "huella": null,
+   "porque": "El 73.1.a) liga la separación a la pérdida de la condición y la reserva a las faltas muy graves.",
+   "descartes": {
+    "b": "Solo por faltas muy graves.",
+    "c": "Los seis años son un veto para volver a entrar, no la duración de la sanción.",
+    "d": "La suspensión es otra sanción; si supera seis meses se pierde el destino, no la condición."
+   },
+   "truco": "Separación: pierdes la condición; 6 años de veto."
+  },
+  {
+   "id": "t5-p031",
+   "huella": null,
+   "porque": "El 85.3.a) la incluye entre las faltas graves, junto a la utilización indebida de recetas.",
+   "descartes": {
+    "b": "La muy grave propia de Cantabria es desviar pacientes a la privada con fines lucrativos (85.2).",
+    "c": "Está entre las graves.",
+    "d": "La ley la tipifica expresamente."
+   },
+   "truco": "Desviar: muy grave. Cartera y recetas: graves."
+  },
+  {
+   "id": "t5-p032",
+   "huella": null,
+   "porque": "El 73.1.c): de dos a seis años por muy graves, hasta dos por graves, y sin pérdida de destino si no pasa de seis meses.",
+   "descartes": {
+    "b": "Solo si supera los seis meses.",
+    "c": "El máximo es de seis años.",
+    "d": "Por graves, como máximo dos años."
+   },
+   "truco": "6 meses o menos: conservas destino."
+  },
+  {
+   "id": "t5-p033",
+   "huella": null,
+   "porque": "El 86.2.a) define el demérito como penalización en carrera o promoción interna, por faltas graves (hasta dos años) o muy graves (hasta cinco).",
+   "descartes": {
+    "b": "Procede por graves o muy graves.",
+    "c": "La pérdida de la condición la produce la separación del servicio.",
+    "d": "Como máximo cinco años en muy graves."
+   },
+   "truco": "Demérito: castiga la carrera, 2 o 5 años."
+  },
+  {
+   "id": "t5-p034",
+   "huella": null,
+   "porque": "El 92.1 añade a los sindicatos con el diez por ciento o más de los representantes en el Servicio Cántabro de Salud.",
+   "descartes": {
+    "b": "El umbral es el diez por ciento.",
+    "c": "Es el diez, no el cinco.",
+    "d": "También están los autonómicos y los del diez por ciento."
+   },
+   "truco": "Mesa: más representativos + quien saque el 10 %."
+  },
+  {
+   "id": "t5-p035",
+   "huella": null,
+   "porque": "El 93.1 distingue: pactos, de aplicación directa; acuerdos, eficaces con la aprobación del Gobierno.",
+   "descartes": {
+    "b": "Es al revés.",
+    "c": "Los acuerdos necesitan aprobación del Gobierno.",
+    "d": "Sin acuerdo, el Gobierno establece las condiciones (93.4)."
+   },
+   "truco": "Pacto: directo. Acuerdo: lo aprueba el Gobierno."
+  },
+  {
+   "id": "t5-p036",
+   "huella": null,
+   "porque": "El 90.7 permite al personal directivo hacer asistencia hasta el 20 % de su jornada ordinaria anual.",
+   "descartes": {
+    "b": "El 90.7 la permite expresamente.",
+    "c": "El tope es el 20 %.",
+    "d": "Hay un tope del 20 %."
+   },
+   "truco": "Directivo: hasta un 20 % asistencial."
+  }
+ ]
+}

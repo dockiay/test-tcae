@@ -1,0 +1,400 @@
+{
+ "lecciones": [
+  {
+   "id": "t4-p001",
+   "huella": null,
+   "porque": "El artículo 1 habla de las bases reguladoras de la «relación funcionarial especial» del personal estatutario.",
+   "descartes": {
+    "b": "No hay contrato de trabajo: hay nombramiento, y la relación es funcionarial.",
+    "c": "El Estatuto de los Trabajadores no rige al estatutario; en lo no previsto se acude a la función pública (2.2).",
+    "d": "Es una relación de empleo público, no un contrato mercantil."
+   },
+   "truco": "Estatutario = funcionarial especial."
+  },
+  {
+   "id": "t4-p002",
+   "huella": null,
+   "porque": "El 2.2 de la ley cántabra cierra los huecos con las disposiciones y principios generales de función pública de la Administración de Cantabria, igual que el 2.2 del Estatuto Marco.",
+   "descartes": {
+    "b": "La relación no es laboral; por eso no se acude a la norma laboral.",
+    "c": "Los convenios privados no se aplican a un vínculo funcionarial.",
+    "d": "La Ley General de Sanidad no regula el régimen del personal; remite al Estatuto Marco (art. 84)."
+   },
+   "truco": "Hueco: función pública."
+  },
+  {
+   "id": "t4-p003",
+   "huella": null,
+   "porque": "El 2.4 deja fuera de la ley cántabra a los residentes: tienen una relación laboral especial y se rigen por su normativa propia.",
+   "descartes": {
+    "b": "No son estatutarios: su vínculo es laboral especial.",
+    "c": "Ni siquiera son estatutarios; ser fijo exige además superar un proceso selectivo de fijos.",
+    "d": "Tampoco: su relación laboral especial tiene norma propia."
+   },
+   "truco": "Residente: norma propia."
+  },
+  {
+   "id": "t4-p004",
+   "huella": null,
+   "porque": "El 4.b) suma la publicidad a la tríada igualdad, mérito y capacidad.",
+   "descartes": {
+    "b": "Falta la publicidad, que el 4.b) incluye expresamente.",
+    "c": "La libre designación es una forma de provisión de ciertos puestos, no un principio de acceso.",
+    "d": "La estabilidad (4.c) protege a quien ya es fijo; no es un principio de acceso."
+   },
+   "truco": "Para entrar: igualdad, mérito, capacidad, publicidad."
+  },
+  {
+   "id": "t4-p005",
+   "huella": null,
+   "porque": "El 5.1.e) atribuye al Gobierno aprobar la oferta de empleo público, a propuesta de la Consejería.",
+   "descartes": {
+    "b": "La Consejería propone; aprueba el Gobierno.",
+    "c": "La Dirección Gerencia elabora criterios de distribución de plazas, no aprueba la oferta.",
+    "d": "La Mesa Sectorial negocia la oferta (28.1), pero no la aprueba."
+   },
+   "truco": "Oferta: la aprueba el Gobierno."
+  },
+  {
+   "id": "t4-p006",
+   "huella": null,
+   "porque": "La separación definitiva es lo único disciplinario que resuelve el Gobierno (5.1.h); el resto lo incoa y resuelve la Consejería (5.2.l).",
+   "descartes": {
+    "b": "La Consejería resuelve los demás expedientes, salvo este.",
+    "c": "La Dirección Gerencia propone la incoación, no resuelve.",
+    "d": "Las gerencias de centro no resuelven expedientes disciplinarios."
+   },
+   "truco": "Separación definitiva: Gobierno."
+  },
+  {
+   "id": "t4-p007",
+   "huella": null,
+   "porque": "La Dirección Gerencia declara las situaciones «salvo la declaración de servicios especiales» (5.3.k), que es de la Consejería (5.2.r).",
+   "descartes": {
+    "b": "Declara las demás situaciones, pero no esta.",
+    "c": "El Gobierno no declara situaciones administrativas.",
+    "d": "La Secretaría General es órgano directivo con las competencias de su normativa propia; no declara situaciones."
+   },
+   "truco": "Servicios especiales: Consejería."
+  },
+  {
+   "id": "t4-p008",
+   "huella": null,
+   "porque": "El 4.2 llama órganos directivos a la Dirección Gerencia y a la Secretaría General; el 4.1 reserva el carácter de superiores al Gobierno y a la Consejería.",
+   "descartes": {
+    "b": "Esos son los órganos superiores (4.1).",
+    "c": "Las gerencias tienen las competencias delegadas o propias (4.3), pero no son los órganos directivos del 4.2.",
+    "d": "Son órganos de negociación y representación, no de la Administración."
+   },
+   "truco": "Superiores: Gobierno y Consejería. Directivos: Gerencia y Secretaría General."
+  },
+  {
+   "id": "t4-p009",
+   "huella": null,
+   "porque": "El artículo 5 usa tres criterios: función, nivel del título y tipo de nombramiento.",
+   "descartes": {
+    "b": "La antigüedad no es criterio de clasificación; además faltan título y nombramiento.",
+    "c": "El título es uno de los tres criterios, no el único.",
+    "d": "Ni el centro ni el turno clasifican al personal."
+   },
+   "truco": "Qué haces, qué estudiaste, cómo te nombraron."
+  },
+  {
+   "id": "t4-p010",
+   "huella": null,
+   "porque": "El 6.2.a) tiene cuatro escalones: licenciados con y sin especialidad, y diplomados con y sin especialidad.",
+   "descartes": {
+    "b": "Faltan los dos grupos con título de especialista.",
+    "c": "Esa es la división del personal de formación profesional (6.2.b).",
+    "d": "El técnico superior es de formación profesional, no universitario."
+   },
+   "truco": "Universitarios: cuatro escalones."
+  },
+  {
+   "id": "t4-p011",
+   "huella": null,
+   "porque": "El personal sanitario de formación profesional se divide en técnicos superiores y técnicos (6.2.b).",
+   "descartes": {
+    "b": "El diplomado es universitario (6.2.a).",
+    "c": "«Otro personal» solo existe en gestión y servicios (7.2.c).",
+    "d": "Esas denominaciones no son las de la ley."
+   },
+   "truco": "Formación profesional: técnico superior y técnico."
+  },
+  {
+   "id": "t4-p012",
+   "huella": null,
+   "porque": "El 7.1 define el grupo por la función: gestión, o profesiones u oficios sin carácter sanitario.",
+   "descartes": {
+    "b": "Quien ejerce una profesión sanitaria es sanitario, tenga título universitario o de formación profesional (6.1).",
+    "c": "Incluye administrativos, pero también oficios y profesiones no sanitarias.",
+    "d": "El «otro personal» es solo una de sus clases por título (7.2.c); también hay universitarios y de formación profesional."
+   },
+   "truco": "Función decide el grupo; título decide el nivel."
+  },
+  {
+   "id": "t4-p013",
+   "huella": null,
+   "porque": "El 6.a) de la ley cántabra distingue por la función entre personal sanitario y de gestión y servicios.",
+   "descartes": {
+    "b": "«No sanitario» no es la denominación legal.",
+    "c": "Administrativo y de servicios van juntos en un solo grupo.",
+    "d": "Fijo y temporal es la clasificación por tipo de nombramiento (6.c), no por función."
+   },
+   "truco": "Sanitario o gestión y servicios."
+  },
+  {
+   "id": "t4-p014",
+   "huella": null,
+   "porque": "Fijo es quien supera el proceso selectivo y obtiene un nombramiento con carácter permanente.",
+   "descartes": {
+    "b": "El tiempo como temporal no da la condición de fijo; si se superan los plazos hay compensación (9 quater).",
+    "c": "Una vacante puede ocuparla un interino (9.1.a).",
+    "d": "El periodo de prueba es del nombramiento temporal; no lo convierte en fijo."
+   },
+   "truco": "Fijo por oposición, no por antigüedad."
+  },
+  {
+   "id": "t4-p015",
+   "huella": null,
+   "porque": "Tras la reforma de 2022, la interinidad por vacante tiene un plazo máximo de tres años.",
+   "descartes": {
+    "b": "El tope es de tres años, no de dos.",
+    "c": "Ese es el plazo del exceso o acumulación de tareas (9.1.c).",
+    "d": "Desde 2022 hay plazo: tres años."
+   },
+   "truco": "Vacante: 3 años."
+  },
+  {
+   "id": "t4-p016",
+   "huella": null,
+   "porque": "El 9 bis.1.a) prevé la sustitución para vacaciones, permisos y demás ausencias con reserva de plaza.",
+   "descartes": {
+    "b": "La plaza no está vacante: tiene titular que vuelve.",
+    "c": "No hay más tareas: hay una ausencia que cubrir.",
+    "d": "La comisión de servicios es para personal fijo y para plazas vacantes o desatendidas; no es el nombramiento temporal previsto."
+   },
+   "truco": "Plaza con dueño ausente: sustituto."
+  },
+  {
+   "id": "t4-p017",
+   "huella": null,
+   "porque": "El 9 quater.4 fija una compensación de veinte días de retribuciones fijas por año, prorrateando por meses y con un máximo de doce mensualidades.",
+   "descartes": {
+    "b": "Treinta y tres días es una cifra del despido laboral; aquí son veinte y con tope.",
+    "c": "Ser fijo exige superar un proceso selectivo (art. 8).",
+    "d": "La ley prevé compensación y responsabilidades para la Administración (9 quater)."
+   },
+   "truco": "20 días por año, tope 12 meses."
+  },
+  {
+   "id": "t4-p018",
+   "huella": null,
+   "porque": "El 10.2 de la ley cántabra: los aprueba el Gobierno, previa negociación en la Mesa Sectorial, y se publican en el Boletín Oficial de Cantabria.",
+   "descartes": {
+    "b": "Se negocian siempre en la Mesa Sectorial y los aprueba el Gobierno.",
+    "c": "La Dirección Gerencia no aprueba los planes.",
+    "d": "La plantilla orgánica es otra cosa y la aprueba la Consejería (12.3)."
+   },
+   "truco": "Plan de ordenación: Mesa negocia, Gobierno aprueba."
+  },
+  {
+   "id": "t4-p019",
+   "huella": null,
+   "porque": "El 12.1 define la plantilla como una cifra máxima de efectivos estructurales; hay una por Gerencia y la aprueba la Consejería.",
+   "descartes": {
+    "b": "No es una lista de nombres, sino de efectivos y plazas.",
+    "c": "Esa es la definición de los planes de ordenación de recursos humanos (13.1 del Estatuto Marco).",
+    "d": "Hay una por cada Gerencia (12.2) y la aprueba la Consejería (12.3)."
+   },
+   "truco": "Plantilla = cifra máxima por Gerencia."
+  },
+  {
+   "id": "t4-p020",
+   "huella": null,
+   "porque": "El 14.1 exige negociación en la Mesa Sectorial y una orden de la Consejería.",
+   "descartes": {
+    "b": "El Ministerio solo aprueba el catálogo de equivalencias (15.2 del Estatuto Marco).",
+    "c": "No hace falta una ley: basta una orden.",
+    "d": "La Dirección Gerencia no crea categorías."
+   },
+   "truco": "Crea la Consejería; el Ministerio homologa."
+  },
+  {
+   "id": "t4-p021",
+   "huella": null,
+   "porque": "El 11.2 dice que el Foro Marco depende de la Comisión de Recursos Humanos del Sistema Nacional de Salud, a la que apoya y asesora.",
+   "descartes": {
+    "b": "El Consejo Interterritorial emite recomendaciones sobre coordinación (10.2), pero el Foro no depende de él.",
+    "c": "Las mesas sectoriales son de cada servicio de salud; el Foro es estatal.",
+    "d": "No tiene relación con Hacienda."
+   },
+   "truco": "Foro Marco cuelga de la Comisión de Recursos Humanos."
+  },
+  {
+   "id": "t4-p022",
+   "huella": null,
+   "porque": "El 18.c) lo recoge entre los derechos colectivos y garantiza los servicios esenciales.",
+   "descartes": {
+    "b": "Está en el 18, entre los colectivos.",
+    "c": "Se garantizan siempre los servicios esenciales.",
+    "d": "Se reconoce expresamente en el artículo 18."
+   },
+   "truco": "Huelga: colectiva y con servicios esenciales."
+  },
+  {
+   "id": "t4-p023",
+   "huella": null,
+   "porque": "El 18.1 dice que la formación es un derecho y un deber, y un instrumento de modernización y calidad.",
+   "descartes": {
+    "b": "También es deber: mantener actualizados los conocimientos (19.c del Estatuto Marco).",
+    "c": "También es derecho (17.1.c del Estatuto Marco).",
+    "d": "La ley la regula expresamente en su artículo 18."
+   },
+   "truco": "Formación: derecho y deber."
+  },
+  {
+   "id": "t4-p024",
+   "huella": null,
+   "porque": "El 17.2 extiende los derechos al temporal «en la medida en que la naturaleza del derecho lo permita».",
+   "descartes": {
+    "b": "El 17.2 sí los extiende al temporal.",
+    "c": "Los derechos inherentes a ser fijo quedan fuera (9 ter).",
+    "d": "El 17.2 habla de los derechos individuales del apartado anterior, no solo de los colectivos."
+   },
+   "truco": "Temporal: lo que su naturaleza permita."
+  },
+  {
+   "id": "t4-p025",
+   "huella": null,
+   "porque": "El 16.1 suma: los derechos del Estatuto Marco y además los propios de Cantabria, como la conciliación o la resolución extrajudicial de conflictos.",
+   "descartes": {
+    "b": "La ley cántabra no sustituye, suma («así como los siguientes»).",
+    "c": "Añade derechos propios, como la resolución extrajudicial de conflictos (16.1.f).",
+    "d": "El vínculo no es laboral; en lo no previsto se aplica la función pública (2.2)."
+   },
+   "truco": "Cantabria suma, no resta."
+  },
+  {
+   "id": "t4-p026",
+   "huella": null,
+   "porque": "El 20.1 exige tres requisitos sucesivos: superar las pruebas, el nombramiento y la incorporación en plazo.",
+   "descartes": {
+    "b": "No se puede nombrar antes de aprobar.",
+    "c": "El nombramiento es imprescindible.",
+    "d": "El periodo de prueba de este tipo es del personal temporal (33.3); para el fijo los requisitos son los tres del 20.1."
+   },
+   "truco": "Aprobar, ser nombrado, incorporarse."
+  },
+  {
+   "id": "t4-p027",
+   "huella": null,
+   "porque": "El 22.1.b) atribuye el nombramiento a la persona titular de la Consejería, que también convoca y resuelve las pruebas (5.2.d).",
+   "descartes": {
+    "b": "La Dirección Gerencia nombra y cesa al personal temporal (5.3.m), no al fijo.",
+    "c": "El Gobierno aprueba la oferta, no los nombramientos.",
+    "d": "El tribunal establece la relación de aprobados; no nombra."
+   },
+   "truco": "Fijo: Consejería. Temporal: Gerencia."
+  },
+  {
+   "id": "t4-p028",
+   "huella": null,
+   "porque": "El 20.3 solo hace decaer el derecho en ese concreto proceso selectivo.",
+   "descartes": {
+    "b": "El efecto se limita a ese proceso.",
+    "c": "No es una sanción: todavía no es estatutario fijo.",
+    "d": "Sin incorporación no se completa la adquisición (20.1)."
+   },
+   "truco": "No te incorporas: pierdes ese proceso."
+  },
+  {
+   "id": "t4-p029",
+   "huella": null,
+   "porque": "El 23.1 fija el ámbito en el Servicio Cántabro de Salud, sin perjuicio del derecho a la movilidad al resto de servicios de salud.",
+   "descartes": {
+    "b": "El centro es donde está la plaza, no el ámbito del nombramiento.",
+    "c": "El Área tampoco es el ámbito del nombramiento.",
+    "d": "Al resto del Sistema Nacional de Salud se llega por movilidad voluntaria, no por el nombramiento."
+   },
+   "truco": "Te nombra el Servicio, no el centro."
+  },
+  {
+   "id": "t4-p030",
+   "huella": null,
+   "porque": "El 21 enumera seis causas: renuncia, nacionalidad, separación firme, inhabilitación, jubilación e incapacidad permanente. La excedencia no está.",
+   "descartes": {
+    "b": "La renuncia es la primera causa del artículo 21.",
+    "c": "La jubilación es causa de pérdida (21.e).",
+    "d": "La separación firme es causa de pérdida (21.c y 24)."
+   },
+   "truco": "Seis causas; las situaciones no hacen perder la condición."
+  },
+  {
+   "id": "t4-p031",
+   "huella": null,
+   "porque": "La renuncia se pide con 15 días de antelación (22.1) y no impide volver a ser estatutario (22.2).",
+   "descartes": {
+    "b": "El 22.2 dice lo contrario: no inhabilita.",
+    "c": "El plazo mínimo es de 15 días.",
+    "d": "No se acepta en ese plazo si hay expediente disciplinario o auto de procesamiento o de apertura de juicio oral."
+   },
+   "truco": "Renuncia: 15 días y puedes volver."
+  },
+  {
+   "id": "t4-p032",
+   "huella": null,
+   "porque": "El 25 exige que la inhabilitación especial para la profesión exceda de seis años.",
+   "descartes": {
+    "b": "Eso vale para la absoluta firme, no para la especial para la profesión.",
+    "c": "El umbral es de seis años.",
+    "d": "La especial también la produce, si pasa de seis años o si afecta al nombramiento."
+   },
+   "truco": "Especial para la profesión: más de 6 años."
+  },
+  {
+   "id": "t4-p033",
+   "huella": null,
+   "porque": "El 24.2 fija la forzosa a los 65 y permite la prolongación voluntaria por periodos anuales hasta los 70.",
+   "descartes": {
+    "b": "La forzosa es a los 65.",
+    "c": "La prolongación voluntaria está prevista.",
+    "d": "Los 70 son el máximo de la prolongación, no la edad forzosa."
+   },
+   "truco": "65 forzosa; hasta 70, año a año."
+  },
+  {
+   "id": "t4-p034",
+   "huella": null,
+   "porque": "Solo los tres grados del 27: total, absoluta y gran invalidez.",
+   "descartes": {
+    "b": "La incapacidad temporal mantiene en servicio activo (63.3).",
+    "c": "La parcial no está entre los grados del 27.",
+    "d": "La incapacidad temporal no hace perder la condición."
+   },
+   "truco": "Total, absoluta o gran invalidez."
+  },
+  {
+   "id": "t4-p035",
+   "huella": null,
+   "porque": "El 25.1 permite recuperar la condición si desaparece la causa o si adquiere otra nacionalidad que dé derecho de acceso.",
+   "descartes": {
+    "b": "Basta una nacionalidad que dé derecho de acceso, no necesariamente la española.",
+    "c": "La ley prevé expresamente la recuperación.",
+    "d": "El plazo de dos años es el de la revisión de la incapacidad (25.3), no el de la nacionalidad."
+   },
+   "truco": "Nacionalidad: vuelve la causa o llega otra válida."
+  },
+  {
+   "id": "t4-p036",
+   "huella": null,
+   "porque": "Solo si la revisión llega dentro de los dos años hay derecho a la misma categoría y Área (25.3). En los demás casos, la recuperación supone la excedencia voluntaria y el reingreso sin tiempo mínimo (25.5).",
+   "descartes": {
+    "b": "Eso solo pasa si la revisión llega en los dos años siguientes.",
+    "c": "La revisión de la incapacidad sí permite recuperar la condición (25.2).",
+    "d": "No vuelve directamente al servicio activo: pasa a excedencia voluntaria."
+   },
+   "truco": "Recuperas la condición, no la plaza."
+  }
+ ]
+}

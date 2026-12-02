@@ -162,6 +162,126 @@ window.SOCRATICO = Object.assign(window.SOCRATICO || {}, { temas: {
    }
   ]
  },
+ "4": {
+  "titulo": "Estatuto Marco y personal estatutario de Cantabria (I)",
+  "fichero": "data/socratico/t04.js",
+  "subdestrezas": [
+   {
+    "id": "t4-normas",
+    "nombre": "Objeto, ámbito y principios de las dos leyes",
+    "objetivo": "Decir qué tipo de relación regulan el Estatuto Marco y la ley de Cantabria (funcionarial especial), qué se aplica en lo no previsto y a quién no se aplica la ley cántabra.",
+    "preguntas": 4
+   },
+   {
+    "id": "t4-organos",
+    "nombre": "Órganos competentes en Cantabria",
+    "objetivo": "Saber qué decide el Gobierno (oferta de empleo, planes de ordenación, separación del servicio), qué la Consejería y qué la Dirección Gerencia del Servicio Cántabro de Salud.",
+    "preguntas": 4
+   },
+   {
+    "id": "t4-clasificacion",
+    "nombre": "Clasificación del personal estatutario",
+    "objetivo": "Usar los tres criterios (función, título y nombramiento) y dar las divisiones del personal sanitario y de gestión y servicios. Cayó en 2023 y 2024.",
+    "preguntas": 7
+   },
+   {
+    "id": "t4-temporal",
+    "nombre": "Personal fijo, interino y sustituto",
+    "objetivo": "Distinguir fijo, interino y sustituto, con los plazos máximos de cada nombramiento temporal y la compensación si se superan.",
+    "preguntas": 4
+   },
+   {
+    "id": "t4-planificacion",
+    "nombre": "Planificación y ordenación del personal",
+    "objetivo": "Saber qué son los planes de ordenación de recursos humanos y las plantillas orgánicas, quién los aprueba y cómo se crean las categorías.",
+    "preguntas": 4
+   },
+   {
+    "id": "t4-derechos",
+    "nombre": "Derechos y deberes",
+    "objetivo": "Separar derechos individuales y colectivos, ver qué añade la ley de Cantabria y qué derechos tiene el personal temporal.",
+    "preguntas": 4
+   },
+   {
+    "id": "t4-adquisicion",
+    "nombre": "Adquisición de la condición de fijo",
+    "objetivo": "Ordenar los tres requisitos sucesivos, decir quién nombra en Cantabria y qué pasa si no te incorporas a tiempo.",
+    "preguntas": 4
+   },
+   {
+    "id": "t4-perdida",
+    "nombre": "Pérdida y recuperación de la condición de fijo",
+    "objetivo": "Enumerar las seis causas de pérdida con sus matices (renuncia, inhabilitación, jubilación, incapacidad) y cómo se recupera la condición. Cayó en 2024.",
+    "preguntas": 8
+   }
+  ]
+ },
+ "5": {
+  "titulo": "Estatuto Marco y personal estatutario de Cantabria (II)",
+  "fichero": "data/socratico/t05.js",
+  "subdestrezas": [
+   {
+    "id": "t5-seleccion",
+    "nombre": "Selección: principios, sistemas y órganos",
+    "objetivo": "Decir que el sistema general es el concurso-oposición, reconocer los principios propios de Cantabria (27.2), la composición de los tribunales y el cupo de discapacidad. Cayó en 2023 y 2024.",
+    "preguntas": 6
+   },
+   {
+    "id": "t5-promocion",
+    "nombre": "Promoción interna y promoción interna temporal",
+    "objetivo": "Saber a qué categorías se promociona, con cuántos años de fijo, y qué se cobra y qué no se consolida en la promoción interna temporal.",
+    "preguntas": 3
+   },
+   {
+    "id": "t5-movilidad",
+    "nombre": "Movilidad: concurso de traslados y comisión de servicios",
+    "objetivo": "Dar el contenido mínimo de la convocatoria del concurso de traslados, los plazos de toma de posesión y el régimen de la comisión de servicios. Cayó en 2023.",
+    "preguntas": 5
+   },
+   {
+    "id": "t5-carrera",
+    "nombre": "Carrera profesional",
+    "objetivo": "Dar los cuatro grados con sus años (5, 10, 15 y 22) y las notas del sistema de carrera. Cayó en 2024.",
+    "preguntas": 3
+   },
+   {
+    "id": "t5-retribuciones",
+    "nombre": "Retribuciones",
+    "objetivo": "Separar básicas (sueldo y trienios) de complementarias y pagas extraordinarias, y saber qué retribuye cada complemento. Cayó en 2024.",
+    "preguntas": 4
+   },
+   {
+    "id": "t5-jornada",
+    "nombre": "Jornada, descansos, vacaciones y permisos",
+    "objetivo": "Manejar las cifras del Estatuto Marco: 48 horas de promedio, 12 horas de descanso entre jornadas, 30 días naturales de vacaciones y 75 % de tope para la jornada parcial.",
+    "preguntas": 4
+   },
+   {
+    "id": "t5-situaciones",
+    "nombre": "Situaciones: servicios especiales y sector público",
+    "objetivo": "Saber cuándo se pasa a servicios especiales y cuándo a excedencia por prestar servicios en el sector público, con sus efectos. Cayó en 2023 y 2026.",
+    "preguntas": 5
+   },
+   {
+    "id": "t5-excedencias",
+    "nombre": "Excedencias, expectativa de destino y reingreso",
+    "objetivo": "Dar los plazos y efectos de la excedencia por cuidado de familiares (3 años, reserva, cómputo), voluntaria, por violencia de género y forzosa. Cayó dos veces en 2024.",
+    "preguntas": 7
+   },
+   {
+    "id": "t5-disciplinario",
+    "nombre": "Régimen disciplinario",
+    "objetivo": "Clasificar faltas, dar los plazos de prescripción de la ley de Cantabria y los efectos de la separación y la suspensión. Cayó tres veces en 2023.",
+    "preguntas": 7
+   },
+   {
+    "id": "t5-negociacion",
+    "nombre": "Incompatibilidades, representación y negociación",
+    "objetivo": "Saber quién está en la Mesa Sectorial, distinguir pactos de acuerdos, qué pasa si no hay acuerdo y las normas específicas de incompatibilidad del personal directivo.",
+    "preguntas": 3
+   }
+  ]
+ },
  "6": {
   "titulo": "Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres",
   "fichero": "data/socratico/t06.js",
