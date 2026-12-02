@@ -204,8 +204,11 @@
      "pista": "Un folio del quirófano y un folio de admisión, ¿suponen distinto riesgo?",
      "tras": "Se clasifica por lo que es y el riesgo que tiene, no por el sitio.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     },
     {
@@ -215,18 +218,24 @@
      "pista": "¿Ha tocado sangre o fluidos ese envoltorio?",
      "tras": "Sin contacto con fluidos ni riesgo especial, el envoltorio es asimilable a urbano aunque salga del quirófano.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     }
    ],
    "leccion": {
-    "texto": "El grupo depende de la naturaleza del residuo y de su riesgo (biológico, químico, citotóxico, radiactivo), no del servicio donde se genera. En quirófano también hay residuos asimilables a urbanos, y en una planta normal puede haber biosanitarios especiales.",
+    "texto": "El grupo depende de la naturaleza del residuo y de su riesgo (biológico, químico, citotóxico, radiactivo), no del servicio donde se genera. En quirófano también hay residuos asimilables a urbanos, y en una planta normal puede haber biosanitarios especiales. En Cantabria, el Decreto 68/2010 (art. 3) reúne los residuos sanitarios en dos grupos: Grupo I, residuos específicos sin riesgo, y Grupo II, residuos específicos de riesgo (infecciosos y cortopunzantes, citotóxicos y citostáticos, químicos peligrosos y con mercurio).",
     "truco": "Mira el residuo, no la puerta del servicio.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     ]
    }
@@ -249,8 +258,11 @@
      "pista": "Piensa en el riesgo real: ¿transmite lo mismo una tirita usada que un tubo de sangre?",
      "tras": "El grupo de riesgo lo forman los residuos con capacidad real de transmitir una infección.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     },
     {
@@ -260,18 +272,24 @@
      "pista": "¿Tiene esa gasa líquido que gotee o un microorganismo de riesgo?",
      "tras": "Lo manchado sin riesgo especial va con los no específicos; lo que puede contagiar, con los de riesgo. Comprueba el criterio del protocolo de tu hospital.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     }
    ],
    "leccion": {
-    "texto": "Los residuos biosanitarios especiales son los que pueden transmitir una infección: objetos cortantes y punzantes, sangre y hemoderivados líquidos, residuos de pacientes con infecciones de riesgo, cultivos y material de laboratorio contaminado, restos anatómicos pequeños. Las curas y apósitos poco manchados se tratan como residuos sanitarios no específicos.",
+    "texto": "Los residuos biosanitarios especiales son los que pueden transmitir una infección: objetos cortantes y punzantes, sangre y hemoderivados líquidos, residuos de pacientes con infecciones de riesgo, cultivos y material de laboratorio contaminado, restos anatómicos pequeños. Las curas y apósitos poco manchados se tratan como residuos sanitarios no específicos. El Decreto 68/2010 de Cantabria los pone en el Grupo I (sin riesgo): vendajes, sondas, gasas, guantes, pañales y bolsas de sangre vacías o con menos de 100 ml.",
     "truco": "La pregunta es: ¿puede contagiar?",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     ]
    }
@@ -526,8 +544,11 @@
      "pista": "¿Qué le hace una aguja a una bolsa de plástico?",
      "tras": "Una aguja atraviesa una bolsa. Por eso va en contenedor rígido imperforable.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     },
     {
@@ -537,8 +558,11 @@
      "pista": "¿En qué momento ocurren muchos pinchazos accidentales?",
      "tras": "Reencapuchar es una causa clásica de pinchazos: se tira directa al contenedor.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     },
     {
@@ -553,8 +577,11 @@
      "pista": "¿Qué daño pueden hacer al envase?",
      "tras": "Rígido e imperforable: lo que corta o pincha no puede salir.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     }
    ],
@@ -563,8 +590,11 @@
     "truco": "Lo que pincha, a lo rígido.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     ]
    }
@@ -585,10 +615,13 @@
      ],
      "correcta": 0,
      "pista": "¿Qué color se usa para avisar de peligro?",
-     "tras": "El rojo avisa del riesgo biológico; la negra queda para lo que no tiene riesgo.",
+     "tras": "El rojo avisa del riesgo biológico (Decreto 68/2010, art. 8); la negra queda para la basura corriente.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     },
     {
@@ -596,20 +629,26 @@
      "afirmacion": "El color de bolsas y contenedores no lo fija una ley estatal: lo establece cada comunidad o cada centro en su protocolo.",
      "correcta": true,
      "pista": "¿Has visto colores distintos en hospitales de distintas comunidades?",
-     "tras": "Por eso conviene conocer el protocolo del propio servicio de salud.",
+     "tras": "En Cantabria los fija el Decreto 68/2010: rojo para el riesgo infeccioso y amarillo para el Grupo I.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     }
    ],
    "leccion": {
-    "texto": "En las preguntas del Servicio Cántabro de Salud, los residuos sanitarios peligrosos con posibilidad de contaminación van en bolsas o contenedores rojos, los citostáticos en contenedores azules y los asimilables a urbanos en bolsas negras o de color neutro. Los colores los fija cada protocolo, así que hay que estudiarlos con el del propio servicio.",
-    "truco": "Rojo, riesgo biológico; azul, citostáticos; negro, lo de casa.",
+    "texto": "El Decreto 68/2010 de Cantabria fija dos colores: bolsa roja (galga 400) o recipiente rígido para los residuos de riesgo infeccioso del Grupo II (art. 8) y bolsa amarilla (galga 200) para el Grupo I, sin riesgo (art. 7). Los citostáticos van en recipientes rígidos de un solo uso con el anagrama de citotóxico: el decreto no les pone color, y la plantilla del SCS de 2023 dio por bueno que suelen ser azules. Lo asimilable a urbano (papel, restos de comida) queda fuera del decreto y va a la bolsa de basura corriente, negra.",
+    "truco": "Rojo, riesgo; amarillo, sanitario sin riesgo; azul, citostáticos; negro, lo de casa.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     ]
    }
@@ -632,8 +671,11 @@
      "pista": "Esa pregunta pedía la afirmación incorrecta, y el color no era la falsa.",
      "tras": "Para el tribunal del SCS, los contenedores de citostáticos suelen ser azules.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     },
     {
@@ -643,18 +685,24 @@
      "pista": "El color cambia de un sitio a otro; ¿qué es lo que no cambia?",
      "tras": "Color según protocolo; rigidez, cierre y etiqueta, siempre.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (manipulación de citostáticos: tema de citostáticos de la bibliografía oficial y NTP 740 del INSST)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     }
    ],
    "leccion": {
-    "texto": "En el SCS los contenedores de citostáticos suelen ser azules, rígidos, de un solo uso, con cierre hermético y la señal de citotóxico. El color depende del protocolo; lo que no cambia es que van separados y se incineran.",
+    "texto": "Según la plantilla del SCS de 2023, los contenedores de citostáticos suelen ser azules. El Decreto 68/2010 de Cantabria (art. 8.3) no les pone color: pide recipientes rígidos, de un solo uso, resistentes, impermeables e imperforables, con cierre hermético y el anagrama de citotóxico. En Cantabria el amarillo es el color de las bolsas del Grupo I, sin riesgo. Van separados y se incineran.",
     "truco": "Citostático, azul y a incinerar.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      },
      {
       "tipo": "guia",
@@ -684,8 +732,11 @@
      "pista": "Piensa en lo que protege a quien lo manipula y lo transporta.",
      "tras": "Lo que protege es que no se rompa, no gotee y no se abra.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     },
     {
@@ -695,18 +746,24 @@
      "pista": "¿Se degrada un contenedor en las horas que tarda en llegar al gestor?",
      "tras": "La seguridad viene del cierre, la resistencia y el solo uso, no de que dure siglos.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     }
    ],
    "leccion": {
-    "texto": "A los envases de residuos de riesgo se les exige ser de un solo uso, estancos, resistentes (a la perforación si son para cortantes), con cierre hermético y definitivo, e identificados con su señal. «Opaco y no biodegradable» no es la definición que se pide.",
+    "texto": "A los envases de residuos de riesgo se les exige ser de un solo uso, estancos, resistentes (a la perforación si son para cortantes), con cierre hermético y definitivo, e identificados con su señal. El Decreto 68/2010 de Cantabria (art. 8) pide además que las bolsas y recipientes sean opacos y asépticos por fuera; lo que no pide es que sean «no biodegradables». Por eso «opacos y no biodegradables» no vale como definición, y la plantilla del SCS de 2023 lo dio por incorrecto.",
     "truco": "Un solo uso, estanco, resistente, cerrado.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     ]
    }
@@ -727,10 +784,13 @@
      ],
      "correcta": 0,
      "pista": "¿Desaparece el riesgo biológico por meterlo en un contenedor?",
-     "tras": "El contenedor protege durante el transporte; el riesgo se elimina con incineración o esterilización en autoclave.",
+     "tras": "El contenedor protege durante el transporte; el riesgo se elimina con «la incineración o el autoclave» (Decreto 68/2010, art. 17.1).",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     },
     {
@@ -740,8 +800,11 @@
      "pista": "¿Qué queda de peligroso tras esterilizar?",
      "tras": "La esterilización elimina el riesgo biológico; después ya se gestionan como residuo no peligroso.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     }
    ],
@@ -750,8 +813,11 @@
     "truco": "Primero se quita el riesgo, después se tira.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     ]
    }
@@ -814,8 +880,11 @@
      "pista": "¿Qué pasa con un residuo biológico que se queda semanas en un cuarto?",
      "tras": "La norma limita el tiempo y fija condiciones del almacén (ventilado, señalizado, de acceso restringido).",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     },
     {
@@ -830,18 +899,24 @@
      "pista": "¿Puede cualquiera transportar residuos de riesgo?",
      "tras": "Solo un gestor autorizado puede transportarlos y tratarlos.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     }
    ],
    "leccion": {
-    "texto": "Los residuos peligrosos se guardan en un almacén final del centro, señalizado, ventilado y de acceso restringido, durante un tiempo máximo que fija la norma. Los recoge un gestor autorizado, no el servicio municipal. Comprueba los plazos exactos en el Decreto 68/2010.",
+    "texto": "Los residuos peligrosos se guardan en un almacén final del centro, señalizado, ventilado y de acceso restringido, durante un tiempo máximo que fija la norma. Los recoge un gestor autorizado, no el servicio municipal. En Cantabria, el Decreto 68/2010 (art. 8) limita el almacenamiento de los residuos de riesgo infeccioso en el centro a 72 horas, o a una semana si se guardan refrigerados por debajo de 4 °C.",
     "truco": "Almacén con condiciones, tiempo con límite, gestor autorizado.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+      "tipo": "guia",
+      "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+      "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+      "fecha": "2010-10-21",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
      }
     ]
    }
@@ -1253,7 +1328,7 @@
     }
    ],
    "leccion": {
-    "texto": "Los pacientes tratados con citostáticos eliminan parte del fármaco por orina, heces, vómitos y sudor durante los días siguientes (suele hablarse de al menos 48 horas, más en algunos fármacos). Al manipular excretas y ropa manchada se usan guantes y bata y se evitan salpicaduras.",
+    "texto": "Los pacientes tratados con citostáticos eliminan parte del fármaco por orina, heces, vómitos y sudor durante los días siguientes (suele hablarse de al menos 48 horas, más en algunos fármacos; el plazo exacto depende del fármaco y del protocolo). Al manipular excretas y ropa manchada se usan guantes y bata y se evitan salpicaduras.",
     "truco": "El fármaco sale del paciente: protégete de sus excretas.",
     "fuentes": [
      {
@@ -1797,10 +1872,13 @@
    "id": "t13-r04",
    "subdestreza": "t13-envases",
    "pregunta": "Según las preguntas del SCS, ¿de qué color son los envases de residuos con riesgo de contaminación y los de citostáticos?",
-   "respuesta": "Rojos los de riesgo biológico y azules los de citostáticos.",
+   "respuesta": "Rojos los de riesgo biológico (Decreto 68/2010 de Cantabria, art. 8) y azules los de citostáticos (plantilla del SCS de 2023; el decreto no fija su color). Las bolsas amarillas son las del Grupo I, sin riesgo.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+    "tipo": "guia",
+    "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+    "fecha": "2010-10-21",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
    }
   },
   {
@@ -1809,8 +1887,11 @@
    "pregunta": "¿Qué tratamiento final pueden recibir los cortantes y punzantes?",
    "respuesta": "Incineración o esterilización en autoclave; después, vertedero como residuo no peligroso.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+    "tipo": "guia",
+    "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+    "fecha": "2010-10-21",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
    }
   },
   {
@@ -1881,6 +1962,19 @@
     "tipo": "propio",
     "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
    }
+  },
+  {
+   "id": "t13-r20",
+   "subdestreza": "t13-concepto",
+   "pregunta": "¿En cuántos grupos clasifica los residuos sanitarios el Decreto 68/2010 de Cantabria, y de qué color es la bolsa de cada uno?",
+   "respuesta": "En dos. Grupo I, residuos específicos sin riesgo: bolsa amarilla. Grupo II, residuos específicos de riesgo: bolsa roja o recipiente rígido para los infecciosos y cortopunzantes; recipientes rígidos señalizados para citotóxicos, químicos y mercurio.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+    "fecha": "2010-10-21",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
+   }
   }
  ],
  "objeciones": [
@@ -1915,13 +2009,16 @@
     "afirmacion": "Los colores los fija cada comunidad o centro en su protocolo; en el examen del SCS se pregunta por el criterio del SCS.",
     "correcta": true,
     "pista": "¿Hay una ley estatal que diga el color de cada bolsa?",
-    "tras": "No hay color único en España; para el examen, el del SCS.",
+    "tras": "No hay color único en España. En Cantabria: rojo para el riesgo infeccioso y amarillo para el Grupo I (Decreto 68/2010, arts. 7 y 8).",
     "fuente": {
-     "tipo": "propio",
-     "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+     "tipo": "guia",
+     "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+     "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+     "fecha": "2010-10-21",
+     "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
     }
    },
-   "cierre": "No está mal: es otro protocolo. Para el examen, estudia el del Servicio Cántabro de Salud."
+   "cierre": "No está mal: es otra norma. En Cantabria, el Decreto 68/2010 pone en bolsa roja lo de riesgo infeccioso y en bolsa amarilla el Grupo I, que no tiene riesgo."
   },
   {
    "id": "t13-o03",

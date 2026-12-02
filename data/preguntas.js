@@ -106,7 +106,6 @@ window.BANCO = {
   "LPRL": "Ley 31/1995, de Prevención de Riesgos Laborales",
   "AMSL": "Acuerdo Marco de salud laboral del Servicio Cántabro de Salud",
   "LAP": "Ley 41/2002, de autonomía del paciente",
-  "LVGCAN": "Ley de Cantabria 13/2007, contra la violencia de género",
   "LOVG": "LO 1/2004, de Medidas de Protección Integral contra la Violencia de Género",
   "LVMCAN": "Ley de Cantabria 1/2004, integral para la prevención de la violencia contra las mujeres",
   "LGSS": "Texto refundido de la Ley General de la Seguridad Social (RDL 8/2015)",
@@ -1448,6 +1447,45 @@ window.BANCO = {
     "a": "t13-envase-no-hermetico",
     "b": "t13-cierre-dificil",
     "c": "t13-opaco-biodegradable"
+   },
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "El Decreto 68/2010 de Cantabria (art. 8) sí exige que las bolsas y recipientes de residuos de riesgo sean opacos, además de un solo uso, estancos, resistentes y con cierre hermético. Lo que no exige es que sean «no biodegradables», y por eso la opción completa no es correcta.",
+    "norma": "Decreto 68/2010 de Cantabria"
+   }
+  },
+  {
+   "id": "scs-2023-043",
+   "tema": "",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Según el plan de residuos de Cantabria 2017/2023, ¿en cuántos grupos se clasifican los residuos sanitarios?",
+   "opciones": {
+    "a": "I grupo.",
+    "b": "II grupos.",
+    "c": "III grupos.",
+    "d": "IV grupos."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/348/1681382631-PLANTILLA%20TCAE.pdf"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "oficial": {
+    "examen": "scs-2023",
+    "numero": 43,
+    "reserva": false
+   },
+   "subdestreza": "t13-concepto",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "El enunciado cita el Plan de Residuos de Cantabria 2017-2023, que ya ha caducado, pero la respuesta sigue valiendo: el Decreto 68/2010, vigente, clasifica los residuos sanitarios en dos grupos (Grupo I, específicos sin riesgo, y Grupo II, específicos de riesgo).",
+    "norma": "Decreto 68/2010 de Cantabria, art. 3"
    }
   },
   {
@@ -2107,6 +2145,11 @@ window.BANCO = {
    "subdestreza": "t17-zonas",
    "ideas": {
     "c": "t17-bastoncillo-dentro"
+   },
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "La plantilla da la limpieza del ángulo externo al lagrimal. Los manuales de procedimientos consultados (H. U. Virgen del Rocío, higiene de ojos) y la plantilla del SCS de 2026 (pregunta 146) dicen lo contrario: del ángulo interno hacia el externo, con una gasa para cada ojo. Se conserva la respuesta oficial, pero conviene aprender el sentido interno-externo."
    }
   },
   {
@@ -7468,6 +7511,11 @@ window.BANCO = {
     "a": "t26-ovace-rcp-ya",
     "c": "t26-ovace-rcp-ya",
     "d": "t26-ovace-remedios"
+   },
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "Las guías ERC 2025 de primeros auxilios empiezan por animar a toser y, si la tos no es eficaz, por hasta 5 golpes en la espalda; las compresiones abdominales (Heimlich) van después, alternando 5 y 5."
    }
   },
   {
@@ -8377,7 +8425,12 @@ window.BANCO = {
     "numero": 8,
     "reserva": true
    },
-   "subdestreza": "t26-rcp"
+   "subdestreza": "t26-rcp",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "La opción que habla de «ausencia de respiración y pulso» está desfasada: las guías ERC 2025 piden empezar la RCP si la persona no responde y no respira con normalidad, sin buscar el pulso. La respuesta marcada como incorrecta por la plantilla sigue siendo la misma."
+   }
   },
   {
    "id": "scs-2024-r09",
@@ -9854,6 +9907,11 @@ window.BANCO = {
    "ideas": {
     "a": "t16-aislamiento-esteril",
     "b": "t16-aislamiento-por-gravedad"
+   },
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "La mascarilla quirúrgica del personal corresponde al aislamiento respiratorio clásico, por gotas. En las enfermedades de transmisión aérea, como la tuberculosis pulmonar, los CDC piden al personal protección respiratoria N95 (equivale a FFP2) y reservan la quirúrgica para el paciente cuando sale de la habitación."
    }
   },
   {
@@ -17441,7 +17499,7 @@ window.BANCO = {
     "titulo": "Cartera común básica de servicios del SNS: programas de cribado poblacional de cáncer (Orden SSI/2065/2014)",
     "organismo": "Ministerio de Sanidad",
     "fecha": "2014",
-    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/home.htm"
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoCancer/home.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -17456,7 +17514,7 @@ window.BANCO = {
     "descartes": {
      "a": "Mama sí: mamografía bienal de 50 a 69 años.",
      "b": "Cérvix sí: mujeres de 25 a 65.",
-     "d": "Colorrectal sí: sangre oculta en heces de 50 a 69."
+     "d": "Colorrectal sí: sangre oculta en heces de 50 a 69 (la ampliación de 2026 llega a 74)."
     },
     "truco": "Mama, cuello y colon. Próstata, no."
    }
@@ -17552,7 +17610,7 @@ window.BANCO = {
     "titulo": "Cartera común básica de servicios del SNS: programas de cribado poblacional de cáncer (Orden SSI/2065/2014)",
     "organismo": "Ministerio de Sanidad",
     "fecha": "2014",
-    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/home.htm"
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoCancer/home.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -21618,8 +21676,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Un solo uso y cierre hermético, fácil y definitivo.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+    "tipo": "guia",
+    "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+    "fecha": "2010-10-21",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -21654,8 +21715,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Sin reencapuchar, en contenedor rígido.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+    "tipo": "guia",
+    "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+    "fecha": "2010-10-21",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -21690,8 +21754,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Rojo para el riesgo biológico, según el criterio del SCS.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+    "tipo": "guia",
+    "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+    "fecha": "2010-10-21",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -21702,7 +21769,7 @@ window.BANCO = {
     "d": "t13-envase-no-hermetico"
    },
    "leccion": {
-    "porque": "En las preguntas del SCS, el rojo identifica los residuos con riesgo de contaminación biológica; el azul queda para citostáticos y el negro para lo asimilable a urbano.",
+    "porque": "El Decreto 68/2010 de Cantabria pone en bolsa roja los residuos de riesgo infeccioso (art. 8) y en amarilla los del Grupo I, sin riesgo (art. 7). El azul queda para citostáticos, según la plantilla del SCS, y el negro para la basura corriente.",
     "descartes": {
      "b": "La negra es para lo que no tiene riesgo.",
      "c": "El azul suele reservarse para los citostáticos.",
@@ -21740,7 +21807,7 @@ window.BANCO = {
    "leccion": {
     "porque": "En el SCS los contenedores de citostáticos suelen ser azules. Lo que no cambia en ningún sitio: rígidos, de un solo uso y con la señal de citotóxico.",
     "descartes": {
-     "b": "El amarillo se usa en otros sitios; en el SCS los de citostáticos suelen ser azules.",
+     "b": "En Cantabria el amarillo es la bolsa del Grupo I, sin riesgo; los de citostáticos suelen ser azules según la plantilla del SCS.",
      "c": "La negra es para residuos sin riesgo.",
      "d": "Son de un solo uso."
     },
@@ -21762,8 +21829,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Incineración o esterilización en autoclave.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+    "tipo": "guia",
+    "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+    "fecha": "2010-10-21",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -22513,7 +22583,7 @@ window.BANCO = {
     "titulo": "Estudio Nacional sobre los Efectos Adversos ligados a la Hospitalización. ENEAS 2005",
     "organismo": "Ministerio de Sanidad y Consumo",
     "fecha": "2006",
-    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/proyectos/financiacionEstudios/estudiosEpidemiologicos/eneas.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -22552,7 +22622,7 @@ window.BANCO = {
     "titulo": "Estudio Nacional sobre los Efectos Adversos ligados a la Hospitalización. ENEAS 2005",
     "organismo": "Ministerio de Sanidad y Consumo",
     "fecha": "2006",
-    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/proyectos/financiacionEstudios/estudiosEpidemiologicos/eneas.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -22591,7 +22661,7 @@ window.BANCO = {
     "titulo": "SiNASP. Sistema de Notificación y Aprendizaje para la Seguridad del Paciente",
     "organismo": "Ministerio de Sanidad",
     "fecha": "2010",
-    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/proyectos/financiacionEstudios/sistemasInformacionNotificacion/incidentesEASNS/sinasp.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -22630,7 +22700,7 @@ window.BANCO = {
     "titulo": "SiNASP. Sistema de Notificación y Aprendizaje para la Seguridad del Paciente",
     "organismo": "Ministerio de Sanidad",
     "fecha": "2010",
-    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/proyectos/financiacionEstudios/sistemasInformacionNotificacion/incidentesEASNS/sinasp.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -22669,7 +22739,7 @@ window.BANCO = {
     "titulo": "SiNASP. Sistema de Notificación y Aprendizaje para la Seguridad del Paciente",
     "organismo": "Ministerio de Sanidad",
     "fecha": "2010",
-    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/proyectos/financiacionEstudios/sistemasInformacionNotificacion/incidentesEASNS/sinasp.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -22708,7 +22778,7 @@ window.BANCO = {
     "titulo": "SiNASP. Sistema de Notificación y Aprendizaje para la Seguridad del Paciente",
     "organismo": "Ministerio de Sanidad",
     "fecha": "2010",
-    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/proyectos/financiacionEstudios/sistemasInformacionNotificacion/incidentesEASNS/sinasp.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -22900,7 +22970,7 @@ window.BANCO = {
     "titulo": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Período 2015-2020",
     "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
     "fecha": "2016",
-    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/informacion/publicaciones/2026/home.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -22939,7 +23009,7 @@ window.BANCO = {
     "titulo": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Período 2015-2020",
     "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
     "fecha": "2016",
-    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/informacion/publicaciones/2026/home.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -22950,13 +23020,13 @@ window.BANCO = {
     "d": "t14-estrategia-lineas"
    },
    "leccion": {
-    "porque": "La participación de pacientes y ciudadanos es una de sus seis líneas.",
+    "porque": "La participación de pacientes y ciudadanos es una de sus seis líneas, y sigue siéndolo en la Estrategia 2025-2035, que tiene siete.",
     "descartes": {
      "b": "La estrategia promueve una cultura no punitiva.",
      "c": "La notificación es solo una parte de una de sus seis líneas.",
      "d": "El gasto no es una línea de la estrategia."
     },
-    "truco": "Seis líneas: cultura, prácticas, notificación, pacientes, investigación, internacional."
+    "truco": "Seis líneas en 2015-2020: cultura, prácticas, notificación, pacientes, investigación, internacional. En 2025-2035, siete: se añade «todos los ámbitos asistenciales»."
    }
   },
   {
@@ -23017,7 +23087,7 @@ window.BANCO = {
     "titulo": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Período 2015-2020",
     "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
     "fecha": "2016",
-    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/informacion/publicaciones/2026/home.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -23605,7 +23675,7 @@ window.BANCO = {
     "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
     "organismo": "Centers for Disease Control and Prevention (HICPAC)",
     "fecha": "2008",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -23644,7 +23714,7 @@ window.BANCO = {
     "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
     "organismo": "Centers for Disease Control and Prevention (HICPAC)",
     "fecha": "2008",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -23755,7 +23825,7 @@ window.BANCO = {
     "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
     "organismo": "Centers for Disease Control and Prevention (HICPAC)",
     "fecha": "2008",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -23989,7 +24059,7 @@ window.BANCO = {
     "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
     "organismo": "Centers for Disease Control and Prevention (HICPAC)",
     "fecha": "2008",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -24028,7 +24098,7 @@ window.BANCO = {
     "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
     "organismo": "Centers for Disease Control and Prevention (HICPAC)",
     "fecha": "2008",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -24106,7 +24176,7 @@ window.BANCO = {
     "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
     "organismo": "Centers for Disease Control and Prevention (HICPAC)",
     "fecha": "2008",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -24661,7 +24731,7 @@ window.BANCO = {
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -24700,7 +24770,7 @@ window.BANCO = {
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -24739,7 +24809,7 @@ window.BANCO = {
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -24849,8 +24919,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Hepatitis A: transmisión fecal-oral, aislamiento entérico.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de las medidas de aislamiento (clasificación clásica de los aislamientos)."
+    "tipo": "guia",
+    "titulo": "Guideline for Isolation Precautions, Appendix A: Type and Duration of Precautions Recommended for Selected Infections and Conditions",
+    "organismo": "Centers for Disease Control and Prevention (CDC)",
+    "fecha": "2007, con actualizaciones; consultado el 2 de diciembre de 2026",
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -24889,7 +24962,7 @@ window.BANCO = {
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -24964,7 +25037,7 @@ window.BANCO = {
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -25003,7 +25076,7 @@ window.BANCO = {
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -25042,7 +25115,7 @@ window.BANCO = {
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -34695,8 +34768,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "No responde y no respira con normalidad: llamar y empezar.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+    "tipo": "guia",
+    "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+    "organismo": "European Resuscitation Council (revista Resuscitation)",
+    "fecha": "2025",
+    "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -34731,8 +34807,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "100-120 por minuto, 5-6 cm.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+    "tipo": "guia",
+    "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+    "organismo": "European Resuscitation Council (revista Resuscitation)",
+    "fecha": "2025",
+    "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -34803,8 +34882,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Donde está la víctima, boca arriba y sobre superficie dura.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+    "tipo": "guia",
+    "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+    "organismo": "European Resuscitation Council (revista Resuscitation)",
+    "fecha": "2025",
+    "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -34875,8 +34957,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Cinco golpes en la espalda y cinco compresiones abdominales, alternando.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), obstrucción de la vía aérea por cuerpo extraño; y Recomendaciones ERC 2025 (CERCP), atragantamiento (OVACE) en el adulto"
+    "tipo": "guia",
+    "titulo": "European Resuscitation Council Guidelines 2025: First Aid",
+    "organismo": "European Resuscitation Council (revista Resuscitation)",
+    "fecha": "2025",
+    "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00264-3/fulltext"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -39947,39 +40032,6 @@ window.BANCO = {
   }
  ],
  "desactualizadas": [
-  {
-   "id": "scs-2023-043",
-   "tema": "",
-   "subtema": "",
-   "materia": 13,
-   "enunciado": "Según el plan de residuos de Cantabria 2017/2023, ¿en cuántos grupos se clasifican los residuos sanitarios?",
-   "opciones": {
-    "a": "I grupo.",
-    "b": "II grupos.",
-    "c": "III grupos.",
-    "d": "IV grupos."
-   },
-   "correcta": "b",
-   "explicacion": "",
-   "fuente": {
-    "tipo": "examen",
-    "url": "https://procesos-seleccion.scsalud.es/storage/ope/348/1681382631-PLANTILLA%20TCAE.pdf"
-   },
-   "imagen": null,
-   "verificado_el": "2026-12-02",
-   "oficial": {
-    "examen": "scs-2023",
-    "numero": 43,
-    "reserva": false
-   },
-   "subdestreza": "t13-concepto",
-   "vigencia": {
-    "estado": "desactualizada",
-    "revisado_el": "2026-12-02",
-    "motivo": "Cita el Plan de Residuos de Cantabria 2017-2023, ya caducado. La clasificación vigente de los residuos sanitarios es la del Decreto 68/2010.",
-    "norma": "Plan de Residuos de Cantabria 2017-2023"
-   }
-  },
   {
    "id": "scs-2023-130",
    "tema": "",

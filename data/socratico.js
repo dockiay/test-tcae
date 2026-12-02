@@ -368,7 +368,7 @@ window.SOCRATICO = Object.assign(window.SOCRATICO || {}, { temas: {
     "id": "t13-concepto",
     "nombre": "Qué es un residuo sanitario y cómo se clasifica",
     "objetivo": "Definir residuo sanitario y colocar cualquier residuo del hospital en su grupo: no peligroso (asimilable a urbano) o peligroso (biosanitario especial, citotóxico, químico, radiactivo).",
-    "preguntas": 6
+    "preguntas": 7
    },
    {
     "id": "t13-envases",

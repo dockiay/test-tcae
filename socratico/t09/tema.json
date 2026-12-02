@@ -1131,7 +1131,7 @@
       "titulo": "Cartera común básica de servicios del SNS: programas de cribado poblacional de cáncer (Orden SSI/2065/2014)",
       "organismo": "Ministerio de Sanidad",
       "fecha": "2014",
-      "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/home.htm"
+      "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoCancer/home.htm"
      }
     },
     {
@@ -1145,7 +1145,7 @@
       "titulo": "Cartera común básica de servicios del SNS: programas de cribado poblacional de cáncer (Orden SSI/2065/2014)",
       "organismo": "Ministerio de Sanidad",
       "fecha": "2014",
-      "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/home.htm"
+      "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoCancer/home.htm"
      }
     },
     {
@@ -1158,18 +1158,18 @@
      ],
      "correcta": 0,
      "pista": "La edad diana va de los 50 a los 69, y la prueba es una radiografía de la mama.",
-     "tras": "Mama: mamografía bienal de 50 a 69. Colon: sangre oculta en heces bienal de 50 a 69. Cérvix: de 25 a 65.",
+     "tras": "Mama: mamografía bienal de 50 a 69. Colon: sangre oculta en heces bienal de 50 a 69 (hasta 74 según la ampliación de 2026). Cérvix: de 25 a 65.",
      "fuente": {
       "tipo": "guia",
       "titulo": "Cartera común básica de servicios del SNS: programas de cribado poblacional de cáncer (Orden SSI/2065/2014)",
       "organismo": "Ministerio de Sanidad",
       "fecha": "2014",
-      "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/home.htm"
+      "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoCancer/home.htm"
      }
     }
    ],
    "leccion": {
-    "texto": "La cartera común del SNS incluye tres cribados poblacionales de cáncer: mama (mamografía cada dos años, mujeres de 50 a 69), colorrectal (sangre oculta en heces cada dos años, de 50 a 69) y cérvix (mujeres de 25 a 65, con citología o prueba de VPH según la edad). No hay cribado poblacional de próstata.",
+    "texto": "La cartera común del SNS incluye tres cribados poblacionales de cáncer: mama (mamografía cada dos años, mujeres de 50 a 69), colorrectal (sangre oculta en heces cada dos años, de 50 a 69; una orden de abril de 2026 amplía la edad hasta los 74, con plazo para implantarlo) y cérvix (mujeres de 25 a 65, con citología o prueba de VPH según la edad). No hay cribado poblacional de próstata.",
     "truco": "Mama, cuello y colon. Próstata, no.",
     "fuentes": [
      {
@@ -1177,7 +1177,7 @@
       "titulo": "Cartera común básica de servicios del SNS: programas de cribado poblacional de cáncer (Orden SSI/2065/2014)",
       "organismo": "Ministerio de Sanidad",
       "fecha": "2014",
-      "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/home.htm"
+      "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoCancer/home.htm"
      }
     ]
    }
@@ -2655,7 +2655,7 @@
     "titulo": "Cartera común básica de servicios del SNS: programas de cribado poblacional de cáncer (Orden SSI/2065/2014)",
     "organismo": "Ministerio de Sanidad",
     "fecha": "2014",
-    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/home.htm"
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoCancer/home.htm"
    }
   },
   {
