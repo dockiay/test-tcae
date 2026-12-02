@@ -1350,6 +1350,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 47,
     "reserva": false
+   },
+   "subdestreza": "t16-barreras",
+   "ideas": {
+    "a": "t16-guantes-sustituyen",
+    "c": "t16-guantes-sustituyen",
+    "d": "t16-guantes-sustituyen"
    }
   },
   {
@@ -1402,6 +1408,10 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 49,
     "reserva": false
+   },
+   "subdestreza": "t15-limpieza",
+   "ideas": {
+    "c": "t15-esterilizar-sin-limpiar"
    }
   },
   {
@@ -1428,6 +1438,10 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 50,
     "reserva": false
+   },
+   "subdestreza": "t15-antisepticos",
+   "ideas": {
+    "a": "t15-antiseptico-solo-bacterias"
    }
   },
   {
@@ -1454,6 +1468,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 51,
     "reserva": false
+   },
+   "subdestreza": "t15-conceptos",
+   "ideas": {
+    "a": "t15-descontaminar-es-esterilizar",
+    "b": "t15-esporas-no-separan",
+    "d": "t15-terminos-sinonimos"
    }
   },
   {
@@ -1480,6 +1500,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 52,
     "reserva": false
+   },
+   "subdestreza": "t15-central",
+   "ideas": {
+    "a": "t15-lavado-zona-limpia",
+    "c": "t15-lavado-zona-limpia",
+    "d": "t15-lavado-zona-limpia"
    }
   },
   {
@@ -1506,7 +1532,8 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 53,
     "reserva": false
-   }
+   },
+   "subdestreza": "t15-metodos"
   },
   {
    "id": "scs-2023-054",
@@ -1558,6 +1585,11 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 55,
     "reserva": false
+   },
+   "subdestreza": "t16-nosocomial",
+   "ideas": {
+    "c": "t16-itu-tipo-sonda",
+    "d": "t16-in-culpa-paciente"
    }
   },
   {
@@ -1584,6 +1616,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 56,
     "reserva": false
+   },
+   "subdestreza": "t16-aislamientos",
+   "ideas": {
+    "a": "t16-inverso-para-contagiosos",
+    "b": "t16-aislamiento-por-gravedad",
+    "d": "t16-inverso-para-contagiosos"
    }
   },
   {
@@ -1610,6 +1648,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 57,
     "reserva": false
+   },
+   "subdestreza": "t15-metodos",
+   "ideas": {
+    "b": "t15-autoclave-gas-quimico",
+    "c": "t15-autoclave-gas-quimico",
+    "d": "t15-autoclave-gas-quimico"
    }
   },
   {
@@ -1636,6 +1680,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 58,
     "reserva": false
+   },
+   "subdestreza": "t19-escalas",
+   "ideas": {
+    "a": "t19-braden-por-items",
+    "b": "t19-escala-confundida",
+    "d": "t19-braden-por-items"
    }
   },
   {
@@ -1662,6 +1712,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 59,
     "reserva": false
+   },
+   "subdestreza": "t15-conceptos",
+   "ideas": {
+    "a": "t15-asepsia-es-eliminar",
+    "b": "t15-antisepsia-objetos",
+    "d": "t15-esporas-no-separan"
    }
   },
   {
@@ -1688,7 +1744,8 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 60,
     "reserva": false
-   }
+   },
+   "subdestreza": "t16-estandar"
   },
   {
    "id": "scs-2023-061",
@@ -1714,6 +1771,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 61,
     "reserva": false
+   },
+   "subdestreza": "t16-aislamientos",
+   "ideas": {
+    "a": "t16-inverso-para-contagiosos",
+    "b": "t16-inverso-para-contagiosos",
+    "d": "t16-aislamiento-por-gravedad"
    },
    "vigencia": {
     "estado": "vigente_con_nota",
@@ -1745,6 +1808,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 62,
     "reserva": false
+   },
+   "subdestreza": "t17-concepto",
+   "ideas": {
+    "a": "t17-beneficio-psicologico-es-fisico",
+    "b": "t17-solo-un-beneficio-psicologico",
+    "c": "t17-solo-un-beneficio-psicologico"
    }
   },
   {
@@ -1771,6 +1840,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 63,
     "reserva": false
+   },
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "a": "t17-destapar-todo",
+    "b": "t17-tiempo-no-importa",
+    "d": "t17-esponja-fuerte"
    }
   },
   {
@@ -1797,6 +1872,10 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 64,
     "reserva": false
+   },
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "c": "t17-bastoncillo-dentro"
    }
   },
   {
@@ -1823,6 +1902,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 65,
     "reserva": false
+   },
+   "subdestreza": "t18-locomotor",
+   "ideas": {
+    "a": "t18-prefijos-articulacion",
+    "c": "t18-prefijos-articulacion",
+    "d": "t18-inversion-articulacion"
    }
   },
   {
@@ -1849,7 +1934,8 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 66,
     "reserva": false
-   }
+   },
+   "subdestreza": "t18-locomotor"
   },
   {
    "id": "scs-2023-067",
@@ -1875,6 +1961,11 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 67,
     "reserva": false
+   },
+   "subdestreza": "t18-locomotor",
+   "ideas": {
+    "b": "t18-forma-hueso-geometrica",
+    "c": "t18-forma-hueso-geometrica"
    }
   },
   {
@@ -1901,6 +1992,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 68,
     "reserva": false
+   },
+   "subdestreza": "t18-locomotor",
+   "ideas": {
+    "a": "t18-partes-nombres-prestados",
+    "b": "t18-partes-nombres-prestados",
+    "d": "t18-partes-nombres-prestados"
    }
   },
   {
@@ -1927,6 +2024,11 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 69,
     "reserva": false
+   },
+   "subdestreza": "t18-posiciones-basicas",
+   "ideas": {
+    "a": "t18-semi-confunde",
+    "b": "t18-decubito-con-respaldo"
    }
   },
   {
@@ -1953,6 +2055,11 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 70,
     "reserva": false
+   },
+   "subdestreza": "t18-posiciones-especiales",
+   "ideas": {
+    "a": "t18-morestin-roser",
+    "c": "t18-trendelenburg-al-reves"
    }
   },
   {
@@ -1979,7 +2086,8 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 71,
     "reserva": false
-   }
+   },
+   "subdestreza": "t18-movilizaciones"
   },
   {
    "id": "scs-2023-072",
@@ -2005,6 +2113,11 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 72,
     "reserva": false
+   },
+   "subdestreza": "t18-cambios-posturales",
+   "ideas": {
+    "b": "t18-cambios-mas-horas",
+    "c": "t18-cambios-mas-horas"
    }
   },
   {
@@ -2031,7 +2144,8 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 73,
     "reserva": false
-   }
+   },
+   "subdestreza": "t19-formacion"
   },
   {
    "id": "scs-2023-074",
@@ -2057,6 +2171,11 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 74,
     "reserva": false
+   },
+   "subdestreza": "t19-escalas",
+   "ideas": {
+    "a": "t19-mas-puntos-mas-riesgo",
+    "c": "t19-mas-puntos-mas-riesgo"
    }
   },
   {
@@ -2083,6 +2202,11 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 75,
     "reserva": false
+   },
+   "subdestreza": "t19-lecho",
+   "ideas": {
+    "a": "t19-desbridamiento-un-metodo",
+    "b": "t19-desbridamiento-un-metodo"
    }
   },
   {
@@ -2109,6 +2233,10 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 76,
     "reserva": false
+   },
+   "subdestreza": "t20-efectos",
+   "ideas": {
+    "a": "t20-termo-solo-calor"
    }
   },
   {
@@ -2135,7 +2263,8 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 77,
     "reserva": false
-   }
+   },
+   "subdestreza": "t20-efectos"
   },
   {
    "id": "scs-2023-078",
@@ -2161,6 +2290,11 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 78,
     "reserva": false
+   },
+   "subdestreza": "t20-medios",
+   "ideas": {
+    "a": "t20-maniluvio-pediluvio",
+    "c": "t20-semicupio-zona"
    }
   },
   {
@@ -4829,6 +4963,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 21,
     "reserva": false
+   },
+   "subdestreza": "t19-lecho",
+   "ideas": {
+    "a": "t19-desbridamiento-un-metodo",
+    "b": "t19-desbridamiento-un-metodo",
+    "d": "t19-necrosis-se-deja"
    }
   },
   {
@@ -4855,7 +4995,8 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 22,
     "reserva": false
-   }
+   },
+   "subdestreza": "t16-cadena"
   },
   {
    "id": "scs-2024-023",
@@ -4881,7 +5022,8 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 23,
     "reserva": false
-   }
+   },
+   "subdestreza": "t16-nosocomial"
   },
   {
    "id": "scs-2024-024",
@@ -4907,6 +5049,10 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 24,
     "reserva": false
+   },
+   "subdestreza": "t16-muestras",
+   "ideas": {
+    "a": "t16-conjuntival-como-limpieza"
    }
   },
   {
@@ -4933,6 +5079,11 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 25,
     "reserva": false
+   },
+   "subdestreza": "t16-aislamientos",
+   "ideas": {
+    "a": "t16-inverso-para-contagiosos",
+    "d": "t16-estandar-bastan-siempre"
    },
    "vigencia": {
     "estado": "vigente_con_nota",
@@ -4964,6 +5115,11 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 26,
     "reserva": false
+   },
+   "subdestreza": "t16-transmision",
+   "ideas": {
+    "b": "t16-mascarilla-dentro",
+    "d": "t16-mascarilla-reutilizar"
    }
   },
   {
@@ -5016,7 +5172,8 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 28,
     "reserva": false
-   }
+   },
+   "subdestreza": "t16-cadena"
   },
   {
    "id": "scs-2024-029",
@@ -5042,6 +5199,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 29,
     "reserva": false
+   },
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "a": "t16-infecciosa-por-frecuencia",
+    "c": "t16-infecciosa-por-frecuencia",
+    "d": "t16-infecciosa-por-frecuencia"
    }
   },
   {
@@ -5068,6 +5231,11 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 30,
     "reserva": false
+   },
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "a": "t16-salida-es-fuente",
+    "c": "t16-entrada-es-huesped"
    }
   },
   {
@@ -5094,6 +5262,10 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 31,
     "reserva": false
+   },
+   "subdestreza": "t16-aislamientos",
+   "ideas": {
+    "b": "t16-inverso-para-contagiosos"
    },
    "vigencia": {
     "estado": "vigente_con_nota",
@@ -5317,6 +5489,11 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 39,
     "reserva": false
+   },
+   "subdestreza": "t18-movilizaciones",
+   "ideas": {
+    "b": "t18-masaje-maniobras",
+    "c": "t18-masaje-maniobras"
    }
   },
   {
@@ -5343,6 +5520,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 40,
     "reserva": false
+   },
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "a": "t17-entremetida-una-funcion",
+    "b": "t17-entremetida-una-funcion",
+    "c": "t17-entremetida-una-funcion"
    }
   },
   {
@@ -5369,6 +5552,11 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 41,
     "reserva": false
+   },
+   "subdestreza": "t18-locomotor",
+   "ideas": {
+    "a": "t18-prefijos-articulacion",
+    "c": "t18-prefijos-articulacion"
    }
   },
   {
@@ -5395,6 +5583,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 42,
     "reserva": false
+   },
+   "subdestreza": "t18-cambios-posturales",
+   "ideas": {
+    "a": "t18-cambios-mas-horas",
+    "c": "t18-cambios-noche-no",
+    "d": "t18-cambios-segun-comodidad"
    }
   },
   {
@@ -5421,7 +5615,8 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 43,
     "reserva": false
-   }
+   },
+   "subdestreza": "t18-locomotor"
   },
   {
    "id": "scs-2024-044",
@@ -5447,6 +5642,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 44,
     "reserva": false
+   },
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-escara-otra-lesion",
+    "b": "t19-escara-eritema",
+    "c": "t19-escara-otra-lesion"
    }
   },
   {
@@ -5473,6 +5674,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 45,
     "reserva": false
+   },
+   "subdestreza": "t19-piel",
+   "ideas": {
+    "a": "t19-lesion-por-su-color",
+    "b": "t19-lesion-por-su-color",
+    "d": "t19-lesion-por-su-color"
    }
   },
   {
@@ -5499,6 +5706,11 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 46,
     "reserva": false
+   },
+   "subdestreza": "t18-posiciones-basicas",
+   "ideas": {
+    "a": "t18-semi-confunde",
+    "b": "t18-decubito-con-respaldo"
    }
   },
   {
@@ -5525,6 +5737,11 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 47,
     "reserva": false
+   },
+   "subdestreza": "t19-escalas",
+   "ideas": {
+    "c": "t19-mas-puntos-mas-riesgo",
+    "d": "t19-mas-puntos-mas-riesgo"
    }
   },
   {
@@ -5577,7 +5794,8 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 49,
     "reserva": false
-   }
+   },
+   "subdestreza": "t18-posiciones-basicas"
   },
   {
    "id": "scs-2024-050",
@@ -5603,6 +5821,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 50,
     "reserva": false
+   },
+   "subdestreza": "t18-posiciones-especiales",
+   "ideas": {
+    "b": "t18-genupectoral-ginecologica",
+    "c": "t18-roser-de-rodillas",
+    "d": "t18-genupectoral-sims"
    }
   },
   {
@@ -5629,6 +5853,11 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 51,
     "reserva": false
+   },
+   "subdestreza": "t18-movilizaciones",
+   "ideas": {
+    "a": "t18-un-solo-tipo",
+    "b": "t18-un-solo-tipo"
    }
   },
   {
@@ -5655,6 +5884,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 52,
     "reserva": false
+   },
+   "subdestreza": "t19-lecho",
+   "ideas": {
+    "a": "t19-esfacelo-una-cara",
+    "b": "t19-esfacelo-una-cara",
+    "c": "t19-esfacelo-una-cara"
    }
   },
   {
@@ -5681,6 +5916,10 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 53,
     "reserva": false
+   },
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-loc-muneca"
    }
   },
   {
@@ -5733,6 +5972,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 55,
     "reserva": false
+   },
+   "subdestreza": "t19-factores",
+   "ideas": {
+    "a": "t19-intrinseco-extrinseco",
+    "b": "t19-intrinseco-extrinseco",
+    "c": "t19-intrinseco-extrinseco"
    }
   },
   {
@@ -5759,6 +6004,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 56,
     "reserva": false
+   },
+   "subdestreza": "t19-piel",
+   "ideas": {
+    "b": "t19-capas-orden-inverso",
+    "c": "t19-capas-mezcla",
+    "d": "t19-hipodermis-no-es-piel"
    }
   },
   {
@@ -5785,6 +6036,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 57,
     "reserva": false
+   },
+   "subdestreza": "t19-factores",
+   "ideas": {
+    "a": "t19-grasa-causa",
+    "b": "t19-circulacion-fluida",
+    "d": "t19-circulacion-fluida"
    }
   },
   {
@@ -5941,6 +6198,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 63,
     "reserva": false
+   },
+   "subdestreza": "t17-recien-nacido",
+   "ideas": {
+    "a": "t17-rn-dejar-solo",
+    "b": "t17-rn-bano-largo",
+    "c": "t17-rn-jabon-cualquiera"
    }
   },
   {
@@ -6045,6 +6308,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 67,
     "reserva": false
+   },
+   "subdestreza": "t15-desinfeccion",
+   "ideas": {
+    "b": "t15-fisico-o-quimico",
+    "c": "t15-ebullicion-esteriliza",
+    "d": "t15-pasteurizacion-solo-alimentos"
    }
   },
   {
@@ -6071,7 +6340,8 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 68,
     "reserva": false
-   }
+   },
+   "subdestreza": "t20-efectos"
   },
   {
    "id": "scs-2024-069",
@@ -6097,6 +6367,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 69,
     "reserva": false
+   },
+   "subdestreza": "t20-respiracion",
+   "ideas": {
+    "a": "t20-apnea-es-disnea",
+    "b": "t20-ortopnea-nombre",
+    "c": "t20-ortopnea-nombre"
    }
   },
   {
@@ -6492,6 +6768,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 84,
     "reserva": false
+   },
+   "subdestreza": "t20-pulso",
+   "ideas": {
+    "a": "t20-alteracion-es-constante",
+    "b": "t20-signo-vs-sintoma",
+    "d": "t20-alteracion-es-constante"
    }
   },
   {
@@ -6960,6 +7242,11 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 2,
     "reserva": true
+   },
+   "subdestreza": "t18-locomotor",
+   "ideas": {
+    "a": "t18-diafisis-extremo",
+    "c": "t18-metafisis-extremo"
    }
   },
   {
@@ -6986,6 +7273,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 3,
     "reserva": true
+   },
+   "subdestreza": "t19-piel",
+   "ideas": {
+    "b": "t19-elevadas-iguales",
+    "c": "t19-elevadas-iguales",
+    "d": "t19-elevadas-iguales"
    }
   },
   {
@@ -7012,6 +7305,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 4,
     "reserva": true
+   },
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-isquemia-es-la-lesion",
+    "b": "t19-isquemia-es-la-lesion",
+    "c": "t19-isquemia-es-la-lesion"
    }
   },
   {
@@ -7142,6 +7441,11 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 9,
     "reserva": true
+   },
+   "subdestreza": "t20-respiracion",
+   "ideas": {
+    "b": "t20-hiperpnea-es-frecuencia",
+    "c": "t20-ortopnea-nombre"
    }
   },
   {
@@ -8189,6 +8493,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 37,
     "reserva": false
+   },
+   "subdestreza": "t15-limpieza",
+   "ideas": {
+    "b": "t15-limpieza-en-seco",
+    "c": "t15-sentido-limpieza"
    }
   },
   {
@@ -8215,6 +8524,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 38,
     "reserva": false
+   },
+   "subdestreza": "t15-limpieza",
+   "ideas": {
+    "a": "t15-ultrasonido-todo-vale",
+    "c": "t15-ultrasonido-todo-vale",
+    "d": "t15-ultrasonido-cualquier-material"
    }
   },
   {
@@ -8241,6 +8556,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 39,
     "reserva": false
+   },
+   "subdestreza": "t15-antisepticos",
+   "ideas": {
+    "a": "t15-antiseptico-igual-desinfectante",
+    "c": "t15-antiseptico-igual-desinfectante",
+    "d": "t15-antiseptico-igual-desinfectante"
    }
   },
   {
@@ -8267,6 +8588,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 40,
     "reserva": false
+   },
+   "subdestreza": "t15-conceptos",
+   "ideas": {
+    "b": "t15-esterilizar-es-reducir",
+    "c": "t15-esterilizar-es-limpiar",
+    "d": "t15-esterilizar-es-reducir"
    }
   },
   {
@@ -8293,6 +8620,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 41,
     "reserva": false
+   },
+   "subdestreza": "t15-metodos",
+   "ideas": {
+    "b": "t15-autoclave-calor-seco",
+    "d": "t15-filtracion-solidos"
    }
   },
   {
@@ -8319,6 +8651,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 42,
     "reserva": false
+   },
+   "subdestreza": "t16-estandar",
+   "ideas": {
+    "a": "t16-estandar-solo-infecciosos",
+    "c": "t16-guantes-por-tecnica",
+    "d": "t16-guantes-por-tecnica"
    }
   },
   {
@@ -8345,6 +8683,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 43,
     "reserva": false
+   },
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "a": "t16-fomite-es-directa",
+    "c": "t16-fomite-es-vector"
    }
   },
   {
@@ -8371,6 +8714,10 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 44,
     "reserva": false
+   },
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "b": "t16-huesped-como-fuente"
    }
   },
   {
@@ -8397,6 +8744,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 45,
     "reserva": false
+   },
+   "subdestreza": "t16-transmision",
+   "ideas": {
+    "a": "t16-aislamiento-esteril",
+    "b": "t16-aislamiento-por-gravedad"
    }
   },
   {
@@ -8449,6 +8801,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 47,
     "reserva": false
+   },
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "a": "t16-fuente-donde-vive",
+    "c": "t16-huesped-como-fuente"
    }
   },
   {
@@ -8475,6 +8832,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 48,
     "reserva": false
+   },
+   "subdestreza": "t17-concepto",
+   "ideas": {
+    "a": "t17-maceracion-es-sequedad",
+    "c": "t17-maceracion-es-sequedad",
+    "d": "t17-maceracion-es-sequedad"
    }
   },
   {
@@ -8527,6 +8890,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 50,
     "reserva": false
+   },
+   "subdestreza": "t17-concepto",
+   "ideas": {
+    "a": "t17-henderson-otra-autora",
+    "c": "t17-henderson-otra-autora",
+    "d": "t17-henderson-otra-autora"
    }
   },
   {
@@ -8553,6 +8922,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 51,
     "reserva": false
+   },
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "b": "t17-limpio-sucio-es-ahorro",
+    "c": "t17-orden-reloj",
+    "d": "t17-limpio-sucio-es-ahorro"
    }
   },
   {
@@ -8579,6 +8954,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 52,
     "reserva": false
+   },
+   "subdestreza": "t17-concepto",
+   "ideas": {
+    "b": "t17-masaje-no-es-objetivo",
+    "d": "t17-observar-no-es-higiene"
    }
   },
   {
@@ -8605,6 +8985,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 53,
     "reserva": false
+   },
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "a": "t17-boca-supino",
+    "c": "t17-boca-solo-consciente",
+    "d": "t17-enjuagar-con-jeringa"
    }
   },
   {
@@ -8631,6 +9017,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 54,
     "reserva": false
+   },
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "a": "t17-cabello-agua-fria",
+    "c": "t17-cabello-sin-champu",
+    "d": "t17-siempre-dos-personas"
    }
   },
   {
@@ -8657,6 +9049,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 55,
     "reserva": false
+   },
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "a": "t17-orden-de-abajo-arriba",
+    "c": "t17-genitales-primero",
+    "d": "t17-agua-no-se-cambia"
    }
   },
   {
@@ -8709,6 +9107,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 57,
     "reserva": false
+   },
+   "subdestreza": "t17-intimidad",
+   "ideas": {
+    "a": "t17-rapidez-es-intimidad",
+    "b": "t17-puerta-abierta",
+    "d": "t17-hospital-sin-pudor"
    }
   },
   {
@@ -8735,6 +9139,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 58,
     "reserva": false
+   },
+   "subdestreza": "t18-deambulacion",
+   "ideas": {
+    "a": "t18-ayuda-cambia-nombre",
+    "b": "t18-postura-es-deambulacion",
+    "d": "t18-postura-es-deambulacion"
    }
   },
   {
@@ -8761,6 +9171,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 59,
     "reserva": false
+   },
+   "subdestreza": "t18-posiciones-basicas",
+   "ideas": {
+    "a": "t18-semi-confunde",
+    "b": "t18-decubito-con-respaldo",
+    "d": "t18-decubito-con-respaldo"
    }
   },
   {
@@ -8787,6 +9203,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 60,
     "reserva": false
+   },
+   "subdestreza": "t18-posiciones-especiales",
+   "ideas": {
+    "a": "t18-morestin-plano",
+    "c": "t18-trendelenburg-al-reves",
+    "d": "t18-morestin-plano"
    }
   },
   {
@@ -8813,6 +9235,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 61,
     "reserva": false
+   },
+   "subdestreza": "t18-cambios-posturales",
+   "ideas": {
+    "a": "t18-cambio-es-movilizacion",
+    "b": "t18-cambio-es-movilizacion"
    }
   },
   {
@@ -8839,6 +9266,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 62,
     "reserva": false
+   },
+   "subdestreza": "t18-posiciones-especiales",
+   "ideas": {
+    "b": "t18-genupectoral-ginecologica",
+    "c": "t18-roser-de-rodillas",
+    "d": "t18-genupectoral-sims"
    }
   },
   {
@@ -8865,6 +9298,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 63,
     "reserva": false
+   },
+   "subdestreza": "t19-factores",
+   "ideas": {
+    "a": "t19-cizalla-por-postura",
+    "b": "t19-cizalla-es-friccion",
+    "c": "t19-cizalla-por-postura"
    }
   },
   {
@@ -8891,6 +9330,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 64,
     "reserva": false
+   },
+   "subdestreza": "t19-categorias",
+   "ideas": {
+    "a": "t19-cat1-blanqueable",
+    "c": "t19-piel-integra-no-upp",
+    "d": "t19-piel-integra-no-upp"
    }
   },
   {
@@ -8917,6 +9362,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 65,
     "reserva": false
+   },
+   "subdestreza": "t19-prevencion",
+   "ideas": {
+    "a": "t19-medida-sustituye-cambios",
+    "c": "t19-prevencion-solo-con-herida",
+    "d": "t19-prevencion-solo-con-herida"
    }
   },
   {
@@ -8943,6 +9394,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 66,
     "reserva": false
+   },
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-loc-muneca",
+    "b": "t19-loc-muneca",
+    "c": "t19-loc-muneca"
    }
   },
   {
@@ -8969,6 +9426,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 67,
     "reserva": false
+   },
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-isquemia-es-la-lesion",
+    "b": "t19-isquemia-es-la-lesion",
+    "c": "t19-isquemia-es-la-lesion"
    }
   },
   {
@@ -8995,6 +9458,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 68,
     "reserva": false
+   },
+   "subdestreza": "t19-escalas",
+   "ideas": {
+    "c": "t19-mas-puntos-mas-riesgo",
+    "d": "t19-mas-puntos-mas-riesgo"
    }
   },
   {
@@ -9047,6 +9515,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 70,
     "reserva": false
+   },
+   "subdestreza": "t20-medios",
+   "ideas": {
+    "b": "t20-semisolido-amolda",
+    "d": "t20-infrarrojo-contacto"
    }
   },
   {
@@ -9073,6 +9546,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 71,
     "reserva": false
+   },
+   "subdestreza": "t20-crio",
+   "ideas": {
+    "a": "t20-efectos-invertidos",
+    "c": "t20-efectos-invertidos"
    }
   },
   {
@@ -9099,6 +9577,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 72,
     "reserva": false
+   },
+   "subdestreza": "t20-medios",
+   "ideas": {
+    "a": "t20-infrarrojo-contacto",
+    "b": "t20-infrarrojo-contacto",
+    "c": "t20-infrarrojo-contacto"
    }
   },
   {
@@ -9125,6 +9609,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 73,
     "reserva": false
+   },
+   "subdestreza": "t20-efectos",
+   "ideas": {
+    "a": "t20-efectos-invertidos",
+    "c": "t20-calor-en-agudo",
+    "d": "t20-efectos-invertidos"
    }
   },
   {
@@ -9151,6 +9641,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 74,
     "reserva": false
+   },
+   "subdestreza": "t20-crio",
+   "ideas": {
+    "a": "t20-criocinetica-reposo",
+    "b": "t20-criocinetica-reposo"
    }
   },
   {
@@ -9177,6 +9672,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 75,
     "reserva": false
+   },
+   "subdestreza": "t20-medios",
+   "ideas": {
+    "a": "t20-profunda-mas-10",
+    "b": "t20-superficial-vs-profunda",
+    "c": "t20-superficial-vs-profunda"
    }
   },
   {
@@ -9203,6 +9704,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 76,
     "reserva": false
+   },
+   "subdestreza": "t20-crio",
+   "ideas": {
+    "a": "t20-criocirugia-fisioterapia",
+    "b": "t20-criocirugia-fisioterapia"
    }
   },
   {
@@ -9255,6 +9761,10 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 78,
     "reserva": false
+   },
+   "subdestreza": "t20-tension",
+   "ideas": {
+    "a": "t20-hormona-cortisol"
    }
   },
   {
@@ -9281,6 +9791,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 79,
     "reserva": false
+   },
+   "subdestreza": "t20-balance-graficas",
+   "ideas": {
+    "a": "t20-deshidratacion-potasio",
+    "c": "t20-deshidratacion-hipertension",
+    "d": "t20-edema-es-deshidratacion"
    }
   },
   {
@@ -9359,6 +9875,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 82,
     "reserva": false
+   },
+   "subdestreza": "t20-pulso",
+   "ideas": {
+    "b": "t20-pulsi-sustituye-gaso",
+    "d": "t20-spo2-normal-90"
    }
   },
   {
@@ -10035,6 +10556,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 108,
     "reserva": false
+   },
+   "subdestreza": "t15-desinfeccion",
+   "ideas": {
+    "b": "t15-spaulding-mucosa-esteril",
+    "c": "t15-spaulding-por-pinchar"
    }
   },
   {
@@ -10217,6 +10743,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 115,
     "reserva": false
+   },
+   "subdestreza": "t16-muestras",
+   "ideas": {
+    "b": "t16-biopsia-en-suero",
+    "d": "t16-sin-volante-en-mano"
    }
   },
   {
@@ -10243,6 +10774,10 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 116,
     "reserva": false
+   },
+   "subdestreza": "t15-limpieza",
+   "ideas": {
+    "a": "t15-esterilizar-sin-limpiar"
    }
   },
   {
@@ -12647,6 +13182,6105 @@ window.BANCO = {
      "d": "El artículo 6 reconoce su origen cántabro, pero en ningún caso derechos políticos."
     },
     "truco": "Español + empadronado en Cantabria."
+   }
+  },
+  {
+   "id": "t15-p001",
+   "tema": "conceptos",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "La esterilización se define como:",
+   "opciones": {
+    "a": "La reducción de la carga microbiana hasta un nivel seguro para manipular el material.",
+    "b": "La eliminación de los microorganismos patógenos de un objeto, con excepción de las esporas.",
+    "c": "La destrucción de todas las formas de vida microbiana, incluidas las esporas.",
+    "d": "La eliminación de la suciedad visible y de la materia orgánica del material."
+   },
+   "correcta": "c",
+   "explicacion": "Destruye toda forma de vida microbiana, esporas incluidas.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
+    "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
+    "fecha": "2011",
+    "url": "https://www.sanidad.gob.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-conceptos",
+   "ideas": {
+    "a": "t15-esterilizar-es-reducir",
+    "b": "t15-esporas-no-separan",
+    "d": "t15-esterilizar-es-limpiar"
+   },
+   "leccion": {
+    "porque": "Esterilizar es destruir todas las formas de vida microbiana, patógenas o no, incluidas las esporas, que son la forma más resistente.",
+    "descartes": {
+     "a": "Reducir la carga hasta un nivel seguro es descontaminar.",
+     "b": "Eliminar los patógenos salvo las esporas es desinfectar.",
+     "d": "Quitar la suciedad y la materia orgánica es limpiar, y va antes de esterilizar."
+    },
+    "truco": "Estéril no admite «casi»: ni una espora."
+   }
+  },
+  {
+   "id": "t15-p002",
+   "tema": "conceptos",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "La aplicación de un producto químico sobre la piel o las mucosas para destruir o inhibir los microorganismos se denomina:",
+   "opciones": {
+    "a": "Asepsia.",
+    "b": "Desinfección.",
+    "c": "Esterilización.",
+    "d": "Antisepsia."
+   },
+   "correcta": "d",
+   "explicacion": "Sobre tejido vivo, con un producto químico: antisepsia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), unidad de conceptos de limpieza, desinfección y esterilización."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-conceptos",
+   "ideas": {
+    "a": "t15-asepsia-es-eliminar",
+    "b": "t15-antisepsia-objetos",
+    "c": "t15-terminos-sinonimos"
+   },
+   "leccion": {
+    "porque": "La antisepsia destruye o inhibe los microorganismos sobre tejidos vivos, como la piel y las mucosas, mediante antisépticos.",
+    "descartes": {
+     "a": "La asepsia busca que los microorganismos no lleguen; no consiste en aplicar un producto sobre la piel.",
+     "b": "La desinfección se hace sobre objetos y superficies inanimados.",
+     "c": "La esterilización destruye toda forma de vida, esporas incluidas, y no se aplica sobre la piel."
+    },
+    "truco": "Antiséptico, a la piel; desinfectante, a la cosa."
+   }
+  },
+  {
+   "id": "t15-p003",
+   "tema": "conceptos",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "La descontaminación del material consiste en:",
+   "opciones": {
+    "a": "Reducir su carga microbiana para que se pueda manipular con seguridad.",
+    "b": "Eliminar todos sus microorganismos, incluidas las esporas.",
+    "c": "Aplicar las medidas que impiden que los microorganismos lleguen a él.",
+    "d": "Esterilizarlo con productos químicos en lugar de con calor."
+   },
+   "correcta": "a",
+   "explicacion": "Reducir la carga para manipular sin riesgo.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Decontamination and Reprocessing of Medical Devices for Health-care Facilities",
+    "organismo": "Organización Mundial de la Salud y Organización Panamericana de la Salud",
+    "fecha": "2016",
+    "url": "https://www.who.int/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-conceptos",
+   "ideas": {
+    "b": "t15-descontaminar-es-esterilizar",
+    "c": "t15-terminos-sinonimos",
+    "d": "t15-descontaminar-es-esterilizar"
+   },
+   "leccion": {
+    "porque": "Descontaminar reduce la carga microbiana hasta un nivel que permite manipular el material con seguridad. No lo deja estéril.",
+    "descartes": {
+     "b": "Eliminarlo todo, esporas incluidas, es esterilizar.",
+     "c": "Impedir que los microorganismos lleguen es la asepsia.",
+     "d": "Descontaminar no es esterilizar, ni con calor ni con química: solo reduce la carga."
+    },
+    "truco": "Descontaminar: reducir para tocar."
+   }
+  },
+  {
+   "id": "t15-p004",
+   "tema": "conceptos",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "Señala la afirmación correcta:",
+   "opciones": {
+    "a": "Asepsia, antisepsia y desinfección son tres nombres del mismo proceso.",
+    "b": "La asepsia destruye con productos químicos los microorganismos de la piel.",
+    "c": "La asepsia impide la llegada de microorganismos; la antisepsia los destruye o inhibe sobre tejidos vivos.",
+    "d": "La antisepsia se aplica sobre el instrumental y las superficies."
+   },
+   "correcta": "c",
+   "explicacion": "Asepsia previene; antisepsia actúa sobre tejido vivo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), unidad de conceptos de limpieza, desinfección y esterilización."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-conceptos",
+   "ideas": {
+    "a": "t15-terminos-sinonimos",
+    "b": "t15-asepsia-es-eliminar",
+    "d": "t15-antisepsia-objetos"
+   },
+   "leccion": {
+    "porque": "La asepsia es la ausencia de microorganismos patógenos y las medidas para mantenerla; la antisepsia los destruye o inhibe sobre la piel y las mucosas.",
+    "descartes": {
+     "a": "Son tres procesos distintos: prevenir la llegada, actuar sobre tejido vivo y actuar sobre objetos.",
+     "b": "Destruir microorganismos de la piel con productos químicos es antisepsia, no asepsia.",
+     "d": "Sobre instrumental y superficies se habla de desinfección."
+    },
+    "truco": "A-sepsia: que no lleguen. Anti-sepsia: contra los que están, en la piel."
+   }
+  },
+  {
+   "id": "t15-p005",
+   "tema": "limpieza",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "Al limpiar una habitación de hospitalización, el orden correcto es:",
+   "opciones": {
+    "a": "De la zona más sucia a la más limpia, para quitar primero lo peor.",
+    "b": "Barrer primero el suelo y después quitar el polvo del mobiliario con una bayeta seca.",
+    "c": "Empezar por el suelo y terminar por las superficies altas.",
+    "d": "De lo más limpio a lo más sucio, de arriba abajo y de dentro hacia fuera."
+   },
+   "correcta": "d",
+   "explicacion": "Limpio a sucio, arriba a abajo, dentro a fuera.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), unidad de limpieza del medio hospitalario y del material."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-limpieza",
+   "ideas": {
+    "a": "t15-sentido-limpieza",
+    "b": "t15-limpieza-en-seco",
+    "c": "t15-sentido-limpieza"
+   },
+   "leccion": {
+    "porque": "Se va de lo limpio a lo sucio para no llevar gérmenes a lo limpio, de arriba abajo porque la suciedad cae, y de dentro hacia fuera para terminar en la puerta.",
+    "descartes": {
+     "a": "Empezar por lo sucio lleva sus gérmenes, con la bayeta, a lo que se limpie después.",
+     "b": "En el hospital no se barre en seco ni se usa bayeta seca: levantan el polvo con los gérmenes.",
+     "c": "Lo que cae de las superficies altas ensuciaría el suelo ya limpio."
+    },
+    "truco": "Siempre hacia el cubo y hacia la puerta."
+   }
+  },
+  {
+   "id": "t15-p006",
+   "tema": "limpieza",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "En la limpieza de las superficies del hospital:",
+   "opciones": {
+    "a": "Se usa el plumero para no humedecer el mobiliario.",
+    "b": "Se emplea limpieza húmeda, con bayeta humedecida, y no se barre en seco.",
+    "c": "Se puede usar la misma bayeta para toda la habitación si se empieza por el baño.",
+    "d": "Si después se va a desinfectar, se puede omitir la limpieza."
+   },
+   "correcta": "b",
+   "explicacion": "Limpieza húmeda, sin levantar polvo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), unidad de limpieza del medio hospitalario y del material."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-limpieza",
+   "ideas": {
+    "a": "t15-limpieza-en-seco",
+    "c": "t15-sentido-limpieza",
+    "d": "t15-esterilizar-sin-limpiar"
+   },
+   "leccion": {
+    "porque": "La limpieza húmeda atrapa el polvo; barrer o quitar el polvo en seco lo levanta con los microorganismos que lleva.",
+    "descartes": {
+     "a": "El plumero levanta el polvo y dispersa los gérmenes.",
+     "c": "Empezar por el baño lleva sus gérmenes al resto de la habitación: se va de lo limpio a lo sucio.",
+     "d": "La limpieza va siempre antes: la suciedad protege a los microorganismos del desinfectante."
+    },
+    "truco": "En el hospital el polvo no se mueve: se atrapa con agua."
+   }
+  },
+  {
+   "id": "t15-p007",
+   "tema": "limpieza_instrumental",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "Tras una intervención, para retirar los restos de sangre del instrumental lo indicado es:",
+   "opciones": {
+    "a": "Aclararlo con agua muy caliente, que disuelve antes la sangre.",
+    "b": "Dejarlo secar y llevarlo directamente al autoclave, que eliminará los restos.",
+    "c": "Sumergirlo cuanto antes en agua fría o tibia con detergente enzimático.",
+    "d": "Meterlo cerrado en la cubeta de ultrasonidos, aunque no quede cubierto del todo."
+   },
+   "correcta": "c",
+   "explicacion": "Pronto, con agua fría o tibia y detergente enzimático.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), unidad de limpieza del medio hospitalario y del material."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-limpieza",
+   "ideas": {
+    "a": "t15-agua-caliente-sangre",
+    "b": "t15-esterilizar-sin-limpiar",
+    "d": "t15-ultrasonido-todo-vale"
+   },
+   "leccion": {
+    "porque": "La sangre se coagula con el calor y se fija al secarse. Por eso se sumerge cuanto antes en agua fría o tibia con detergente enzimático.",
+    "descartes": {
+     "a": "El agua muy caliente coagula las proteínas de la sangre y las pega al instrumental.",
+     "b": "El autoclave no limpia: la sangre seca protege a los microorganismos y puede hacer fallar la esterilización.",
+     "d": "En la cubeta, el instrumental va abierto y totalmente sumergido; si no, la cavitación no llega."
+    },
+    "truco": "Sangre, con agua fría y cuanto antes."
+   }
+  },
+  {
+   "id": "t15-p008",
+   "tema": "limpieza_instrumental",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "Sobre la limpieza del instrumental por ultrasonidos, es correcto que:",
+   "opciones": {
+    "a": "Actúa por cavitación y exige que el instrumental esté totalmente sumergido y abierto.",
+    "b": "Hace innecesario el aclarado posterior.",
+    "c": "Es adecuada para cualquier material, incluidos el elástico y las ópticas.",
+    "d": "Deja el instrumental estéril, sin necesidad de autoclave."
+   },
+   "correcta": "a",
+   "explicacion": "Cavitación: sumergido y abierto.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Decontamination and Reprocessing of Medical Devices for Health-care Facilities",
+    "organismo": "Organización Mundial de la Salud y Organización Panamericana de la Salud",
+    "fecha": "2016",
+    "url": "https://www.who.int/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-limpieza",
+   "ideas": {
+    "b": "t15-ultrasonido-todo-vale",
+    "c": "t15-ultrasonido-cualquier-material",
+    "d": "t15-terminos-sinonimos"
+   },
+   "leccion": {
+    "porque": "Las ondas producen en el líquido microburbujas que estallan y despegan la suciedad (cavitación). Para que llegue a todas las superficies, el instrumental va sumergido del todo y abierto.",
+    "descartes": {
+     "b": "Al salir de la cubeta hay que aclararlo y secarlo.",
+     "c": "El material elástico absorbe la vibración y las ópticas pueden dañarse; solo van si el fabricante lo permite.",
+     "d": "Los ultrasonidos limpian, no esterilizan: después viene el empaquetado y la esterilización."
+    },
+    "truco": "Sumergido, abierto y, al salir, aclarado."
+   }
+  },
+  {
+   "id": "t15-p009",
+   "tema": "desinfeccion",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "Son procedimientos físicos de desinfección:",
+   "opciones": {
+    "a": "La ebullición, el alcohol y la clorhexidina.",
+    "b": "Solo la ebullición, porque la pasteurización es un método de conservación de alimentos.",
+    "c": "El autoclave y el óxido de etileno.",
+    "d": "La ebullición, la pasteurización, la radiación ultravioleta y los ultrasonidos."
+   },
+   "correcta": "d",
+   "explicacion": "Energía (calor, radiación, ondas) sin llegar a esterilizar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), unidad de desinfección, desinfectantes y antisépticos."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-desinfeccion",
+   "ideas": {
+    "a": "t15-fisico-o-quimico",
+    "b": "t15-pasteurizacion-solo-alimentos",
+    "c": "t15-esporas-no-separan"
+   },
+   "leccion": {
+    "porque": "Los procedimientos físicos de desinfección usan una forma de energía: calor (ebullición, pasteurización), radiación ultravioleta o ultrasonidos.",
+    "descartes": {
+     "a": "El alcohol y la clorhexidina son sustancias: son procedimientos químicos.",
+     "b": "La pasteurización también es un procedimiento físico de desinfección.",
+     "c": "Son métodos de esterilización, no de desinfección; y el óxido de etileno, además, es químico."
+    },
+    "truco": "Energía, físico; sustancia, químico."
+   }
+  },
+  {
+   "id": "t15-p010",
+   "tema": "desinfeccion",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "La ebullición del material sanitario:",
+   "opciones": {
+    "a": "Lo esteriliza si se mantiene el tiempo suficiente.",
+    "b": "Es un procedimiento químico de desinfección.",
+    "c": "Destruye las esporas porque el agua alcanza los 100 ºC.",
+    "d": "Lo desinfecta, pero no garantiza la destrucción de las esporas."
+   },
+   "correcta": "d",
+   "explicacion": "Desinfecta, no esteriliza.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), unidad de desinfección, desinfectantes y antisépticos."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-desinfeccion",
+   "ideas": {
+    "a": "t15-ebullicion-esteriliza",
+    "b": "t15-fisico-o-quimico",
+    "c": "t15-ebullicion-esteriliza"
+   },
+   "leccion": {
+    "porque": "A 100 ºC mueren las formas vegetativas, pero algunas esporas resisten. La ebullición es un procedimiento físico de desinfección.",
+    "descartes": {
+     "a": "Por mucho que dure, a 100 ºC no se garantiza destruir las esporas.",
+     "b": "El agente es el calor: es un procedimiento físico.",
+     "c": "Algunas esporas sobreviven a 100 ºC; por eso el autoclave trabaja a 121-134 ºC con presión."
+    },
+    "truco": "Hervir desinfecta; esterilizar pide presión y más de 100 ºC."
+   }
+  },
+  {
+   "id": "t15-p011",
+   "tema": "spaulding",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "Según la clasificación de Spaulding, un endoscopio digestivo flexible, que contacta con mucosas, es material:",
+   "opciones": {
+    "a": "Crítico, y requiere esterilización como el instrumental quirúrgico.",
+    "b": "Semicrítico, y requiere como mínimo desinfección de alto nivel.",
+    "c": "No crítico, porque no corta ni pincha.",
+    "d": "Semicrítico, y basta con pasarle alcohol, que es un desinfectante de alto nivel."
+   },
+   "correcta": "b",
+   "explicacion": "Mucosas: semicrítico, alto nivel.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
+    "organismo": "Centers for Disease Control and Prevention (HICPAC)",
+    "fecha": "2008",
+    "url": "https://www.cdc.gov/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-desinfeccion",
+   "ideas": {
+    "a": "t15-spaulding-mucosa-esteril",
+    "c": "t15-spaulding-por-pinchar",
+    "d": "t15-alcohol-alto-nivel"
+   },
+   "leccion": {
+    "porque": "Spaulding clasifica por el tejido que se toca. Lo que contacta con mucosas es semicrítico y necesita, como mínimo, desinfección de alto nivel.",
+    "descartes": {
+     "a": "Crítico es lo que entra en tejido estéril o en el sistema vascular; las mucosas no son estériles.",
+     "c": "La categoría la decide el contacto, no si corta o pincha.",
+     "d": "El alcohol es de nivel intermedio: no basta para el material semicrítico."
+    },
+    "truco": "Sangre o estéril, crítico; mucosa, semicrítico; piel sana, no crítico."
+   }
+  },
+  {
+   "id": "t15-p012",
+   "tema": "spaulding",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "Un fonendoscopio, que solo contacta con la piel intacta, es material:",
+   "opciones": {
+    "a": "Semicrítico, y requiere desinfección de alto nivel.",
+    "b": "Crítico, porque pasa de un paciente a otro.",
+    "c": "No crítico, y basta con limpiarlo y aplicarle un desinfectante de bajo nivel entre pacientes.",
+    "d": "No crítico, pero hay que esterilizarlo después de cada uso."
+   },
+   "correcta": "c",
+   "explicacion": "Piel intacta: no crítico, bajo nivel.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
+    "organismo": "Centers for Disease Control and Prevention (HICPAC)",
+    "fecha": "2008",
+    "url": "https://www.cdc.gov/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-desinfeccion",
+   "ideas": {
+    "a": "t15-no-critico-alto-nivel",
+    "b": "t15-no-critico-alto-nivel",
+    "d": "t15-no-critico-alto-nivel"
+   },
+   "leccion": {
+    "porque": "Lo que solo toca piel intacta es no crítico: la piel es una barrera eficaz y basta con limpiar y desinfectar con un producto de bajo nivel entre pacientes.",
+    "descartes": {
+     "a": "Semicrítico es lo que toca mucosas o piel no intacta.",
+     "b": "Que pase de paciente en paciente no lo hace crítico: crítico es lo que entra en tejido estéril o vascular.",
+     "d": "Esterilizar es lo que exige el material crítico; para el no crítico es excesivo."
+    },
+    "truco": "Piel sana, desinfección de bajo nivel."
+   }
+  },
+  {
+   "id": "t15-p013",
+   "tema": "antisepticos",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "La diferencia entre un antiséptico y un desinfectante es que:",
+   "opciones": {
+    "a": "El antiséptico se aplica sobre tejidos vivos y el desinfectante sobre objetos inanimados.",
+    "b": "No hay diferencia: son dos nombres para el mismo producto.",
+    "c": "El antiséptico solo actúa sobre bacterias y el desinfectante también sobre virus y hongos.",
+    "d": "El antiséptico arrastra la suciedad y el desinfectante destruye los microorganismos."
+   },
+   "correcta": "a",
+   "explicacion": "Antiséptico, tejido vivo; desinfectante, objetos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), unidad de desinfección, desinfectantes y antisépticos."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-antisepticos",
+   "ideas": {
+    "b": "t15-antiseptico-igual-desinfectante",
+    "c": "t15-antiseptico-solo-bacterias",
+    "d": "t15-antiseptico-arrastre"
+   },
+   "leccion": {
+    "porque": "Los dos destruyen o inhiben microorganismos, pero el antiséptico se aplica sobre piel y mucosas y debe tolerarse; el desinfectante es para objetos y superficies.",
+    "descartes": {
+     "b": "Se diferencian por dónde se aplican: un desinfectante como la lejía no sirve para la piel.",
+     "c": "Los antisépticos también pueden ser fungicidas y viricidas.",
+     "d": "Los dos actúan químicamente; el arrastre es propio del lavado con agua y jabón."
+    },
+    "truco": "La lejía, al suelo; la clorhexidina, a la piel."
+   }
+  },
+  {
+   "id": "t15-p014",
+   "tema": "antisepticos",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "Un antiséptico con acción bacteriostática:",
+   "opciones": {
+    "a": "Destruye las bacterias y sus esporas.",
+    "b": "Elimina las bacterias por arrastre mecánico.",
+    "c": "Inhibe el crecimiento y la multiplicación de las bacterias sin llegar a destruirlas.",
+    "d": "Actúa sobre las bacterias, pero nunca puede actuar también sobre hongos o virus."
+   },
+   "correcta": "c",
+   "explicacion": "-stático frena; -cida mata.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), unidad de desinfección, desinfectantes y antisépticos."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-antisepticos",
+   "ideas": {
+    "a": "t15-bacteriostatico-mata",
+    "b": "t15-antiseptico-arrastre",
+    "d": "t15-antiseptico-solo-bacterias"
+   },
+   "leccion": {
+    "porque": "Bacteriostático significa que frena el crecimiento y la multiplicación de las bacterias sin matarlas; el efecto puede revertir al retirar el producto.",
+    "descartes": {
+     "a": "Destruir las bacterias es acción bactericida; destruir esporas, esporicida.",
+     "b": "Los antisépticos actúan por mecanismos químicos, no por arrastre.",
+     "d": "Un mismo producto puede ser bacteriostático y además actuar sobre hongos o virus."
+    },
+    "truco": "-cida, mata; -stático, para."
+   }
+  },
+  {
+   "id": "t15-p015",
+   "tema": "antisepticos",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "Sobre el alcohol etílico como antiséptico, es correcto que:",
+   "opciones": {
+    "a": "El de 96º es el de elección, porque cuanto más concentrado, más eficaz.",
+    "b": "Es un desinfectante de alto nivel que destruye las esporas.",
+    "c": "Actúa por arrastre, igual que el agua y el jabón.",
+    "d": "Es más eficaz al 70 % que al 96 %, porque necesita agua para desnaturalizar las proteínas."
+   },
+   "correcta": "d",
+   "explicacion": "Al 70 %: necesita agua para desnaturalizar.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
+    "organismo": "Centers for Disease Control and Prevention (HICPAC)",
+    "fecha": "2008",
+    "url": "https://www.cdc.gov/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-antisepticos",
+   "ideas": {
+    "a": "t15-alcohol-mas-concentrado",
+    "b": "t15-alcohol-alto-nivel",
+    "c": "t15-antiseptico-arrastre"
+   },
+   "leccion": {
+    "porque": "El alcohol mata desnaturalizando proteínas, y para eso necesita agua. Al 70 % es más eficaz que al 96 %, que además se evapora antes de actuar.",
+    "descartes": {
+     "a": "El muy concentrado desnaturaliza peor y se evapora antes: es menos eficaz.",
+     "b": "El alcohol no destruye esporas; es de nivel intermedio.",
+     "c": "Actúa químicamente, desnaturalizando proteínas."
+    },
+    "truco": "Alcohol al 70: ni puro ni aguado."
+   }
+  },
+  {
+   "id": "t15-p016",
+   "tema": "central_esterilizacion",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "En una central de esterilización, la circulación del material:",
+   "opciones": {
+    "a": "Puede volver de la zona estéril a la de lavado por el mismo pasillo.",
+    "b": "Sigue un solo sentido, de la zona sucia a la limpia y de esta a la estéril, sin cruces.",
+    "c": "Empieza en la zona limpia, donde se recibe y se lava el material usado.",
+    "d": "Empieza por el esterilizador, para que el personal pueda lavar después el material sin riesgo."
+   },
+   "correcta": "b",
+   "explicacion": "Circuito unidireccional: sucia, limpia, estéril.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
+    "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
+    "fecha": "2011",
+    "url": "https://www.sanidad.gob.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-central",
+   "ideas": {
+    "a": "t15-circuito-ida-vuelta",
+    "c": "t15-lavado-zona-limpia",
+    "d": "t15-esterilizar-sin-limpiar"
+   },
+   "leccion": {
+    "porque": "La central se organiza en un circuito de un solo sentido, de la zona sucia (recepción y lavado) a la limpia (preparación y empaquetado) y a la estéril (almacén), sin cruces.",
+    "descartes": {
+     "a": "Volver atrás o cruzarse mezcla lo sucio con lo procesado: el circuito es unidireccional.",
+     "c": "El material usado se recibe y se lava en la zona sucia.",
+     "d": "Se esteriliza después de limpiar: la suciedad impide que la esterilización funcione."
+    },
+    "truco": "En la central, siempre hacia delante."
+   }
+  },
+  {
+   "id": "t15-p017",
+   "tema": "preparacion_material",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "Al preparar instrumental articulado, como pinzas o tijeras, para su esterilización:",
+   "opciones": {
+    "a": "Se cierra del todo con la cremallera para que no se dañe en el paquete.",
+    "b": "Se envuelve en papel, sea cual sea el método con que se vaya a esterilizar.",
+    "c": "Se empaqueta sin limpiar, porque la esterilización eliminará los restos.",
+    "d": "Se coloca abierto o desbloqueado, para que el agente esterilizante llegue a todas sus superficies."
+   },
+   "correcta": "d",
+   "explicacion": "Abierto, para que el agente llegue a todo.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
+    "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
+    "fecha": "2011",
+    "url": "https://www.sanidad.gob.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-central",
+   "ideas": {
+    "a": "t15-empaquetar-cerrado",
+    "b": "t15-envoltorio-universal",
+    "c": "t15-esterilizar-sin-limpiar"
+   },
+   "leccion": {
+    "porque": "El agente esterilizante tiene que contactar con todas las superficies, también las de la articulación: el instrumental articulado va abierto o desbloqueado.",
+    "descartes": {
+     "a": "Cerrado, las superficies apretadas entre sí no quedan expuestas al agente.",
+     "b": "El envoltorio depende del método: el plasma de peróxido de hidrógeno no admite papel.",
+     "c": "Todo se limpia, se seca y se revisa antes de empaquetar."
+    },
+    "truco": "Lo que se esteriliza, abierto."
+   }
+  },
+  {
+   "id": "t15-p018",
+   "tema": "preparacion_material",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "Un material termosensible, como una óptica o un dispositivo de plástico, se esteriliza:",
+   "opciones": {
+    "a": "En autoclave a 134 ºC, como el resto del material.",
+    "b": "Con un método de baja temperatura, como el plasma de peróxido de hidrógeno o el óxido de etileno.",
+    "c": "En estufa de calor seco, que no lo moja.",
+    "d": "Con plasma de peróxido de hidrógeno, envuelto en papel o en tela de algodón."
+   },
+   "correcta": "b",
+   "explicacion": "Termosensible: baja temperatura.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
+    "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
+    "fecha": "2011",
+    "url": "https://www.sanidad.gob.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-central",
+   "ideas": {
+    "a": "t15-todo-al-autoclave",
+    "c": "t15-todo-al-autoclave",
+    "d": "t15-envoltorio-universal"
+   },
+   "leccion": {
+    "porque": "Lo que no aguanta el calor se esteriliza con métodos de baja temperatura: plasma de peróxido de hidrógeno, óxido de etileno o vapor a baja temperatura con formaldehído.",
+    "descartes": {
+     "a": "A 134 ºC el material termosensible se deforma o se estropea.",
+     "c": "El calor seco necesita aún más temperatura que el autoclave.",
+     "d": "El plasma no admite celulosa (papel, algodón): usa envoltorios sintéticos."
+    },
+    "truco": "Si aguanta el calor, autoclave; si no, baja temperatura."
+   }
+  },
+  {
+   "id": "t15-p019",
+   "tema": "metodos_esterilizacion",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "El autoclave esteriliza mediante:",
+   "opciones": {
+    "a": "Aire caliente, como la estufa de Poupinel.",
+    "b": "Vapor de agua saturado a presión, es decir, calor húmedo.",
+    "c": "Un gas químico, como el óxido de etileno.",
+    "d": "La filtración del contenido de la cámara."
+   },
+   "correcta": "b",
+   "explicacion": "Calor húmedo: vapor saturado a presión.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
+    "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
+    "fecha": "2011",
+    "url": "https://www.sanidad.gob.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-metodos",
+   "ideas": {
+    "a": "t15-autoclave-calor-seco",
+    "c": "t15-autoclave-gas-quimico",
+    "d": "t15-filtracion-solidos"
+   },
+   "leccion": {
+    "porque": "El autoclave esteriliza por calor húmedo: vapor de agua saturado a presión, a 121 ºC o 134 ºC. Es un método físico.",
+    "descartes": {
+     "a": "El aire caliente es el calor seco del Poupinel.",
+     "c": "El vapor solo transporta el calor; los gases químicos son otro grupo de métodos.",
+     "d": "La filtración se usa para líquidos y aire, no para el material del autoclave."
+    },
+    "truco": "Autoclave, agua; Poupinel, horno."
+   }
+  },
+  {
+   "id": "t15-p020",
+   "tema": "autoclave",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "¿Por qué se extrae el aire de la cámara del autoclave antes de la fase de esterilización?",
+   "opciones": {
+    "a": "Porque el aire impide que el vapor contacte con todas las superficies del material.",
+    "b": "En realidad no hace falta: el vapor calienta el aire y esteriliza igual.",
+    "c": "Porque el aire caliente es el que esteriliza, y así se renueva.",
+    "d": "Porque lo exige la prueba de Bowie-Dick para comprobar que mueren las esporas."
+   },
+   "correcta": "a",
+   "explicacion": "Donde hay aire, no llega el vapor.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
+    "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
+    "fecha": "2011",
+    "url": "https://www.sanidad.gob.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-metodos",
+   "ideas": {
+    "b": "t15-aire-no-estorba",
+    "c": "t15-autoclave-calor-seco",
+    "d": "t15-bowie-dick-biologico"
+   },
+   "leccion": {
+    "porque": "El vapor tiene que tocar todas las superficies. El aire que queda forma bolsas a las que el vapor no llega; por eso se extrae antes (prevacío).",
+    "descartes": {
+     "b": "Una bolsa de aire impide que el vapor llegue a esa zona, que queda sin esterilizar.",
+     "c": "En el autoclave esteriliza el vapor, no el aire caliente.",
+     "d": "La Bowie-Dick es un control químico de la extracción del aire; no lleva esporas."
+    },
+    "truco": "Donde hay aire, no hay vapor."
+   }
+  },
+  {
+   "id": "t15-p021",
+   "tema": "autoclave",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "Comparando los ciclos de autoclave de 121 ºC y de 134 ºC:",
+   "opciones": {
+    "a": "A 134 ºC hace falta más tiempo, porque el material tarda más en calentarse.",
+    "b": "El tiempo es el mismo; solo cambia la presión.",
+    "c": "La temperatura da igual si queda aire en la cámara, porque el aire también se calienta.",
+    "d": "A 134 ºC el tiempo de esterilización es más corto que a 121 ºC."
+   },
+   "correcta": "d",
+   "explicacion": "Más temperatura, menos tiempo.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
+    "organismo": "Centers for Disease Control and Prevention (HICPAC)",
+    "fecha": "2008",
+    "url": "https://www.cdc.gov/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-metodos",
+   "ideas": {
+    "a": "t15-mas-calor-mas-tiempo",
+    "b": "t15-mas-calor-mas-tiempo",
+    "c": "t15-aire-no-estorba"
+   },
+   "leccion": {
+    "porque": "Temperatura y tiempo van en sentido contrario: a 134 ºC basta con unos minutos de meseta; a 121 ºC hacen falta unos 15-20.",
+    "descartes": {
+     "a": "A más temperatura los microorganismos mueren antes: hace falta menos tiempo.",
+     "b": "Cambian la presión, la temperatura y, con ellas, el tiempo.",
+     "c": "El aire impide que el vapor llegue a todas las superficies, sea cual sea la temperatura."
+    },
+    "truco": "Más calor, menos reloj."
+   }
+  },
+  {
+   "id": "t15-p022",
+   "tema": "baja_temperatura",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "Sobre la esterilización con óxido de etileno, es correcto que:",
+   "opciones": {
+    "a": "Es un gas tóxico, y el material necesita aireación antes de usarse.",
+    "b": "El material se puede usar en cuanto termina el ciclo.",
+    "c": "Es un método físico, igual que el autoclave.",
+    "d": "Es el método de elección para esterilizar líquidos."
+   },
+   "correcta": "a",
+   "explicacion": "Tóxico: hay que airear.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
+    "organismo": "Centers for Disease Control and Prevention (HICPAC)",
+    "fecha": "2008",
+    "url": "https://www.cdc.gov/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-metodos",
+   "ideas": {
+    "b": "t15-oe-sin-aireacion",
+    "c": "t15-autoclave-gas-quimico",
+    "d": "t15-filtracion-solidos"
+   },
+   "leccion": {
+    "porque": "El óxido de etileno es un gas tóxico, inflamable y cancerígeno que el material absorbe; por eso necesita aireación antes de usarse.",
+    "descartes": {
+     "b": "El material retiene gas y debe airearse antes de llegar al paciente.",
+     "c": "Es un método químico: actúa por alquilación, a baja temperatura.",
+     "d": "Los líquidos que no aguantan el calor se esterilizan por filtración."
+    },
+    "truco": "Óxido de etileno: esterilizar y airear."
+   }
+  },
+  {
+   "id": "t15-p023",
+   "tema": "controles",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "Si la cinta indicadora externa de un paquete ha cambiado de color:",
+   "opciones": {
+    "a": "Garantiza que el contenido está estéril.",
+    "b": "Indica que el paquete ha pasado por un proceso de esterilización, pero no garantiza la esterilidad del contenido.",
+    "c": "Sustituye al control biológico de esa carga.",
+    "d": "Indica que la prueba de Bowie-Dick de ese día ha sido correcta."
+   },
+   "correcta": "b",
+   "explicacion": "Indicador de proceso: «he pasado», no «estoy estéril».",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
+    "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
+    "fecha": "2011",
+    "url": "https://www.sanidad.gob.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-controles",
+   "ideas": {
+    "a": "t15-cinta-es-esteril",
+    "c": "t15-cinta-es-esteril",
+    "d": "t15-bowie-dick-biologico"
+   },
+   "leccion": {
+    "porque": "La cinta es un indicador químico externo de proceso: distingue los paquetes procesados de los no procesados, pero no dice qué pasó dentro.",
+    "descartes": {
+     "a": "Solo informa del exterior del paquete; no garantiza que el agente llegara dentro.",
+     "c": "El único control que demuestra la destrucción de microorganismos es el biológico.",
+     "d": "La Bowie-Dick es una prueba aparte, con su propio paquete y la cámara vacía."
+    },
+    "truco": "Cinta virada: «he pasado», no «estoy estéril»."
+   }
+  },
+  {
+   "id": "t15-p024",
+   "tema": "controles",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "Los indicadores biológicos de esterilización:",
+   "opciones": {
+    "a": "Contienen bacterias patógenas habituales, como estafilococos.",
+    "b": "Son innecesarios si los registros de temperatura, presión y tiempo son correctos.",
+    "c": "Consisten en la prueba de Bowie-Dick, que se hace a diario con la cámara vacía.",
+    "d": "Contienen esporas bacterianas muy resistentes y son los únicos que demuestran la destrucción de microorganismos."
+   },
+   "correcta": "d",
+   "explicacion": "Esporas muy resistentes: la única prueba directa.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
+    "organismo": "Centers for Disease Control and Prevention (HICPAC)",
+    "fecha": "2008",
+    "url": "https://www.cdc.gov/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-controles",
+   "ideas": {
+    "a": "t15-biologico-cualquier-germen",
+    "b": "t15-controles-fisicos-bastan",
+    "c": "t15-bowie-dick-biologico"
+   },
+   "leccion": {
+    "porque": "Llevan esporas no patógenas muy resistentes al agente; si tras el ciclo no crecen al incubarlas, el ciclo fue eficaz. Es el único control que lo demuestra.",
+    "descartes": {
+     "a": "Se usan esporas, la forma más resistente: si mueren ellas, mueren todos.",
+     "b": "Los controles físicos miden la cámara, no el interior de cada paquete; se combinan con los demás.",
+     "c": "La Bowie-Dick es un control químico de la extracción del aire."
+    },
+    "truco": "Biológico es esporas."
+   }
+  },
+  {
+   "id": "t15-p025",
+   "tema": "material_esteril",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "Al abrir un paquete estéril con envoltura de solapas, la primera solapa se abre:",
+   "opciones": {
+    "a": "Hacia fuera, alejándola de uno.",
+    "b": "Hacia uno mismo, para ver bien el contenido.",
+    "c": "Por cualquier lado, porque los bordes del envoltorio también son estériles por dentro y por fuera.",
+    "d": "Hacia uno mismo, aunque el envoltorio esté húmedo, si la cinta ha virado."
+   },
+   "correcta": "a",
+   "explicacion": "Primero la más alejada, hacia fuera.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de asepsia y manipulación del material estéril."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-material-esteril",
+   "ideas": {
+    "b": "t15-abrir-hacia-uno",
+    "c": "t15-borde-campo-esteril",
+    "d": "t15-humedo-sigue-esteril"
+   },
+   "leccion": {
+    "porque": "Se abre primero la solapa más alejada, hacia fuera; después las laterales y por último la más cercana, hacia uno. Así no se pasa el brazo por encima del contenido.",
+    "descartes": {
+     "b": "Abrir la primera hacia uno obliga luego a cruzar el brazo sobre el contenido estéril.",
+     "c": "El exterior y los bordes del envoltorio no son estériles: solo se toca por fuera y por el orden correcto.",
+     "d": "Un paquete húmedo se considera contaminado, haya virado o no la cinta."
+    },
+    "truco": "Primero lejos; al final, hacia ti."
+   }
+  },
+  {
+   "id": "t15-p026",
+   "tema": "material_esteril",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "Antes de usar un paquete estéril, el TCAE comprueba:",
+   "opciones": {
+    "a": "Solo la fecha de caducidad: si está en fecha, sirve aunque esté húmedo.",
+    "b": "Solo que la cinta haya virado, porque eso garantiza la esterilidad.",
+    "c": "Que el envoltorio esté íntegro y seco, el indicador virado y la fecha de caducidad vigente.",
+    "d": "Nada, porque todo paquete estéril tiene la misma caducidad, sea cual sea el envoltorio o el almacén."
+   },
+   "correcta": "c",
+   "explicacion": "Íntegro, seco, indicador virado y en fecha.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
+    "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
+    "fecha": "2011",
+    "url": "https://www.sanidad.gob.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-material-esteril",
+   "ideas": {
+    "a": "t15-humedo-sigue-esteril",
+    "b": "t15-cinta-es-esteril",
+    "d": "t15-caducidad-fija"
+   },
+   "leccion": {
+    "porque": "Hay que comprobarlo todo: envoltorio íntegro y seco, indicador virado y caducidad vigente. Si falla algo, el paquete no se usa y se reprocesa.",
+    "descartes": {
+     "a": "Un paquete húmedo se considera contaminado aunque esté en fecha.",
+     "b": "La cinta solo indica que el paquete pasó por el proceso.",
+     "d": "La caducidad depende del envoltorio y del almacenamiento, y siempre se comprueba."
+    },
+    "truco": "Mojado o roto, contaminado."
+   }
+  },
+  {
+   "id": "t15-p027",
+   "tema": "material_esteril",
+   "subtema": "",
+   "materia": 15,
+   "enunciado": "La fecha de caducidad de un material estéril depende principalmente:",
+   "opciones": {
+    "a": "Solo del método de esterilización empleado.",
+    "b": "Del tipo de envoltorio y de las condiciones de almacenamiento y manipulación.",
+    "c": "De nada: un paquete estéril no caduca nunca si no se abre.",
+    "d": "De que la cinta indicadora haya virado."
+   },
+   "correcta": "b",
+   "explicacion": "Envoltorio y almacenamiento.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
+    "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
+    "fecha": "2011",
+    "url": "https://www.sanidad.gob.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t15-material-esteril",
+   "ideas": {
+    "a": "t15-caducidad-fija",
+    "c": "t15-caducidad-fija",
+    "d": "t15-cinta-es-esteril"
+   },
+   "leccion": {
+    "porque": "La esterilidad se pierde por sucesos (humedad, polvo, roturas, manipulación). Por eso la caducidad la marcan el envoltorio y las condiciones de almacenamiento y manipulación.",
+    "descartes": {
+     "a": "El método no protege al paquete una vez guardado: lo hace el envoltorio.",
+     "c": "Un envoltorio se va degradando y expuesto; por eso se fija una caducidad.",
+     "d": "La cinta solo indica que el paquete pasó por el proceso; no dice nada de cuánto dura."
+    },
+    "truco": "Caduca por lo que le pasa, no por cómo se esterilizó."
+   }
+  },
+  {
+   "id": "t16-p001",
+   "tema": "cadena_epidemiologica",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "En la cadena epidemiológica, el reservorio es:",
+   "opciones": {
+    "a": "El lugar donde el agente infeccioso vive y se multiplica.",
+    "b": "El ser vivo u objeto desde el que el agente pasa de forma inmediata al huésped.",
+    "c": "La persona con las defensas bajas que puede enfermar.",
+    "d": "La vía por la que el agente abandona al enfermo."
+   },
+   "correcta": "a",
+   "explicacion": "El reservorio es el hábitat del agente: donde vive y se multiplica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de la infección hospitalaria: cadena epidemiológica."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "b": "t16-fuente-donde-vive",
+    "c": "t16-huesped-como-fuente",
+    "d": "t16-salida-es-fuente"
+   },
+   "leccion": {
+    "porque": "El reservorio es el lugar (persona, animal, suelo, agua) donde el agente vive y se multiplica. Puede coincidir con la fuente de infección o no.",
+    "descartes": {
+     "b": "Eso define la fuente de infección, que puede ser distinta del reservorio.",
+     "c": "La persona con defensas bajas es el huésped susceptible.",
+     "d": "Eso es la puerta de salida."
+    },
+    "truco": "Reservorio = casa del microbio."
+   }
+  },
+  {
+   "id": "t16-p002",
+   "tema": "cadena_epidemiologica",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "Según la doctrina habitual de los manuales de TCAE, la cadena epidemiológica está formada por:",
+   "opciones": {
+    "a": "Tres eslabones: fuente de infección, mecanismo de transmisión y huésped susceptible.",
+    "b": "Tres eslabones: puerta de salida, mecanismo de transmisión y puerta de entrada.",
+    "c": "Tres eslabones: fuente de infección, mecanismo de transmisión y puerta de entrada.",
+    "d": "Tres eslabones: fuente de infección, vector y huésped susceptible."
+   },
+   "correcta": "a",
+   "explicacion": "Fuente, mecanismo de transmisión y huésped susceptible.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de la infección hospitalaria: cadena epidemiológica."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "b": "t16-salida-es-fuente",
+    "c": "t16-entrada-es-huesped",
+    "d": "t16-fomite-es-vector"
+   },
+   "leccion": {
+    "porque": "Los manuales de TCAE describen tres eslabones: fuente de infección (con su reservorio), mecanismo de transmisión y huésped susceptible. Las puertas de salida y de entrada son caminos dentro de esos eslabones.",
+    "descartes": {
+     "b": "Las puertas son caminos: la de salida pertenece a la fuente y la de entrada al huésped.",
+     "c": "La puerta de entrada no es el eslabón final: lo es el huésped susceptible.",
+     "d": "El vector es solo una forma de transmisión; el eslabón es el mecanismo de transmisión en conjunto."
+    },
+    "truco": "Quién da, cómo viaja, quién recibe."
+   }
+  },
+  {
+   "id": "t16-p003",
+   "tema": "cadena_epidemiologica",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "Una persona portadora de Staphylococcus aureus en las fosas nasales, sin síntomas:",
+   "opciones": {
+    "a": "Puede ser fuente de infección aunque no tenga síntomas.",
+    "b": "No transmite la bacteria mientras no tenga síntomas.",
+    "c": "Solo es fuente de infección si además está inmunodeprimida.",
+    "d": "Es un vector, porque lleva la bacteria de un paciente a otro."
+   },
+   "correcta": "a",
+   "explicacion": "El portador alberga el agente y lo puede transmitir sin enfermar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de la infección hospitalaria: cadena epidemiológica."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "b": "t16-portador-no-contagia",
+    "c": "t16-huesped-como-fuente",
+    "d": "t16-fomite-es-vector"
+   },
+   "leccion": {
+    "porque": "La fuente de infección puede ser un enfermo o un portador. El portador alberga el agente y lo elimina sin síntomas.",
+    "descartes": {
+     "b": "Los portadores transmiten sin síntomas: por eso son una fuente difícil de detectar.",
+     "c": "La inmunodepresión hace a alguien huésped susceptible, no fuente.",
+     "d": "Vector es un ser vivo, normalmente un artrópodo, que transporta el agente; una persona portadora es fuente."
+    },
+    "truco": "Sin síntomas no es sin microbios."
+   }
+  },
+  {
+   "id": "t16-p004",
+   "tema": "mecanismos_transmision",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "Una cuña mal desinfectada que transmite una bacteria de un paciente a otro es un ejemplo de transmisión:",
+   "opciones": {
+    "a": "Indirecta, por fómites.",
+    "b": "Directa, por contacto.",
+    "c": "Por vector mecánico.",
+    "d": "A través del reservorio, porque la bacteria vive en la cuña."
+   },
+   "correcta": "a",
+   "explicacion": "Un objeto inanimado en medio: transmisión indirecta por fómites.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de la infección hospitalaria: cadena epidemiológica."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "b": "t16-fomite-es-directa",
+    "c": "t16-fomite-es-vector",
+    "d": "t16-fuente-donde-vive"
+   },
+   "leccion": {
+    "porque": "Los objetos inanimados contaminados (instrumental, ropa, vajilla, cuñas) son fómites, y la transmisión que producen es indirecta.",
+    "descartes": {
+     "b": "Directa es sin intermediarios; aquí hay un objeto en medio.",
+     "c": "Los vectores son seres vivos, como los insectos.",
+     "d": "La cuña solo vehicula la bacteria; no es su hábitat habitual."
+    },
+    "truco": "Objeto en medio = fómite."
+   }
+  },
+  {
+   "id": "t16-p005",
+   "tema": "epidemiologia",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "La epidemiología:",
+   "opciones": {
+    "a": "Estudia la frecuencia, la distribución y los determinantes de la enfermedad en la población.",
+    "b": "Busca el diagnóstico de cada paciente concreto.",
+    "c": "Se ocupa solo de las enfermedades infecciosas.",
+    "d": "Estudia el tratamiento individual de cada enfermo durante un brote."
+   },
+   "correcta": "a",
+   "explicacion": "La epidemiología estudia la enfermedad en la población, no en el individuo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de la infección hospitalaria: conceptos de epidemiología y enfermedad transmisible."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "b": "t16-epidemiologia-individual",
+    "c": "t16-infecciosa-por-frecuencia",
+    "d": "t16-epidemiologia-individual"
+   },
+   "leccion": {
+    "porque": "La epidemiología estudia la frecuencia, distribución y determinantes de la salud y la enfermedad en la población, y su evolución en el tiempo, tanto de las enfermedades transmisibles como de las no transmisibles.",
+    "descartes": {
+     "b": "El diagnóstico individual es tarea de la clínica.",
+     "c": "También estudia enfermedades no transmisibles, como las cardiovasculares o el cáncer.",
+     "d": "El tratamiento de cada enfermo es clínica; la epidemiología estudia el brote como fenómeno colectivo."
+    },
+    "truco": "Clínica: una persona. Epidemiología: la población."
+   }
+  },
+  {
+   "id": "t16-p006",
+   "tema": "cadena_epidemiologica",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "Un paciente trasplantado, en tratamiento inmunosupresor, es en la cadena epidemiológica:",
+   "opciones": {
+    "a": "Un huésped susceptible.",
+    "b": "La fuente de infección de la unidad.",
+    "c": "La puerta de entrada.",
+    "d": "Un portador, porque su riesgo de infección es alto."
+   },
+   "correcta": "a",
+   "explicacion": "Las defensas bajas lo hacen huésped susceptible.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de la infección hospitalaria: cadena epidemiológica."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "b": "t16-huesped-como-fuente",
+    "c": "t16-entrada-es-huesped",
+    "d": "t16-huesped-como-fuente"
+   },
+   "leccion": {
+    "porque": "Quien tiene las defensas disminuidas y puede infectarse con facilidad es el huésped susceptible, el último eslabón de la cadena.",
+    "descartes": {
+     "b": "Para ser fuente hay que albergar el agente; su problema es recibirlo.",
+     "c": "La puerta de entrada es la vía (herida, catéter, mucosa), no la persona.",
+     "d": "Portador es quien alberga el agente sin síntomas; el riesgo de infectarse define al huésped."
+    },
+    "truco": "Defensas bajas = huésped."
+   }
+  },
+  {
+   "id": "t16-p007",
+   "tema": "infeccion_nosocomial",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "Se considera infección nosocomial la que:",
+   "opciones": {
+    "a": "No estaba presente ni incubándose al ingreso y aparece pasadas 48-72 horas, o tras el alta si se relaciona con la asistencia.",
+    "b": "Se manifiesta en el hospital, aunque el paciente ya la incubara al ingresar.",
+    "c": "Contraen los pacientes ingresados, nunca el personal.",
+    "d": "Aparece en las primeras 24 horas del ingreso."
+   },
+   "correcta": "a",
+   "explicacion": "Lo que cuenta es que se adquiera en el hospital, no que aparezca allí.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de la infección hospitalaria: definición y consecuencias."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-nosocomial",
+   "ideas": {
+    "b": "t16-nosocomial-al-ingreso",
+    "c": "t16-nosocomial-solo-pacientes",
+    "d": "t16-nosocomial-al-ingreso"
+   },
+   "leccion": {
+    "porque": "Es nosocomial la infección adquirida durante la asistencia, que no estaba presente ni incubándose al ingreso. Se toma como referencia que aparezca pasadas 48-72 horas del ingreso, o tras el alta si se relaciona con la asistencia.",
+    "descartes": {
+     "b": "Si ya la incubaba al ingresar, la adquirió fuera.",
+     "c": "También la puede adquirir el personal.",
+     "d": "En las primeras 24 horas lo habitual es que ya se estuviera incubando al ingreso."
+    },
+    "truco": "Ni presente ni incubándose al entrar."
+   }
+  },
+  {
+   "id": "t16-p008",
+   "tema": "infeccion_urinaria",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "La principal medida para prevenir la infección urinaria asociada a sonda vesical es:",
+   "opciones": {
+    "a": "Sondar solo cuando sea necesario, con técnica aséptica y sistema cerrado, y retirar la sonda cuanto antes.",
+    "b": "Elegir el mejor material de sonda, porque la técnica influye poco.",
+    "c": "Ninguna: depende sobre todo del estado previo del paciente.",
+    "d": "Cambiar la sonda cada pocos días aunque funcione bien, porque una sonda nueva no se infecta."
+   },
+   "correcta": "a",
+   "explicacion": "Indicación, asepsia, sistema cerrado y menos días de sonda.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de eliminación urinaria: sondaje vesical y prevención de la infección."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-nosocomial",
+   "ideas": {
+    "b": "t16-itu-tipo-sonda",
+    "c": "t16-in-culpa-paciente",
+    "d": "t16-itu-tipo-sonda"
+   },
+   "leccion": {
+    "porque": "El sondaje es la principal causa de infección urinaria nosocomial. Se previene con una indicación justificada, técnica aséptica, sistema de drenaje cerrado, bolsa por debajo de la vejiga y retirada precoz.",
+    "descartes": {
+     "b": "La técnica y el manejo pesan más que el material.",
+     "c": "El estado del paciente influye, pero la mayor parte del riesgo depende de la técnica y la duración.",
+     "d": "Los cambios innecesarios suponen más manipulación y más ocasiones de contaminar."
+    },
+    "truco": "La sonda infecta por cómo se pone y cuánto dura."
+   }
+  },
+  {
+   "id": "t16-p009",
+   "tema": "consecuencias",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "Respecto a las consecuencias de las infecciones nosocomiales, es cierto que:",
+   "opciones": {
+    "a": "Alargan la estancia, aumentan el coste y son causa importante de morbilidad y mortalidad.",
+    "b": "Solo suponen un aumento del gasto, sin repercusión en la mortalidad.",
+    "c": "Afectan solo a los pacientes; el personal no puede adquirirlas en el trabajo.",
+    "d": "Son casi todas inevitables, porque dependen solo de las defensas del paciente."
+   },
+   "correcta": "a",
+   "explicacion": "Cuestan dinero, días de estancia y vidas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de la infección hospitalaria: definición y consecuencias."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-nosocomial",
+   "ideas": {
+    "b": "t16-in-leve",
+    "c": "t16-nosocomial-solo-pacientes",
+    "d": "t16-in-culpa-paciente"
+   },
+   "leccion": {
+    "porque": "Las infecciones nosocomiales prolongan la estancia, aumentan los costes, causan morbilidad y mortalidad y favorecen las resistencias. Son un problema de salud pública.",
+    "descartes": {
+     "b": "Además del gasto, aumentan la mortalidad.",
+     "c": "El personal también puede adquirirlas.",
+     "d": "Una parte importante se puede prevenir con higiene de manos, asepsia y precauciones."
+    },
+    "truco": "Cuesta dinero, días y vidas."
+   }
+  },
+  {
+   "id": "t16-p010",
+   "tema": "higiene_manos",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "Según la OMS, la higiene de manos con solución hidroalcohólica:",
+   "opciones": {
+    "a": "Es la técnica de elección si las manos no están visiblemente sucias.",
+    "b": "Sirve también cuando las manos están visiblemente sucias.",
+    "c": "No hace falta al quitarse los guantes, porque las manos han estado protegidas.",
+    "d": "Requiere solo de 5 a 10 segundos de fricción."
+   },
+   "correcta": "a",
+   "explicacion": "Es la técnica de elección con las manos sin suciedad visible.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Manual técnico de referencia para la higiene de las manos",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2009",
+    "url": "https://www.who.int/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-barreras",
+   "ideas": {
+    "b": "t16-alcohol-manos-sucias",
+    "c": "t16-guantes-sustituyen",
+    "d": "t16-lavado-corto"
+   },
+   "leccion": {
+    "porque": "La OMS considera la fricción con solución hidroalcohólica la técnica de elección cuando las manos no están visiblemente sucias. Dura de 20 a 30 segundos.",
+    "descartes": {
+     "b": "Con suciedad visible se lavan con agua y jabón.",
+     "c": "Los guantes no sustituyen la higiene de manos: se hace también al quitarlos.",
+     "d": "La fricción dura de 20 a 30 segundos, hasta que las manos se secan."
+    },
+    "truco": "Manos limpias, alcohol; sucias, agua y jabón."
+   }
+  },
+  {
+   "id": "t16-p011",
+   "tema": "higiene_manos",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "Entre los cinco momentos de la higiene de manos de la OMS se encuentran:",
+   "opciones": {
+    "a": "Antes del contacto con el paciente y antes de una tarea limpia o aséptica.",
+    "b": "Solo después del contacto con el paciente, para no llevarse sus gérmenes.",
+    "c": "Solo antes de las técnicas estériles; en el resto bastan los guantes.",
+    "d": "Después del contacto con el paciente, pero no tras tocar su entorno si no se le ha tocado a él."
+   },
+   "correcta": "a",
+   "explicacion": "Dos momentos antes y tres después.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Manual técnico de referencia para la higiene de las manos",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2009",
+    "url": "https://www.who.int/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-barreras",
+   "ideas": {
+    "b": "t16-momentos-incompletos",
+    "c": "t16-guantes-sustituyen",
+    "d": "t16-momentos-incompletos"
+   },
+   "leccion": {
+    "porque": "Los cinco momentos son: antes del contacto con el paciente, antes de una tarea limpia o aséptica, después del riesgo de exposición a fluidos, después del contacto con el paciente y después del contacto con su entorno.",
+    "descartes": {
+     "b": "También hay momentos antes, para proteger al paciente.",
+     "c": "Los guantes no sustituyen la higiene de manos en ningún momento.",
+     "d": "Tocar el entorno del paciente es el quinto momento."
+    },
+    "truco": "Dos antes, tres después."
+   }
+  },
+  {
+   "id": "t16-p012",
+   "tema": "epi",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "¿Cuál es el orden correcto de retirada del equipo de protección individual?",
+   "opciones": {
+    "a": "Guantes, gafas o pantalla, bata y mascarilla, y después higiene de manos.",
+    "b": "Bata, gafas, mascarilla y, por último, los guantes.",
+    "c": "Guantes, mascarilla, bata y gafas, con higiene de manos solo si los guantes estaban rotos.",
+    "d": "Gafas, mascarilla, bata y guantes, sin higiene de manos al final."
+   },
+   "correcta": "a",
+   "explicacion": "De lo más contaminado a lo menos, y la higiene de manos al final.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
+    "organismo": "CDC (HICPAC)",
+    "fecha": "2007",
+    "url": "https://www.cdc.gov/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-barreras",
+   "ideas": {
+    "b": "t16-guantes-ultimos-fuera",
+    "c": "t16-guantes-sustituyen",
+    "d": "t16-guantes-ultimos-fuera"
+   },
+   "leccion": {
+    "porque": "Se retira primero lo más contaminado: guantes, luego gafas o pantalla, bata y, al final, la mascarilla, para no tocarse la cara con nada sucio. Después, higiene de manos.",
+    "descartes": {
+     "b": "Los guantes, lo más sucio, se quitan primero.",
+     "c": "La higiene de manos al final es obligatoria, con guantes rotos o no, y la mascarilla va la última.",
+     "d": "Los guantes van primero y la higiene de manos no se omite."
+    },
+    "truco": "Lo que más tocó, lo primero que sale."
+   }
+  },
+  {
+   "id": "t16-p013",
+   "tema": "precauciones_estandar",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "Las precauciones estándar se aplican:",
+   "opciones": {
+    "a": "A todos los pacientes, sea cual sea su diagnóstico.",
+    "b": "Solo a los pacientes con infección confirmada.",
+    "c": "Solo cuando hay sangre visible.",
+    "d": "Solo a pacientes de riesgo, como los usuarios de drogas por vía parenteral."
+   },
+   "correcta": "a",
+   "explicacion": "A todos los pacientes, siempre.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
+    "organismo": "CDC (HICPAC)",
+    "fecha": "2007",
+    "url": "https://www.cdc.gov/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-estandar",
+   "ideas": {
+    "b": "t16-estandar-solo-infecciosos",
+    "c": "t16-estandar-solo-sangre",
+    "d": "t16-estandar-solo-infecciosos"
+   },
+   "leccion": {
+    "porque": "Las precauciones estándar se aplican a todos los pacientes con independencia de su diagnóstico, porque muchas infecciones se desconocen.",
+    "descartes": {
+     "b": "Muchas infecciones no están diagnosticadas: por eso se aplican a todos.",
+     "c": "Cubren también fluidos, secreciones, excreciones, mucosas y piel no íntegra.",
+     "d": "No se seleccionan pacientes de riesgo: se aplican a todos."
+    },
+    "truco": "Estándar = a todos."
+   }
+  },
+  {
+   "id": "t16-p014",
+   "tema": "precauciones_estandar",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "Las precauciones estándar consideran potencialmente infecciosos:",
+   "opciones": {
+    "a": "La sangre, todos los fluidos, secreciones y excreciones (salvo el sudor), la piel no íntegra y las mucosas.",
+    "b": "Solo la sangre y los fluidos con sangre visible.",
+    "c": "Solo los fluidos de pacientes con VIH, hepatitis B o hepatitis C conocidas.",
+    "d": "Solo lo que se maneja en el quirófano o en técnicas estériles."
+   },
+   "correcta": "a",
+   "explicacion": "Todo lo que sale del cuerpo menos el sudor, más mucosas y piel no íntegra.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
+    "organismo": "CDC (HICPAC)",
+    "fecha": "2007",
+    "url": "https://www.cdc.gov/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-estandar",
+   "ideas": {
+    "b": "t16-estandar-solo-sangre",
+    "c": "t16-estandar-solo-infecciosos",
+    "d": "t16-guantes-por-tecnica"
+   },
+   "leccion": {
+    "porque": "Las estándar amplían las antiguas precauciones universales: consideran potencialmente infecciosos la sangre, todos los fluidos, secreciones y excreciones salvo el sudor, la piel no íntegra y las mucosas.",
+    "descartes": {
+     "b": "Eso era lo central de las antiguas precauciones universales; las estándar van más allá.",
+     "c": "Se aplican a todos los pacientes, se conozca o no su infección.",
+     "d": "El riesgo está en el fluido, no en el lugar ni en la técnica."
+    },
+    "truco": "Todo menos el sudor."
+   }
+  },
+  {
+   "id": "t16-p015",
+   "tema": "cortopunzantes",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "Tras usar una aguja en un paciente, lo correcto es:",
+   "opciones": {
+    "a": "Desecharla enseguida, sin reencapuchar, en el contenedor rígido de cortopunzantes.",
+    "b": "Reencapucharla con las dos manos para desecharla sin peligro.",
+    "c": "Dejarla en la bandeja y tirarla al terminar todas las técnicas.",
+    "d": "Meterla en el contenedor aunque esté lleno, presionando para que quepa."
+   },
+   "correcta": "a",
+   "explicacion": "Sin reencapuchar, al contenedor rígido, en el momento.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relacionados con la exposición a agentes biológicos",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2014",
+    "url": "https://www.insst.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-estandar",
+   "ideas": {
+    "b": "t16-reencapuchar",
+    "c": "t16-reencapuchar",
+    "d": "t16-contenedor-lleno"
+   },
+   "leccion": {
+    "porque": "Los cortopunzantes los desecha quien los usa, en el momento, sin reencapuchar, en un contenedor rígido cercano que no se llena por encima de su línea.",
+    "descartes": {
+     "b": "Reencapuchar con las dos manos es causa frecuente de pinchazos.",
+     "c": "Cuanto más tiempo está fuera del contenedor, más ocasiones de pincharse.",
+     "d": "Un contenedor lleno no se fuerza: se cierra y se cambia."
+    },
+    "truco": "Aguja usada, al contenedor sin capuchón."
+   }
+  },
+  {
+   "id": "t16-p016",
+   "tema": "aislamiento_protector",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "El aislamiento protector o inverso está indicado en:",
+   "opciones": {
+    "a": "Pacientes neutropénicos o trasplantados de médula ósea.",
+    "b": "Pacientes con tuberculosis pulmonar bacilífera.",
+    "c": "Pacientes con diarrea por Clostridioides difficile.",
+    "d": "Cualquier paciente con una enfermedad infecciosa grave."
+   },
+   "correcta": "a",
+   "explicacion": "Protege al paciente muy susceptible.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de las medidas de aislamiento (clasificación clásica de los aislamientos)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-aislamientos",
+   "ideas": {
+    "b": "t16-inverso-para-contagiosos",
+    "c": "t16-inverso-para-contagiosos",
+    "d": "t16-aislamiento-por-gravedad"
+   },
+   "leccion": {
+    "porque": "El aislamiento inverso protege a pacientes con las defensas muy bajas (neutropénicos, trasplantados, grandes quemados) de los gérmenes del exterior.",
+    "descartes": {
+     "b": "La tuberculosis pulmonar requiere aislamiento por vía aérea (respiratorio).",
+     "c": "Clostridioides difficile requiere precauciones de contacto (entérico).",
+     "d": "El aislamiento se elige por la vía de transmisión, no por la gravedad."
+    },
+    "truco": "Inverso: el peligro viene de fuera."
+   }
+  },
+  {
+   "id": "t16-p017",
+   "tema": "aislamiento_enterico",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "La hepatitis A requiere, además de las precauciones estándar, medidas frente a la transmisión:",
+   "opciones": {
+    "a": "Fecal-oral (aislamiento entérico).",
+    "b": "Sanguínea, igual que la hepatitis B y la C.",
+    "c": "Aérea, con habitación de presión negativa.",
+    "d": "Protectora, porque el hígado enfermo deja al paciente sin defensas."
+   },
+   "correcta": "a",
+   "explicacion": "Hepatitis A: transmisión fecal-oral, aislamiento entérico.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de las medidas de aislamiento (clasificación clásica de los aislamientos)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-aislamientos",
+   "ideas": {
+    "b": "t16-hepatitis-a-sangre",
+    "c": "t16-aislamiento-por-gravedad",
+    "d": "t16-inverso-para-contagiosos"
+   },
+   "leccion": {
+    "porque": "La hepatitis A se transmite por vía fecal-oral (agua, alimentos, manos). En la clasificación clásica le corresponde el aislamiento entérico; hoy, precauciones de contacto si el paciente es incontinente o lleva pañal.",
+    "descartes": {
+     "b": "Las hepatitis de transmisión sanguínea son las B y C.",
+     "c": "No se transmite por el aire.",
+     "d": "El aislamiento protector es para pacientes inmunodeprimidos, no para contagiosos."
+    },
+    "truco": "A de alimentos: fecal-oral."
+   }
+  },
+  {
+   "id": "t16-p018",
+   "tema": "aislamiento_estricto",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "Un paciente ingresado con varicela requiere:",
+   "opciones": {
+    "a": "Habitación individual con precauciones de transmisión aérea y de contacto (aislamiento estricto).",
+    "b": "Solo precauciones de contacto, porque se contagia al tocar las vesículas.",
+    "c": "Solo las precauciones estándar, como cualquier otro paciente.",
+    "d": "Aislamiento inverso, para protegerle de otras infecciones."
+   },
+   "correcta": "a",
+   "explicacion": "La varicela se transmite por aire y por contacto: aislamiento estricto.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
+    "organismo": "CDC (HICPAC)",
+    "fecha": "2007",
+    "url": "https://www.cdc.gov/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-aislamientos",
+   "ideas": {
+    "b": "t16-vesiculas-solo-contacto",
+    "c": "t16-estandar-bastan-siempre",
+    "d": "t16-inverso-para-contagiosos"
+   },
+   "leccion": {
+    "porque": "La varicela se transmite por vía aérea y por contacto con las lesiones. Requiere habitación individual con puerta cerrada, protección respiratoria, bata y guantes: el aislamiento estricto.",
+    "descartes": {
+     "b": "También se transmite por el aire.",
+     "c": "Las estándar no bastan cuando hay transmisión aérea.",
+     "d": "El inverso protege al paciente; aquí hay que proteger a los demás."
+    },
+    "truco": "Varicela: aire + contacto = estricto."
+   }
+  },
+  {
+   "id": "t16-p019",
+   "tema": "tipos_aislamiento",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "En la clasificación clásica de los aislamientos, el estricto se caracteriza porque:",
+   "opciones": {
+    "a": "Reúne varias barreras (habitación individual con puerta cerrada, mascarilla, bata y guantes) porque el agente se transmite por aire y por contacto.",
+    "b": "Se aplica a los pacientes más graves, sea cual sea la vía de transmisión.",
+    "c": "Protege al paciente inmunodeprimido de los gérmenes del exterior.",
+    "d": "Exige que todo el material que entra en la habitación sea estéril."
+   },
+   "correcta": "a",
+   "explicacion": "El estricto suma las barreras de aire y contacto.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de las medidas de aislamiento (clasificación clásica de los aislamientos)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-aislamientos",
+   "ideas": {
+    "b": "t16-aislamiento-por-gravedad",
+    "c": "t16-inverso-para-contagiosos",
+    "d": "t16-aislamiento-esteril"
+   },
+   "leccion": {
+    "porque": "El aislamiento estricto se aplica a enfermedades muy transmisibles por aire y por contacto (varicela, herpes zóster diseminado, difteria faríngea). Reúne habitación individual con puerta cerrada, mascarilla, bata y guantes.",
+    "descartes": {
+     "b": "Lo que decide el aislamiento es la vía de transmisión, no la gravedad.",
+     "c": "Eso es el aislamiento protector o inverso.",
+     "d": "Las barreras son limpias, no estériles."
+    },
+    "truco": "Estricto = todas las barreras."
+   }
+  },
+  {
+   "id": "t16-p020",
+   "tema": "gotas",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "La transmisión por gotas se caracteriza porque:",
+   "opciones": {
+    "a": "Las partículas son grandes (más de 5 micras) y no llegan lejos, en torno a un metro.",
+    "b": "Las partículas permanecen suspendidas en el aire durante horas y recorren grandes distancias.",
+    "c": "Exige mascarilla FFP2 y habitación con presión negativa.",
+    "d": "Solo se produce al tocar objetos contaminados."
+   },
+   "correcta": "a",
+   "explicacion": "Gotas grandes, poca distancia: caen pronto.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
+    "organismo": "CDC (HICPAC)",
+    "fecha": "2007",
+    "url": "https://www.cdc.gov/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-transmision",
+   "ideas": {
+    "b": "t16-gotas-es-aerea",
+    "c": "t16-gotas-es-aerea",
+    "d": "t16-fomite-es-directa"
+   },
+   "leccion": {
+    "porque": "Las gotas de Pflügge son partículas de más de 5 micras que se proyectan al toser, estornudar o hablar y caen a corta distancia, en torno a un metro. Basta la mascarilla quirúrgica para el personal.",
+    "descartes": {
+     "b": "Eso describe la transmisión aérea, con núcleos goticulares de 5 micras o menos.",
+     "c": "FFP2 y presión negativa son para la transmisión aérea.",
+     "d": "Tocar objetos contaminados es transmisión indirecta por fómites."
+    },
+    "truco": "Gota cae; aerosol flota."
+   }
+  },
+  {
+   "id": "t16-p021",
+   "tema": "aerea",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "Para atender a un paciente con tuberculosis pulmonar bacilífera, el personal debe usar:",
+   "opciones": {
+    "a": "Mascarilla de protección respiratoria FFP2 o superior, puesta antes de entrar en la habitación.",
+    "b": "Mascarilla quirúrgica, que basta para cualquier enfermedad respiratoria.",
+    "c": "Mascarilla FFP2 colocada ya dentro de la habitación, al acercarse al paciente.",
+    "d": "La misma mascarilla todo el turno, guardándola en el bolsillo entre habitaciones."
+   },
+   "correcta": "a",
+   "explicacion": "Transmisión aérea: FFP2 puesta antes de entrar.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
+    "organismo": "CDC (HICPAC)",
+    "fecha": "2007",
+    "url": "https://www.cdc.gov/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-transmision",
+   "ideas": {
+    "b": "t16-quirurgica-para-aerea",
+    "c": "t16-mascarilla-dentro",
+    "d": "t16-mascarilla-reutilizar"
+   },
+   "leccion": {
+    "porque": "La tuberculosis pulmonar bacilífera se transmite por vía aérea: el personal usa protección respiratoria FFP2 o superior, puesta y ajustada antes de entrar, y la desecha al salir.",
+    "descartes": {
+     "b": "La quirúrgica no protege a quien la lleva frente a aerosoles.",
+     "c": "Se pone antes de entrar: el agente está en el aire de toda la habitación.",
+     "d": "Se desecha al salir; guardarla contamina manos y ropa."
+    },
+    "truco": "Aire: FFP2 antes de la puerta."
+   }
+  },
+  {
+   "id": "t16-p022",
+   "tema": "contacto",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "En las precauciones de contacto, por ejemplo ante una bacteria multirresistente, el personal:",
+   "opciones": {
+    "a": "Se pone guantes y bata al entrar en la habitación y se los quita antes de salir.",
+    "b": "Solo se pone guantes; la bata no hace falta.",
+    "c": "Trabaja con guantes estériles y material estéril en todo momento.",
+    "d": "Se pone mascarilla FFP2 como medida principal, por ser una bacteria peligrosa."
+   },
+   "correcta": "a",
+   "explicacion": "Contacto: guantes y bata.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
+    "organismo": "CDC (HICPAC)",
+    "fecha": "2007",
+    "url": "https://www.cdc.gov/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-transmision",
+   "ideas": {
+    "b": "t16-contacto-sin-bata",
+    "c": "t16-aislamiento-esteril",
+    "d": "t16-aislamiento-por-gravedad"
+   },
+   "leccion": {
+    "porque": "En las precauciones de contacto se usan guantes y bata al entrar, material de uso exclusivo y habitación individual o cohorte. Se retiran antes de salir, con higiene de manos.",
+    "descartes": {
+     "b": "La ropa también transporta gérmenes: hace falta bata.",
+     "c": "Los guantes son limpios, no estériles, salvo para técnicas estériles.",
+     "d": "La vía es el contacto: la mascarilla FFP2 no la corta."
+    },
+    "truco": "Contacto: manos y ropa protegidas."
+   }
+  },
+  {
+   "id": "t16-p023",
+   "tema": "orina",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "Para un urocultivo en un paciente que orina de forma espontánea se recoge, preferentemente:",
+   "opciones": {
+    "a": "La primera orina de la mañana, del chorro medio, tras lavar los genitales, en frasco estéril.",
+    "b": "El primer chorro, porque arrastra más bacterias y da más rendimiento.",
+    "c": "Cualquier orina del día, sin lavado previo, en un frasco limpio.",
+    "d": "Orina de 24 horas conservada en la nevera."
+   },
+   "correcta": "a",
+   "explicacion": "Primera de la mañana, chorro medio, con lavado previo y frasco estéril.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de recogida de muestras biológicas (fase preanalítica, identificación, transporte y conservación)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-muestras",
+   "ideas": {
+    "b": "t16-orina-primer-chorro",
+    "c": "t16-orina-primer-chorro",
+    "d": "t16-muestra-nevera-todo"
+   },
+   "leccion": {
+    "porque": "Para el urocultivo se recoge el chorro medio de la primera orina de la mañana, tras lavar los genitales, en frasco estéril, y se envía enseguida o se refrigera.",
+    "descartes": {
+     "b": "El primer chorro arrastra la flora de la uretra y contamina el cultivo.",
+     "c": "Sin lavado y sin frasco estéril el cultivo sale contaminado.",
+     "d": "La orina de 24 horas es para determinaciones bioquímicas, no para cultivo."
+    },
+    "truco": "Lava, tira el primero, guarda el medio."
+   }
+  },
+  {
+   "id": "t16-p024",
+   "tema": "conservacion",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "Una muestra de líquido cefalorraquídeo para cultivo que no puede procesarse en el momento:",
+   "opciones": {
+    "a": "Se mantiene a temperatura ambiente o en estufa a 37 °C, nunca en nevera.",
+    "b": "Se guarda en la nevera a 4 °C, como el resto de las muestras.",
+    "c": "Se congela para conservarla hasta el día siguiente.",
+    "d": "Se envía sin identificar para no perder tiempo y se etiqueta en el laboratorio."
+   },
+   "correcta": "a",
+   "explicacion": "El LCR para cultivo no se enfría.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de recogida de muestras biológicas (fase preanalítica, identificación, transporte y conservación)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-muestras",
+   "ideas": {
+    "b": "t16-muestra-nevera-todo",
+    "c": "t16-muestra-nevera-todo",
+    "d": "t16-sin-volante-en-mano"
+   },
+   "leccion": {
+    "porque": "El LCR para cultivo se mantiene a temperatura ambiente o en estufa a 37 °C: gérmenes como el meningococo mueren con el frío.",
+    "descartes": {
+     "b": "El frío puede matar a los gérmenes que se buscan.",
+     "c": "Congelar tampoco sirve para el cultivo.",
+     "d": "Una muestra sin identificar no se procesa."
+    },
+    "truco": "LCR: nunca a la nevera."
+   }
+  },
+  {
+   "id": "t16-p025",
+   "tema": "identificacion",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "La identificación de un frasco de muestra biológica se hace:",
+   "opciones": {
+    "a": "En el cuerpo del recipiente, no en la tapa, con los datos del paciente, y la muestra va con su volante de petición.",
+    "b": "En la tapa, que es lo primero que se ve.",
+    "c": "Solo en el volante: el frasco no necesita etiqueta si van juntos.",
+    "d": "Después de entregarla, si se lleva en mano al laboratorio."
+   },
+   "correcta": "a",
+   "explicacion": "Etiqueta en el cuerpo del frasco y volante.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de recogida de muestras biológicas (fase preanalítica, identificación, transporte y conservación)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-muestras",
+   "ideas": {
+    "b": "t16-etiquetar-tapa",
+    "c": "t16-etiquetar-tapa",
+    "d": "t16-sin-volante-en-mano"
+   },
+   "leccion": {
+    "porque": "La muestra se identifica en el cuerpo del recipiente, en el momento de recogerla y junto al paciente, y viaja con su volante de petición.",
+    "descartes": {
+     "b": "La tapa se separa del frasco al abrirlo.",
+     "c": "El volante se puede separar del frasco: el recipiente debe ir identificado.",
+     "d": "Se identifica en la recogida, la lleve quien la lleve."
+    },
+    "truco": "Etiqueta en el frasco, no en la tapa."
+   }
+  },
+  {
+   "id": "t16-p026",
+   "tema": "accidente_biologico",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "Tras un pinchazo accidental con una aguja usada, lo correcto es:",
+   "opciones": {
+    "a": "Dejar sangrar, lavar con agua y jabón, aplicar un antiséptico y notificarlo enseguida a salud laboral o prevención.",
+    "b": "Apretar y exprimir la herida y aplicar lejía.",
+    "c": "Esperar al final del turno para notificarlo si el paciente no tiene infecciones conocidas.",
+    "d": "No hacer nada si se está vacunado de la hepatitis C."
+   },
+   "correcta": "a",
+   "explicacion": "Sangrar sin exprimir, lavar, antiséptico y notificar ya.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de prevención de riesgos biológicos: actuación ante una exposición accidental."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-riesgo-residuos",
+   "ideas": {
+    "b": "t16-pinchazo-apretar",
+    "c": "t16-pinchazo-apretar",
+    "d": "t16-vacuna-hepatitis-c"
+   },
+   "leccion": {
+    "porque": "Tras un pinchazo se deja sangrar sin exprimir, se lava con agua y jabón, se aplica un antiséptico y se notifica de inmediato, porque la profilaxis postexposición es más eficaz cuanto antes empieza.",
+    "descartes": {
+     "b": "Exprimir y aplicar lejía dañan el tejido y no reducen el riesgo.",
+     "c": "La profilaxis puede necesitarse en las primeras horas, y las infecciones del paciente pueden no conocerse.",
+     "d": "No existe vacuna frente a la hepatitis C."
+    },
+    "truco": "Sangra, lava, desinfecta y avisa ya."
+   }
+  },
+  {
+   "id": "t16-p027",
+   "tema": "agentes_biologicos",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "Según su riesgo de infección, los agentes biológicos se clasifican en:",
+   "opciones": {
+    "a": "Cuatro grupos, del 1 (poco probable que cause enfermedad) al 4 (enfermedad grave, propagación probable y sin tratamiento eficaz).",
+    "b": "Tres grupos: leve, moderado y grave.",
+    "c": "Cuatro grupos, en los que el 1 es el más peligroso.",
+    "d": "Dos grupos: patógenos y no patógenos."
+   },
+   "correcta": "a",
+   "explicacion": "Cuatro grupos, de menos (1) a más riesgo (4).",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relacionados con la exposición a agentes biológicos",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2014",
+    "url": "https://www.insst.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-riesgo-residuos",
+   "ideas": {
+    "b": "t16-grupos-riesgo-tres",
+    "c": "t16-grupos-riesgo-tres",
+    "d": "t16-grupos-riesgo-tres"
+   },
+   "leccion": {
+    "porque": "Los agentes biológicos se clasifican en cuatro grupos de riesgo, del 1 al 4, según su capacidad de causar enfermedad, de propagarse y de tener profilaxis o tratamiento eficaz.",
+    "descartes": {
+     "b": "Son cuatro grupos numerados.",
+     "c": "El 4 es el más peligroso, no el 1.",
+     "d": "La clasificación tiene cuatro grupos."
+    },
+    "truco": "Del 1 al 4, de menos a más."
+   }
+  },
+  {
+   "id": "t16-p028",
+   "tema": "residuos",
+   "subtema": "",
+   "materia": 16,
+   "enunciado": "Sobre los residuos que se generan en un hospital, es cierto que:",
+   "opciones": {
+    "a": "La mayoría son asimilables a urbanos o no específicos; solo una parte son residuos de riesgo con gestión especial.",
+    "b": "Todos son residuos peligrosos, porque salen de un centro sanitario.",
+    "c": "Los objetos cortantes y punzantes pueden ir en bolsa si se meten dentro de un guante.",
+    "d": "El contenedor rígido de punzantes se cierra cuando ya no cabe nada más."
+   },
+   "correcta": "a",
+   "explicacion": "Separar en origen por riesgo: solo una parte es de riesgo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de los residuos sanitarios. La clasificación por grupos de Cantabria está pendiente de que Sergio la verifique con la norma autonómica."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t16-riesgo-residuos",
+   "ideas": {
+    "b": "t16-todo-residuo-peligroso",
+    "c": "t16-reencapuchar",
+    "d": "t16-contenedor-lleno"
+   },
+   "leccion": {
+    "porque": "Los residuos sanitarios se separan en origen según su riesgo. Una gran parte son asimilables a urbanos o sanitarios no específicos; solo los biosanitarios de riesgo, citotóxicos y químicos requieren gestión especial.",
+    "descartes": {
+     "b": "La procedencia no decide: decide el riesgo.",
+     "c": "Los cortopunzantes van siempre en contenedor rígido.",
+     "d": "Se cierra al llegar a su línea de llenado, en torno a tres cuartos."
+    },
+    "truco": "Separa por riesgo, no por procedencia."
+   }
+  },
+  {
+   "id": "t17-p001",
+   "tema": "concepto",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "¿En el modelo de qué autora «mantener la higiene corporal y la integridad de la piel» es una de las 14 necesidades básicas?",
+   "opciones": {
+    "a": "Virginia Henderson.",
+    "b": "Dorothea Orem.",
+    "c": "Hildegard Peplau.",
+    "d": "Jean Watson."
+   },
+   "correcta": "a",
+   "explicacion": "Las 14 necesidades básicas son del modelo de Virginia Henderson.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de necesidades básicas del paciente y modelo de Virginia Henderson."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-concepto",
+   "ideas": {
+    "b": "t17-henderson-otra-autora",
+    "c": "t17-henderson-otra-autora",
+    "d": "t17-henderson-otra-autora"
+   },
+   "leccion": {
+    "porque": "Virginia Henderson describe 14 necesidades básicas; una de ellas es mantener la higiene corporal y la integridad de la piel.",
+    "descartes": {
+     "b": "Orem es la autora del déficit de autocuidado, no de las 14 necesidades.",
+     "c": "Peplau trabaja la relación interpersonal enfermera-paciente.",
+     "d": "Watson es la autora de la teoría del cuidado humano."
+    },
+    "truco": "Henderson = 14 necesidades."
+   }
+  },
+  {
+   "id": "t17-p002",
+   "tema": "concepto",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "Es un beneficio psicológico de la higiene del paciente:",
+   "opciones": {
+    "a": "Aumentar su sensación de bienestar y su autoestima.",
+    "b": "Eliminar el sudor y las células muertas de la piel.",
+    "c": "Estimular la circulación sanguínea.",
+    "d": "Prevenir las infecciones cutáneas."
+   },
+   "correcta": "a",
+   "explicacion": "Bienestar y autoestima son beneficios psicológicos; el resto actúa sobre la piel.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y aseo del paciente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-concepto",
+   "ideas": {
+    "b": "t17-beneficio-psicologico-es-fisico",
+    "c": "t17-beneficio-psicologico-es-fisico",
+    "d": "t17-beneficio-psicologico-es-fisico"
+   },
+   "leccion": {
+    "porque": "Los beneficios psicológicos tienen que ver con cómo se siente la persona: bienestar, autoestima, imagen de sí misma y relación con el equipo.",
+    "descartes": {
+     "b": "Quitar sudor y células muertas es un beneficio físico.",
+     "c": "Activar la circulación es un beneficio físico.",
+     "d": "Prevenir infecciones de la piel es un beneficio físico."
+    },
+    "truco": "Físico, lo que gana la piel; psicológico, lo que gana la persona."
+   }
+  },
+  {
+   "id": "t17-p003",
+   "tema": "concepto",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "Durante el aseo, la TCAE observa con atención la piel del paciente. ¿Con qué fin?",
+   "opciones": {
+    "a": "Detectar precozmente enrojecimientos o lesiones y comunicarlos a enfermería.",
+    "b": "Ninguno: la piel la valora solo la enfermera, en otro momento.",
+    "c": "Solo comprobar que la piel ha quedado limpia.",
+    "d": "Decidir ella misma el tratamiento de las lesiones que encuentre."
+   },
+   "correcta": "a",
+   "explicacion": "Observar la piel es un objetivo del aseo: lo anormal se comunica a enfermería.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y aseo del paciente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-concepto",
+   "ideas": {
+    "b": "t17-observar-no-es-higiene",
+    "c": "t17-observar-no-es-higiene",
+    "d": "t17-lesion-solo-anotar"
+   },
+   "leccion": {
+    "porque": "El aseo es el momento en que se ve toda la piel. Observarla para detectar a tiempo enrojecimientos, lesiones o úlceras es uno de sus objetivos, y lo que no es normal se comunica a la enfermera.",
+    "descartes": {
+     "b": "La valoración es de enfermería, pero la detección precoz empieza en el aseo.",
+     "c": "Además de la limpieza, se buscan signos de lesión.",
+     "d": "El tratamiento lo decide enfermería; la TCAE observa, comunica y registra."
+    },
+    "truco": "Lavar es también mirar."
+   }
+  },
+  {
+   "id": "t17-p004",
+   "tema": "concepto",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "Un paciente con incontinencia tiene la piel de las ingles blanquecina, blanda y arrugada. Lo más probable es que presente:",
+   "opciones": {
+    "a": "Maceración por humedad prolongada.",
+    "b": "Sequedad por falta de hidratación.",
+    "c": "Endurecimiento de la piel por el masaje.",
+    "d": "Una piel bien hidratada que no necesita más cuidados."
+   },
+   "correcta": "a",
+   "explicacion": "Piel blanda, blanquecina y arrugada por humedad: maceración.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y aseo del paciente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-concepto",
+   "ideas": {
+    "b": "t17-maceracion-es-sequedad",
+    "c": "t17-maceracion-es-sequedad",
+    "d": "t17-secado-opcional"
+   },
+   "leccion": {
+    "porque": "La humedad mantenida de la orina y los pliegues reblandece la piel y la hace frágil: es la maceración. Se previene con cambios frecuentes y secando bien.",
+    "descartes": {
+     "b": "La sequedad da piel áspera y agrietada, no blanda y blanquecina.",
+     "c": "El masaje suave no endurece la piel.",
+     "d": "Es humedad de más, no buena hidratación: hay que secar y proteger."
+    },
+    "truco": "Macerar = dejar en remojo."
+   }
+  },
+  {
+   "id": "t17-p005",
+   "tema": "encamado",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "En el aseo de un paciente encamado, ¿cuál es el orden adecuado?",
+   "opciones": {
+    "a": "Cara, cuello y orejas; brazos y manos; tórax y abdomen; piernas y pies; espalda y nalgas; genitales.",
+    "b": "Genitales y nalgas primero; después el resto del cuerpo, de abajo arriba.",
+    "c": "Pies, piernas, abdomen, tórax, brazos y, por último, la cara.",
+    "d": "En el sentido de las agujas del reloj, empezando por el brazo derecho."
+   },
+   "correcta": "a",
+   "explicacion": "De limpio a sucio: de la cara a los genitales.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene del paciente encamado."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "b": "t17-genitales-primero",
+    "c": "t17-orden-de-abajo-arriba",
+    "d": "t17-orden-reloj"
+   },
+   "leccion": {
+    "porque": "El aseo va de las zonas más limpias a las más sucias para no llevar microorganismos a zonas limpias: cara, cuello y orejas, extremidades superiores, tórax y abdomen, extremidades inferiores, espalda y nalgas, y genitales al final.",
+    "descartes": {
+     "b": "Empezar por lo más sucio contaminaría todo lo que se lava después.",
+     "c": "Los pies están más sucios que la cara: así se llevaría su suciedad a la cara.",
+     "d": "El orden no lo marca el reloj, sino lo limpia o sucia que está cada zona."
+    },
+    "truco": "Como cae el agua de la ducha, y los genitales al final."
+   }
+  },
+  {
+   "id": "t17-p006",
+   "tema": "encamado",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "Durante el aseo en cama, el agua de la palangana se cambia:",
+   "opciones": {
+    "a": "Siempre que esté sucia o fría y, en todo caso, antes de lavar los genitales.",
+    "b": "Solo al terminar el aseo.",
+    "c": "Nunca durante el aseo, para que no se pierda el calor.",
+    "d": "Solo si el paciente lo pide."
+   },
+   "correcta": "a",
+   "explicacion": "Se cambia cuando haga falta y siempre antes de la zona genital.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene del paciente encamado."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "b": "t17-agua-no-se-cambia",
+    "c": "t17-limpio-sucio-es-ahorro",
+    "d": "t17-agua-no-se-cambia"
+   },
+   "leccion": {
+    "porque": "El agua usada lleva suciedad y gérmenes aunque no se vea turbia, y además se enfría. Se cambia cuantas veces haga falta y siempre antes de lavar los genitales.",
+    "descartes": {
+     "b": "Al terminar ya se habría usado agua sucia en zonas limpias.",
+     "c": "Mantener el calor no justifica lavar con agua contaminada; se cambia por agua templada.",
+     "d": "Es una decisión técnica de la TCAE, no depende de que lo pida el paciente."
+    },
+    "truco": "Agua nueva para los genitales."
+   }
+  },
+  {
+   "id": "t17-p007",
+   "tema": "encamado",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "Al lavar cada zona del paciente encamado, lo correcto es:",
+   "opciones": {
+    "a": "Enjabonar, aclarar y secar enseguida, insistiendo en los pliegues.",
+    "b": "Enjabonar y dejar que la piel se seque al aire.",
+    "c": "Enjabonar y aclarar todo el cuerpo, y secarlo todo junto al final.",
+    "d": "Frotar con fuerza para arrastrar la suciedad sin necesidad de aclarar."
+   },
+   "correcta": "a",
+   "explicacion": "Zona a zona: enjabonar, aclarar y secar bien, sobre todo los pliegues.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y aseo del paciente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "b": "t17-secado-opcional",
+    "c": "t17-secado-opcional",
+    "d": "t17-esponja-fuerte"
+   },
+   "leccion": {
+    "porque": "Cada zona se enjabona, se aclara para no dejar restos de jabón y se seca enseguida, sin frotar, insistiendo en pliegues y entre los dedos para evitar la maceración.",
+    "descartes": {
+     "b": "Al aire el paciente se enfría y los pliegues quedan húmedos.",
+     "c": "Mientras se lava el resto, las zonas mojadas enfrían y se maceran.",
+     "d": "Frotar fuerte irrita la piel, y el jabón sin aclarar la reseca."
+    },
+    "truco": "Enjabonar, aclarar, secar. Zona a zona."
+   }
+  },
+  {
+   "id": "t17-p008",
+   "tema": "encamado",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "Para que el paciente no se enfríe durante el aseo en cama:",
+   "opciones": {
+    "a": "Se destapa solo la zona que se va a lavar y se cubre en cuanto se seca.",
+    "b": "Se le destapa entero desde el principio para ver toda la piel de una vez.",
+    "c": "No hace falta ninguna medida: en la cama el paciente no se enfría.",
+    "d": "Se le deja descubierto, pero se sube la calefacción."
+   },
+   "correcta": "a",
+   "explicacion": "Destapar solo lo que se lava evita el frío y respeta la intimidad.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene del paciente encamado."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "b": "t17-destapar-todo",
+    "c": "t17-tiempo-no-importa",
+    "d": "t17-destapar-todo"
+   },
+   "leccion": {
+    "porque": "La piel mojada y descubierta pierde calor. Se destapa solo la zona que se lava y se tapa al secarla; así se evita el enfriamiento y se preserva la intimidad.",
+    "descartes": {
+     "b": "Destapado entero se enfría y queda expuesto.",
+     "c": "La piel húmeda pierde calor también en la cama.",
+     "d": "La calefacción ayuda, pero no sustituye a tapar ni protege la intimidad."
+    },
+    "truco": "Destapa, lava, seca, tapa."
+   }
+  },
+  {
+   "id": "t17-p009",
+   "tema": "encamado",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "La entremetida colocada bajo un paciente inmovilizado sirve para:",
+   "opciones": {
+    "a": "Movilizarlo con menos roce, facilitar su aseo y el cambio de ropa, y ahorrar esfuerzo al personal.",
+    "b": "Solo proteger el colchón de la orina.",
+    "c": "Solo que el personal se canse menos.",
+    "d": "Solo facilitar el aseo de la espalda."
+   },
+   "correcta": "a",
+   "explicacion": "La entremetida tiene varias funciones a la vez.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene del paciente encamado."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "b": "t17-entremetida-una-funcion",
+    "c": "t17-entremetida-una-funcion",
+    "d": "t17-entremetida-una-funcion"
+   },
+   "leccion": {
+    "porque": "La entremetida o sábana de arrastre sirve para desplazar al paciente sin arrastrar su piel, facilita el aseo y el cambio de ropa, y reduce el esfuerzo del personal.",
+    "descartes": {
+     "b": "Puede proteger algo la cama, pero no es su única función.",
+     "c": "Ahorra esfuerzo, pero también protege la piel del paciente al moverlo.",
+     "d": "Ayuda en el aseo, pero también a movilizar y a cambiar la ropa."
+    },
+    "truco": "Entremetida: mover, lavar y cambiar."
+   }
+  },
+  {
+   "id": "t17-p010",
+   "tema": "encamado",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "¿Por qué la zona genital y anal se lava al final del aseo y con agua limpia?",
+   "opciones": {
+    "a": "Porque es la zona más contaminada y así no se llevan microorganismos al resto del cuerpo.",
+    "b": "Porque así se aprovecha el agua que queda en la palangana.",
+    "c": "Porque el orden da igual y es solo una costumbre.",
+    "d": "Porque al final del aseo el agua está a mejor temperatura."
+   },
+   "correcta": "a",
+   "explicacion": "De limpio a sucio: lo más contaminado, al final.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene del paciente encamado."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "b": "t17-limpio-sucio-es-ahorro",
+    "c": "t17-orden-reloj",
+    "d": "t17-limpio-sucio-es-ahorro"
+   },
+   "leccion": {
+    "porque": "Es la aplicación de la regla de limpio a sucio: la zona genital y anal es la más contaminada, por eso va la última y con agua limpia, para no llevar sus microorganismos a otras zonas.",
+    "descartes": {
+     "b": "Se usa agua nueva, no la que queda.",
+     "c": "El orden tiene un motivo de asepsia, no es costumbre.",
+     "d": "Al final el agua está más fría, no mejor; por eso se cambia."
+    },
+    "truco": "Lo sucio, al final, para que no viaje."
+   }
+  },
+  {
+   "id": "t17-p011",
+   "tema": "zonas",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "Para la higiene bucal de un paciente inconsciente:",
+   "opciones": {
+    "a": "Se le coloca en decúbito lateral y se usan torundas humedecidas.",
+    "b": "Se le coloca en decúbito supino con la cabeza recta.",
+    "c": "No se hace hasta que recupere la conciencia.",
+    "d": "Se le enjuaga con abundante agua con una jeringa."
+   },
+   "correcta": "a",
+   "explicacion": "De lado y con torundas, para evitar la aspiración.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene de zonas especiales (boca, ojos, oídos, cabello, genitales, uñas y pies)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "b": "t17-boca-supino",
+    "c": "t17-boca-solo-consciente",
+    "d": "t17-enjuagar-con-jeringa"
+   },
+   "leccion": {
+    "porque": "El inconsciente no protege su vía aérea. Se le pone de lado o con la cabeza ladeada y se limpian dientes, encías y lengua con torundas humedecidas en solución bucal, sin meter agua abundante.",
+    "descartes": {
+     "b": "Boca arriba, el líquido puede pasar a la vía aérea.",
+     "c": "Necesita higiene bucal frecuente precisamente porque no come ni bebe.",
+     "d": "No puede escupir: el agua abundante puede aspirarse."
+    },
+    "truco": "Inconsciente: de lado y con torunda."
+   }
+  },
+  {
+   "id": "t17-p012",
+   "tema": "zonas",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "En la higiene de los ojos se debe:",
+   "opciones": {
+    "a": "Usar gasas humedecidas en suero fisiológico, una distinta para cada ojo y cada pasada.",
+    "b": "Usar la misma gasa para los dos ojos si está limpia.",
+    "c": "Limpiar con bastoncillos de algodón el interior del ojo.",
+    "d": "Lavarlos con agua y jabón, igual que el resto del cuerpo."
+   },
+   "correcta": "a",
+   "explicacion": "Gasa con suero, distinta en cada pasada; sin bastoncillos ni jabón.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene de zonas especiales (boca, ojos, oídos, cabello, genitales, uñas y pies)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "b": "t17-misma-gasa-ambos-ojos",
+    "c": "t17-bastoncillo-dentro",
+    "d": "t17-jabon-en-ojos-y-cara"
+   },
+   "leccion": {
+    "porque": "Los ojos se limpian con gasas humedecidas en suero fisiológico, una distinta para cada ojo y cada pasada, con suavidad y sin jabón, para no llevar secreciones de un sitio a otro.",
+    "descartes": {
+     "b": "Tras la primera pasada la gasa ya lleva secreciones.",
+     "c": "El bastoncillo es rígido y puede lesionar el ojo.",
+     "d": "El jabón irrita los ojos: se usa jabón en todo el cuerpo salvo en ojos y cara."
+    },
+    "truco": "Una pasada, una gasa."
+   }
+  },
+  {
+   "id": "t17-p013",
+   "tema": "zonas",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "Al lavar el cabello a un paciente encamado, es correcto:",
+   "opciones": {
+    "a": "Proteger los oídos con algodón, usar agua templada comprobada y champú, y secar enseguida.",
+    "b": "Usar agua a temperatura ambiente para no quemarle.",
+    "c": "Usar solo agua, sin champú, para no irritar.",
+    "d": "Hacerlo siempre entre dos personas, aunque el paciente colabore."
+   },
+   "correcta": "a",
+   "explicacion": "Agua templada, champú, oídos protegidos y secado; el número de personas depende del paciente.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene de zonas especiales (boca, ojos, oídos, cabello, genitales, uñas y pies)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "b": "t17-cabello-agua-fria",
+    "c": "t17-cabello-sin-champu",
+    "d": "t17-siempre-dos-personas"
+   },
+   "leccion": {
+    "porque": "Con el paciente en posición de Roser si no hay contraindicación, se protegen oídos y ojos, se lava con agua templada comprobada y champú, se aclara bien y se seca enseguida.",
+    "descartes": {
+     "b": "El agua fría enfría al paciente; se usa templada y comprobada.",
+     "c": "Sin champú no se elimina la grasa.",
+     "d": "El número de personas depende del estado y la colaboración del paciente."
+    },
+    "truco": "Templada, con champú y secado."
+   }
+  },
+  {
+   "id": "t17-p014",
+   "tema": "zonas",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "En la higiene genital de una mujer, la limpieza se hace:",
+   "opciones": {
+    "a": "De delante hacia atrás, del pubis hacia el ano.",
+    "b": "Del ano hacia el pubis.",
+    "c": "En círculos, del centro hacia fuera.",
+    "d": "En cualquier dirección, si después se aclara bien."
+   },
+   "correcta": "a",
+   "explicacion": "De pubis a ano, para no llevar bacterias del ano a la uretra.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene de zonas especiales (boca, ojos, oídos, cabello, genitales, uñas y pies)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "b": "t17-genitales-direccion",
+    "c": "t17-genitales-direccion",
+    "d": "t17-genitales-direccion"
+   },
+   "leccion": {
+    "porque": "Se lava de delante hacia atrás, de pubis a ano, con una parte limpia de la manopla o una gasa distinta en cada pasada. Así no se arrastran bacterias intestinales hacia la uretra y la vagina.",
+    "descartes": {
+     "b": "Llevaría bacterias del ano a la uretra.",
+     "c": "Los círculos mezclan la zona anal con la vulva.",
+     "d": "El aclarado no deshace el arrastre de bacterias hacia la uretra."
+    },
+    "truco": "De delante hacia atrás, siempre."
+   }
+  },
+  {
+   "id": "t17-p015",
+   "tema": "zonas",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "En la higiene genital de un hombre no circuncidado:",
+   "opciones": {
+    "a": "Se retrae el prepucio, se lava y seca el glande y se vuelve a colocar el prepucio.",
+    "b": "No se retrae el prepucio: basta con lavar la parte externa.",
+    "c": "Se retrae el prepucio y se deja así para que el glande se airee.",
+    "d": "Se lava solo con antiséptico, sin agua ni jabón."
+   },
+   "correcta": "a",
+   "explicacion": "Retraer, lavar, secar y volver a colocar el prepucio.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene de zonas especiales (boca, ojos, oídos, cabello, genitales, uñas y pies)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "b": "t17-prepucio",
+    "c": "t17-prepucio",
+    "d": "t17-prepucio"
+   },
+   "leccion": {
+    "porque": "Bajo el prepucio se acumulan secreciones: se retrae, se lavan glande y surco con agua y jabón, se secan y se vuelve a colocar el prepucio en su sitio para evitar una parafimosis.",
+    "descartes": {
+     "b": "Sin retraerlo quedan secreciones en el glande.",
+     "c": "Retraído puede comprimir el glande: parafimosis.",
+     "d": "La higiene genital se hace con agua y jabón, no con antiséptico."
+    },
+    "truco": "Retraer, lavar, secar y volver a cubrir."
+   }
+  },
+  {
+   "id": "t17-p016",
+   "tema": "zonas",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "Respecto al cuidado de las uñas y los pies:",
+   "opciones": {
+    "a": "Las uñas de los pies se cortan rectas y, en el diabético, no se cortan sin indicación.",
+    "b": "Las uñas de los pies se cortan redondeadas, como las de las manos.",
+    "c": "Las uñas de los pies se cortan muy cortas y en pico para que no se claven.",
+    "d": "Los pies se dejan en remojo largo rato y no hace falta secar entre los dedos."
+   },
+   "correcta": "a",
+   "explicacion": "Pies: uñas rectas; diabético, con indicación; secar entre los dedos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene de zonas especiales (boca, ojos, oídos, cabello, genitales, uñas y pies)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "b": "t17-unas-pies",
+    "c": "t17-unas-pies",
+    "d": "t17-secado-opcional"
+   },
+   "leccion": {
+    "porque": "Las uñas de los pies se cortan rectas para evitar que se encarnen. En el diabético no se cortan sin indicación, se evitan los remojos largos y se seca muy bien entre los dedos.",
+    "descartes": {
+     "b": "Redondeadas, los bordes se clavan al crecer.",
+     "c": "Cortas y en pico favorecen la uña encarnada.",
+     "d": "El remojo largo macera la piel y la humedad entre los dedos favorece hongos."
+    },
+    "truco": "Manos en curva, pies en recta."
+   }
+  },
+  {
+   "id": "t17-p017",
+   "tema": "zonas",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "La inflamación de la mucosa de la boca se denomina:",
+   "opciones": {
+    "a": "Estomatitis.",
+    "b": "Gingivitis.",
+    "c": "Glositis.",
+    "d": "Xerostomía."
+   },
+   "correcta": "a",
+   "explicacion": "Estoma = boca: estomatitis.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene de zonas especiales (boca, ojos, oídos, cabello, genitales, uñas y pies)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "b": "t17-terminos-boca",
+    "c": "t17-terminos-boca",
+    "d": "t17-terminos-boca"
+   },
+   "leccion": {
+    "porque": "Estomatitis es la inflamación de la mucosa bucal. Las demás nombran otra parte o problema de la boca.",
+    "descartes": {
+     "b": "Gingivitis es la inflamación de las encías.",
+     "c": "Glositis es la inflamación de la lengua.",
+     "d": "Xerostomía es la sequedad de boca."
+    },
+    "truco": "Estoma, boca; gingi, encía; glosa, lengua; xero, seco."
+   }
+  },
+  {
+   "id": "t17-p018",
+   "tema": "zonas",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "La prótesis dental removible de un paciente:",
+   "opciones": {
+    "a": "Se retira, se cepilla fuera de la boca y se guarda en un recipiente con agua, identificado.",
+    "b": "Se cepilla puesta, para no molestar al paciente.",
+    "c": "Se guarda envuelta en una servilleta para que no se pierda.",
+    "d": "Se guarda en seco en la mesilla, sin recipiente."
+   },
+   "correcta": "a",
+   "explicacion": "Fuera de la boca, cepillada y en agua, con su nombre.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene de zonas especiales (boca, ojos, oídos, cabello, genitales, uñas y pies)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "b": "t17-protesis-dental",
+    "c": "t17-protesis-dental",
+    "d": "t17-protesis-dental"
+   },
+   "leccion": {
+    "porque": "La prótesis se retira, se cepilla fuera de la boca y se guarda en un recipiente con agua, tapado e identificado. Así se limpia entera, no se deforma y no se pierde.",
+    "descartes": {
+     "b": "Puesta no se limpia su cara interna ni las encías.",
+     "c": "Envuelta en papel se tira por error con facilidad.",
+     "d": "En seco se deforma."
+    },
+    "truco": "Fuera, cepillada y en agua con nombre."
+   }
+  },
+  {
+   "id": "t17-p019",
+   "tema": "recien_nacido",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "En el baño del recién nacido es correcto:",
+   "opciones": {
+    "a": "Tener todo el material preparado al alcance y no dejarle solo en ningún momento.",
+    "b": "Dejarle un instante en la bañera para coger algo, si el agua cubre poco.",
+    "c": "Alargar el baño unos quince minutos para que se relaje.",
+    "d": "Usar el jabón de adultos y la esponja común de la unidad."
+   },
+   "correcta": "a",
+   "explicacion": "Material preparado y nunca solo; baño breve con jabón y esponja propios.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y cuidados del recién nacido."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-recien-nacido",
+   "ideas": {
+    "b": "t17-rn-dejar-solo",
+    "c": "t17-rn-bano-largo",
+    "d": "t17-rn-jabon-cualquiera"
+   },
+   "leccion": {
+    "porque": "El recién nacido puede ahogarse con muy poca agua: el material se prepara antes y no se le suelta. El baño es breve, de unos cinco minutos, con jabón específico y esponja de uso exclusivo.",
+    "descartes": {
+     "b": "Unos segundos y poca agua bastan para un accidente.",
+     "c": "Se enfría con facilidad: el baño no debe exceder de unos cinco minutos.",
+     "d": "Su piel es delicada y la esponja compartida transmite infecciones."
+    },
+    "truco": "Primero el material; luego el bebé, y no se suelta."
+   }
+  },
+  {
+   "id": "t17-p020",
+   "tema": "recien_nacido",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "La temperatura del agua del baño del recién nacido:",
+   "opciones": {
+    "a": "Ronda los 36-37 °C y se comprueba con termómetro de baño o con el codo.",
+    "b": "Se comprueba con la mano y puede estar a unos 42-44 °C.",
+    "c": "Se ajusta a ojo, viendo si el bebé llora al meterle.",
+    "d": "Debe estar a unos 28-30 °C para que no sude."
+   },
+   "correcta": "a",
+   "explicacion": "Cerca de la temperatura corporal, comprobada con termómetro o codo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y cuidados del recién nacido."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-recien-nacido",
+   "ideas": {
+    "b": "t17-rn-agua-a-ojo",
+    "c": "t17-rn-agua-a-ojo",
+    "d": "t17-rn-agua-a-ojo"
+   },
+   "leccion": {
+    "porque": "El agua debe estar cerca de la temperatura corporal, unos 36-37 °C, comprobada con termómetro de baño o con el codo antes de meter al bebé.",
+    "descartes": {
+     "b": "La mano tolera más calor que la piel del bebé; a esa temperatura puede quemarse.",
+     "c": "Si se comprueba metiéndole, el daño ya está hecho.",
+     "d": "A esa temperatura se enfría."
+    },
+    "truco": "Agua a 37: la del cuerpo. Se prueba con el codo."
+   }
+  },
+  {
+   "id": "t17-p021",
+   "tema": "recien_nacido",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "Tras el baño del recién nacido, el cordón umbilical:",
+   "opciones": {
+    "a": "Se seca bien y se deja al aire, con el pañal doblado por debajo.",
+    "b": "Se cubre con una gasa húmeda para que no se pegue.",
+    "c": "Se deja mojado para que se ablande y caiga antes.",
+    "d": "Se tapa con el pañal para protegerlo."
+   },
+   "correcta": "a",
+   "explicacion": "Cordón limpio, seco y al aire.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y cuidados del recién nacido."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-recien-nacido",
+   "ideas": {
+    "b": "t17-rn-cordon-humedo",
+    "c": "t17-rn-cordon-humedo",
+    "d": "t17-rn-cordon-humedo"
+   },
+   "leccion": {
+    "porque": "El cordón cae al secarse. Se mantiene limpio y seco, se vigila si huele, enrojece o supura, y el pañal se dobla por debajo para que no se moje con la orina.",
+    "descartes": {
+     "b": "La humedad retrasa la caída y favorece la infección.",
+     "c": "Mojado no cae antes: se retrasa y se puede infectar.",
+     "d": "Bajo el pañal se moja con la orina."
+    },
+    "truco": "Cordón: limpio, seco y al aire."
+   }
+  },
+  {
+   "id": "t17-p022",
+   "tema": "recien_nacido",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "Los oídos del recién nacido se limpian:",
+   "opciones": {
+    "a": "Solo el pabellón y la entrada del conducto, con gasa o toalla, sin introducir nada.",
+    "b": "Por dentro y por fuera con bastoncillos.",
+    "c": "Con un chorro de agua dentro del conducto.",
+    "d": "Con bastoncillo dentro del conducto, solo hasta donde se vea la cera."
+   },
+   "correcta": "a",
+   "explicacion": "Solo lo que se ve; nada dentro del conducto.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y cuidados del recién nacido."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-recien-nacido",
+   "ideas": {
+    "b": "t17-bastoncillo-dentro",
+    "c": "t17-bastoncillo-dentro",
+    "d": "t17-bastoncillo-dentro"
+   },
+   "leccion": {
+    "porque": "Se limpia el pabellón y la entrada del conducto con una gasa o la toalla. Introducir algo empuja la cera hacia dentro y puede dañar el tímpano.",
+    "descartes": {
+     "b": "El bastoncillo dentro del conducto empuja la cera y puede lesionar.",
+     "c": "El agua dentro del conducto no se introduce: se seca bien la oreja.",
+     "d": "Cualquier introducción del bastoncillo empuja la cera hacia dentro."
+    },
+    "truco": "Del oído, solo lo que se ve."
+   }
+  },
+  {
+   "id": "t17-p023",
+   "tema": "bano",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "Es un ejemplo de higiene parcial:",
+   "opciones": {
+    "a": "La higiene de la boca o de los genitales por separado.",
+    "b": "La ducha de un paciente que se ducha solo.",
+    "c": "El baño en bañera con ayuda.",
+    "d": "El aseo completo en cama."
+   },
+   "correcta": "a",
+   "explicacion": "Parcial = una zona concreta.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y aseo del paciente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-bano",
+   "ideas": {
+    "b": "t17-general-parcial",
+    "c": "t17-general-parcial",
+    "d": "t17-general-parcial"
+   },
+   "leccion": {
+    "porque": "Higiene parcial es la de una zona concreta (boca, ojos, cabello, genitales, pies). Ducha, bañera y aseo completo en cama son higiene general porque abarcan todo el cuerpo.",
+    "descartes": {
+     "b": "Se lava todo el cuerpo: es general, aunque la haga el paciente.",
+     "c": "Abarca todo el cuerpo: general.",
+     "d": "Completo es todo el cuerpo: general, aunque sea en la cama."
+    },
+    "truco": "General = todo. Parcial = una parte."
+   }
+  },
+  {
+   "id": "t17-p024",
+   "tema": "bano",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "En el baño asistido de un paciente que puede levantarse, es correcto:",
+   "opciones": {
+    "a": "Preferir la ducha con silla y suelo antideslizante, comprobar el agua antes y dejar el timbre a su alcance.",
+    "b": "Preferir la bañera y alargar el baño, porque relaja más.",
+    "c": "Cerrar el baño con pestillo para preservar su intimidad.",
+    "d": "Que salga de la bañera aún llena y vaciarla después."
+   },
+   "correcta": "a",
+   "explicacion": "Ducha con silla, agua comprobada, timbre a mano, sin pestillo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de baño asistido en ducha y bañera."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-bano",
+   "ideas": {
+    "b": "t17-banera-mejor",
+    "c": "t17-pestillo",
+    "d": "t17-banera-mejor"
+   },
+   "leccion": {
+    "porque": "Se prefiere la ducha con silla y suelo antideslizante, con la temperatura del agua comprobada antes, el timbre al alcance y la puerta cerrada sin pestillo. En la bañera, el baño no se alarga y se vacía antes de salir.",
+    "descartes": {
+     "b": "La bañera tiene más riesgo de caída, y el baño largo y caliente puede producir lipotimia.",
+     "c": "Con pestillo no se puede entrar si se marea o se cae.",
+     "d": "Se vacía antes de salir para reducir resbalones y mareos."
+    },
+    "truco": "Ducha con silla, timbre a mano, sin pestillo."
+   }
+  },
+  {
+   "id": "t17-p025",
+   "tema": "intimidad",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "Una paciente encamada puede lavarse la cara y las manos ella sola. Para respetar su intimidad y su autonomía, la TCAE:",
+   "opciones": {
+    "a": "Le deja hacer lo que puede, le ayuda en el resto y cubre las zonas que no se lavan.",
+    "b": "Le hace todo el aseo para acabar antes.",
+    "c": "Hace el aseo lo más rápido posible para que nadie la vea.",
+    "d": "Deja la puerta abierta por si necesita ayuda."
+   },
+   "correcta": "a",
+   "explicacion": "Autonomía en lo que pueda y medidas físicas de intimidad.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene del paciente: intimidad, dignidad y autonomía."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-intimidad",
+   "ideas": {
+    "b": "t17-hacerlo-todo",
+    "c": "t17-rapidez-es-intimidad",
+    "d": "t17-puerta-abierta"
+   },
+   "leccion": {
+    "porque": "Se fomenta que haga lo que puede y se le ayuda en lo demás, tapando lo que no se lava, con la puerta cerrada y biombo o cortina.",
+    "descartes": {
+     "b": "Hacerlo todo por ella le resta autonomía y autoestima.",
+     "c": "La prisa no tapa nada y hace el aseo más brusco.",
+     "d": "La puerta se cierra; la ayuda se pide con el timbre."
+    },
+    "truco": "Suplir, no sustituir; tapar, no correr."
+   }
+  },
+  {
+   "id": "t17-p026",
+   "tema": "intimidad",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "Antes de empezar el aseo de un paciente en una habitación compartida, la TCAE:",
+   "opciones": {
+    "a": "Se presenta, explica lo que va a hacer, corre la cortina o pone un biombo y cierra la puerta.",
+    "b": "Empieza sin explicar nada, porque el paciente ya está acostumbrado al hospital.",
+    "c": "Pide a las visitas que salgan, pero deja la puerta abierta por seguridad.",
+    "d": "Empieza enseguida y lo hace lo más deprisa posible, sin biombo."
+   },
+   "correcta": "a",
+   "explicacion": "Informar, biombo o cortina y puerta cerrada.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene del paciente: intimidad, dignidad y autonomía."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-intimidad",
+   "ideas": {
+    "b": "t17-hospital-sin-pudor",
+    "c": "t17-puerta-abierta",
+    "d": "t17-rapidez-es-intimidad"
+   },
+   "leccion": {
+    "porque": "Antes de empezar se informa al paciente y se colocan las barreras: cortina o biombo y puerta cerrada. Durante el aseo se tapa lo que no se lava.",
+    "descartes": {
+     "b": "Estar ingresado no quita el pudor; hay que informar y proteger.",
+     "c": "Sacar visitas no basta si la puerta queda abierta.",
+     "d": "La prisa no sustituye al biombo."
+    },
+    "truco": "Explicar, biombo, puerta."
+   }
+  },
+  {
+   "id": "t17-p027",
+   "tema": "registro",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "Tras realizar el aseo de un paciente, la TCAE registra:",
+   "opciones": {
+    "a": "El tipo de higiene, la hora, el estado de la piel, las incidencias y la colaboración del paciente.",
+    "b": "Solo si ha habido alguna incidencia.",
+    "c": "Al empezar el turno, todos los aseos previstos, para no olvidarlos.",
+    "d": "Nada: registrar es tarea exclusiva de enfermería."
+   },
+   "correcta": "a",
+   "explicacion": "Se registra siempre, después de hacerlo y con lo esencial.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de registro de actividades y documentación de enfermería."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-registro",
+   "ideas": {
+    "b": "t17-registrar-solo-incidencias",
+    "c": "t17-registrar-antes-o-por-otro",
+    "d": "t17-registrar-solo-incidencias"
+   },
+   "leccion": {
+    "porque": "La actividad se registra siempre y después de hacerla: qué higiene, a qué hora, cómo estaba la piel, qué incidencias hubo y cómo colaboró el paciente.",
+    "descartes": {
+     "b": "Lo que no se registra no consta como hecho, aunque todo fuera bien.",
+     "c": "Se registra después; si no se llega a hacer, el registro sería falso.",
+     "d": "La TCAE registra las actividades que realiza."
+    },
+    "truco": "Lo que no se escribe, no se hizo."
+   }
+  },
+  {
+   "id": "t17-p028",
+   "tema": "registro",
+   "subtema": "",
+   "materia": 17,
+   "enunciado": "Durante el aseo, la TCAE ve en el sacro una zona enrojecida que no blanquea al presionar. ¿Qué hace?",
+   "opciones": {
+    "a": "Lo comunica enseguida a la enfermera, lo registra y evita el apoyo sobre esa zona.",
+    "b": "Lo anota y espera al siguiente aseo para ver si mejora.",
+    "c": "Masajea con fuerza la zona para reactivar la circulación.",
+    "d": "Deja que lo registre una compañera cuando pase la enfermera."
+   },
+   "correcta": "a",
+   "explicacion": "Avisar a enfermería, registrar y descargar la zona.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de registro de actividades y documentación de enfermería."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t17-registro",
+   "ideas": {
+    "b": "t17-lesion-solo-anotar",
+    "c": "t17-esponja-fuerte",
+    "d": "t17-registrar-antes-o-por-otro"
+   },
+   "leccion": {
+    "porque": "Un enrojecimiento que no blanquea es un signo de alarma de úlcera por presión. Se comunica de inmediato a la enfermera, se registra y se evita el apoyo, sin masajear la zona.",
+    "descartes": {
+     "b": "Esperar retrasa la actuación; hay que avisar ya.",
+     "c": "Sobre una zona enrojecida no se masajea: aumenta el daño.",
+     "d": "Cada profesional registra lo que ve y hace él mismo."
+    },
+    "truco": "Ver, avisar y anotar."
+   }
+  },
+  {
+   "id": "t18-p001",
+   "tema": "articulaciones",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "Las suturas entre los huesos del cráneo de un adulto, que no permiten movimiento, son:",
+   "opciones": {
+    "a": "Sinartrosis.",
+    "b": "Anfiartrosis.",
+    "c": "Diartrosis.",
+    "d": "Articulaciones sinoviales."
+   },
+   "correcta": "a",
+   "explicacion": "Inmóviles: sinartrosis.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de anatomía y fisiología del aparato locomotor."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-locomotor",
+   "ideas": {
+    "b": "t18-prefijos-articulacion",
+    "c": "t18-prefijos-articulacion",
+    "d": "t18-prefijos-articulacion"
+   },
+   "leccion": {
+    "porque": "Las articulaciones sin movimiento son sinartrosis, y las suturas del cráneo son su ejemplo típico.",
+    "descartes": {
+     "b": "Las anfiartrosis son semimóviles, como la sínfisis del pubis.",
+     "c": "Las diartrosis son las articulaciones móviles.",
+     "d": "Las sinoviales son las diartrosis, las más móviles."
+    },
+    "truco": "Sin: sin moverse. Anfi: a medias. Di: de todo."
+   }
+  },
+  {
+   "id": "t18-p002",
+   "tema": "articulaciones",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "Una articulación sinovial, como la rodilla, está formada por:",
+   "opciones": {
+    "a": "Cartílago articular, cápsula con membrana sinovial, líquido sinovial y ligamentos.",
+    "b": "Solo el cartílago articular que recubre los huesos.",
+    "c": "Solo la cápsula articular y los ligamentos, sin cavidad ni líquido.",
+    "d": "Tejido fibroso que une los huesos sin cavidad entre ellos."
+   },
+   "correcta": "a",
+   "explicacion": "Cartílago, cápsula, líquido sinovial y ligamentos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de anatomía y fisiología del aparato locomotor."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-locomotor",
+   "ideas": {
+    "b": "t18-sinovial-una-estructura",
+    "c": "t18-sinovial-una-estructura",
+    "d": "t18-prefijos-articulacion"
+   },
+   "leccion": {
+    "porque": "La sinovial es una articulación móvil con cavidad: cartílago en las superficies, cápsula con membrana sinovial que produce el líquido, y ligamentos de refuerzo.",
+    "descartes": {
+     "b": "El cartílago es solo una parte.",
+     "c": "Lo que la define es precisamente la cavidad con líquido sinovial.",
+     "d": "Tejido fibroso sin cavidad describe una sinartrosis, como las suturas del cráneo."
+    },
+    "truco": "Sinovial: cartílago, cápsula, líquido y ligamentos; todas a la vez."
+   }
+  },
+  {
+   "id": "t18-p003",
+   "tema": "musculos",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "El músculo que realiza la acción contraria a la del motor principal de un movimiento, y se relaja para permitirlo, se llama:",
+   "opciones": {
+    "a": "Antagonista.",
+    "b": "Sinergista.",
+    "c": "Agonista.",
+    "d": "Fijador."
+   },
+   "correcta": "a",
+   "explicacion": "El que se opone es el antagonista.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de anatomía y fisiología del aparato locomotor."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-locomotor",
+   "ideas": {
+    "b": "t18-musculos-papeles-cruzados",
+    "c": "t18-musculos-papeles-cruzados",
+    "d": "t18-musculos-papeles-cruzados"
+   },
+   "leccion": {
+    "porque": "El antagonista tiene la acción contraria a la del agonista y se relaja para que el movimiento ocurra.",
+    "descartes": {
+     "b": "El sinergista ayuda al agonista, no se opone.",
+     "c": "El agonista es el motor principal.",
+     "d": "El fijador estabiliza el punto de origen; no hace la acción contraria."
+    },
+    "truco": "Agonista hace, antagonista se opone, sinergista ayuda."
+   }
+  },
+  {
+   "id": "t18-p004",
+   "tema": "huesos",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "Los extremos de un hueso largo, por donde se articula con otros huesos, se llaman:",
+   "opciones": {
+    "a": "Epífisis.",
+    "b": "Diáfisis.",
+    "c": "Metáfisis.",
+    "d": "Perímetro óseo."
+   },
+   "correcta": "a",
+   "explicacion": "Los extremos son las epífisis.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de anatomía y fisiología del aparato locomotor."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-locomotor",
+   "ideas": {
+    "b": "t18-diafisis-extremo",
+    "c": "t18-metafisis-extremo",
+    "d": "t18-partes-nombres-prestados"
+   },
+   "leccion": {
+    "porque": "Un hueso largo tiene dos epífisis, proximal y distal, que forman las articulaciones.",
+    "descartes": {
+     "b": "La diáfisis es el cuerpo, la parte media.",
+     "c": "La metáfisis es la zona entre diáfisis y epífisis.",
+     "d": "No es una de las partes del hueso largo."
+    },
+    "truco": "Epi, en la punta. Dia, en medio. Meta, entre las dos."
+   }
+  },
+  {
+   "id": "t18-p005",
+   "tema": "posicion_anatomica",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "En la posición anatómica, la persona está de pie, mirando al frente, con los brazos a lo largo del cuerpo y:",
+   "opciones": {
+    "a": "Las palmas de las manos hacia delante.",
+    "b": "Las palmas apoyadas en los muslos.",
+    "c": "Las palmas hacia atrás.",
+    "d": "Los pulgares hacia dentro, junto al muslo."
+   },
+   "correcta": "a",
+   "explicacion": "Palmas hacia delante, pulgares hacia fuera.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-alineacion",
+   "ideas": {
+    "b": "t18-palmas-anatomica",
+    "c": "t18-palmas-anatomica",
+    "d": "t18-palmas-anatomica"
+   },
+   "leccion": {
+    "porque": "La posición anatómica es una referencia: de pie, mirada al frente, brazos a lo largo del cuerpo con las palmas hacia delante y los pies hacia delante.",
+    "descartes": {
+     "b": "Esa es la postura relajada, no la de referencia.",
+     "c": "Con las palmas hacia atrás radio y cúbito se cruzan.",
+     "d": "Con las palmas hacia delante, los pulgares quedan por fuera."
+    },
+    "truco": "Palmas al frente, como quien enseña las manos."
+   }
+  },
+  {
+   "id": "t18-p006",
+   "tema": "planos",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "El plano que divide el cuerpo en una mitad derecha y otra izquierda es el:",
+   "opciones": {
+    "a": "Sagital.",
+    "b": "Frontal o coronal.",
+    "c": "Transversal.",
+    "d": "Horizontal."
+   },
+   "correcta": "a",
+   "explicacion": "Derecha e izquierda: plano sagital.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-alineacion",
+   "ideas": {
+    "b": "t18-planos-cruzados",
+    "c": "t18-planos-cruzados",
+    "d": "t18-planos-cruzados"
+   },
+   "leccion": {
+    "porque": "El plano sagital va de delante a atrás y separa la derecha de la izquierda.",
+    "descartes": {
+     "b": "El frontal o coronal separa delante de detrás.",
+     "c": "El transversal separa arriba de abajo.",
+     "d": "Horizontal es otro nombre del transversal."
+    },
+    "truco": "Sagital, como una flecha de frente."
+   }
+  },
+  {
+   "id": "t18-p007",
+   "tema": "mecanica_corporal",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "Al movilizar a un paciente, una norma correcta de mecánica corporal del TCAE es:",
+   "opciones": {
+    "a": "Separar los pies, flexionar las rodillas y mantener la espalda recta.",
+    "b": "Juntar los pies para ganar estabilidad.",
+    "c": "Mantener las piernas rectas y doblar la cintura.",
+    "d": "Alejar al paciente del cuerpo y girar el tronco para llevarlo."
+   },
+   "correcta": "a",
+   "explicacion": "Base amplia, rodillas flexionadas, espalda recta.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de mecánica corporal e higiene postural."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-alineacion",
+   "ideas": {
+    "b": "t18-pies-juntos",
+    "c": "t18-levantar-espalda",
+    "d": "t18-levantar-espalda"
+   },
+   "leccion": {
+    "porque": "La base amplia da estabilidad, la flexión de rodillas baja el centro de gravedad y la espalda recta protege la columna; la fuerza sale de las piernas.",
+    "descartes": {
+     "b": "Con los pies juntos la base es más estrecha y se pierde estabilidad.",
+     "c": "Doblar la cintura con las piernas rectas carga la zona lumbar.",
+     "d": "La carga va pegada al cuerpo, y el giro se hace con los pies, no con el tronco."
+    },
+    "truco": "Espalda recta, rodillas dobladas, carga pegada, pies que giran."
+   }
+  },
+  {
+   "id": "t18-p008",
+   "tema": "decubitos",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "El paciente tumbado boca abajo, con la cabeza girada hacia un lado, está en:",
+   "opciones": {
+    "a": "Decúbito prono.",
+    "b": "Decúbito supino.",
+    "c": "Decúbito dorsal.",
+    "d": "Posición de Sims o semiprona."
+   },
+   "correcta": "a",
+   "explicacion": "Boca abajo es decúbito prono o ventral.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-posiciones-basicas",
+   "ideas": {
+    "b": "t18-supino-prono",
+    "c": "t18-supino-prono",
+    "d": "t18-semi-confunde"
+   },
+   "leccion": {
+    "porque": "El decúbito prono o ventral es boca abajo, con la cabeza girada a un lado.",
+    "descartes": {
+     "b": "Supino es boca arriba.",
+     "c": "Dorsal es lo mismo que supino: sobre la espalda.",
+     "d": "La Sims es de lado, casi boca abajo, no completamente boca abajo."
+    },
+    "truco": "Supino, la sopa en la palma: boca arriba."
+   }
+  },
+  {
+   "id": "t18-p009",
+   "tema": "fowler",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "La posición de semi-Fowler se diferencia de la de Fowler en que:",
+   "opciones": {
+    "a": "La cabecera se eleva unos 30 grados en lugar de unos 45.",
+    "b": "La cabecera se eleva a 90 grados.",
+    "c": "El paciente queda semiprono.",
+    "d": "La cabecera se eleva unos 60 grados en lugar de unos 45."
+   },
+   "correcta": "a",
+   "explicacion": "Semi-Fowler, unos 30 grados.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-posiciones-basicas",
+   "ideas": {
+    "b": "t18-fowler-grados",
+    "c": "t18-semi-confunde",
+    "d": "t18-fowler-grados"
+   },
+   "leccion": {
+    "porque": "La semi-Fowler eleva menos la cabecera, unos 30 grados; la Fowler, unos 45; la Fowler alta, unos 90.",
+    "descartes": {
+     "b": "A 90 grados es la Fowler alta.",
+     "c": "Semiprono es la Sims, otra posición.",
+     "d": "La semi-Fowler eleva menos que la Fowler, no más."
+    },
+    "truco": "30, 45, 90: semi, Fowler, alta."
+   }
+  },
+  {
+   "id": "t18-p010",
+   "tema": "sims",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "Un paciente inconsciente que respira, con riesgo de aspirar vómito o secreciones, se coloca preferentemente en:",
+   "opciones": {
+    "a": "Posición de Sims o lateral de seguridad.",
+    "b": "Decúbito supino.",
+    "c": "Trendelenburg.",
+    "d": "Decúbito dorsal con almohada bajo la cabeza."
+   },
+   "correcta": "a",
+   "explicacion": "De lado, para que las secreciones salgan.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-posiciones-basicas",
+   "ideas": {
+    "b": "t18-sims-un-uso",
+    "c": "t18-trendelenburg-uso",
+    "d": "t18-sims-un-uso"
+   },
+   "leccion": {
+    "porque": "De lado y casi boca abajo, la boca queda inclinada hacia abajo: las secreciones salen y la lengua no cae hacia atrás.",
+    "descartes": {
+     "b": "Boca arriba el vómito va hacia la vía aérea.",
+     "c": "Boca arriba y con la cabeza baja aumenta el riesgo de aspiración.",
+     "d": "Sigue siendo boca arriba, con el mismo riesgo."
+    },
+    "truco": "Sims: enemas, secreciones y seguridad."
+   }
+  },
+  {
+   "id": "t18-p011",
+   "tema": "ortopneica",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "Un paciente con mucha dificultad para respirar está sentado, inclinado hacia delante y apoyado sobre una almohada en la mesa de cama. Está en posición:",
+   "opciones": {
+    "a": "Ortopneica.",
+    "b": "De Trendelenburg.",
+    "c": "Decúbito prono.",
+    "d": "Decúbito supino con almohadas."
+   },
+   "correcta": "a",
+   "explicacion": "Sentado e inclinado hacia delante: ortopneica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-posiciones-basicas",
+   "ideas": {
+    "b": "t18-trendelenburg-uso",
+    "c": "t18-disnea-tumbado",
+    "d": "t18-disnea-tumbado"
+   },
+   "leccion": {
+    "porque": "La ortopneica deja al paciente sentado e inclinado hacia delante; el diafragma baja mejor y se usan los músculos accesorios.",
+    "descartes": {
+     "b": "En Trendelenburg el paciente está tumbado con la cabeza más baja: empeora la respiración.",
+     "c": "Boca abajo y tumbado no es la postura para la disnea.",
+     "d": "Sigue tumbado boca arriba, y la descripción es de un paciente sentado."
+    },
+    "truco": "Quien se ahoga, se sienta."
+   }
+  },
+  {
+   "id": "t18-p012",
+   "tema": "trendelenburg",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "En la posición de Trendelenburg, el paciente está en decúbito supino sobre un plano inclinado con:",
+   "opciones": {
+    "a": "La cabeza más baja que los pies.",
+    "b": "La cabeza más alta que los pies.",
+    "c": "La cabeza colgando fuera de la camilla.",
+    "d": "Las rodillas flexionadas y los pies en estribos."
+   },
+   "correcta": "a",
+   "explicacion": "Trendelenburg: cabeza abajo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-posiciones-especiales",
+   "ideas": {
+    "b": "t18-trendelenburg-al-reves",
+    "c": "t18-morestin-roser",
+    "d": "t18-morestin-plano"
+   },
+   "leccion": {
+    "porque": "En la Trendelenburg la cabeza queda más baja que los pies, para favorecer el riego cerebral.",
+    "descartes": {
+     "b": "Cabeza más alta es la antitrendelenburg o Morestin.",
+     "c": "Cabeza colgando fuera de la camilla es la Roser o Proetz.",
+     "d": "Rodillas flexionadas y estribos es la ginecológica, sin plano inclinado."
+    },
+    "truco": "Morestin, la mente arriba; Trendelenburg, al revés."
+   }
+  },
+  {
+   "id": "t18-p013",
+   "tema": "morestin",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "La posición de antitrendelenburg o Morestin está indicada, entre otros, en pacientes con:",
+   "opciones": {
+    "a": "Hernia de hiato o reflujo gastroesofágico.",
+    "b": "Shock o lipotimia.",
+    "c": "Necesidad de lavado de cabeza en la cama.",
+    "d": "Necesidad de drenar secreciones de las bases pulmonares por gravedad."
+   },
+   "correcta": "a",
+   "explicacion": "Cabeza arriba: el contenido del estómago no sube.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-posiciones-especiales",
+   "ideas": {
+    "b": "t18-trendelenburg-al-reves",
+    "c": "t18-morestin-roser",
+    "d": "t18-trendelenburg-al-reves"
+   },
+   "leccion": {
+    "porque": "Con la cabeza más alta que los pies, la gravedad dificulta que el contenido gástrico suba al esófago.",
+    "descartes": {
+     "b": "En shock y lipotimia se usa la Trendelenburg, con la cabeza abajo.",
+     "c": "El lavado de cabeza en cama se hace en Roser.",
+     "d": "Drenar las bases por gravedad exige la cabeza más baja, como en la Trendelenburg."
+    },
+    "truco": "Morestin, la mente arriba: el estómago no sube."
+   }
+  },
+  {
+   "id": "t18-p014",
+   "tema": "roser",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "La posición de Roser o Proetz consiste en:",
+   "opciones": {
+    "a": "Decúbito supino con la cabeza colgando fuera de la cama y el cuello en hiperextensión.",
+    "b": "De rodillas, con el pecho apoyado en la cama.",
+    "c": "Decúbito supino en plano inclinado con la cabeza más alta que los pies.",
+    "d": "Decúbito lateral izquierdo con la pierna derecha flexionada."
+   },
+   "correcta": "a",
+   "explicacion": "Roser: cabeza fuera y cuello atrás.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-posiciones-especiales",
+   "ideas": {
+    "b": "t18-roser-de-rodillas",
+    "c": "t18-morestin-roser",
+    "d": "t18-roser-de-rodillas"
+   },
+   "leccion": {
+    "porque": "En la Roser el paciente está boca arriba con la cabeza fuera de la cama y el cuello en hiperextensión, para intubar, lavar la cabeza o explorar la faringe.",
+    "descartes": {
+     "b": "De rodillas con el pecho en la cama es la genupectoral.",
+     "c": "Cabeza más alta en plano inclinado es la Morestin.",
+     "d": "Esa es la Sims."
+    },
+    "truco": "Roser, cabeza fuera y cuello atrás."
+   }
+  },
+  {
+   "id": "t18-p015",
+   "tema": "exploracion",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "Para una exploración ginecológica o un sondaje vesical en la mujer, la posición adecuada es:",
+   "opciones": {
+    "a": "Ginecológica o de litotomía.",
+    "b": "Genupectoral.",
+    "c": "Sims.",
+    "d": "Roser."
+   },
+   "correcta": "a",
+   "explicacion": "Boca arriba, piernas flexionadas y separadas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-posiciones-especiales",
+   "ideas": {
+    "b": "t18-genupectoral-ginecologica",
+    "c": "t18-genupectoral-sims",
+    "d": "t18-roser-de-rodillas"
+   },
+   "leccion": {
+    "porque": "La ginecológica o de litotomía deja la zona genital accesible: boca arriba, con caderas y rodillas flexionadas y piernas separadas.",
+    "descartes": {
+     "b": "La genupectoral es de rodillas, para exploración rectal.",
+     "c": "La Sims es de lado, para enemas o exploración rectal.",
+     "d": "La Roser es para la cabeza y la vía aérea."
+    },
+    "truco": "Ginecológica: boca arriba. Genupectoral: rodilla y pecho."
+   }
+  },
+  {
+   "id": "t18-p016",
+   "tema": "tipos",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "Las movilizaciones pasivas se caracterizan porque:",
+   "opciones": {
+    "a": "Las realiza el profesional o un aparato, sin que el paciente contraiga sus músculos.",
+    "b": "Las hace el paciente con ayuda parcial del profesional.",
+    "c": "El paciente mueve la articulación contra una resistencia, como una polea.",
+    "d": "Las hace el paciente solo, sin supervisión."
+   },
+   "correcta": "a",
+   "explicacion": "Pasiva: el paciente no contrae sus músculos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de movilización del paciente, ejercicios y masaje."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-movilizaciones",
+   "ideas": {
+    "b": "t18-activa-pasiva-quien",
+    "c": "t18-activa-pasiva-quien",
+    "d": "t18-activa-pasiva-quien"
+   },
+   "leccion": {
+    "porque": "En la pasiva el movimiento lo pone otro (profesional o aparato) y los músculos del paciente no trabajan.",
+    "descartes": {
+     "b": "Con ayuda parcial es activa asistida.",
+     "c": "Contra resistencia es activa resistida.",
+     "d": "Si la hace el paciente es activa, y además las movilizaciones se supervisan."
+    },
+    "truco": "Si el músculo del paciente trabaja, es activa, aunque le ayuden."
+   }
+  },
+  {
+   "id": "t18-p017",
+   "tema": "masaje",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "La maniobra de masaje que consiste en golpear suave y rítmicamente con el borde cubital de las manos se llama:",
+   "opciones": {
+    "a": "Percusión o golpeteo.",
+    "b": "Amasamiento.",
+    "c": "Fricción.",
+    "d": "Rozamiento o effleurage."
+   },
+   "correcta": "a",
+   "explicacion": "Golpes rítmicos: percusión.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de movilización del paciente, ejercicios y masaje."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-movilizaciones",
+   "ideas": {
+    "b": "t18-masaje-maniobras",
+    "c": "t18-masaje-maniobras",
+    "d": "t18-masaje-maniobras"
+   },
+   "leccion": {
+    "porque": "La percusión o golpeteo son golpes rítmicos, a menudo con el borde cubital de la mano; es estimulante.",
+    "descartes": {
+     "b": "El amasamiento es coger, levantar y deslizar el músculo.",
+     "c": "La fricción son círculos con presión con las yemas.",
+     "d": "El rozamiento es deslizar las manos suavemente."
+    },
+    "truco": "Amasar, como el pan. Percutir, como un tambor."
+   }
+  },
+  {
+   "id": "t18-p018",
+   "tema": "movimientos",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "Separar un miembro del eje medio del cuerpo es un movimiento de:",
+   "opciones": {
+    "a": "Abducción.",
+    "b": "Aducción.",
+    "c": "Flexión.",
+    "d": "Rotación."
+   },
+   "correcta": "a",
+   "explicacion": "Separar del eje: abducción.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de movilización del paciente, ejercicios y masaje."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-movilizaciones",
+   "ideas": {
+    "b": "t18-abduccion-aduccion",
+    "c": "t18-abduccion-aduccion",
+    "d": "t18-abduccion-aduccion"
+   },
+   "leccion": {
+    "porque": "La abducción aleja el miembro del eje del cuerpo, como levantar el brazo de lado.",
+    "descartes": {
+     "b": "La aducción acerca el miembro al eje.",
+     "c": "La flexión dobla una articulación.",
+     "d": "La rotación gira el miembro sobre su eje."
+    },
+    "truco": "Abducción, te abducen: te alejan."
+   }
+  },
+  {
+   "id": "t18-p019",
+   "tema": "frecuencia",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "En un paciente encamado, sin otra indicación, los cambios posturales programados se hacen:",
+   "opciones": {
+    "a": "Cada 2-3 horas, también durante la noche.",
+    "b": "Cada 6 horas.",
+    "c": "Cada 2-3 horas, pero solo durante el día.",
+    "d": "Solo cuando el paciente lo pida."
+   },
+   "correcta": "a",
+   "explicacion": "Cada 2-3 horas, las 24 horas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de cambios posturales y prevención de las complicaciones de la inmovilidad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-cambios-posturales",
+   "ideas": {
+    "b": "t18-cambios-mas-horas",
+    "c": "t18-cambios-noche-no",
+    "d": "t18-cambios-segun-comodidad"
+   },
+   "leccion": {
+    "porque": "La pauta general es cambiar cada 2-3 horas durante todo el día, también de noche, según el plan de cuidados.",
+    "descartes": {
+     "b": "Seis horas de presión bastan para dañar la piel.",
+     "c": "La presión daña igual de noche.",
+     "d": "Los pacientes de más riesgo son los que no notan o no pueden pedirlo."
+    },
+    "truco": "Dos o tres horas, día y noche."
+   }
+  },
+  {
+   "id": "t18-p020",
+   "tema": "finalidad",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "Los cambios posturales del paciente encamado tienen como finalidad principal:",
+   "opciones": {
+    "a": "Prevenir úlceras por presión y otras complicaciones de la inmovilidad.",
+    "b": "Fortalecer la musculatura contra resistencia.",
+    "c": "Que el paciente haga ejercicio activo.",
+    "d": "Solo la comodidad del paciente."
+   },
+   "correcta": "a",
+   "explicacion": "Son enfermería preventiva.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de cambios posturales y prevención de las complicaciones de la inmovilidad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-cambios-posturales",
+   "ideas": {
+    "b": "t18-cambio-es-movilizacion",
+    "c": "t18-cambio-es-movilizacion",
+    "d": "t18-cambios-segun-comodidad"
+   },
+   "leccion": {
+    "porque": "Al alternar los puntos de apoyo se alivia la presión y se previenen úlceras, rigideces y otras complicaciones.",
+    "descartes": {
+     "b": "Eso son movilizaciones activas resistidas.",
+     "c": "En el cambio postural la postura la cambia el personal.",
+     "d": "La comodidad cuenta, pero la finalidad principal es preventiva."
+    },
+    "truco": "Cambio postural: cambiar la postura para quitar presión."
+   }
+  },
+  {
+   "id": "t18-p021",
+   "tema": "baston",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "Un paciente con la pierna derecha lesionada camina con un bastón. Lo correcto es:",
+   "opciones": {
+    "a": "Llevar el bastón en la mano izquierda y adelantarlo a la vez que la pierna derecha.",
+    "b": "Llevar el bastón en la mano derecha.",
+    "c": "Llevar el bastón en la mano izquierda y adelantarlo a la vez que la pierna izquierda.",
+    "d": "Llevar el bastón en la mano derecha y adelantarlo antes que ninguna pierna."
+   },
+   "correcta": "a",
+   "explicacion": "Mano del lado sano; avanza con la pierna afectada.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-deambulacion",
+   "ideas": {
+    "b": "t18-baston-lado",
+    "c": "t18-baston-lado",
+    "d": "t18-baston-lado"
+   },
+   "leccion": {
+    "porque": "El bastón va en la mano contraria a la pierna afectada y avanza con ella, como el braceo cruzado de la marcha normal.",
+    "descartes": {
+     "b": "En la mano del lado afectado el peso se reparte mal y la marcha se desequilibra.",
+     "c": "El bastón debe acompañar a la pierna que necesita apoyo, la afectada.",
+     "d": "Va en la mano equivocada."
+    },
+    "truco": "Bastón en la mano buena, paso con la pierna mala."
+   }
+  },
+  {
+   "id": "t18-p022",
+   "tema": "escaleras",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "Para subir escaleras con bastón, el paciente con una pierna afectada debe:",
+   "opciones": {
+    "a": "Subir primero la pierna sana y después la afectada con el bastón.",
+    "b": "Subir primero la pierna afectada.",
+    "c": "Subir primero el bastón con la pierna afectada.",
+    "d": "Subir las dos piernas a la vez apoyando el peso en el bastón."
+   },
+   "correcta": "a",
+   "explicacion": "Sube la buena; baja la mala.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-deambulacion",
+   "ideas": {
+    "b": "t18-escaleras",
+    "c": "t18-escaleras",
+    "d": "t18-escaleras"
+   },
+   "leccion": {
+    "porque": "La pierna que sube primero levanta el cuerpo, así que debe ser la sana; el bastón acompaña después a la afectada.",
+    "descartes": {
+     "b": "La afectada no puede elevar el peso del cuerpo.",
+     "c": "Así se sube con la afectada por delante, que es como se baja.",
+     "d": "Se sube un escalón cada vez, primero la sana."
+    },
+    "truco": "Los buenos suben al cielo; los malos bajan al infierno."
+   }
+  },
+  {
+   "id": "t18-p023",
+   "tema": "muletas",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "Con muletas axilares, el peso del cuerpo se apoya en:",
+   "opciones": {
+    "a": "Las manos, en las empuñaduras, con la almohadilla unos dedos por debajo de la axila.",
+    "b": "Las axilas.",
+    "c": "Las axilas y las manos por igual.",
+    "d": "Los antebrazos apoyados en la almohadilla."
+   },
+   "correcta": "a",
+   "explicacion": "Carga la mano, nunca la axila.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-deambulacion",
+   "ideas": {
+    "b": "t18-muleta-axila",
+    "c": "t18-muleta-axila",
+    "d": "t18-muleta-axila"
+   },
+   "leccion": {
+    "porque": "Apoyar en la axila comprime nervios y vasos del brazo. El peso va en las manos, con los codos algo flexionados.",
+    "descartes": {
+     "b": "Apoyar en la axila puede lesionar el plexo braquial.",
+     "c": "La axila no debe cargar peso, ni siquiera una parte.",
+     "d": "La almohadilla no es un apoyo de antebrazo; se sujeta entre brazo y tórax."
+    },
+    "truco": "Muleta: carga la mano, nunca la axila."
+   }
+  },
+  {
+   "id": "t18-p024",
+   "tema": "traslado",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "Antes de pasar a un paciente de la cama a la camilla, el TCAE debe:",
+   "opciones": {
+    "a": "Colocar la camilla pegada a la cama, a la misma altura, y frenar las dos.",
+    "b": "Dejar la camilla sin frenar para ajustarla mientras desliza al paciente.",
+    "c": "Poner la camilla más baja que la cama para que el paciente se deslice solo.",
+    "d": "Separar la camilla un palmo de la cama para tener sitio."
+   },
+   "correcta": "a",
+   "explicacion": "Juntas, a la misma altura y frenadas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de preparación y técnicas de traslado del paciente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-traslados-caidas",
+   "ideas": {
+    "b": "t18-sin-frenos",
+    "c": "t18-sin-frenos",
+    "d": "t18-sin-frenos"
+   },
+   "leccion": {
+    "porque": "Cama y camilla juntas, a la misma altura y frenadas forman una superficie continua por la que se desliza al paciente sin que se separen.",
+    "descartes": {
+     "b": "Sin frenos la camilla se aleja y el paciente puede caer.",
+     "c": "Con desnivel el paciente cae, no se desliza con control.",
+     "d": "El hueco entre las dos es por donde puede caer el paciente."
+    },
+    "truco": "Informa, protege, junta, frena y desliza."
+   }
+  },
+  {
+   "id": "t18-p025",
+   "tema": "silla",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "Para pasar de la cama a la silla de ruedas a un paciente con hemiplejia izquierda, la silla se coloca:",
+   "opciones": {
+    "a": "Junto a la cama por el lado derecho del paciente, frenada.",
+    "b": "Junto a la cama por el lado izquierdo del paciente, frenada.",
+    "c": "Junto a la cama por el lado derecho del paciente, sin frenar para poder girarla.",
+    "d": "A los pies de la cama, de frente al paciente."
+   },
+   "correcta": "a",
+   "explicacion": "Por el lado sano y frenada.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de preparación y técnicas de traslado del paciente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-traslados-caidas",
+   "ideas": {
+    "b": "t18-silla-lado",
+    "c": "t18-sin-frenos",
+    "d": "t18-silla-lado"
+   },
+   "leccion": {
+    "porque": "El paciente pivota sobre su pierna sana, la derecha; la silla, frenada, va por ese lado.",
+    "descartes": {
+     "b": "Por el lado izquierdo tendría que girar sobre la pierna paralizada.",
+     "c": "La silla siempre se frena en un traslado.",
+     "d": "A los pies de la cama obliga a dar pasos, y el paciente no puede hacerlo con seguridad."
+    },
+    "truco": "La silla, al lado bueno y frenada."
+   }
+  },
+  {
+   "id": "t18-p026",
+   "tema": "caidas",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "Entre las medidas para prevenir caídas en un paciente hospitalizado está:",
+   "opciones": {
+    "a": "Dejar la cama en su posición más baja y frenada, con el timbre al alcance.",
+    "b": "Subir las barandillas a todos los pacientes.",
+    "c": "Dejar la cama alta para que se levante con menos esfuerzo.",
+    "d": "Mantener la habitación a oscuras de noche para que descanse."
+   },
+   "correcta": "a",
+   "explicacion": "Cama baja y frenada, timbre al alcance.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de prevención de caídas y registro de actividades."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-traslados-caidas",
+   "ideas": {
+    "b": "t18-barandillas-siempre",
+    "c": "t18-caidas-entorno",
+    "d": "t18-caidas-entorno"
+   },
+   "leccion": {
+    "porque": "Con la cama baja el paciente apoya los pies antes de levantarse y, si cae, cae desde menos altura; con el timbre a mano no se levanta solo para pedir ayuda.",
+    "descartes": {
+     "b": "Las barandillas se valoran en cada paciente; en el confuso pueden empeorar la caída.",
+     "c": "Desde una cama alta los pies no llegan al suelo y la caída es mayor.",
+     "d": "La oscuridad aumenta el riesgo; se deja una luz nocturna."
+    },
+    "truco": "Cama baja, frenada, timbre y luz."
+   }
+  },
+  {
+   "id": "t18-p027",
+   "tema": "actuacion_caida",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "Si un paciente se cae en la habitación, el TCAE debe en primer lugar:",
+   "opciones": {
+    "a": "No levantarlo enseguida, comprobar cómo está y avisar a la enfermera.",
+    "b": "Levantarlo enseguida y acostarlo.",
+    "c": "Levantarlo y, si no se queja, no registrarlo.",
+    "d": "Esperar al cambio de turno para comunicarlo."
+   },
+   "correcta": "a",
+   "explicacion": "Mira, avisa, levanta, registra.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de prevención de caídas y registro de actividades."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-traslados-caidas",
+   "ideas": {
+    "b": "t18-levantar-ya",
+    "c": "t18-registro-solo-lesion",
+    "d": "t18-registro-solo-lesion"
+   },
+   "leccion": {
+    "porque": "Puede haber una lesión que no se ve. Primero se comprueba el estado y se avisa; después se levanta con ayuda, y la caída se registra y se notifica.",
+    "descartes": {
+     "b": "Levantarlo sin valorar puede agravar una fractura o un golpe en la cabeza.",
+     "c": "Toda caída se registra, haya o no lesión.",
+     "d": "Se comunica en el momento, no al final del turno."
+    },
+    "truco": "Mira, avisa, levanta, registra."
+   }
+  },
+  {
+   "id": "t18-p028",
+   "tema": "escalas",
+   "subtema": "",
+   "materia": 18,
+   "enunciado": "Una escala usada para valorar el riesgo de caídas es la de:",
+   "opciones": {
+    "a": "Downton.",
+    "b": "Norton.",
+    "c": "Braden.",
+    "d": "Barthel."
+   },
+   "correcta": "a",
+   "explicacion": "Caídas: Downton.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de prevención de caídas y registro de actividades."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t18-traslados-caidas",
+   "ideas": {
+    "b": "t18-escala-norton",
+    "c": "t18-escala-norton",
+    "d": "t18-escala-norton"
+   },
+   "leccion": {
+    "porque": "La escala de Downton valora el riesgo de caídas: caídas previas, medicación, déficits sensoriales, estado mental y deambulación.",
+    "descartes": {
+     "b": "Norton valora el riesgo de úlceras por presión.",
+     "c": "Braden también valora el riesgo de úlceras por presión.",
+     "d": "Barthel mide la dependencia en las actividades básicas de la vida diaria."
+    },
+    "truco": "Downton, down: al suelo."
+   }
+  },
+  {
+   "id": "t19-p001",
+   "tema": "upp_formacion",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "En la formación de una úlcera por presión, la secuencia correcta es:",
+   "opciones": {
+    "a": "Presión mantenida, isquemia, necrosis y úlcera.",
+    "b": "Presión mantenida, necrosis, isquemia y úlcera.",
+    "c": "Isquemia, presión mantenida, úlcera y necrosis.",
+    "d": "Presión mantenida, úlcera, isquemia y necrosis."
+   },
+   "correcta": "a",
+   "explicacion": "La presión corta el riego (isquemia), el tejido muere (necrosis) y se forma la úlcera.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "b": "t19-isquemia-es-la-lesion",
+    "c": "t19-isquemia-es-la-lesion",
+    "d": "t19-isquemia-es-la-lesion"
+   },
+   "leccion": {
+    "porque": "La presión mantenida cierra los capilares y deja el tejido sin riego (isquemia). Sin oxígeno, las células mueren (necrosis) y el tejido se rompe: aparece la úlcera.",
+    "descartes": {
+     "b": "La necrosis es consecuencia de la isquemia: primero falta la sangre y después muere el tejido.",
+     "c": "La isquemia la produce la presión, así que la presión va antes; y la necrosis precede a la úlcera.",
+     "d": "La úlcera es el final del proceso, no un paso intermedio."
+    },
+    "truco": "Aprieta, falta sangre, muere, se abre."
+   }
+  },
+  {
+   "id": "t19-p002",
+   "tema": "upp_formacion",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "Respecto a la presión y el tiempo en la formación de una UPP, es correcto que:",
+   "opciones": {
+    "a": "Solo las presiones muy intensas producen UPP, aunque duren poco.",
+    "b": "Una presión baja mantenida mucho tiempo puede producir la lesión.",
+    "c": "Si la presión es baja, no importa cuánto tiempo dure.",
+    "d": "Si la piel se ve sana, la presión no ha dañado los tejidos."
+   },
+   "correcta": "b",
+   "explicacion": "Cuentan la intensidad y el tiempo: una presión baja pero mantenida también lesiona.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-presion-tiempo",
+    "c": "t19-presion-tiempo",
+    "d": "t19-upp-solo-superficial"
+   },
+   "leccion": {
+    "porque": "La lesión depende de la intensidad de la presión y de su duración. Basta una presión algo mayor que la de los capilares, mantenida, para producir isquemia.",
+    "descartes": {
+     "a": "Una presión intensa lesiona antes, pero no es la única: la baja y prolongada también.",
+     "c": "El tiempo es tan importante como la intensidad: por eso se programan los cambios posturales.",
+     "d": "El daño puede empezar en los tejidos profundos con la piel aún íntegra."
+    },
+    "truco": "Poca presión + mucho tiempo = úlcera."
+   }
+  },
+  {
+   "id": "t19-p003",
+   "tema": "upp_formacion",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "Las zonas con más riesgo de UPP son aquellas en las que hay:",
+   "opciones": {
+    "a": "Más grasa acumulada bajo la piel.",
+    "b": "Articulaciones muy móviles, como muñecas y dedos.",
+    "c": "Una prominencia ósea con poco tejido blando que amortigüe.",
+    "d": "Sudor abundante, aunque no soporten presión."
+   },
+   "correcta": "c",
+   "explicacion": "Las UPP salen sobre prominencias óseas que cargan peso y tienen poco tejido que amortigüe.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-grasa-causa",
+    "b": "t19-loc-muneca",
+    "d": "t19-upp-solo-superficial"
+   },
+   "leccion": {
+    "porque": "La presión aplasta los tejidos entre el hueso y la superficie de apoyo. Donde el hueso está más cerca de la piel y carga peso, el riesgo es mayor.",
+    "descartes": {
+     "a": "La grasa amortigua la presión; las prominencias de riesgo son las que tienen poca.",
+     "b": "Las muñecas y los dedos no cargan peso en la cama ni sentado.",
+     "d": "La humedad aumenta el riesgo, pero sin presión no hay lesión por presión: es una lesión por humedad."
+    },
+    "truco": "Hueso que apoya + poca almohadilla = riesgo."
+   }
+  },
+  {
+   "id": "t19-p004",
+   "tema": "upp_formacion",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "En decúbito supino, ¿cuál de estas zonas tiene más riesgo de úlcera por presión?",
+   "opciones": {
+    "a": "Trocánter mayor.",
+    "b": "Muñeca.",
+    "c": "Cara anterior de las rodillas.",
+    "d": "Sacro."
+   },
+   "correcta": "d",
+   "explicacion": "En supino apoyan occipital, escápulas, codos, sacro y talones.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-loc-segun-posicion",
+    "b": "t19-loc-muneca",
+    "c": "t19-loc-segun-posicion"
+   },
+   "leccion": {
+    "porque": "Boca arriba, el peso carga sobre el occipital, las escápulas, los codos, el sacro y los talones. El sacro es, con los talones, la localización más frecuente.",
+    "descartes": {
+     "a": "El trocánter carga en decúbito lateral.",
+     "b": "La muñeca no soporta peso en la cama.",
+     "c": "La cara anterior de las rodillas apoya en decúbito prono."
+    },
+    "truco": "Supino: todo lo que toca la cama por detrás."
+   }
+  },
+  {
+   "id": "t19-p005",
+   "tema": "upp_formacion",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "En decúbito lateral, son zonas de riesgo de UPP:",
+   "opciones": {
+    "a": "Sacro, occipital y talones.",
+    "b": "Trocánter, maléolos y pabellón auricular.",
+    "c": "Muñecas y dorso de la mano.",
+    "d": "Frente, pómulos y mamas."
+   },
+   "correcta": "b",
+   "explicacion": "De lado cargan oreja, hombro, costillas, trocánter, rodillas y maléolos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-loc-segun-posicion",
+    "c": "t19-loc-muneca",
+    "d": "t19-loc-segun-posicion"
+   },
+   "leccion": {
+    "porque": "En decúbito lateral el peso va a la cara lateral del cuerpo: pabellón auricular, acromion, costillas, trocánter, cóndilos de la rodilla y maléolos.",
+    "descartes": {
+     "a": "Sacro, occipital y talones son zonas del decúbito supino.",
+     "c": "Muñecas y manos no cargan peso en ninguna postura habitual.",
+     "d": "Frente, pómulos y mamas apoyan en decúbito prono."
+    },
+    "truco": "Lateral: oreja, hombro, cadera, rodilla, tobillo."
+   }
+  },
+  {
+   "id": "t19-p006",
+   "tema": "upp_formacion",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "La placa negra, seca y dura que recubre algunas úlceras por presión es:",
+   "opciones": {
+    "a": "Una costra protectora que conviene conservar siempre.",
+    "b": "Un eritema.",
+    "c": "Tejido necrótico (escara).",
+    "d": "Un edema endurecido."
+   },
+   "correcta": "c",
+   "explicacion": "Es una escara: tejido necrótico seco.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-necrosis-se-deja",
+    "b": "t19-escara-eritema",
+    "d": "t19-escara-otra-lesion"
+   },
+   "leccion": {
+    "porque": "La escara es tejido muerto, negro o marrón, seco y adherido. Se forma por la necrosis que produce la presión mantenida.",
+    "descartes": {
+     "a": "La escara no es una costra protectora: favorece la infección y frena la cicatrización, y en general se retira.",
+     "b": "El eritema es enrojecimiento con tejido vivo, no una placa negra.",
+     "d": "El edema es acumulación de líquido, no tejido muerto."
+    },
+    "truco": "Negro, seco y duro: escara, tejido muerto."
+   }
+  },
+  {
+   "id": "t19-p007",
+   "tema": "upp_escalas",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "La escala de Norton valora:",
+   "opciones": {
+    "a": "Estado físico general, estado mental, actividad, movilidad e incontinencia.",
+    "b": "Percepción sensorial, exposición a la humedad, actividad, movilidad, nutrición, y roce y peligro de lesiones.",
+    "c": "Apertura ocular, respuesta verbal y respuesta motora.",
+    "d": "Caídas previas, medicación, déficits sensoriales, estado mental y deambulación."
+   },
+   "correcta": "a",
+   "explicacion": "Norton tiene cinco apartados: estado físico, estado mental, actividad, movilidad e incontinencia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-escalas",
+   "ideas": {
+    "b": "t19-norton-items",
+    "c": "t19-escala-confundida",
+    "d": "t19-escala-confundida"
+   },
+   "leccion": {
+    "porque": "La escala de Norton valora el riesgo de UPP con cinco apartados, de 1 a 4 puntos cada uno: estado físico general, estado mental, actividad, movilidad e incontinencia.",
+    "descartes": {
+     "b": "Esos seis apartados son los de la escala de Braden.",
+     "c": "Son los apartados de la escala de Glasgow, que valora el nivel de conciencia.",
+     "d": "Son los apartados de la escala de Downton, que valora el riesgo de caídas."
+    },
+    "truco": "Norton: físico, mental, actividad, movilidad e incontinencia."
+   }
+  },
+  {
+   "id": "t19-p008",
+   "tema": "upp_escalas",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "Un paciente obtiene 10 puntos en la escala de Braden. Esto indica que:",
+   "opciones": {
+    "a": "No tiene riesgo, porque la puntuación es baja.",
+    "b": "Tiene un riesgo bajo de UPP.",
+    "c": "Tiene alto riesgo de caídas.",
+    "d": "Tiene alto riesgo de desarrollar UPP."
+   },
+   "correcta": "d",
+   "explicacion": "En la Braden, menos puntos es más riesgo; 12 o menos es riesgo alto.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-escalas",
+   "ideas": {
+    "a": "t19-mas-puntos-mas-riesgo",
+    "b": "t19-mas-puntos-mas-riesgo",
+    "c": "t19-escala-confundida"
+   },
+   "leccion": {
+    "porque": "La Braden va de 6 a 23 puntos y, como la Norton, puntúa más cuanto mejor está el paciente. Con 10 puntos el riesgo de UPP es alto.",
+    "descartes": {
+     "a": "En la Braden la puntuación baja indica más riesgo, no menos.",
+     "b": "Con 10 puntos se está en la franja más baja de la escala, que es la de más riesgo.",
+     "c": "La Braden valora el riesgo de UPP; el de caídas se valora con otras escalas, como la de Downton."
+    },
+    "truco": "Braden baja, riesgo alto."
+   }
+  },
+  {
+   "id": "t19-p009",
+   "tema": "upp_escalas",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "La valoración del riesgo de UPP con una escala debe hacerse:",
+   "opciones": {
+    "a": "Solo al ingreso.",
+    "b": "Solo cuando ya ha aparecido una lesión.",
+    "c": "Al ingreso y de nuevo de forma periódica y siempre que cambie el estado del paciente.",
+    "d": "Solo al alta, para el informe de continuidad de cuidados."
+   },
+   "correcta": "c",
+   "explicacion": "Al ingreso, periódicamente y cuando cambie la situación del paciente.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-escalas",
+   "ideas": {
+    "a": "t19-valorar-solo-ingreso",
+    "b": "t19-valorar-solo-ingreso",
+    "d": "t19-valorar-solo-ingreso"
+   },
+   "leccion": {
+    "porque": "El riesgo cambia durante el ingreso (cirugía, sedación, fiebre, incontinencia). Por eso la valoración se repite de forma periódica y ante cualquier cambio.",
+    "descartes": {
+     "a": "Una valoración única no detecta los cambios del paciente durante el ingreso.",
+     "b": "La escala sirve para prevenir: si se espera a la lesión, llega tarde.",
+     "d": "Valorar solo al alta no permite prevenir nada durante el ingreso."
+    },
+    "truco": "Al ingreso, periódica y ante cambios."
+   }
+  },
+  {
+   "id": "t19-p010",
+   "tema": "upp_escalas",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "¿Cuál de estos apartados aparece en la escala de Braden y no en la de Norton?",
+   "opciones": {
+    "a": "Nutrición.",
+    "b": "Movilidad.",
+    "c": "Actividad.",
+    "d": "Estado mental."
+   },
+   "correcta": "a",
+   "explicacion": "La nutrición es un apartado de la Braden; la Norton no lo tiene.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-escalas",
+   "ideas": {
+    "b": "t19-norton-items",
+    "c": "t19-norton-items",
+    "d": "t19-norton-items"
+   },
+   "leccion": {
+    "porque": "Las dos escalas comparten actividad y movilidad. La Braden añade percepción sensorial, humedad, nutrición, y roce y peligro de lesiones; la Norton tiene estado físico, estado mental e incontinencia.",
+    "descartes": {
+     "b": "La movilidad está en las dos escalas.",
+     "c": "La actividad está en las dos escalas.",
+     "d": "El estado mental es un apartado de la Norton, no de la Braden."
+    },
+    "truco": "Nutrición: solo Braden."
+   }
+  },
+  {
+   "id": "t19-p011",
+   "tema": "upp_escalas",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "En la escala de Norton se considera que el paciente tiene riesgo de UPP con una puntuación:",
+   "opciones": {
+    "a": "Superior a 14.",
+    "b": "Igual o inferior a 14.",
+    "c": "Igual o superior a 16.",
+    "d": "Igual a 20."
+   },
+   "correcta": "b",
+   "explicacion": "Norton va de 5 a 20; 14 o menos indica riesgo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-escalas",
+   "ideas": {
+    "a": "t19-mas-puntos-mas-riesgo",
+    "c": "t19-mas-puntos-mas-riesgo",
+    "d": "t19-mas-puntos-mas-riesgo"
+   },
+   "leccion": {
+    "porque": "La Norton suma cinco apartados de 1 a 4 puntos (de 5 a 20). Cuanto menor la suma, mayor el riesgo; se considera paciente de riesgo con 14 puntos o menos.",
+    "descartes": {
+     "a": "Por encima de 14 el riesgo es mínimo: más puntos, menos riesgo.",
+     "c": "Las puntuaciones altas indican buen estado, no riesgo.",
+     "d": "20 es la puntuación máxima: el paciente sin riesgo."
+    },
+    "truco": "Norton: 14 o menos, riesgo."
+   }
+  },
+  {
+   "id": "t19-p012",
+   "tema": "upp_factores",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "Es un factor extrínseco de riesgo de UPP:",
+   "opciones": {
+    "a": "La desnutrición.",
+    "b": "La edad avanzada.",
+    "c": "La alteración de la sensibilidad.",
+    "d": "La humedad por incontinencia."
+   },
+   "correcta": "d",
+   "explicacion": "La humedad actúa sobre la piel desde fuera: es extrínseca.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-factores",
+   "ideas": {
+    "a": "t19-intrinseco-extrinseco",
+    "b": "t19-intrinseco-extrinseco",
+    "c": "t19-intrinseco-extrinseco"
+   },
+   "leccion": {
+    "porque": "Los factores extrínsecos vienen de fuera del paciente: presión, fricción, cizalla y humedad. La humedad por incontinencia macera la piel desde fuera.",
+    "descartes": {
+     "a": "La desnutrición es un estado del propio paciente: factor intrínseco.",
+     "b": "La edad es una característica del paciente: factor intrínseco.",
+     "c": "La sensibilidad alterada es del propio paciente: factor intrínseco."
+    },
+    "truco": "Extrínseco: de fuera hacia la piel."
+   }
+  },
+  {
+   "id": "t19-p013",
+   "tema": "upp_factores",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "La fricción se diferencia del cizallamiento en que:",
+   "opciones": {
+    "a": "Son el mismo fenómeno con dos nombres.",
+    "b": "En la fricción la piel roza contra una superficie; en el cizallamiento la piel queda fija y se desplazan los planos profundos.",
+    "c": "El cizallamiento solo aparece en decúbito prono.",
+    "d": "La fricción daña los planos profundos y el cizallamiento solo la superficie."
+   },
+   "correcta": "b",
+   "explicacion": "Fricción: roza la piel. Cizalla: la piel queda fija y se mueve lo de dentro.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-factores",
+   "ideas": {
+    "a": "t19-cizalla-es-friccion",
+    "c": "t19-cizalla-por-postura",
+    "d": "t19-cizalla-es-friccion"
+   },
+   "leccion": {
+    "porque": "La fricción es el roce de la piel contra una superficie y daña sobre todo la capa externa. En la cizalla la piel queda sujeta y los tejidos profundos se deslizan, lo que estira y rompe los vasos.",
+    "descartes": {
+     "a": "Son dos fuerzas distintas, aunque a menudo actúan juntas.",
+     "c": "La cizalla aparece sobre todo con el cabecero elevado, cuando el cuerpo resbala hacia los pies.",
+     "d": "Es al revés: la fricción actúa en la superficie y la cizalla en profundidad."
+    },
+    "truco": "Fricción, la piel se mueve. Cizalla, la piel se queda."
+   }
+  },
+  {
+   "id": "t19-p014",
+   "tema": "upp_factores",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "¿Puede aparecer una lesión por presión en un paciente que no está encamado?",
+   "opciones": {
+    "a": "No, solo aparecen en encamados.",
+    "b": "Solo si ya ha tenido otra úlcera antes.",
+    "c": "Solo si el paciente es obeso.",
+    "d": "Sí, por ejemplo en sedestación prolongada o por dispositivos como sondas o mascarillas."
+   },
+   "correcta": "d",
+   "explicacion": "Hay riesgo allí donde haya presión mantenida: en la cama, en el sillón o bajo un dispositivo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-factores",
+   "ideas": {
+    "a": "t19-solo-encamados",
+    "b": "t19-solo-encamados",
+    "c": "t19-grasa-causa"
+   },
+   "leccion": {
+    "porque": "Sentado, el peso carga sobre los isquiones y el sacro. Además, sondas, mascarillas, gafas nasales o férulas pueden producir lesiones por presión en nariz, orejas o labios.",
+    "descartes": {
+     "a": "En sedestación y bajo los dispositivos clínicos también hay presión mantenida.",
+     "b": "Una úlcera previa aumenta el riesgo, pero no es necesaria.",
+     "c": "La obesidad no es condición necesaria; lo que hace falta es presión mantenida."
+    },
+    "truco": "Cama, sillón o dispositivo: donde apriete."
+   }
+  },
+  {
+   "id": "t19-p015",
+   "tema": "upp_piel",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "La capa más externa de la piel, que no tiene vasos sanguíneos, es:",
+   "opciones": {
+    "a": "La epidermis.",
+    "b": "La dermis.",
+    "c": "La hipodermis.",
+    "d": "El tejido celular subcutáneo."
+   },
+   "correcta": "a",
+   "explicacion": "La epidermis es la capa externa y no tiene vasos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-piel",
+   "ideas": {
+    "b": "t19-capas-mezcla",
+    "c": "t19-capas-orden-inverso",
+    "d": "t19-capas-orden-inverso"
+   },
+   "leccion": {
+    "porque": "La epidermis es un epitelio sin vasos que se nutre desde la dermis. Por debajo están la dermis, con vasos y nervios, y la hipodermis o tejido celular subcutáneo.",
+    "descartes": {
+     "b": "La dermis es la capa intermedia, con vasos y nervios.",
+     "c": "La hipodermis es la capa más profunda.",
+     "d": "El tejido celular subcutáneo es la hipodermis, la capa más profunda."
+    },
+    "truco": "Epi = encima."
+   }
+  },
+  {
+   "id": "t19-p016",
+   "tema": "upp_piel",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "El tejido celular subcutáneo, rico en grasa, corresponde a:",
+   "opciones": {
+    "a": "La dermis.",
+    "b": "La epidermis.",
+    "c": "La hipodermis.",
+    "d": "Ninguna capa de la piel: es tejido muscular."
+   },
+   "correcta": "c",
+   "explicacion": "Hipodermis y tejido celular subcutáneo son lo mismo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-piel",
+   "ideas": {
+    "a": "t19-capas-mezcla",
+    "b": "t19-capas-orden-inverso",
+    "d": "t19-hipodermis-no-es-piel"
+   },
+   "leccion": {
+    "porque": "La hipodermis es la capa más profunda de la piel, formada sobre todo por tejido adiposo. También se llama tejido celular subcutáneo.",
+    "descartes": {
+     "a": "La dermis es la capa intermedia, de tejido conjuntivo con vasos y nervios.",
+     "b": "La epidermis es la capa externa, sin grasa ni vasos.",
+     "d": "Es tejido adiposo, no muscular, y en los manuales de TCAE se cuenta como la tercera capa de la piel."
+    },
+    "truco": "Hipo = debajo = grasa."
+   }
+  },
+  {
+   "id": "t19-p017",
+   "tema": "upp_piel",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "Una lesión elevada que contiene líquido claro y mide menos de medio centímetro es una:",
+   "opciones": {
+    "a": "Pápula.",
+    "b": "Roncha o habón.",
+    "c": "Nódulo.",
+    "d": "Vesícula."
+   },
+   "correcta": "d",
+   "explicacion": "Elevación pequeña con líquido: vesícula.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-piel",
+   "ideas": {
+    "a": "t19-elevadas-iguales",
+    "b": "t19-elevadas-iguales",
+    "c": "t19-elevadas-iguales"
+   },
+   "leccion": {
+    "porque": "La vesícula es una elevación pequeña con líquido claro en su interior. Si supera el medio centímetro, se habla de ampolla.",
+    "descartes": {
+     "a": "La pápula es una elevación sólida, sin líquido.",
+     "b": "El habón es edema de la dermis: firme, con picor y pasajero, sin una bolsa de líquido.",
+     "c": "El nódulo es sólido, más profundo y más grande."
+    },
+    "truco": "Vesícula = vejiguita de líquido."
+   }
+  },
+  {
+   "id": "t19-p018",
+   "tema": "upp_lecho",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "El desbridamiento autolítico consiste en:",
+   "opciones": {
+    "a": "Favorecer, con apósitos que mantienen un ambiente húmedo, que las enzimas del propio organismo degraden el tejido necrótico.",
+    "b": "Aplicar una pomada con enzimas como la colagenasa.",
+    "c": "Retirar el tejido necrótico con bisturí.",
+    "d": "Dejar la herida al aire para que se forme costra."
+   },
+   "correcta": "a",
+   "explicacion": "Autolítico: el propio organismo, en ambiente húmedo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-lecho",
+   "ideas": {
+    "b": "t19-autolitico-es-enzimatico",
+    "c": "t19-desbridamiento-un-metodo",
+    "d": "t19-cura-seca"
+   },
+   "leccion": {
+    "porque": "En el desbridamiento autolítico las enzimas del propio paciente digieren el tejido muerto. Se favorece con apósitos de cura húmeda (hidrogeles, hidrocoloides). Es lento y muy selectivo.",
+    "descartes": {
+     "b": "Eso es el desbridamiento enzimático: las enzimas se aplican desde fuera.",
+     "c": "Eso es el desbridamiento quirúrgico o cortante.",
+     "d": "La costra no desbrida: el autolítico necesita humedad."
+    },
+    "truco": "Auto = lo hace el cuerpo."
+   }
+  },
+  {
+   "id": "t19-p019",
+   "tema": "upp_lecho",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "Para limpiar el lecho de una úlcera por presión se recomienda, en general:",
+   "opciones": {
+    "a": "Povidona yodada en cada cura.",
+    "b": "Suero fisiológico, con la mínima fuerza mecánica.",
+    "c": "Agua oxigenada para arrastrar los restos.",
+    "d": "Alcohol de 70º."
+   },
+   "correcta": "b",
+   "explicacion": "Suero fisiológico; los antisépticos no se usan de rutina.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-lecho",
+   "ideas": {
+    "a": "t19-antisepticos-rutina",
+    "c": "t19-antisepticos-rutina",
+    "d": "t19-antisepticos-rutina"
+   },
+   "leccion": {
+    "porque": "El lecho se limpia con suero fisiológico, con presión suficiente para arrastrar los restos sin dañar el tejido. Los antisépticos son citotóxicos y no se usan de forma rutinaria.",
+    "descartes": {
+     "a": "La povidona yodada daña el tejido nuevo; solo se usa si hay indicación concreta.",
+     "c": "El agua oxigenada también es citotóxica y no se usa de rutina.",
+     "d": "El alcohol daña el lecho y es muy doloroso."
+    },
+    "truco": "Suero, sí; antisépticos, de rutina, no."
+   }
+  },
+  {
+   "id": "t19-p020",
+   "tema": "upp_lecho",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "Una úlcera por presión cicatriza mejor si:",
+   "opciones": {
+    "a": "Se deja al aire hasta que forme costra.",
+    "b": "Se conserva siempre la escara para proteger el lecho.",
+    "c": "Se mantiene el lecho húmedo, con el exudado controlado y la piel de alrededor seca.",
+    "d": "Se cubre con gasa seca que se retira pegada en cada cura."
+   },
+   "correcta": "c",
+   "explicacion": "Cura en ambiente húmedo: lecho húmedo, bordes secos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-lecho",
+   "ideas": {
+    "a": "t19-cura-seca",
+    "b": "t19-necrosis-se-deja",
+    "d": "t19-cura-seca"
+   },
+   "leccion": {
+    "porque": "En un ambiente húmedo controlado las células que cierran la herida migran mejor y el desbridamiento autolítico funciona. La piel de alrededor se mantiene seca para que no se macere.",
+    "descartes": {
+     "a": "La costra frena la migración de las células que cierran la herida.",
+     "b": "La escara, en general, hay que retirarla: favorece la infección y frena la cicatrización.",
+     "d": "Al arrancar la gasa pegada se lleva el tejido nuevo."
+    },
+    "truco": "Lecho húmedo, bordes secos."
+   }
+  },
+  {
+   "id": "t19-p021",
+   "tema": "upp_categorias",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "La categoría I de las úlceras por presión se caracteriza por:",
+   "opciones": {
+    "a": "Eritema que no palidece al presionar, con la piel íntegra.",
+    "b": "Eritema que palidece al presionar y desaparece al aliviar la presión.",
+    "c": "Una ampolla intacta o rota llena de suero.",
+    "d": "Una úlcera abierta poco profunda, con pérdida de la epidermis."
+   },
+   "correcta": "a",
+   "explicacion": "Categoría I: eritema no blanqueable con la piel íntegra.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-categorias",
+   "ideas": {
+    "b": "t19-cat1-blanqueable",
+    "c": "t19-categoria-corrida",
+    "d": "t19-categoria-corrida"
+   },
+   "leccion": {
+    "porque": "En la categoría I la piel está íntegra, pero el eritema no palidece al presionar: la microcirculación ya está dañada.",
+    "descartes": {
+     "b": "El eritema que blanquea es reactivo y reversible: avisa, pero aún no es categoría I.",
+     "c": "La ampolla con suero es una categoría II.",
+     "d": "La pérdida de la epidermis con úlcera superficial es una categoría II."
+    },
+    "truco": "No blanquea + piel íntegra = I."
+   }
+  },
+  {
+   "id": "t19-p022",
+   "tema": "upp_categorias",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "Una úlcera por presión de categoría IV puede llegar a afectar:",
+   "opciones": {
+    "a": "Solo a la epidermis.",
+    "b": "Solo a la epidermis y la dermis.",
+    "c": "Hasta el tejido celular subcutáneo, nunca más allá.",
+    "d": "Al músculo, el tendón y el hueso."
+   },
+   "correcta": "d",
+   "explicacion": "Categoría IV: pérdida total del espesor de los tejidos, con hueso, tendón o músculo expuestos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-categorias",
+   "ideas": {
+    "a": "t19-upp-solo-superficial",
+    "b": "t19-upp-solo-superficial",
+    "c": "t19-categoria-corrida"
+   },
+   "leccion": {
+    "porque": "La categoría IV es la más profunda: se pierde todo el espesor de los tejidos y quedan a la vista músculo, tendón o hueso.",
+    "descartes": {
+     "a": "Solo la epidermis se afecta en las lesiones más superficiales, no en la IV.",
+     "b": "Epidermis y dermis son la categoría II.",
+     "c": "Llegar hasta el tejido subcutáneo, con la grasa visible, es la categoría III."
+    },
+    "truco": "IV = hueso."
+   }
+  },
+  {
+   "id": "t19-p023",
+   "tema": "upp_categorias",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "Una úlcera cuyo lecho está cubierto por completo por una escara que impide ver su profundidad:",
+   "opciones": {
+    "a": "Es siempre de categoría IV.",
+    "b": "Es de categoría I, porque no hay herida abierta.",
+    "c": "Se registra como no estadiable (sin clasificar) hasta que se pueda ver el lecho.",
+    "d": "Es de categoría II."
+   },
+   "correcta": "c",
+   "explicacion": "Si no se ve el fondo, no se puede asignar categoría: no estadiable.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-categorias",
+   "ideas": {
+    "a": "t19-necrosis-se-gradua",
+    "b": "t19-necrosis-se-gradua",
+    "d": "t19-necrosis-se-gradua"
+   },
+   "leccion": {
+    "porque": "La categoría depende de la profundidad. Si una escara o esfacelos tapan el lecho, la profundidad no se conoce y la lesión se registra como no estadiable hasta que se retiren.",
+    "descartes": {
+     "a": "Puede ser III o IV, pero no se sabe hasta ver el lecho.",
+     "b": "La escara es tejido necrótico: la lesión es como mínimo de espesor total, no un eritema.",
+     "d": "La categoría II es una pérdida parcial de la dermis, con el lecho visible."
+    },
+    "truco": "Sin ver el fondo, sin categoría."
+   }
+  },
+  {
+   "id": "t19-p024",
+   "tema": "upp_prevencion",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "En la prevención de UPP, sobre las prominencias óseas enrojecidas:",
+   "opciones": {
+    "a": "Se recomienda un masaje enérgico para activar la circulación.",
+    "b": "No se debe hacer masaje.",
+    "c": "Se recomienda friccionar con alcohol de romero.",
+    "d": "Se coloca un flotador o rosco para que no apoyen."
+   },
+   "correcta": "b",
+   "explicacion": "No se masajean las prominencias: se alivia la presión.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-prevencion",
+   "ideas": {
+    "a": "t19-masaje-prominencias",
+    "c": "t19-alcohol-talco-piel",
+    "d": "t19-flotador"
+   },
+   "leccion": {
+    "porque": "El masaje sobre una zona enrojecida añade fricción y presión a tejidos que ya sufren. Lo correcto es aliviar la presión e hidratar la piel con productos adecuados.",
+    "descartes": {
+     "a": "El masaje puede romper los tejidos dañados: está desaconsejado.",
+     "c": "El alcohol reseca la piel y la hace más frágil; además se friccionaría la zona.",
+     "d": "Los roscos concentran la presión en un anillo y producen isquemia."
+    },
+    "truco": "Zona roja: se descarga, no se masajea."
+   }
+  },
+  {
+   "id": "t19-p025",
+   "tema": "upp_prevencion",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "Un colchón de aire alternante (superficie especial de manejo de la presión) en un paciente de alto riesgo:",
+   "opciones": {
+    "a": "Hace innecesarios los cambios posturales.",
+    "b": "Solo se usa cuando ya hay una úlcera.",
+    "c": "Puede sustituirse por un flotador si no hay colchón disponible.",
+    "d": "Complementa los cambios posturales, que hay que seguir haciendo."
+   },
+   "correcta": "d",
+   "explicacion": "La superficie especial complementa los cambios posturales; no los sustituye.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-prevencion",
+   "ideas": {
+    "a": "t19-medida-sustituye-cambios",
+    "b": "t19-prevencion-solo-con-herida",
+    "c": "t19-flotador"
+   },
+   "leccion": {
+    "porque": "Las superficies especiales reducen y reparten la presión, pero no la eliminan. Se indican según el riesgo y siempre junto a los cambios posturales.",
+    "descartes": {
+     "a": "Reducir la presión no la elimina: los cambios posturales siguen siendo necesarios.",
+     "b": "Se indican para prevenir en pacientes de riesgo, no solo para tratar.",
+     "c": "Los flotadores están desaconsejados: producen isquemia alrededor del anillo."
+    },
+    "truco": "El colchón ayuda; mover al paciente no se negocia."
+   }
+  },
+  {
+   "id": "t19-p026",
+   "tema": "upp_posturales",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "En un paciente encamado sin superficie especial, como pauta general, los cambios posturales se hacen:",
+   "opciones": {
+    "a": "Cada 2-3 horas, según un plan individualizado y rotatorio.",
+    "b": "Una vez por turno.",
+    "c": "Una vez al día, aprovechando el aseo.",
+    "d": "Solo cuando el paciente lo pide."
+   },
+   "correcta": "a",
+   "explicacion": "Cada 2-3 horas, con una rotación programada y ajustada al paciente.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-posturales",
+   "ideas": {
+    "b": "t19-cambios-por-turno",
+    "c": "t19-cambios-por-turno",
+    "d": "t19-cambios-por-turno"
+   },
+   "leccion": {
+    "porque": "La frecuencia se individualiza según el riesgo y la superficie. Como pauta general en encamados se cambia la postura cada 2-3 horas, siguiendo una rotación programada.",
+    "descartes": {
+     "b": "Un turno dura 7 u 8 horas: demasiado tiempo sobre las mismas prominencias.",
+     "c": "Un día entero sobre la misma zona produce lesiones.",
+     "d": "Los pacientes de riesgo muchas veces no notan la presión o no pueden pedirlo: se programa."
+    },
+    "truco": "En la cama, cada 2-3 horas."
+   }
+  },
+  {
+   "id": "t19-p027",
+   "tema": "upp_posturales",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "La posición lateral recomendada para prevenir las UPP es:",
+   "opciones": {
+    "a": "Decúbito lateral a 90º, apoyado sobre el trocánter.",
+    "b": "Decúbito lateral con el cabecero elevado a 60º.",
+    "c": "Decúbito lateral a 30º, con almohadas en la espalda y entre las piernas.",
+    "d": "Decúbito lateral con los talones apoyados sobre una almohada."
+   },
+   "correcta": "c",
+   "explicacion": "Lateral oblicuo a 30º, sin apoyar ni sacro ni trocánter.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-posturales",
+   "ideas": {
+    "a": "t19-lateral-90",
+    "b": "t19-cabecero-alto",
+    "d": "t19-talon-apoyado"
+   },
+   "leccion": {
+    "porque": "A 30º, con almohadas en la espalda y entre las piernas, el peso no cae ni sobre el sacro ni sobre el trocánter.",
+    "descartes": {
+     "a": "A 90º todo el peso de la cadera cae sobre el trocánter.",
+     "b": "Con el cabecero alto el paciente resbala y aumenta la cizalla; no debe pasar de 30º salvo indicación.",
+     "d": "Los talones deben quedar libres de presión, con la almohada bajo la pantorrilla."
+    },
+    "truco": "Lateral a 30º, no a 90º."
+   }
+  },
+  {
+   "id": "t19-p028",
+   "tema": "upp_posturales",
+   "subtema": "",
+   "materia": 19,
+   "enunciado": "Para subir hacia el cabecero a un paciente que se ha deslizado en la cama, lo correcto es:",
+   "opciones": {
+    "a": "Tirar de él por las axilas deslizándolo sobre la sábana.",
+    "b": "Levantarlo entre dos personas con una entremetida, sin arrastrarlo.",
+    "c": "Subir el cabecero a 60º para que no vuelva a resbalar.",
+    "d": "Dejarlo así hasta el cambio de turno."
+   },
+   "correcta": "b",
+   "explicacion": "Se levanta con una entremetida, sin arrastrar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t19-posturales",
+   "ideas": {
+    "a": "t19-arrastrar",
+    "c": "t19-cabecero-alto",
+    "d": "t19-cambios-por-turno"
+   },
+   "leccion": {
+    "porque": "Al levantar al paciente con una entremetida o sábana travesera se evitan la fricción y la cizalla que produce arrastrarlo.",
+    "descartes": {
+     "a": "Arrastrarlo produce fricción y cizalla; tirar de las axilas además puede lesionar los hombros.",
+     "c": "Con el cabecero más alto resbalará más: aumenta la cizalla.",
+     "d": "Mientras está mal colocado sigue soportando cizalla: se recoloca en el momento."
+    },
+    "truco": "Levantar, nunca arrastrar."
+   }
+  },
+  {
+   "id": "t20-p001",
+   "tema": "efectos",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "¿Cuál es el principal efecto local del calor sobre los vasos sanguíneos?",
+   "opciones": {
+    "a": "Vasoconstricción.",
+    "b": "Vasodilatación.",
+    "c": "Disminución del flujo sanguíneo.",
+    "d": "Un efecto que aumenta sin límite cuanto más dura la aplicación."
+   },
+   "correcta": "b",
+   "explicacion": "El calor dilata los vasos: más flujo y más oxigenación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-efectos",
+   "ideas": {
+    "a": "t20-efectos-invertidos",
+    "c": "t20-efectos-invertidos",
+    "d": "t20-mas-tiempo-mas-efecto"
+   },
+   "leccion": {
+    "porque": "El calor produce vasodilatación: aumenta el calibre de los vasos, llega más sangre, más oxígeno y se relaja el músculo.",
+    "descartes": {
+     "a": "La vasoconstricción es el efecto del frío.",
+     "c": "Menos flujo es lo que produce el frío; el calor lo aumenta.",
+     "d": "Si se prolonga, el calor acaba dando el efecto contrario (rebote): por eso se pauta el tiempo."
+    },
+    "truco": "Calor abre, frío cierra."
+   }
+  },
+  {
+   "id": "t20-p002",
+   "tema": "efectos",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "Una persona se ha torcido el tobillo hace una hora. ¿Qué aplicación local es la indicada?",
+   "opciones": {
+    "a": "Calor húmedo, para que se reabsorba antes el hematoma.",
+    "b": "Frío durante varias horas seguidas, para potenciar el efecto.",
+    "c": "Frío protegido con una funda, durante un tiempo limitado.",
+    "d": "Hielo directamente sobre la piel, para que enfríe mejor."
+   },
+   "correcta": "c",
+   "explicacion": "Lesión aguda: frío protegido y con tiempo limitado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-efectos",
+   "ideas": {
+    "a": "t20-calor-en-agudo",
+    "b": "t20-mas-tiempo-mas-efecto",
+    "d": "t20-hielo-directo"
+   },
+   "leccion": {
+    "porque": "En un traumatismo agudo interesa cerrar los vasos para frenar el sangrado y el edema: frío, envuelto en una funda y durante un tiempo pautado (habitualmente 15-20 minutos).",
+    "descartes": {
+     "a": "El calor aumentaría el sangrado y la hinchazón en la fase aguda.",
+     "b": "El frío prolongado produce vasodilatación de rebote y puede lesionar la piel.",
+     "d": "El hielo directo puede producir quemaduras por frío: siempre con una tela entre medias."
+    },
+    "truco": "Agudo, frío; con funda y con reloj."
+   }
+  },
+  {
+   "id": "t20-p003",
+   "tema": "efectos",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "Al aplicar calor local a una persona diabética con neuropatía, el TCAE debe:",
+   "opciones": {
+    "a": "Vigilar la piel con más frecuencia, porque puede no notar la quemadura.",
+    "b": "Prolongar la aplicación, porque tolera mejor el calor.",
+    "c": "Comprobar únicamente que la piel no enrojece.",
+    "d": "Confiar en que avisará si le molesta."
+   },
+   "correcta": "a",
+   "explicacion": "Con la sensibilidad disminuida se vigila más, no menos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-efectos",
+   "ideas": {
+    "b": "t20-sensibilidad-mas-tolerancia",
+    "c": "t20-vigilar-solo-rojez",
+    "d": "t20-sensibilidad-mas-tolerancia"
+   },
+   "leccion": {
+    "porque": "La neuropatía quita la señal de alarma: la piel se quema aunque la persona no lo note. Hay que revisar la piel con más frecuencia y no alargar la aplicación.",
+    "descartes": {
+     "b": "No tolera mejor: simplemente no lo siente, y se quema igual.",
+     "c": "Se vigila también la palidez, la cianosis, las ampollas y lo que refiere la persona.",
+     "d": "Precisamente no puede avisar: ha perdido la sensibilidad."
+    },
+    "truco": "No siente, no avisa: vigila tú."
+   }
+  },
+  {
+   "id": "t20-p004",
+   "tema": "medios",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "Son técnicas de termoterapia profunda:",
+   "opciones": {
+    "a": "La parafina y los fangos.",
+    "b": "La lámpara de infrarrojos y las bolsas de agua caliente.",
+    "c": "La onda corta, las microondas y los ultrasonidos.",
+    "d": "Los baños de asiento con agua caliente."
+   },
+   "correcta": "c",
+   "explicacion": "Diatermia: onda corta, microondas y ultrasonidos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-medios",
+   "ideas": {
+    "a": "t20-parafina-es-profunda",
+    "b": "t20-parafina-es-profunda",
+    "d": "t20-parafina-es-profunda"
+   },
+   "leccion": {
+    "porque": "La termoterapia profunda genera calor dentro del tejido con energía que atraviesa la piel: onda corta, microondas y ultrasonidos.",
+    "descartes": {
+     "a": "Parafina y fangos son semisólidos de contacto: calor superficial.",
+     "b": "Infrarrojos (radiación) y bolsas (sólido) calientan la superficie.",
+     "d": "La hidroterapia caliente es termoterapia superficial por medio líquido."
+    },
+    "truco": "Si se toca o se ve brillar, es superficial."
+   }
+  },
+  {
+   "id": "t20-p005",
+   "tema": "medios",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "Por el estado del medio que aplica, una almohadilla eléctrica es un medio de termoterapia:",
+   "opciones": {
+    "a": "Semisólido, como los fangos.",
+    "b": "Sólido.",
+    "c": "De radiación, como los infrarrojos.",
+    "d": "Profunda."
+   },
+   "correcta": "b",
+   "explicacion": "Almohadillas y bolsas son medios sólidos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-medios",
+   "ideas": {
+    "a": "t20-semisolido-amolda",
+    "c": "t20-infrarrojo-contacto",
+    "d": "t20-parafina-es-profunda"
+   },
+   "leccion": {
+    "porque": "Almohadillas, bolsas de agua caliente y compresas se clasifican como medios sólidos: aunque sean flexibles, tienen forma propia y calientan por contacto.",
+    "descartes": {
+     "a": "Semisólidos son los que se untan: fangos, parafina, parafangos.",
+     "c": "La almohadilla calienta por contacto; los infrarrojos, a distancia.",
+     "d": "Es calor superficial: no atraviesa la piel."
+    },
+    "truco": "Semisólido es lo que se unta; la almohadilla no se unta."
+   }
+  },
+  {
+   "id": "t20-p006",
+   "tema": "medios",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "La termoterapia superficial actúa, aproximadamente:",
+   "opciones": {
+    "a": "A más de 10 cm de profundidad.",
+    "b": "Entre 3 y 5 cm de profundidad.",
+    "c": "Hasta 1 cm de profundidad.",
+    "d": "En todo el grosor del miembro, hasta el hueso."
+   },
+   "correcta": "c",
+   "explicacion": "La superficial se queda en el primer centímetro.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-medios",
+   "ideas": {
+    "a": "t20-profunda-mas-10",
+    "b": "t20-superficial-vs-profunda",
+    "d": "t20-profunda-mas-10"
+   },
+   "leccion": {
+    "porque": "Bolsas, parafina, fango, agua o infrarrojos calientan la piel y el tejido de debajo: en torno al primer centímetro.",
+    "descartes": {
+     "a": "Ni siquiera la profunda llega tan lejos.",
+     "b": "Esa es la profundidad de la termoterapia profunda.",
+     "d": "El calor de superficie no atraviesa todo el miembro: la grasa aísla."
+    },
+    "truco": "Superficial, 1; profunda, 3 a 5."
+   }
+  },
+  {
+   "id": "t20-p007",
+   "tema": "medios",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "El pediluvio es un baño local de:",
+   "opciones": {
+    "a": "Manos y antebrazos.",
+    "b": "Pelvis y zona perineal.",
+    "c": "Espalda y tronco.",
+    "d": "Pies y piernas."
+   },
+   "correcta": "d",
+   "explicacion": "Pedi-, pie: pies y piernas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de hidroterapia."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-medios",
+   "ideas": {
+    "a": "t20-maniluvio-pediluvio",
+    "b": "t20-semicupio-zona",
+    "c": "t20-semicupio-zona"
+   },
+   "leccion": {
+    "porque": "«Pedi-» viene del latín pes, pedis: pie. El pediluvio sumerge pies y piernas.",
+    "descartes": {
+     "a": "Ese es el maniluvio (manus, mano).",
+     "b": "Ese es el semicupio o baño de asiento.",
+     "c": "No es un baño local de pies: el tronco no se sumerge en un pediluvio."
+    },
+    "truco": "Pedicura, pediluvio."
+   }
+  },
+  {
+   "id": "t20-p008",
+   "tema": "medios",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "El baño de asiento o semicupio está indicado sobre todo en problemas de:",
+   "opciones": {
+    "a": "La zona perineal y anal, como las hemorroides.",
+    "b": "Las manos, como la artrosis de los dedos.",
+    "c": "Los pies, como los sabañones.",
+    "d": "La espalda, como las contracturas dorsales."
+   },
+   "correcta": "a",
+   "explicacion": "Baño de asiento: pelvis, periné y zona anal y genital.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de hidroterapia."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-medios",
+   "ideas": {
+    "b": "t20-maniluvio-pediluvio",
+    "c": "t20-maniluvio-pediluvio",
+    "d": "t20-semicupio-zona"
+   },
+   "leccion": {
+    "porque": "En el baño de asiento la persona se sienta en el agua: queda sumergida la pelvis. Se usa en hemorroides, fisuras, tras el parto o en problemas genitales.",
+    "descartes": {
+     "b": "Para las manos es el maniluvio.",
+     "c": "Para los pies es el pediluvio.",
+     "d": "La espalda no queda sumergida en un baño de asiento."
+    },
+    "truco": "Asiento: lo que se sienta."
+   }
+  },
+  {
+   "id": "t20-p009",
+   "tema": "crio",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "La crioterapia local está indicada en:",
+   "opciones": {
+    "a": "Una contractura muscular crónica.",
+    "b": "La rigidez articular de la artrosis.",
+    "c": "Un traumatismo agudo con inflamación.",
+    "d": "El fenómeno de Raynaud."
+   },
+   "correcta": "c",
+   "explicacion": "Frío en lo agudo: traumatismo con inflamación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-crio",
+   "ideas": {
+    "a": "t20-frio-para-rigidez",
+    "b": "t20-frio-para-rigidez",
+    "d": "t20-frio-sin-contraindicaciones"
+   },
+   "leccion": {
+    "porque": "El frío cierra los vasos y reduce el edema, la inflamación y el dolor: es lo indicado en un traumatismo agudo.",
+    "descartes": {
+     "a": "Una contractura crónica mejora con calor, que relaja.",
+     "b": "La rigidez se trata con calor; el frío la aumenta.",
+     "d": "En el Raynaud la circulación ya es mala: el frío está contraindicado."
+    },
+    "truco": "Agudo, frío; crónico y rígido, calor."
+   }
+  },
+  {
+   "id": "t20-p010",
+   "tema": "crio",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "Al aplicar una bolsa de hielo, es correcto:",
+   "opciones": {
+    "a": "Colocarla directamente sobre la piel, para que enfríe más.",
+    "b": "Envolverla en una funda o toalla y revisar la piel a intervalos.",
+    "c": "Retirarla solo si la piel se pone roja.",
+    "d": "Mantenerla varias horas sin retirarla para potenciar el efecto."
+   },
+   "correcta": "b",
+   "explicacion": "Hielo protegido y piel vigilada.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-crio",
+   "ideas": {
+    "a": "t20-hielo-directo",
+    "c": "t20-vigilar-solo-rojez",
+    "d": "t20-mas-tiempo-mas-efecto"
+   },
+   "leccion": {
+    "porque": "El hielo se envuelve en una funda o toalla, se aplica el tiempo pautado y se revisa la piel buscando palidez, cianosis, ampollas o dolor.",
+    "descartes": {
+     "a": "El hielo directo puede quemar por frío.",
+     "c": "Con frío se vigila sobre todo la palidez y la cianosis, no solo la rojez.",
+     "d": "Tras mucho tiempo aparece vasodilatación de rebote y riesgo de lesión."
+    },
+    "truco": "Entre hielo y piel, siempre una tela."
+   }
+  },
+  {
+   "id": "t20-p011",
+   "tema": "crio",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "La criocinética consiste en:",
+   "opciones": {
+    "a": "Aplicar frío con la articulación inmovilizada.",
+    "b": "Combinar la aplicación de frío con ejercicios activos de movilidad.",
+    "c": "Destruir lesiones de la piel con nitrógeno líquido.",
+    "d": "Alternar el frío con corrientes eléctricas."
+   },
+   "correcta": "b",
+   "explicacion": "Crio, frío; cinética, movimiento.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-crio",
+   "ideas": {
+    "a": "t20-criocinetica-reposo",
+    "c": "t20-criocirugia-fisioterapia",
+    "d": "t20-criocinetica-reposo"
+   },
+   "leccion": {
+    "porque": "La criocinética usa el frío para calmar el dolor y aprovecha ese alivio para que la persona mueva activamente la articulación.",
+    "descartes": {
+     "a": "Cinética es movimiento: no se inmoviliza.",
+     "c": "Eso es la criocirugía.",
+     "d": "No lleva electroterapia: lleva ejercicio activo."
+    },
+    "truco": "Crio, frío; cinética, movimiento."
+   }
+  },
+  {
+   "id": "t20-p012",
+   "tema": "crio",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "El nitrógeno líquido se emplea en:",
+   "opciones": {
+    "a": "La relajación de contracturas musculares.",
+    "b": "La criocinética de rehabilitación.",
+    "c": "Las aplicaciones de frío directo sobre un esguince.",
+    "d": "La criocirugía, para destruir lesiones como las verrugas."
+   },
+   "correcta": "d",
+   "explicacion": "Nitrógeno líquido: criocirugía.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-crio",
+   "ideas": {
+    "a": "t20-criocirugia-fisioterapia",
+    "b": "t20-criocinetica-reposo",
+    "c": "t20-hielo-directo"
+   },
+   "leccion": {
+    "porque": "El nitrógeno líquido da un frío extremo que congela y destruye tejido: es la base de la criocirugía de verrugas y otras lesiones de la piel.",
+    "descartes": {
+     "a": "Las contracturas se tratan con calor; un frío extremo las lesionaría.",
+     "b": "La criocinética usa frío suave (hielo, compresas) y movimiento activo.",
+     "c": "Sobre un esguince se usa frío moderado y protegido, nunca frío extremo directo."
+    },
+    "truco": "Cirugía quita: la criocirugía quita con frío."
+   }
+  },
+  {
+   "id": "t20-p013",
+   "tema": "temperatura",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "Una temperatura axilar de 37,6 °C en un adulto se denomina:",
+   "opciones": {
+    "a": "Febrícula.",
+    "b": "Fiebre alta.",
+    "c": "Hiperpirexia.",
+    "d": "Normotermia."
+   },
+   "correcta": "a",
+   "explicacion": "Entre 37 y 38 °C: febrícula.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: temperatura."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-temperatura",
+   "ideas": {
+    "b": "t20-febricula-es-fiebre",
+    "c": "t20-febricula-es-fiebre",
+    "d": "t20-febricula-es-fiebre"
+   },
+   "leccion": {
+    "porque": "La temperatura axilar normal es de 36-37 °C; entre 37 y 38 °C se habla de febrícula; por encima de 38 °C, de fiebre.",
+    "descartes": {
+     "b": "Fiebre es a partir de 38 °C.",
+     "c": "Hiperpirexia es por encima de 40 °C.",
+     "d": "Pasa del límite normal de 37 °C."
+    },
+    "truco": "37 avisa, 38 es fiebre, 40 es hiper."
+   }
+  },
+  {
+   "id": "t20-p014",
+   "tema": "temperatura",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "Ordenadas de mayor a menor, las temperaturas de un adulto sano son:",
+   "opciones": {
+    "a": "Axilar, oral y rectal.",
+    "b": "Oral, axilar y rectal.",
+    "c": "Rectal, oral y axilar.",
+    "d": "Iguales en las tres vías."
+   },
+   "correcta": "c",
+   "explicacion": "Rectal, oral y axilar: cuanto más dentro, más caliente.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: temperatura."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-temperatura",
+   "ideas": {
+    "a": "t20-rectal-mas-baja",
+    "b": "t20-rectal-mas-baja",
+    "d": "t20-rectal-mas-baja"
+   },
+   "leccion": {
+    "porque": "La rectal refleja mejor la temperatura central y es la más alta; la oral queda en medio; la axilar, en la piel, es la más baja.",
+    "descartes": {
+     "a": "Es el orden al revés: la axilar es la más baja.",
+     "b": "La rectal no es la más baja: es la más alta.",
+     "d": "Hay diferencias: la rectal supera a la axilar en unos 0,5 °C."
+    },
+    "truco": "Cuanto más dentro, más caliente."
+   }
+  },
+  {
+   "id": "t20-p015",
+   "tema": "efectos",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "Señala la afirmación correcta sobre la termoterapia:",
+   "opciones": {
+    "a": "Solo incluye la aplicación de calor; el frío es una técnica aparte.",
+    "b": "Su efecto depende de la duración, la extensión de la zona, la intensidad y la sensibilidad de la persona.",
+    "c": "Cuanto más dure la aplicación, mayor es siempre el efecto.",
+    "d": "Durante la aplicación basta con vigilar que la piel no enrojezca."
+   },
+   "correcta": "b",
+   "explicacion": "Varios factores a la vez: duración, extensión, intensidad y sensibilidad.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-efectos",
+   "ideas": {
+    "a": "t20-termo-solo-calor",
+    "c": "t20-mas-tiempo-mas-efecto",
+    "d": "t20-vigilar-solo-rojez"
+   },
+   "leccion": {
+    "porque": "El efecto del calor y del frío no depende de un solo factor: cuentan la duración, la extensión de la zona, la intensidad y la sensibilidad de la persona. Por eso el tribunal suele dar por buena la opción que los reúne todos.",
+    "descartes": {
+     "a": "En sentido amplio, la termoterapia engloba los efectos del calor y del frío.",
+     "c": "Si se prolonga demasiado, aparece el efecto rebote, el contrario al buscado.",
+     "d": "Se vigilan palidez, enrojecimiento y cianosis, además de ampollas y lo que nota la persona."
+    },
+    "truco": "Ni un solo factor ni una sola señal: el tribunal pregunta por todos."
+   }
+  },
+  {
+   "id": "t20-p016",
+   "tema": "pulso",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "En un adulto en reposo se habla de taquicardia cuando la frecuencia cardiaca es:",
+   "opciones": {
+    "a": "Mayor de 80 latidos por minuto.",
+    "b": "Mayor de 100 latidos por minuto.",
+    "c": "Menor de 60 latidos por minuto.",
+    "d": "Cualquiera, si la persona nota palpitaciones."
+   },
+   "correcta": "b",
+   "explicacion": "Taquicardia: más de 100 lpm.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: pulso."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-pulso",
+   "ideas": {
+    "a": "t20-fc-normal",
+    "c": "t20-fc-normal",
+    "d": "t20-signo-vs-sintoma"
+   },
+   "leccion": {
+    "porque": "La frecuencia cardiaca normal del adulto en reposo es de 60-100 lpm. Por encima de 100 hay taquicardia.",
+    "descartes": {
+     "a": "80 lpm está dentro de lo normal.",
+     "c": "Menos de 60 es bradicardia.",
+     "d": "Las palpitaciones son un síntoma; la taquicardia se define por la frecuencia medida."
+    },
+    "truco": "Taqui pasa de 100, bradi baja de 60."
+   }
+  },
+  {
+   "id": "t20-p017",
+   "tema": "pulso",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "Al tomar el pulso radial, es correcto:",
+   "opciones": {
+    "a": "Palpar con el pulgar, que es el dedo más sensible.",
+    "b": "Apoyar las yemas de índice y medio y contar un minuto entero si el ritmo es irregular.",
+    "c": "Leerlo en el pulsioxímetro, que sustituye siempre a la palpación.",
+    "d": "Anotar «taquicardia» en lugar de la cifra."
+   },
+   "correcta": "b",
+   "explicacion": "Índice y medio; un minuto si es irregular.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: pulso."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-pulso",
+   "ideas": {
+    "a": "t20-pulso-pulgar",
+    "c": "t20-pulsi-sustituye-gaso",
+    "d": "t20-alteracion-es-constante"
+   },
+   "leccion": {
+    "porque": "El pulso radial se palpa con las yemas de índice y medio. Si es regular basta con 30 segundos multiplicados por dos; si es irregular se cuenta un minuto entero.",
+    "descartes": {
+     "a": "El pulgar tiene pulso propio y puede confundir.",
+     "c": "El pulsioxímetro da la frecuencia, pero no informa del ritmo ni de la amplitud como la palpación.",
+     "d": "Se registra la cifra medida: taquicardia es la interpretación de esa cifra."
+    },
+    "truco": "El pulgar late: no lo uses para contar."
+   }
+  },
+  {
+   "id": "t20-p018",
+   "tema": "pulso",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "Sobre el pulsioxímetro, es correcto que:",
+   "opciones": {
+    "a": "Mide la saturación de oxígeno y la frecuencia del pulso sin pinchar.",
+    "b": "Da la PaO2 y el pH, como una gasometría.",
+    "c": "Una lectura del 90 % es normal en un adulto sano.",
+    "d": "Solo puede leer valores entre el 90 y el 100 %."
+   },
+   "correcta": "a",
+   "explicacion": "SpO2 y pulso, de forma no invasiva.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Pulse Oximetry Training Manual",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2011",
+    "url": "https://www.who.int/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-pulso",
+   "ideas": {
+    "b": "t20-pulsi-sustituye-gaso",
+    "c": "t20-spo2-normal-90",
+    "d": "t20-spo2-normal-90"
+   },
+   "leccion": {
+    "porque": "El pulsioxímetro mide de forma no invasiva la saturación de oxígeno de la hemoglobina y la frecuencia del pulso.",
+    "descartes": {
+     "b": "Eso solo lo da la gasometría arterial.",
+     "c": "Lo normal es 95-100 %; un 90 % es hipoxemia.",
+     "d": "Lee también cifras bajas: por eso detecta la falta de oxígeno."
+    },
+    "truco": "La pinza ve el oxígeno; no ve el CO2 ni el pH."
+   }
+  },
+  {
+   "id": "t20-p019",
+   "tema": "pulso",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "La bradicardia es:",
+   "opciones": {
+    "a": "Una constante vital.",
+    "b": "Un síntoma que refiere el paciente.",
+    "c": "Una frecuencia cardiaca inferior a 60 latidos por minuto.",
+    "d": "Una frecuencia cardiaca entre 60 y 100 latidos por minuto."
+   },
+   "correcta": "c",
+   "explicacion": "Bradicardia: menos de 60 lpm.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: pulso."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-pulso",
+   "ideas": {
+    "a": "t20-alteracion-es-constante",
+    "b": "t20-signo-vs-sintoma",
+    "d": "t20-fc-normal"
+   },
+   "leccion": {
+    "porque": "Bradicardia es una frecuencia cardiaca por debajo de 60 lpm en el adulto en reposo.",
+    "descartes": {
+     "a": "La constante es la frecuencia cardiaca; bradicardia es un valor alterado de ella.",
+     "b": "Es un dato que se mide, no algo que la persona cuenta.",
+     "d": "60-100 lpm es lo normal."
+    },
+    "truco": "Taqui pasa de 100, bradi baja de 60."
+   }
+  },
+  {
+   "id": "t20-p020",
+   "tema": "respiracion",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "La respiración de Kussmaul se caracteriza por ser:",
+   "opciones": {
+    "a": "Lenta y superficial.",
+    "b": "Profunda y rápida, típica de la cetoacidosis diabética.",
+    "c": "Con ciclos que crecen y decrecen, separados por apneas.",
+    "d": "Ausente durante más de 20 segundos."
+   },
+   "correcta": "b",
+   "explicacion": "Kussmaul: profunda y rápida en la acidosis metabólica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: respiración."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-respiracion",
+   "ideas": {
+    "a": "t20-kussmaul-superficial",
+    "c": "t20-kussmaul-superficial",
+    "d": "t20-apnea-es-disnea"
+   },
+   "leccion": {
+    "porque": "En la acidosis metabólica el cuerpo elimina más CO2 respirando hondo y deprisa: respiración de Kussmaul, típica de la cetoacidosis diabética.",
+    "descartes": {
+     "a": "Es al revés: profunda y rápida.",
+     "c": "Eso es la respiración de Cheyne-Stokes.",
+     "d": "La ausencia de respiración es una apnea."
+    },
+    "truco": "Kussmaul sopla fuerte para sacar el ácido."
+   }
+  },
+  {
+   "id": "t20-p021",
+   "tema": "respiracion",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "La frecuencia respiratoria normal de un adulto en reposo es de:",
+   "opciones": {
+    "a": "20 a 30 respiraciones por minuto.",
+    "b": "30 a 40 respiraciones por minuto.",
+    "c": "8 a 10 respiraciones por minuto.",
+    "d": "12 a 20 respiraciones por minuto."
+   },
+   "correcta": "d",
+   "explicacion": "Adulto: 12-20 rpm.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: respiración."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-respiracion",
+   "ideas": {
+    "a": "t20-fr-normal",
+    "b": "t20-fr-normal",
+    "c": "t20-fr-normal"
+   },
+   "leccion": {
+    "porque": "Un adulto en reposo respira entre 12 y 20 veces por minuto. Más de 20 es taquipnea; menos de 12, bradipnea.",
+    "descartes": {
+     "a": "Más de 20 en reposo ya es taquipnea.",
+     "b": "Eso sería una taquipnea marcada, o la frecuencia de un recién nacido.",
+     "c": "Menos de 12 es bradipnea."
+    },
+    "truco": "Doce a veinte."
+   }
+  },
+  {
+   "id": "t20-p022",
+   "tema": "respiracion",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "La taquipnea es:",
+   "opciones": {
+    "a": "El aumento de la profundidad de cada respiración.",
+    "b": "La dificultad para respirar en decúbito.",
+    "c": "La ausencia de respiración.",
+    "d": "El aumento de la frecuencia respiratoria."
+   },
+   "correcta": "d",
+   "explicacion": "Taquipnea: más respiraciones por minuto.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: respiración."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-respiracion",
+   "ideas": {
+    "a": "t20-hiperpnea-es-frecuencia",
+    "b": "t20-ortopnea-nombre",
+    "c": "t20-apnea-es-disnea"
+   },
+   "leccion": {
+    "porque": "Taqui- significa rápido: la taquipnea (o polipnea) es el aumento de la frecuencia respiratoria por encima de 20 rpm en el adulto.",
+    "descartes": {
+     "a": "El aumento de la profundidad es la hiperpnea.",
+     "b": "La disnea en decúbito es la ortopnea.",
+     "c": "La ausencia de respiración es la apnea."
+    },
+    "truco": "Taqui, más veces; hiper, más aire."
+   }
+  },
+  {
+   "id": "t20-p023",
+   "tema": "tension",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "La hormona que hace al riñón retener sodio y agua, y con ello aumenta la presión arterial, es:",
+   "opciones": {
+    "a": "El cortisol.",
+    "b": "La aldosterona.",
+    "c": "El glucagón.",
+    "d": "La progesterona."
+   },
+   "correcta": "b",
+   "explicacion": "Aldosterona: retiene sodio y agua, elimina potasio.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: tensión arterial."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-tension",
+   "ideas": {
+    "a": "t20-hormona-cortisol",
+    "c": "t20-hormona-cortisol",
+    "d": "t20-hormona-cortisol"
+   },
+   "leccion": {
+    "porque": "La aldosterona, mineralocorticoide de la corteza suprarrenal, hace que el riñón retenga sodio y agua y elimine potasio: sube la volemia y la presión arterial.",
+    "descartes": {
+     "a": "El cortisol es un glucocorticoide: su papel principal es metabólico.",
+     "c": "El glucagón sube la glucosa; no regula el sodio.",
+     "d": "La progesterona es una hormona sexual."
+    },
+    "truco": "Aldosterona: sal dentro, potasio fuera, tensión arriba."
+   }
+  },
+  {
+   "id": "t20-p024",
+   "tema": "tension",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "Al tomar la tensión arterial con fonendoscopio, la presión sistólica corresponde:",
+   "opciones": {
+    "a": "A la desaparición de los ruidos.",
+    "b": "Al primer ruido que se oye al desinflar.",
+    "c": "Al ruido más intenso.",
+    "d": "A la cifra en que el ruido cambia de tono."
+   },
+   "correcta": "b",
+   "explicacion": "Primer ruido, sistólica; desaparición, diastólica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: tensión arterial."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-tension",
+   "ideas": {
+    "a": "t20-korotkoff-sistolica",
+    "c": "t20-korotkoff-sistolica",
+    "d": "t20-korotkoff-sistolica"
+   },
+   "leccion": {
+    "porque": "Al desinflar, el primer ruido (fase I de Korotkoff) aparece cuando la sangre vence la presión del manguito: es la sistólica.",
+    "descartes": {
+     "a": "La desaparición de los ruidos marca la diastólica.",
+     "c": "La intensidad no marca ninguna de las dos cifras.",
+     "d": "El cambio de tono es una fase intermedia; no es la sistólica."
+    },
+    "truco": "Primer golpe, sistólica; silencio, diastólica."
+   }
+  },
+  {
+   "id": "t20-p025",
+   "tema": "tension",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "Sobre la tensión arterial, es correcto que:",
+   "opciones": {
+    "a": "Solo hay hipertensión si la sistólica y la diastólica superan a la vez su límite.",
+    "b": "Un manguito demasiado estrecho da cifras falsamente bajas.",
+    "c": "Un manguito demasiado estrecho da cifras falsamente altas.",
+    "d": "La sistólica se anota cuando dejan de oírse los ruidos."
+   },
+   "correcta": "c",
+   "explicacion": "Manguito estrecho, cifras altas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: tensión arterial."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-tension",
+   "ideas": {
+    "a": "t20-hta-ambas-cifras",
+    "b": "t20-manguito-estrecho",
+    "d": "t20-korotkoff-sistolica"
+   },
+   "leccion": {
+    "porque": "Con un manguito estrecho hace falta más presión para colapsar la arteria, así que la cifra sale más alta de la real.",
+    "descartes": {
+     "a": "Basta con una de las dos: 140 de sistólica o 90 de diastólica.",
+     "b": "Es al revés: el estrecho da cifras altas y el ancho, bajas.",
+     "d": "La desaparición de los ruidos marca la diastólica."
+    },
+    "truco": "Manguito chico, cifra grande."
+   }
+  },
+  {
+   "id": "t20-p026",
+   "tema": "balance_graficas",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "Un paciente ha recibido 2800 ml en 24 horas y ha eliminado 2300 ml, contando las pérdidas insensibles estimadas. Su balance hídrico es:",
+   "opciones": {
+    "a": "Negativo de 500 ml.",
+    "b": "Positivo de 500 ml.",
+    "c": "Neutro, porque las pérdidas insensibles no se cuentan.",
+    "d": "Positivo de 5100 ml."
+   },
+   "correcta": "b",
+   "explicacion": "2800 − 2300 = +500 ml.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de balance hídrico."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-balance-graficas",
+   "ideas": {
+    "a": "t20-balance-positivo-perdidas",
+    "c": "t20-balance-solo-medibles",
+    "d": "t20-balance-positivo-perdidas"
+   },
+   "leccion": {
+    "porque": "Balance = ingresos − pérdidas = 2800 − 2300 = +500 ml. Ha entrado más de lo que ha salido: balance positivo.",
+    "descartes": {
+     "a": "Negativo sería si saliera más de lo que entra.",
+     "c": "Las pérdidas insensibles sí se cuentan, estimadas; y aun así el resultado no es cero.",
+     "d": "El balance resta pérdidas a ingresos, no los suma."
+    },
+    "truco": "Positivo, se queda dentro; negativo, se va."
+   }
+  },
+  {
+   "id": "t20-p027",
+   "tema": "balance_graficas",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "Entre los signos de deshidratación se encuentran:",
+   "opciones": {
+    "a": "Los edemas en los tobillos.",
+    "b": "La hipertensión arterial.",
+    "c": "La sequedad de mucosas, la taquicardia y la orina escasa.",
+    "d": "El exceso de potasio respecto al agua del espacio extracelular, como causa principal."
+   },
+   "correcta": "c",
+   "explicacion": "Sed, sequedad, taquicardia, hipotensión y oliguria.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de balance hídrico."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-balance-graficas",
+   "ideas": {
+    "a": "t20-edema-es-deshidratacion",
+    "b": "t20-deshidratacion-hipertension",
+    "d": "t20-deshidratacion-potasio"
+   },
+   "leccion": {
+    "porque": "Al bajar el volumen extracelular aparecen sed, sequedad de piel y mucosas, taquicardia, hipotensión y oliguria con orina concentrada.",
+    "descartes": {
+     "a": "El edema es exceso de líquido, lo contrario.",
+     "b": "Con menos volumen en los vasos la tensión baja.",
+     "d": "La deshidratación altera el equilibrio entre el sodio y el agua, no el del potasio."
+    },
+    "truco": "Menos agua, menos presión, más pulso."
+   }
+  },
+  {
+   "id": "t20-p028",
+   "tema": "balance_graficas",
+   "subtema": "",
+   "materia": 20,
+   "enunciado": "Sobre la gráfica de constantes, es correcto que:",
+   "opciones": {
+    "a": "Es una hoja de trabajo del turno que se destruye al alta.",
+    "b": "Forma parte de la historia clínica y cada dato se anota con fecha y hora.",
+    "c": "Solo se anotan los valores alterados.",
+    "d": "Un balance positivo se registra cuando el paciente pierde más de lo que recibe."
+   },
+   "correcta": "b",
+   "explicacion": "La gráfica es historia clínica: dato, fecha y hora.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de gráficas y registros; contenido mínimo de la historia clínica en la Ley 41/2002, artículo 15.2."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t20-balance-graficas",
+   "ideas": {
+    "a": "t20-grafica-no-historia",
+    "c": "t20-grafica-no-historia",
+    "d": "t20-balance-positivo-perdidas"
+   },
+   "leccion": {
+    "porque": "La gráfica de constantes es un documento de la historia clínica (la Ley 41/2002 la incluye en hospitalización). Cada dato se anota con fecha y hora, tal como se midió.",
+    "descartes": {
+     "a": "Se conserva con la historia clínica.",
+     "c": "Se anotan todas las tomas, normales o no: así se ve la evolución.",
+     "d": "Balance positivo es que entra más de lo que sale."
+    },
+    "truco": "Lo que se anota en la gráfica es historia clínica."
    }
   }
  ],
