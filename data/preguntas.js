@@ -15,62 +15,77 @@ window.BANCO = {
   "LOVG": {
    "nombre": "LO 1/2004, de Medidas de Protección Integral contra la Violencia de Género",
    "ref": "BOE-A-2004-21760",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   },
   "LVMCAN": {
    "nombre": "Ley de Cantabria 1/2004, integral para la prevención de la violencia contra las mujeres",
-   "ref": "pendiente",
-   "ultima_actualizacion": "pendiente"
+   "ref": "BOE-A-2004-7685",
+   "ultima_actualizacion": "2026-12-02"
   },
   "LOI": {
    "nombre": "LO 3/2007, para la igualdad efectiva de mujeres y hombres",
    "ref": "BOE-A-2007-6115",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   },
   "LPRL": {
    "nombre": "Ley 31/1995, de Prevención de Riesgos Laborales",
    "ref": "BOE-A-1995-24292",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   },
   "LGSS": {
    "nombre": "Texto refundido de la Ley General de la Seguridad Social (RDL 8/2015)",
    "ref": "BOE-A-2015-11724",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   },
   "RDMMC": {
    "nombre": "RD 487/1997, manipulación manual de cargas",
    "ref": "BOE-A-1997-8670",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   },
   "RDAB": {
    "nombre": "RD 664/1997, agentes biológicos",
-   "ref": "BOE-A-1997-11145",
-   "ultima_actualizacion": "pendiente"
+   "ref": "BOE-A-1997-11144",
+   "ultima_actualizacion": "2026-12-02"
   },
   "RDLT": {
    "nombre": "RD 486/1997, lugares de trabajo",
    "ref": "BOE-A-1997-8669",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
+  },
+  "RDPR": {
+   "nombre": "RD 1029/2022, protección frente a las radiaciones ionizantes",
+   "ref": "BOE-A-2022-21682",
+   "ultima_actualizacion": "2026-12-02"
   },
   "CP": {
    "nombre": "Código Penal (LO 10/1995)",
    "ref": "BOE-A-1995-25444",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   },
   "LAP": {
    "nombre": "Ley 41/2002, de autonomía del paciente",
    "ref": "BOE-A-2002-22188",
-   "ultima_actualizacion": "2023-03-01"
+   "ultima_actualizacion": "2026-12-02"
   },
   "LCC": {
    "nombre": "Ley 16/2003, de cohesión y calidad del Sistema Nacional de Salud",
    "ref": "BOE-A-2003-10715",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
+  },
+  "LOSCAN": {
+   "nombre": "Ley de Cantabria 7/2002, de Ordenación Sanitaria",
+   "ref": "BOE-A-2003-323",
+   "ultima_actualizacion": "2026-12-02"
+  },
+  "RDTS": {
+   "nombre": "RD 183/2004, tarjeta sanitaria individual",
+   "ref": "BOE-A-2004-2591",
+   "ultima_actualizacion": "2026-12-02"
   },
   "LRSC": {
    "nombre": "Ley 7/2022, de residuos y suelos contaminados",
    "ref": "BOE-A-2022-5809",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   }
  },
  "normas": {
@@ -95,7 +110,9 @@ window.BANCO = {
   "RDLT": "RD 486/1997, lugares de trabajo",
   "CP": "Código Penal (LO 10/1995)",
   "LCC": "Ley 16/2003, de cohesión y calidad del Sistema Nacional de Salud",
-  "LRSC": "Ley 7/2022, de residuos y suelos contaminados"
+  "LRSC": "Ley 7/2022, de residuos y suelos contaminados",
+  "RDTS": "RD 183/2004, tarjeta sanitaria individual",
+  "RDPR": "RD 1029/2022, protección frente a las radiaciones ionizantes"
  },
  "examenes": {
   "scs-2023": {
@@ -15520,7 +15537,7 @@ window.BANCO = {
     "tipo": "norma",
     "norma": "LVMCAN",
     "articulo": "2.1",
-    "url": "https://www.boe.es/buscar/legislacion.php",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
     "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
    },
    "imagen": null,
@@ -15637,7 +15654,7 @@ window.BANCO = {
     "tipo": "norma",
     "norma": "LVMCAN",
     "articulo": "2.1",
-    "url": "https://www.boe.es/buscar/legislacion.php",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
     "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
    },
    "imagen": null,
@@ -16298,8 +16315,8 @@ window.BANCO = {
     "tipo": "norma",
     "norma": "RDAB",
     "articulo": "3.1.a)",
-    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-11145#a3",
-    "cita": "aquél que resulte poco probable que cause enfermedad en el hombre"
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-11144#a3",
+    "cita": "aquél que resulta poco probable que cause una enfermedad en el hombre"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -16406,8 +16423,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Amarillo: permanencia limitada.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+    "tipo": "norma",
+    "norma": "RDPR",
+    "articulo": "Anexo IV.3.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#aiv",
+    "cita": "a) Zonas de permanencia limitada: en estas zonas, el trébol será de color amarillo sobre fondo blanco."
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -16442,8 +16462,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Controlada, verde.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+    "tipo": "norma",
+    "norma": "RDPR",
+    "articulo": "Anexo IV.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#aiv",
+    "cita": "3. Zonas controladas: en las zonas controladas, dicho trébol será de color verde sobre fondo blanco."
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -17847,16 +17870,19 @@ window.BANCO = {
    "materia": 11,
    "enunciado": "En Cantabria, el documento de voluntades previas puede formalizarse:",
    "opciones": {
-    "a": "Ante notario, ante tres testigos o ante personal de la Administración habilitado para ello.",
+    "a": "Ante notario, ante tres testigos o ante funcionarios de la Consejería de Sanidad habilitados para ello.",
     "b": "Solo ante notario.",
     "c": "Solo ante el médico de familia.",
     "d": "Solo ante un juez."
    },
    "correcta": "a",
-   "explicacion": "Notario, tres testigos o personal habilitado.",
+   "explicacion": "Notario, tres testigos o funcionario habilitado.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "34.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+    "cita": "c) Ante los funcionarios de la Consejería competente en materia de sanidad expresamente habilitados para tal función en los términos que reglamentariamente se establezcan."
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -17867,7 +17893,7 @@ window.BANCO = {
     "d": "t11-vp-solo-notario"
    },
    "leccion": {
-    "porque": "Hay tres vías: notario, tres testigos o personal de la Administración habilitado.",
+    "porque": "Hay tres vías: notario, tres testigos o funcionarios de la Consejería de Sanidad habilitados.",
     "descartes": {
      "b": "El notario es una de las tres vías, no la única.",
      "c": "El médico de familia no es una de las vías.",
@@ -18044,8 +18070,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "El CIP-SNS.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro: datos del anverso de la tarjeta sanitaria (nombre y apellidos del titular, CIP-SNS, CIP-AUT…) y entidad que la emite. Comprobar con el Real Decreto 183/2004, de 30 de enero, artículo 2 y anexo, en el BOE."
+    "tipo": "norma",
+    "norma": "RDTS",
+    "articulo": "3.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-2591#a3",
+    "cita": "Los datos básicos a incluir con carácter obligatorio en el anverso de la tarjeta sanitaria en soporte físico y en la imagen de la tarjeta sanitaria en soporte virtual son:"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -18080,8 +18109,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Es falso que no se incorpore: el documento se incorpora a la historia clínica.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "34.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+    "cita": "El documento de voluntades se incorporará a la historia clínica del paciente."
    },
    "imagen": null,
    "verificado_el": "2026-12-02",

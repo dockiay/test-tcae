@@ -1,23 +1,16 @@
 # Tema 11: qué falta comprobar
 
-Contenido escrito el 2026-12-02. Desde la nube no se puede abrir boe.es ni boc.cantabria.es, así que las citas de normas están escritas de memoria y se comprobarán letra a letra con el navegador del ordenador de Sergio.
+Contenido escrito el 2026-12-02. Las citas de normas se cotejaron con el BOE el 2026-12-02; queda el contenido propio.
 
-## Citas de normas pendientes de comprobar en el BOE
+## Citas de normas: comprobadas
 
-- **Ley 41/2002** (BOE-A-2002-22188): arts. 2.3, 2.4, 2.7, 3 (definiciones de historia clínica, documentación clínica, información clínica y certificado médico), 4.1, 4.3, 5.1, 5.4, 8.2, 8.5, 9.1, 9.2, 9.4, 11.1, 11.4, 14.1, 16.1, 16.3, 16.4, 16.6 y 17.1.
-  - Ojo al 9.4: tras la reforma de 2015, en actuaciones de grave riesgo para la vida o la salud del menor de 16 o 17 años consiente el representante. Comprobar la redacción exacta (afecta a la pregunta t11-p016 y a la idea t11-menor-siempre-padres).
-  - Ojo al 16.3: comprobar «previa motivación por parte de la Administración que solicitase el acceso a los datos».
-- **Código Penal** (BOE-A-1995-25444), art. 199.2.
-- **Constitución**, art. 18.1.
-- **Ley 16/2003, de cohesión y calidad del SNS** (BOE-A-2003-10715), art. 57.1.
+Todas las citas de normas de este tema se cotejaron letra a letra el 2026-12-02 con la versión vigente del texto consolidado del BOE (API de datos abiertos, leída desde el navegador del ordenador de Sergio). Coinciden todas. El art. 9.4 y el 16.3 están en su redacción vigente. El art. 34 de la Ley de Cantabria 7/2002 (BOE-A-2003-323) y el RD 183/2004 (BOE-A-2004-2591) pasaron de contenido propio a cita literal. Según el art. 34.2, la tercera vía es «ante los funcionarios de la Consejería competente en materia de sanidad expresamente habilitados», y la ficha lo dice así. Según el art. 3.2 del RD 183/2004, el CITE es el código de la administración sanitaria que emite la tarjeta, no del médico.
 
 ## Contenido propio para comprobar con los libros
 
 - **Principios de la bioética** (cuatro principios, diferencia entre beneficencia y no maleficencia) y **comité de ética asistencial** (consultivo, interdisciplinar, informes no vinculantes): «Técnicas básicas de enfermería» (Pérez de la Plaza, McGraw-Hill) u «Operaciones administrativas y documentación sanitaria» (McGraw-Hill). Conviene buscar también la norma de Cantabria que regula los comités de ética asistencial para poder citarla.
 - **Secreto profesional**: definición («conocido o descubierto en el ejercicio de la profesión»), que dura tras el alta y la muerte, y casos en que cede (consentimiento, obligación legal, requerimiento judicial, riesgo grave para terceros). Mismos manuales.
-- **Voluntades previas en Cantabria**: Ley de Cantabria 7/2002, art. 34 (ante notario, tres testigos o personal de la Administración; mayor de edad y plena capacidad; se incorpora a la historia; vinculantes una vez inscritas; no valen las previsiones contrarias a la ley o a la buena práctica). Es norma: en cuanto se pueda leer en el BOE o el BOC pasará de «propio» a cita literal.
 - **Registro de Voluntades Previas de Cantabria**: decreto que lo crea (BOC), funciones (inscribir, recopilar y custodiar; coordinación con el registro nacional).
-- **Tarjeta sanitaria**: Real Decreto 183/2004, art. 2 y anexo (datos del anverso: nombre y apellidos, CIP-SNS, CIP-AUT…; la emiten las Administraciones sanitarias autonómicas y el INGESA). Es norma: pasará a cita literal.
 
 ## Plantillas que conviene mirar
 
