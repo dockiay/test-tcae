@@ -113,12 +113,12 @@
     const avance = [h("b", {}, paso), ` · ${hechos} de ${nodos.length} pasos`];
     if (!principal) return h("a", { class: `tarjeta camino-inicio tono-${tono}`, href: "#/temario", "aria-label": `Tu camino: tema ${u.materia}, ${u.titulo}. Toca: ${paso}. ${hechos} de ${nodos.length} pasos hechos` },
       cabeza, ruta, h("div", { class: "ci-pie" }, h("span", {}, avance), h("span", { class: "ci-ir" }, "Seguir", ico("chevron"))));
-    const n = act.tipo === "paso" ? C.PASO_N : C.NIVEL_N;
+    const cuantas = act.tipo === "paso" ? plural(u.paso, "pregunta", "preguntas") : u.ids.length < C.NIVEL_N ? "nivel corto" : `${C.NIVEL_N} preguntas`;
     const boton = act.tipo === "cofre" ? h("a", { class: "boton ancho", href: "#/temario" }, "Abrir el cofre")
       : h("button", { class: "boton ancho", onclick: () => C.empezarNodo(act) }, act.tipo === "paso" ? "Hacer el test de paso" : `Empezar el nivel ${act.i}`);
     return h("section", { class: `tarjeta camino-inicio es-principal tono-${tono}`, "aria-label": "Tu camino" },
       cabeza, ruta,
-      h("a", { class: "principal-plan", href: "#/temario", "aria-label": "Ver el camino completo" }, h("span", {}, act.tipo === "cofre" ? avance : [h("b", {}, `${paso} · ${n} preguntas`), h("br"), `${hechos} de ${nodos.length} pasos`]), h("span", { class: "ci-ver" }, "Ver el camino"), ico("chevron", "chevron")),
+      h("a", { class: "principal-plan", href: "#/temario", "aria-label": "Ver el camino completo" }, h("span", {}, act.tipo === "cofre" ? avance : [h("b", {}, `${paso} · ${cuantas}`), h("br"), `${hechos} de ${nodos.length} pasos`]), h("span", { class: "ci-ver" }, "Ver el camino"), ico("chevron", "chevron")),
       boton);
   }
 

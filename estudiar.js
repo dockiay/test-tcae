@@ -149,17 +149,23 @@
   // Una tanda mezcla, por este orden de prioridad:
   //  1. los repasos espaciados que tocan hoy (hasta la mitad),
   //  2. preguntas sin dominar de sus materias más flojas (las de menor dominio entre las empezadas),
-  //  3. preguntas nuevas, empezando por las materias que menos ha visto.
+  //  3. preguntas nuevas, empezando por los temas que menos ha visto y, a igualdad, por los que más pesan en el examen.
   // Si un grupo no llega, se completa con los demás.
   function tamanoTanda() {
     const r = window.Animo ? Animo.racha() : { hoy: 0, objetivo: 20 };
     const faltan = r.objetivo - r.hoy;
     return Math.max(SESION.min, Math.min(SESION.max, faltan > 0 ? faltan : SESION.min));
   }
+  // Peso de cada tema en el examen: cuántas preguntas suyas han caído en los exámenes oficiales del banco.
+  const PESO = {};
+  for (const p of A.PREGUNTAS) if (p.oficial) PESO[p.materia] = (PESO[p.materia] || 0) + 1;
+  const peso = m => PESO[m] || 0;
+  // Las más flojas entre las empezadas. A igual flojera (mismo tramo de 10 puntos de dominio), antes el tema
+  // que más preguntas trae al examen.
   function materiasFlojas() {
-    const doms = P.dominioPorMateria(A.datos, A.POR_MATERIA);
+    const doms = P.dominioPorMateria(A.datos, A.POR_MATERIA), tramo = s => Math.floor(s.dominio * 10);
     return Object.entries(doms).filter(([, s]) => s.vistas > 0 && s.dominio < 1)
-      .sort((a, b) => a[1].dominio - b[1].dominio || b[1].repaso - a[1].repaso).slice(0, MATERIAS_FLOJAS).map(([m]) => +m);
+      .sort((a, b) => tramo(a[1]) - tramo(b[1]) || peso(b[0]) - peso(a[0]) || a[1].dominio - b[1].dominio || b[1].repaso - a[1].repaso).slice(0, MATERIAS_FLOJAS).map(([m]) => +m);
   }
   function planDeHoy() {
     const d = A.datos, n = tamanoTanda(), usadas = new Set(), lista = [];
@@ -181,7 +187,7 @@
     for (let i = 0; colas.some(c => c.length); i++) { const c = colas[i % colas.length]; if (c.length) deFlojas.push(c.shift()); }
     // Nuevas: por turnos, empezando por las materias con menos preguntas vistas (en proporción).
     const cobertura = Object.keys(A.POR_MATERIA).map(Number).map(m => ({ m, r: P.resumen(d, A.POR_MATERIA[m]) }))
-      .sort((a, b) => a.r.vistas / a.r.total - b.r.vistas / b.r.total);
+      .sort((a, b) => a.r.vistas / a.r.total - b.r.vistas / b.r.total || peso(b.m) - peso(a.m));
     const colasNuevas = cobertura.map(({ m }) => priorizar(A.POR_MATERIA[m].filter(id => P.estado(d, id) === "nueva")));
     const nuevas = [];
     for (let i = 0; colasNuevas.some(c => c.length); i++) { const c = colasNuevas[i % colasNuevas.length]; if (c.length) nuevas.push(c.shift()); }

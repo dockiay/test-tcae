@@ -21,7 +21,7 @@ const a = cargar(PE, datosDe(PE)).EJERCICIOS;
 const b = cargar(PR, datosDe(PR)).EJERCICIOS_RECORDAR;
 
 // Unidad para los que no salen de ninguna pregunta del banco (los que sí, van a la unidad de sus preguntas).
-// De momento cada tema es una sola unidad (camino.js); cuando los temas tengan ficha con subdestrezas, irá a la suya.
+// Van a la unidad «m<tema>u1» de camino.js: la única de un tema sin ficha o, si tiene ficha con subdestrezas, la del resto del tema.
 const unidadSinBanco = e => `m${e.materia}u1`;
 
 const fuera = [], ids = new Set(), lista = [], piensa = [];
