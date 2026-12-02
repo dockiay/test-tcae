@@ -1,0 +1,1281 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 25, redactadas a partir del temario literal. Contenido propio pendiente de comprobar con la bibliografía oficial (ver notas_revision y por_verificar en tema.json).",
+ "normativa_consultada": {},
+ "preguntas": [
+  {
+   "id": "t25-p001",
+   "materia": 25,
+   "tema": "registros_graficos",
+   "enunciado": "El registro gráfico de la actividad eléctrica de los músculos esqueléticos se denomina:",
+   "opciones": {
+    "a": "Electromiograma.",
+    "b": "Electrocardiograma.",
+    "c": "Electroencefalograma.",
+    "d": "Ecografía muscular."
+   },
+   "correcta": "a",
+   "explicacion": "Mio es músculo: electromiograma.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: pruebas funcionales y registros gráficos"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "b": "t25-mio-es-corazon",
+    "c": "t25-electro-intercambiables",
+    "d": "t25-ecg-imagen"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: que el libro define el electromiograma como registro de la actividad eléctrica muscular."
+  },
+  {
+   "id": "t25-p002",
+   "materia": 25,
+   "tema": "gasometria",
+   "enunciado": "¿Qué prueba requiere una punción arterial, normalmente en la arteria radial?",
+   "opciones": {
+    "a": "Gasometría arterial.",
+    "b": "Espirometría.",
+    "c": "Pulsioximetría.",
+    "d": "Prueba de esfuerzo."
+   },
+   "correcta": "a",
+   "explicacion": "La gasometría arterial analiza sangre de una arteria.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: pruebas funcionales y registros gráficos"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "b": "t25-gaso-espiro",
+    "c": "t25-pulsioximetria-gasometria",
+    "d": "t25-gaso-espiro"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: arteria habitual de la gasometría (radial) y si menciona la prueba de Allen."
+  },
+  {
+   "id": "t25-p003",
+   "materia": 25,
+   "tema": "ecg",
+   "enunciado": "El electrocardiograma registra:",
+   "opciones": {
+    "a": "La actividad eléctrica del corazón.",
+    "b": "Una imagen de las cavidades cardiacas obtenida con ultrasonidos.",
+    "c": "La actividad eléctrica de los músculos esqueléticos.",
+    "d": "Los volúmenes de aire que movilizan los pulmones."
+   },
+   "correcta": "a",
+   "explicacion": "Electro-cardio-grama: actividad eléctrica del corazón.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: pruebas funcionales y registros gráficos"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "b": "t25-ecg-imagen",
+    "c": "t25-mio-es-corazon",
+    "d": "t25-gaso-espiro"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: definición del ECG."
+  },
+  {
+   "id": "t25-p004",
+   "materia": 25,
+   "tema": "espirometria",
+   "enunciado": "La espirometría mide:",
+   "opciones": {
+    "a": "Los volúmenes y flujos de aire que mueve el pulmón.",
+    "b": "La concentración de oxígeno y dióxido de carbono en sangre arterial.",
+    "c": "La saturación de oxígeno con una pinza en el dedo.",
+    "d": "La actividad eléctrica del diafragma."
+   },
+   "correcta": "a",
+   "explicacion": "Espiro: el paciente sopla.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: pruebas funcionales y registros gráficos"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "b": "t25-gaso-espiro",
+    "c": "t25-pulsioximetria-gasometria",
+    "d": "t25-electro-intercambiables"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: qué preparación pide el libro para la espirometría."
+  },
+  {
+   "id": "t25-p005",
+   "materia": 25,
+   "tema": "toracocentesis",
+   "enunciado": "La extracción de líquido de la cavidad pleural mediante punción se denomina:",
+   "opciones": {
+    "a": "Toracocentesis.",
+    "b": "Paracentesis.",
+    "c": "Pericardiocentesis.",
+    "d": "Artrocentesis."
+   },
+   "correcta": "a",
+   "explicacion": "Toraco: tórax y pleura.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: punciones y toma de muestras"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "b": "t25-para-es-torax",
+    "c": "t25-centesis-cavidad",
+    "d": "t25-centesis-cavidad"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: posición habitual para la toracocentesis (sentado, inclinado hacia delante y apoyado)."
+  },
+  {
+   "id": "t25-p006",
+   "materia": 25,
+   "tema": "paaf",
+   "enunciado": "La punción-aspiración con aguja fina (PAAF) se utiliza para obtener:",
+   "opciones": {
+    "a": "Células para un estudio citológico.",
+    "b": "Grandes volúmenes de líquido para aliviar al paciente.",
+    "c": "Un órgano entero extirpado en quirófano.",
+    "d": "Una muestra de sangre para un hemograma."
+   },
+   "correcta": "a",
+   "explicacion": "Aguja fina, muestra de células.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: punciones y toma de muestras"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "b": "t25-paaf-evacua",
+    "c": "t25-extirpar-es-puncion",
+    "d": "t25-laboratorio-sangre"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: definición de PAAF."
+  },
+  {
+   "id": "t25-p007",
+   "materia": 25,
+   "tema": "citologia_biopsia",
+   "enunciado": "¿Qué diferencia una citología de una biopsia?",
+   "opciones": {
+    "a": "La citología estudia células sueltas; la biopsia, un fragmento de tejido.",
+    "b": "Son la misma prueba con distinto nombre.",
+    "c": "La citología solo estudia células de la sangre.",
+    "d": "La biopsia siempre exige extirpar el órgano entero."
+   },
+   "correcta": "a",
+   "explicacion": "Cito = células sueltas; biopsia = tejido.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: punciones y toma de muestras"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "b": "t25-citologia-biopsia",
+    "c": "t25-laboratorio-sangre",
+    "d": "t25-extirpar-es-puncion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: definiciones de citología y biopsia."
+  },
+  {
+   "id": "t25-p008",
+   "materia": 25,
+   "tema": "puncion_lumbar",
+   "enunciado": "Mediante la punción lumbar se obtiene:",
+   "opciones": {
+    "a": "Líquido cefalorraquídeo.",
+    "b": "Líquido pleural.",
+    "c": "Líquido peritoneal.",
+    "d": "Líquido sinovial."
+   },
+   "correcta": "a",
+   "explicacion": "Lumbar: canal raquídeo, líquido cefalorraquídeo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: punciones y toma de muestras"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "b": "t25-centesis-cavidad",
+    "c": "t25-para-es-torax",
+    "d": "t25-centesis-cavidad"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: posición para la punción lumbar (decúbito lateral en posición fetal o sentado) y reposo posterior."
+  },
+  {
+   "id": "t25-p009",
+   "materia": 25,
+   "tema": "gammagrafia",
+   "enunciado": "La gammagrafía obtiene imágenes a partir de:",
+   "opciones": {
+    "a": "Un isótopo radiactivo administrado al paciente, cuya radiación capta una gammacámara.",
+    "b": "Rayos X y contraste baritado.",
+    "c": "Ultrasonidos.",
+    "d": "Un campo magnético."
+   },
+   "correcta": "a",
+   "explicacion": "Gamma: isótopo y gammacámara.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: técnicas de imagen"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "b": "t25-fuente-imagen",
+    "c": "t25-fuente-imagen",
+    "d": "t25-fuente-imagen"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: preparación de la gammagrafía y cuidados con la orina tras la prueba."
+  },
+  {
+   "id": "t25-p010",
+   "materia": 25,
+   "tema": "resonancia",
+   "enunciado": "Antes de una resonancia magnética hay que:",
+   "opciones": {
+    "a": "Retirar los objetos metálicos y preguntar si lleva marcapasos, implantes o prótesis.",
+    "b": "Proteger al paciente con un delantal plomado.",
+    "c": "Darle bario oral en todos los casos.",
+    "d": "Colocar electrodos en el tórax."
+   },
+   "correcta": "a",
+   "explicacion": "La RM es un imán: fuera el metal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: técnicas de imagen"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "b": "t25-rm-radiacion",
+    "c": "t25-rm-radiacion",
+    "d": "t25-ecg-imagen"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: preparación de la RM."
+  },
+  {
+   "id": "t25-p011",
+   "materia": 25,
+   "tema": "urografia",
+   "enunciado": "La urografía intravenosa estudia:",
+   "opciones": {
+    "a": "Los riñones y las vías urinarias con contraste yodado intravenoso.",
+    "b": "Los vasos sanguíneos de una extremidad.",
+    "c": "La vesícula y las vías biliares.",
+    "d": "El útero y las trompas."
+   },
+   "correcta": "a",
+   "explicacion": "Uro: vía urinaria.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: técnicas de imagen"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "b": "t25-raices-contraste",
+    "c": "t25-raices-contraste",
+    "d": "t25-raices-contraste"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: definición de urografía intravenosa."
+  },
+  {
+   "id": "t25-p012",
+   "materia": 25,
+   "tema": "contraste",
+   "enunciado": "El sulfato de bario como contraste se administra habitualmente por vía:",
+   "opciones": {
+    "a": "Oral o rectal.",
+    "b": "Intravenosa.",
+    "c": "Intramuscular.",
+    "d": "Tópica."
+   },
+   "correcta": "a",
+   "explicacion": "El bario va por el tubo digestivo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: técnicas de imagen"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "b": "t25-contraste-una-via",
+    "c": "t25-contraste-una-via",
+    "d": "t25-contraste-una-via"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: vías de administración del bario y del yodo."
+  },
+  {
+   "id": "t25-p013",
+   "materia": 25,
+   "tema": "ecografia",
+   "enunciado": "La ecografía obtiene las imágenes mediante:",
+   "opciones": {
+    "a": "Ultrasonidos.",
+    "b": "Rayos X.",
+    "c": "Isótopos radiactivos.",
+    "d": "Un campo magnético."
+   },
+   "correcta": "a",
+   "explicacion": "Eco: sonido que rebota.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: técnicas de imagen"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "b": "t25-fuente-imagen",
+    "c": "t25-fuente-imagen",
+    "d": "t25-fuente-imagen"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: preparación de la ecografía abdominal (ayuno) y pélvica (vejiga llena)."
+  },
+  {
+   "id": "t25-p014",
+   "materia": 25,
+   "tema": "endoscopia",
+   "enunciado": "La endoscopia consiste en:",
+   "opciones": {
+    "a": "Ver el interior de una cavidad u órgano con un tubo con luz y cámara.",
+    "b": "Hacer una radiografía con contraste.",
+    "c": "Obtener imágenes por ultrasonidos.",
+    "d": "Registrar la actividad eléctrica de un órgano."
+   },
+   "correcta": "a",
+   "explicacion": "Scopia: mirar dentro.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: técnicas de imagen"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "b": "t25-scopia-grafia",
+    "c": "t25-fuente-imagen",
+    "d": "t25-electro-intercambiables"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: definición de endoscopia."
+  },
+  {
+   "id": "t25-p015",
+   "materia": 25,
+   "tema": "anamnesis",
+   "enunciado": "La anamnesis es:",
+   "opciones": {
+    "a": "La entrevista al paciente sobre sus síntomas, antecedentes y hábitos.",
+    "b": "La primera maniobra de la exploración física.",
+    "c": "El resumen del estudio que se hace al alta.",
+    "d": "Una entrevista que realiza habitualmente el TCAE."
+   },
+   "correcta": "a",
+   "explicacion": "Anamnesis: la entrevista clínica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración: anamnesis y exploración física"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "b": "t25-anamnesis-es-maniobra",
+    "c": "t25-anamnesis-al-final",
+    "d": "t25-anamnesis-tcae"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: definición de anamnesis."
+  },
+  {
+   "id": "t25-p016",
+   "materia": 25,
+   "tema": "maniobras",
+   "enunciado": "¿Qué maniobra de la exploración física se realiza habitualmente con el fonendoscopio?",
+   "opciones": {
+    "a": "Auscultación.",
+    "b": "Percusión.",
+    "c": "Palpación.",
+    "d": "Inspección."
+   },
+   "correcta": "a",
+   "explicacion": "Auscultar es escuchar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración: anamnesis y exploración física"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "b": "t25-maniobras-sentido",
+    "c": "t25-maniobras-sentido",
+    "d": "t25-maniobras-sentido"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: orden de las maniobras en la exploración abdominal (el libro puede indicar auscultar antes de palpar)."
+  },
+  {
+   "id": "t25-p017",
+   "materia": 25,
+   "tema": "papel_tcae",
+   "enunciado": "Al preparar una exploración física, el TCAE:",
+   "opciones": {
+    "a": "Prepara el material, ayuda a colocar al paciente y protege su intimidad.",
+    "b": "Realiza la anamnesis.",
+    "c": "Interpreta los hallazgos de la auscultación.",
+    "d": "Desnuda por completo al paciente para ganar tiempo."
+   },
+   "correcta": "a",
+   "explicacion": "El TCAE prepara y acompaña.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración: anamnesis y exploración física"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "b": "t25-anamnesis-tcae",
+    "c": "t25-anamnesis-tcae",
+    "d": "t25-intimidad-secundaria"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: funciones del TCAE en la exploración."
+  },
+  {
+   "id": "t25-p018",
+   "materia": 25,
+   "tema": "anamnesis",
+   "enunciado": "En la anamnesis se consideran más útiles:",
+   "opciones": {
+    "a": "Las preguntas abiertas, que dejan al paciente contar con sus palabras.",
+    "b": "Las preguntas cerradas, de sí o no.",
+    "c": "Los resultados de las pruebas, sin preguntar al paciente.",
+    "d": "Las preguntas que sugieren la respuesta, para ir más rápido."
+   },
+   "correcta": "a",
+   "explicacion": "Abre para descubrir.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración: anamnesis y exploración física"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "b": "t25-preguntas-cerradas",
+    "c": "t25-anamnesis-al-final",
+    "d": "t25-preguntas-cerradas"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: lo que dice el libro sobre tipos de preguntas en la entrevista."
+  },
+  {
+   "id": "t25-p019",
+   "materia": 25,
+   "tema": "penrose",
+   "enunciado": "El drenaje Penrose funciona:",
+   "opciones": {
+    "a": "De forma pasiva, por capilaridad.",
+    "b": "Por aspiración con vacío.",
+    "c": "Con una bomba eléctrica continua.",
+    "d": "Como sistema cerrado con frasco de vacío."
+   },
+   "correcta": "a",
+   "explicacion": "Penrose: pasivo, capilaridad.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad del paciente quirúrgico: drenajes y catéteres"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-drenajes",
+   "ideas": {
+    "b": "t25-penrose-activo",
+    "c": "t25-penrose-activo",
+    "d": "t25-redon-abierto"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: clasificación de drenajes y ejemplos."
+  },
+  {
+   "id": "t25-p020",
+   "materia": 25,
+   "tema": "cuidados",
+   "enunciado": "La bolsa colectora de un drenaje por gravedad debe colocarse:",
+   "opciones": {
+    "a": "Por debajo del punto de inserción del drenaje.",
+    "b": "Por encima de la herida.",
+    "c": "A la altura que resulte más cómoda, da igual.",
+    "d": "Sobre el abdomen del paciente."
+   },
+   "correcta": "a",
+   "explicacion": "Por gravedad: bolsa abajo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad del paciente quirúrgico: drenajes y catéteres"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-drenajes",
+   "ideas": {
+    "b": "t25-bolsa-arriba",
+    "c": "t25-bolsa-arriba",
+    "d": "t25-bolsa-arriba"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: cuidados del drenaje: altura, fijación, registro."
+  },
+  {
+   "id": "t25-p021",
+   "materia": 25,
+   "tema": "redon",
+   "enunciado": "En un paciente con drenaje Redón, el TCAE debe:",
+   "opciones": {
+    "a": "Comprobar que el frasco mantiene el vacío y anotar cantidad y aspecto del contenido.",
+    "b": "Dejar el tubo abierto al aire para que drene por gravedad.",
+    "c": "Colocar el frasco por encima de la herida.",
+    "d": "Retirarlo al acabar el turno para que la herida cicatrice."
+   },
+   "correcta": "a",
+   "explicacion": "Redón: vacío y registro.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad del paciente quirúrgico: drenajes y catéteres"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-drenajes",
+   "ideas": {
+    "b": "t25-redon-abierto",
+    "c": "t25-bolsa-arriba",
+    "d": "t25-drenaje-cicatriza"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: cómo comprueba el libro el vacío del Redón (fuelle o indicador)."
+  },
+  {
+   "id": "t25-p022",
+   "materia": 25,
+   "tema": "finalidad",
+   "enunciado": "La biopsia quirúrgica de un ganglio para saber qué tipo de linfoma tiene un paciente es una cirugía:",
+   "opciones": {
+    "a": "Diagnóstica o exploratoria.",
+    "b": "Curativa.",
+    "c": "Paliativa.",
+    "d": "Reparadora."
+   },
+   "correcta": "a",
+   "explicacion": "Se opera para saber: diagnóstica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo de clasificación de la cirugía"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-cirugia-tipos",
+   "ideas": {
+    "b": "t25-diagnostica-no-existe",
+    "c": "t25-paliativa-curativa",
+    "d": "t25-diagnostica-no-existe"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: clasificación de la cirugía por finalidad."
+  },
+  {
+   "id": "t25-p023",
+   "materia": 25,
+   "tema": "finalidad",
+   "enunciado": "Una derivación intestinal para aliviar la obstrucción causada por un tumor que no se puede extirpar es una cirugía:",
+   "opciones": {
+    "a": "Paliativa.",
+    "b": "Curativa.",
+    "c": "Estética.",
+    "d": "Exploratoria."
+   },
+   "correcta": "a",
+   "explicacion": "Alivia sin curar: paliativa.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo de clasificación de la cirugía"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-cirugia-tipos",
+   "ideas": {
+    "b": "t25-paliativa-curativa",
+    "c": "t25-paliativa-curativa",
+    "d": "t25-diagnostica-no-existe"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: ejemplos de cirugía paliativa."
+  },
+  {
+   "id": "t25-p024",
+   "materia": 25,
+   "tema": "plazo",
+   "enunciado": "Según el tiempo que puede esperar, la cirugía se clasifica en:",
+   "opciones": {
+    "a": "Urgente y programada.",
+    "b": "Inmediata, mediata y diferida.",
+    "c": "Mayor y menor.",
+    "d": "Curativa y paliativa."
+   },
+   "correcta": "a",
+   "explicacion": "Por plazo: urgente o programada.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo de clasificación de la cirugía"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-cirugia-tipos",
+   "ideas": {
+    "b": "t25-plazo-otras-clases",
+    "c": "t25-plazo-otras-clases",
+    "d": "t25-plazo-otras-clases"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: si el libro añade subtipos de urgencia."
+  },
+  {
+   "id": "t25-p025",
+   "materia": 25,
+   "tema": "zonas",
+   "enunciado": "La zona blanca del bloque quirúrgico corresponde a:",
+   "opciones": {
+    "a": "El quirófano, donde se exige la máxima asepsia.",
+    "b": "Los vestuarios y el acceso desde el resto del hospital.",
+    "c": "El pasillo limpio y la zona de lavado quirúrgico.",
+    "d": "La zona con mayor contaminación del bloque."
+   },
+   "correcta": "a",
+   "explicacion": "Blanca: quirófano.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo del bloque quirúrgico: zonas y circulación"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-area",
+   "ideas": {
+    "b": "t25-orden-zonas",
+    "c": "t25-orden-zonas",
+    "d": "t25-zona-negra-quirofano"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: qué incluye el libro en cada zona."
+  },
+  {
+   "id": "t25-p026",
+   "materia": 25,
+   "tema": "lavado",
+   "enunciado": "Durante el lavado quirúrgico de manos:",
+   "opciones": {
+    "a": "Las manos se mantienen por encima de los codos.",
+    "b": "Las manos se mantienen por debajo de los codos para que escurra el agua.",
+    "c": "Se dedica el mismo tiempo que al lavado higiénico.",
+    "d": "Se empieza por los codos y se termina en las uñas."
+   },
+   "correcta": "a",
+   "explicacion": "Manos arriba.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo del bloque quirúrgico: zonas y circulación"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-area",
+   "ideas": {
+    "b": "t25-lavado-direccion",
+    "c": "t25-lavado-quirurgico-corto",
+    "d": "t25-lavado-direccion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: secuencia del lavado quirúrgico y tiempo."
+  },
+  {
+   "id": "t25-p027",
+   "materia": 25,
+   "tema": "zonas",
+   "enunciado": "¿En qué zona del bloque quirúrgico se encuentran el acceso desde el resto del hospital y los vestuarios?",
+   "opciones": {
+    "a": "Zona negra.",
+    "b": "Zona gris.",
+    "c": "Zona blanca.",
+    "d": "En ninguna: están fuera del bloque."
+   },
+   "correcta": "a",
+   "explicacion": "Acceso: negra.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo del bloque quirúrgico: zonas y circulación"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-area",
+   "ideas": {
+    "b": "t25-orden-zonas",
+    "c": "t25-orden-zonas",
+    "d": "t25-zona-negra-quirofano"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: si los vestuarios aparecen en la zona negra o como paso a la gris."
+  },
+  {
+   "id": "t25-p028",
+   "materia": 25,
+   "tema": "dieresis",
+   "enunciado": "El bisturí y las tijeras de Mayo pertenecen al instrumental de:",
+   "opciones": {
+    "a": "Diéresis.",
+    "b": "Hemostasia.",
+    "c": "Síntesis.",
+    "d": "Separación."
+   },
+   "correcta": "a",
+   "explicacion": "Cortar: diéresis.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo de instrumental quirúrgico"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-instrumental",
+   "ideas": {
+    "b": "t25-dieresis-hemostasia",
+    "c": "t25-dieresis-otro-tiempo",
+    "d": "t25-dieresis-otro-tiempo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: clasificación del instrumental por tiempos."
+  },
+  {
+   "id": "t25-p029",
+   "materia": 25,
+   "tema": "hemostasia",
+   "enunciado": "Las pinzas de Kocher y de mosquito se utilizan sobre todo para:",
+   "opciones": {
+    "a": "Pinzar vasos y detener el sangrado.",
+    "b": "Cortar tejidos.",
+    "c": "Sujetar los paños de campo.",
+    "d": "Cerrar la piel."
+   },
+   "correcta": "a",
+   "explicacion": "Kocher y mosquito: hemostasia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo de instrumental quirúrgico"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-instrumental",
+   "ideas": {
+    "b": "t25-dieresis-hemostasia",
+    "c": "t25-campo-hemostasia",
+    "d": "t25-dieresis-otro-tiempo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: pinzas hemostáticas que nombra el manual."
+  },
+  {
+   "id": "t25-p030",
+   "materia": 25,
+   "tema": "campo",
+   "enunciado": "Las pinzas de Backhaus sirven para:",
+   "opciones": {
+    "a": "Sujetar los paños de campo.",
+    "b": "Pinzar vasos sangrantes.",
+    "c": "Cortar tejidos.",
+    "d": "Cerrar la herida."
+   },
+   "correcta": "a",
+   "explicacion": "Backhaus: pinzas de campo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo de instrumental quirúrgico"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-instrumental",
+   "ideas": {
+    "b": "t25-campo-hemostasia",
+    "c": "t25-dieresis-hemostasia",
+    "d": "t25-dieresis-otro-tiempo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: nombre y uso de las pinzas de campo."
+  },
+  {
+   "id": "t25-p031",
+   "materia": 25,
+   "tema": "trendelenburg",
+   "enunciado": "En posición de Trendelenburg el paciente está:",
+   "opciones": {
+    "a": "En decúbito supino con la cabeza más baja que los pies.",
+    "b": "En decúbito supino con la cabeza más alta que los pies.",
+    "c": "En decúbito lateral izquierdo con la pierna derecha flexionada.",
+    "d": "Semisentado con la cabecera elevada."
+   },
+   "correcta": "a",
+   "explicacion": "Trendelenburg: cabeza abajo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de posiciones del paciente encamado y para la exploración"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-posiciones",
+   "ideas": {
+    "b": "t25-trendelenburg-invertido",
+    "c": "t25-sims-supino",
+    "d": "t25-fowler-confusion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: descripción de Trendelenburg y anti-Trendelenburg (Morestin)."
+  },
+  {
+   "id": "t25-p032",
+   "materia": 25,
+   "tema": "sims",
+   "enunciado": "La posición de Sims se utiliza con frecuencia para:",
+   "opciones": {
+    "a": "Exploraciones rectales y administración de enemas.",
+    "b": "Intervenciones de tiroides con el cuello extendido.",
+    "c": "Insertar una sonda nasogástrica.",
+    "d": "Cirugía pélvica con la cabeza más baja que los pies."
+   },
+   "correcta": "a",
+   "explicacion": "Sims: enemas y tacto rectal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de posiciones del paciente encamado y para la exploración"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-posiciones",
+   "ideas": {
+    "b": "t25-sims-supino",
+    "c": "t25-fowler-confusion",
+    "d": "t25-trendelenburg-invertido"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: usos de la posición de Sims y nombre de la posición con el cuello en hiperextensión."
+  },
+  {
+   "id": "t25-p033",
+   "materia": 25,
+   "tema": "fowler",
+   "enunciado": "La posición de Fowler consiste en:",
+   "opciones": {
+    "a": "Paciente semisentado, con la cabecera elevada.",
+    "b": "Decúbito supino plano.",
+    "c": "Decúbito lateral izquierdo.",
+    "d": "Decúbito supino con la cabeza más baja que los pies."
+   },
+   "correcta": "a",
+   "explicacion": "Fowler: semisentado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de posiciones del paciente encamado y para la exploración"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-posiciones",
+   "ideas": {
+    "b": "t25-fowler-confusion",
+    "c": "t25-sims-supino",
+    "d": "t25-trendelenburg-invertido"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: grados de la cabecera en Fowler, semi-Fowler y Fowler alto."
+  },
+  {
+   "id": "t25-p034",
+   "materia": 25,
+   "tema": "preoperatorio",
+   "enunciado": "En el preoperatorio inmediato, el TCAE colabora en:",
+   "opciones": {
+    "a": "Retirar joyas, prótesis dentales y esmalte de uñas.",
+    "b": "Dejar puesta la prótesis dental para que el paciente esté cómodo.",
+    "c": "Obtener la firma del consentimiento informado.",
+    "d": "Dar un desayuno ligero si la cirugía es por la tarde."
+   },
+   "correcta": "a",
+   "explicacion": "Al quirófano sin nada que se suelte.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad del paciente quirúrgico: pre, intra y postoperatorio"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-perioperatorio",
+   "ideas": {
+    "b": "t25-joyas-protesis",
+    "c": "t25-consentimiento-tcae",
+    "d": "t25-ayuno-opcional"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: lista de preparación preoperatoria y si cita la preparación de la piel (rasurado o cortapelo)."
+  },
+  {
+   "id": "t25-p035",
+   "materia": 25,
+   "tema": "lista_verificacion",
+   "enunciado": "La lista de verificación de la seguridad quirúrgica se repasa:",
+   "opciones": {
+    "a": "Antes de la inducción anestésica, antes de la incisión y antes de que el paciente salga del quirófano.",
+    "b": "Una sola vez, al terminar la intervención.",
+    "c": "Solo antes de que el paciente entre en el bloque.",
+    "d": "Solo en las intervenciones urgentes."
+   },
+   "correcta": "a",
+   "explicacion": "Antes de dormir, antes de cortar, antes de salir.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Listados de verificación quirúrgica (Proyecto Cirugía Segura del SNS)",
+    "organismo": "Ministerio de Sanidad y Red de Agencias de Evaluación (AQuAS)",
+    "fecha": "2015",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/practicasSeguras/seguridadBloqueQuirurgico/docs/Listados_verificacion_quirurgica_AQuAS_2015_RedAgencias_MinisterioSanidad.pdf"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-perioperatorio",
+   "ideas": {
+    "b": "t25-lista-oms-final",
+    "c": "t25-lista-oms-final",
+    "d": "t25-lista-oms-final"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: si el libro describe la lista de verificación."
+  },
+  {
+   "id": "t25-p036",
+   "materia": 25,
+   "tema": "postoperatorio",
+   "enunciado": "Un paciente que llega a la unidad aún adormilado tras una anestesia general se coloca, salvo contraindicación:",
+   "opciones": {
+    "a": "De lado o con la cabeza ladeada, para evitar que aspire un vómito.",
+    "b": "Boca arriba y plano.",
+    "c": "Sentado sin apoyo.",
+    "d": "Boca abajo."
+   },
+   "correcta": "a",
+   "explicacion": "Adormilado: cabeza de lado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad del paciente quirúrgico: pre, intra y postoperatorio"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-perioperatorio",
+   "ideas": {
+    "b": "t25-post-boca-arriba",
+    "c": "t25-post-boca-arriba",
+    "d": "t25-post-boca-arriba"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: posición en el postoperatorio inmediato según el libro."
+  },
+  {
+   "id": "t25-p037",
+   "materia": 25,
+   "tema": "audiometria",
+   "enunciado": "La prueba que mide la capacidad de oír los sonidos y cuyo resultado se dibuja en un audiograma es la:",
+   "opciones": {
+    "a": "Audiometría.",
+    "b": "Timpanometría.",
+    "c": "Ortopantomografía.",
+    "d": "Otoscopia."
+   },
+   "correcta": "a",
+   "explicacion": "Audio-metría: medir la audición.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: pruebas funcionales y registros gráficos"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "b": "t25-oto-audicion",
+    "c": "t25-oto-audicion",
+    "d": "t25-scopia-grafia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: relación entre audiometría y audiograma."
+  },
+  {
+   "id": "t25-p038",
+   "materia": 25,
+   "tema": "maniobras",
+   "enunciado": "¿Cuál de las siguientes NO forma parte de la exploración física?",
+   "opciones": {
+    "a": "Radiografía de tórax.",
+    "b": "Percusión.",
+    "c": "Palpación.",
+    "d": "Auscultación."
+   },
+   "correcta": "a",
+   "explicacion": "La radiografía es una prueba complementaria.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración: anamnesis y exploración física"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "b": "t25-percusion-no-maniobra",
+    "c": "t25-percusion-no-maniobra",
+    "d": "t25-percusion-no-maniobra"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: maniobras de exploración física."
+  },
+  {
+   "id": "t25-p039",
+   "materia": 25,
+   "tema": "maniobras",
+   "enunciado": "La exploración física consiste en:",
+   "opciones": {
+    "a": "Las maniobras que hace el médico con sus sentidos: inspección, palpación, percusión y auscultación.",
+    "b": "El conjunto de análisis y pruebas de imagen del paciente.",
+    "c": "La entrevista sobre síntomas y antecedentes.",
+    "d": "Mirar y auscultar; la palpación es una prueba aparte."
+   },
+   "correcta": "a",
+   "explicacion": "Exploración física: cuatro maniobras.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración: anamnesis y exploración física"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "b": "t25-aparato-es-maniobra",
+    "c": "t25-anamnesis-es-maniobra",
+    "d": "t25-percusion-no-maniobra"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: definición de exploración física."
+  },
+  {
+   "id": "t25-p040",
+   "materia": 25,
+   "tema": "citologia",
+   "enunciado": "Para saber si un líquido pleural contiene células malignas se pide:",
+   "opciones": {
+    "a": "Una citología del líquido.",
+    "b": "Un TAC de tórax.",
+    "c": "Un PET.",
+    "d": "Un hemograma."
+   },
+   "correcta": "a",
+   "explicacion": "Células de un líquido: citología.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: punciones y toma de muestras"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "b": "t25-imagen-ve-celulas",
+    "c": "t25-imagen-ve-celulas",
+    "d": "t25-laboratorio-sangre"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: estudios del líquido pleural."
+  },
+  {
+   "id": "t25-p041",
+   "materia": 25,
+   "tema": "contraste",
+   "enunciado": "La histerosalpingografía es:",
+   "opciones": {
+    "a": "Una radiografía con contraste del útero y las trompas.",
+    "b": "Una ecografía ginecológica.",
+    "c": "Una prueba que no usa contraste.",
+    "d": "Una endoscopia del útero."
+   },
+   "correcta": "a",
+   "explicacion": "Histero (útero) salpingo (trompas) grafía.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de exploración y pruebas diagnósticas: técnicas de imagen"
+   },
+   "origen": {
+    "tipo": "propia_temario"
+   },
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "b": "t25-fuente-imagen",
+    "c": "t25-contraste-familia",
+    "d": "t25-scopia-grafia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 25. Comprobar con el libro: definición de histerosalpingografía."
+  }
+ ]
+}

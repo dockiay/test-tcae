@@ -1,0 +1,455 @@
+{
+ "lecciones": [
+  {
+   "id": "t25-p001",
+   "huella": null,
+   "porque": "Electro (actividad eléctrica), mio (músculo), grama (registro gráfico). Es el electromiograma.",
+   "descartes": {
+    "b": "Cardio es corazón: el electrocardiograma registra el corazón, no los músculos esqueléticos.",
+    "c": "Encéfalo es cerebro: el electroencefalograma registra la actividad cerebral.",
+    "d": "La ecografía da una imagen con ultrasonidos; no registra actividad eléctrica."
+   },
+   "truco": "Lee la palabra por el medio: mio, músculo."
+  },
+  {
+   "id": "t25-p002",
+   "huella": null,
+   "porque": "La gasometría arterial mide oxígeno, dióxido de carbono y equilibrio ácido-base en sangre arterial; por eso necesita punción, habitualmente en la radial.",
+   "descartes": {
+    "b": "En la espirometría el paciente sopla por una boquilla; no hay punción.",
+    "c": "El pulsioxímetro estima la saturación a través del dedo, sin pinchar.",
+    "d": "La prueba de esfuerzo registra el ECG y la tensión durante el ejercicio; no pincha una arteria."
+   },
+   "truco": "Gaso: te pinchan la arteria."
+  },
+  {
+   "id": "t25-p003",
+   "huella": null,
+   "porque": "El ECG recoge con electrodos la actividad eléctrica del corazón y la dibuja en papel o pantalla.",
+   "descartes": {
+    "b": "Eso es la ecocardiografía, una prueba de imagen.",
+    "c": "Eso es el electromiograma: mio es músculo esquelético.",
+    "d": "Eso es la espirometría."
+   },
+   "truco": "Electro = corriente en líneas. Eco = imagen."
+  },
+  {
+   "id": "t25-p004",
+   "huella": null,
+   "porque": "La espirometría mide la capacidad de ventilación pulmonar: el paciente sopla por una boquilla y se registran volúmenes y flujos.",
+   "descartes": {
+    "b": "Eso es la gasometría arterial, con punción.",
+    "c": "Eso es la pulsioximetría.",
+    "d": "La espirometría no registra actividad eléctrica: mide aire."
+   },
+   "truco": "Espiro: soplas."
+  },
+  {
+   "id": "t25-p005",
+   "huella": null,
+   "porque": "La pleura está en el tórax: toracocentesis.",
+   "descartes": {
+    "b": "La paracentesis saca líquido del peritoneo, en el abdomen.",
+    "c": "La pericardiocentesis saca líquido del pericardio, alrededor del corazón.",
+    "d": "La artrocentesis saca líquido de una articulación."
+   },
+   "truco": "Prefijo = cavidad."
+  },
+  {
+   "id": "t25-p006",
+   "huella": null,
+   "porque": "La PAAF obtiene con una aguja fina unas pocas células de un nódulo o lesión para estudiarlas en una citología.",
+   "descartes": {
+    "b": "Para evacuar líquido están las -centesis, como la paracentesis.",
+    "c": "Extirpar es cirugía (-ectomía), no punción.",
+    "d": "El hemograma se hace con sangre venosa, no con una PAAF."
+   },
+   "truco": "Aguja fina, muestra fina."
+  },
+  {
+   "id": "t25-p007",
+   "huella": null,
+   "porque": "Cito significa célula. La citología mira células sueltas de secreciones, líquidos o superficies; la biopsia mira un fragmento de tejido con su estructura.",
+   "descartes": {
+    "b": "No son lo mismo: cambia lo que se estudia, células sueltas o tejido.",
+    "c": "Las células de la sangre se estudian en el hemograma; la citología estudia secreciones, líquidos y superficies.",
+    "d": "Muchas biopsias se toman con aguja o endoscopio; no hace falta quitar el órgano."
+   },
+   "truco": "Cito = células sueltas. Biopsia = trozo de tejido."
+  },
+  {
+   "id": "t25-p008",
+   "huella": null,
+   "porque": "La punción lumbar entra en el canal raquídeo a la altura lumbar y obtiene líquido cefalorraquídeo.",
+   "descartes": {
+    "b": "El líquido pleural se obtiene con una toracocentesis.",
+    "c": "El líquido peritoneal se obtiene con una paracentesis.",
+    "d": "El líquido sinovial se obtiene con una artrocentesis."
+   },
+   "truco": "Cada cavidad, su punción."
+  },
+  {
+   "id": "t25-p009",
+   "huella": null,
+   "porque": "En la gammagrafía se administra un isótopo radiactivo que se fija en el órgano; la gammacámara capta la radiación que emite.",
+   "descartes": {
+    "b": "Rayos X con contraste es una radiografía con contraste.",
+    "c": "Los ultrasonidos son de la ecografía.",
+    "d": "El campo magnético es de la resonancia."
+   },
+   "truco": "Isótopo: gamma."
+  },
+  {
+   "id": "t25-p010",
+   "huella": null,
+   "porque": "La resonancia usa un imán muy potente. El metal puede moverse, calentarse o alterar marcapasos e implantes.",
+   "descartes": {
+    "b": "El plomo protege de los rayos X, y la resonancia no los usa.",
+    "c": "El bario es un contraste de radiología digestiva; la RM no lo pide en todos los casos.",
+    "d": "Los electrodos en el tórax son del electrocardiograma."
+   },
+   "truco": "Magnética = imán = fuera el metal."
+  },
+  {
+   "id": "t25-p011",
+   "huella": null,
+   "porque": "Uro es orina: el contraste yodado se inyecta en vena, el riñón lo elimina y dibuja riñones, uréteres y vejiga.",
+   "descartes": {
+    "b": "Los vasos se estudian con una angiografía.",
+    "c": "La vía biliar se estudia con una colangiografía.",
+    "d": "El útero y las trompas se estudian con una histerosalpingografía."
+   },
+   "truco": "La raíz dice qué tubo se llena de contraste."
+  },
+  {
+   "id": "t25-p012",
+   "huella": null,
+   "porque": "El bario dibuja el tubo digestivo: se bebe para esófago y estómago, o se pone como enema para el colon.",
+   "descartes": {
+    "b": "Por vena va el contraste yodado, no el bario.",
+    "c": "Ningún contraste radiológico habitual se pone en el músculo.",
+    "d": "Aplicado sobre la piel no rellenaría ningún órgano."
+   },
+   "truco": "Bario por boca o recto; yodo, también por vena."
+  },
+  {
+   "id": "t25-p013",
+   "huella": null,
+   "porque": "La ecografía emite ultrasonidos que rebotan en los tejidos. No usa radiación ionizante.",
+   "descartes": {
+    "b": "Los rayos X son de la radiografía y el TAC.",
+    "c": "Los isótopos son de la gammagrafía.",
+    "d": "El campo magnético es de la resonancia."
+   },
+   "truco": "Eco = sonido."
+  },
+  {
+   "id": "t25-p014",
+   "huella": null,
+   "porque": "Endo es dentro y scopia es mirar: un tubo con luz y cámara entra por un orificio natural o una pequeña incisión.",
+   "descartes": {
+    "b": "Eso es una -grafía con contraste.",
+    "c": "Eso es una ecografía.",
+    "d": "Eso es un registro eléctrico, como el ECG."
+   },
+   "truco": "Scopia = miro dentro. Grafía = saco una imagen."
+  },
+  {
+   "id": "t25-p015",
+   "huella": null,
+   "porque": "La anamnesis es la entrevista clínica: recoge lo que el paciente cuenta y orienta la exploración y las pruebas.",
+   "descartes": {
+    "b": "Las maniobras de exploración son inspección, palpación, percusión y auscultación; la anamnesis no es una de ellas.",
+    "c": "La anamnesis va al principio del estudio, no al alta.",
+    "d": "La anamnesis clínica la hace el médico."
+   },
+   "truco": "Anamnesis se habla; exploración se mira, toca, golpea y escucha."
+  },
+  {
+   "id": "t25-p016",
+   "huella": null,
+   "porque": "El fonendoscopio amplifica los sonidos del cuerpo: auscultar es escucharlos.",
+   "descartes": {
+    "b": "La percusión se hace golpeando con los dedos.",
+    "c": "La palpación se hace con las manos.",
+    "d": "La inspección se hace con la vista."
+   },
+   "truco": "Una maniobra por sentido."
+  },
+  {
+   "id": "t25-p017",
+   "huella": null,
+   "porque": "El TCAE colabora: prepara material y camilla, coloca al paciente en la posición indicada y cuida su intimidad.",
+   "descartes": {
+    "b": "La anamnesis la hace el médico.",
+    "c": "Interpretar los hallazgos es diagnóstico, tarea del médico.",
+    "d": "Se descubre solo la zona que se explora."
+   },
+   "truco": "El médico explora; el TCAE prepara y protege."
+  },
+  {
+   "id": "t25-p018",
+   "huella": null,
+   "porque": "Las preguntas abiertas sacan información que no se esperaba. Las cerradas sirven después para concretar.",
+   "descartes": {
+    "b": "Las cerradas limitan lo que el paciente cuenta; sirven para precisar, no para empezar.",
+    "c": "La anamnesis se basa en lo que cuenta el paciente, no en los resultados.",
+    "d": "Sugerir la respuesta sesga lo que dice el paciente."
+   },
+   "truco": "Abre para descubrir; cierra para precisar."
+  },
+  {
+   "id": "t25-p019",
+   "huella": null,
+   "porque": "El Penrose es un tubo blando y aplanado de látex: el líquido sale por capilaridad, sin aspiración.",
+   "descartes": {
+    "b": "La aspiración con vacío es de los drenajes activos, como el Redón.",
+    "c": "El Penrose no lleva ningún aparato.",
+    "d": "El sistema cerrado con frasco de vacío es el Redón."
+   },
+   "truco": "Penrose, pasivo; Redón, con vacío."
+  },
+  {
+   "id": "t25-p020",
+   "huella": null,
+   "porque": "Si el drenaje funciona por gravedad, la bolsa va más baja que la inserción para que drene y lo drenado no vuelva.",
+   "descartes": {
+    "b": "Por encima, el líquido no saldría y podría volver hacia la herida.",
+    "c": "En un drenaje por gravedad la altura sí importa.",
+    "d": "Sobre el abdomen quedaría a la altura de la herida o por encima."
+   },
+   "truco": "Bolsa abajo, siempre."
+  },
+  {
+   "id": "t25-p021",
+   "huella": null,
+   "porque": "El Redón aspira gracias al vacío del frasco; si lo pierde, deja de drenar. Se vigila el vacío y se anota cantidad y aspecto.",
+   "descartes": {
+    "b": "Abierto al aire pierde el vacío y deja de aspirar.",
+    "c": "El frasco se mantiene por debajo de la herida.",
+    "d": "La retirada la indica el médico; el drenaje sirve para evacuar, no para cerrar."
+   },
+   "truco": "Redón = frasco con vacío y cerrado."
+  },
+  {
+   "id": "t25-p022",
+   "huella": null,
+   "porque": "El fin de esa intervención es obtener el diagnóstico: cirugía diagnóstica o exploratoria.",
+   "descartes": {
+    "b": "Quitar el ganglio no cura el linfoma; solo lo diagnostica.",
+    "c": "Paliativa es aliviar síntomas, y aquí se busca un diagnóstico.",
+    "d": "Reparadora es reconstruir o corregir una estructura."
+   },
+   "truco": "Explorar también es operar."
+  },
+  {
+   "id": "t25-p023",
+   "huella": null,
+   "porque": "El tumor sigue ahí; la operación solo resuelve la obstrucción. Alivia sin curar: es paliativa.",
+   "descartes": {
+    "b": "No cura: el tumor no se quita.",
+    "c": "No busca mejorar el aspecto.",
+    "d": "No busca un diagnóstico: ya se conoce."
+   },
+   "truco": "Paliativa: alivia, no cura."
+  },
+  {
+   "id": "t25-p024",
+   "huella": null,
+   "porque": "Por el plazo, una intervención no puede esperar (urgente) o se planifica (programada).",
+   "descartes": {
+    "b": "No es la clasificación que usa el examen del SCS para el plazo (pregunta oficial de 2024).",
+    "c": "Mayor y menor es por magnitud.",
+    "d": "Curativa y paliativa es por finalidad."
+   },
+   "truco": "Plazo: urgente o programada."
+  },
+  {
+   "id": "t25-p025",
+   "huella": null,
+   "porque": "La zona blanca es la más restringida: el quirófano propiamente dicho.",
+   "descartes": {
+    "b": "El acceso es la zona negra.",
+    "c": "El pasillo limpio y el lavado son la zona gris.",
+    "d": "La más contaminada es la negra."
+   },
+   "truco": "Negro es la calle; blanco, el quirófano."
+  },
+  {
+   "id": "t25-p026",
+   "huella": null,
+   "porque": "Las manos son lo más limpio: van más altas para que el agua escurra hacia los codos.",
+   "descartes": {
+    "b": "Así el agua de los codos bajaría a las manos.",
+    "c": "El quirúrgico dura varios minutos; el higiénico, alrededor de un minuto.",
+    "d": "Se va de lo más limpio a lo menos: de las manos hacia los codos."
+   },
+   "truco": "Manos arriba, el agua baja al codo."
+  },
+  {
+   "id": "t25-p027",
+   "huella": null,
+   "porque": "La zona negra es la de acceso, con más potencial de contaminación: allí se cambia la ropa de calle.",
+   "descartes": {
+    "b": "La gris es la intermedia, a la que se pasa ya con pijama.",
+    "c": "La blanca es el quirófano.",
+    "d": "El acceso forma parte del bloque: es su zona negra."
+   },
+   "truco": "Del negro al blanco, pasando por el gris."
+  },
+  {
+   "id": "t25-p028",
+   "huella": null,
+   "porque": "Bisturí y tijeras cortan: son instrumental de diéresis.",
+   "descartes": {
+    "b": "Hemostasia es detener el sangrado, con pinzas hemostáticas.",
+    "c": "Síntesis es cerrar: portaagujas y suturas.",
+    "d": "Separación es exponer el campo con separadores."
+   },
+   "truco": "Diéresis divide."
+  },
+  {
+   "id": "t25-p029",
+   "huella": null,
+   "porque": "Son pinzas hemostáticas: se cierran sobre un vaso para detener el sangrado.",
+   "descartes": {
+    "b": "Cortar es diéresis: bisturí y tijeras.",
+    "c": "Los paños se sujetan con pinzas de campo, como las de Backhaus.",
+    "d": "Cerrar es síntesis: portaagujas y sutura."
+   },
+   "truco": "Backhaus, campo; Kocher y mosquito, sangre."
+  },
+  {
+   "id": "t25-p030",
+   "huella": null,
+   "porque": "Las Backhaus tienen puntas que se enganchan a la tela: sujetan los paños estériles del campo.",
+   "descartes": {
+    "b": "Pinzar vasos es de las hemostáticas (Kocher, Kelly, mosquito).",
+    "c": "Cortar es diéresis.",
+    "d": "Cerrar es síntesis."
+   },
+   "truco": "Backhaus, campo."
+  },
+  {
+   "id": "t25-p031",
+   "huella": null,
+   "porque": "Trendelenburg es decúbito supino con la cabeza más baja que los pies.",
+   "descartes": {
+    "b": "Eso es el anti-Trendelenburg o Morestin.",
+    "c": "Eso es la posición de Sims.",
+    "d": "Eso es la posición de Fowler."
+   },
+   "truco": "Trendelenburg tumba la cabeza; «anti» la levanta."
+  },
+  {
+   "id": "t25-p032",
+   "huella": null,
+   "porque": "En Sims el paciente está de lado izquierdo con la pierna derecha flexionada: queda accesible la zona rectal.",
+   "descartes": {
+    "b": "El cuello extendido es la posición de Rose o Proetz, en decúbito supino.",
+    "c": "La sonda nasogástrica se pone en Fowler alto.",
+    "d": "Cabeza más baja que los pies es Trendelenburg."
+   },
+   "truco": "Sims: de lado izquierdo, pierna derecha doblada."
+  },
+  {
+   "id": "t25-p033",
+   "huella": null,
+   "porque": "En Fowler la cabecera se eleva y el paciente queda semisentado; en Fowler alto, casi sentado.",
+   "descartes": {
+    "b": "Plano boca arriba es el decúbito supino.",
+    "c": "De lado izquierdo es Sims o decúbito lateral.",
+    "d": "Cabeza más baja que los pies es Trendelenburg."
+   },
+   "truco": "Fowler, sentado."
+  },
+  {
+   "id": "t25-p034",
+   "huella": null,
+   "porque": "Se retiran joyas, prótesis y esmalte por seguridad de la vía aérea, del bisturí eléctrico y de la vigilancia.",
+   "descartes": {
+    "b": "La prótesis puede soltarse y obstruir la vía aérea durante la anestesia.",
+    "c": "El consentimiento lo recaba el médico responsable.",
+    "d": "Se respeta el ayuno indicado."
+   },
+   "truco": "Al quirófano, sin nada que se suelte, conduzca o tape."
+  },
+  {
+   "id": "t25-p035",
+   "huella": null,
+   "porque": "La lista tiene tres momentos: entrada (antes de la anestesia), pausa quirúrgica (antes de la incisión) y salida.",
+   "descartes": {
+    "b": "Al final solo se hace el tercer momento.",
+    "c": "Hay tres momentos, y ninguno es fuera del quirófano.",
+    "d": "Se usa en todas las intervenciones."
+   },
+   "truco": "Antes de dormir, antes de cortar, antes de salir."
+  },
+  {
+   "id": "t25-p036",
+   "huella": null,
+   "porque": "Hasta que recupera los reflejos, de lado o con la cabeza ladeada: si vomita, el vómito sale por la boca.",
+   "descartes": {
+    "b": "Boca arriba y plano, un vómito puede ir a la vía aérea.",
+    "c": "Adormilado no puede mantenerse sentado sin apoyo.",
+    "d": "Boca abajo no se vigila bien y dificulta la respiración."
+   },
+   "truco": "Adormilado, cabeza de lado."
+  },
+  {
+   "id": "t25-p037",
+   "huella": null,
+   "porque": "La audiometría mide la capacidad de oír; su registro gráfico es el audiograma.",
+   "descartes": {
+    "b": "La timpanometría valora el tímpano y el oído medio, no cuánto se oye.",
+    "c": "La ortopantomografía es una radiografía panorámica dental.",
+    "d": "La otoscopia es mirar el conducto y el tímpano con un otoscopio."
+   },
+   "truco": "Audiometría, la prueba; audiograma, su gráfica."
+  },
+  {
+   "id": "t25-p038",
+   "huella": null,
+   "porque": "Inspección, palpación, percusión y auscultación son las cuatro maniobras. La radiografía es una prueba complementaria.",
+   "descartes": {
+    "b": "La percusión es una de las cuatro maniobras: golpear y valorar el sonido.",
+    "c": "La palpación es una de las cuatro maniobras: tocar.",
+    "d": "La auscultación es una de las cuatro maniobras: escuchar."
+   },
+   "truco": "Miro, toco, golpeo, escucho; lo demás son pruebas."
+  },
+  {
+   "id": "t25-p039",
+   "huella": null,
+   "porque": "La exploración física son las maniobras que el médico hace de forma general, sistemática y minuciosa para estudiar los signos.",
+   "descartes": {
+    "b": "Análisis e imagen son pruebas complementarias.",
+    "c": "La entrevista es la anamnesis.",
+    "d": "La palpación es una de las cuatro maniobras."
+   },
+   "truco": "Con las manos y los sentidos: exploración."
+  },
+  {
+   "id": "t25-p040",
+   "huella": null,
+   "porque": "Ver cómo son las células exige mirarlas al microscopio: citología del líquido obtenido por toracocentesis.",
+   "descartes": {
+    "b": "El TAC localiza el derrame, pero no ve las células.",
+    "c": "El PET detecta actividad metabólica, no la forma de las células.",
+    "d": "El hemograma estudia células de la sangre, no del líquido pleural."
+   },
+   "truco": "La imagen dice dónde; el microscopio dice qué."
+  },
+  {
+   "id": "t25-p041",
+   "huella": null,
+   "porque": "Se introduce contraste por el cuello del útero y se hacen radiografías: es una radiografía con contraste.",
+   "descartes": {
+    "b": "La ecografía usa ultrasonidos, no contraste radiopaco.",
+    "c": "Sin contraste no se verían el útero y las trompas por dentro.",
+    "d": "La endoscopia del útero es la histeroscopia."
+   },
+   "truco": "Primero la familia (contraste), luego el apellido (la zona)."
+  }
+ ]
+}

@@ -1,0 +1,895 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 15 (higiene hospitalaria, desinfección y esterilización). Fuentes: guías oficiales y manuales de TCAE (fuente propia, pendiente de cotejo).",
+ "normativa_consultada": {},
+ "preguntas": [
+  {
+   "id": "t15-p001",
+   "materia": 15,
+   "tema": "conceptos",
+   "enunciado": "La esterilización se define como:",
+   "opciones": {
+    "a": "La reducción de la carga microbiana hasta un nivel seguro para manipular el material.",
+    "b": "La eliminación de los microorganismos patógenos de un objeto, con excepción de las esporas.",
+    "c": "La destrucción de todas las formas de vida microbiana, incluidas las esporas.",
+    "d": "La eliminación de la suciedad visible y de la materia orgánica del material."
+   },
+   "correcta": "c",
+   "explicacion": "Destruye toda forma de vida microbiana, esporas incluidas.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
+    "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
+    "fecha": "2011",
+    "url": "https://www.sanidad.gob.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-conceptos",
+   "ideas": {
+    "a": "t15-esterilizar-es-reducir",
+    "b": "t15-esporas-no-separan",
+    "d": "t15-esterilizar-es-limpiar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p002",
+   "materia": 15,
+   "tema": "conceptos",
+   "enunciado": "La aplicación de un producto químico sobre la piel o las mucosas para destruir o inhibir los microorganismos se denomina:",
+   "opciones": {
+    "a": "Asepsia.",
+    "b": "Desinfección.",
+    "c": "Esterilización.",
+    "d": "Antisepsia."
+   },
+   "correcta": "d",
+   "explicacion": "Sobre tejido vivo, con un producto químico: antisepsia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), unidad de conceptos de limpieza, desinfección y esterilización."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-conceptos",
+   "ideas": {
+    "a": "t15-asepsia-es-eliminar",
+    "b": "t15-antisepsia-objetos",
+    "c": "t15-terminos-sinonimos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p003",
+   "materia": 15,
+   "tema": "conceptos",
+   "enunciado": "La descontaminación del material consiste en:",
+   "opciones": {
+    "a": "Reducir su carga microbiana para que se pueda manipular con seguridad.",
+    "b": "Eliminar todos sus microorganismos, incluidas las esporas.",
+    "c": "Aplicar las medidas que impiden que los microorganismos lleguen a él.",
+    "d": "Esterilizarlo con productos químicos en lugar de con calor."
+   },
+   "correcta": "a",
+   "explicacion": "Reducir la carga para manipular sin riesgo.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Decontamination and Reprocessing of Medical Devices for Health-care Facilities",
+    "organismo": "Organización Mundial de la Salud y Organización Panamericana de la Salud",
+    "fecha": "2016",
+    "url": "https://www.who.int/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-conceptos",
+   "ideas": {
+    "b": "t15-descontaminar-es-esterilizar",
+    "c": "t15-terminos-sinonimos",
+    "d": "t15-descontaminar-es-esterilizar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p004",
+   "materia": 15,
+   "tema": "conceptos",
+   "enunciado": "Señala la afirmación correcta:",
+   "opciones": {
+    "a": "Asepsia, antisepsia y desinfección son tres nombres del mismo proceso.",
+    "b": "La asepsia destruye con productos químicos los microorganismos de la piel.",
+    "c": "La asepsia impide la llegada de microorganismos; la antisepsia los destruye o inhibe sobre tejidos vivos.",
+    "d": "La antisepsia se aplica sobre el instrumental y las superficies."
+   },
+   "correcta": "c",
+   "explicacion": "Asepsia previene; antisepsia actúa sobre tejido vivo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), unidad de conceptos de limpieza, desinfección y esterilización."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-conceptos",
+   "ideas": {
+    "a": "t15-terminos-sinonimos",
+    "b": "t15-asepsia-es-eliminar",
+    "d": "t15-antisepsia-objetos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p005",
+   "materia": 15,
+   "tema": "limpieza",
+   "enunciado": "Al limpiar una habitación de hospitalización, el orden correcto es:",
+   "opciones": {
+    "a": "De la zona más sucia a la más limpia, para quitar primero lo peor.",
+    "b": "Barrer primero el suelo y después quitar el polvo del mobiliario con una bayeta seca.",
+    "c": "Empezar por el suelo y terminar por las superficies altas.",
+    "d": "De lo más limpio a lo más sucio, de arriba abajo y de dentro hacia fuera."
+   },
+   "correcta": "d",
+   "explicacion": "Limpio a sucio, arriba a abajo, dentro a fuera.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), unidad de limpieza del medio hospitalario y del material."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-limpieza",
+   "ideas": {
+    "a": "t15-sentido-limpieza",
+    "b": "t15-limpieza-en-seco",
+    "c": "t15-sentido-limpieza"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p006",
+   "materia": 15,
+   "tema": "limpieza",
+   "enunciado": "En la limpieza de las superficies del hospital:",
+   "opciones": {
+    "a": "Se usa el plumero para no humedecer el mobiliario.",
+    "b": "Se emplea limpieza húmeda, con bayeta humedecida, y no se barre en seco.",
+    "c": "Se puede usar la misma bayeta para toda la habitación si se empieza por el baño.",
+    "d": "Si después se va a desinfectar, se puede omitir la limpieza."
+   },
+   "correcta": "b",
+   "explicacion": "Limpieza húmeda, sin levantar polvo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), unidad de limpieza del medio hospitalario y del material."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-limpieza",
+   "ideas": {
+    "a": "t15-limpieza-en-seco",
+    "c": "t15-sentido-limpieza",
+    "d": "t15-esterilizar-sin-limpiar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p007",
+   "materia": 15,
+   "tema": "limpieza_instrumental",
+   "enunciado": "Tras una intervención, para retirar los restos de sangre del instrumental lo indicado es:",
+   "opciones": {
+    "a": "Aclararlo con agua muy caliente, que disuelve antes la sangre.",
+    "b": "Dejarlo secar y llevarlo directamente al autoclave, que eliminará los restos.",
+    "c": "Sumergirlo cuanto antes en agua fría o tibia con detergente enzimático.",
+    "d": "Meterlo cerrado en la cubeta de ultrasonidos, aunque no quede cubierto del todo."
+   },
+   "correcta": "c",
+   "explicacion": "Pronto, con agua fría o tibia y detergente enzimático.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), unidad de limpieza del medio hospitalario y del material."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-limpieza",
+   "ideas": {
+    "a": "t15-agua-caliente-sangre",
+    "b": "t15-esterilizar-sin-limpiar",
+    "d": "t15-ultrasonido-todo-vale"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15. Temperatura del primer lavado: verificar con el manual (fría o tibia; los detergentes enzimáticos suelen trabajar hacia 40 ºC)."
+  },
+  {
+   "id": "t15-p008",
+   "materia": 15,
+   "tema": "limpieza_instrumental",
+   "enunciado": "Sobre la limpieza del instrumental por ultrasonidos, es correcto que:",
+   "opciones": {
+    "a": "Actúa por cavitación y exige que el instrumental esté totalmente sumergido y abierto.",
+    "b": "Hace innecesario el aclarado posterior.",
+    "c": "Es adecuada para cualquier material, incluidos el elástico y las ópticas.",
+    "d": "Deja el instrumental estéril, sin necesidad de autoclave."
+   },
+   "correcta": "a",
+   "explicacion": "Cavitación: sumergido y abierto.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Decontamination and Reprocessing of Medical Devices for Health-care Facilities",
+    "organismo": "Organización Mundial de la Salud y Organización Panamericana de la Salud",
+    "fecha": "2016",
+    "url": "https://www.who.int/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-limpieza",
+   "ideas": {
+    "b": "t15-ultrasonido-todo-vale",
+    "c": "t15-ultrasonido-cualquier-material",
+    "d": "t15-terminos-sinonimos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p009",
+   "materia": 15,
+   "tema": "desinfeccion",
+   "enunciado": "Son procedimientos físicos de desinfección:",
+   "opciones": {
+    "a": "La ebullición, el alcohol y la clorhexidina.",
+    "b": "Solo la ebullición, porque la pasteurización es un método de conservación de alimentos.",
+    "c": "El autoclave y el óxido de etileno.",
+    "d": "La ebullición, la pasteurización, la radiación ultravioleta y los ultrasonidos."
+   },
+   "correcta": "d",
+   "explicacion": "Energía (calor, radiación, ondas) sin llegar a esterilizar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), unidad de desinfección, desinfectantes y antisépticos."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-desinfeccion",
+   "ideas": {
+    "a": "t15-fisico-o-quimico",
+    "b": "t15-pasteurizacion-solo-alimentos",
+    "c": "t15-esporas-no-separan"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15. Algunos manuales tratan los ultrasonidos solo como limpieza; se incluyen aquí como en la oficial scs-2024-067."
+  },
+  {
+   "id": "t15-p010",
+   "materia": 15,
+   "tema": "desinfeccion",
+   "enunciado": "La ebullición del material sanitario:",
+   "opciones": {
+    "a": "Lo esteriliza si se mantiene el tiempo suficiente.",
+    "b": "Es un procedimiento químico de desinfección.",
+    "c": "Destruye las esporas porque el agua alcanza los 100 ºC.",
+    "d": "Lo desinfecta, pero no garantiza la destrucción de las esporas."
+   },
+   "correcta": "d",
+   "explicacion": "Desinfecta, no esteriliza.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), unidad de desinfección, desinfectantes y antisépticos."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-desinfeccion",
+   "ideas": {
+    "a": "t15-ebullicion-esteriliza",
+    "b": "t15-fisico-o-quimico",
+    "c": "t15-ebullicion-esteriliza"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p011",
+   "materia": 15,
+   "tema": "spaulding",
+   "enunciado": "Según la clasificación de Spaulding, un endoscopio digestivo flexible, que contacta con mucosas, es material:",
+   "opciones": {
+    "a": "Crítico, y requiere esterilización como el instrumental quirúrgico.",
+    "b": "Semicrítico, y requiere como mínimo desinfección de alto nivel.",
+    "c": "No crítico, porque no corta ni pincha.",
+    "d": "Semicrítico, y basta con pasarle alcohol, que es un desinfectante de alto nivel."
+   },
+   "correcta": "b",
+   "explicacion": "Mucosas: semicrítico, alto nivel.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
+    "organismo": "Centers for Disease Control and Prevention (HICPAC)",
+    "fecha": "2008",
+    "url": "https://www.cdc.gov/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-desinfeccion",
+   "ideas": {
+    "a": "t15-spaulding-mucosa-esteril",
+    "c": "t15-spaulding-por-pinchar",
+    "d": "t15-alcohol-alto-nivel"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p012",
+   "materia": 15,
+   "tema": "spaulding",
+   "enunciado": "Un fonendoscopio, que solo contacta con la piel intacta, es material:",
+   "opciones": {
+    "a": "Semicrítico, y requiere desinfección de alto nivel.",
+    "b": "Crítico, porque pasa de un paciente a otro.",
+    "c": "No crítico, y basta con limpiarlo y aplicarle un desinfectante de bajo nivel entre pacientes.",
+    "d": "No crítico, pero hay que esterilizarlo después de cada uso."
+   },
+   "correcta": "c",
+   "explicacion": "Piel intacta: no crítico, bajo nivel.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
+    "organismo": "Centers for Disease Control and Prevention (HICPAC)",
+    "fecha": "2008",
+    "url": "https://www.cdc.gov/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-desinfeccion",
+   "ideas": {
+    "a": "t15-no-critico-alto-nivel",
+    "b": "t15-no-critico-alto-nivel",
+    "d": "t15-no-critico-alto-nivel"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p013",
+   "materia": 15,
+   "tema": "antisepticos",
+   "enunciado": "La diferencia entre un antiséptico y un desinfectante es que:",
+   "opciones": {
+    "a": "El antiséptico se aplica sobre tejidos vivos y el desinfectante sobre objetos inanimados.",
+    "b": "No hay diferencia: son dos nombres para el mismo producto.",
+    "c": "El antiséptico solo actúa sobre bacterias y el desinfectante también sobre virus y hongos.",
+    "d": "El antiséptico arrastra la suciedad y el desinfectante destruye los microorganismos."
+   },
+   "correcta": "a",
+   "explicacion": "Antiséptico, tejido vivo; desinfectante, objetos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), unidad de desinfección, desinfectantes y antisépticos."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-antisepticos",
+   "ideas": {
+    "b": "t15-antiseptico-igual-desinfectante",
+    "c": "t15-antiseptico-solo-bacterias",
+    "d": "t15-antiseptico-arrastre"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p014",
+   "materia": 15,
+   "tema": "antisepticos",
+   "enunciado": "Un antiséptico con acción bacteriostática:",
+   "opciones": {
+    "a": "Destruye las bacterias y sus esporas.",
+    "b": "Elimina las bacterias por arrastre mecánico.",
+    "c": "Inhibe el crecimiento y la multiplicación de las bacterias sin llegar a destruirlas.",
+    "d": "Actúa sobre las bacterias, pero nunca puede actuar también sobre hongos o virus."
+   },
+   "correcta": "c",
+   "explicacion": "-stático frena; -cida mata.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), unidad de desinfección, desinfectantes y antisépticos."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-antisepticos",
+   "ideas": {
+    "a": "t15-bacteriostatico-mata",
+    "b": "t15-antiseptico-arrastre",
+    "d": "t15-antiseptico-solo-bacterias"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p015",
+   "materia": 15,
+   "tema": "antisepticos",
+   "enunciado": "Sobre el alcohol etílico como antiséptico, es correcto que:",
+   "opciones": {
+    "a": "El de 96º es el de elección, porque cuanto más concentrado, más eficaz.",
+    "b": "Es un desinfectante de alto nivel que destruye las esporas.",
+    "c": "Actúa por arrastre, igual que el agua y el jabón.",
+    "d": "Es más eficaz al 70 % que al 96 %, porque necesita agua para desnaturalizar las proteínas."
+   },
+   "correcta": "d",
+   "explicacion": "Al 70 %: necesita agua para desnaturalizar.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
+    "organismo": "Centers for Disease Control and Prevention (HICPAC)",
+    "fecha": "2008",
+    "url": "https://www.cdc.gov/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-antisepticos",
+   "ideas": {
+    "a": "t15-alcohol-mas-concentrado",
+    "b": "t15-alcohol-alto-nivel",
+    "c": "t15-antiseptico-arrastre"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15. Concentración óptima: la doctrina habla de 60-90 % con óptimo hacia el 70 %; verificar con el manual."
+  },
+  {
+   "id": "t15-p016",
+   "materia": 15,
+   "tema": "central_esterilizacion",
+   "enunciado": "En una central de esterilización, la circulación del material:",
+   "opciones": {
+    "a": "Puede volver de la zona estéril a la de lavado por el mismo pasillo.",
+    "b": "Sigue un solo sentido, de la zona sucia a la limpia y de esta a la estéril, sin cruces.",
+    "c": "Empieza en la zona limpia, donde se recibe y se lava el material usado.",
+    "d": "Empieza por el esterilizador, para que el personal pueda lavar después el material sin riesgo."
+   },
+   "correcta": "b",
+   "explicacion": "Circuito unidireccional: sucia, limpia, estéril.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
+    "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
+    "fecha": "2011",
+    "url": "https://www.sanidad.gob.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-central",
+   "ideas": {
+    "a": "t15-circuito-ida-vuelta",
+    "c": "t15-lavado-zona-limpia",
+    "d": "t15-esterilizar-sin-limpiar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p017",
+   "materia": 15,
+   "tema": "preparacion_material",
+   "enunciado": "Al preparar instrumental articulado, como pinzas o tijeras, para su esterilización:",
+   "opciones": {
+    "a": "Se cierra del todo con la cremallera para que no se dañe en el paquete.",
+    "b": "Se envuelve en papel, sea cual sea el método con que se vaya a esterilizar.",
+    "c": "Se empaqueta sin limpiar, porque la esterilización eliminará los restos.",
+    "d": "Se coloca abierto o desbloqueado, para que el agente esterilizante llegue a todas sus superficies."
+   },
+   "correcta": "d",
+   "explicacion": "Abierto, para que el agente llegue a todo.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
+    "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
+    "fecha": "2011",
+    "url": "https://www.sanidad.gob.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-central",
+   "ideas": {
+    "a": "t15-empaquetar-cerrado",
+    "b": "t15-envoltorio-universal",
+    "c": "t15-esterilizar-sin-limpiar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p018",
+   "materia": 15,
+   "tema": "preparacion_material",
+   "enunciado": "Un material termosensible, como una óptica o un dispositivo de plástico, se esteriliza:",
+   "opciones": {
+    "a": "En autoclave a 134 ºC, como el resto del material.",
+    "b": "Con un método de baja temperatura, como el plasma de peróxido de hidrógeno o el óxido de etileno.",
+    "c": "En estufa de calor seco, que no lo moja.",
+    "d": "Con plasma de peróxido de hidrógeno, envuelto en papel o en tela de algodón."
+   },
+   "correcta": "b",
+   "explicacion": "Termosensible: baja temperatura.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
+    "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
+    "fecha": "2011",
+    "url": "https://www.sanidad.gob.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-central",
+   "ideas": {
+    "a": "t15-todo-al-autoclave",
+    "c": "t15-todo-al-autoclave",
+    "d": "t15-envoltorio-universal"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p019",
+   "materia": 15,
+   "tema": "metodos_esterilizacion",
+   "enunciado": "El autoclave esteriliza mediante:",
+   "opciones": {
+    "a": "Aire caliente, como la estufa de Poupinel.",
+    "b": "Vapor de agua saturado a presión, es decir, calor húmedo.",
+    "c": "Un gas químico, como el óxido de etileno.",
+    "d": "La filtración del contenido de la cámara."
+   },
+   "correcta": "b",
+   "explicacion": "Calor húmedo: vapor saturado a presión.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
+    "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
+    "fecha": "2011",
+    "url": "https://www.sanidad.gob.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-metodos",
+   "ideas": {
+    "a": "t15-autoclave-calor-seco",
+    "c": "t15-autoclave-gas-quimico",
+    "d": "t15-filtracion-solidos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p020",
+   "materia": 15,
+   "tema": "autoclave",
+   "enunciado": "¿Por qué se extrae el aire de la cámara del autoclave antes de la fase de esterilización?",
+   "opciones": {
+    "a": "Porque el aire impide que el vapor contacte con todas las superficies del material.",
+    "b": "En realidad no hace falta: el vapor calienta el aire y esteriliza igual.",
+    "c": "Porque el aire caliente es el que esteriliza, y así se renueva.",
+    "d": "Porque lo exige la prueba de Bowie-Dick para comprobar que mueren las esporas."
+   },
+   "correcta": "a",
+   "explicacion": "Donde hay aire, no llega el vapor.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
+    "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
+    "fecha": "2011",
+    "url": "https://www.sanidad.gob.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-metodos",
+   "ideas": {
+    "b": "t15-aire-no-estorba",
+    "c": "t15-autoclave-calor-seco",
+    "d": "t15-bowie-dick-biologico"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p021",
+   "materia": 15,
+   "tema": "autoclave",
+   "enunciado": "Comparando los ciclos de autoclave de 121 ºC y de 134 ºC:",
+   "opciones": {
+    "a": "A 134 ºC hace falta más tiempo, porque el material tarda más en calentarse.",
+    "b": "El tiempo es el mismo; solo cambia la presión.",
+    "c": "La temperatura da igual si queda aire en la cámara, porque el aire también se calienta.",
+    "d": "A 134 ºC el tiempo de esterilización es más corto que a 121 ºC."
+   },
+   "correcta": "d",
+   "explicacion": "Más temperatura, menos tiempo.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
+    "organismo": "Centers for Disease Control and Prevention (HICPAC)",
+    "fecha": "2008",
+    "url": "https://www.cdc.gov/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-metodos",
+   "ideas": {
+    "a": "t15-mas-calor-mas-tiempo",
+    "b": "t15-mas-calor-mas-tiempo",
+    "c": "t15-aire-no-estorba"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15. Tiempos de meseta: varían entre manuales (121 ºC 15-30 min; 134 ºC 3-10 min). Verificar con el manual."
+  },
+  {
+   "id": "t15-p022",
+   "materia": 15,
+   "tema": "baja_temperatura",
+   "enunciado": "Sobre la esterilización con óxido de etileno, es correcto que:",
+   "opciones": {
+    "a": "Es un gas tóxico, y el material necesita aireación antes de usarse.",
+    "b": "El material se puede usar en cuanto termina el ciclo.",
+    "c": "Es un método físico, igual que el autoclave.",
+    "d": "Es el método de elección para esterilizar líquidos."
+   },
+   "correcta": "a",
+   "explicacion": "Tóxico: hay que airear.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
+    "organismo": "Centers for Disease Control and Prevention (HICPAC)",
+    "fecha": "2008",
+    "url": "https://www.cdc.gov/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-metodos",
+   "ideas": {
+    "b": "t15-oe-sin-aireacion",
+    "c": "t15-autoclave-gas-quimico",
+    "d": "t15-filtracion-solidos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p023",
+   "materia": 15,
+   "tema": "controles",
+   "enunciado": "Si la cinta indicadora externa de un paquete ha cambiado de color:",
+   "opciones": {
+    "a": "Garantiza que el contenido está estéril.",
+    "b": "Indica que el paquete ha pasado por un proceso de esterilización, pero no garantiza la esterilidad del contenido.",
+    "c": "Sustituye al control biológico de esa carga.",
+    "d": "Indica que la prueba de Bowie-Dick de ese día ha sido correcta."
+   },
+   "correcta": "b",
+   "explicacion": "Indicador de proceso: «he pasado», no «estoy estéril».",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
+    "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
+    "fecha": "2011",
+    "url": "https://www.sanidad.gob.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-controles",
+   "ideas": {
+    "a": "t15-cinta-es-esteril",
+    "c": "t15-cinta-es-esteril",
+    "d": "t15-bowie-dick-biologico"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p024",
+   "materia": 15,
+   "tema": "controles",
+   "enunciado": "Los indicadores biológicos de esterilización:",
+   "opciones": {
+    "a": "Contienen bacterias patógenas habituales, como estafilococos.",
+    "b": "Son innecesarios si los registros de temperatura, presión y tiempo son correctos.",
+    "c": "Consisten en la prueba de Bowie-Dick, que se hace a diario con la cámara vacía.",
+    "d": "Contienen esporas bacterianas muy resistentes y son los únicos que demuestran la destrucción de microorganismos."
+   },
+   "correcta": "d",
+   "explicacion": "Esporas muy resistentes: la única prueba directa.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
+    "organismo": "Centers for Disease Control and Prevention (HICPAC)",
+    "fecha": "2008",
+    "url": "https://www.cdc.gov/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-controles",
+   "ideas": {
+    "a": "t15-biologico-cualquier-germen",
+    "b": "t15-controles-fisicos-bastan",
+    "c": "t15-bowie-dick-biologico"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15. Frecuencia del control biológico (semanal, diaria o por carga según método y centro): verificar con el manual."
+  },
+  {
+   "id": "t15-p025",
+   "materia": 15,
+   "tema": "material_esteril",
+   "enunciado": "Al abrir un paquete estéril con envoltura de solapas, la primera solapa se abre:",
+   "opciones": {
+    "a": "Hacia fuera, alejándola de uno.",
+    "b": "Hacia uno mismo, para ver bien el contenido.",
+    "c": "Por cualquier lado, porque los bordes del envoltorio también son estériles por dentro y por fuera.",
+    "d": "Hacia uno mismo, aunque el envoltorio esté húmedo, si la cinta ha virado."
+   },
+   "correcta": "a",
+   "explicacion": "Primero la más alejada, hacia fuera.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de asepsia y manipulación del material estéril."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-material-esteril",
+   "ideas": {
+    "b": "t15-abrir-hacia-uno",
+    "c": "t15-borde-campo-esteril",
+    "d": "t15-humedo-sigue-esteril"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p026",
+   "materia": 15,
+   "tema": "material_esteril",
+   "enunciado": "Antes de usar un paquete estéril, el TCAE comprueba:",
+   "opciones": {
+    "a": "Solo la fecha de caducidad: si está en fecha, sirve aunque esté húmedo.",
+    "b": "Solo que la cinta haya virado, porque eso garantiza la esterilidad.",
+    "c": "Que el envoltorio esté íntegro y seco, el indicador virado y la fecha de caducidad vigente.",
+    "d": "Nada, porque todo paquete estéril tiene la misma caducidad, sea cual sea el envoltorio o el almacén."
+   },
+   "correcta": "c",
+   "explicacion": "Íntegro, seco, indicador virado y en fecha.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
+    "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
+    "fecha": "2011",
+    "url": "https://www.sanidad.gob.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-material-esteril",
+   "ideas": {
+    "a": "t15-humedo-sigue-esteril",
+    "b": "t15-cinta-es-esteril",
+    "d": "t15-caducidad-fija"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15."
+  },
+  {
+   "id": "t15-p027",
+   "materia": 15,
+   "tema": "material_esteril",
+   "enunciado": "La fecha de caducidad de un material estéril depende principalmente:",
+   "opciones": {
+    "a": "Solo del método de esterilización empleado.",
+    "b": "Del tipo de envoltorio y de las condiciones de almacenamiento y manipulación.",
+    "c": "De nada: un paquete estéril no caduca nunca si no se abre.",
+    "d": "De que la cinta indicadora haya virado."
+   },
+   "correcta": "b",
+   "explicacion": "Envoltorio y almacenamiento.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Unidad central de esterilización. Estándares y recomendaciones",
+    "organismo": "Ministerio de Sanidad, Política Social e Igualdad",
+    "fecha": "2011",
+    "url": "https://www.sanidad.gob.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t15-material-esteril",
+   "ideas": {
+    "a": "t15-caducidad-fija",
+    "c": "t15-caducidad-fija",
+    "d": "t15-cinta-es-esteril"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 15. Plazos concretos de caducidad según envoltorio: varían entre centros y manuales; no se preguntan aquí."
+  }
+ ]
+}

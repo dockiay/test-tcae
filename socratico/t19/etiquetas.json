@@ -1,0 +1,163 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 19 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea equivocada real.",
+ "etiquetas": {
+  "scs-2023-058": {
+   "subdestreza": "t19-escalas",
+   "ideas": {
+    "a": "t19-braden-por-items",
+    "b": "t19-escala-confundida",
+    "d": "t19-braden-por-items"
+   }
+  },
+  "scs-2023-073": {
+   "subdestreza": "t19-formacion"
+  },
+  "scs-2023-074": {
+   "subdestreza": "t19-escalas",
+   "ideas": {
+    "a": "t19-mas-puntos-mas-riesgo",
+    "c": "t19-mas-puntos-mas-riesgo"
+   }
+  },
+  "scs-2023-075": {
+   "subdestreza": "t19-lecho",
+   "ideas": {
+    "a": "t19-desbridamiento-un-metodo",
+    "b": "t19-desbridamiento-un-metodo"
+   }
+  },
+  "scs-2024-021": {
+   "subdestreza": "t19-lecho",
+   "ideas": {
+    "a": "t19-desbridamiento-un-metodo",
+    "b": "t19-desbridamiento-un-metodo",
+    "d": "t19-necrosis-se-deja"
+   }
+  },
+  "scs-2024-044": {
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-escara-otra-lesion",
+    "b": "t19-escara-eritema",
+    "c": "t19-escara-otra-lesion"
+   }
+  },
+  "scs-2024-045": {
+   "subdestreza": "t19-piel",
+   "ideas": {
+    "a": "t19-lesion-por-su-color",
+    "b": "t19-lesion-por-su-color",
+    "d": "t19-lesion-por-su-color"
+   }
+  },
+  "scs-2024-047": {
+   "subdestreza": "t19-escalas",
+   "ideas": {
+    "c": "t19-mas-puntos-mas-riesgo",
+    "d": "t19-mas-puntos-mas-riesgo"
+   }
+  },
+  "scs-2024-052": {
+   "subdestreza": "t19-lecho",
+   "ideas": {
+    "a": "t19-esfacelo-una-cara",
+    "b": "t19-esfacelo-una-cara",
+    "c": "t19-esfacelo-una-cara"
+   }
+  },
+  "scs-2024-053": {
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-loc-muneca"
+   }
+  },
+  "scs-2024-055": {
+   "subdestreza": "t19-factores",
+   "ideas": {
+    "a": "t19-intrinseco-extrinseco",
+    "b": "t19-intrinseco-extrinseco",
+    "c": "t19-intrinseco-extrinseco"
+   }
+  },
+  "scs-2024-056": {
+   "subdestreza": "t19-piel",
+   "ideas": {
+    "b": "t19-capas-orden-inverso",
+    "c": "t19-capas-mezcla",
+    "d": "t19-hipodermis-no-es-piel"
+   }
+  },
+  "scs-2024-057": {
+   "subdestreza": "t19-factores",
+   "ideas": {
+    "a": "t19-grasa-causa",
+    "b": "t19-circulacion-fluida",
+    "d": "t19-circulacion-fluida"
+   }
+  },
+  "scs-2024-r03": {
+   "subdestreza": "t19-piel",
+   "ideas": {
+    "b": "t19-elevadas-iguales",
+    "c": "t19-elevadas-iguales",
+    "d": "t19-elevadas-iguales"
+   }
+  },
+  "scs-2024-r04": {
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-isquemia-es-la-lesion",
+    "b": "t19-isquemia-es-la-lesion",
+    "c": "t19-isquemia-es-la-lesion"
+   }
+  },
+  "scs-2026-063": {
+   "subdestreza": "t19-factores",
+   "ideas": {
+    "a": "t19-cizalla-por-postura",
+    "b": "t19-cizalla-es-friccion",
+    "c": "t19-cizalla-por-postura"
+   }
+  },
+  "scs-2026-064": {
+   "subdestreza": "t19-categorias",
+   "ideas": {
+    "a": "t19-cat1-blanqueable",
+    "c": "t19-piel-integra-no-upp",
+    "d": "t19-piel-integra-no-upp"
+   }
+  },
+  "scs-2026-065": {
+   "subdestreza": "t19-prevencion",
+   "ideas": {
+    "a": "t19-medida-sustituye-cambios",
+    "c": "t19-prevencion-solo-con-herida",
+    "d": "t19-prevencion-solo-con-herida"
+   }
+  },
+  "scs-2026-066": {
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-loc-muneca",
+    "b": "t19-loc-muneca",
+    "c": "t19-loc-muneca"
+   }
+  },
+  "scs-2026-067": {
+   "subdestreza": "t19-formacion",
+   "ideas": {
+    "a": "t19-isquemia-es-la-lesion",
+    "b": "t19-isquemia-es-la-lesion",
+    "c": "t19-isquemia-es-la-lesion"
+   }
+  },
+  "scs-2026-068": {
+   "subdestreza": "t19-escalas",
+   "ideas": {
+    "c": "t19-mas-puntos-mas-riesgo",
+    "d": "t19-mas-puntos-mas-riesgo"
+   }
+  }
+ }
+}

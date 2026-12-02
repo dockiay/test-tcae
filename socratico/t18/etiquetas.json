@@ -1,0 +1,152 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 18 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita.",
+ "etiquetas": {
+  "scs-2023-065": {
+   "subdestreza": "t18-locomotor",
+   "ideas": {
+    "a": "t18-prefijos-articulacion",
+    "c": "t18-prefijos-articulacion",
+    "d": "t18-inversion-articulacion"
+   }
+  },
+  "scs-2023-066": {
+   "subdestreza": "t18-locomotor"
+  },
+  "scs-2023-067": {
+   "subdestreza": "t18-locomotor",
+   "ideas": {
+    "b": "t18-forma-hueso-geometrica",
+    "c": "t18-forma-hueso-geometrica"
+   }
+  },
+  "scs-2023-068": {
+   "subdestreza": "t18-locomotor",
+   "ideas": {
+    "a": "t18-partes-nombres-prestados",
+    "b": "t18-partes-nombres-prestados",
+    "d": "t18-partes-nombres-prestados"
+   }
+  },
+  "scs-2023-069": {
+   "subdestreza": "t18-posiciones-basicas",
+   "ideas": {
+    "a": "t18-semi-confunde",
+    "b": "t18-decubito-con-respaldo"
+   }
+  },
+  "scs-2023-070": {
+   "subdestreza": "t18-posiciones-especiales",
+   "ideas": {
+    "a": "t18-morestin-roser",
+    "c": "t18-trendelenburg-al-reves"
+   }
+  },
+  "scs-2023-071": {
+   "subdestreza": "t18-movilizaciones"
+  },
+  "scs-2023-072": {
+   "subdestreza": "t18-cambios-posturales",
+   "ideas": {
+    "b": "t18-cambios-mas-horas",
+    "c": "t18-cambios-mas-horas"
+   }
+  },
+  "scs-2024-039": {
+   "subdestreza": "t18-movilizaciones",
+   "ideas": {
+    "b": "t18-masaje-maniobras",
+    "c": "t18-masaje-maniobras"
+   }
+  },
+  "scs-2024-041": {
+   "subdestreza": "t18-locomotor",
+   "ideas": {
+    "a": "t18-prefijos-articulacion",
+    "c": "t18-prefijos-articulacion"
+   }
+  },
+  "scs-2024-042": {
+   "subdestreza": "t18-cambios-posturales",
+   "ideas": {
+    "a": "t18-cambios-mas-horas",
+    "c": "t18-cambios-noche-no",
+    "d": "t18-cambios-segun-comodidad"
+   }
+  },
+  "scs-2024-043": {
+   "subdestreza": "t18-locomotor"
+  },
+  "scs-2024-046": {
+   "subdestreza": "t18-posiciones-basicas",
+   "ideas": {
+    "a": "t18-semi-confunde",
+    "b": "t18-decubito-con-respaldo"
+   }
+  },
+  "scs-2024-049": {
+   "subdestreza": "t18-posiciones-basicas"
+  },
+  "scs-2024-050": {
+   "subdestreza": "t18-posiciones-especiales",
+   "ideas": {
+    "b": "t18-genupectoral-ginecologica",
+    "c": "t18-roser-de-rodillas",
+    "d": "t18-genupectoral-sims"
+   }
+  },
+  "scs-2024-051": {
+   "subdestreza": "t18-movilizaciones",
+   "ideas": {
+    "a": "t18-un-solo-tipo",
+    "b": "t18-un-solo-tipo"
+   }
+  },
+  "scs-2024-r02": {
+   "subdestreza": "t18-locomotor",
+   "ideas": {
+    "a": "t18-diafisis-extremo",
+    "c": "t18-metafisis-extremo"
+   }
+  },
+  "scs-2026-058": {
+   "subdestreza": "t18-deambulacion",
+   "ideas": {
+    "a": "t18-ayuda-cambia-nombre",
+    "b": "t18-postura-es-deambulacion",
+    "d": "t18-postura-es-deambulacion"
+   }
+  },
+  "scs-2026-059": {
+   "subdestreza": "t18-posiciones-basicas",
+   "ideas": {
+    "a": "t18-semi-confunde",
+    "b": "t18-decubito-con-respaldo",
+    "d": "t18-decubito-con-respaldo"
+   }
+  },
+  "scs-2026-060": {
+   "subdestreza": "t18-posiciones-especiales",
+   "ideas": {
+    "a": "t18-morestin-plano",
+    "c": "t18-trendelenburg-al-reves",
+    "d": "t18-morestin-plano"
+   }
+  },
+  "scs-2026-061": {
+   "subdestreza": "t18-cambios-posturales",
+   "ideas": {
+    "a": "t18-cambio-es-movilizacion",
+    "b": "t18-cambio-es-movilizacion"
+   }
+  },
+  "scs-2026-062": {
+   "subdestreza": "t18-posiciones-especiales",
+   "ideas": {
+    "b": "t18-genupectoral-ginecologica",
+    "c": "t18-roser-de-rodillas",
+    "d": "t18-genupectoral-sims"
+   }
+  }
+ }
+}

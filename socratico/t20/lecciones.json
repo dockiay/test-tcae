@@ -1,0 +1,312 @@
+{
+ "lecciones": [
+  {
+   "id": "t20-p001",
+   "huella": null,
+   "porque": "El calor produce vasodilatación: aumenta el calibre de los vasos, llega más sangre, más oxígeno y se relaja el músculo.",
+   "descartes": {
+    "a": "La vasoconstricción es el efecto del frío.",
+    "c": "Menos flujo es lo que produce el frío; el calor lo aumenta.",
+    "d": "Si se prolonga, el calor acaba dando el efecto contrario (rebote): por eso se pauta el tiempo."
+   },
+   "truco": "Calor abre, frío cierra."
+  },
+  {
+   "id": "t20-p002",
+   "huella": null,
+   "porque": "En un traumatismo agudo interesa cerrar los vasos para frenar el sangrado y el edema: frío, envuelto en una funda y durante un tiempo pautado (habitualmente 15-20 minutos).",
+   "descartes": {
+    "a": "El calor aumentaría el sangrado y la hinchazón en la fase aguda.",
+    "b": "El frío prolongado produce vasodilatación de rebote y puede lesionar la piel.",
+    "d": "El hielo directo puede producir quemaduras por frío: siempre con una tela entre medias."
+   },
+   "truco": "Agudo, frío; con funda y con reloj."
+  },
+  {
+   "id": "t20-p003",
+   "huella": null,
+   "porque": "La neuropatía quita la señal de alarma: la piel se quema aunque la persona no lo note. Hay que revisar la piel con más frecuencia y no alargar la aplicación.",
+   "descartes": {
+    "b": "No tolera mejor: simplemente no lo siente, y se quema igual.",
+    "c": "Se vigila también la palidez, la cianosis, las ampollas y lo que refiere la persona.",
+    "d": "Precisamente no puede avisar: ha perdido la sensibilidad."
+   },
+   "truco": "No siente, no avisa: vigila tú."
+  },
+  {
+   "id": "t20-p004",
+   "huella": null,
+   "porque": "La termoterapia profunda genera calor dentro del tejido con energía que atraviesa la piel: onda corta, microondas y ultrasonidos.",
+   "descartes": {
+    "a": "Parafina y fangos son semisólidos de contacto: calor superficial.",
+    "b": "Infrarrojos (radiación) y bolsas (sólido) calientan la superficie.",
+    "d": "La hidroterapia caliente es termoterapia superficial por medio líquido."
+   },
+   "truco": "Si se toca o se ve brillar, es superficial."
+  },
+  {
+   "id": "t20-p005",
+   "huella": null,
+   "porque": "Almohadillas, bolsas de agua caliente y compresas se clasifican como medios sólidos: aunque sean flexibles, tienen forma propia y calientan por contacto.",
+   "descartes": {
+    "a": "Semisólidos son los que se untan: fangos, parafina, parafangos.",
+    "c": "La almohadilla calienta por contacto; los infrarrojos, a distancia.",
+    "d": "Es calor superficial: no atraviesa la piel."
+   },
+   "truco": "Semisólido es lo que se unta; la almohadilla no se unta."
+  },
+  {
+   "id": "t20-p006",
+   "huella": null,
+   "porque": "Bolsas, parafina, fango, agua o infrarrojos calientan la piel y el tejido de debajo: en torno al primer centímetro.",
+   "descartes": {
+    "a": "Ni siquiera la profunda llega tan lejos.",
+    "b": "Esa es la profundidad de la termoterapia profunda.",
+    "d": "El calor de superficie no atraviesa todo el miembro: la grasa aísla."
+   },
+   "truco": "Superficial, 1; profunda, 3 a 5."
+  },
+  {
+   "id": "t20-p007",
+   "huella": null,
+   "porque": "«Pedi-» viene del latín pes, pedis: pie. El pediluvio sumerge pies y piernas.",
+   "descartes": {
+    "a": "Ese es el maniluvio (manus, mano).",
+    "b": "Ese es el semicupio o baño de asiento.",
+    "c": "No es un baño local de pies: el tronco no se sumerge en un pediluvio."
+   },
+   "truco": "Pedicura, pediluvio."
+  },
+  {
+   "id": "t20-p008",
+   "huella": null,
+   "porque": "En el baño de asiento la persona se sienta en el agua: queda sumergida la pelvis. Se usa en hemorroides, fisuras, tras el parto o en problemas genitales.",
+   "descartes": {
+    "b": "Para las manos es el maniluvio.",
+    "c": "Para los pies es el pediluvio.",
+    "d": "La espalda no queda sumergida en un baño de asiento."
+   },
+   "truco": "Asiento: lo que se sienta."
+  },
+  {
+   "id": "t20-p009",
+   "huella": null,
+   "porque": "El frío cierra los vasos y reduce el edema, la inflamación y el dolor: es lo indicado en un traumatismo agudo.",
+   "descartes": {
+    "a": "Una contractura crónica mejora con calor, que relaja.",
+    "b": "La rigidez se trata con calor; el frío la aumenta.",
+    "d": "En el Raynaud la circulación ya es mala: el frío está contraindicado."
+   },
+   "truco": "Agudo, frío; crónico y rígido, calor."
+  },
+  {
+   "id": "t20-p010",
+   "huella": null,
+   "porque": "El hielo se envuelve en una funda o toalla, se aplica el tiempo pautado y se revisa la piel buscando palidez, cianosis, ampollas o dolor.",
+   "descartes": {
+    "a": "El hielo directo puede quemar por frío.",
+    "c": "Con frío se vigila sobre todo la palidez y la cianosis, no solo la rojez.",
+    "d": "Tras mucho tiempo aparece vasodilatación de rebote y riesgo de lesión."
+   },
+   "truco": "Entre hielo y piel, siempre una tela."
+  },
+  {
+   "id": "t20-p011",
+   "huella": null,
+   "porque": "La criocinética usa el frío para calmar el dolor y aprovecha ese alivio para que la persona mueva activamente la articulación.",
+   "descartes": {
+    "a": "Cinética es movimiento: no se inmoviliza.",
+    "c": "Eso es la criocirugía.",
+    "d": "No lleva electroterapia: lleva ejercicio activo."
+   },
+   "truco": "Crio, frío; cinética, movimiento."
+  },
+  {
+   "id": "t20-p012",
+   "huella": null,
+   "porque": "El nitrógeno líquido da un frío extremo que congela y destruye tejido: es la base de la criocirugía de verrugas y otras lesiones de la piel.",
+   "descartes": {
+    "a": "Las contracturas se tratan con calor; un frío extremo las lesionaría.",
+    "b": "La criocinética usa frío suave (hielo, compresas) y movimiento activo.",
+    "c": "Sobre un esguince se usa frío moderado y protegido, nunca frío extremo directo."
+   },
+   "truco": "Cirugía quita: la criocirugía quita con frío."
+  },
+  {
+   "id": "t20-p013",
+   "huella": null,
+   "porque": "La temperatura axilar normal es de 36-37 °C; entre 37 y 38 °C se habla de febrícula; por encima de 38 °C, de fiebre.",
+   "descartes": {
+    "b": "Fiebre es a partir de 38 °C.",
+    "c": "Hiperpirexia es por encima de 40 °C.",
+    "d": "Pasa del límite normal de 37 °C."
+   },
+   "truco": "37 avisa, 38 es fiebre, 40 es hiper."
+  },
+  {
+   "id": "t20-p014",
+   "huella": null,
+   "porque": "La rectal refleja mejor la temperatura central y es la más alta; la oral queda en medio; la axilar, en la piel, es la más baja.",
+   "descartes": {
+    "a": "Es el orden al revés: la axilar es la más baja.",
+    "b": "La rectal no es la más baja: es la más alta.",
+    "d": "Hay diferencias: la rectal supera a la axilar en unos 0,5 °C."
+   },
+   "truco": "Cuanto más dentro, más caliente."
+  },
+  {
+   "id": "t20-p015",
+   "huella": null,
+   "porque": "El efecto del calor y del frío no depende de un solo factor: cuentan la duración, la extensión de la zona, la intensidad y la sensibilidad de la persona. Por eso el tribunal suele dar por buena la opción que los reúne todos.",
+   "descartes": {
+    "a": "En sentido amplio, la termoterapia engloba los efectos del calor y del frío.",
+    "c": "Si se prolonga demasiado, aparece el efecto rebote, el contrario al buscado.",
+    "d": "Se vigilan palidez, enrojecimiento y cianosis, además de ampollas y lo que nota la persona."
+   },
+   "truco": "Ni un solo factor ni una sola señal: el tribunal pregunta por todos."
+  },
+  {
+   "id": "t20-p016",
+   "huella": null,
+   "porque": "La frecuencia cardiaca normal del adulto en reposo es de 60-100 lpm. Por encima de 100 hay taquicardia.",
+   "descartes": {
+    "a": "80 lpm está dentro de lo normal.",
+    "c": "Menos de 60 es bradicardia.",
+    "d": "Las palpitaciones son un síntoma; la taquicardia se define por la frecuencia medida."
+   },
+   "truco": "Taqui pasa de 100, bradi baja de 60."
+  },
+  {
+   "id": "t20-p017",
+   "huella": null,
+   "porque": "El pulso radial se palpa con las yemas de índice y medio. Si es regular basta con 30 segundos multiplicados por dos; si es irregular se cuenta un minuto entero.",
+   "descartes": {
+    "a": "El pulgar tiene pulso propio y puede confundir.",
+    "c": "El pulsioxímetro da la frecuencia, pero no informa del ritmo ni de la amplitud como la palpación.",
+    "d": "Se registra la cifra medida: taquicardia es la interpretación de esa cifra."
+   },
+   "truco": "El pulgar late: no lo uses para contar."
+  },
+  {
+   "id": "t20-p018",
+   "huella": null,
+   "porque": "El pulsioxímetro mide de forma no invasiva la saturación de oxígeno de la hemoglobina y la frecuencia del pulso.",
+   "descartes": {
+    "b": "Eso solo lo da la gasometría arterial.",
+    "c": "Lo normal es 95-100 %; un 90 % es hipoxemia.",
+    "d": "Lee también cifras bajas: por eso detecta la falta de oxígeno."
+   },
+   "truco": "La pinza ve el oxígeno; no ve el CO2 ni el pH."
+  },
+  {
+   "id": "t20-p019",
+   "huella": null,
+   "porque": "Bradicardia es una frecuencia cardiaca por debajo de 60 lpm en el adulto en reposo.",
+   "descartes": {
+    "a": "La constante es la frecuencia cardiaca; bradicardia es un valor alterado de ella.",
+    "b": "Es un dato que se mide, no algo que la persona cuenta.",
+    "d": "60-100 lpm es lo normal."
+   },
+   "truco": "Taqui pasa de 100, bradi baja de 60."
+  },
+  {
+   "id": "t20-p020",
+   "huella": null,
+   "porque": "En la acidosis metabólica el cuerpo elimina más CO2 respirando hondo y deprisa: respiración de Kussmaul, típica de la cetoacidosis diabética.",
+   "descartes": {
+    "a": "Es al revés: profunda y rápida.",
+    "c": "Eso es la respiración de Cheyne-Stokes.",
+    "d": "La ausencia de respiración es una apnea."
+   },
+   "truco": "Kussmaul sopla fuerte para sacar el ácido."
+  },
+  {
+   "id": "t20-p021",
+   "huella": null,
+   "porque": "Un adulto en reposo respira entre 12 y 20 veces por minuto. Más de 20 es taquipnea; menos de 12, bradipnea.",
+   "descartes": {
+    "a": "Más de 20 en reposo ya es taquipnea.",
+    "b": "Eso sería una taquipnea marcada, o la frecuencia de un recién nacido.",
+    "c": "Menos de 12 es bradipnea."
+   },
+   "truco": "Doce a veinte."
+  },
+  {
+   "id": "t20-p022",
+   "huella": null,
+   "porque": "Taqui- significa rápido: la taquipnea (o polipnea) es el aumento de la frecuencia respiratoria por encima de 20 rpm en el adulto.",
+   "descartes": {
+    "a": "El aumento de la profundidad es la hiperpnea.",
+    "b": "La disnea en decúbito es la ortopnea.",
+    "c": "La ausencia de respiración es la apnea."
+   },
+   "truco": "Taqui, más veces; hiper, más aire."
+  },
+  {
+   "id": "t20-p023",
+   "huella": null,
+   "porque": "La aldosterona, mineralocorticoide de la corteza suprarrenal, hace que el riñón retenga sodio y agua y elimine potasio: sube la volemia y la presión arterial.",
+   "descartes": {
+    "a": "El cortisol es un glucocorticoide: su papel principal es metabólico.",
+    "c": "El glucagón sube la glucosa; no regula el sodio.",
+    "d": "La progesterona es una hormona sexual."
+   },
+   "truco": "Aldosterona: sal dentro, potasio fuera, tensión arriba."
+  },
+  {
+   "id": "t20-p024",
+   "huella": null,
+   "porque": "Al desinflar, el primer ruido (fase I de Korotkoff) aparece cuando la sangre vence la presión del manguito: es la sistólica.",
+   "descartes": {
+    "a": "La desaparición de los ruidos marca la diastólica.",
+    "c": "La intensidad no marca ninguna de las dos cifras.",
+    "d": "El cambio de tono es una fase intermedia; no es la sistólica."
+   },
+   "truco": "Primer golpe, sistólica; silencio, diastólica."
+  },
+  {
+   "id": "t20-p025",
+   "huella": null,
+   "porque": "Con un manguito estrecho hace falta más presión para colapsar la arteria, así que la cifra sale más alta de la real.",
+   "descartes": {
+    "a": "Basta con una de las dos: 140 de sistólica o 90 de diastólica.",
+    "b": "Es al revés: el estrecho da cifras altas y el ancho, bajas.",
+    "d": "La desaparición de los ruidos marca la diastólica."
+   },
+   "truco": "Manguito chico, cifra grande."
+  },
+  {
+   "id": "t20-p026",
+   "huella": null,
+   "porque": "Balance = ingresos − pérdidas = 2800 − 2300 = +500 ml. Ha entrado más de lo que ha salido: balance positivo.",
+   "descartes": {
+    "a": "Negativo sería si saliera más de lo que entra.",
+    "c": "Las pérdidas insensibles sí se cuentan, estimadas; y aun así el resultado no es cero.",
+    "d": "El balance resta pérdidas a ingresos, no los suma."
+   },
+   "truco": "Positivo, se queda dentro; negativo, se va."
+  },
+  {
+   "id": "t20-p027",
+   "huella": null,
+   "porque": "Al bajar el volumen extracelular aparecen sed, sequedad de piel y mucosas, taquicardia, hipotensión y oliguria con orina concentrada.",
+   "descartes": {
+    "a": "El edema es exceso de líquido, lo contrario.",
+    "b": "Con menos volumen en los vasos la tensión baja.",
+    "d": "La deshidratación altera el equilibrio entre el sodio y el agua, no el del potasio."
+   },
+   "truco": "Menos agua, menos presión, más pulso."
+  },
+  {
+   "id": "t20-p028",
+   "huella": null,
+   "porque": "La gráfica de constantes es un documento de la historia clínica (la Ley 41/2002 la incluye en hospitalización). Cada dato se anota con fecha y hora, tal como se midió.",
+   "descartes": {
+    "a": "Se conserva con la historia clínica.",
+    "c": "Se anotan todas las tomas, normales o no: así se ve la evolución.",
+    "d": "Balance positivo es que entra más de lo que sale."
+   },
+   "truco": "Lo que se anota en la gráfica es historia clínica."
+  }
+ ]
+}
