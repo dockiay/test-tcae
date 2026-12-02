@@ -395,7 +395,7 @@
   }
 
   // ---------- Vista del camino ----------
-  // La carretera entra en cada unidad por el centro, serpentea de lado a lado y sale por el centro hacia el
+  // El pasillo entra en cada unidad por el centro, serpentea de lado a lado y sale por el centro hacia el
   // cartel de la unidad siguiente, así se ve como una sola ruta. La curva sigue el orden global de los pasos
   // para que cada unidad tenga un dibujo distinto.
   const FILA = 96, ENTRADA = 44, SALIDA = 64, TONOS = 8;
@@ -403,14 +403,15 @@
   const NS = "http://www.w3.org/2000/svg";
   const GEOM = new WeakMap(); // ol de cada unidad -> { xs, ys, svg }
   const COFRE = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="tapa" d="M4 10V8a3 3 0 013-3h10a3 3 0 013 3v2z"/><path d="M4 10h16v8a2 2 0 01-2 2H6a2 2 0 01-2-2z"/><path d="M10.5 10v3h3v-3"/></svg>';
-  // Adornos de la cuneta (decorativos): árbol, pino, cono, señal de peligro, hito kilométrico y señal redonda.
+  // Adornos del pasillo (decorativos): gotero, cama, carro de curas, fonendo, silla de ruedas, planta y botiquín.
   const ADORNOS = [
-    '<path class="a2" d="M11 14h2v7h-2z"/><circle class="a1" cx="12" cy="9" r="7"/>',
-    '<path class="a2" d="M11 17h2v4h-2z"/><path class="a1" d="M12 2l6 8h-3l4 7H5l4-7H6z"/>',
-    '<path class="a1" d="M10 4h4l4 14H6z"/><path class="a2" d="M4 18h16v3H4zM8.9 9h6.2l.9 3H8z"/>',
-    '<path class="a2" d="M11 13h2v8h-2z"/><path class="a1" d="M12 2l8 13H4z"/><path class="a3" d="M12 6.2l4.4 7H7.6z"/>',
-    '<path class="a1" d="M7 21V10a5 5 0 0110 0v11z"/><path class="a2" d="M7 10a5 5 0 0110 0v2H7z"/>',
-    '<path class="a2" d="M11 13h2v8h-2z"/><circle class="a1" cx="12" cy="8" r="6.5"/><path class="a3" d="M8 6.8h8v2.4H8z"/>',
+    '<path class="a2" d="M11.3 3h1.4v16.5h-1.4zM7 3.2h10v1.4H7zM7.5 19h9v1.6h-9z"/><rect class="a1" x="13.6" y="5" width="4.4" height="7" rx="1.6"/><path class="a3" d="M15 7.2h1.6v2.6H15z"/><path class="t" d="M15.8 12v3.5c0 1.4-1 2-2.4 2" style="stroke-width:1.2"/>',
+    '<path class="a2" d="M2.5 7.5h2.2v12H2.5zM19.3 11h2.2v8.5h-2.2zM4.7 17h14.6v1.6H4.7z"/><rect class="a1" x="4.7" y="12.3" width="14.6" height="4.7" rx="1.2"/><rect class="a3" x="5.6" y="10.4" width="4.6" height="2.4" rx="1.2"/>',
+    '<path class="a2" d="M3.5 5.5h2v2h-2zM6 18h12v1.4H6z"/><rect class="a1" x="5" y="5" width="14" height="13" rx="2"/><path class="a3" d="M7 9h10v1.3H7zM7 13h10v1.3H7z"/><circle class="a2" cx="8.3" cy="20.4" r="1.6"/><circle class="a2" cx="15.7" cy="20.4" r="1.6"/>',
+    '<path class="t" d="M7 3.5v5a4.5 4.5 0 009 0v-5M11.5 13v2.5a4 4 0 008 0v-2"/><circle class="a1" cx="19.5" cy="11.5" r="2.8"/><circle class="a3" cx="19.5" cy="11.5" r="1.2"/><path class="a2" d="M5.6 2.5h2.8v2H5.6zM14.6 2.5h2.8v2h-2.8z"/>',
+    '<circle class="a1" cx="10" cy="15.5" r="6"/><circle class="a3" cx="10" cy="15.5" r="3.6"/><path class="a2" d="M7 3.5h2.2v9.5H7zM9 11h8.5l1.2 6.5h-2.2l-.9-4.6H9z"/><circle class="a2" cx="18.6" cy="20" r="1.6"/>',
+    '<path class="a2" d="M7.5 15h9l-1.3 6.5H8.8z"/><path class="a1" d="M12 15c-1-4.5-.5-8.5 0-12 .8 3.5 1.2 7.5 0 12zM12 15c-3.2-1.6-5.5-4.4-6.5-8 3.4 1.2 5.6 3.7 6.5 8zM12 15c3.2-1.6 5.5-4.4 6.5-8-3.4 1.2-5.6 3.7-6.5 8z"/>',
+    '<path class="a2" d="M9 4.5h6v3h-1.8V6.2h-2.4v1.3H9z"/><rect class="a1" x="3.5" y="7" width="17" height="13" rx="2.5"/><path class="a3" d="M10.8 9.8h2.4v2.6h2.6v2.4h-2.6v2.6h-2.4v-2.6H8.2v-2.4h2.6z"/>',
   ];
   function adorno(k, x, y) {
     const s = h("span", { class: "adorno", "aria-hidden": "true", style: `left:${x}%;top:${y}px` });
@@ -453,7 +454,7 @@
     let k = 0; while (k < n && hechos[k]) k++;
     const saltar = animar != null && animar + 1 < n ? animar + 1 : -1;
     if (k) capa("recorrido", ruta(0, Math.min(k, n - 1), saltar, k === n && animar == null));
-    capa("linea", ruta(0, n - 1, -1, true));
+    capa("juntas", ruta(0, n - 1, -1, true)); capa("linea", ruta(0, n - 1, -1, true));
     const caja = h("ol", { class: "camino", style: `height:${alto}px`, "aria-label": `Pasos de ${u.titulo}` });
     caja.append(svg);
     GEOM.set(caja, { xs, ys, svg });
@@ -468,7 +469,7 @@
         estado === "actual" ? h("span", { class: "etapa-globo", "aria-hidden": "true" }, x.orden === 0 ? "Empieza aquí" : x.tipo === "cofre" ? "¡Ábrelo!" : x.tipo === "paso" ? "Test de paso" : "Sigue aquí") : null,
         h("button", { class: "nodo-boton", type: "button", "aria-label": voz, onclick: () => tocarNodo(x) }, h("span", { class: "nodo-disco" }, iconoNodo(x, estado, pf)), pf && x.tipo === "paso" && !oro ? estrella("nodo-sello") : null),
         h("span", { class: "nodo-texto", "aria-hidden": "true" }, h("strong", {}, t1), h("span", {}, t2))));
-      // Un adorno en la cuneta, en el hueco entre dos pasos y del lado del paso anterior (su rótulo va al otro lado).
+      // Un adorno junto al pasillo, en el hueco entre dos pasos y del lado del paso anterior (su rótulo va al otro lado).
       if (i && (x.orden * 7 + u.materia) % 3 !== 0) caja.append(adorno(x.orden + u.materia, xs[i - 1] > 50 ? 95 : 5, (ys[i - 1] + ys[i]) / 2));
     });
     const hechosN = hechos.filter(Boolean).length, superada = hechos[n - 1];
@@ -512,12 +513,12 @@
   }
 
   // ---------- Animación del avance ----------
-  // Sello en el paso hecho, la carretera se pinta hasta el siguiente, este se abre con un pulso y el globo
+  // Sello en el paso hecho, el pasillo se pinta hasta el siguiente, este se abre con un pulso y el globo
   // «Sigue aquí» se desplaza. Con «reducir movimiento», solo el sonido y el estado final.
   function dibujarTramo(svg, pts, ms, listo) {
     const p = document.createElementNS(NS, "path");
     p.setAttribute("class", "recorrido nuevo"); p.setAttribute("vector-effect", "non-scaling-stroke");
-    svg.insertBefore(p, svg.querySelector(".linea"));
+    svg.insertBefore(p, svg.querySelector(".juntas"));
     const L = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
     const t0 = performance.now(), suave = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
     (function paso(ahora) {
@@ -609,7 +610,7 @@
       verCentro(d, true);
       if (mismo) {
         const g = GEOM.get(o.parentNode);
-        sonar("carretera", 0.65);
+        sonar("pasillo", 0.65);
         dibujarTramo(g.svg, tramo(g.xs, g.ys, +d.dataset.i), 650, abrir);
       } else setTimeout(abrir, 650);
     }, T[1]);

@@ -1,5 +1,6 @@
 /* Camino del temario, logros y protector de racha (camino.js y la tarjeta de racha).
-   Mismo estilo "Carretera": la ruta es una carretera con arcén y línea discontinua. */
+   Mismo estilo "Planta": la ruta es un pasillo de hospital, con su suelo de baldosas y la línea de color
+   que guía hasta cada unidad, como las de los suelos de los hospitales. */
 
 /* ---- Protector de racha (tarjeta de racha) ---- */
 .protector { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; margin-top: 12px; padding: 8px 12px; border-radius: 12px; font-size: .8125rem; font-weight: 700; color: var(--texto2); background: var(--relleno); }
@@ -9,10 +10,10 @@
 .semana .descanso i { background: var(--tinte-suave); color: var(--tinte-texto); box-shadow: inset 0 0 0 2px var(--tinte); }
 
 /* ---- Camino por unidades ---- */
-/* Cada materia es un tramo con su color (--u). El panel, los carteles, los pasos y la carretera recorrida lo usan. */
-.tono-0 { --u: #2563eb; --u-borde: #1a46b0; }
+/* Cada tema es un tramo con su color (--u), el de su línea guía del suelo. El panel, los carteles, los pasos y el pasillo recorrido lo usan. */
+.tono-0 { --u: #0b7a82; --u-borde: #065a60; }
 .tono-1 { --u: #7c3aed; --u-borde: #5b21b6; }
-.tono-2 { --u: #0b93a3; --u-borde: #086c78; }
+.tono-2 { --u: #2f6fd0; --u-borde: #1f4f9c; }
 .tono-3 { --u: #db3f79; --u-borde: #a52b58; }
 .tono-4 { --u: #e2620a; --u-borde: #ad4905; }
 .tono-5 { --u: #12943f; --u-borde: #0c6e2e; }
@@ -23,7 +24,7 @@
 .camino-ruta { margin: 0 -8px; border-radius: 28px; overflow: hidden; }
 .materia-bloque { position: relative; padding: 0 10px; background: var(--panel); }
 .materia-bloque:first-child { padding-top: 10px; }
-/* Los carteles montan sobre la costura entre dos tramos: la carretera llega hasta debajo del cartel. */
+/* Los carteles montan sobre la costura entre dos tramos: el pasillo llega hasta debajo del cartel. */
 .materia-bloque + .materia-bloque .materia-titulo, .unidad + .unidad .unidad-banner { margin-top: -38px; }
 .materia-titulo { position: relative; z-index: 1; display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; align-items: center; margin: 0; padding: 14px; border-radius: 20px; font-size: 1rem; color: #fff;
   background: linear-gradient(135deg, var(--u), var(--u-borde)); box-shadow: 0 var(--relieve) 0 var(--u-borde); overflow: hidden; }
@@ -42,7 +43,7 @@
 
 .unidad { margin: 0 -10px; padding: 0 10px; background: var(--panel); }
 .materia-titulo + .unidad { margin-top: -40px; padding-top: 50px; }
-/* Cartel de la unidad: la carretera pasa por detrás, entra por arriba y sale por abajo. */
+/* Cartel de la unidad: el pasillo pasa por detrás, entra por arriba y sale por abajo. */
 .unidad-banner { position: relative; z-index: 1; display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 18px; color: var(--texto); background: var(--celda); border: 2px solid var(--u-suave); box-shadow: 0 var(--relieve) 0 var(--u-suave); }
 .unidad-banner-num { flex: none; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; font-weight: 900; font-size: 1.125rem; color: var(--u-texto); background: var(--u-suave); }
 .unidad-banner-num svg.ico { width: 22px; height: 22px; stroke-width: 2.8; }
@@ -65,17 +66,21 @@
 .camino { position: relative; list-style: none; margin: 0 auto; padding: 0; }
 .camino-via { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .camino-via path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
-.camino-via .arcen { stroke: color-mix(in srgb, var(--u) 14%, var(--borde)); stroke-width: 34px; }
-.camino-via .asfalto { stroke: color-mix(in srgb, var(--u) 6%, var(--relleno-fuerte)); stroke-width: 26px; }
-.camino-via .recorrido { stroke: color-mix(in srgb, var(--u) 38%, var(--celda)); stroke-width: 26px; }
-.camino-via .linea { stroke: var(--celda); stroke-width: 3px; stroke-dasharray: 9 11; opacity: .9; }
+/* Pasillo visto desde arriba: zócalo (.arcen), suelo claro (.asfalto), juntas de las baldosas, el tramo ya
+   recorrido teñido del color del tema y, encima, la línea guía continua. */
+.camino-via .arcen { stroke: color-mix(in srgb, var(--u) 22%, var(--borde)); stroke-width: 36px; }
+.camino-via .asfalto { stroke: color-mix(in srgb, var(--u) 3%, var(--celda)); stroke-width: 28px; }
+.camino-via .recorrido { stroke: color-mix(in srgb, var(--u) 30%, var(--celda)); stroke-width: 28px; }
+.camino-via .juntas { stroke: color-mix(in srgb, var(--u) 12%, var(--borde)); stroke-width: 28px; stroke-linecap: butt; stroke-dasharray: 2 22; opacity: .75; }
+.camino-via .linea { stroke: color-mix(in srgb, var(--u) 75%, var(--celda)); stroke-width: 4px; }
 
-/* Adornos de la cuneta */
+/* Adornos del pasillo: material y mobiliario del hospital */
 .adorno { position: absolute; width: 30px; height: 30px; margin: -15px 0 0 -15px; pointer-events: none; color: var(--u); }
 .adorno svg { width: 100%; height: 100%; display: block; }
 .adorno .a1 { fill: color-mix(in srgb, currentColor 30%, var(--panel)); }
 .adorno .a2 { fill: color-mix(in srgb, currentColor 48%, var(--panel)); }
 .adorno .a3 { fill: var(--panel); }
+.adorno .t { fill: none; stroke: color-mix(in srgb, currentColor 48%, var(--panel)); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
 .nodo { position: absolute; left: 0; right: 0; top: calc(var(--y) - 48px); height: 96px; pointer-events: none; }
 .nodo-boton { pointer-events: auto; position: absolute; left: calc(var(--x) - 34px); top: 14px; width: 68px; height: 68px; padding: 0; border: 0; border-radius: 50%; background: none; display: grid; place-items: center; cursor: pointer; text-decoration: none !important; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
