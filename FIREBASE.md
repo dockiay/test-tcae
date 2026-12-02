@@ -60,6 +60,16 @@ Firestore y lo sincroniza sola entre el móvil y el ordenador. Todo cabe en el p
    Luego *Actions → Publicar en Firebase → Run workflow*. Desde entonces, cada cambio en `main` se
    publica solo. La web queda en `https://<id-del-proyecto>.web.app`.
 
+7. **Autorizar la dirección de la web para el inicio de sesión.** La web inicia sesión desde su propio
+   dominio (`<id-del-proyecto>.web.app`), y Google solo trae autorizado el de `firebaseapp.com`. Sin este
+   paso, la ventana de Google dice «Error 400: redirect_uri_mismatch». En
+   <https://console.cloud.google.com/apis/credentials> (con el proyecto elegido arriba) abre el cliente
+   *Web client (auto created by Google Service)* y añade:
+   - en *Orígenes autorizados de JavaScript*: `https://<id-del-proyecto>.web.app`
+   - en *URIs de redireccionamiento autorizados*: `https://<id-del-proyecto>.web.app/__/auth/handler`
+
+   Guarda. Puede tardar unos minutos en hacer efecto.
+
 Con eso ya se puede borrar el `.json` descargado.
 
 ## Dar o quitar acceso
