@@ -29,7 +29,8 @@
 
   // Criterios de «lista para el examen». Solo cuentan los simulacros de examenMin preguntas o más:
   // en uno más corto la nota baila demasiado.
-  const CRITERIOS = { examenes: 3, examenMin: 50, dominioGlobal: 0.8, dominioMateria: 0.6 };
+  // dominioGlobal: la nota de corte de 2026 (48,70 de 60) pidió alrededor del 85 % de aciertos.
+  const CRITERIOS = { examenes: 3, examenMin: 50, dominioGlobal: 0.85, dominioMateria: 0.6 };
 
   // ---------- Fechas ----------
   const inicioDia = ms => { const d = new Date(ms); d.setHours(0, 0, 0, 0); return d.getTime(); };

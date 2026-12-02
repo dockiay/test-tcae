@@ -840,7 +840,7 @@
     const pct = hechas ? Math.round(s.aciertos / hechas * 100) : 0;
     const pendientes = fallosDeHoy().length;
     // Test de paso o reto legendario sin superar: la tarjeta del camino lo explica, sin frase de ánimo que lo contradiga.
-    const noPasa = hechas === s.lista.length && ((s.modo === "paso" && window.Camino && fallos > Camino.PASO_FALLOS) || (s.modo === "legendario" && fallos > 0));
+    const noPasa = hechas === s.lista.length && ((s.modo === "paso" && window.Camino && fallos > Camino.fallosPaso(s.lista.length)) || (s.modo === "legendario" && fallos > 0));
     const bien = hechas >= 5 && pct >= 90, frase = !hechas || noPasa ? "" : pct === 100 ? "¡Todas bien! Impecable." : pct >= 90 ? "¡Nivel de examen!" : pct >= 70 ? "¡Buen trabajo! Vas por buen camino." : "Repasa los fallos y verás cómo sube.";
     const cifraPct = h("h1", {}, `${pct} %`);
     const alCamino = s.vuelta === "#/temario", aInicio = s.modo !== "temario" && !alCamino;
@@ -1000,7 +1000,7 @@
     };
     const descargar = () => {
       const blob = new Blob([P.exportarFichero(datos)], { type: "application/json" });
-      const a = h("a", { href: URL.createObjectURL(blob), download: `progreso-test-permiso-b-${P.claveDia(Date.now())}.json` });
+      const a = h("a", { href: URL.createObjectURL(blob), download: `progreso-test-tcae-${P.claveDia(Date.now())}.json` });
       document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
       estado.textContent = "Fichero descargado. Ábrelo en el otro dispositivo con «Cargar un fichero de copia».";
     };
