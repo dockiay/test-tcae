@@ -10,7 +10,12 @@
      3. si ahora se acierta, se pasa a la corrección de siempre (con la lección de la pregunta);
         si se vuelve a fallar, se enseña la lección de la idea y se añade a la tanda otra pregunta
         de la misma subdestreza.
-   No actúa en simulacros ni exámenes (ahí no hay App.alFallar) ni en los tests de paso del camino.
+   Además, en las preguntas de un tema con tutor:
+     - antes de corregir se pregunta la seguridad (Segura, Dudo, Ni idea), que alimenta la calibración;
+     - cada primera respuesta se apunta en su subdestreza, y de ahí sale el nivel 0 a 5 del mapa (mapa.js):
+       con tipo test se llega al 3; el 4 y el 5 se ganan respondiendo sin opciones (preguntas de recuerdo);
+     - tras acertar diciendo «Segura» puede salir el abogado del diablo con una objeción que hay que rebatir.
+   No actúa en simulacros ni exámenes (ahí no hay ganchos de práctica) ni en los tests de paso del camino.
    Extensión de app.js; expone window.Socratico. */
 (function () {
   "use strict";
@@ -22,29 +27,101 @@
 
   // ---------- Lo que se guarda ----------
   // tutor.ideas[id] = { n: veces que se ha trabajado la idea, ok: veces que tras la escalera se acertó la pregunta, t: última vez }.
-  const ID = /^[a-z0-9][a-z0-9-]{1,59}$/;
+  // tutor.subs[id]  = { h: últimas respuestas a la primera en esa subdestreza, una letra cada una (mayúscula si acertó:
+  //                     S segura, D dudo, N ni idea, A sin preguntar; «r» es un recuerdo fallado), rc: recuerdos
+  //                     acertados (0 a 2), rd: día del último que contó, ri: recuerdos hechos, t: última vez }.
+  // tutor.cal[s|d|n] = [aciertos, respuestas] con cada seguridad.
+  const ID = /^[a-z0-9][a-z0-9-]{1,59}$/, HISTORIA = 12;
+  const vacio = () => ({ ideas: {}, subs: {}, cal: { s: [0, 0], d: [0, 0], n: [0, 0] } });
+  const sub0 = () => ({ h: "", rc: 0, rd: 0, ri: 0, t: 0 });
   P.extender("tutor", {
     normalizar: v => {
-      const n = { ideas: {} };
+      const n = vacio();
       for (const [id, r] of Object.entries((v && v.ideas) || {})) if (ID.test(id) && r && typeof r === "object") n.ideas[id] = { n: +r.n || 0, ok: +r.ok || 0, t: +r.t || 0 };
+      for (const [id, r] of Object.entries((v && v.subs) || {})) if (ID.test(id) && r && typeof r === "object") n.subs[id] = { h: String(r.h || "").replace(/[^SDNAsdnar]/g, "").slice(-HISTORIA),
+        rc: Math.min(2, Math.max(0, Math.floor(+r.rc || 0))), rd: +r.rd || 0, ri: +r.ri || 0, t: +r.t || 0 };
+      for (const k of "sdn") { const c = v && v.cal && v.cal[k]; if (Array.isArray(c)) n.cal[k] = [Math.max(0, +c[0] || 0), Math.max(0, +c[1] || 0)]; }
       return n;
     },
     combinar: (a, b) => {
-      const n = { ideas: {} }, nada = { n: 0, ok: 0, t: 0 };
+      const n = vacio(), nada = { n: 0, ok: 0, t: 0 };
       for (const id of new Set([...Object.keys(a.ideas), ...Object.keys(b.ideas)])) {
         const x = a.ideas[id] || nada, y = b.ideas[id] || nada;
         n.ideas[id] = { n: Math.max(x.n, y.n), ok: Math.max(x.ok, y.ok), t: Math.max(x.t, y.t) };
       }
+      // De cada subdestreza vale lo más reciente: su historia es una ventana, no se puede sumar.
+      for (const id of new Set([...Object.keys(a.subs || {}), ...Object.keys(b.subs || {})])) {
+        const x = (a.subs || {})[id], y = (b.subs || {})[id];
+        n.subs[id] = Object.assign({}, x && y ? (y.t > x.t ? y : x) : (x || y));
+      }
+      for (const k of "sdn") { const x = (a.cal || {})[k] || [0, 0], y = (b.cal || {})[k] || [0, 0]; n.cal[k] = [Math.max(x[0], y[0]), Math.max(x[1], y[1])]; }
       return n;
     },
   });
+  function tutor() {
+    const t = A.datos.tutor || (A.datos.tutor = vacio());
+    if (!t.subs) t.subs = {};
+    if (!t.cal) t.cal = vacio().cal;
+    return t;
+  }
   function anotar(idea, recuperada) {
-    const t = A.datos.tutor || (A.datos.tutor = { ideas: {} });
+    const t = tutor();
     const r = t.ideas[idea] || (t.ideas[idea] = { n: 0, ok: 0, t: 0 });
     if (recuperada) r.ok++; else r.n++;
     r.t = Date.now();
     A.guardar();
   }
+
+  // ---------- Niveles por subdestreza ----------
+  // Se ganan, no se regalan, y con la ventana de últimas respuestas también se pierden:
+  //   1 la ha acertado alguna vez · 2 dos aciertos en las seis últimas · 3 tres aciertos en las cuatro últimas, la última
+  //   incluida, sin contar los de «Ni idea» · 4 y 5 además uno y dos recuerdos sin opciones (el segundo, otro día).
+  const NIVELES = ["Sin empezar", "Te suena", "Lo sigues", "Lo sacas con opciones", "Lo sacas sin opciones", "Lo dominas"];
+  const acierto = c => c >= "A" && c <= "Z";
+  function nivel(id) {
+    const r = tutor().subs[id] || sub0(), h = [...r.h];
+    let test = 0;
+    if (h.some(acierto)) test = 1;
+    if (h.slice(-6).filter(acierto).length >= 2) test = 2;
+    if (h.slice(-4).filter(c => acierto(c) && c !== "N").length >= 3 && acierto(h[h.length - 1])) test = 3;
+    const recuerdo = test >= 3 ? r.rc : 0;
+    return { test, recuerdo, total: test + recuerdo, respuestas: h.length, nombre: !test && h.length ? "Todavía no" : NIVELES[test + recuerdo] };
+  }
+  const SUBS = {};
+  for (const [n, t] of Object.entries(S.temas)) for (const x of t.subdestrezas || []) SUBS[x.id] = Object.assign({ tema: +n }, x);
+  const hoy = () => { const d = new Date(); return Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 864e5); };
+  // Una primera respuesta a una pregunta de la subdestreza. conf: "s", "d", "n" o nada (no se preguntó).
+  function anotarRespuesta(id, ok, conf, avisar) {
+    if (!SUBS[id]) return;
+    const t = tutor(), r = t.subs[id] || (t.subs[id] = sub0()), antes = nivel(id).total;
+    const c = /^[sdn]$/.test(conf || "") ? conf : "a";
+    r.h = (r.h + (ok ? c.toUpperCase() : c)).slice(-HISTORIA); r.t = Date.now();
+    if (c !== "a") { t.cal[c][1]++; if (ok) t.cal[c][0]++; }
+    A.guardar();
+    const ahora = nivel(id).total;
+    if (avisar && ahora > antes && window.Animo) setTimeout(() => Animo.aviso(`${SUBS[id].nombre}: nivel ${ahora}`), 900);
+  }
+  // Una pregunta de recuerdo (sin opciones). Devuelve "sube", "manana" (el segundo recuerdo cuenta otro día),
+  // "tope" o "baja".
+  function anotarRecuerdo(id, sabia) {
+    if (!SUBS[id]) return null;
+    const t = tutor(), r = t.subs[id] || (t.subs[id] = sub0()), d = hoy();
+    let que = "baja";
+    r.ri++; r.t = Date.now();
+    if (!sabia) r.h = (r.h + "r").slice(-HISTORIA);
+    else if (r.rc >= 2) que = "tope";
+    else if (r.rc && r.rd === d) que = "manana";
+    else { r.rc++; r.rd = d; que = "sube"; }
+    A.guardar();
+    return que;
+  }
+  // Cada respuesta registrada en práctica o en un examen cuenta para su subdestreza.
+  window.addEventListener("respuesta", e => {
+    const d = e.detail || {}, p = A.POR_ID.get(d.id);
+    if (!p || !p.subdestreza || !SUBS[p.subdestreza]) return;
+    const s = A.sesion;
+    anotarRespuesta(p.subdestreza, !!d.acierto, s && s.conf && s.conf[p.id], d.modo !== "examen");
+  });
 
   // ---------- Contenido de un tema, bajo demanda ----------
   const cargas = {};
@@ -153,9 +230,26 @@
     return { nodo: [h("p", { class: "soc-pregunta" }, st.pregunta), o.lista], teclas: o.teclas, correcta: `Es «${sinPunto(st.opciones[st.correcta])}».` };
   }
 
+  const alPie = pie => { if (pie.lastElementChild) pie.lastElementChild.scrollIntoView({ behavior: "auto", block: "nearest" }); };
+  // Primer fallo de un paso: no se da la respuesta, sino otra pregunta más pequeña que señala dónde mirar.
+  function verPista(pie, st) {
+    sonar("toque");
+    poner(pie, h("p", { class: "soc-veredicto pista" }, ico("bombilla"), h("span", {}, h("b", {}, "Todavía no. "), st.pista, h("small", {}, "Piénsalo y prueba otra vez."))));
+    alPie(pie);
+  }
+  // El paso se cierra siempre con su porqué y su cita, se acierte o no.
+  function verCierre(pie, st, ok, correcta, ...mas) {
+    sonar(ok ? "acierto" : "toque");
+    poner(pie,
+      h("p", { class: "soc-veredicto " + (ok ? "bien" : "mal") }, ico(ok ? "check" : "x"), h("span", {}, h("b", {}, ok ? "Eso es. " : correcta + " "), st.tras || "")),
+      fuente(st.fuente), mas);
+    alPie(pie);
+  }
+
   // ---------- El turno del tutor tras un fallo ----------
   function turno(ctx, idId, idea) {
     const { p, contenedor, continuar } = ctx, escalera = idea.escalera || [];
+    const segura = ctx.sesion.conf && ctx.sesion.conf[p.id] === "s";
     const vivo = () => ctx.sesion === A.sesion && ctx.sesion.pendiente === p.id;
     const salir = () => { teclas = null; continuar(); };
     activo = vivo;
@@ -167,28 +261,17 @@
       if (!vivo()) return;
       const st = escalera[i], pie = h("div", { class: "soc-pie" });
       const seguir = () => (i + 1 < escalera.length ? verPaso(i + 1) : otraVez());
-      const alPie = () => { if (pie.lastElementChild) pie.lastElementChild.scrollIntoView({ behavior: "auto", block: "nearest" }); };
-      const x = paso(st, () => {
-        // Primer fallo: no se da la respuesta, sino otra pregunta más pequeña que señala dónde mirar.
-        sonar("toque");
-        poner(pie, h("p", { class: "soc-veredicto pista" }, ico("bombilla"), h("span", {}, h("b", {}, "Todavía no. "), st.pista, h("small", {}, "Piénsalo y prueba otra vez."))));
-        alPie();
-      }, ok => {
-        // El paso se cierra siempre con su porqué y su cita, se acierte o no.
-        sonar(ok ? "acierto" : "toque");
-        poner(pie,
-          h("p", { class: "soc-veredicto " + (ok ? "bien" : "mal") }, ico(ok ? "check" : "x"), h("span", {}, h("b", {}, ok ? "Eso es. " : x.correcta + " "), st.tras || "")),
-          fuente(st.fuente));
+      const x = paso(st, () => verPista(pie, st), ok => {
+        verCierre(pie, st, ok, x.correcta);
         teclas = { enter: seguir, arrowright: seguir };
         ctx.boton(i + 1 < escalera.length ? "Seguir" : "Volver a la pregunta", seguir);
-        alPie();
       });
       teclas = x.teclas;
       ctx.boton(null);
       pintar(
         h("header", { class: "soc-cabeza" }, h("span", { class: "tesela t-indigo" }, ico("bombilla")),
           h("div", {}, h("p", { class: "etiqueta" }, `Antes de ver la respuesta · paso ${i + 1} de ${escalera.length}`),
-            i === 0 ? h("p", { class: "soc-intro" }, "No es esa. Vamos por partes y luego lo intentas otra vez.") : null)),
+            i === 0 ? h("p", { class: "soc-intro" }, segura ? "No es esa, y estabas segura: merece la pena mirarlo despacio. Vamos por partes." : "No es esa. Vamos por partes y luego lo intentas otra vez.") : null)),
         x.nodo, pie,
         h("button", { class: "boton plano soc-saltar", onclick: salir }, "Saltar y ver la respuesta"));
       if (i === 0) alVer();
@@ -260,5 +343,52 @@
     return true;
   });
 
-  window.Socratico = { cargar, temas: S.temas };
+  // ---------- Seguridad: antes de corregir ----------
+  const conTutor = (p, modo) => !!p.subdestreza && !!SUBS[p.subdestreza] && !MODOS_SIN_TUTOR.has(modo);
+  const SEGURIDAD = [["s", "Segura"], ["d", "Dudo"], ["n", "Ni idea"]];
+  A.alElegir(ctx => {
+    const { p, modo, sesion } = ctx;
+    if (!conTutor(p, modo)) return null;
+    cargar(p.materia).catch(() => {}); // para que la objeción, si toca, esté a mano al corregir
+    const dar = c => { (sesion.conf || (sesion.conf = {}))[p.id] = c; ctx.confirmar(); };
+    return { barra: [h("p", { class: "soc-seguridad" }, "¿Cuánta seguridad tienes?"),
+      SEGURIDAD.map(([c, texto], i) => h("button", { class: "boton soc-seg" + (i ? " gris" : ""), onclick: () => dar(c) }, texto))].flat(),
+      teclas: Object.assign({}, ...SEGURIDAD.map(([c], i) => ({ [i + 1]: () => dar(c) }))) };
+  });
+
+  // ---------- Tras acertar: una nota según la seguridad o el abogado del diablo ----------
+  A.alAcertar(ctx => {
+    const { p, modo, sesion, contenedor } = ctx;
+    if (!conTutor(p, modo)) return null;
+    const conf = sesion.conf && sesion.conf[p.id];
+    if (conf === "n" || conf === "d") {
+      poner(contenedor, h("p", { class: "soc-nota" }, ico("bombilla"), h("span", {}, conf === "n"
+        ? "Has acertado diciendo «Ni idea». Cuenta, pero no te fíes todavía: quédate con el porqué."
+        : "Era razonable dudar. Quédate con el porqué para la próxima.")));
+      return {};
+    }
+    const c = S.contenido && S.contenido[p.materia];
+    const ob = conf === "s" && c ? (c.objeciones || []).find(x => x.tras_pregunta === p.id && x.paso) : null;
+    if (!ob) return null;
+    // El abogado del diablo: una objeción razonable a la respuesta correcta, que hay que rebatir.
+    const pie = h("div", { class: "soc-pie" });
+    const retenida = () => A.sesion === sesion && sesion.extra && sesion.extra.contenedor === contenedor && !sesion.extra.libre;
+    const soltar = () => { teclas = null; ctx.liberar(); };
+    const x = paso(ob.paso, () => verPista(pie, ob.paso), ok => {
+      verCierre(pie, ob.paso, ok, x.correcta, ob.cierre ? h("p", { class: "soc-cierre" }, ob.cierre) : null);
+      saltar.remove();
+      soltar();
+    });
+    const saltar = h("button", { class: "boton plano soc-saltar", onclick: soltar }, "Saltar");
+    teclas = x.teclas; activo = retenida;
+    poner(contenedor, h("section", { class: "soc", "aria-live": "polite" },
+      h("header", { class: "soc-cabeza" }, h("span", { class: "tesela t-naranja" }, ico("aviso")),
+        h("div", {}, h("p", { class: "etiqueta" }, "Abogado del diablo"), h("p", { class: "soc-creencia" }, ob.planteamiento))),
+      h("p", { class: "soc-etiqueta" }, "Defiende tu respuesta"), x.nodo, pie, saltar));
+    setTimeout(() => { if (retenida()) contenedor.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "nearest" }); }, 700);
+    return { retener: true };
+  });
+
+  window.Socratico = { cargar, temas: S.temas, subdestrezas: SUBS, NIVELES, nivel, anotarRecuerdo, fuente,
+    registro: id => Object.assign(sub0(), tutor().subs[id]), calibracion: () => tutor().cal };
 })();
