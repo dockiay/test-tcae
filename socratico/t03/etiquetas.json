@@ -1,0 +1,78 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 3 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita.",
+ "etiquetas": {
+  "scs-2023-011": {
+   "subdestreza": "t3-niveles",
+   "ideas": {
+    "a": "t3-ap-solo-asistencia",
+    "c": "t3-ap-en-hospital",
+    "d": "t3-ap-solo-asistencia"
+   }
+  },
+  "scs-2023-012": {
+   "subdestreza": "t3-deberes",
+   "ideas": {
+    "a": "t3-alta-a-criterio-gestion",
+    "c": "t3-alta-empeora",
+    "d": "t3-alta-a-criterio-gestion"
+   }
+  },
+  "scs-2023-013": {
+   "subdestreza": "t3-autonomia",
+   "ideas": {
+    "b": "t3-voluntades-sin-limites",
+    "c": "t3-voluntades-fuera-historia",
+    "d": "t3-voluntades-sin-limites"
+   }
+  },
+  "scs-2024-007": {
+   "subdestreza": "t3-principios",
+   "ideas": {
+    "a": "t3-eje-profesionales",
+    "b": "t3-eje-profesionales",
+    "c": "t3-eje-profesionales"
+   }
+  },
+  "scs-2024-008": {
+   "subdestreza": "t3-sistema",
+   "ideas": {
+    "b": "t3-autonomico-solo-publico",
+    "c": "t3-autonomico-solo-publico",
+    "d": "t3-sistema-nacional"
+   }
+  },
+  "scs-2024-009": {
+   "subdestreza": "t3-territorial",
+   "ideas": {
+    "b": "t3-demarcacion-zona",
+    "c": "t3-area-unica-prohibida",
+    "d": "t3-demarcacion-zona"
+   }
+  },
+  "scs-2024-010": {
+   "subdestreza": "t3-territorial",
+   "ideas": {
+    "b": "t3-demarcacion-zona",
+    "c": "t3-zona-especializada",
+    "d": "t3-consejo-area-decide"
+   }
+  },
+  "scs-2026-008": {
+   "subdestreza": "t3-territorial",
+   "ideas": {
+    "a": "t3-demarcacion-zona",
+    "b": "t3-mapa-por-orden",
+    "c": "t3-area-unica-prohibida"
+   }
+  },
+  "scs-2026-009": {
+   "subdestreza": "t3-derechos",
+   "ideas": {
+    "b": "t3-intimidad-familia-restringida",
+    "c": "t3-intimidad-limitar-quien",
+    "d": "t3-intimidad-limitar-quien"
+   }
+  }
+ }
+}

@@ -1,0 +1,312 @@
+{
+ "lecciones": [
+  {
+   "id": "t3-p001",
+   "huella": null,
+   "porque": "El 4.1: «El ciudadano constituye el eje fundamental del Sistema Autonómico de Salud».",
+   "descartes": {
+    "b": "Los profesionales participan y se responsabilizan (4.2.k), pero el eje es el ciudadano.",
+    "c": "El SCS provee y gestiona la asistencia (8.3); no es el eje.",
+    "d": "La ley habla del ciudadano, sano o enfermo, no solo del paciente ingresado."
+   },
+   "truco": "Eje = ciudadano."
+  },
+  {
+   "id": "t3-p002",
+   "huella": null,
+   "porque": "El 3.1 hace titulares a todas las personas que residen en cualquier municipio de Cantabria; a todas, residan o no, se les garantiza la urgencia (3.3).",
+   "descartes": {
+    "b": "El criterio es residir en Cantabria, no la nacionalidad.",
+    "c": "La ley no exige afiliación: basta residir.",
+    "d": "Son titulares los residentes, sean o no pacientes en ese momento."
+   },
+   "truco": "Residir en Cantabria."
+  },
+  {
+   "id": "t3-p003",
+   "huella": null,
+   "porque": "El 4.2.g) recoge la descentralización y desconcentración del Sistema Sanitario Público de Cantabria.",
+   "descartes": {
+    "b": "Es lo contrario de la letra g).",
+    "c": "La ley pone en el centro al ciudadano, sano o enfermo, con una concepción integral de la salud (4.2.a).",
+    "d": "La letra i) dice eficacia, efectividad, eficiencia y flexibilidad."
+   },
+   "truco": "Cantabria descentraliza."
+  },
+  {
+   "id": "t3-p004",
+   "huella": null,
+   "porque": "El 5.1: el Sistema Autonómico lo forman todos los centros existentes en Cantabria, cualquiera que sea su titularidad, y lo integran el Sistema Sanitario Público y la red privada.",
+   "descartes": {
+    "b": "Lo solo público es el Sistema Sanitario Público de Cantabria, que es una parte.",
+    "c": "Son los centros existentes en Cantabria.",
+    "d": "El SCS es solo una parte del Sistema Sanitario Público."
+   },
+   "truco": "Autonómico = público + privado."
+  },
+  {
+   "id": "t3-p005",
+   "huella": null,
+   "porque": "El 8.4 atribuye a la Consejería la dirección, control, inspección y evaluación; el SCS provee y gestiona (8.3).",
+   "descartes": {
+    "b": "El SCS presta la asistencia y gestiona los centros (8.3).",
+    "c": "Es un órgano consultivo y de participación (52).",
+    "d": "Su objeto es la humanización y la atención de quejas (56)."
+   },
+   "truco": "SCS gestiona; Consejería dirige."
+  },
+  {
+   "id": "t3-p006",
+   "huella": null,
+   "porque": "El 8.1.e) incluye la red de oficinas de farmacia en lo relativo a la dispensación y atención farmacéutica, por conciertos.",
+   "descartes": {
+    "b": "La red privada forma parte del Sistema Autonómico, no del Sistema Sanitario Público.",
+    "c": "Pueden usarse sus recursos (7.2), pero no integran el sistema de Cantabria.",
+    "d": "Los centros de los municipios sí están (8.1.d)."
+   },
+   "truco": "Farmacia: dispensa dentro del sistema."
+  },
+  {
+   "id": "t3-p007",
+   "huella": null,
+   "porque": "El 9.1 organiza el sistema en Áreas de Salud, marco de planificación y desarrollo de las actuaciones sanitarias.",
+   "descartes": {
+    "b": "Las Zonas Básicas son la división de cada Área (10.1).",
+    "c": "La ley no usa distritos; la atención primaria se organiza en Zonas Básicas.",
+    "d": "No existen comarcas sanitarias en la ley."
+   },
+   "truco": "Demarcaciones = Áreas."
+  },
+  {
+   "id": "t3-p008",
+   "huella": null,
+   "porque": "El 9.3 permite considerar Cantabria Área Única a efectos de programas asistenciales, puestos de difícil cobertura y estratégicos, investigación y docencia, desarrollo curricular y libre elección.",
+   "descartes": {
+    "b": "Sí puede, a los efectos del 9.3.",
+    "c": "Solo a esos efectos; el sistema sigue organizado en Áreas (9.1).",
+    "d": "El Mapa se aprueba por decreto (9.2); el Área Única no tiene ese fin."
+   },
+   "truco": "Área Única «a efectos»."
+  },
+  {
+   "id": "t3-p009",
+   "huella": null,
+   "porque": "El 9.2: el Mapa Sanitario Autonómico se aprobará mediante decreto por el Gobierno de Cantabria.",
+   "descartes": {
+    "b": "Es decreto del Gobierno, no orden.",
+    "c": "No hace falta ley: basta decreto.",
+    "d": "El SCS gestiona; el Mapa lo aprueba el Gobierno."
+   },
+   "truco": "Mapa = decreto."
+  },
+  {
+   "id": "t3-p010",
+   "huella": null,
+   "porque": "El 10.2 define la Zona Básica como marco territorial elemental de la atención primaria y del acceso directo.",
+   "descartes": {
+    "b": "Eso son las Áreas de Salud (9.1).",
+    "c": "El hospital de referencia se asigna a cada Área (13.4).",
+    "d": "Cada Área se divide en Zonas Básicas (10.1)."
+   },
+   "truco": "Zona → primaria."
+  },
+  {
+   "id": "t3-p011",
+   "huella": null,
+   "porque": "El 12.2: la atención primaria se presta en el centro de salud, en los consultorios y en el domicilio, a demanda, programada o urgente.",
+   "descartes": {
+    "b": "Eso es la atención especializada (13.1).",
+    "c": "También en consultorios y domicilio, y también programada o urgente.",
+    "d": "El ingreso es un régimen de la especializada (13.2)."
+   },
+   "truco": "Primaria: centro, consultorio, casa."
+  },
+  {
+   "id": "t3-p012",
+   "huella": null,
+   "porque": "El 12.1: primer nivel de acceso ordinario, atención integral, a cargo del equipo de atención primaria de la Zona Básica.",
+   "descartes": {
+    "b": "Es el primer nivel; a la especializada se llega tras superar sus posibilidades (13.1).",
+    "c": "Su equipo hace promoción, prevención, asistencia, rehabilitación, investigación y docencia (12.3).",
+    "d": "El equipo trabaja en su Zona Básica de Salud (12.1)."
+   },
+   "truco": "Primera puerta, integral."
+  },
+  {
+   "id": "t3-p013",
+   "huella": null,
+   "porque": "El 13.2: el hospital presta la atención especializada, programada o urgente, en régimen de ingreso, ambulatorio y domiciliario.",
+   "descartes": {
+    "b": "También ambulatoria y domiciliaria.",
+    "c": "Eso es la atención primaria (12.2).",
+    "d": "Programada o urgente."
+   },
+   "truco": "Hospital: ingreso, ambulatorio, domicilio."
+  },
+  {
+   "id": "t3-p014",
+   "huella": null,
+   "porque": "El 36.1 a) incluye conocer la identidad y la misión de los profesionales que intervienen.",
+   "descartes": {
+    "b": "La presencia de familiares puede pedirse en todo momento (36.1.c).",
+    "c": "Se limita según el deseo del usuario, no de los profesionales (36.1.b).",
+    "d": "Solo puede limitar a quienes no tienen responsabilidad directa en su atención."
+   },
+   "truco": "Intimidad: quién es, quién sobra, quién acompaña."
+  },
+  {
+   "id": "t3-p015",
+   "huella": null,
+   "porque": "El 36.2: a juicio exclusivo del equipo médico responsable, cuyo criterio prevalece en el conflicto entre salud e intimidad.",
+   "descartes": {
+    "b": "El derecho debe ser compatible con la correcta práctica médica, a juicio del equipo.",
+    "c": "La familia no decide en este conflicto.",
+    "d": "La unidad media en conflictos (56.3.c), pero aquí la ley da el criterio al equipo médico."
+   },
+   "truco": "Conflicto: decide el equipo médico."
+  },
+  {
+   "id": "t3-p016",
+   "huella": null,
+   "porque": "El 28.4 atribuye al médico de atención primaria la indicación de derivación, canalizando las preferencias del paciente.",
+   "descartes": {
+    "b": "La libre elección tiene límites (28.2) y la derivación la indica el médico de primaria.",
+    "c": "No es una decisión de la dirección del hospital.",
+    "d": "Es un órgano consultivo y de participación (53.1)."
+   },
+   "truco": "Derivar: tu médico de primaria."
+  },
+  {
+   "id": "t3-p017",
+   "huella": null,
+   "porque": "El 38.2 exige autorización previa y por escrito del paciente o representante y aceptación del médico y de la dirección; el 38.1 prohíbe todo peligro adicional.",
+   "descartes": {
+    "b": "Además, el paciente por escrito y la dirección del centro.",
+    "c": "Informar no basta: hace falta autorización previa y escrita.",
+    "d": "En ningún caso puede comportar peligro adicional (38.1)."
+   },
+   "truco": "Tres conformidades y ningún riesgo extra."
+  },
+  {
+   "id": "t3-p018",
+   "huella": null,
+   "porque": "El 34.4: el documento de voluntades se incorpora a la historia clínica del paciente.",
+   "descartes": {
+    "b": "Va a la historia clínica y además se inscribe en el Registro.",
+    "c": "Es vinculante una vez inscrito en el Registro (34.5).",
+    "d": "Esas voluntades no se tienen en cuenta (34.6)."
+   },
+   "truco": "Historia clínica + Registro."
+  },
+  {
+   "id": "t3-p019",
+   "huella": null,
+   "porque": "El 34.2 exige forma escrita y tres vías: notario (sin testigos), tres testigos (dos sin parentesco ni relación) o funcionario habilitado de la Consejería.",
+   "descartes": {
+    "b": "Debe ser por escrito.",
+    "c": "Son tres testigos, y al menos dos sin parentesco ni relación con el otorgante.",
+    "d": "No interviene el juez: notario, testigos o funcionario habilitado."
+   },
+   "truco": "Notario sin testigos."
+  },
+  {
+   "id": "t3-p020",
+   "huella": null,
+   "porque": "El 30.3 exige forma escrita en intervenciones quirúrgicas, procedimientos diagnósticos o prácticas con riesgos o inconvenientes notorios y previsibles.",
+   "descartes": {
+    "b": "La regla general es el consentimiento previo e inequívoco; por escrito, solo en esos supuestos.",
+    "c": "En esos supuestos es obligatorio por escrito.",
+    "d": "La familia no decide la forma; interviene en el consentimiento por representación (31)."
+   },
+   "truco": "Escrito si hay quirófano o riesgo notorio."
+  },
+  {
+   "id": "t3-p021",
+   "huella": null,
+   "porque": "El 33 exceptúa el consentimiento por riesgo para la salud pública (comunicando al juez en 24 horas) y por riesgo inmediato de perjuicios irreversibles o fallecimiento.",
+   "descartes": {
+    "b": "No es una excepción del 33.",
+    "c": "Lo rutinario también requiere consentimiento previo (30.1).",
+    "d": "Las voluntades previas se respetan dentro de la ley y la buena práctica (34)."
+   },
+   "truco": "Sin consentimiento: salud pública o riesgo inmediato."
+  },
+  {
+   "id": "t3-p022",
+   "huella": null,
+   "porque": "El 50.1 da tres supuestos: proceso finalizado, no mejoraría prolongando la estancia y traslado a centro de referencia.",
+   "descartes": {
+    "b": "Ningún supuesto del 50.1 es de gestión.",
+    "c": "Solo en los tres supuestos del 50.1.",
+    "d": "El supuesto es que no mejoraría quedándose, y el alta garantiza siempre la atención adecuada (50.2)."
+   },
+   "truco": "Terminó, no mejora, traslado."
+  },
+  {
+   "id": "t3-p023",
+   "huella": null,
+   "porque": "El 49.2: si se niega a firmar, la dirección del centro, a propuesta del facultativo de referencia, podrá dar el alta.",
+   "descartes": {
+    "b": "Sí puede darse el alta (49.2).",
+    "c": "Negarse a firmar no equivale a consentir; el consentimiento ha de ser previo e inequívoco (30.1).",
+    "d": "El alta obligatoria tiene supuestos clínicos (50.1), no de gestión."
+   },
+   "truco": "No firmas → la dirección puede darte el alta."
+  },
+  {
+   "id": "t3-p024",
+   "huella": null,
+   "porque": "El 47 recoge el deber de respetar las normas del centro y la dignidad personal y profesional de los trabajadores y de los demás enfermos.",
+   "descartes": {
+    "b": "El alta obligatoria tiene supuestos clínicos (50.1).",
+    "c": "Al contrario: puede limitar su presencia según su deseo (36.1.b).",
+    "d": "Es un derecho que se ejerce si se quiere (34.1), no un deber."
+   },
+   "truco": "Respetar normas y profesionales (47)."
+  },
+  {
+   "id": "t3-p025",
+   "huella": null,
+   "porque": "El 52 lo define como el órgano superior de carácter consultivo y de participación dentro del Sistema Sanitario Público de Cantabria.",
+   "descartes": {
+    "b": "Asesora; no dirige el SCS.",
+    "c": "En cada Área hay un Consejo de Salud de Área, también consultivo (53).",
+    "d": "Las quejas no resueltas las canaliza la unidad de atención al usuario (56.3)."
+   },
+   "truco": "Asesor = consulta."
+  },
+  {
+   "id": "t3-p026",
+   "huella": null,
+   "porque": "El 56.2: depende orgánicamente de la Consejería y actúa con autonomía funcional; su objeto es un plan de humanización (56.1).",
+   "descartes": {
+    "b": "Depende de la Consejería, con autonomía funcional.",
+    "c": "No es un órgano de Área.",
+    "d": "Ese es el Consejo Asesor de Salud (52)."
+   },
+   "truco": "Consejería + autonomía + humanización."
+  },
+  {
+   "id": "t3-p027",
+   "huella": null,
+   "porque": "El 47 lo configura como deber del ciudadano: respetar las normas del centro y la dignidad personal y profesional de los trabajadores.",
+   "descartes": {
+    "b": "Está en el capítulo de deberes: es una obligación legal.",
+    "c": "El sujeto del deber es el ciudadano.",
+    "d": "Se refiere a cada centro, sin distinguir niveles."
+   },
+   "truco": "Respeto a profesionales = deber (47)."
+  },
+  {
+   "id": "t3-p028",
+   "huella": null,
+   "porque": "El 36.1 a) lo incluye en el derecho a ser atendido en un medio que garantice intimidad, dignidad, autonomía y seguridad.",
+   "descartes": {
+    "b": "Es un derecho del usuario; no depende del permiso del profesional.",
+    "c": "Es un derecho del usuario de los servicios sanitarios, en cualquier nivel.",
+    "d": "Es un derecho del usuario, no un deber."
+   },
+   "truco": "Saber quién te atiende protege tu intimidad."
+  }
+ ]
+}
