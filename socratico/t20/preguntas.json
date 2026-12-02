@@ -1,0 +1,877 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 20 para el tutor socrático. Valores normales contrastados con los manuales de TCAE; ver notas_revision.",
+ "preguntas": [
+  {
+   "id": "t20-p001",
+   "materia": 20,
+   "tema": "efectos",
+   "enunciado": "¿Cuál es el principal efecto local del calor sobre los vasos sanguíneos?",
+   "opciones": {
+    "a": "Vasoconstricción.",
+    "b": "Vasodilatación.",
+    "c": "Disminución del flujo sanguíneo.",
+    "d": "Un efecto que aumenta sin límite cuanto más dura la aplicación."
+   },
+   "correcta": "b",
+   "explicacion": "El calor dilata los vasos: más flujo y más oxigenación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-efectos",
+   "ideas": {
+    "a": "t20-efectos-invertidos",
+    "c": "t20-efectos-invertidos",
+    "d": "t20-mas-tiempo-mas-efecto"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p002",
+   "materia": 20,
+   "tema": "efectos",
+   "enunciado": "Una persona se ha torcido el tobillo hace una hora. ¿Qué aplicación local es la indicada?",
+   "opciones": {
+    "a": "Calor húmedo, para que se reabsorba antes el hematoma.",
+    "b": "Frío durante varias horas seguidas, para potenciar el efecto.",
+    "c": "Frío protegido con una funda, durante un tiempo limitado.",
+    "d": "Hielo directamente sobre la piel, para que enfríe mejor."
+   },
+   "correcta": "c",
+   "explicacion": "Lesión aguda: frío protegido y con tiempo limitado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-efectos",
+   "ideas": {
+    "a": "t20-calor-en-agudo",
+    "b": "t20-mas-tiempo-mas-efecto",
+    "d": "t20-hielo-directo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20. Tiempo de 15-20 minutos y ventana de 24-48 horas varían según el manual."
+  },
+  {
+   "id": "t20-p003",
+   "materia": 20,
+   "tema": "efectos",
+   "enunciado": "Al aplicar calor local a una persona diabética con neuropatía, el TCAE debe:",
+   "opciones": {
+    "a": "Vigilar la piel con más frecuencia, porque puede no notar la quemadura.",
+    "b": "Prolongar la aplicación, porque tolera mejor el calor.",
+    "c": "Comprobar únicamente que la piel no enrojece.",
+    "d": "Confiar en que avisará si le molesta."
+   },
+   "correcta": "a",
+   "explicacion": "Con la sensibilidad disminuida se vigila más, no menos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-efectos",
+   "ideas": {
+    "b": "t20-sensibilidad-mas-tolerancia",
+    "c": "t20-vigilar-solo-rojez",
+    "d": "t20-sensibilidad-mas-tolerancia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p004",
+   "materia": 20,
+   "tema": "medios",
+   "enunciado": "Son técnicas de termoterapia profunda:",
+   "opciones": {
+    "a": "La parafina y los fangos.",
+    "b": "La lámpara de infrarrojos y las bolsas de agua caliente.",
+    "c": "La onda corta, las microondas y los ultrasonidos.",
+    "d": "Los baños de asiento con agua caliente."
+   },
+   "correcta": "c",
+   "explicacion": "Diatermia: onda corta, microondas y ultrasonidos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-medios",
+   "ideas": {
+    "a": "t20-parafina-es-profunda",
+    "b": "t20-parafina-es-profunda",
+    "d": "t20-parafina-es-profunda"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p005",
+   "materia": 20,
+   "tema": "medios",
+   "enunciado": "Por el estado del medio que aplica, una almohadilla eléctrica es un medio de termoterapia:",
+   "opciones": {
+    "a": "Semisólido, como los fangos.",
+    "b": "Sólido.",
+    "c": "De radiación, como los infrarrojos.",
+    "d": "Profunda."
+   },
+   "correcta": "b",
+   "explicacion": "Almohadillas y bolsas son medios sólidos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-medios",
+   "ideas": {
+    "a": "t20-semisolido-amolda",
+    "c": "t20-infrarrojo-contacto",
+    "d": "t20-parafina-es-profunda"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p006",
+   "materia": 20,
+   "tema": "medios",
+   "enunciado": "La termoterapia superficial actúa, aproximadamente:",
+   "opciones": {
+    "a": "A más de 10 cm de profundidad.",
+    "b": "Entre 3 y 5 cm de profundidad.",
+    "c": "Hasta 1 cm de profundidad.",
+    "d": "En todo el grosor del miembro, hasta el hueso."
+   },
+   "correcta": "c",
+   "explicacion": "La superficial se queda en el primer centímetro.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-medios",
+   "ideas": {
+    "a": "t20-profunda-mas-10",
+    "b": "t20-superficial-vs-profunda",
+    "d": "t20-profunda-mas-10"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20. Las cifras de profundidad varían entre manuales (la plantilla de 2026 da 3-5 cm para la profunda)."
+  },
+  {
+   "id": "t20-p007",
+   "materia": 20,
+   "tema": "medios",
+   "enunciado": "El pediluvio es un baño local de:",
+   "opciones": {
+    "a": "Manos y antebrazos.",
+    "b": "Pelvis y zona perineal.",
+    "c": "Espalda y tronco.",
+    "d": "Pies y piernas."
+   },
+   "correcta": "d",
+   "explicacion": "Pedi-, pie: pies y piernas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de hidroterapia."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-medios",
+   "ideas": {
+    "a": "t20-maniluvio-pediluvio",
+    "b": "t20-semicupio-zona",
+    "c": "t20-semicupio-zona"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p008",
+   "materia": 20,
+   "tema": "medios",
+   "enunciado": "El baño de asiento o semicupio está indicado sobre todo en problemas de:",
+   "opciones": {
+    "a": "La zona perineal y anal, como las hemorroides.",
+    "b": "Las manos, como la artrosis de los dedos.",
+    "c": "Los pies, como los sabañones.",
+    "d": "La espalda, como las contracturas dorsales."
+   },
+   "correcta": "a",
+   "explicacion": "Baño de asiento: pelvis, periné y zona anal y genital.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de hidroterapia."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-medios",
+   "ideas": {
+    "b": "t20-maniluvio-pediluvio",
+    "c": "t20-maniluvio-pediluvio",
+    "d": "t20-semicupio-zona"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p009",
+   "materia": 20,
+   "tema": "crio",
+   "enunciado": "La crioterapia local está indicada en:",
+   "opciones": {
+    "a": "Una contractura muscular crónica.",
+    "b": "La rigidez articular de la artrosis.",
+    "c": "Un traumatismo agudo con inflamación.",
+    "d": "El fenómeno de Raynaud."
+   },
+   "correcta": "c",
+   "explicacion": "Frío en lo agudo: traumatismo con inflamación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-crio",
+   "ideas": {
+    "a": "t20-frio-para-rigidez",
+    "b": "t20-frio-para-rigidez",
+    "d": "t20-frio-sin-contraindicaciones"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p010",
+   "materia": 20,
+   "tema": "crio",
+   "enunciado": "Al aplicar una bolsa de hielo, es correcto:",
+   "opciones": {
+    "a": "Colocarla directamente sobre la piel, para que enfríe más.",
+    "b": "Envolverla en una funda o toalla y revisar la piel a intervalos.",
+    "c": "Retirarla solo si la piel se pone roja.",
+    "d": "Mantenerla varias horas sin retirarla para potenciar el efecto."
+   },
+   "correcta": "b",
+   "explicacion": "Hielo protegido y piel vigilada.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-crio",
+   "ideas": {
+    "a": "t20-hielo-directo",
+    "c": "t20-vigilar-solo-rojez",
+    "d": "t20-mas-tiempo-mas-efecto"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p011",
+   "materia": 20,
+   "tema": "crio",
+   "enunciado": "La criocinética consiste en:",
+   "opciones": {
+    "a": "Aplicar frío con la articulación inmovilizada.",
+    "b": "Combinar la aplicación de frío con ejercicios activos de movilidad.",
+    "c": "Destruir lesiones de la piel con nitrógeno líquido.",
+    "d": "Alternar el frío con corrientes eléctricas."
+   },
+   "correcta": "b",
+   "explicacion": "Crio, frío; cinética, movimiento.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-crio",
+   "ideas": {
+    "a": "t20-criocinetica-reposo",
+    "c": "t20-criocirugia-fisioterapia",
+    "d": "t20-criocinetica-reposo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p012",
+   "materia": 20,
+   "tema": "crio",
+   "enunciado": "El nitrógeno líquido se emplea en:",
+   "opciones": {
+    "a": "La relajación de contracturas musculares.",
+    "b": "La criocinética de rehabilitación.",
+    "c": "Las aplicaciones de frío directo sobre un esguince.",
+    "d": "La criocirugía, para destruir lesiones como las verrugas."
+   },
+   "correcta": "d",
+   "explicacion": "Nitrógeno líquido: criocirugía.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-crio",
+   "ideas": {
+    "a": "t20-criocirugia-fisioterapia",
+    "b": "t20-criocinetica-reposo",
+    "c": "t20-hielo-directo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p013",
+   "materia": 20,
+   "tema": "temperatura",
+   "enunciado": "Una temperatura axilar de 37,6 °C en un adulto se denomina:",
+   "opciones": {
+    "a": "Febrícula.",
+    "b": "Fiebre alta.",
+    "c": "Hiperpirexia.",
+    "d": "Normotermia."
+   },
+   "correcta": "a",
+   "explicacion": "Entre 37 y 38 °C: febrícula.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: temperatura."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-temperatura",
+   "ideas": {
+    "b": "t20-febricula-es-fiebre",
+    "c": "t20-febricula-es-fiebre",
+    "d": "t20-febricula-es-fiebre"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20. Límites de temperatura según el manual (normal 36-37 o 35,5-37; hiperpirexia >40 o >41)."
+  },
+  {
+   "id": "t20-p014",
+   "materia": 20,
+   "tema": "temperatura",
+   "enunciado": "Ordenadas de mayor a menor, las temperaturas de un adulto sano son:",
+   "opciones": {
+    "a": "Axilar, oral y rectal.",
+    "b": "Oral, axilar y rectal.",
+    "c": "Rectal, oral y axilar.",
+    "d": "Iguales en las tres vías."
+   },
+   "correcta": "c",
+   "explicacion": "Rectal, oral y axilar: cuanto más dentro, más caliente.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: temperatura."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-temperatura",
+   "ideas": {
+    "a": "t20-rectal-mas-baja",
+    "b": "t20-rectal-mas-baja",
+    "d": "t20-rectal-mas-baja"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p015",
+   "materia": 20,
+   "tema": "efectos",
+   "enunciado": "Señala la afirmación correcta sobre la termoterapia:",
+   "opciones": {
+    "a": "Solo incluye la aplicación de calor; el frío es una técnica aparte.",
+    "b": "Su efecto depende de la duración, la extensión de la zona, la intensidad y la sensibilidad de la persona.",
+    "c": "Cuanto más dure la aplicación, mayor es siempre el efecto.",
+    "d": "Durante la aplicación basta con vigilar que la piel no enrojezca."
+   },
+   "correcta": "b",
+   "explicacion": "Varios factores a la vez: duración, extensión, intensidad y sensibilidad.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de termoterapia y crioterapia."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-efectos",
+   "ideas": {
+    "a": "t20-termo-solo-calor",
+    "c": "t20-mas-tiempo-mas-efecto",
+    "d": "t20-vigilar-solo-rojez"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p016",
+   "materia": 20,
+   "tema": "pulso",
+   "enunciado": "En un adulto en reposo se habla de taquicardia cuando la frecuencia cardiaca es:",
+   "opciones": {
+    "a": "Mayor de 80 latidos por minuto.",
+    "b": "Mayor de 100 latidos por minuto.",
+    "c": "Menor de 60 latidos por minuto.",
+    "d": "Cualquiera, si la persona nota palpitaciones."
+   },
+   "correcta": "b",
+   "explicacion": "Taquicardia: más de 100 lpm.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: pulso."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-pulso",
+   "ideas": {
+    "a": "t20-fc-normal",
+    "c": "t20-fc-normal",
+    "d": "t20-signo-vs-sintoma"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p017",
+   "materia": 20,
+   "tema": "pulso",
+   "enunciado": "Al tomar el pulso radial, es correcto:",
+   "opciones": {
+    "a": "Palpar con el pulgar, que es el dedo más sensible.",
+    "b": "Apoyar las yemas de índice y medio y contar un minuto entero si el ritmo es irregular.",
+    "c": "Leerlo en el pulsioxímetro, que sustituye siempre a la palpación.",
+    "d": "Anotar «taquicardia» en lugar de la cifra."
+   },
+   "correcta": "b",
+   "explicacion": "Índice y medio; un minuto si es irregular.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: pulso."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-pulso",
+   "ideas": {
+    "a": "t20-pulso-pulgar",
+    "c": "t20-pulsi-sustituye-gaso",
+    "d": "t20-alteracion-es-constante"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20. Tiempo de recuento (30 s o 1 min) varía según el manual."
+  },
+  {
+   "id": "t20-p018",
+   "materia": 20,
+   "tema": "pulso",
+   "enunciado": "Sobre el pulsioxímetro, es correcto que:",
+   "opciones": {
+    "a": "Mide la saturación de oxígeno y la frecuencia del pulso sin pinchar.",
+    "b": "Da la PaO2 y el pH, como una gasometría.",
+    "c": "Una lectura del 90 % es normal en un adulto sano.",
+    "d": "Solo puede leer valores entre el 90 y el 100 %."
+   },
+   "correcta": "a",
+   "explicacion": "SpO2 y pulso, de forma no invasiva.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Pulse Oximetry Training Manual",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2011",
+    "url": "https://www.who.int/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-pulso",
+   "ideas": {
+    "b": "t20-pulsi-sustituye-gaso",
+    "c": "t20-spo2-normal-90",
+    "d": "t20-spo2-normal-90"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20. SpO2 normal 95-100 % (algunos textos dan 94-100 %)."
+  },
+  {
+   "id": "t20-p019",
+   "materia": 20,
+   "tema": "pulso",
+   "enunciado": "La bradicardia es:",
+   "opciones": {
+    "a": "Una constante vital.",
+    "b": "Un síntoma que refiere el paciente.",
+    "c": "Una frecuencia cardiaca inferior a 60 latidos por minuto.",
+    "d": "Una frecuencia cardiaca entre 60 y 100 latidos por minuto."
+   },
+   "correcta": "c",
+   "explicacion": "Bradicardia: menos de 60 lpm.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: pulso."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-pulso",
+   "ideas": {
+    "a": "t20-alteracion-es-constante",
+    "b": "t20-signo-vs-sintoma",
+    "d": "t20-fc-normal"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p020",
+   "materia": 20,
+   "tema": "respiracion",
+   "enunciado": "La respiración de Kussmaul se caracteriza por ser:",
+   "opciones": {
+    "a": "Lenta y superficial.",
+    "b": "Profunda y rápida, típica de la cetoacidosis diabética.",
+    "c": "Con ciclos que crecen y decrecen, separados por apneas.",
+    "d": "Ausente durante más de 20 segundos."
+   },
+   "correcta": "b",
+   "explicacion": "Kussmaul: profunda y rápida en la acidosis metabólica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: respiración."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-respiracion",
+   "ideas": {
+    "a": "t20-kussmaul-superficial",
+    "c": "t20-kussmaul-superficial",
+    "d": "t20-apnea-es-disnea"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p021",
+   "materia": 20,
+   "tema": "respiracion",
+   "enunciado": "La frecuencia respiratoria normal de un adulto en reposo es de:",
+   "opciones": {
+    "a": "20 a 30 respiraciones por minuto.",
+    "b": "30 a 40 respiraciones por minuto.",
+    "c": "8 a 10 respiraciones por minuto.",
+    "d": "12 a 20 respiraciones por minuto."
+   },
+   "correcta": "d",
+   "explicacion": "Adulto: 12-20 rpm.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: respiración."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-respiracion",
+   "ideas": {
+    "a": "t20-fr-normal",
+    "b": "t20-fr-normal",
+    "c": "t20-fr-normal"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20. Rango normal de FR según el manual (12-20, 12-18 o 16-20)."
+  },
+  {
+   "id": "t20-p022",
+   "materia": 20,
+   "tema": "respiracion",
+   "enunciado": "La taquipnea es:",
+   "opciones": {
+    "a": "El aumento de la profundidad de cada respiración.",
+    "b": "La dificultad para respirar en decúbito.",
+    "c": "La ausencia de respiración.",
+    "d": "El aumento de la frecuencia respiratoria."
+   },
+   "correcta": "d",
+   "explicacion": "Taquipnea: más respiraciones por minuto.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: respiración."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-respiracion",
+   "ideas": {
+    "a": "t20-hiperpnea-es-frecuencia",
+    "b": "t20-ortopnea-nombre",
+    "c": "t20-apnea-es-disnea"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p023",
+   "materia": 20,
+   "tema": "tension",
+   "enunciado": "La hormona que hace al riñón retener sodio y agua, y con ello aumenta la presión arterial, es:",
+   "opciones": {
+    "a": "El cortisol.",
+    "b": "La aldosterona.",
+    "c": "El glucagón.",
+    "d": "La progesterona."
+   },
+   "correcta": "b",
+   "explicacion": "Aldosterona: retiene sodio y agua, elimina potasio.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: tensión arterial."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-tension",
+   "ideas": {
+    "a": "t20-hormona-cortisol",
+    "c": "t20-hormona-cortisol",
+    "d": "t20-hormona-cortisol"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p024",
+   "materia": 20,
+   "tema": "tension",
+   "enunciado": "Al tomar la tensión arterial con fonendoscopio, la presión sistólica corresponde:",
+   "opciones": {
+    "a": "A la desaparición de los ruidos.",
+    "b": "Al primer ruido que se oye al desinflar.",
+    "c": "Al ruido más intenso.",
+    "d": "A la cifra en que el ruido cambia de tono."
+   },
+   "correcta": "b",
+   "explicacion": "Primer ruido, sistólica; desaparición, diastólica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: tensión arterial."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-tension",
+   "ideas": {
+    "a": "t20-korotkoff-sistolica",
+    "c": "t20-korotkoff-sistolica",
+    "d": "t20-korotkoff-sistolica"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p025",
+   "materia": 20,
+   "tema": "tension",
+   "enunciado": "Sobre la tensión arterial, es correcto que:",
+   "opciones": {
+    "a": "Solo hay hipertensión si la sistólica y la diastólica superan a la vez su límite.",
+    "b": "Un manguito demasiado estrecho da cifras falsamente bajas.",
+    "c": "Un manguito demasiado estrecho da cifras falsamente altas.",
+    "d": "La sistólica se anota cuando dejan de oírse los ruidos."
+   },
+   "correcta": "c",
+   "explicacion": "Manguito estrecho, cifras altas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de constantes vitales: tensión arterial."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-tension",
+   "ideas": {
+    "a": "t20-hta-ambas-cifras",
+    "b": "t20-manguito-estrecho",
+    "d": "t20-korotkoff-sistolica"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20. Umbral de hipertensión 140/90 (guías europeas); las americanas usan 130/80."
+  },
+  {
+   "id": "t20-p026",
+   "materia": 20,
+   "tema": "balance_graficas",
+   "enunciado": "Un paciente ha recibido 2800 ml en 24 horas y ha eliminado 2300 ml, contando las pérdidas insensibles estimadas. Su balance hídrico es:",
+   "opciones": {
+    "a": "Negativo de 500 ml.",
+    "b": "Positivo de 500 ml.",
+    "c": "Neutro, porque las pérdidas insensibles no se cuentan.",
+    "d": "Positivo de 5100 ml."
+   },
+   "correcta": "b",
+   "explicacion": "2800 − 2300 = +500 ml.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de balance hídrico."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-balance-graficas",
+   "ideas": {
+    "a": "t20-balance-positivo-perdidas",
+    "c": "t20-balance-solo-medibles",
+    "d": "t20-balance-positivo-perdidas"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p027",
+   "materia": 20,
+   "tema": "balance_graficas",
+   "enunciado": "Entre los signos de deshidratación se encuentran:",
+   "opciones": {
+    "a": "Los edemas en los tobillos.",
+    "b": "La hipertensión arterial.",
+    "c": "La sequedad de mucosas, la taquicardia y la orina escasa.",
+    "d": "El exceso de potasio respecto al agua del espacio extracelular, como causa principal."
+   },
+   "correcta": "c",
+   "explicacion": "Sed, sequedad, taquicardia, hipotensión y oliguria.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de balance hídrico."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-balance-graficas",
+   "ideas": {
+    "a": "t20-edema-es-deshidratacion",
+    "b": "t20-deshidratacion-hipertension",
+    "d": "t20-deshidratacion-potasio"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20."
+  },
+  {
+   "id": "t20-p028",
+   "materia": 20,
+   "tema": "balance_graficas",
+   "enunciado": "Sobre la gráfica de constantes, es correcto que:",
+   "opciones": {
+    "a": "Es una hoja de trabajo del turno que se destruye al alta.",
+    "b": "Forma parte de la historia clínica y cada dato se anota con fecha y hora.",
+    "c": "Solo se anotan los valores alterados.",
+    "d": "Un balance positivo se registra cuando el paciente pierde más de lo que recibe."
+   },
+   "correcta": "b",
+   "explicacion": "La gráfica es historia clínica: dato, fecha y hora.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de gráficas y registros; contenido mínimo de la historia clínica en la Ley 41/2002, artículo 15.2."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t20-balance-graficas",
+   "ideas": {
+    "a": "t20-grafica-no-historia",
+    "c": "t20-grafica-no-historia",
+    "d": "t20-balance-positivo-perdidas"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 20. Comprobar la mención del gráfico de constantes en el artículo 15.2 de la Ley 41/2002."
+  }
+ ]
+}

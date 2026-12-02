@@ -1,0 +1,312 @@
+{
+ "lecciones": [
+  {
+   "id": "t12-p001",
+   "huella": null,
+   "porque": "Henderson concibe la enfermería como ayuda para cubrir las necesidades básicas y busca que la persona recupere su independencia cuanto antes.",
+   "descartes": {
+    "a": "Orem se centra en el autocuidado.",
+    "b": "Roy se centra en la adaptación.",
+    "d": "Nightingale se centra en el entorno."
+   },
+   "truco": "Henderson: independencia cuanto antes."
+  },
+  {
+   "id": "t12-p002",
+   "huella": null,
+   "porque": "Marjory Gordon propuso los 11 patrones funcionales de salud para la valoración.",
+   "descartes": {
+    "a": "Henderson describe 14 necesidades básicas.",
+    "c": "Maslow es el psicólogo de la pirámide de necesidades.",
+    "d": "Orem es la autora del autocuidado."
+   },
+   "truco": "Gordon, 11; Henderson, 14."
+  },
+  {
+   "id": "t12-p003",
+   "huella": null,
+   "porque": "Nightingale centró los cuidados en el entorno: ventilación, luz, limpieza, silencio y alimentación.",
+   "descartes": {
+    "b": "Henderson se centra en las necesidades básicas.",
+    "c": "Roy se centra en la adaptación.",
+    "d": "Peplau se centra en la relación interpersonal."
+   },
+   "truco": "Nightingale: entorno."
+  },
+  {
+   "id": "t12-p004",
+   "huella": null,
+   "porque": "Orem centra su teoría en el autocuidado y en los déficits de autocuidado.",
+   "descartes": {
+    "b": "Las 14 necesidades son de Henderson.",
+    "c": "La adaptación es de Roy.",
+    "d": "El entorno es de Nightingale."
+   },
+   "truco": "Orem: autocuidado."
+  },
+  {
+   "id": "t12-p005",
+   "huella": null,
+   "porque": "De la base a la cima: fisiológicas, seguridad, afiliación, reconocimiento y autorrealización.",
+   "descartes": {
+    "a": "La afiliación va antes que el reconocimiento.",
+    "b": "La seguridad va justo después de las fisiológicas.",
+    "d": "Ese es el orden descendente, de la cima a la base."
+   },
+   "truco": "Fi-Se-A-Re-Au."
+  },
+  {
+   "id": "t12-p006",
+   "huella": null,
+   "porque": "La higiene y la integridad de la piel son una de las 14 necesidades básicas de Henderson.",
+   "descartes": {
+    "b": "Para Henderson es una necesidad básica, no un extra.",
+    "c": "Henderson no tiene patrones: los 11 patrones son de Gordon.",
+    "d": "La autorrealización es un nivel de Maslow, no una necesidad de Henderson."
+   },
+   "truco": "Henderson: la higiene es necesidad básica."
+  },
+  {
+   "id": "t12-p007",
+   "huella": null,
+   "porque": "Henderson describe 14 necesidades básicas.",
+   "descartes": {
+    "a": "Once son los patrones funcionales de Gordon.",
+    "c": "Cinco son los niveles de la pirámide de Maslow.",
+    "d": "Son catorce."
+   },
+   "truco": "5-11-14: Maslow, Gordon, Henderson."
+  },
+  {
+   "id": "t12-p008",
+   "huella": null,
+   "porque": "El autocuidado lo realiza la propia persona para mantener su vida, su salud y su bienestar.",
+   "descartes": {
+    "a": "Esos son cuidados básicos prestados por el personal.",
+    "b": "No depende de la unidad, sino de quién cuida.",
+    "d": "Si los presta otra persona, aunque sea de la familia, no son autocuidados."
+   },
+   "truco": "Auto = yo mismo."
+  },
+  {
+   "id": "t12-p009",
+   "huella": null,
+   "porque": "Valoración, diagnóstico, planificación, ejecución y evaluación, en ese orden.",
+   "descartes": {
+    "a": "Sin valoración no se puede diagnosticar: va primero.",
+    "c": "Hay que diagnosticar antes de planificar.",
+    "d": "La prevención no es una etapa del PAE."
+   },
+   "truco": "Valorar, diagnosticar, planificar, ejecutar, evaluar."
+  },
+  {
+   "id": "t12-p010",
+   "huella": null,
+   "porque": "La valoración, la recogida de datos, es la primera etapa.",
+   "descartes": {
+    "a": "El diagnóstico necesita antes los datos de la valoración.",
+    "b": "Solo se planifica sobre problemas ya diagnosticados.",
+    "c": "El análisis no es una etapa del PAE."
+   },
+   "truco": "Sin datos no hay nada: primero valorar."
+  },
+  {
+   "id": "t12-p011",
+   "huella": null,
+   "porque": "El TCAE observa y recoge datos para la valoración y presta los cuidados que le corresponden en la ejecución.",
+   "descartes": {
+    "a": "Los diagnósticos de enfermería los formula la enfermera.",
+    "c": "Planificar corresponde a la enfermera.",
+    "d": "La evaluación la dirige la enfermera, aunque el TCAE aporte observaciones."
+   },
+   "truco": "TCAE: observa y ejecuta."
+  },
+  {
+   "id": "t12-p012",
+   "huella": null,
+   "porque": "El equipo comparte un objetivo, coordina el trabajo y sus miembros se complementan.",
+   "descartes": {
+    "a": "Compartir espacio no convierte a un grupo en equipo.",
+    "c": "Tener jefe no basta para ser equipo.",
+    "d": "Un equipo suele reunir profesiones distintas que se complementan."
+   },
+   "truco": "Equipo = objetivo común + coordinación."
+  },
+  {
+   "id": "t12-p013",
+   "huella": null,
+   "porque": "En el trabajo interdisciplinar las disciplinas se integran y fijan objetivos comunes.",
+   "descartes": {
+    "b": "Trabajar por separado es justo lo contrario.",
+    "c": "Varias disciplinas siempre; una sola sería unidisciplinar.",
+    "d": "Integrarse exige más coordinación, no menos."
+   },
+   "truco": "Multi = varios juntos; inter = varios integrados."
+  },
+  {
+   "id": "t12-p014",
+   "huella": null,
+   "porque": "El consenso es un acuerdo alcanzado por diálogo que todos aceptan y apoyan.",
+   "descartes": {
+    "a": "Votar por mayoría deja a una parte sin asumir la decisión.",
+    "b": "Si decide el jefe no hay acuerdo del grupo.",
+    "d": "El consenso nace del diálogo, no de saltárselo."
+   },
+   "truco": "Consenso: todos lo hacen suyo."
+  },
+  {
+   "id": "t12-p015",
+   "huella": null,
+   "porque": "La motivación nace de dentro; la incentivación viene de fuera y puede reforzarla.",
+   "descartes": {
+    "a": "Los incentivos pueden ser económicos o no, y no sustituyen a la motivación.",
+    "b": "Los conflictos aparecen en todo equipo; lo importante es gestionarlos.",
+    "d": "Un equipo motivado rinde y aprende más."
+   },
+   "truco": "Motivación, de dentro; incentivo, de fuera."
+  },
+  {
+   "id": "t12-p016",
+   "huella": null,
+   "porque": "La integración pasa por fases, y el conflicto es una de ellas antes de la normalización.",
+   "descartes": {
+    "a": "Los conflictos existen en todo equipo; el maduro los gestiona.",
+    "b": "Integrarse lleva tiempo y pasa por fases.",
+    "d": "La participación favorece la integración."
+   },
+   "truco": "Formación, conflicto, normalización, rendimiento."
+  },
+  {
+   "id": "t12-p017",
+   "huella": null,
+   "porque": "La asertividad es expresar lo que se piensa y defender los derechos propios respetando los ajenos.",
+   "descartes": {
+    "a": "Eso es el estilo agresivo.",
+    "b": "Eso es el estilo pasivo.",
+    "d": "Callar el desacuerdo es pasividad."
+   },
+   "truco": "Pasivo cede, agresivo pisa, asertivo dice y respeta."
+  },
+  {
+   "id": "t12-p018",
+   "huella": null,
+   "porque": "La empatía es comprender al otro y hacérselo notar, sin perder la propia perspectiva.",
+   "descartes": {
+    "a": "Quedarse atrapado en la emoción impide ayudar.",
+    "c": "Se puede comprender sin estar de acuerdo.",
+    "d": "La lástima es compasión, no empatía."
+   },
+   "truco": "Te entiendo y te lo hago saber."
+  },
+  {
+   "id": "t12-p019",
+   "huella": null,
+   "porque": "Parafrasear demuestra atención y comprueba la comprensión.",
+   "descartes": {
+    "a": "Escuchar activamente se nota: mirada, gestos y respuesta.",
+    "b": "Pensar la respuesta impide atender a lo que se dice.",
+    "c": "Interrumpir corta al paciente."
+   },
+   "truco": "Se escucha y se nota."
+  },
+  {
+   "id": "t12-p020",
+   "huella": null,
+   "porque": "La relación de ayuda necesita a la vez empatía, respeto, calidez, confianza y buena comunicación.",
+   "descartes": {
+    "a": "Son necesarias, pero no son las únicas.",
+    "b": "Son necesarias, pero no son las únicas.",
+    "c": "Es necesaria, pero no es la única."
+   },
+   "truco": "Todas las cualidades suman."
+  },
+  {
+   "id": "t12-p021",
+   "huella": null,
+   "porque": "Lo no verbal transmite emociones y actitudes; si choca con las palabras, se le cree más.",
+   "descartes": {
+    "b": "Lo no verbal pesa tanto o más que las palabras.",
+    "c": "Es importante a cualquier edad.",
+    "d": "Influye y forma parte de la respuesta del receptor."
+   },
+   "truco": "Se comunica con todo el cuerpo."
+  },
+  {
+   "id": "t12-p022",
+   "huella": null,
+   "porque": "La retroalimentación es la respuesta del receptor que cierra el circuito.",
+   "descartes": {
+    "a": "Eso es el canal.",
+    "b": "Eso es el código.",
+    "d": "Eso es el ruido."
+   },
+   "truco": "Sin vuelta no hay comunicación completa."
+  },
+  {
+   "id": "t12-p023",
+   "huella": null,
+   "porque": "La atención primaria se presta en centros de salud y consultorios y es la puerta de entrada al sistema.",
+   "descartes": {
+    "a": "El hospital es atención especializada.",
+    "b": "Los centros de especialidades son atención especializada.",
+    "d": "Las urgencias del hospital son especializada."
+   },
+   "truco": "Primaria: centro de salud."
+  },
+  {
+   "id": "t12-p024",
+   "huella": null,
+   "porque": "La continuidad se apoya en herramientas de coordinación: informe de alta, interconsulta, historia compartida y comunicación entre profesionales.",
+   "descartes": {
+    "a": "Trabajar por separado rompe la continuidad.",
+    "c": "El alta traslada la atención a primaria, no la cierra.",
+    "d": "Precisamente se busca que no tenga que repetirla."
+   },
+   "truco": "El alta pasa el testigo."
+  },
+  {
+   "id": "t12-p025",
+   "huella": null,
+   "porque": "En primaria el TCAE prepara consultas y material y colabora en su limpieza, desinfección y esterilización.",
+   "descartes": {
+    "a": "Diagnosticar no es función del TCAE.",
+    "b": "Prescribir no es función del TCAE.",
+    "c": "El TCAE trabaja también en atención primaria."
+   },
+   "truco": "Consulta lista, material listo."
+  },
+  {
+   "id": "t12-p026",
+   "huella": null,
+   "porque": "El ingreso suele traer pérdida de intimidad y sensación de ser un número.",
+   "descartes": {
+    "a": "Cualquier ingreso puede generar ansiedad e incertidumbre.",
+    "c": "El dolor es físico; el temario pregunta por lo psicosocial.",
+    "d": "Al ingresar la autonomía suele disminuir."
+   },
+   "truco": "Ingresa una persona."
+  },
+  {
+   "id": "t12-p027",
+   "huella": null,
+   "porque": "La acogida, el trato por el nombre y la información reducen la ansiedad y favorecen la adaptación.",
+   "descartes": {
+    "a": "Llamarle por un número despersonaliza.",
+    "b": "La falta de información aumenta la ansiedad.",
+    "d": "Responder sus dudas forma parte del cuidado."
+   },
+   "truco": "Nombre, presentación y explicación."
+  },
+  {
+   "id": "t12-p028",
+   "huella": null,
+   "porque": "El estrés es una respuesta de adaptación: moderado ayuda, intenso o mantenido perjudica.",
+   "descartes": {
+    "a": "En dosis moderadas ayuda a rendir.",
+    "b": "Se controla organizando el trabajo y con técnicas de relajación, no evitando las tareas.",
+    "d": "Hay técnicas eficaces para controlarlo."
+   },
+   "truco": "Un poco empuja; mucho y mantenido rompe."
+  }
+ ]
+}

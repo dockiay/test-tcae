@@ -1,0 +1,411 @@
+{
+ "lecciones": [
+  {
+   "id": "t9-p001",
+   "huella": null,
+   "porque": "La definición de la OMS es positiva: completo bienestar físico, mental y social, no solo ausencia de enfermedad.",
+   "descartes": {
+    "b": "La definición dice expresamente «y no solamente» la ausencia de enfermedad.",
+    "c": "Falta la dimensión social.",
+    "d": "La definición no habla de asistencia sanitaria, y además el sistema sanitario es el determinante que menos influye."
+   },
+   "truco": "Salud OMS = físico + mental + social."
+  },
+  {
+   "id": "t9-p002",
+   "huella": null,
+   "porque": "En 1946 se firmó la Constitución de la OMS en la Conferencia Sanitaria Internacional de Nueva York. Entró en vigor el 7 de abril de 1948.",
+   "descartes": {
+    "a": "Empezó a funcionar en 1948, al entrar en vigor su Constitución.",
+    "c": "La Carta de Ottawa es de 1986.",
+    "d": "Alma-Ata es de 1978."
+   },
+   "truco": "Se firma en el 46, nace en el 48."
+  },
+  {
+   "id": "t9-p003",
+   "huella": null,
+   "porque": "El estilo de vida es el determinante que más influye en la salud según Lalonde; el sistema sanitario es el que menos influye y el que más gasto recibe.",
+   "descartes": {
+    "a": "Es el que menos influye, aunque reciba más recursos.",
+    "b": "La biología cuenta, pero pesa menos que los hábitos.",
+    "d": "El medio ambiente influye, pero menos que el estilo de vida."
+   },
+   "truco": "Lalonde: lo que haces pesa más que el hospital."
+  },
+  {
+   "id": "t9-p004",
+   "huella": null,
+   "porque": "La OMS es la agencia de Naciones Unidas para la salud: coordina y busca unificar criterios y estrategias, sin gestionar la sanidad de cada país.",
+   "descartes": {
+    "b": "Cada Estado organiza su sanidad; la OMS recomienda y coordina.",
+    "c": "Es de Naciones Unidas, no de la Unión Europea.",
+    "d": "Su Constitución se firmó en 1946, pero empezó a funcionar en 1948."
+   },
+   "truco": "La OMS coordina; no gobierna."
+  },
+  {
+   "id": "t9-p005",
+   "huella": null,
+   "porque": "El índice de Swaroop es el porcentaje de defunciones de personas de 50 o más años respecto al total de defunciones.",
+   "descartes": {
+    "a": "El corte del índice está en 50 años, no en 65.",
+    "b": "Eso es la tasa bruta de mortalidad, que divide entre la población.",
+    "d": "No es una edad media: es una proporción entre defunciones."
+   },
+   "truco": "Swaroop: muertes de 50 o más entre todas las muertes."
+  },
+  {
+   "id": "t9-p006",
+   "huella": null,
+   "porque": "La mortalidad infantil cuenta las defunciones de menores de un año por cada 1.000 nacidos vivos del mismo año.",
+   "descartes": {
+    "a": "Los menores de cinco años tienen su propio indicador.",
+    "b": "El denominador son los nacidos vivos, no la población total.",
+    "c": "Los primeros 28 días son la mortalidad neonatal."
+   },
+   "truco": "Infantil: menos de 1 año, por 1.000 nacidos vivos."
+  },
+  {
+   "id": "t9-p007",
+   "huella": null,
+   "porque": "Un Swaroop alto significa que casi todas las defunciones son de personas de 50 o más años: buen nivel de salud.",
+   "descartes": {
+    "b": "El índice no cuenta cuántos mueren, sino a qué edad.",
+    "c": "Con mucha mortalidad infantil el índice baja, porque mueren más menores de 50.",
+    "d": "El índice habla de la edad al morir, no de la edad de la población viva."
+   },
+   "truco": "Swaroop alto, salud alta."
+  },
+  {
+   "id": "t9-p008",
+   "huella": null,
+   "porque": "La renta per cápita es un indicador indirecto: no mide la salud, sino una condición económica que influye en ella.",
+   "descartes": {
+    "a": "Los índices antropométricos miden el cuerpo; el SCS no los da como indirectos.",
+    "c": "La mortalidad mide la salud directamente.",
+    "d": "La morbilidad mide la enfermedad de la población: es directa."
+   },
+   "truco": "Indirecto = lo que rodea a la salud."
+  },
+  {
+   "id": "t9-p009",
+   "huella": null,
+   "porque": "La patogenia estudia el mecanismo: cómo una causa produce la enfermedad y cómo evoluciona.",
+   "descartes": {
+    "a": "Las causas son la etiología.",
+    "c": "Eso es la etimología, que no es medicina.",
+    "d": "Los signos y síntomas los estudia la semiología."
+   },
+   "truco": "Etiología, ¿por qué?; patogenia, ¿cómo?"
+  },
+  {
+   "id": "t9-p010",
+   "huella": null,
+   "porque": "La etiología estudia las causas, orígenes o motivos de las enfermedades.",
+   "descartes": {
+    "a": "Eso es la etimología.",
+    "b": "Eso es la semiología.",
+    "c": "Eso es la patogenia."
+   },
+   "truco": "EtIOlogía, causa; etiMOlogía, palabras."
+  },
+  {
+   "id": "t9-p011",
+   "huella": null,
+   "porque": "Un signo es objetivo: se observa o se mide. La fiebre medida con termómetro lo es.",
+   "descartes": {
+    "a": "El dolor solo lo percibe la persona: es síntoma.",
+    "b": "Las náuseas son una sensación: síntoma.",
+    "d": "El cansancio lo refiere la persona: síntoma."
+   },
+   "truco": "Síntoma lo siente el paciente; signo lo ve el sanitario."
+  },
+  {
+   "id": "t9-p012",
+   "huella": null,
+   "porque": "Enfermar afecta a la persona entera, en sus dimensiones física, psicológica y social, y a su familia.",
+   "descartes": {
+    "a": "Hay efectos psicológicos y sociales esperables en cualquiera.",
+    "b": "Son reacciones frecuentes de adaptación, no un trastorno.",
+    "c": "La familia también vive la enfermedad: cuidados, miedo, cambios de rol."
+   },
+   "truco": "Se enferma entero."
+  },
+  {
+   "id": "t9-p013",
+   "huella": null,
+   "porque": "El cribado detecta la enfermedad en fase precoz, sin síntomas: prevención secundaria.",
+   "descartes": {
+    "a": "La primaria evita que la enfermedad aparezca; el cribado la encuentra.",
+    "b": "La terciaria reduce secuelas de una enfermedad ya establecida.",
+    "d": "La promoción no se dirige a una enfermedad concreta."
+   },
+   "truco": "Primaria evita, secundaria encuentra, terciaria repara."
+  },
+  {
+   "id": "t9-p014",
+   "huella": null,
+   "porque": "Los tres cribados poblacionales de cáncer del SNS son mama, cérvix y colorrectal. El de próstata no está.",
+   "descartes": {
+    "a": "Mama sí: mamografía bienal de 50 a 69 años.",
+    "b": "Cérvix sí: mujeres de 25 a 65.",
+    "d": "Colorrectal sí: sangre oculta en heces de 50 a 69."
+   },
+   "truco": "Mama, cuello y colon. Próstata, no."
+  },
+  {
+   "id": "t9-p015",
+   "huella": null,
+   "porque": "La vacuna evita que aparezca la gripe: prevención primaria, sea cual sea la edad.",
+   "descartes": {
+    "b": "La secundaria detecta una enfermedad ya iniciada.",
+    "c": "La terciaria reduce secuelas de una enfermedad establecida.",
+    "d": "La cuaternaria evita el exceso de intervenciones médicas."
+   },
+   "truco": "Vacuna = primaria."
+  },
+  {
+   "id": "t9-p016",
+   "huella": null,
+   "porque": "Reducir secuelas de una enfermedad ya establecida es prevención terciaria.",
+   "descartes": {
+    "a": "La secundaria detecta antes de que haya síntomas; el ictus ya ha ocurrido.",
+    "c": "La primaria actúa antes del ictus.",
+    "d": "La rehabilitación se dirige a una enfermedad concreta: es prevención."
+   },
+   "truco": "Terciaria repara."
+  },
+  {
+   "id": "t9-p017",
+   "huella": null,
+   "porque": "El cribado de mama se ofrece a mujeres de 50 a 69 años con mamografía cada dos años.",
+   "descartes": {
+    "a": "La edad diana empieza a los 50 y el intervalo es de dos años.",
+    "b": "Esa es la población del cribado de cérvix.",
+    "d": "La prueba es la mamografía, no la ecografía."
+   },
+   "truco": "Mama: 50-69, mamografía bienal."
+  },
+  {
+   "id": "t9-p018",
+   "huella": null,
+   "porque": "Para Ottawa, promover la salud es dar a las personas los medios para mejorarla y controlarla mejor.",
+   "descartes": {
+    "a": "Eso es prevención: tiene una enfermedad diana.",
+    "c": "Eso es la atención primaria de Alma-Ata (1978).",
+    "d": "Informar es solo una herramienta; la promoción va más allá."
+   },
+   "truco": "Promover es capacitar."
+  },
+  {
+   "id": "t9-p019",
+   "huella": null,
+   "porque": "En mayores se busca mantener la máxima autonomía posible. Reducirla no es un objetivo.",
+   "descartes": {
+    "b": "Evitar enfermedades sí es objetivo; promoción y prevención van juntas.",
+    "c": "Mejorar la calidad de vida es un objetivo central.",
+    "d": "Fomentar estilos de vida saludables es un objetivo."
+   },
+   "truco": "Con los mayores, más autonomía, nunca menos."
+  },
+  {
+   "id": "t9-p020",
+   "huella": null,
+   "porque": "En el folleto hay un medio entre quien educa y quien recibe el mensaje: es indirecto.",
+   "descartes": {
+    "a": "En la charla hay contacto directo.",
+    "b": "El diálogo es el método directo por excelencia.",
+    "c": "En la clase el educador está presente."
+   },
+   "truco": "Directo = cara a cara; indirecto = papel o pantalla en medio."
+  },
+  {
+   "id": "t9-p021",
+   "huella": null,
+   "porque": "La educación para la salud busca cambios de conducta voluntarios y mantenidos.",
+   "descartes": {
+    "a": "Conocer es un paso, pero no garantiza el cambio.",
+    "b": "Obedecer no es elegir: el cambio debe ser propio.",
+    "c": "La detección precoz es prevención secundaria."
+   },
+   "truco": "EpS: capacitar para cambiar."
+  },
+  {
+   "id": "t9-p022",
+   "huella": null,
+   "porque": "El artículo 1.1 incluye a cónyuges y parejas, actuales o pasadas, aun sin convivencia.",
+   "descartes": {
+    "a": "También incluye exparejas y parejas no casadas.",
+    "b": "No hace falta convivir.",
+    "d": "La LO 1/2004 se centra en la pareja o expareja; la ley de Cantabria es más amplia."
+   },
+   "truco": "Pareja o ex, casados o no, convivan o no."
+  },
+  {
+   "id": "t9-p023",
+   "huella": null,
+   "porque": "El artículo 1.3 incluye la violencia física y psicológica, las agresiones sexuales, amenazas, coacciones y privación de libertad.",
+   "descartes": {
+    "a": "No hace falta lesión física.",
+    "c": "La violencia psicológica está incluida expresamente.",
+    "d": "La ley define la violencia, no exige condena."
+   },
+   "truco": "Física, psicológica, sexual, amenazas, coacciones y privación de libertad."
+  },
+  {
+   "id": "t9-p024",
+   "huella": null,
+   "porque": "La ley de Cantabria cubre la violencia tanto si ocurre en público como en la vida familiar o privada.",
+   "descartes": {
+    "a": "También cubre el ámbito público.",
+    "b": "También cubre el ámbito familiar o privado.",
+    "d": "La ley de Cantabria no exige relación de pareja."
+   },
+   "truco": "En Cantabria: en público y en privado."
+  },
+  {
+   "id": "t9-p025",
+   "huella": null,
+   "porque": "El artículo 15 encarga a los profesionales sanitarios la detección precoz de la violencia de género.",
+   "descartes": {
+    "a": "Investigar no es función sanitaria.",
+    "c": "La atención es integral, no solo física.",
+    "d": "La mediación no es tarea sanitaria y no procede en violencia de género."
+   },
+   "truco": "En sanidad: detectar pronto."
+  },
+  {
+   "id": "t9-p026",
+   "huella": null,
+   "porque": "El artículo 2 habla de un conjunto integral de medidas con varios fines.",
+   "descartes": {
+    "a": "Hay medidas penales, pero también educativas, sanitarias, laborales y sociales.",
+    "c": "La sensibilización es solo uno de los fines.",
+    "d": "La ley no condiciona los derechos a que la víctima denuncie de forma obligatoria."
+   },
+   "truco": "Ley integral: muchos fines a la vez."
+  },
+  {
+   "id": "t9-p027",
+   "huella": null,
+   "porque": "La ley de Cantabria la basa en la pertenencia de la víctima al sexo femenino.",
+   "descartes": {
+    "a": "La etnia no es el fundamento.",
+    "b": "No exige relación de pareja.",
+    "d": "La dependencia es un factor de riesgo, no el fundamento."
+   },
+   "truco": "Género: por ser mujer."
+  },
+  {
+   "id": "t9-p028",
+   "huella": null,
+   "porque": "Se informa y se remite a la propia mujer, con confidencialidad. Informar a la familia por su cuenta no es una función.",
+   "descartes": {
+    "a": "Preguntar a todas es una función expresa.",
+    "b": "Registrar en la historia es una función expresa.",
+    "d": "La confidencialidad es una función expresa."
+   },
+   "truco": "A la mujer, no a la familia."
+  },
+  {
+   "id": "t9-p029",
+   "huella": null,
+   "porque": "El uso repetitivo de urgencias es un indicador de sospecha, junto con la hiperfrecuentación alternada con abandonos.",
+   "descartes": {
+    "a": "Lo sospechoso es alternar periodos de mucho uso con largas ausencias.",
+    "c": "Es al revés: acudir con la pareja cuando antes no lo hacía.",
+    "d": "Lo sospechoso es incumplir citas y tratamientos."
+   },
+   "truco": "Mucho y luego nada; urgencias una y otra vez."
+  },
+  {
+   "id": "t9-p030",
+   "huella": null,
+   "porque": "El retraso en la demanda de asistencia y la incongruencia entre lesión y explicación son indicadores clásicos.",
+   "descartes": {
+    "a": "La gravedad no es lo que define la sospecha.",
+    "b": "Lo sospechoso es la pareja que no la deja sola.",
+    "c": "Lo sospechoso es el retraso."
+   },
+   "truco": "Tarde y sin encajar: sospecha."
+  },
+  {
+   "id": "t9-p031",
+   "huella": null,
+   "porque": "Se pregunta con regularidad a todas las mujeres, como tarea habitual de las actividades preventivas.",
+   "descartes": {
+    "a": "Muchas violencias no dejan lesiones.",
+    "b": "Esperar a que lo cuente deja casos sin detectar.",
+    "c": "Preguntar a la pareja puede poner en peligro a la mujer."
+   },
+   "truco": "Pregunta a todas."
+  },
+  {
+   "id": "t9-p032",
+   "huella": null,
+   "porque": "Es la definición de discriminación indirecta del artículo 6.2.",
+   "descartes": {
+    "a": "La directa trata peor a alguien por su sexo de forma expresa.",
+    "c": "El acoso es un comportamiento contra la dignidad de una persona.",
+    "d": "La acción positiva corrige desigualdades a favor de las mujeres."
+   },
+   "truco": "Indirecta: neutra en la forma, desigual en el efecto."
+  },
+  {
+   "id": "t9-p033",
+   "huella": null,
+   "porque": "El contenido sexual es lo que define el acoso sexual del artículo 7.1.",
+   "descartes": {
+    "a": "El acoso por razón de sexo no tiene contenido sexual.",
+    "b": "No es una práctica neutra: es un comportamiento contra una persona.",
+    "d": "El trato desfavorable por maternidad es discriminación directa, sin contenido sexual."
+   },
+   "truco": "Sexual: contenido sexual."
+  },
+  {
+   "id": "t9-p034",
+   "huella": null,
+   "porque": "La disposición adicional primera fija el margen del 40 al 60 % para cada sexo.",
+   "descartes": {
+    "a": "No hace falta el 50 % exacto.",
+    "b": "El margen es 40-60, no 30-70.",
+    "d": "El criterio es el mismo para los dos sexos."
+   },
+   "truco": "Equilibrada: 40-60."
+  },
+  {
+   "id": "t9-p035",
+   "huella": null,
+   "porque": "El artículo 11 las llama acciones positivas y obliga a los poderes públicos a adoptarlas.",
+   "descartes": {
+    "b": "La ley las permite y las exige mientras exista la desigualdad.",
+    "c": "La discriminación indirecta es un perjuicio, no una medida correctora.",
+    "d": "La composición equilibrada es el reparto 40-60 en órganos y listas."
+   },
+   "truco": "Acción positiva: igualar lo que la realidad desiguala."
+  },
+  {
+   "id": "t9-p036",
+   "huella": null,
+   "porque": "La anemia es la falta de hemoglobina o de glóbulos rojos: baja la hemoglobina y baja el hematocrito.",
+   "descartes": {
+    "a": "La trombocitosis es un exceso de plaquetas.",
+    "c": "La leucemia es un cáncer de los glóbulos blancos.",
+    "d": "La hemocromatosis es una acumulación de hierro."
+   },
+   "truco": "An-emia: falta de sangre roja."
+  },
+  {
+   "id": "t9-p037",
+   "huella": null,
+   "porque": "Diagnosticar es identificar la enfermedad usando todos esos datos.",
+   "descartes": {
+    "a": "La semiología estudia los signos y síntomas, pero no es el acto de identificar la enfermedad.",
+    "b": "La fisiopatología estudia cómo se alteran las funciones del organismo.",
+    "d": "La patogenia estudia el mecanismo de la enfermedad."
+   },
+   "truco": "Señales (semiología) → nombre (diagnóstico)."
+  }
+ ]
+}

@@ -42,6 +42,15 @@ NORMAS = {
     "AMSL": "Acuerdo Marco de salud laboral del Servicio Cántabro de Salud",
     "LAP": "Ley 41/2002, de autonomía del paciente",
     "LVGCAN": "Ley de Cantabria 13/2007, contra la violencia de género",
+    "LOVG": "LO 1/2004, de Medidas de Protección Integral contra la Violencia de Género",
+    "LVMCAN": "Ley de Cantabria 1/2004, integral para la prevención de la violencia contra las mujeres",
+    "LGSS": "Texto refundido de la Ley General de la Seguridad Social (RDL 8/2015)",
+    "RDMMC": "RD 487/1997, manipulación manual de cargas",
+    "RDAB": "RD 664/1997, agentes biológicos",
+    "RDLT": "RD 486/1997, lugares de trabajo",
+    "CP": "Código Penal (LO 10/1995)",
+    "LCC": "Ley 16/2003, de cohesión y calidad del Sistema Nacional de Salud",
+    "LRSC": "Ley 7/2022, de residuos y suelos contaminados",
 }
 # Exámenes oficiales del Servicio Cántabro de Salud con plantilla definitiva publicada.
 EXAMENES = {
