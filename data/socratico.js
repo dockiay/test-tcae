@@ -1109,5 +1109,53 @@ window.SOCRATICO = Object.assign(window.SOCRATICO || {}, { temas: {
     "preguntas": 3
    }
   ]
+ },
+ "29": {
+  "titulo": "Paciente terminal, cuidados paliativos, duelo y post mortem",
+  "fichero": "data/socratico/t29.js",
+  "subdestrezas": [
+   {
+    "id": "t29-terminal",
+    "nombre": "Enfermedad terminal y cuidados paliativos",
+    "objetivo": "Definir la enfermedad terminal (con el pronóstico inferior a seis meses) y decir qué buscan y qué no buscan los cuidados paliativos.",
+    "preguntas": 5
+   },
+   {
+    "id": "t29-cuidados-fisicos",
+    "nombre": "Problemas y cuidados físicos",
+    "objetivo": "Conocer los principales problemas físicos (dolor, anorexia, boca seca) y cómo colabora el TCAE: escalera analgésica, horario fijo, vía subcutánea, comida sin forzar.",
+    "preguntas": 3
+   },
+   {
+    "id": "t29-apoyo-psicologico",
+    "nombre": "Apoyo psicológico y comunicación",
+    "objetivo": "Usar la comunicación verbal, la no verbal y la empatía, saber qué información da el TCAE y de qué depende la forma de aceptar la muerte.",
+    "preguntas": 5
+   },
+   {
+    "id": "t29-kubler-ross",
+    "nombre": "Fases de Kübler-Ross",
+    "objetivo": "Decir en orden las cinco fases (negación, ira, pacto, depresión, aceptación), reconocer cada una por lo que dice el paciente y saber que el orden no es rígido.",
+    "preguntas": 7
+   },
+   {
+    "id": "t29-familia-duelo",
+    "nombre": "Familia, cuidador principal y duelo",
+    "objetivo": "Apoyar al cuidador principal, reconocer la claudicación familiar y distinguir los tipos de duelo y sus manifestaciones.",
+    "preguntas": 4
+   },
+   {
+    "id": "t29-agonia-muerte",
+    "nombre": "Agonía, signos de muerte y términos",
+    "objetivo": "Definir la agonía y sus cuidados, distinguirla de la muerte, conocer los signos de muerte inmediatos y tardíos y los sinónimos de muerte (óbito, éxitus).",
+    "preguntas": 9
+   },
+   {
+    "id": "t29-post-mortem",
+    "nombre": "Cuidados post mortem",
+    "objetivo": "Saber qué es el amortajamiento, cuándo empieza (tras la certificación médica), qué se hace con el cuerpo y los objetos y qué cambia en una muerte judicial.",
+    "preguntas": 6
+   }
+  ]
  }
 } });
