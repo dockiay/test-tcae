@@ -1,7 +1,7 @@
 /* Compañero de estudio: compartir el avance con alguien de confianza y recibir sus ánimos.
    - Quien estudia decide compartir: añade el correo de su compañero y puede dejar de hacerlo cuando
      quiera. Mientras comparte, la web publica un RESUMEN (no el progreso completo) en
-     compartidos/{su uid}: preguntas vistas y dominadas, racha, dominio por materia, preparación y
+     compartidos/{su uid}: preguntas vistas y dominadas, racha, dominio por tema, preparación y
      últimos exámenes. Nunca sus respuestas, sus fallos concretos ni sus preguntas dudosas.
    - El compañero solo puede leer ese resumen y mandar mensajes de ánimo (colección animos).
      Las reglas de firestore.rules impiden que escriba nada en el progreso de quien estudia.
@@ -220,7 +220,7 @@
   }
   function queSeComparte() {
     return h("div", { class: "comparte" },
-      h("p", {}, h("strong", {}, "Verá: "), "preguntas vistas y dominadas, racha, actividad semanal, objetivo diario, dominio por materia, preparación y últimos exámenes. Si has indicado la fecha del examen, también la verá."),
+      h("p", {}, h("strong", {}, "Verá: "), "preguntas vistas y dominadas, racha, actividad semanal, objetivo diario, dominio por tema, preparación y últimos exámenes. Si has indicado la fecha del examen, también la verá."),
       h("p", {}, h("strong", {}, "No verá: "), "qué respondes en cada pregunta, tus fallos concretos ni tus preguntas dudosas. No podrá cambiar nada de tu progreso."),
       h("p", {}, "Podrá mandarte mensajes de ánimo. Puedes dejar de compartir cuando quieras."));
   }
@@ -297,7 +297,7 @@
     return Math.round((obj - hoy) / DIA);
   }
   const TEXTO_CRITERIO = { examenes: `Aprobar ${P.CRITERIOS.examenes} exámenes finales seguidos`, dominio: `Dominar el ${Math.round(P.CRITERIOS.dominioGlobal * 100)} % de las preguntas`,
-    materias: `Ninguna materia por debajo del ${Math.round(P.CRITERIOS.dominioMateria * 100)} %`, repaso: "Tener al día el repaso de fallos" };
+    materias: `Ningún tema por debajo del ${Math.round(P.CRITERIOS.dominioMateria * 100)} %`, repaso: "Tener al día el repaso de fallos" };
 
   function tarjetaAnimo(a) {
     return h("section", { class: "tarjeta animo-recibido", "aria-label": `Mensaje de ánimo de ${a.deNombre}` },
@@ -313,7 +313,7 @@
     return nuevos.length ? h("div", { class: "bloque-companero animos-destacados" }, nuevos.slice(0, 3).map(tarjetaAnimo)) : null;
   }
   // Aviso al llegar un ánimo nuevo (una vez por mensaje y dispositivo), si está en la portada.
-  const AVISADOS = "testB.animosAvisados";
+  const AVISADOS = "tcae.animosAvisados";
   function avisarNuevos() {
     const nuevos = est.recibidos.filter(a => !a.leido);
     if (!nuevos.length || !window.Animo) return;
@@ -397,7 +397,7 @@
         r.objetivo ? h("p", { class: "nota-pie" }, `Objetivo diario: ${r.objetivo} preguntas. Hoy lleva ${(r.dias || {})[claveDia(Date.now())] || 0}.`) : null),
       cabecera("Criterios para el examen"),
       grupo("con-icono", (r.criterios || []).filter(c => TEXTO_CRITERIO[c.id]).map(c => fila({ icono: c.cumple ? "check" : "x", color: c.cumple ? "verde" : "gris", titulo: TEXTO_CRITERIO[c.id], detalle: c.cumple ? "Cumplido" : `${Math.round(c.avance * 100)} %` }))),
-      cabecera("Dominio por materia"),
+      cabecera("Dominio por tema"),
       grupo("con-icono", A.MATERIAS.filter(([n]) => materias[n]).map(([n, nombre]) => {
         const [dom, vis, rep, tot] = materias[n], dominio = tot ? dom / tot : 0;
         return h("div", { class: "fila" },

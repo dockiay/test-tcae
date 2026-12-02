@@ -3,7 +3,7 @@
    Respeta "reducir movimiento" (sin confeti ni contadores animados) y deja silenciar los sonidos. */
 (function () {
   "use strict";
-  const CLAVE = "testB.animo";
+  const CLAVE = "tcae.animo";
   const OBJETIVOS = [10, 20, 30, 50];
   let estado = leer();
 

@@ -1,44 +1,50 @@
-/* Test teórico permiso B. Web estática sin dependencias.
+/* Test TCAE (oposición del Servicio Cántabro de Salud). Web estática sin dependencias.
+   Parte de la app de autoescuela test-dgt.
    Las preguntas vienen de data/preguntas.js (generado por tools/build_data.py). */
 (function () {
   "use strict";
 
   // ---------- Datos fijos ----------
-  // Materias de la prueba común: Reglamento General de Conductores (RD 818/2009), anexo V.B.1.
+  // Temas del temario: Anexo I de la Orden SAL/55/2023 (BOC 30/12/2023). 1 a 8, parte general; 9 a 30, parte específica.
+  // Cada tema: número, nombre corto (propio) y texto literal del BOC. En los datos el número de tema viaja en el campo «materia».
   const MATERIAS = [
-    [1, "Normas de tráfico: señales, prioridad y velocidad", "Las disposiciones legales y reglamentarias en materia de tráfico, circulación de vehículos de motor y seguridad vial, especialmente las que se refieren a la señalización, reglas de prioridad y limitaciones de velocidad."],
-    [2, "Accidentes: factores y causas", "Los accidentes de circulación: factores que intervienen. Causas más frecuentes de los accidentes."],
-    [3, "Atención y actitud con los demás usuarios", "La vigilancia y las actitudes con respecto a los demás usuarios: su importancia. Necesidad de una colaboración entre los usuarios: no molestar, no sorprender, advertir, comprender, prever los movimientos de los demás."],
-    [4, "Percepción, reacción, alcohol, drogas y fatiga", "Las funciones de percepción, de evaluación y de toma de decisiones, principalmente el tiempo de reacción y las modificaciones de los comportamientos del conductor vinculados a los efectos del alcohol, drogas, medicamentos, enfermedades, estados emocionales, fatiga, sueño y otros factores."],
-    [5, "Distancias, frenado y estabilidad", "Los principios relativos al respeto de las distancias de seguridad entre vehículos, a la distancia de frenado y a la estabilidad del vehículo en la vía teniendo en cuenta las diferentes condiciones meteorológicas o ambientales, las características de los distintos tipos y tramos de vía y el estado de la calzada."],
-    [6, "Estado de la calzada, meteorología y túneles", "Los riesgos de la conducción asociados a los diferentes estados de la calzada especialmente cuando varíen en función de las condiciones atmosféricas y de la hora del día o de la noche. La seguridad de la conducción en los túneles."],
-    [7, "La vía: clases y partes", "La vía: clases y partes de la vía. Sus características y disposiciones legales referidas a ella."],
-    [8, "Usuarios vulnerables e inexpertos", "Los riesgos específicos relacionados con la inexperiencia de otros usuarios de la vía y con los usuarios más vulnerables, como por ejemplo los peatones (especialmente los niños, las personas de edad avanzada o discapacitadas, las personas ciegas o sordas), los ciclistas, los conductores de ciclomotores, de motocicletas, de vehículos para personas de movilidad reducida y otros."],
-    [9, "Riesgos según el vehículo y la visibilidad", "Los riesgos inherentes a la circulación y a la conducción de los diversos tipos de vehículos y a las diferentes condiciones de visibilidad de sus conductores."],
-    [10, "Documentación", "Normativa relativa a los documentos administrativos necesarios para circular conduciendo un vehículo de motor: documentos relativos al conductor, al vehículo y, en su caso, a la carga transportada."],
-    [11, "Accidentes: qué hacer y primeros auxilios", "Normas generales sobre el comportamiento que debe adoptar el conductor en caso de accidente (señalizar, alertar) y medidas y primeros auxilios que puede adoptar, si procede, para socorrer a las víctimas de accidentes de circulación."],
-    [12, "Carga y personas transportadas", "Factores y cuestiones de seguridad relativos a la carga del vehículo y a las personas transportadas."],
-    [13, "Al abandonar el vehículo", "Precauciones necesarias al abandonar el vehículo."],
-    [14, "Elementos mecánicos y averías", "Los elementos mecánicos relacionados con la seguridad de la conducción y, en particular, poder detectar los defectos más corrientes que puedan afectar a los sistemas de dirección, suspensión, ruedas, frenos y neumáticos, alumbrado y señalización óptica (luces, indicadores de dirección, catadióptricos) y escape, a los retrovisores, lavaparabrisas y limpiaparabrisas, y a los cinturones de seguridad y las señales acústicas."],
-    [15, "Equipos de seguridad y sistemas para niños", "Los equipos de seguridad de los vehículos, especialmente la utilización de los cinturones de seguridad, reposacabezas y equipos de seguridad destinados a los niños."],
-    [16, "Medio ambiente y conducción eficiente", "La utilización del vehículo en relación con el medio ambiente: uso adecuado de las señales acústicas, conducción económica y ahorro de combustible, limitación de emisiones contaminantes y otras medidas a tener en cuenta por el conductor para evitar la contaminación ambiental."],
+    [1, "Constitución y Estatuto de Autonomía", "Constitución Española de 1978. Estructura. Título Preliminar, Título I De los derechos y deberes fundamentales, Título VIII De la organización territorial del Estado. Ley Orgánica 8/1981, de 30 de diciembre, del Estatuto de Autonomía para Cantabria: Título I De las instituciones de la Comunidad Autónoma de Cantabria y Título II De las competencias de Cantabria."],
+    [2, "Ley General de Sanidad", "Ley 14/1986, de 25 de abril, General de Sanidad: Título preliminar Del derecho a la protección de la salud, Capítulos I y II del Título I De los principios generales del Sistema de Salud y De las actuaciones sanitarias del Sistema de Salud, Título III De la estructura del Sistema Sanitario Público."],
+    [3, "Ordenación Sanitaria de Cantabria", "Ley de Cantabria 7/2002, de 10 de diciembre, de Ordenación Sanitaria de Cantabria: Título I Disposiciones generales, Título II Del sistema sanitario público de Cantabria y Título III De los ciudadanos en el sistema autonómico de salud."],
+    [4, "Estatuto Marco y personal estatutario (I)", "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del Personal Estatutario de los Servicios de Salud y Ley de Cantabria 9/2010, de 23 de diciembre, de Personal Estatutario de Instituciones Sanitarias de la Comunidad Autónoma de Cantabria (I): Disposiciones o normas generales; Clasificación del personal estatutario; Planificación y ordenación del personal; Derechos y deberes; Adquisición y pérdida de la condición de personal estatutario fijo."],
+    [5, "Estatuto Marco y personal estatutario (II)", "Ley 55/2003 y Ley de Cantabria 9/2010 (II): Provisión y selección; Promoción interna; Movilidad del personal; Carrera profesional; Retribuciones; Jornada, permisos y licencias; Situaciones del personal; Régimen disciplinario; Incompatibilidades; Representación, participación y negociación."],
+    [6, "Igualdad de mujeres y hombres", "Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres: Título Preliminar. Título I El principio de igualdad y la tutela contra la discriminación, Título II Políticas públicas para la igualdad, y Capítulo I Criterios de actuación de las Administraciones públicas del Título V El principio de igualdad en el empleo público."],
+    [7, "El Servicio Cántabro de Salud", "El Servicio Cántabro de Salud: Estructura y Competencias. Ley 10/2001, de 28 de diciembre, de Creación del Servicio Cántabro de Salud. Decreto 27/2011, de 31 de marzo, por el que se establece el mapa sanitario de Cantabria."],
+    [8, "Prevención de riesgos laborales", "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales: Capítulo I Objeto, ámbito de aplicación y definiciones, Capítulo II Política en materia de prevención de riesgos para proteger la seguridad y la salud en el trabajo y Capítulo III Derechos y obligaciones. Acuerdo del Consejo de Gobierno por el que se aprueba el Acuerdo Marco en salud laboral y participación de los trabajadores en materia de prevención de riesgos laborales en el Servicio Cántabro de Salud."],
+    [9, "Salud, educación sanitaria y violencia de género", "Salud y enfermedad, influencia del medio físico, social y cultural, efectos generales del hecho de enfermar. Educación sanitaria. Promoción de salud. Prevención de la enfermedad y Educación para la salud. Programas terapéuticos. Promoción de la Igualdad de Género. Prevención y Protección Integral Contra la Violencia de Género."],
+    [10, "Salud laboral", "Salud Laboral. Concepto. Condiciones físico-ambientales del trabajo. Riesgos de naturaleza biológico, químico y físico. Medidas de prevención. Patologías como consecuencia del trabajo: conceptos de enfermedad profesional, accidente de trabajo. Ergonomía: Mecánica corporal. Manipulación manual de cargas. Agresiones a profesionales. Factores de naturaleza psicosocial: Stress, burnout, mobbing."],
+    [11, "Bioética y autonomía del paciente", "Principios fundamentales de bioética: Dilemas éticos. Normas legales de ámbito profesional. El secreto profesional: Concepto y regulación jurídica. Autonomía del paciente y derechos y obligaciones en materia de información y documentación clínica. Ley 41/2002, de 14 de noviembre, Básica Reguladora de la Autonomía del Paciente y de Derechos y Obligaciones en materia de Información y Documentación Clínica: El derecho de información sanitaria; El derecho a la intimidad; El respeto de la autonomía del paciente; La historia clínica. El consentimiento informado. Tarjeta sanitaria. Voluntades Previas."],
+    [12, "Equipo, comunicación y funciones del TCAE", "Trabajo en equipo: Concepto de equipo, equipo multidisciplinar, el proceso de integración, consenso, motivación-incentivación y aprendizaje. Comunicación/Humanización: El proceso de comunicación y estilos de comunicación y relación. Habilidades sociales para la comunicación. La empatía y la escucha activa. Control del estrés. Actividades del Auxiliar de Enfermería en Atención Primaria y Atención Especializada. Coordinación entre niveles asistenciales. Valoración de las necesidades básicas. Concepto de cuidados básicos y auto-cuidados. El hospital y los problemas psico-sociales y de adaptación del paciente hospitalizado."],
+    [13, "Residuos, citostáticos y almacén", "Gestión de residuos sanitarios: Definición, clasificación, transporte, eliminación y tratamiento. Manipulación de Citostáticos. Almacenamiento y control de existencias de un almacén, normativa de conservación y mantenimiento de productos o materiales."],
+    [14, "Seguridad clínica", "Seguridad clínica: identificación de eventos adversos. Evitabilidad e impacto. Sistemas de notificación. Estrategia de Seguridad del Paciente."],
+    [15, "Higiene hospitalaria y esterilización", "Conceptos generales de higiene hospitalaria. Limpieza, desinfección, asepsia y antisepsia. Desinfectantes y antisépticos: Mecanismos de acción. Métodos de limpieza y desinfección de material e instrumental sanitario. Esterilización: Concepto de esterilización. Preparación y tipos de material a esterilizar. Métodos de esterilización según tipo de material. Tipos de controles de esterilización. Control de calidad. Manipulación y conservación del material estéril."],
+    [16, "Infecciones, aislamientos y muestras", "Infecciones Nosocomiales: Definición, cadena epidemiológica de la infección nosocomial, barreras higiénicas, consecuencia de las infecciones nosocomiales. Medidas de aislamiento, descripción y tipos de aislamiento, Precauciones estándar. Precauciones de transmisión aérea, por gotas y por contacto. Muestras biológicas: Concepto y tipos de muestras biológicas. Fase Pre-analítica y Recogida de Muestras. Manipulación, transporte y conservación. Medidas preventivas ante riesgos biológicos. Eliminación de residuos sanitarios."],
+    [17, "Higiene del paciente", "Atención y cuidados del paciente en la necesidad de Higiene: Recién nacido y adulto. Concepto, higiene general y parcial, higiene del paciente, técnica de baño asistido (ducha y bañera), higiene del paciente encamado, zonas que requieren cuidados especiales. Procedimientos para preservar la intimidad al realizar la higiene del paciente. Registro de actividades."],
+    [18, "Movilización y traslados", "Atención y cuidados del paciente en la necesidad de Movilización. Posición anatómica y alineación corporal. Higiene postural. Movilización y deambulación. Movilizaciones del sistema músculo esquelético, factores que afectan la movilidad. Técnicas de ayuda a la deambulación. Procedimientos de preparación para el traslado del paciente. Técnicas de traslado. Uso correcto dispositivos de ayuda. Riesgo de caídas, medidas preventivas. Registro de actividades."],
+    [19, "Úlceras por presión", "Atención y cuidados del paciente con úlceras por presión: Concepto, factores de riesgo. Proceso de formación. Localización. Etiología. Medidas de prevención. Cuidados de la piel. Movilización y cambios posturales."],
+    [20, "Constantes vitales y termoterapia", "Técnicas de aplicación de termoterapia, crioterapia e hidroterapia. Efectos sobre el organismo. Procedimientos y precauciones. Características fisiológicas de las constantes vitales y balance hídrico. Conceptos generales y valores normales. Procedimiento de toma de constantes vitales. Gráficas."],
+    [21, "Oxigenoterapia y eliminación urinaria", "Colaboración en los cuidados del paciente con trastornos cardiorrespiratorios. Métodos de administración de oxígeno y aerosolterapia, precauciones y limpieza del material. Registro de actividades. Atención y cuidados del paciente en relación con la necesidad de Eliminación urinaria. Conceptos generales. Diuresis. Características de la orina. Recogida de muestras. Conocimiento y actividades de colaboración para la realización de los sondajes del aparato urinario."],
+    [22, "Eliminación intestinal y ostomías", "Atención y cuidados del paciente en relación con la necesidad de Eliminación Intestinal. Conceptos generales. Factores que afectan a la defecación. Características de las heces. Recogida de muestras. Enemas: tipos y administración. Conocimiento y actividades de colaboración para la realización de los sondajes digestivo y rectal. Colaboración en los cuidados del paciente con trastornos gastrointestinales. Ostomía. Registro de actividades."],
+    [23, "Alimentación y nutrición", "Atención y cuidados del paciente en la alimentación y nutrición. Conceptos generales. Los alimentos y su clasificación. Nutrientes esenciales. Dietas normales y terapéuticas: concepto y tipos. Normas para una dieta saludable. Higiene y manipulación de alimentos. Vías de alimentación oral y enteral. Técnicas para alimentación del paciente encamado. Manejo de disfagias. Alimentación por sonda gástrica. Colaboración en los cuidados del paciente con trastornos gastrointestinales. Nutrición parenteral y enteral. Principios fundamentales. Registro de actividades."],
+    [24, "Administración de medicación", "Administración de medicación: Normas generales, tipos de medicamentos, vías de administración, precauciones previas, durante y tras la administración. Conservación y almacenaje de los medicamentos. Seguridad clínica relacionada con el proceso de conservación y almacenamiento. Caducidades, gestión de fármacos."],
+    [25, "Exploraciones y cirugía", "Atención y cuidados del paciente en la preparación para una exploración y/o una intervención quirúrgica. Conocimiento y manejo del material empleado. Mantenimiento y reposición del material. Atención en las fases: pre-operatorio, intervención y post-operatorio. Drenajes y catéteres: manipulación y cuidados."],
+    [26, "Urgencias, RCP y primeros auxilios", "Concepto de urgencia/emergencia y prioridad. Reanimación cardio-pulmonar básica, soporte vital básico. Carro de parada: reposición y mantenimiento del material. Primeros auxilios en situaciones: cardiacas, Politraumatizados, quemados, shock, intoxicación, heridas, hemorragias y asfixias."],
+    [27, "El anciano", "Atención y cuidados en el anciano: Concepto de ancianidad, cuidados del anciano, cambios físicos asociados con el envejecimiento. Apoyo a la promoción de la salud y educación sanitaria. Medidas de apoyo a la persona cuidadora del anciano dependiente. Atención al paciente con demencia."],
+    [28, "Salud mental", "Atención y cuidados al paciente de salud mental en los diferentes dispositivos de atención: hospitalización en unidades de agudos, comunidad terapéutica y hospital de día. En el ámbito de atención primaria, rehabilitación psicosocial, atención comunitaria, y visita domiciliaria. Actividades de apoyo a la valoración y educación para la salud del paciente y su familia."],
+    [29, "Paciente terminal y cuidados paliativos", "Atención y cuidados de paciente en situación terminal/cuidados paliativos: Concepto de enfermedad terminal, principales problemas, cuidados físicos y psíquicos al paciente. Apoyo al cuidador principal y familia. Duelo, tipo y manifestaciones, apoyo al cuidador principal y familia. Cuidados post-mortem."],
+    [30, "Gestante, parto y recién nacido", "Atención y cuidados en la salud de la mujer gestante y en el recién nacido sano. Concepto de embarazo, gestación, parto y puerperio. Introducción a la fecundación. Colaboración en la educación sanitaria alimentación, higiene, ejercicio y reposo para las gestantes y puérperas. Planificación Familiar. Atención y cuidados al recién nacido sano. Lactancia materna y artificial. Conceptos generales. Cuidados básicos del recién nacido (higiene general, cordón umbilical, ocular...). Atención a la familia. Fomento de hábitos saludables."],
   ];
-  const NOMBRE_TEMA = {
-    definiciones: "Definiciones", velocidad: "Velocidad", por_donde_circular: "Por dónde circular",
-    carriles_especiales: "Carriles especiales", vias: "Tipos de vías", distancias: "Distancias",
-    adelantamiento: "Adelantamiento y distancia lateral", senales: "Señales", prioridad: "Prioridad",
-    luces: "Luces", parada_estacionamiento: "Parada y estacionamiento", alcohol_drogas: "Alcohol y drogas",
-    documentacion: "Documentación", vehiculo: "Vehículo", seguridad_pasiva: "Seguridad pasiva",
-    primeros_auxilios: "Primeros auxilios", conduccion_eficiente: "Conducción eficiente",
-    infracciones_sanciones: "Infracciones y sanciones", maniobras: "Maniobras", carga: "Carga",
-    senales_verticales: "Señales verticales", marcas_viales: "Marcas viales", permiso_conduccion: "Permiso de conducción", puntos: "Permiso por puntos",
-    seguridad_activa: "Seguridad activa", adas: "Ayudas a la conducción (ADAS)", accidentes: "Accidentes", distintivos_ambientales: "Distintivos ambientales",
-    itv: "ITV", senales_vehiculo: "Señales en los vehículos", accesorios_obligatorios: "Accesorios obligatorios", ciclos: "Ciclos y bicicletas",
-    condiciones_adversas: "Condiciones adversas", conduccion_preventiva: "Conducción preventiva", conduccion_segura: "Conducción segura", distracciones: "Distracciones",
-    factores_riesgo: "Factores de riesgo", transporte_personas: "Transporte de personas", usuarios_vulnerables: "Usuarios vulnerables", alcohol: "Alcohol", drogas: "Drogas", mecanica: "Mecánica", accidente: "Accidentes",
-  };
-  const NOMBRE_NORMA_CORTO = { RGC: "Reglamento General de Circulación", LSV: "Ley de Tráfico", RGCond: "Reglamento General de Conductores", RGCOND: "Reglamento General de Conductores", MANUAL_DGT: "Manual del permiso B (DGT)", RGC_CATALOGO: "Catálogo de señales del Reglamento General de Circulación", ITV: "Reglamento de ITV (RD 920/2017)", LRCSCVM: "Ley del seguro obligatorio (RDL 8/2004)", OCURSOS: "Orden de cursos del permiso por puntos (INT/2596/2005)", RGV: "Reglamento General de Vehículos", CP: "Código Penal" };
-  // Examen (RD 818/2009, anexo VI): 30 preguntas, 30 minutos, aprobado con un máximo de 3 errores.
+  const TEMAS_GENERALES = 8; // la parte general no pasa del 20 % de las preguntas del examen
+  // Nombre legible de los subtemas (campo «tema» de la pregunta). Si no está aquí, se usa el propio texto.
+  const NOMBRE_TEMA = {};
+  const NOMBRE_NORMA_CORTO = { CE: "Constitución Española" };
+  // Examen: de momento el formato heredado (30 preguntas, 30 minutos, máximo de 3 errores). El del SCS
+  // (150 preguntas, 185 minutos, +0,40 y −0,10) llega con el cambio a cuatro opciones.
   const EXAMEN_PREGUNTAS = 30, SEGUNDOS_POR_PREGUNTA = 60, PROPORCION_FALLOS = 0.1;
 
   // ---------- Banco: solo preguntas con fuente completa ----------
@@ -49,7 +55,7 @@
   function valida(p) {
     const f = p && p.fuente;
     return p && p.id && p.enunciado && p.opciones && ["a", "b", "c"].every(k => p.opciones[k]) &&
-      p.opciones[p.correcta] && p.materia >= 1 && p.materia <= 16 &&
+      p.opciones[p.correcta] && p.materia >= 1 && p.materia <= MATERIAS.length &&
       f && f.norma && f.articulo && f.cita && URL_OFICIAL.test(f.url || "") && (!p.imagen || p.imagen.src);
   }
 
@@ -126,7 +132,7 @@
 
   // Pinta una pantalla. op: { titulo, atras: {texto, href | accion}, fijo (título siempre en la barra), barra: [botones], teclas }
   function pantalla(op, ...hijos) {
-    document.title = op.titulo ? `${op.titulo} · Test permiso B` : "Test teórico permiso B";
+    document.title = op.titulo ? `${op.titulo} · Test TCAE` : "Test TCAE";
     navTitulo.textContent = op.titulo || "";
     tituloFijo = !!op.fijo;
     const a = op.atras;
@@ -178,15 +184,13 @@
 
   function barajar(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
   // Prioridad visual para práctica (temario, Estudiar hoy, repasos), nunca para los exámenes: barajado
-  // ponderado (Efraimidis-Spirakis). Peso 3 si la pregunta tiene escena animada o «Explóralo», 2 si tiene
+  // ponderado (Efraimidis-Spirakis). Peso 2 si la pregunta tiene
   // imagen y 1 el resto, así que las visuales salen antes y más a menudo sin dejar fuera a las demás.
   // Una pregunta ya dominada vuelve a peso 1 para que la prioridad pase a las visuales que aún cuestan.
   // Acepta ids o preguntas y devuelve una copia del mismo tipo.
-  const PESO_ANIMADA = 3, PESO_IMAGEN = 2;
+  const PESO_IMAGEN = 2;
   function pesoVisual(p) {
     if (!p || P.estado(datos, p.id) === "dominada") return 1;
-    const exp = window.EXPLORA && window.EXPLORA.explora;
-    if ((window.ESCENAS && window.ESCENAS[p.id]) || (exp && exp[p.id])) return PESO_ANIMADA;
     return p.imagen ? PESO_IMAGEN : 1;
   }
   function priorizar(a) {
@@ -247,12 +251,9 @@
   }
   // La descripción detallada y el crédito pueden revelar la respuesta: solo se muestran tras responder.
   function figura(p, corregida) {
-    const escena = window.Escenas && Escenas.figura(p); // fotograma quieto de la escena animada (escenas.js)
-    if (escena) return escena;
     const i = p.imagen;
     if (!i || !i.src) return null;
-    const senal = /\/senales\//.test(i.src);
-    return h("figure", { class: "figura" + (senal ? " senal" : "") },
+    return h("figure", { class: "figura" },
       h("img", { src: i.src, alt: (corregida && i.alt_detalle) || i.alt || "Imagen de la pregunta", decoding: "async" }),
       corregida && (i.alt_detalle || i.credito) ? h("figcaption", {}, i.alt_detalle ? h("strong", {}, i.alt_detalle) : null, i.alt_detalle && i.credito ? h("br") : null, i.credito || null) : null);
   }
@@ -276,7 +277,7 @@
           : f.cita ? h("blockquote", { class: "cita" }, `«${f.cita}»`) : null),
       h("a", { class: "fila", href: f.url, target: "_blank", rel: "noopener" }, ico("libro"),
         h("span", { class: "fila-cuerpo" }, h("span", { class: "fila-titulo" }, textoFuente(p)),
-          f.version_consultada ? h("span", { class: "fila-detalle" }, `${f.norma === "MANUAL_DGT" ? "Versión" : "Texto consolidado, versión"} del ${fechaES(f.version_consultada)}`) : null),
+          f.version_consultada ? h("span", { class: "fila-detalle" }, `Texto consolidado, versión del ${fechaES(f.version_consultada)}`) : null),
         ico("enlace", "chevron")),
       filaDudosa);
   }
@@ -290,7 +291,7 @@
   }
   function pedirNota(p, despues) {
     const t = h("textarea", { placeholder: "¿Qué te parece raro? (opcional)", "aria-label": "Nota" });
-    hoja({ titulo: "Marcar como dudosa", mensaje: "La pregunta se guardará en «Preguntas dudosas» para revisarla contra el BOE.", contenido: t,
+    hoja({ titulo: "Marcar como dudosa", mensaje: "La pregunta se guardará en «Preguntas dudosas» para revisarla contra su fuente.", contenido: t,
       acciones: [{ texto: "Guardar", accion: () => { P.marcarDudosa(datos, p.id, t.value.trim()); guardar(); despues(); } }] });
   }
   // Pinta una pregunta. Si corregida, marca correcta/incorrecta (con icono, no solo color) y bloquea.
@@ -306,7 +307,6 @@
         h("span", { class: "letra" }, "ABC"[pos]), h("span", { class: "texto" }, p.opciones[k]), h("span", { class: "estado" }, estado)));
     }));
     const ex = corregida ? bloqueExplicacion(p, elegida, animada, orden) : null;
-    if (ex && window.Escenas) Escenas.enExplicacion(ex, p, elegida, animada); // escena paso a paso arriba de la explicación
     return [figura(p, corregida), h("p", { class: "enunciado" }, p.enunciado), lista, ex];
   }
   // La barra arranca en el ancho anterior y crece hasta el nuevo, para que se vea avanzar.
@@ -388,12 +388,12 @@
     pantalla({ titulo: "Examen final", atras: { texto: "Inicio", href: "#/" },
       barra: [h("button", { class: "boton", onclick: () => empezarExamen(), disabled: n === 0 }, "Empezar examen")], teclas: { enter: () => empezarExamen() } },
       h("h1", { class: "titulo-grande" }, "Examen final"),
-      h("p", { class: "subtitulo" }, "Un simulacro con las mismas reglas que el examen de la DGT."),
+      h("p", { class: "subtitulo" }, "Un simulacro contra reloj con preguntas de todo el temario."),
       n < EXAMEN_PREGUNTAS ? h("div", { class: "aviso" }, ico("aviso"), h("span", {}, `Ahora mismo solo hay ${PREGUNTAS.length} preguntas verificadas, así que el examen tendrá ${n}.`)) : null,
       h("div", { style: "height:16px" }),
       grupo("", fila({ titulo: "Preguntas", valor: String(n) }), fila({ titulo: "Tiempo", valor: `${n} minutos` }), fila({ titulo: "Fallos permitidos", valor: String(max) })),
       h("p", { class: "nota-pie" }, "Puedes moverte entre preguntas y cambiar tus respuestas hasta que termines. Las preguntas sin responder cuentan como fallo y la corrección se muestra al final."),
-      h("p", { class: "nota-pie" }, "Formato según el Reglamento General de Conductores (RD 818/2009), anexo VI."));
+      h("p", { class: "nota-pie" }, "Formato provisional. El del examen del Servicio Cántabro de Salud (150 preguntas, 185 minutos, +0,40 por acierto y −0,10 por fallo) está en preparación."));
   }
   // op (opcional, para extensiones): { lista: [preguntas], tipo: "final" | "semanal", titulo, alTerminar(entrada) }
   function empezarExamen(op) {
@@ -509,7 +509,7 @@
     const cuenta = n => PREGUNTAS.filter(p => p.materia === n).length;
     pantalla({ titulo: "Temario", atras: { texto: "Inicio", href: "#/" } },
       h("h1", { class: "titulo-grande" }, "Temario"),
-      h("p", { class: "subtitulo" }, "Las 16 materias de la prueba común del permiso B."),
+      h("p", { class: "subtitulo" }, "Los 30 temas del temario: parte general (1 a 8) y parte específica (9 a 30)."),
       h("div", { style: "height:8px" }),
       grupo("con-icono mosaico", MATERIAS.map(([n, nombre]) => {
         const c = cuenta(n);
@@ -517,7 +517,7 @@
         return fila({ numero: n, color: c ? "indigo" : "gris", titulo: nombre, detalle: c ? `${plural(c, "pregunta", "preguntas")} · ${Math.floor(r.dominio * 100)} % dominado` : "Aún sin preguntas verificadas",
           accion: () => { location.hash = `#/temario/${n}`; }, deshabilitada: !c, chevron: !!c });
       })),
-      h("p", { class: "nota-pie" }, "Materias según el Reglamento General de Conductores (RD 818/2009), anexo V.B.1."));
+      h("p", { class: "nota-pie" }, "Temas según el Anexo I de la Orden SAL/55/2023 (BOC de 30 de diciembre de 2023)."));
   }
   function portadaMateria(n) {
     pararReloj();
@@ -529,7 +529,7 @@
     let cuantas = 10;
     const listaTemas = h("div", {}), info = h("p", { class: "nota-pie", role: "status" });
     const disponibles = () => todas.filter(p => activos.has(p.tema));
-    const empezar = () => { const d = disponibles(); if (d.length) practicar(priorizar(d).slice(0, cuantas || undefined), "temario", `Materia ${n}`, `#/temario/${n}`); };
+    const empezar = () => { const d = disponibles(); if (d.length) practicar(priorizar(d).slice(0, cuantas || undefined), "temario", `Tema ${n}`, `#/temario/${n}`); };
     const boton = h("button", { class: "boton", onclick: empezar }, "Empezar");
     const pintar = () => {
       listaTemas.replaceChildren(grupo("", temas.map(t => h("button", { class: "fila", role: "checkbox", "aria-checked": String(activos.has(t)), onclick: () => { activos.has(t) ? activos.delete(t) : activos.add(t); pintar(); } },
@@ -540,8 +540,8 @@
       info.textContent = d ? `Practicarás ${plural(Math.min(d, cuantas || d), "pregunta", "preguntas")} de ${d} disponibles, en orden aleatorio.` : "Elige al menos un tema.";
       boton.disabled = !d;
     };
-    pantalla({ titulo: `Materia ${n}`, atras: { texto: "Temario", href: "#/temario" }, barra: [boton], teclas: { enter: empezar } },
-      h("p", { class: "etiqueta", style: "margin:6px 0 0" }, `Materia ${n} de 16`),
+    pantalla({ titulo: `Tema ${n}`, atras: { texto: "Temario", href: "#/temario" }, barra: [boton], teclas: { enter: empezar } },
+      h("p", { class: "etiqueta", style: "margin:6px 0 0" }, `Tema ${n} de ${MATERIAS.length}`),
       h("h1", { class: "titulo-medio" }, m[1]),
       h("p", { class: "subtitulo" }, m[2]),
       temas.length > 1 ? [cabecera("Temas"), listaTemas] : null,
@@ -572,7 +572,7 @@
       cabecera("En qué punto está cada una"),
       grupo("", [["Recién falladas", cajas[1]], ["Acertada 1 vez", cajas[2]], ["Acertada 2 veces", cajas[3]], ["Acertada 3 veces", cajas[4]], ["Último repaso", cajas[5]]]
         .filter(([, n]) => n).map(([t, n]) => fila({ titulo: t, valor: String(n) }))),
-      cabecera("Por materia"),
+      cabecera("Por tema"),
       grupo("con-icono", Object.keys(porMateria).map(Number).sort((a, b) => a - b).map(m => fila({ numero: m, color: "naranja", titulo: materia(m)[1], valor: String(porMateria[m]) }))),
       h("div", { class: "pila" },
         hoyIds.length && hoyIds.length < todas.length ? h("button", { class: "boton plano", onclick: () => empezar(todas) }, `Repasar las ${todas.length}, aunque no toquen hoy`) : null,
@@ -730,7 +730,7 @@
       .then(() => { copiar.textContent = "Copiada"; setTimeout(() => copiar.textContent = "Copiar la lista", 2000); }, () => { copiar.textContent = "Selecciona el texto y cópialo"; }) }, "Copiar la lista");
     pantalla({ titulo: "Preguntas dudosas", atras, barra: [copiar] },
       h("h1", { class: "titulo-grande" }, "Preguntas dudosas"),
-      h("p", { class: "subtitulo" }, "Copia la lista y envíala para que se revisen contra el BOE."),
+      h("p", { class: "subtitulo" }, "Copia la lista y envíala para que se revisen contra su fuente."),
       h("textarea", { class: "lista", readonly: true, "aria-label": "Lista de preguntas dudosas" }, texto),
       h("div", { class: "pila" }, h("button", { class: "boton plano destructivo", onclick: () => hoja({ titulo: "¿Borrar todas las marcas?", mensaje: "Esta acción no se puede deshacer.",
         acciones: [{ texto: "Borrar las marcas", clase: "gris destructivo", accion: () => { P.quitarDudosas(datos); guardar(); dudosas(); } }] }) }, "Borrar todas las marcas")),
@@ -745,13 +745,13 @@
     pantalla({ titulo: "Fuentes y aviso legal", atras: { texto: "Inicio", href: "#/" } },
       h("h1", { class: "titulo-grande" }, "Fuentes"),
       h("div", { class: "tarjeta prosa", style: "margin-top:12px" },
-        h("p", {}, "Esta web no es de la DGT. Las preguntas son propias y cada una se ha comprobado contra el texto consolidado de la norma en el BOE o, en los temas que no regula una norma, contra el manual del permiso B de la DGT. Junto a cada respuesta se muestran la referencia y el texto literal que la justifica."),
-        h("p", {}, "Basado en datos de la Agencia Estatal Boletín Oficial del Estado. Los textos consolidados tienen valor informativo; solo hace fe la publicación oficial en el BOE.")),
+        h("p", {}, "Esta web no es oficial: no pertenece al Servicio Cántabro de Salud ni al Gobierno de Cantabria. Junto a cada respuesta se muestra la referencia que la justifica: la plantilla definitiva del examen oficial del que sale la pregunta o el texto de la norma."),
+        h("p", {}, "La legislación se cita a partir de los textos consolidados de la Agencia Estatal Boletín Oficial del Estado, que tienen valor informativo; solo hace fe la publicación oficial.")),
       cabecera("Normas consultadas"),
       grupo("", normas.map(([k, v]) => fila({ titulo: v.nombre || NOMBRE_NORMA_CORTO[k] || k,
         detalle: [/^BOE-[A-Z]-\d{4}-\d+$/.test(v.ref) ? null : v.ref, v.ultima_actualizacion ? `Versión del ${fechaES(v.ultima_actualizacion)}` : null].filter(Boolean).join(" · "),
         href: /BOE-[A-Z]-\d{4}-\d+/.test(v.ref || "") ? `https://www.boe.es/buscar/act.php?id=${v.ref.match(/BOE-[A-Z]-\d{4}-\d+/)[0]}` : null, externo: true })),
-        normas.some(([, v]) => v.ref === "BOE-A-2009-9481") ? null : fila({ titulo: "Reglamento General de Conductores (RD 818/2009)", detalle: "Anexos V y VI: materias y formato del examen", href: "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481", externo: true })),
+        fila({ titulo: "Orden SAL/55/2023", detalle: "Bases, temario y baremo de la convocatoria (BOC de 30 de diciembre de 2023)" })),
       h("p", { class: "nota-pie" }, `Banco de preguntas generado el ${fechaES(BANCO.generado)}. Tus resultados, fallos y marcas se guardan solo en este navegador; puedes pasarlos a otro dispositivo desde «Estudiar en otro dispositivo».`));
   }
 
@@ -774,7 +774,7 @@
       grupo("con-icono", prep.criterios.map(c => fila({ icono: c.cumple ? "check" : "x", color: c.cumple ? "verde" : "gris", titulo: c.texto, detalle: c.detalle,
         href: c.id === "repaso" ? "#/fallos" : c.id === "examenes" ? "#/examen" : c.id === "materias" && c.materia ? `#/temario/${c.materia}` : null }))),
       h("p", { class: "nota-pie" }, "Una pregunta está dominada cuando aciertas las dos últimas veces que la respondes y no está en el repaso de fallos. Un acierto suelto no basta, porque con tres opciones se puede acertar por suerte."),
-      cabecera("Dominio por materia"),
+      cabecera("Dominio por tema"),
       grupo("con-icono", MATERIAS.filter(([n]) => POR_MATERIA[n]).map(([n, nombre]) => {
         const r = prep.materias[n];
         return h("a", { class: "fila", href: `#/temario/${n}` },
@@ -844,7 +844,7 @@
     const compartir = async () => {
       try {
         const url = location.href.split("#")[0] + "#/importar/" + await P.exportarCodigo(datos);
-        if (navigator.share) { try { await navigator.share({ title: "Mi progreso del test permiso B", url }); estado.textContent = "Enlace compartido."; return; } catch (e) { if (e.name === "AbortError") return; } }
+        if (navigator.share) { try { await navigator.share({ title: "Mi progreso del test TCAE", url }); estado.textContent = "Enlace compartido."; return; } catch (e) { if (e.name === "AbortError") return; } }
         await navigator.clipboard.writeText(url);
         estado.textContent = "Enlace copiado. Pégalo en un mensaje para ti (por ejemplo, en WhatsApp o en un correo) y ábrelo en el otro dispositivo.";
       } catch (e) { estado.textContent = "No se ha podido crear el enlace. Usa el fichero de copia."; }
@@ -999,7 +999,7 @@
     const item = (id, href, icono, color, texto, extra) => h("li", {}, h("a", { class: "lateral-item" + (seccion === id ? " activo" : ""), href, "aria-current": seccion === id ? "page" : null },
       h("span", { class: "tesela t-" + color }, ico(icono)), h("span", { class: "lateral-texto" }, texto), extra ? h("span", { class: "lateral-cuenta" }, extra) : null));
     lateral.replaceChildren(
-      h("a", { class: "lateral-marca", href: "#/" }, h("img", { src: "icono.svg", alt: "" }), h("span", {}, "Test permiso B")),
+      h("a", { class: "lateral-marca", href: "#/" }, h("img", { src: "icono.svg", alt: "" }), h("span", {}, "Test TCAE")),
       h("p", { class: "lateral-cabecera" }, "Practicar"),
       h("ul", {}, item("inicio", "#/", "lista", "gris", "Resumen"), LATERAL.map(l => item(l.id, l.href, l.icono, l.color, l.texto, l.cuenta ? l.cuenta() : null)),
         item("examen", "#/examen", "examen", "azul", "Examen final"), item("temario", "#/temario", "libro", "indigo", "Examen por temario")),
@@ -1032,7 +1032,7 @@
   window.App = {
     h, ico, ICONOS, fila, grupo, cabecera, cifras, segmentos, pantalla, hoja, vacio, avance, pregunta, barajar, priorizar, plural, fechaES, fechaCorta, mmss,
     materia, nombreTema, tarjetaRacha, tarjetaContinuar, extrasInicio, fallosDeHoy, sonar, seccionNube, textoNube, repintarSiSeguro, practicar, empezarExamen, pararReloj, repintar: () => ruta(),
-    MATERIAS, PREGUNTAS, POR_ID, POR_MATERIA, TODAS, EXAMEN_PREGUNTAS, PROPORCION_FALLOS,
+    MATERIAS, TEMAS_GENERALES, PREGUNTAS, POR_ID, POR_MATERIA, TODAS, EXAMEN_PREGUNTAS, PROPORCION_FALLOS,
     get datos() { return datos; }, guardar,
     get sesion() { return sesion; },
     // Test a medias: fn(ctx) devuelve { alTerminar, repetir } para retomar un test del modo dado

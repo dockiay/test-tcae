@@ -245,7 +245,7 @@
     for (const id of Object.keys(A.datos.logros)) {
       if (foto.logros.has(id)) continue;
       const m = /^corona-m(\d+)$/.exec(id);
-      if (m) { const mat = A.materia(Number(m[1])); out.unshift({ corona: true, icono: "corona", titulo: `Materia ${m[1]} coronada`, texto: mat ? mat[1] : "" }); continue; }
+      if (m) { const mat = A.materia(Number(m[1])); out.unshift({ corona: true, icono: "corona", titulo: `Tema ${m[1]} coronado`, texto: mat ? mat[1] : "" }); continue; }
       const l = C && C.POR_ID_LOGRO ? C.POR_ID_LOGRO.get(id) : null;
       if (l) out.push({ icono: l.icono || "medalla", titulo: l.titulo, texto: l.texto });
     }

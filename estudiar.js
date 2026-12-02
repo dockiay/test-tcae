@@ -136,7 +136,7 @@
     let detalle = "";
     if (c.dias >= 1 && o) {
       detalle = o.necesario > OBJETIVO_MAX
-        ? `Vas con el tiempo justo: harían falta unas ${o.necesario} preguntas al día. Prioriza los repasos y las materias flojas.`
+        ? `Vas con el tiempo justo: harían falta unas ${o.necesario} preguntas al día. Prioriza los repasos y los temas flojos.`
         : r && r.ajustado ? `Para llegar a tiempo, tu objetivo de hoy es de ${r.objetivo} preguntas.`
         : `Con tu objetivo de ${r ? r.objetivo : o.necesario} preguntas al día llegas a tiempo.`;
     } else if (c.dias < 0) detalle = "Toca para poner la nueva fecha si tienes otra convocatoria.";
@@ -204,12 +204,12 @@
   }
   function nombresMaterias(ms) {
     if (!ms.length) return "";
-    return ms.length > 1 ? `materias ${ms.slice(0, -1).join(", ")} y ${ms[ms.length - 1]}` : `materia ${ms[0]}`;
+    return ms.length > 1 ? `temas ${ms.slice(0, -1).join(", ")} y ${ms[ms.length - 1]}` : `tema ${ms[0]}`;
   }
   function lineasPlan(pl) {
     const l = [];
     if (pl.partes.repaso) l.push({ icono: "repetir", color: "naranja", texto: plural(pl.partes.repaso, "repaso que toca hoy", "repasos que tocan hoy") });
-    if (pl.partes.flojas) l.push({ icono: "diana", color: "rojo", texto: `${plural(pl.partes.flojas, "pregunta", "preguntas")} de tus materias más flojas (${nombresMaterias(pl.flojas)})` });
+    if (pl.partes.flojas) l.push({ icono: "diana", color: "rojo", texto: `${plural(pl.partes.flojas, "pregunta", "preguntas")} de tus temas más flojos (${nombresMaterias(pl.flojas)})` });
     if (pl.partes.nuevas) l.push({ icono: "libro", color: "indigo", texto: plural(pl.partes.nuevas, "pregunta nueva", "preguntas nuevas") });
     if (pl.partes.otras) l.push({ icono: "check", color: "verde", texto: plural(pl.partes.otras, "pregunta para afianzar", "preguntas para afianzar") });
     return l;
@@ -230,13 +230,13 @@
       barra: [h("button", { class: "boton", onclick: empezarHoy, disabled: !pl.lista.length }, `Empezar · ${plural(pl.lista.length, "pregunta", "preguntas")}`)],
       teclas: { enter: empezarHoy } },
       h("h1", { class: "titulo-grande" }, "Estudiar hoy"),
-      h("p", { class: "subtitulo" }, "Una sesión que se prepara sola cada vez: primero lo que toca repasar, después tus materias más flojas y algunas preguntas nuevas."),
+      h("p", { class: "subtitulo" }, "Una sesión que se prepara sola cada vez: primero lo que toca repasar, después tus temas más flojos y algunas preguntas nuevas."),
       window.Animo ? A.tarjetaRacha() : null,
       cabecera("Esta tanda"),
       grupo("con-icono", lineasPlan(pl).map(l => fila({ icono: l.icono, color: l.color, titulo: l.texto }))),
       cabecera("Fecha del examen"),
       bloqueCuentaAtras(),
-      h("p", { class: "nota-pie" }, "Los repasos siguen el calendario de «Mis fallos» (al día siguiente, a los 3, 7 y 16 días). Las materias flojas son las de menor dominio entre las que ya has empezado."));
+      h("p", { class: "nota-pie" }, "Los repasos siguen el calendario de «Mis fallos» (al día siguiente, a los 3, 7 y 16 días). Los temas flojos son los de menor dominio entre los que ya has empezado."));
   }
 
   // ---------- Simulacro semanal ----------
@@ -302,8 +302,8 @@
       // Primer simulacro (o sin foto del anterior): punto de partida, de más floja a más fuerte.
       const orden = filas.slice().sort((a, b) => a.dom - b.dom);
       return h("div", { class: "informe" }, resumenExamen,
-        h("p", { class: "nota-pie" }, "Es tu punto de partida. El nivel es el % de preguntas de cada materia que acertaste la última vez que salieron. En el próximo simulacro verás qué materias mejoran y cuáles empeoran."),
-        cabecera("Tus materias, de más floja a más fuerte"),
+        h("p", { class: "nota-pie" }, "Es tu punto de partida. El nivel es el % de preguntas de cada tema que acertaste la última vez que salieron. En el próximo simulacro verás qué temas mejoran y cuáles empeoran."),
+        cabecera("Tus temas, del más flojo al más fuerte"),
         grupo("con-icono", orden.map(f => filaMateria(f, f.dom < 60 ? "rojo" : f.dom < 80 ? "ambar" : "verde", "grafica"))));
     }
     const suben = filas.filter(f => f.delta >= UMBRAL).sort((a, b) => b.delta - a.delta);
@@ -313,11 +313,11 @@
     const foco = bajan[0] || filas.slice().sort((a, b) => a.dom - b.dom).find(f => f.dom < 80) || null;
     return h("div", { class: "informe" }, resumenExamen,
       foco ? h("a", { class: "aviso aviso-foco", href: `#/temario/${foco.m}` }, ico("diana"),
-        h("span", {}, h("strong", {}, `Esta semana, céntrate en la materia ${foco.m}`), ` (${materia(foco.m)[1]}).`)) : null,
+        h("span", {}, h("strong", {}, `Esta semana, céntrate en el tema ${foco.m}`), ` (${materia(foco.m)[1]}).`)) : null,
       bajan.length ? [cabecera(`Empeoran (${bajan.length})`), grupo("con-icono", bajan.map(f => filaMateria(f, "rojo", "bajar")))] : null,
       suben.length ? [cabecera(`Mejoran (${suben.length})`), grupo("con-icono", suben.map(f => filaMateria(f, "verde", "subir")))] : null,
       iguales.length ? [cabecera(`Sin cambios (${iguales.length})`), grupo("con-icono", iguales.map(f => filaMateria(f, "gris", "igual")))] : null,
-      h("p", { class: "nota-pie" }, `Comparado con el simulacro del ${fechaCortaISO(previo.fecha)}. El nivel es el % de preguntas de la materia que acertaste la última vez que salieron; mejora o empeora si cambia ${UMBRAL} puntos o más.`));
+      h("p", { class: "nota-pie" }, `Comparado con el simulacro del ${fechaCortaISO(previo.fecha)}. El nivel es el % de preguntas del tema que acertaste la última vez que salieron; mejora o empeora si cambia ${UMBRAL} puntos o más.`));
   }
   function pantallaSemanal(partes) {
     const lista = semanales(), prox = proximoSemanal();
@@ -331,7 +331,7 @@
       barra: [h("button", { class: "boton" + (prox.toca ? "" : " gris"), onclick: empezarSemanal }, prox.toca ? "Empezar el simulacro" : "Hacerlo igualmente")],
       teclas: { enter: empezarSemanal } },
       h("h1", { class: "titulo-grande" }, "Simulacro semanal"),
-      h("p", { class: "subtitulo" }, "Un examen completo a la semana, con preguntas de todas las materias, y un informe de qué mejora y qué empeora."),
+      h("p", { class: "subtitulo" }, "Un examen completo a la semana, con preguntas de todos los temas, y un informe de qué mejora y qué empeora."),
       h("div", { class: "aviso" + (prox.toca ? " aviso-toca" : "") }, ico(prox.toca ? "calendario" : "check"),
         h("span", {}, prox.toca ? (ult ? "Ya toca el simulacro de esta semana." : "Haz tu primer simulacro para ver tu punto de partida.")
           : `Ya lo has hecho esta semana. El próximo toca ${prox.dias === 1 ? "mañana" : `dentro de ${prox.dias} días`}.`)),
@@ -344,7 +344,7 @@
   function filaSemanal() {
     const prox = proximoSemanal();
     return fila({ icono: "grafica", color: "verde", titulo: "Simulacro semanal",
-      detalle: prox.toca ? (prox.ultimo ? "Ya toca el de esta semana" : "Mira tu punto de partida por materia") : `Hecho. El próximo, ${prox.dias === 1 ? "mañana" : `en ${prox.dias} días`}`,
+      detalle: prox.toca ? (prox.ultimo ? "Ya toca el de esta semana" : "Mira tu punto de partida por tema") : `Hecho. El próximo, ${prox.dias === 1 ? "mañana" : `en ${prox.dias} días`}`,
       insignia: prox.toca ? "1" : null, href: "#/semanal" });
   }
 
