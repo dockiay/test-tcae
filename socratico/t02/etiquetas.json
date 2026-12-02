@@ -1,0 +1,54 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 2 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita.",
+ "etiquetas": {
+  "scs-2023-005": {
+   "subdestreza": "t2-objeto",
+   "ideas": {
+    "b": "t2-basica-solo-algunas",
+    "c": "t2-supletorio-al-reves",
+    "d": "t2-basica-148"
+   }
+  },
+  "scs-2023-006": {
+   "subdestreza": "t2-derechos",
+   "ideas": {
+    "a": "t2-obligaciones-lista",
+    "b": "t2-obligaciones-lista",
+    "d": "t2-obligaciones-lista"
+   }
+  },
+  "scs-2023-007": {
+   "subdestreza": "t2-sns",
+   "ideas": {
+    "a": "t2-servicio-por-provincia",
+    "b": "t2-servicio-por-provincia",
+    "c": "t2-ccaa-sin-servicio"
+   }
+  },
+  "scs-2023-008": {
+   "subdestreza": "t2-zonas",
+   "ideas": {
+    "a": "t2-criterios-area-vs-zona",
+    "b": "t2-criterios-area-vs-zona",
+    "d": "t2-criterios-area-vs-zona"
+   }
+  },
+  "scs-2026-006": {
+   "subdestreza": "t2-principios",
+   "ideas": {
+    "a": "t2-prioridad-curar",
+    "c": "t2-prioridad-curar",
+    "d": "t2-prioridad-curar"
+   }
+  },
+  "scs-2026-007": {
+   "subdestreza": "t2-objeto",
+   "ideas": {
+    "a": "t2-articulo-ce-vecino",
+    "b": "t2-articulo-ce-vecino",
+    "c": "t2-articulo-ce-vecino"
+   }
+  }
+ }
+}
