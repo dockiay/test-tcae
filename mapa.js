@@ -74,7 +74,9 @@
       cuerpo);
     T.cargar(n).then(c => {
       if (!cuerpo.isConnected) return;
-      const flojas = subs.map(x => ({ x, v: T.nivel(x.id) })).sort((a, b) => a.v.total - b.v.total);
+      // La más floja primero; a igual nivel, la que más ha caído en los exámenes oficiales.
+      const caida = x => (A.vecesCaida ? A.vecesCaida({ subdestreza: x.id }) : 0);
+      const flojas = subs.map(x => ({ x, v: T.nivel(x.id) })).sort((a, b) => a.v.total - b.v.total || caida(b.x) - caida(a.x));
       const altas = flojas.filter(f => f.v.test >= 3).length, cal = T.calibracion();
       const pct = k => cal[k][1] ? `${Math.round(cal[k][0] / cal[k][1] * 100)} %` : "–";
       const hayCal = "sdn".split("").some(k => cal[k][1]), umbral = Math.round(A.EXAMEN.fallo / (A.EXAMEN.acierto + A.EXAMEN.fallo) * 100);

@@ -38867,5 +38867,3129 @@ window.BANCO = {
     "norma": "Pacto Europeo para la Salud Mental y el Bienestar (2008)"
    }
   }
- ]
+ ],
+ "frecuencia": {
+  "examenes": [
+   "scs-2023",
+   "scs-2024",
+   "scs-2026"
+  ],
+  "preguntas": 430,
+  "repeticion": {
+   "scs-2024": {
+    "preguntas": 110,
+    "concepto_visto": 53,
+    "repetida": 8
+   },
+   "scs-2026": {
+    "preguntas": 160,
+    "concepto_visto": 106,
+    "repetida": 23
+   }
+  },
+  "temas": {
+   "1": {
+    "caidas": [
+     4,
+     5,
+     5
+    ],
+    "cuota": 3.4,
+    "esperadas": 5.1,
+    "puesto": 11
+   },
+   "2": {
+    "caidas": [
+     4,
+     0,
+     2
+    ],
+    "cuota": 1.3,
+    "esperadas": 1.9,
+    "puesto": 24
+   },
+   "3": {
+    "caidas": [
+     3,
+     4,
+     2
+    ],
+    "cuota": 2.3,
+    "esperadas": 3.4,
+    "puesto": 19
+   },
+   "4": {
+    "caidas": [
+     1,
+     2,
+     0
+    ],
+    "cuota": 0.8,
+    "esperadas": 1.2,
+    "puesto": 30
+   },
+   "5": {
+    "caidas": [
+     6,
+     5,
+     1
+    ],
+    "cuota": 3.0,
+    "esperadas": 4.5,
+    "puesto": 17
+   },
+   "6": {
+    "caidas": [
+     3,
+     1,
+     1
+    ],
+    "cuota": 1.1,
+    "esperadas": 1.7,
+    "puesto": 29
+   },
+   "7": {
+    "caidas": [
+     3,
+     0,
+     3
+    ],
+    "cuota": 1.2,
+    "esperadas": 1.9,
+    "puesto": 27
+   },
+   "8": {
+    "caidas": [
+     6,
+     0,
+     1
+    ],
+    "cuota": 1.5,
+    "esperadas": 2.2,
+    "puesto": 23
+   },
+   "9": {
+    "caidas": [
+     5,
+     2,
+     6
+    ],
+    "cuota": 2.9,
+    "esperadas": 4.3,
+    "puesto": 18
+   },
+   "10": {
+    "caidas": [
+     2,
+     0,
+     4
+    ],
+    "cuota": 1.3,
+    "esperadas": 1.9,
+    "puesto": 25
+   },
+   "11": {
+    "caidas": [
+     5,
+     3,
+     7
+    ],
+    "cuota": 3.4,
+    "esperadas": 5.1,
+    "puesto": 12
+   },
+   "12": {
+    "caidas": [
+     4,
+     0,
+     2
+    ],
+    "cuota": 1.3,
+    "esperadas": 1.9,
+    "puesto": 26
+   },
+   "13": {
+    "caidas": [
+     4,
+     1,
+     2
+    ],
+    "cuota": 1.6,
+    "esperadas": 2.3,
+    "puesto": 22
+   },
+   "14": {
+    "caidas": [
+     3,
+     0,
+     3
+    ],
+    "cuota": 1.2,
+    "esperadas": 1.9,
+    "puesto": 28
+   },
+   "15": {
+    "caidas": [
+     7,
+     1,
+     7
+    ],
+    "cuota": 3.2,
+    "esperadas": 4.8,
+    "puesto": 14
+   },
+   "16": {
+    "caidas": [
+     5,
+     9,
+     6
+    ],
+    "cuota": 5.0,
+    "esperadas": 7.5,
+    "puesto": 7
+   },
+   "17": {
+    "caidas": [
+     4,
+     2,
+     8
+    ],
+    "cuota": 3.1,
+    "esperadas": 4.7,
+    "puesto": 16
+   },
+   "18": {
+    "caidas": [
+     8,
+     9,
+     5
+    ],
+    "cuota": 5.4,
+    "esperadas": 8.2,
+    "puesto": 5
+   },
+   "19": {
+    "caidas": [
+     4,
+     11,
+     6
+    ],
+    "cuota": 5.4,
+    "esperadas": 8.1,
+    "puesto": 6
+   },
+   "20": {
+    "caidas": [
+     3,
+     4,
+     10
+    ],
+    "cuota": 3.9,
+    "esperadas": 5.9,
+    "puesto": 9
+   },
+   "21": {
+    "caidas": [
+     4,
+     1,
+     3
+    ],
+    "cuota": 1.8,
+    "esperadas": 2.6,
+    "puesto": 20
+   },
+   "22": {
+    "caidas": [
+     8,
+     3,
+     3
+    ],
+    "cuota": 3.2,
+    "esperadas": 4.8,
+    "puesto": 15
+   },
+   "23": {
+    "caidas": [
+     9,
+     4,
+     15
+    ],
+    "cuota": 6.2,
+    "esperadas": 9.3,
+    "puesto": 4
+   },
+   "24": {
+    "caidas": [
+     4,
+     4,
+     7
+    ],
+    "cuota": 3.5,
+    "esperadas": 5.3,
+    "puesto": 10
+   },
+   "25": {
+    "caidas": [
+     12,
+     8,
+     17
+    ],
+    "cuota": 8.5,
+    "esperadas": 12.7,
+    "puesto": 1
+   },
+   "26": {
+    "caidas": [
+     13,
+     8,
+     13
+    ],
+    "cuota": 7.8,
+    "esperadas": 11.8,
+    "puesto": 2
+   },
+   "27": {
+    "caidas": [
+     4,
+     9,
+     7
+    ],
+    "cuota": 5.0,
+    "esperadas": 7.5,
+    "puesto": 8
+   },
+   "28": {
+    "caidas": [
+     5,
+     0,
+     3
+    ],
+    "cuota": 1.7,
+    "esperadas": 2.5,
+    "puesto": 21
+   },
+   "29": {
+    "caidas": [
+     4,
+     6,
+     3
+    ],
+    "cuota": 3.3,
+    "esperadas": 4.9,
+    "puesto": 13
+   },
+   "30": {
+    "caidas": [
+     13,
+     8,
+     8
+    ],
+    "cuota": 6.8,
+    "esperadas": 10.2,
+    "puesto": 3
+   }
+  },
+  "conceptos": [
+   {
+    "id": "t01-c01",
+    "tema": 1,
+    "subtema": "Constitución Española",
+    "nombre": "Artículo 2: unidad de la Nación y derecho a la autonomía",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-003",
+     "scs-2026-005"
+    ]
+   },
+   {
+    "id": "t01-c02",
+    "tema": 1,
+    "subtema": "Constitución Española",
+    "nombre": "Artículo 3: el castellano y las demás lenguas",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-004",
+     "scs-2024-005"
+    ]
+   },
+   {
+    "id": "t01-c03",
+    "tema": 1,
+    "subtema": "Constitución Española",
+    "nombre": "La protección de la salud como principio rector (artículo 43)",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-004",
+     "scs-2026-004"
+    ]
+   },
+   {
+    "id": "t01-c04",
+    "tema": 1,
+    "subtema": "Constitución Española",
+    "nombre": "Artículo 28: libertad sindical",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-001"
+    ]
+   },
+   {
+    "id": "t01-c05",
+    "tema": 1,
+    "subtema": "Constitución Española",
+    "nombre": "Artículo 137: organización territorial del Estado",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-002"
+    ]
+   },
+   {
+    "id": "t01-c06",
+    "tema": 1,
+    "subtema": "Estatuto de Autonomía para Cantabria",
+    "nombre": "Artículo 1: denominación y de quién emanan los poderes",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-001",
+     "scs-2024-002"
+    ]
+   },
+   {
+    "id": "t01-c07",
+    "tema": 1,
+    "subtema": "Estatuto de Autonomía para Cantabria",
+    "nombre": "Artículo 4: condición política de cántabro",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-003"
+    ]
+   },
+   {
+    "id": "t01-c08",
+    "tema": 1,
+    "subtema": "Estatuto de Autonomía para Cantabria",
+    "nombre": "Parlamento de Cantabria",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-003"
+    ]
+   },
+   {
+    "id": "t01-c09",
+    "tema": 1,
+    "subtema": "Estatuto de Autonomía para Cantabria",
+    "nombre": "Defensor del Pueblo cántabro: mayoría de tres quintos",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-001"
+    ]
+   },
+   {
+    "id": "t01-c10",
+    "tema": 1,
+    "subtema": "Estatuto de Autonomía para Cantabria",
+    "nombre": "Competencias exclusivas: instituciones de autogobierno",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-002"
+    ]
+   },
+   {
+    "id": "t02-c01",
+    "tema": 2,
+    "subtema": "Ley 14/1986, General de Sanidad",
+    "nombre": "Objeto de la ley y carácter de norma básica (artículos 1 y 2)",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-005",
+     "scs-2026-007"
+    ]
+   },
+   {
+    "id": "t02-c02",
+    "tema": 2,
+    "subtema": "Ley 14/1986, General de Sanidad",
+    "nombre": "Artículo 3: promoción de la salud y prevención",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-006"
+    ]
+   },
+   {
+    "id": "t02-c03",
+    "tema": 2,
+    "subtema": "Ley 14/1986, General de Sanidad",
+    "nombre": "Artículo 11: obligaciones de los ciudadanos",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-006"
+    ]
+   },
+   {
+    "id": "t02-c04",
+    "tema": 2,
+    "subtema": "Ley 14/1986, General de Sanidad",
+    "nombre": "Artículo 50: un Servicio de Salud en cada comunidad",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-007"
+    ]
+   },
+   {
+    "id": "t02-c05",
+    "tema": 2,
+    "subtema": "Ley 14/1986, General de Sanidad",
+    "nombre": "Artículo 62: delimitación de las zonas básicas de salud",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-008"
+    ]
+   },
+   {
+    "id": "t03-c01",
+    "tema": 3,
+    "subtema": "Organización del Sistema Autonómico de Salud",
+    "nombre": "Artículo 9: las Áreas de Salud",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-009",
+     "scs-2024-010",
+     "scs-2026-008"
+    ]
+   },
+   {
+    "id": "t03-c02",
+    "tema": 3,
+    "subtema": "Organización del Sistema Autonómico de Salud",
+    "nombre": "Artículo 4: los ciudadanos, eje del sistema",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-007"
+    ]
+   },
+   {
+    "id": "t03-c03",
+    "tema": 3,
+    "subtema": "Organización del Sistema Autonómico de Salud",
+    "nombre": "Artículo 5: quién integra el Sistema Autonómico de Salud",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-008"
+    ]
+   },
+   {
+    "id": "t03-c04",
+    "tema": 3,
+    "subtema": "Organización del Sistema Autonómico de Salud",
+    "nombre": "Artículo 12: Atención Primaria",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-011"
+    ]
+   },
+   {
+    "id": "t03-c05",
+    "tema": 3,
+    "subtema": "Derechos y deberes de los ciudadanos",
+    "nombre": "Artículo 36: intimidad, dignidad y conocer a los profesionales",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-009"
+    ]
+   },
+   {
+    "id": "t03-c06",
+    "tema": 3,
+    "subtema": "Derechos y deberes de los ciudadanos",
+    "nombre": "Artículo 50: obligación de aceptar el alta",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-012"
+    ]
+   },
+   {
+    "id": "t04-c01",
+    "tema": 4,
+    "subtema": "Clasificación del personal estatutario",
+    "nombre": "Clasificación por función y por nivel del título",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-009",
+     "scs-2024-014"
+    ]
+   },
+   {
+    "id": "t04-c02",
+    "tema": 4,
+    "subtema": "Adquisición y pérdida de la condición",
+    "nombre": "Pérdida y recuperación de la condición de personal estatutario fijo",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-011"
+    ]
+   },
+   {
+    "id": "t05-c01",
+    "tema": 5,
+    "subtema": "Selección y provisión",
+    "nombre": "Sistema y principios de selección: concurso-oposición",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-014",
+     "scs-2024-018"
+    ]
+   },
+   {
+    "id": "t05-c02",
+    "tema": 5,
+    "subtema": "Selección y provisión",
+    "nombre": "Concurso de traslados: contenido de la convocatoria",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-015"
+    ]
+   },
+   {
+    "id": "t05-c03",
+    "tema": 5,
+    "subtema": "Carrera y retribuciones",
+    "nombre": "Carrera profesional: grados y años exigidos",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-019"
+    ]
+   },
+   {
+    "id": "t05-c04",
+    "tema": 5,
+    "subtema": "Carrera y retribuciones",
+    "nombre": "Retribuciones básicas: sueldo y trienios",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-012"
+    ]
+   },
+   {
+    "id": "t05-c05",
+    "tema": 5,
+    "subtema": "Situaciones administrativas",
+    "nombre": "Excedencia por cuidado de hijos y familiares: tres años",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-013",
+     "scs-2024-015"
+    ]
+   },
+   {
+    "id": "t05-c06",
+    "tema": 5,
+    "subtema": "Situaciones administrativas",
+    "nombre": "Servicios especiales y excedencia por prestar servicios en el sector público",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-016",
+     "scs-2026-010"
+    ]
+   },
+   {
+    "id": "t05-c07",
+    "tema": 5,
+    "subtema": "Régimen disciplinario",
+    "nombre": "Faltas, prescripción y sanciones",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-010",
+     "scs-2023-017",
+     "scs-2023-018"
+    ]
+   },
+   {
+    "id": "t06-c01",
+    "tema": 6,
+    "subtema": "Ley Orgánica 3/2007, de igualdad",
+    "nombre": "Definiciones: acoso sexual y discriminación directa",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-019",
+     "scs-2026-011"
+    ]
+   },
+   {
+    "id": "t06-c02",
+    "tema": 6,
+    "subtema": "Ley Orgánica 3/2007, de igualdad",
+    "nombre": "Igualdad en la política de salud y en las Administraciones",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-020",
+     "scs-2023-021"
+    ]
+   },
+   {
+    "id": "t06-c03",
+    "tema": 6,
+    "subtema": "Ley Orgánica 3/2007, de igualdad",
+    "nombre": "Artículo 2: ámbito de aplicación",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-016"
+    ]
+   },
+   {
+    "id": "t07-c01",
+    "tema": 7,
+    "subtema": "Mapa Sanitario de Cantabria",
+    "nombre": "Áreas de Salud: nombres y qué Zonas tiene cada una",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-022",
+     "scs-2023-023"
+    ]
+   },
+   {
+    "id": "t07-c02",
+    "tema": 7,
+    "subtema": "Mapa Sanitario de Cantabria",
+    "nombre": "Zonas de Salud: municipios y centro de salud",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-024",
+     "scs-2026-012",
+     "scs-2026-013"
+    ]
+   },
+   {
+    "id": "t07-c03",
+    "tema": 7,
+    "subtema": "Estatuto del Servicio Cántabro de Salud",
+    "nombre": "Competencias del Director Gerente",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-014"
+    ]
+   },
+   {
+    "id": "t08-c01",
+    "tema": 8,
+    "subtema": "Ley 31/1995, de Prevención de Riesgos Laborales",
+    "nombre": "Artículo 3: ámbito de aplicación y exclusiones",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-025",
+     "scs-2023-026"
+    ]
+   },
+   {
+    "id": "t08-c02",
+    "tema": 8,
+    "subtema": "Ley 31/1995, de Prevención de Riesgos Laborales",
+    "nombre": "Artículo 4: definiciones (equipo de protección individual)",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-028"
+    ]
+   },
+   {
+    "id": "t08-c03",
+    "tema": 8,
+    "subtema": "Ley 31/1995, de Prevención de Riesgos Laborales",
+    "nombre": "Artículo 9: Inspección de Trabajo y Seguridad Social",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-027"
+    ]
+   },
+   {
+    "id": "t08-c04",
+    "tema": 8,
+    "subtema": "Ley 31/1995, de Prevención de Riesgos Laborales",
+    "nombre": "Artículos 15 y 16: principios de la acción preventiva y plan de prevención",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-030",
+     "scs-2026-015"
+    ]
+   },
+   {
+    "id": "t08-c05",
+    "tema": 8,
+    "subtema": "Ley 31/1995, de Prevención de Riesgos Laborales",
+    "nombre": "Artículo 22: vigilancia de la salud",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-029"
+    ]
+   },
+   {
+    "id": "t09-c01",
+    "tema": 9,
+    "subtema": "Salud y enfermedad: conceptos",
+    "nombre": "La OMS: fundación y fines",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-035",
+     "scs-2023-036"
+    ]
+   },
+   {
+    "id": "t09-c02",
+    "tema": 9,
+    "subtema": "Salud y enfermedad: conceptos",
+    "nombre": "Indicadores de salud (Swaroop, indicadores indirectos)",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-r03",
+     "scs-2026-016"
+    ]
+   },
+   {
+    "id": "t09-c03",
+    "tema": 9,
+    "subtema": "Salud y enfermedad: conceptos",
+    "nombre": "Vocabulario clínico: etiología, diagnóstico, anemia",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-054",
+     "scs-2026-017",
+     "scs-2026-019"
+    ]
+   },
+   {
+    "id": "t09-c04",
+    "tema": 9,
+    "subtema": "Promoción y prevención",
+    "nombre": "Cribados poblacionales",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-036"
+    ]
+   },
+   {
+    "id": "t09-c05",
+    "tema": 9,
+    "subtema": "Promoción y prevención",
+    "nombre": "Promoción de la salud en la persona mayor",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-129"
+    ]
+   },
+   {
+    "id": "t09-c06",
+    "tema": 9,
+    "subtema": "Violencia de género",
+    "nombre": "Definición y fines en las leyes de violencia de género",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-017",
+     "scs-2024-020"
+    ]
+   },
+   {
+    "id": "t09-c07",
+    "tema": 9,
+    "subtema": "Violencia de género",
+    "nombre": "Protocolo común del SNS: funciones del sistema sanitario e indicadores de sospecha",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-018",
+     "scs-2026-r01"
+    ]
+   },
+   {
+    "id": "t10-c01",
+    "tema": 10,
+    "subtema": "Salud laboral",
+    "nombre": "Síndrome de burnout",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-033",
+     "scs-2026-020"
+    ]
+   },
+   {
+    "id": "t10-c02",
+    "tema": 10,
+    "subtema": "Salud laboral",
+    "nombre": "Manipulación manual de cargas",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-034",
+     "scs-2026-021"
+    ]
+   },
+   {
+    "id": "t10-c03",
+    "tema": 10,
+    "subtema": "Salud laboral",
+    "nombre": "Señalización de zonas con radiaciones",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-033"
+    ]
+   },
+   {
+    "id": "t10-c04",
+    "tema": 10,
+    "subtema": "Salud laboral",
+    "nombre": "Plan ante incidentes violentos en el ámbito sanitario de Cantabria",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-r02"
+    ]
+   },
+   {
+    "id": "t11-c01",
+    "tema": 11,
+    "subtema": "Autonomía del paciente (Ley 41/2002)",
+    "nombre": "Consentimiento informado: cuándo por escrito y cuándo no hace falta",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-006",
+     "scs-2026-027"
+    ]
+   },
+   {
+    "id": "t11-c02",
+    "tema": 11,
+    "subtema": "Autonomía del paciente (Ley 41/2002)",
+    "nombre": "Derecho a la información y renuncia a recibirla",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-025"
+    ]
+   },
+   {
+    "id": "t11-c03",
+    "tema": 11,
+    "subtema": "Autonomía del paciente (Ley 41/2002)",
+    "nombre": "Historia clínica: definición y acceso",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-038",
+     "scs-2026-026"
+    ]
+   },
+   {
+    "id": "t11-c04",
+    "tema": 11,
+    "subtema": "Secreto profesional",
+    "nombre": "Secreto profesional y cuándo cede",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-039",
+     "scs-2023-040"
+    ]
+   },
+   {
+    "id": "t11-c05",
+    "tema": 11,
+    "subtema": "Bioética",
+    "nombre": "Comité de ética asistencial",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-097",
+     "scs-2026-139"
+    ]
+   },
+   {
+    "id": "t11-c06",
+    "tema": 11,
+    "subtema": "Bioética",
+    "nombre": "Principios de la bioética en el paciente terminal",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-134",
+     "scs-2024-098"
+    ]
+   },
+   {
+    "id": "t11-c07",
+    "tema": 11,
+    "subtema": "Voluntades previas",
+    "nombre": "Voluntades previas: documento y Registro de Cantabria",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-013",
+     "scs-2023-r02",
+     "scs-2026-023"
+    ]
+   },
+   {
+    "id": "t11-c08",
+    "tema": 11,
+    "subtema": "Tarjeta sanitaria",
+    "nombre": "Tarjeta sanitaria individual",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-022",
+     "scs-2026-024"
+    ]
+   },
+   {
+    "id": "t12-c01",
+    "tema": 12,
+    "subtema": "Modelos y proceso de enfermería",
+    "nombre": "Virginia Henderson y las necesidades básicas",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-031",
+     "scs-2026-050"
+    ]
+   },
+   {
+    "id": "t12-c02",
+    "tema": 12,
+    "subtema": "Modelos y proceso de enfermería",
+    "nombre": "Otras autoras: Maslow y Gordon",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-032",
+     "scs-2023-r01"
+    ]
+   },
+   {
+    "id": "t12-c03",
+    "tema": 12,
+    "subtema": "Modelos y proceso de enfermería",
+    "nombre": "Etapas del proceso de atención de enfermería (PAE)",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-029"
+    ]
+   },
+   {
+    "id": "t12-c04",
+    "tema": 12,
+    "subtema": "Relación con el paciente",
+    "nombre": "Comunicación y relación de ayuda",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-037",
+     "scs-2026-031"
+    ]
+   },
+   {
+    "id": "t13-c01",
+    "tema": 13,
+    "subtema": "Residuos sanitarios",
+    "nombre": "Definición y clasificación de los residuos sanitarios",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-043",
+     "scs-2026-034"
+    ]
+   },
+   {
+    "id": "t13-c02",
+    "tema": 13,
+    "subtema": "Residuos sanitarios",
+    "nombre": "Envases y colores de recogida",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-042",
+     "scs-2023-044"
+    ]
+   },
+   {
+    "id": "t13-c03",
+    "tema": 13,
+    "subtema": "Residuos sanitarios",
+    "nombre": "Residuos citostáticos y su manipulación",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-041",
+     "scs-2024-027"
+    ]
+   },
+   {
+    "id": "t13-c04",
+    "tema": 13,
+    "subtema": "Residuos sanitarios",
+    "nombre": "Cortantes y punzantes: gestión final",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-046"
+    ]
+   },
+   {
+    "id": "t14-c01",
+    "tema": 14,
+    "subtema": "Seguridad del paciente",
+    "nombre": "SiNASP: notificación de incidentes",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-046",
+     "scs-2026-035"
+    ]
+   },
+   {
+    "id": "t14-c02",
+    "tema": 14,
+    "subtema": "Seguridad del paciente",
+    "nombre": "Identificación inequívoca del paciente",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-045",
+     "scs-2026-103"
+    ]
+   },
+   {
+    "id": "t14-c03",
+    "tema": 14,
+    "subtema": "Calidad asistencial",
+    "nombre": "Calidad asistencial: concepto y líneas de trabajo del SCS",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-r06",
+     "scs-2026-028"
+    ]
+   },
+   {
+    "id": "t15-c01",
+    "tema": 15,
+    "subtema": "Limpieza del instrumental",
+    "nombre": "Limpieza y descontaminación del instrumental",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-049",
+     "scs-2026-037",
+     "scs-2026-038",
+     "scs-2026-116"
+    ]
+   },
+   {
+    "id": "t15-c02",
+    "tema": 15,
+    "subtema": "Desinfección y antisepsia",
+    "nombre": "Desinfección: definición y métodos físicos",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-059",
+     "scs-2024-067"
+    ]
+   },
+   {
+    "id": "t15-c03",
+    "tema": 15,
+    "subtema": "Desinfección y antisepsia",
+    "nombre": "Antisépticos",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-050",
+     "scs-2026-039"
+    ]
+   },
+   {
+    "id": "t15-c04",
+    "tema": 15,
+    "subtema": "Desinfección y antisepsia",
+    "nombre": "Clasificación de Spaulding",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-108"
+    ]
+   },
+   {
+    "id": "t15-c05",
+    "tema": 15,
+    "subtema": "Esterilización",
+    "nombre": "Esterilización: definición y finalidad",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-051",
+     "scs-2026-040"
+    ]
+   },
+   {
+    "id": "t15-c06",
+    "tema": 15,
+    "subtema": "Esterilización",
+    "nombre": "Autoclave y otros métodos de esterilización",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-053",
+     "scs-2023-057",
+     "scs-2026-041"
+    ]
+   },
+   {
+    "id": "t15-c07",
+    "tema": 15,
+    "subtema": "Esterilización",
+    "nombre": "Central de esterilización: zonas",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-052"
+    ]
+   },
+   {
+    "id": "t16-c01",
+    "tema": 16,
+    "subtema": "Cadena epidemiológica e infección",
+    "nombre": "Cadena epidemiológica: eslabones, reservorio, huésped y vías de transmisión",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-022",
+     "scs-2024-030",
+     "scs-2026-043",
+     "scs-2026-044",
+     "scs-2026-047"
+    ]
+   },
+   {
+    "id": "t16-c02",
+    "tema": 16,
+    "subtema": "Cadena epidemiológica e infección",
+    "nombre": "Epidemiología y enfermedades infecciosas",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-028",
+     "scs-2024-029"
+    ]
+   },
+   {
+    "id": "t16-c03",
+    "tema": 16,
+    "subtema": "Cadena epidemiológica e infección",
+    "nombre": "Infecciones nosocomiales",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-055",
+     "scs-2024-023"
+    ]
+   },
+   {
+    "id": "t16-c04",
+    "tema": 16,
+    "subtema": "Precauciones y aislamientos",
+    "nombre": "Higiene de manos, guantes y precauciones estándar",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-047",
+     "scs-2023-060",
+     "scs-2026-042"
+    ]
+   },
+   {
+    "id": "t16-c05",
+    "tema": 16,
+    "subtema": "Precauciones y aislamientos",
+    "nombre": "Tipos de aislamiento y a quién se aplica cada uno",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-056",
+     "scs-2023-061",
+     "scs-2024-025",
+     "scs-2024-026",
+     "scs-2024-031",
+     "scs-2026-045"
+    ]
+   },
+   {
+    "id": "t16-c06",
+    "tema": 16,
+    "subtema": "Muestras biológicas",
+    "nombre": "Toma y transporte de muestras",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-024",
+     "scs-2026-115"
+    ]
+   },
+   {
+    "id": "t17-c01",
+    "tema": 17,
+    "subtema": "Higiene del paciente",
+    "nombre": "Aseo en cama: orden, jabón y de limpio a sucio",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-063",
+     "scs-2026-051",
+     "scs-2026-055"
+    ]
+   },
+   {
+    "id": "t17-c02",
+    "tema": 17,
+    "subtema": "Higiene del paciente",
+    "nombre": "Higiene de los ojos: sentido de la limpieza",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-064",
+     "scs-2026-146"
+    ]
+   },
+   {
+    "id": "t17-c03",
+    "tema": 17,
+    "subtema": "Higiene del paciente",
+    "nombre": "Higiene de la boca",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-097",
+     "scs-2026-053"
+    ]
+   },
+   {
+    "id": "t17-c04",
+    "tema": 17,
+    "subtema": "Higiene del paciente",
+    "nombre": "Lavado del cabello en cama (posición de Roser)",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-054"
+    ]
+   },
+   {
+    "id": "t17-c05",
+    "tema": 17,
+    "subtema": "Higiene del paciente",
+    "nombre": "Beneficios y objetivos de la higiene",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-062",
+     "scs-2026-052"
+    ]
+   },
+   {
+    "id": "t17-c06",
+    "tema": 17,
+    "subtema": "Higiene del paciente",
+    "nombre": "Intimidad durante el aseo",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-057"
+    ]
+   },
+   {
+    "id": "t17-c07",
+    "tema": 17,
+    "subtema": "Higiene del paciente",
+    "nombre": "Piel: maceración",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-048"
+    ]
+   },
+   {
+    "id": "t17-c08",
+    "tema": 17,
+    "subtema": "Higiene del paciente",
+    "nombre": "Sábana entremetida",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-040"
+    ]
+   },
+   {
+    "id": "t18-c01",
+    "tema": 18,
+    "subtema": "Anatomía del aparato locomotor",
+    "nombre": "Articulaciones: sinartrosis y articulación sinovial",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-065",
+     "scs-2023-066",
+     "scs-2024-041"
+    ]
+   },
+   {
+    "id": "t18-c02",
+    "tema": 18,
+    "subtema": "Anatomía del aparato locomotor",
+    "nombre": "Huesos: clasificación y partes del hueso largo",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-067",
+     "scs-2023-068",
+     "scs-2024-r02"
+    ]
+   },
+   {
+    "id": "t18-c03",
+    "tema": 18,
+    "subtema": "Anatomía del aparato locomotor",
+    "nombre": "Músculos sinérgicos",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-043"
+    ]
+   },
+   {
+    "id": "t18-c04",
+    "tema": 18,
+    "subtema": "Posiciones del paciente",
+    "nombre": "Posición de Fowler",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-069",
+     "scs-2024-046",
+     "scs-2026-059"
+    ]
+   },
+   {
+    "id": "t18-c05",
+    "tema": 18,
+    "subtema": "Posiciones del paciente",
+    "nombre": "Posición de Morestin o antitrendelenburg",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-070",
+     "scs-2026-060"
+    ]
+   },
+   {
+    "id": "t18-c06",
+    "tema": 18,
+    "subtema": "Posiciones del paciente",
+    "nombre": "Posición genupectoral o mahometana",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-050",
+     "scs-2026-062"
+    ]
+   },
+   {
+    "id": "t18-c07",
+    "tema": 18,
+    "subtema": "Posiciones del paciente",
+    "nombre": "Posición de Sims",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-049"
+    ]
+   },
+   {
+    "id": "t18-c08",
+    "tema": 18,
+    "subtema": "Movilización",
+    "nombre": "Cambios posturales: qué son y cada cuánto",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-072",
+     "scs-2024-042",
+     "scs-2026-061"
+    ]
+   },
+   {
+    "id": "t18-c09",
+    "tema": 18,
+    "subtema": "Movilización",
+    "nombre": "Movilización activa y pasiva, y deambulación",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-071",
+     "scs-2024-051",
+     "scs-2026-058"
+    ]
+   },
+   {
+    "id": "t18-c10",
+    "tema": 18,
+    "subtema": "Movilización",
+    "nombre": "Masaje: maniobras",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-039"
+    ]
+   },
+   {
+    "id": "t19-c01",
+    "tema": 19,
+    "subtema": "Úlceras por presión",
+    "nombre": "Escalas de riesgo: Norton y Braden",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-058",
+     "scs-2023-074",
+     "scs-2024-047",
+     "scs-2026-068"
+    ]
+   },
+   {
+    "id": "t19-c02",
+    "tema": 19,
+    "subtema": "Úlceras por presión",
+    "nombre": "Qué es una úlcera por presión: escara, tejidos afectados y categorías",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-073",
+     "scs-2024-044",
+     "scs-2026-064"
+    ]
+   },
+   {
+    "id": "t19-c03",
+    "tema": 19,
+    "subtema": "Úlceras por presión",
+    "nombre": "Localizaciones más frecuentes",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-053",
+     "scs-2026-066"
+    ]
+   },
+   {
+    "id": "t19-c04",
+    "tema": 19,
+    "subtema": "Úlceras por presión",
+    "nombre": "Isquemia de un tejido",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-r04",
+     "scs-2026-067"
+    ]
+   },
+   {
+    "id": "t19-c05",
+    "tema": 19,
+    "subtema": "Úlceras por presión",
+    "nombre": "Factores de riesgo: presión, cizallamiento y nutrición",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-055",
+     "scs-2024-057",
+     "scs-2026-063"
+    ]
+   },
+   {
+    "id": "t19-c06",
+    "tema": 19,
+    "subtema": "Úlceras por presión",
+    "nombre": "Desbridamiento y esfacelos",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-075",
+     "scs-2024-021",
+     "scs-2024-052"
+    ]
+   },
+   {
+    "id": "t19-c07",
+    "tema": 19,
+    "subtema": "Úlceras por presión",
+    "nombre": "Prevención: apósitos profilácticos",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-065"
+    ]
+   },
+   {
+    "id": "t19-c08",
+    "tema": 19,
+    "subtema": "La piel y sus lesiones",
+    "nombre": "Capas de la piel",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-056"
+    ]
+   },
+   {
+    "id": "t19-c09",
+    "tema": 19,
+    "subtema": "La piel y sus lesiones",
+    "nombre": "Lesiones elementales de la piel (telangiectasia, habón)",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-045",
+     "scs-2024-r03"
+    ]
+   },
+   {
+    "id": "t20-c01",
+    "tema": 20,
+    "subtema": "Termoterapia y crioterapia",
+    "nombre": "Termoterapia: concepto, factores y comprobaciones",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-076",
+     "scs-2023-077",
+     "scs-2024-068"
+    ]
+   },
+   {
+    "id": "t20-c02",
+    "tema": 20,
+    "subtema": "Termoterapia y crioterapia",
+    "nombre": "Efectos del calor y del frío sobre los vasos",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-071",
+     "scs-2026-073"
+    ]
+   },
+   {
+    "id": "t20-c03",
+    "tema": 20,
+    "subtema": "Termoterapia y crioterapia",
+    "nombre": "Técnicas de aplicación de calor",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-070",
+     "scs-2026-072",
+     "scs-2026-075"
+    ]
+   },
+   {
+    "id": "t20-c04",
+    "tema": 20,
+    "subtema": "Termoterapia y crioterapia",
+    "nombre": "Técnicas de aplicación de frío",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-074",
+     "scs-2026-076"
+    ]
+   },
+   {
+    "id": "t20-c05",
+    "tema": 20,
+    "subtema": "Termoterapia y crioterapia",
+    "nombre": "Hidroterapia: baños locales (maniluvio)",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-078"
+    ]
+   },
+   {
+    "id": "t20-c06",
+    "tema": 20,
+    "subtema": "Constantes vitales y equilibrio de líquidos",
+    "nombre": "Respiración y pulso: vocabulario (ortopnea, hiperpnea, taquicardia)",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-069",
+     "scs-2024-084",
+     "scs-2024-r09"
+    ]
+   },
+   {
+    "id": "t20-c07",
+    "tema": 20,
+    "subtema": "Constantes vitales y equilibrio de líquidos",
+    "nombre": "Pulsioxímetro",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-082"
+    ]
+   },
+   {
+    "id": "t20-c08",
+    "tema": 20,
+    "subtema": "Constantes vitales y equilibrio de líquidos",
+    "nombre": "Equilibrio hidroelectrolítico: aldosterona y deshidratación",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-078",
+     "scs-2026-079"
+    ]
+   },
+   {
+    "id": "t21-c01",
+    "tema": 21,
+    "subtema": "Eliminación urinaria",
+    "nombre": "Recogida de orina: urocultivo y diuresis de 24 horas",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-080",
+     "scs-2023-082"
+    ]
+   },
+   {
+    "id": "t21-c02",
+    "tema": 21,
+    "subtema": "Eliminación urinaria",
+    "nombre": "Función del aparato urinario y alteraciones de la orina",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-079",
+     "scs-2023-081"
+    ]
+   },
+   {
+    "id": "t21-c03",
+    "tema": 21,
+    "subtema": "Eliminación urinaria",
+    "nombre": "Cuidados de la sonda vesical",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-077"
+    ]
+   },
+   {
+    "id": "t21-c04",
+    "tema": 21,
+    "subtema": "Oxigenoterapia",
+    "nombre": "Oxigenoterapia y nebulizadores",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-080",
+     "scs-2026-081"
+    ]
+   },
+   {
+    "id": "t22-c01",
+    "tema": 22,
+    "subtema": "Eliminación intestinal",
+    "nombre": "Enemas: de limpieza y opaco",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-083",
+     "scs-2024-r05",
+     "scs-2026-084"
+    ]
+   },
+   {
+    "id": "t22-c02",
+    "tema": 22,
+    "subtema": "Eliminación intestinal",
+    "nombre": "Sondaje rectal",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-085"
+    ]
+   },
+   {
+    "id": "t22-c03",
+    "tema": 22,
+    "subtema": "Eliminación intestinal",
+    "nombre": "Heces: qué son y recogida de muestras",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-084",
+     "scs-2023-r04",
+     "scs-2024-054",
+     "scs-2024-058"
+    ]
+   },
+   {
+    "id": "t22-c04",
+    "tema": 22,
+    "subtema": "Eliminación intestinal",
+    "nombre": "Ostomías: cambio de bolsa y complicaciones",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-083",
+     "scs-2026-086"
+    ]
+   },
+   {
+    "id": "t22-c05",
+    "tema": 22,
+    "subtema": "Vómito y aparato digestivo",
+    "nombre": "Vómito: contenido y recogida de la muestra",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-086",
+     "scs-2023-087"
+    ]
+   },
+   {
+    "id": "t22-c06",
+    "tema": 22,
+    "subtema": "Vómito y aparato digestivo",
+    "nombre": "Estómago: cardias y gastritis",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-088",
+     "scs-2023-r10"
+    ]
+   },
+   {
+    "id": "t23-c01",
+    "tema": 23,
+    "subtema": "Dietas terapéuticas",
+    "nombre": "Dieta absoluta",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-091",
+     "scs-2026-090"
+    ]
+   },
+   {
+    "id": "t23-c02",
+    "tema": 23,
+    "subtema": "Dietas terapéuticas",
+    "nombre": "Dieta hiposódica",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-093",
+     "scs-2026-093"
+    ]
+   },
+   {
+    "id": "t23-c03",
+    "tema": 23,
+    "subtema": "Dietas terapéuticas",
+    "nombre": "Otras dietas: astringente, hipocalórica, túrmix y enfermedad de Crohn",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-090",
+     "scs-2023-094",
+     "scs-2024-r06",
+     "scs-2026-095"
+    ]
+   },
+   {
+    "id": "t23-c04",
+    "tema": 23,
+    "subtema": "Dietas terapéuticas",
+    "nombre": "Concepto de dieta",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-r09"
+    ]
+   },
+   {
+    "id": "t23-c05",
+    "tema": 23,
+    "subtema": "Nutrientes",
+    "nombre": "Proteínas: función y valor biológico",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-089",
+     "scs-2026-091",
+     "scs-2026-098"
+    ]
+   },
+   {
+    "id": "t23-c06",
+    "tema": 23,
+    "subtema": "Nutrientes",
+    "nombre": "Otros nutrientes y valor energético",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-092",
+     "scs-2026-r03"
+    ]
+   },
+   {
+    "id": "t23-c07",
+    "tema": 23,
+    "subtema": "Nutrientes",
+    "nombre": "Insulina y glucosa",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-096"
+    ]
+   },
+   {
+    "id": "t23-c08",
+    "tema": 23,
+    "subtema": "Nutrición enteral y parenteral",
+    "nombre": "Nutrición parenteral",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-095",
+     "scs-2024-061",
+     "scs-2026-096"
+    ]
+   },
+   {
+    "id": "t23-c09",
+    "tema": 23,
+    "subtema": "Nutrición enteral y parenteral",
+    "nombre": "Sonda nasogástrica: posición, tipo y técnica",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-060",
+     "scs-2026-087",
+     "scs-2026-088",
+     "scs-2026-089"
+    ]
+   },
+   {
+    "id": "t23-c10",
+    "tema": 23,
+    "subtema": "Nutrición enteral y parenteral",
+    "nombre": "Nutrición enteral: administración y gastrostomía",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-085",
+     "scs-2026-092",
+     "scs-2026-094"
+    ]
+   },
+   {
+    "id": "t23-c11",
+    "tema": 23,
+    "subtema": "Alteraciones de la deglución y la digestión",
+    "nombre": "Disfagia",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-097",
+     "scs-2026-135"
+    ]
+   },
+   {
+    "id": "t23-c12",
+    "tema": 23,
+    "subtema": "Alteraciones de la deglución y la digestión",
+    "nombre": "Pirosis",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-059"
+    ]
+   },
+   {
+    "id": "t24-c01",
+    "tema": 24,
+    "subtema": "Administración de medicamentos",
+    "nombre": "Los «correctos» de la administración",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-102",
+     "scs-2024-064"
+    ]
+   },
+   {
+    "id": "t24-c02",
+    "tema": 24,
+    "subtema": "Administración de medicamentos",
+    "nombre": "Conservación: fotosensibles, termolábiles, envase original y caducados",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-103",
+     "scs-2024-r07",
+     "scs-2026-032",
+     "scs-2026-r04"
+    ]
+   },
+   {
+    "id": "t24-c03",
+    "tema": 24,
+    "subtema": "Farmacología general",
+    "nombre": "Farmacocinética y absorción",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-100",
+     "scs-2024-065"
+    ]
+   },
+   {
+    "id": "t24-c04",
+    "tema": 24,
+    "subtema": "Farmacología general",
+    "nombre": "Interacción farmacológica",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-101",
+     "scs-2026-104"
+    ]
+   },
+   {
+    "id": "t24-c05",
+    "tema": 24,
+    "subtema": "Farmacología general",
+    "nombre": "Grupos de fármacos (carminativos)",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-066"
+    ]
+   },
+   {
+    "id": "t24-c06",
+    "tema": 24,
+    "subtema": "Farmacovigilancia y seguridad",
+    "nombre": "Farmacovigilancia: reacciones adversas y alergias",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-099",
+     "scs-2026-102"
+    ]
+   },
+   {
+    "id": "t24-c07",
+    "tema": 24,
+    "subtema": "Farmacovigilancia y seguridad",
+    "nombre": "Medicamentos de alto riesgo y de estrecho margen terapéutico",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-100",
+     "scs-2026-101"
+    ]
+   },
+   {
+    "id": "t25-c01",
+    "tema": 25,
+    "subtema": "Exploración y pruebas diagnósticas",
+    "nombre": "Exploración física y anamnesis",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-105",
+     "scs-2024-070",
+     "scs-2024-071",
+     "scs-2026-030",
+     "scs-2026-r06"
+    ]
+   },
+   {
+    "id": "t25-c02",
+    "tema": 25,
+    "subtema": "Exploración y pruebas diagnósticas",
+    "nombre": "Audiograma y audiometría",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-107",
+     "scs-2026-r05"
+    ]
+   },
+   {
+    "id": "t25-c03",
+    "tema": 25,
+    "subtema": "Exploración y pruebas diagnósticas",
+    "nombre": "Registros eléctricos: electrocardiograma y electroencefalograma",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-106",
+     "scs-2024-073",
+     "scs-2026-106"
+    ]
+   },
+   {
+    "id": "t25-c04",
+    "tema": 25,
+    "subtema": "Exploración y pruebas diagnósticas",
+    "nombre": "Gasometría arterial y espirometría",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-099",
+     "scs-2024-074",
+     "scs-2026-105"
+    ]
+   },
+   {
+    "id": "t25-c05",
+    "tema": 25,
+    "subtema": "Exploración y pruebas diagnósticas",
+    "nombre": "Punciones: paracentesis y toracocentesis",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-104",
+     "scs-2026-112",
+     "scs-2026-r08"
+    ]
+   },
+   {
+    "id": "t25-c06",
+    "tema": 25,
+    "subtema": "Exploración y pruebas diagnósticas",
+    "nombre": "Citología y biopsia",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-109",
+     "scs-2026-109",
+     "scs-2026-r07"
+    ]
+   },
+   {
+    "id": "t25-c07",
+    "tema": 25,
+    "subtema": "Exploración y pruebas diagnósticas",
+    "nombre": "Radiología con contraste y resonancia",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-108",
+     "scs-2023-110",
+     "scs-2024-072",
+     "scs-2026-110",
+     "scs-2026-111"
+    ]
+   },
+   {
+    "id": "t25-c08",
+    "tema": 25,
+    "subtema": "Quirófano",
+    "nombre": "Tipos de cirugía",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-111",
+     "scs-2023-112",
+     "scs-2024-081"
+    ]
+   },
+   {
+    "id": "t25-c09",
+    "tema": 25,
+    "subtema": "Quirófano",
+    "nombre": "Zonas del área quirúrgica",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-r05",
+     "scs-2026-117"
+    ]
+   },
+   {
+    "id": "t25-c10",
+    "tema": 25,
+    "subtema": "Quirófano",
+    "nombre": "Instrumental: diéresis",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-082",
+     "scs-2026-107"
+    ]
+   },
+   {
+    "id": "t25-c11",
+    "tema": 25,
+    "subtema": "Quirófano",
+    "nombre": "Drenajes: Penrose, redón y finalidad",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-083",
+     "scs-2026-114",
+     "scs-2026-118",
+     "scs-2026-r09"
+    ]
+   },
+   {
+    "id": "t25-c12",
+    "tema": 25,
+    "subtema": "Quirófano",
+    "nombre": "Posiciones quirúrgicas (Trendelenburg)",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-113"
+    ]
+   },
+   {
+    "id": "t25-c13",
+    "tema": 25,
+    "subtema": "Quirófano",
+    "nombre": "Lavado de manos quirúrgico",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-048"
+    ]
+   },
+   {
+    "id": "t26-c01",
+    "tema": 26,
+    "subtema": "Primeros auxilios y urgencias",
+    "nombre": "Conducta PAS y objetivos de los primeros auxilios",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-115",
+     "scs-2023-116",
+     "scs-2024-048"
+    ]
+   },
+   {
+    "id": "t26-c02",
+    "tema": 26,
+    "subtema": "Primeros auxilios y urgencias",
+    "nombre": "Urgencia y emergencia",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-117",
+     "scs-2026-127",
+     "scs-2026-r10"
+    ]
+   },
+   {
+    "id": "t26-c03",
+    "tema": 26,
+    "subtema": "Primeros auxilios y urgencias",
+    "nombre": "Asfixia, síncope y shock",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-118",
+     "scs-2023-120",
+     "scs-2023-r07"
+    ]
+   },
+   {
+    "id": "t26-c04",
+    "tema": 26,
+    "subtema": "Reanimación",
+    "nombre": "RCP básica y ambú",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-119",
+     "scs-2024-075",
+     "scs-2024-078",
+     "scs-2024-r08"
+    ]
+   },
+   {
+    "id": "t26-c05",
+    "tema": 26,
+    "subtema": "Reanimación",
+    "nombre": "Atragantamiento (OVACE) y maniobra de Heimlich",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-076",
+     "scs-2024-079"
+    ]
+   },
+   {
+    "id": "t26-c06",
+    "tema": 26,
+    "subtema": "Reanimación",
+    "nombre": "Carro de paradas",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-080",
+     "scs-2026-128",
+     "scs-2026-129"
+    ]
+   },
+   {
+    "id": "t26-c07",
+    "tema": 26,
+    "subtema": "Heridas, hemorragias y quemaduras",
+    "nombre": "Heridas según el agente: incisa y avulsión",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-121",
+     "scs-2026-120",
+     "scs-2026-121"
+    ]
+   },
+   {
+    "id": "t26-c08",
+    "tema": 26,
+    "subtema": "Heridas, hemorragias y quemaduras",
+    "nombre": "Heridas: profundidad, tiempo de evolución y cicatrización",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-114",
+     "scs-2023-122",
+     "scs-2026-069",
+     "scs-2026-122"
+    ]
+   },
+   {
+    "id": "t26-c09",
+    "tema": 26,
+    "subtema": "Heridas, hemorragias y quemaduras",
+    "nombre": "Hemorragias: tipos",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-077",
+     "scs-2026-123"
+    ]
+   },
+   {
+    "id": "t26-c10",
+    "tema": 26,
+    "subtema": "Heridas, hemorragias y quemaduras",
+    "nombre": "Hemoptisis",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-123",
+     "scs-2024-032"
+    ]
+   },
+   {
+    "id": "t26-c11",
+    "tema": 26,
+    "subtema": "Heridas, hemorragias y quemaduras",
+    "nombre": "Quemaduras: grados y regla de los 9",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-124",
+     "scs-2026-124"
+    ]
+   },
+   {
+    "id": "t26-c12",
+    "tema": 26,
+    "subtema": "Traumatismos y vendajes",
+    "nombre": "Traumatismos: fractura y calambre",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-119",
+     "scs-2026-125"
+    ]
+   },
+   {
+    "id": "t26-c13",
+    "tema": 26,
+    "subtema": "Traumatismos y vendajes",
+    "nombre": "Vendajes: técnicas y tijeras de Lister",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-113",
+     "scs-2026-126"
+    ]
+   },
+   {
+    "id": "t27-c01",
+    "tema": 27,
+    "subtema": "Envejecimiento",
+    "nombre": "Gerontología y concepto de envejecimiento",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-125",
+     "scs-2024-085",
+     "scs-2026-056"
+    ]
+   },
+   {
+    "id": "t27-c02",
+    "tema": 27,
+    "subtema": "Envejecimiento",
+    "nombre": "Edades: cronológica y fisiológica",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-r10",
+     "scs-2026-134"
+    ]
+   },
+   {
+    "id": "t27-c03",
+    "tema": 27,
+    "subtema": "Envejecimiento",
+    "nombre": "Cambios físicos con la edad",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-126",
+     "scs-2024-088",
+     "scs-2024-089"
+    ]
+   },
+   {
+    "id": "t27-c04",
+    "tema": 27,
+    "subtema": "Patologías y cuidados de la persona mayor",
+    "nombre": "Artrosis",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-086",
+     "scs-2026-049",
+     "scs-2026-131"
+    ]
+   },
+   {
+    "id": "t27-c05",
+    "tema": 27,
+    "subtema": "Patologías y cuidados de la persona mayor",
+    "nombre": "Otras patologías del aparato locomotor: osteoporosis y Perthes",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-127",
+     "scs-2024-090",
+     "scs-2026-130"
+    ]
+   },
+   {
+    "id": "t27-c06",
+    "tema": 27,
+    "subtema": "Patologías y cuidados de la persona mayor",
+    "nombre": "Complicaciones de la inmovilidad",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-087",
+     "scs-2024-092",
+     "scs-2026-132"
+    ]
+   },
+   {
+    "id": "t27-c07",
+    "tema": 27,
+    "subtema": "Patologías y cuidados de la persona mayor",
+    "nombre": "Caídas: factores de riesgo",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-128"
+    ]
+   },
+   {
+    "id": "t27-c08",
+    "tema": 27,
+    "subtema": "Patologías y cuidados de la persona mayor",
+    "nombre": "Demencias: Alzheimer",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-133"
+    ]
+   },
+   {
+    "id": "t27-c09",
+    "tema": 27,
+    "subtema": "Patologías y cuidados de la persona mayor",
+    "nombre": "Cuidados respiratorios de la persona mayor",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-091"
+    ]
+   },
+   {
+    "id": "t28-c01",
+    "tema": 28,
+    "subtema": "Trastornos mentales",
+    "nombre": "Trastornos: anorexia nerviosa, agorafobia y distimia",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-098",
+     "scs-2023-132",
+     "scs-2023-133"
+    ]
+   },
+   {
+    "id": "t28-c02",
+    "tema": 28,
+    "subtema": "Trastornos mentales",
+    "nombre": "Factores relacionados con los trastornos mentales",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-131"
+    ]
+   },
+   {
+    "id": "t28-c03",
+    "tema": 28,
+    "subtema": "Planes de salud mental",
+    "nombre": "Plan de Salud Mental de Cantabria 2022-2026",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-136",
+     "scs-2026-137",
+     "scs-2026-138"
+    ]
+   },
+   {
+    "id": "t28-c04",
+    "tema": 28,
+    "subtema": "Planes de salud mental",
+    "nombre": "Pacto Europeo por la Salud Mental",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-130"
+    ]
+   },
+   {
+    "id": "t29-c01",
+    "tema": 29,
+    "subtema": "Paciente terminal y duelo",
+    "nombre": "Etapas del duelo de Kübler-Ross",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-137",
+     "scs-2024-094",
+     "scs-2026-142"
+    ]
+   },
+   {
+    "id": "t29-c02",
+    "tema": 29,
+    "subtema": "Paciente terminal y duelo",
+    "nombre": "Enfermedad terminal y cuidados paliativos",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-136",
+     "scs-2024-093",
+     "scs-2024-099",
+     "scs-2024-100"
+    ]
+   },
+   {
+    "id": "t29-c03",
+    "tema": 29,
+    "subtema": "Muerte y cuidados post mortem",
+    "nombre": "Signos de muerte, agonía y vocabulario (óbito, exitus)",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-135",
+     "scs-2023-138",
+     "scs-2024-095",
+     "scs-2026-141"
+    ]
+   },
+   {
+    "id": "t29-c04",
+    "tema": 29,
+    "subtema": "Muerte y cuidados post mortem",
+    "nombre": "Amortajamiento",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-096",
+     "scs-2026-140"
+    ]
+   },
+   {
+    "id": "t30-c01",
+    "tema": 30,
+    "subtema": "Recién nacido",
+    "nombre": "Vérnix caseosa",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-141",
+     "scs-2024-034"
+    ]
+   },
+   {
+    "id": "t30-c02",
+    "tema": 30,
+    "subtema": "Recién nacido",
+    "nombre": "Meconio y fontanelas",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-142",
+     "scs-2026-149"
+    ]
+   },
+   {
+    "id": "t30-c03",
+    "tema": 30,
+    "subtema": "Recién nacido",
+    "nombre": "Frecuencia cardíaca del recién nacido",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-143",
+     "scs-2024-036",
+     "scs-2026-144"
+    ]
+   },
+   {
+    "id": "t30-c04",
+    "tema": 30,
+    "subtema": "Recién nacido",
+    "nombre": "Antropometría: peso, talla, perímetro craneal y percentiles",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-140",
+     "scs-2024-033",
+     "scs-2024-037",
+     "scs-2026-150"
+    ]
+   },
+   {
+    "id": "t30-c05",
+    "tema": 30,
+    "subtema": "Recién nacido",
+    "nombre": "Periodo neonatal y adaptación a la vida extrauterina",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-139",
+     "scs-2023-r08"
+    ]
+   },
+   {
+    "id": "t30-c06",
+    "tema": 30,
+    "subtema": "Recién nacido",
+    "nombre": "Test de Apgar",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-143"
+    ]
+   },
+   {
+    "id": "t30-c07",
+    "tema": 30,
+    "subtema": "Recién nacido",
+    "nombre": "Higiene y baño del recién nacido",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-063",
+     "scs-2026-147"
+    ]
+   },
+   {
+    "id": "t30-c08",
+    "tema": 30,
+    "subtema": "Recién nacido",
+    "nombre": "Incubadora",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-r01"
+    ]
+   },
+   {
+    "id": "t30-c09",
+    "tema": 30,
+    "subtema": "Embarazo, parto y puerperio",
+    "nombre": "Parto a término y cordón umbilical",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-035",
+     "scs-2024-038"
+    ]
+   },
+   {
+    "id": "t30-c10",
+    "tema": 30,
+    "subtema": "Embarazo, parto y puerperio",
+    "nombre": "Puerperio y lactancia: duración, prolactina y calostro",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-150",
+     "scs-2024-062",
+     "scs-2026-148"
+    ]
+   },
+   {
+    "id": "t30-c11",
+    "tema": 30,
+    "subtema": "Embarazo, parto y puerperio",
+    "nombre": "Cribado de diabetes gestacional (test de O'Sullivan)",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-145"
+    ]
+   },
+   {
+    "id": "t30-c12",
+    "tema": 30,
+    "subtema": "Aparato reproductor",
+    "nombre": "Caracteres sexuales primarios",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-144",
+     "scs-2023-146"
+    ]
+   },
+   {
+    "id": "t30-c13",
+    "tema": 30,
+    "subtema": "Aparato reproductor",
+    "nombre": "Anatomía y patología del aparato genital",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-145",
+     "scs-2023-147",
+     "scs-2023-148",
+     "scs-2023-149"
+    ]
+   }
+  ]
+ }
 };

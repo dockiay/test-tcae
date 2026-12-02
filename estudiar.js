@@ -14,6 +14,7 @@
   const SESION = { min: 10, max: 30 };            // tamaño de una tanda de «Estudiar hoy»
   const REPARTO = { repaso: 0.5, flojas: 0.3 };   // como mucho, la parte de repasos; la de materias flojas
   const MATERIAS_FLOJAS = 3;
+  const REFUERZO = { riesgo: 0.4, min: 2, max: 0.3 }; // refuerzo de lo que más cae: desde qué riesgo de olvido y cuántas por tanda
   const OBJETIVO_MAX = 120;                       // tope del objetivo ajustado por la fecha del examen
   const SEMANA_DIAS = 7;
 
@@ -147,7 +148,8 @@
 
   // ---------- «Estudiar hoy» ----------
   // Una tanda mezcla, por este orden de prioridad:
-  //  1. los repasos espaciados que tocan hoy (hasta la mitad),
+  //  1. los repasos espaciados que tocan hoy (hasta la mitad) y, con ellos, el refuerzo de lo que más cae en los
+  //     exámenes oficiales y lleva tiempo sin verse,
   //  2. preguntas sin dominar de sus materias más flojas (las de menor dominio entre las empezadas),
   //  3. preguntas nuevas, empezando por los temas que menos ha visto y, a igualdad, por los que más pesan en el examen.
   // Si un grupo no llega, se completa con los demás.
@@ -156,10 +158,12 @@
     const faltan = r.objetivo - r.hoy;
     return Math.max(SESION.min, Math.min(SESION.max, faltan > 0 ? faltan : SESION.min));
   }
-  // Peso de cada tema en el examen: cuántas preguntas suyas han caído en los exámenes oficiales del banco.
+  // Peso de cada tema en el examen: su cuota media en los exámenes oficiales (App.FRECUENCIA, que iguala
+  // exámenes de distinto tamaño) y, si no hay análisis, cuántas preguntas suyas han caído en los del banco.
   const PESO = {};
   for (const p of A.PREGUNTAS) if (p.oficial) PESO[p.materia] = (PESO[p.materia] || 0) + 1;
-  const peso = m => PESO[m] || 0;
+  const CUOTA = (A.FRECUENCIA && A.FRECUENCIA.temas) || {};
+  const peso = m => CUOTA[m] ? CUOTA[m].cuota : (PESO[m] || 0);
   // Las más flojas entre las empezadas. A igual flojera (mismo tramo de 10 puntos de dominio), antes el tema
   // que más preguntas trae al examen.
   function materiasFlojas() {
@@ -175,6 +179,11 @@
       return k;
     };
     const repasos = priorizar(P.paraHoy(d, A.TODAS));
+    // Refuerzo: preguntas ya vistas (aunque estén dominadas) de lo que más cae en los exámenes, cuando el modelo
+    // de olvido del camino dice que ya se están yendo. Van con los repasos, las más olvidadas primero.
+    const riesgoDe = window.Camino && window.Camino.riesgoDe;
+    const refuerzo = riesgoDe && A.vecesCaida ? A.TODAS.filter(id => { const e = P.estado(d, id); return (e === "vista" || e === "dominada") && A.vecesCaida(A.POR_ID.get(id)) >= 2; })
+      .map(id => ({ id, r: riesgoDe(id) })).filter(x => x.r >= REFUERZO.riesgo).sort((a, b) => b.r - a.r).map(x => x.id) : [];
     const flojas = materiasFlojas();
     const sinDominar = m => {
       const ids = priorizar(A.POR_MATERIA[m] || []);
@@ -195,6 +204,8 @@
 
     const partes = { repaso: 0, flojas: 0, nuevas: 0, otras: 0 };
     partes.repaso += tomar(repasos, Math.ceil(n * REPARTO.repaso), "repaso");
+    // El refuerzo ocupa el hueco que dejen los repasos en su mitad, con un mínimo y un máximo por tanda.
+    partes.repaso += tomar(refuerzo, Math.min(Math.ceil(n * REFUERZO.max), Math.max(REFUERZO.min, Math.ceil(n * REPARTO.repaso) - partes.repaso)), "repaso");
     partes.flojas += tomar(deFlojas, Math.ceil(n * REPARTO.flojas), "flojas");
     partes.nuevas += tomar(nuevas, n, "nuevas");
     // Rellenar si algún grupo se quedó corto.
