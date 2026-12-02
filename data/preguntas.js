@@ -12,6 +12,16 @@ window.BANCO = {
    "ref": "BOE-A-1982-635",
    "ultima_actualizacion": "2021-03-25"
   },
+  "LSCS": {
+   "nombre": "Ley de Cantabria 10/2001, de creación del Servicio Cántabro de Salud",
+   "ref": "BOE-A-2002-1377",
+   "ultima_actualizacion": "2026-05-01"
+  },
+  "DMAPA": {
+   "nombre": "Decreto 27/2011, mapa sanitario de Cantabria",
+   "ref": "BOC-2011-4690",
+   "ultima_actualizacion": "2026-12-02"
+  },
   "LOVG": {
    "nombre": "LO 1/2004, de Medidas de Protección Integral contra la Violencia de Género",
    "ref": "BOE-A-2004-21760",
@@ -765,6 +775,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 22,
     "reserva": false
+   },
+   "subdestreza": "t7-areas",
+   "ideas": {
+    "b": "t7-numeracion-areas",
+    "c": "t7-area-especial",
+    "d": "t7-zona-area-santander"
    }
   },
   {
@@ -791,6 +807,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 23,
     "reserva": false
+   },
+   "subdestreza": "t7-areas",
+   "ideas": {
+    "a": "t7-area-especial",
+    "b": "t7-area-especial",
+    "d": "t7-area-especial"
    }
   },
   {
@@ -817,6 +839,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 24,
     "reserva": false
+   },
+   "subdestreza": "t7-zonas-municipios",
+   "ideas": {
+    "b": "t7-localidad-sigue-municipio",
+    "c": "t7-miera-ason",
+    "d": "t7-localidad-sigue-municipio"
    }
   },
   {
@@ -8729,6 +8757,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 12,
     "reserva": false
+   },
+   "subdestreza": "t7-zonas-municipios",
+   "ideas": {
+    "b": "t7-castro-norte",
+    "c": "t7-castro-norte",
+    "d": "t7-castro-norte"
    }
   },
   {
@@ -8755,6 +8789,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 13,
     "reserva": false
+   },
+   "subdestreza": "t7-zonas-centro",
+   "ideas": {
+    "a": "t7-centro-cudeyo",
+    "c": "t7-centro-cudeyo",
+    "d": "t7-centro-cudeyo"
    }
   },
   {
@@ -8781,6 +8821,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 14,
     "reserva": false
+   },
+   "subdestreza": "t7-gerente",
+   "ideas": {
+    "b": "t7-vacaciones-consejero",
+    "c": "t7-vacaciones-consejero",
+    "d": "t7-vacaciones-consejero"
    }
   },
   {
@@ -14646,6 +14692,1137 @@ window.BANCO = {
      "d": "El artículo 6 reconoce su origen cántabro, pero en ningún caso derechos políticos."
     },
     "truco": "Español + empadronado en Cantabria."
+   }
+  },
+  {
+   "id": "t7-p001",
+   "tema": "naturaleza",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "Según la Ley de Cantabria 10/2001, el Servicio Cántabro de Salud es:",
+   "opciones": {
+    "a": "Un organismo público con carácter de organismo autónomo, con personalidad jurídica y patrimonio propio.",
+    "b": "Una dirección general de la Consejería de Sanidad.",
+    "c": "Un servicio periférico del Ministerio de Sanidad.",
+    "d": "Un órgano consultivo del Gobierno de Cantabria."
+   },
+   "correcta": "a",
+   "explicacion": "Organismo autónomo (art. 1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LSCS",
+    "articulo": "Ley, art. 1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-1377#a1",
+    "cita": "Se crea, con la denominación de Servicio Cántabro de Salud, un organismo público con el carácter de organismo autónomo, con personalidad jurídica y plena capacidad de obrar, dotado de patrimonio propio"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-naturaleza",
+   "ideas": {
+    "b": "t7-scs-direccion-general",
+    "c": "t7-adscripcion",
+    "d": "t7-consejo-asesor-decide"
+   },
+   "leccion": {
+    "porque": "El artículo 1 crea el SCS como organismo público con carácter de organismo autónomo, con personalidad jurídica, plena capacidad de obrar y patrimonio propio.",
+    "descartes": {
+     "b": "Está adscrito a la Consejería, pero tiene personalidad jurídica propia.",
+     "c": "Es un organismo de la Comunidad Autónoma de Cantabria, no del Estado.",
+     "d": "Gestiona la asistencia sanitaria; el órgano consultivo es su Consejo Asesor de Salud."
+    },
+    "truco": "Organismo autónomo."
+   }
+  },
+  {
+   "id": "t7-p002",
+   "tema": "naturaleza",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "El Servicio Cántabro de Salud está adscrito, según el artículo 3 de su ley de creación:",
+   "opciones": {
+    "a": "A la Consejería competente en materia de sanidad, que tiene su dirección estratégica y el control de resultados.",
+    "b": "Al Ministerio de Sanidad.",
+    "c": "A la Consejería de Presidencia.",
+    "d": "Al Parlamento de Cantabria."
+   },
+   "correcta": "a",
+   "explicacion": "Consejería de Sanidad.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LSCS",
+    "articulo": "Ley, art. 3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-1377#a3",
+    "cita": "El Servicio Cántabro de Salud estará adscrito a la Consejería de Sanidad, Consumo y Servicios Sociales del Gobierno de Cantabria, a la cual corresponderá su dirección estratégica, la evaluación y el control de los resultados de su actividad"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-naturaleza",
+   "ideas": {
+    "b": "t7-adscripcion",
+    "c": "t7-adscripcion",
+    "d": "t7-adscripcion"
+   },
+   "leccion": {
+    "porque": "El artículo 3 lo adscribe a la Consejería de Sanidad (en la ley, «de Sanidad, Consumo y Servicios Sociales»), que tiene su dirección estratégica, evaluación y control.",
+    "descartes": {
+     "b": "Es un organismo autonómico.",
+     "c": "La adscripción es a la Consejería de Sanidad.",
+     "d": "El Parlamento no es una administración a la que se adscriban organismos."
+    },
+    "truco": "La Consejería marca el rumbo."
+   }
+  },
+  {
+   "id": "t7-p003",
+   "tema": "naturaleza",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "Según el artículo 3.1 del Estatuto del Servicio Cántabro de Salud, entre sus funciones está:",
+   "opciones": {
+    "a": "La prestación de asistencia sanitaria en centros y servicios sanitarios, en el ámbito primario y especializado.",
+    "b": "La prestación de asistencia sanitaria solo en el ámbito hospitalario.",
+    "c": "Fijar la política sanitaria de la Comunidad Autónoma.",
+    "d": "Aprobar su propio Estatuto."
+   },
+   "correcta": "a",
+   "explicacion": "Primario y especializado.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LSCS",
+    "articulo": "Estatuto, art. 3.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-1377#a3-2",
+    "cita": "c) La prestación de asistencia sanitaria en centros y servicios sanitarios, en el ámbito primario y especializado."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-naturaleza",
+   "ideas": {
+    "b": "t7-fines-solo-hospitales",
+    "c": "t7-adscripcion",
+    "d": "t7-estatuto-norma-aparte"
+   },
+   "leccion": {
+    "porque": "La letra c) del 3.1 atribuye al SCS la asistencia sanitaria en el ámbito primario y especializado.",
+    "descartes": {
+     "b": "También la primaria: los centros de salud son del SCS.",
+     "c": "La política sanitaria la fija la Consejería; el SCS se somete a sus criterios (3.2).",
+     "d": "El Estatuto lo aprobó la ley de creación en su anexo."
+    },
+    "truco": "Del centro de salud al hospital."
+   }
+  },
+  {
+   "id": "t7-p004",
+   "tema": "naturaleza",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "El Estatuto del Servicio Cántabro de Salud:",
+   "opciones": {
+    "a": "Se aprueba en el anexo de la Ley de Cantabria 10/2001.",
+    "b": "Se aprobó por orden del Consejero de Sanidad.",
+    "c": "Es el Decreto 27/2011.",
+    "d": "No existe: el SCS se rige solo por la Ley General de Sanidad."
+   },
+   "correcta": "a",
+   "explicacion": "Anexo de la Ley 10/2001.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LSCS",
+    "articulo": "Ley, disposición adicional primera",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-1377#daprimera",
+    "cita": "Se aprueba el Estatuto del Servicio Cántabro de Salud que se contiene en el anexo de la presente Ley."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-naturaleza",
+   "ideas": {
+    "b": "t7-estatuto-norma-aparte",
+    "c": "t7-cambio-nombre-centro",
+    "d": "t7-estatuto-norma-aparte"
+   },
+   "leccion": {
+    "porque": "La disposición adicional primera de la Ley 10/2001 aprueba el Estatuto que se contiene en su anexo.",
+    "descartes": {
+     "b": "Lo aprueba la propia ley; el Gobierno puede modificar algunos artículos por decreto.",
+     "c": "El Decreto 27/2011 es el mapa sanitario.",
+     "d": "Existe y se rige por él y por su ley de creación (Estatuto, art. 1)."
+    },
+    "truco": "Ley delante, Estatuto en el anexo."
+   }
+  },
+  {
+   "id": "t7-p005",
+   "tema": "organos",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "Según el artículo 5 del Estatuto del SCS, es órgano de participación:",
+   "opciones": {
+    "a": "El Consejo Asesor de Salud.",
+    "b": "El Director Gerente.",
+    "c": "El Consejo de Dirección.",
+    "d": "Los Directores de Área."
+   },
+   "correcta": "a",
+   "explicacion": "Consejo Asesor de Salud.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LSCS",
+    "articulo": "Estatuto, art. 5.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-1377#a5-2",
+    "cita": "Es órgano de participación el Consejo Asesor de Salud."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-organos",
+   "ideas": {
+    "b": "t7-tipos-organos",
+    "c": "t7-consejo-direccion-vigente",
+    "d": "t7-tipos-organos"
+   },
+   "leccion": {
+    "porque": "El 5.4: «Es órgano de participación el Consejo Asesor de Salud».",
+    "descartes": {
+     "b": "Es órgano de dirección.",
+     "c": "Era un órgano de dirección y está derogado desde 2015.",
+     "d": "Son órganos de dirección (5.2)."
+    },
+    "truco": "Participa el Consejo Asesor."
+   }
+  },
+  {
+   "id": "t7-p006",
+   "tema": "organos",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "El Director Gerente del Servicio Cántabro de Salud es nombrado:",
+   "opciones": {
+    "a": "Por el Gobierno de Cantabria, a propuesta del Consejero competente en sanidad.",
+    "b": "Por el Consejero de Sanidad.",
+    "c": "Por el Parlamento de Cantabria.",
+    "d": "Por el Consejo Asesor de Salud."
+   },
+   "correcta": "a",
+   "explicacion": "Gobierno, a propuesta del Consejero.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LSCS",
+    "articulo": "Estatuto, art. 9.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-1377#a9-2",
+    "cita": "El Director Gerente del Servicio Cántabro de Salud será nombrado por el Gobierno de Cantabria, a propuesta del Consejero de Sanidad, Consumo y Servicios Sociales"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-organos",
+   "ideas": {
+    "b": "t7-nombra-gerente",
+    "c": "t7-nombra-gerente",
+    "d": "t7-consejo-asesor-decide"
+   },
+   "leccion": {
+    "porque": "El 9.1 del Estatuto: lo nombra el Gobierno de Cantabria a propuesta del Consejero.",
+    "descartes": {
+     "b": "El Consejero propone; nombra el Gobierno.",
+     "c": "El Parlamento no interviene.",
+     "d": "El Consejo Asesor asesora; no nombra."
+    },
+    "truco": "El Consejero propone, el Gobierno nombra."
+   }
+  },
+  {
+   "id": "t7-p007",
+   "tema": "organos",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "El Director Gerente del SCS tiene la consideración de:",
+   "opciones": {
+    "a": "Alto cargo de la Administración de Cantabria, con rango de Director General.",
+    "b": "Funcionario de carrera de libre designación.",
+    "c": "Presidente del Consejo Asesor de Salud.",
+    "d": "Órgano de participación del SCS."
+   },
+   "correcta": "a",
+   "explicacion": "Alto cargo, rango de Director General.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LSCS",
+    "articulo": "Estatuto, art. 9.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-1377#a9-2",
+    "cita": "El Director Gerente tendrá la consideración de alto cargo de la Administración de la Comunidad Autónoma de Cantabria, con rango de Director General."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-organos",
+   "ideas": {
+    "b": "t7-nombra-gerente",
+    "c": "t7-consejo-asesor-preside",
+    "d": "t7-tipos-organos"
+   },
+   "leccion": {
+    "porque": "El 9.2 le da la consideración de alto cargo con rango de Director General.",
+    "descartes": {
+     "b": "Es alto cargo; si fuera funcionario, pasaría a servicios especiales (9.4).",
+     "c": "El Consejo Asesor lo preside el Consejero.",
+     "d": "Es el primero de los órganos de dirección."
+    },
+    "truco": "Gerente = rango de Director General."
+   }
+  },
+  {
+   "id": "t7-p008",
+   "tema": "organos",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "El Consejo Asesor de Salud del SCS:",
+   "opciones": {
+    "a": "Lo preside el Consejero de Sanidad y se reúne con carácter ordinario dos veces al año.",
+    "b": "Lo preside el Director Gerente y se reúne cada mes.",
+    "c": "Aprueba la memoria anual y los presupuestos del SCS.",
+    "d": "Es un órgano de dirección del SCS."
+   },
+   "correcta": "a",
+   "explicacion": "Preside el Consejero; dos reuniones ordinarias al año.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LSCS",
+    "articulo": "Estatuto, art. 15.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-1377#a15",
+    "cita": "El Consejo Asesor de Salud se reunirá, con carácter ordinario, dos veces al año."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-organos",
+   "ideas": {
+    "b": "t7-consejo-asesor-preside",
+    "c": "t7-consejo-asesor-decide",
+    "d": "t7-tipos-organos"
+   },
+   "leccion": {
+    "porque": "El 13.1 da la presidencia al Consejero y el 15.1 fija dos reuniones ordinarias al año.",
+    "descartes": {
+     "b": "Lo preside el Consejero y se reúne dos veces al año en ordinaria.",
+     "c": "Conoce e informa la memoria y conoce la propuesta de presupuestos; no los aprueba.",
+     "d": "Es el órgano de participación."
+    },
+    "truco": "Preside el Consejero; dos al año."
+   }
+  },
+  {
+   "id": "t7-p009",
+   "tema": "gerente",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "Respecto del personal del Servicio Cántabro de Salud, en materia de vacaciones, licencias y permisos es competente:",
+   "opciones": {
+    "a": "El Director Gerente.",
+    "b": "El Consejero de Sanidad.",
+    "c": "El Gobierno de Cantabria.",
+    "d": "El Consejo Asesor de Salud."
+   },
+   "correcta": "a",
+   "explicacion": "Director Gerente (Estatuto, art. 18.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LSCS",
+    "articulo": "Estatuto, art. 18.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-1377#a18",
+    "cita": "El Director Gerente será competente, respecto del personal del Servicio Cántabro de Salud, en materia de vacaciones, licencias y permisos."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-gerente",
+   "ideas": {
+    "b": "t7-vacaciones-consejero",
+    "c": "t7-vacaciones-consejero",
+    "d": "t7-consejo-asesor-decide"
+   },
+   "leccion": {
+    "porque": "El 18.1 del Estatuto atribuye al Director Gerente la competencia en vacaciones, licencias y permisos del personal del SCS.",
+    "descartes": {
+     "b": "No es del Consejero: es del Director Gerente, que tiene la jefatura inmediata del personal.",
+     "c": "El Gobierno no decide las vacaciones del personal.",
+     "d": "Es un órgano de participación, sin competencias de personal."
+    },
+    "truco": "Vacaciones, licencias y permisos: el Gerente."
+   }
+  },
+  {
+   "id": "t7-p010",
+   "tema": "gerente",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "El órgano de contratación del Servicio Cántabro de Salud es:",
+   "opciones": {
+    "a": "El Director Gerente, con autorización previa del Consejero o del Gobierno en los casos que fije un decreto.",
+    "b": "El Consejero de Sanidad.",
+    "c": "El Consejo Asesor de Salud.",
+    "d": "Los letrados del Servicio Jurídico."
+   },
+   "correcta": "a",
+   "explicacion": "Director Gerente.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LSCS",
+    "articulo": "Ley, art. 8.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-1377#a8",
+    "cita": "Será órgano de contratación el director gerente del Servicio Cántabro de Salud, si bien precisará la autorización previa del Consejero de Sanidad, Consumo y Servicios Sociales o del Gobierno de Cantabria en los términos y cuantías que se fijen mediante Decreto del Gobierno de Cantabria."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-gerente",
+   "ideas": {
+    "b": "t7-contratacion",
+    "c": "t7-consejo-asesor-decide",
+    "d": "t7-defensa-juicio"
+   },
+   "leccion": {
+    "porque": "La ley (8.2) y el Estatuto (22.1) hacen al Director Gerente órgano de contratación, con autorización previa del Consejero o del Gobierno según cuantías.",
+    "descartes": {
+     "b": "El Consejero autoriza en algunos casos; contrata el Gerente.",
+     "c": "No tiene funciones de contratación.",
+     "d": "Los letrados defienden en juicio al SCS; no contratan."
+    },
+    "truco": "Contrata el Gerente."
+   }
+  },
+  {
+   "id": "t7-p011",
+   "tema": "gerente",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "Contra los actos dictados por los órganos inferiores del Servicio Cántabro de Salud cabe recurso de alzada ante:",
+   "opciones": {
+    "a": "El Director Gerente.",
+    "b": "El Consejero de Sanidad.",
+    "c": "El Gobierno de Cantabria.",
+    "d": "Los letrados del Servicio Jurídico."
+   },
+   "correcta": "a",
+   "explicacion": "Ante el Director Gerente (28.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LSCS",
+    "articulo": "Estatuto, art. 28.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-1377#a28",
+    "cita": "Contra los actos dictados por los restantes órganos del Servicio Cántabro de Salud en el ejercicio de potestades administrativas podrá interponerse recurso de alzada ante el Director Gerente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-gerente",
+   "ideas": {
+    "b": "t7-alzada",
+    "c": "t7-responsabilidad-patrimonial",
+    "d": "t7-defensa-juicio"
+   },
+   "leccion": {
+    "porque": "El 28.2 del Estatuto: alzada ante el Director Gerente contra los actos de los restantes órganos del SCS.",
+    "descartes": {
+     "b": "Ante el Consejero van las alzadas contra los actos del propio Director Gerente (28.1).",
+     "c": "El Gobierno revisa de oficio los actos nulos (30), no resuelve estas alzadas.",
+     "d": "Defienden en juicio; no resuelven recursos."
+    },
+    "truco": "Un escalón más arriba."
+   }
+  },
+  {
+   "id": "t7-p012",
+   "tema": "gerente",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "Los procedimientos de responsabilidad patrimonial por el funcionamiento del SCS los resuelve:",
+   "opciones": {
+    "a": "El Director Gerente hasta el límite establecido en la legislación, y el Gobierno de Cantabria en los demás casos.",
+    "b": "Siempre el Director Gerente.",
+    "c": "Siempre el Consejero de Sanidad.",
+    "d": "El Consejo Asesor de Salud."
+   },
+   "correcta": "a",
+   "explicacion": "Gerente hasta el límite; Gobierno en los demás casos.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LSCS",
+    "articulo": "Estatuto, art. 27.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-1377#a27",
+    "cita": "serán resueltos por el Director Gerente del Organismo hasta el límite establecido en la legislación vigente y por el Gobierno de Cantabria en los demás casos."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-gerente",
+   "ideas": {
+    "b": "t7-responsabilidad-patrimonial",
+    "c": "t7-alzada",
+    "d": "t7-consejo-asesor-decide"
+   },
+   "leccion": {
+    "porque": "El 27.2 reparte: hasta el límite legal, el Director Gerente; en los demás casos, el Gobierno.",
+    "descartes": {
+     "b": "Hay un límite; por encima, el Gobierno.",
+     "c": "El Consejero no aparece en el 27.2.",
+     "d": "No resuelve procedimientos."
+    },
+    "truco": "Hasta el límite, el Gerente."
+   }
+  },
+  {
+   "id": "t7-p013",
+   "tema": "gerente",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "La representación y defensa en juicio del Servicio Cántabro de Salud corresponde a:",
+   "opciones": {
+    "a": "Los letrados de la Dirección General del Servicio Jurídico.",
+    "b": "El Director Gerente.",
+    "c": "El Consejero de Sanidad.",
+    "d": "Los Directores de Área."
+   },
+   "correcta": "a",
+   "explicacion": "Letrados del Servicio Jurídico (31).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LSCS",
+    "articulo": "Estatuto, art. 31",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-1377#a31",
+    "cita": "La representación y defensa en juicio del Servicio Cántabro de Salud corresponderá a los letrados de la Dirección General del Servicio Jurídico"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-gerente",
+   "ideas": {
+    "b": "t7-defensa-juicio",
+    "c": "t7-defensa-juicio",
+    "d": "t7-tipos-organos"
+   },
+   "leccion": {
+    "porque": "El artículo 31 del Estatuto atribuye la representación y defensa en juicio a los letrados del Servicio Jurídico.",
+    "descartes": {
+     "b": "El Director Gerente tiene la representación legal, no la defensa en juicio.",
+     "c": "El Consejero no defiende en juicio al SCS.",
+     "d": "Son órganos de dirección; no defienden en juicio."
+    },
+    "truco": "El Gerente representa; los letrados defienden."
+   }
+  },
+  {
+   "id": "t7-p014",
+   "tema": "areas",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "Conforme al Mapa Sanitario Autonómico de Cantabria, ¿qué Área de Salud lleva el calificativo de Especial?",
+   "opciones": {
+    "a": "Área III: Reinosa.",
+    "b": "Área I: Santander.",
+    "c": "Área IV: Torrelavega.",
+    "d": "Ninguna: todas son ordinarias."
+   },
+   "correcta": "a",
+   "explicacion": "Área III: (Especial) Reinosa.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "DMAPA",
+    "articulo": "Anexo, 1, Delimitación de Áreas de Salud",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=205953",
+    "cita": "1.- Delimitación de Áreas de Salud: Área I: Santander. Área II: Laredo. Área III: (Especial) Reinosa. Área IV: Torrelavega."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-areas",
+   "ideas": {
+    "b": "t7-area-especial",
+    "c": "t7-numeracion-areas",
+    "d": "t7-area-especial"
+   },
+   "leccion": {
+    "porque": "El apartado 1 del anexo nombra el «Área III: (Especial) Reinosa».",
+    "descartes": {
+     "b": "Santander es el Área I, sin calificativo.",
+     "c": "Torrelavega es el Área IV, sin calificativo.",
+     "d": "La III es Especial."
+    },
+    "truco": "Reinosa, la Especial."
+   }
+  },
+  {
+   "id": "t7-p015",
+   "tema": "areas",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "¿Cuántas Áreas de Salud tiene Cantabria según el mapa sanitario vigente?",
+   "opciones": {
+    "a": "Cuatro.",
+    "b": "Tres.",
+    "c": "Cuarenta y dos.",
+    "d": "Una única Área."
+   },
+   "correcta": "a",
+   "explicacion": "Cuatro.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "DMAPA",
+    "articulo": "Anexo, 1, Delimitación de Áreas de Salud",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=205953",
+    "cita": "1.- Delimitación de Áreas de Salud: Área I: Santander. Área II: Laredo. Área III: (Especial) Reinosa. Área IV: Torrelavega."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-areas",
+   "ideas": {
+    "b": "t7-numero-areas",
+    "c": "t7-numero-areas",
+    "d": "t7-numero-areas"
+   },
+   "leccion": {
+    "porque": "El mapa delimita cuatro Áreas: Santander, Laredo, Reinosa y Torrelavega.",
+    "descartes": {
+     "b": "Son cuatro: falta la de Reinosa.",
+     "c": "Cuarenta y dos son las zonas básicas.",
+     "d": "El mapa delimita cuatro Áreas; la idea de Área Única es de la Ley 7/2002 para casos concretos (tema 3)."
+    },
+    "truco": "Cuatro áreas, 42 zonas."
+   }
+  },
+  {
+   "id": "t7-p016",
+   "tema": "areas",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "La Zona de Salud Nueva Montaña pertenece al Área de Salud:",
+   "opciones": {
+    "a": "I: Santander.",
+    "b": "II: Laredo.",
+    "c": "III: Reinosa.",
+    "d": "IV: Torrelavega."
+   },
+   "correcta": "a",
+   "explicacion": "Área I.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "DMAPA",
+    "articulo": "Decreto 20/2019, que modifica el anexo: 2, I.10",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=336496",
+    "cita": "I.10 Zona de Salud Nueva Montaña. Centro de Salud: Nueva Montaña. Comprende la zona urbana incluida en el Distrito 8, Secciones 1, 3, 17, 20, 21, 25, 26 y 29"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-areas",
+   "ideas": {
+    "b": "t7-numeracion-areas",
+    "c": "t7-area-especial",
+    "d": "t7-zona-area-santander"
+   },
+   "leccion": {
+    "porque": "Nueva Montaña es la zona I.10: el número romano I indica el Área de Santander.",
+    "descartes": {
+     "b": "El Área II es la del oriente (Laredo, Castro, Asón).",
+     "c": "El Área III tiene una sola zona, Campoo-Los Valles.",
+     "d": "Nueva Montaña es un barrio de Santander."
+    },
+    "truco": "I.x = Santander."
+   }
+  },
+  {
+   "id": "t7-p017",
+   "tema": "areas",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "¿A qué Área de Salud pertenece la zona Gama?",
+   "opciones": {
+    "a": "II: Laredo.",
+    "b": "I: Santander.",
+    "c": "IV: Torrelavega.",
+    "d": "III: Reinosa."
+   },
+   "correcta": "a",
+   "explicacion": "Área II (II.9).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "DMAPA",
+    "articulo": "Anexo, 2, II.9",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=205953",
+    "cita": "II.9 Zona de Salud Gama. Centro de Salud: Gama. Comprende los municipios siguientes: Bárcena de Cicero. Escalante Hazas de Cesto Solórzano Argoños."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-areas",
+   "ideas": {
+    "b": "t7-zona-area-laredo",
+    "c": "t7-numeracion-areas",
+    "d": "t7-area-especial"
+   },
+   "leccion": {
+    "porque": "Gama es la zona II.9, del Área II Laredo.",
+    "descartes": {
+     "b": "Está en la costa oriental, que es Área II.",
+     "c": "Torrelavega es el occidente.",
+     "d": "Reinosa tiene una sola zona."
+    },
+    "truco": "Oriente = II."
+   }
+  },
+  {
+   "id": "t7-p018",
+   "tema": "areas",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "El cambio de denominación de un centro de salud, desde el Decreto 75/2017:",
+   "opciones": {
+    "a": "Se hace por resolución del titular de la Consejería de Sanidad, publicada en el Boletín Oficial de Cantabria.",
+    "b": "Exige un nuevo decreto del Consejo de Gobierno.",
+    "c": "Lo decide libremente cada centro.",
+    "d": "Exige una ley del Parlamento."
+   },
+   "correcta": "a",
+   "explicacion": "Resolución del Consejero publicada en el BOC.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "DMAPA",
+    "articulo": "Decreto 75/2017, que modifica el anexo: Decreto 75/2017, disposición adicional única",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=318273",
+    "cita": "La resolución del titular de la Consejería competente en materia de Sanidad por la que se modifique la denominación de los Centros de Salud deberá publicarse en el Boletín Oficial de Cantabria"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-areas",
+   "ideas": {
+    "b": "t7-cambio-nombre-centro",
+    "c": "t7-cambio-nombre-centro",
+    "d": "t7-cambio-nombre-centro"
+   },
+   "leccion": {
+    "porque": "La disposición adicional única añadida en 2017 exige resolución del titular de la Consejería publicada en el BOC.",
+    "descartes": {
+     "b": "Basta una resolución del Consejero.",
+     "c": "Hace falta resolución publicada.",
+     "d": "No hace falta una ley."
+    },
+    "truco": "Nombre del centro por resolución."
+   }
+  },
+  {
+   "id": "t7-p019",
+   "tema": "zonas-centro",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "Según el mapa sanitario, el centro de salud de la Zona de Salud Nansa es:",
+   "opciones": {
+    "a": "Puentenansa.",
+    "b": "Nansa.",
+    "c": "Cabezón de la Sal.",
+    "d": "Potes."
+   },
+   "correcta": "a",
+   "explicacion": "Puentenansa.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "DMAPA",
+    "articulo": "Anexo, 2, IV.11",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=205953",
+    "cita": "IV.11 Zona de Salud Nansa. Centro de Salud: Puentenansa. Comprende los municipios siguientes: Rionansa Herrerías Lamasón Tudanca Polaciones Y la localidad de Carmona (que pertenece al Municipio de Cabuérniga, incluido en la Zona de Salud Saja)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-zonas-centro",
+   "ideas": {
+    "b": "t7-centro-igual-zona",
+    "c": "t7-liebana-cabezon",
+    "d": "t7-centro-igual-zona"
+   },
+   "leccion": {
+    "porque": "La entrada IV.11 dice: «Zona de Salud Nansa. Centro de Salud: Puentenansa».",
+    "descartes": {
+     "b": "Nansa es el valle, no un pueblo con centro de salud.",
+     "c": "Es el centro de la zona Saja.",
+     "d": "Es el centro de la zona Liébana."
+    },
+    "truco": "Zona = valle; centro = pueblo."
+   }
+  },
+  {
+   "id": "t7-p020",
+   "tema": "zonas-centro",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "El centro de salud de la zona Alto Asón se encuentra en:",
+   "opciones": {
+    "a": "Ramales.",
+    "b": "Ampuero.",
+    "c": "Liérganes.",
+    "d": "Colindres."
+   },
+   "correcta": "a",
+   "explicacion": "Ramales.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "DMAPA",
+    "articulo": "Anexo, 2, II.6",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=205953",
+    "cita": "II.6 Zona de Salud Alto Asón. Centro de Salud: Ramales."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-zonas-centro",
+   "ideas": {
+    "b": "t7-ason-centros",
+    "c": "t7-pas-centros",
+    "d": "t7-laredo-liendo"
+   },
+   "leccion": {
+    "porque": "II.6: «Zona de Salud Alto Asón. Centro de Salud: Ramales».",
+    "descartes": {
+     "b": "Ampuero es el centro de Bajo Asón.",
+     "c": "Liérganes es el centro de Miera.",
+     "d": "Colindres tiene su propia zona."
+    },
+    "truco": "Alto = Ramales."
+   }
+  },
+  {
+   "id": "t7-p021",
+   "tema": "zonas-centro",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "¿Cuál es el centro de salud de la zona Altamira?",
+   "opciones": {
+    "a": "Puente San Miguel.",
+    "b": "Santillana del Mar.",
+    "c": "Altamira.",
+    "d": "Cabezón de la Sal."
+   },
+   "correcta": "a",
+   "explicacion": "Puente San Miguel.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "DMAPA",
+    "articulo": "Anexo, 2, IV.8",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=205953",
+    "cita": "IV.8 Zona de Salud Altamira. Centro de Salud: Puente San Miguel. Comprende los municipios siguientes: Reocín Santillana del Mar Alfoz de Lloredo Ruiloba"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-zonas-centro",
+   "ideas": {
+    "b": "t7-centro-igual-zona",
+    "c": "t7-centro-igual-zona",
+    "d": "t7-liebana-cabezon"
+   },
+   "leccion": {
+    "porque": "IV.8: «Zona de Salud Altamira. Centro de Salud: Puente San Miguel».",
+    "descartes": {
+     "b": "Santillana del Mar es un municipio de la zona, no su centro.",
+     "c": "Altamira es la cueva que da nombre a la zona.",
+     "d": "Es el centro de la zona Saja."
+    },
+    "truco": "Altamira: Puente San Miguel."
+   }
+  },
+  {
+   "id": "t7-p022",
+   "tema": "zonas-centro",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "El centro de salud de la Zona de Salud Castro Urdiales Norte se denomina actualmente:",
+   "opciones": {
+    "a": "La Barrera.",
+    "b": "Cotolino I.",
+    "c": "Cotolino.",
+    "d": "Castro Urdiales."
+   },
+   "correcta": "a",
+   "explicacion": "La Barrera.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "DMAPA",
+    "articulo": "Decreto 75/2017, que modifica el anexo: Decreto 75/2017, II.3",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=318273",
+    "cita": "II.3. Zona de Salud Castro Urdiales Norte. Centro de Salud: La Barrera. Comprende los municipios de: Castro Urdiales: Distrito 1 completo; Distrito 2, secciones 1, 2, 3, 4, 8, 9 y 13; y las localidades de Allendelagua, Cérdigo, Islares, Oriñón y Sonabia. Guriezo, Valle de Villaverde"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-zonas-centro",
+   "ideas": {
+    "b": "t7-centros-renombrados",
+    "c": "t7-centros-renombrados",
+    "d": "t7-centro-igual-zona"
+   },
+   "leccion": {
+    "porque": "El Decreto 75/2017 redacta de nuevo la zona II.3 con el Centro de Salud La Barrera.",
+    "descartes": {
+     "b": "Era su nombre hasta 2017.",
+     "c": "Cotolino es hoy el centro de Castro Urdiales Sur.",
+     "d": "El centro no se llama como la ciudad."
+    },
+    "truco": "Norte La Barrera, Sur Cotolino."
+   }
+  },
+  {
+   "id": "t7-p023",
+   "tema": "zonas-centro",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "El centro de salud de la zona Alto Pas está en:",
+   "opciones": {
+    "a": "Ontaneda.",
+    "b": "Vega de Pas.",
+    "c": "Renedo de Piélagos.",
+    "d": "Sarón."
+   },
+   "correcta": "a",
+   "explicacion": "Ontaneda.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "DMAPA",
+    "articulo": "Anexo, 2, I.20",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=205953",
+    "cita": "I.20 Zona de Salud Alto Pas. Centro de Salud Ontaneda. Comprende los municipios siguientes: Corvera de Toranzo. Santiurde de Toranzo San Pedro del Romeral Luena Vega de Pas"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-zonas-centro",
+   "ideas": {
+    "b": "t7-pas-centros",
+    "c": "t7-pas-centros",
+    "d": "t7-pas-centros"
+   },
+   "leccion": {
+    "porque": "I.20: «Zona de Salud Alto Pas. Centro de Salud Ontaneda».",
+    "descartes": {
+     "b": "Vega de Pas es un municipio de la zona, no su centro.",
+     "c": "Renedo de Piélagos es el centro de Bajo Pas.",
+     "d": "Sarón es el centro de Pisueña-Cayón."
+    },
+    "truco": "Pas: Ontaneda arriba, Renedo abajo."
+   }
+  },
+  {
+   "id": "t7-p024",
+   "tema": "zonas-municipios",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "Según el mapa sanitario, la localidad de San Salvador, del municipio de Medio Cudeyo, pertenece a la zona de salud:",
+   "opciones": {
+    "a": "Astillero.",
+    "b": "Cudeyo.",
+    "c": "Miera.",
+    "d": "Nansa."
+   },
+   "correcta": "a",
+   "explicacion": "Astillero.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "DMAPA",
+    "articulo": "Anexo, 2, I.14",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=205953",
+    "cita": "I.14 Zona de Salud Astillero: Centro de Salud: El Astillero. Comprende los municipios siguientes: El Astillero. Villaescusa. Y la localidad de San Salvador, del Municipio de Medio Cudeyo (incluido en la Zona de Salud Cudeyo)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-zonas-municipios",
+   "ideas": {
+    "b": "t7-localidad-sigue-municipio",
+    "c": "t7-miera-ason",
+    "d": "t7-localidad-sigue-municipio"
+   },
+   "leccion": {
+    "porque": "I.14 Astillero comprende El Astillero, Villaescusa y la localidad de San Salvador, del municipio de Medio Cudeyo.",
+    "descartes": {
+     "b": "Medio Cudeyo es de Cudeyo «salvo San Salvador».",
+     "c": "A Miera van Calseca y Valdició.",
+     "d": "A Nansa va Carmona."
+    },
+    "truco": "San Salvador salta a Astillero."
+   }
+  },
+  {
+   "id": "t7-p025",
+   "tema": "zonas-municipios",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "Los lugares de Liencres y Mortera, del municipio de Piélagos, pertenecen a la zona de salud:",
+   "opciones": {
+    "a": "Bezana.",
+    "b": "Bajo Pas.",
+    "c": "Polanco.",
+    "d": "Alto Pas."
+   },
+   "correcta": "a",
+   "explicacion": "Bezana.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "DMAPA",
+    "articulo": "Anexo, 2, I.11",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=205953",
+    "cita": "I.11 Zona de Salud Bezana. Centro de Salud: Bezana. Comprende el municipio de Bezana, y los lugares de Liencres y Mortera del municipio de Piélagos."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-zonas-municipios",
+   "ideas": {
+    "b": "t7-localidad-sigue-municipio",
+    "c": "t7-besaya-area",
+    "d": "t7-pas-centros"
+   },
+   "leccion": {
+    "porque": "I.11 Bezana comprende el municipio de Bezana y los lugares de Liencres y Mortera de Piélagos.",
+    "descartes": {
+     "b": "Piélagos es de Bajo Pas, salvo Liencres y Mortera.",
+     "c": "Polanco es del Área IV, con Polanco y Miengo.",
+     "d": "Alto Pas es el interior: Toranzo, Luena, Vega de Pas."
+    },
+    "truco": "Liencres y Mortera saltan a Bezana."
+   }
+  },
+  {
+   "id": "t7-p026",
+   "tema": "zonas-municipios",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "Tras el Decreto 75/2017, la zona de salud Laredo comprende los municipios de:",
+   "opciones": {
+    "a": "Laredo y Liendo.",
+    "b": "Laredo, Liendo y Valle de Villaverde.",
+    "c": "Laredo y Colindres.",
+    "d": "Laredo, Liendo y Guriezo."
+   },
+   "correcta": "a",
+   "explicacion": "Laredo y Liendo.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "DMAPA",
+    "articulo": "Decreto 75/2017, que modifica el anexo: Decreto 75/2017, II.1",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=318273",
+    "cita": "II.1 Zona de Salud Laredo. Centro de Salud Laredo. Comprende los municipios de: Laredo, Liendo"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-zonas-municipios",
+   "ideas": {
+    "b": "t7-laredo-liendo",
+    "c": "t7-laredo-liendo",
+    "d": "t7-castro-norte"
+   },
+   "leccion": {
+    "porque": "El Decreto 75/2017 redacta la zona II.1 Laredo con los municipios de Laredo y Liendo.",
+    "descartes": {
+     "b": "Valle de Villaverde pasó a Castro Urdiales Norte en 2017.",
+     "c": "Colindres es una zona aparte (II.2).",
+     "d": "Guriezo es de Castro Urdiales Norte."
+    },
+    "truco": "Laredo = Laredo + Liendo."
+   }
+  },
+  {
+   "id": "t7-p027",
+   "tema": "zonas-municipios",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "La zona de salud Campoo-Los Valles:",
+   "opciones": {
+    "a": "Abarca todo el Área III, incluidos Valderredible y Valdeolea, con centro de salud en Reinosa.",
+    "b": "Pertenece al Área IV y tiene su centro en Los Corrales.",
+    "c": "Es una de las cuatro zonas del Área III.",
+    "d": "Tiene su centro de salud en Valderredible."
+   },
+   "correcta": "a",
+   "explicacion": "Zona única del Área III, centro en Reinosa.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "DMAPA",
+    "articulo": "Anexo, 2, III.1",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=205953",
+    "cita": "III.1 Zona de Salud Campoo-Los Valles. Centro de Salud: Reinosa. Comprende los municipios siguientes: Reinosa Campoo de Yuso Enmedio Hermandad de Campoo de Suso Pesquera San Miguel de Aguayo Santiurde de Reinosa Las Rozas de Valdearroyo. Valderredible Valdeolea Valdeprado del Río"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-zonas-municipios",
+   "ideas": {
+    "b": "t7-besaya-area",
+    "c": "t7-area-especial",
+    "d": "t7-reinosa-zonas"
+   },
+   "leccion": {
+    "porque": "III.1 Campoo-Los Valles, centro de salud Reinosa, comprende todos los municipios del Área III.",
+    "descartes": {
+     "b": "Los Corrales es el centro de Besaya (Área IV).",
+     "c": "El Área III tiene una sola zona.",
+     "d": "El centro está en Reinosa."
+    },
+    "truco": "Campoo-Los Valles = toda el Área III."
+   }
+  },
+  {
+   "id": "t7-p028",
+   "tema": "zonas-municipios",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "Cabezón de Liébana pertenece a la zona de salud:",
+   "opciones": {
+    "a": "Liébana, con centro en Potes.",
+    "b": "Saja, con centro en Cabezón de la Sal.",
+    "c": "Nansa, con centro en Puentenansa.",
+    "d": "San Vicente."
+   },
+   "correcta": "a",
+   "explicacion": "Liébana.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "DMAPA",
+    "articulo": "Anexo, 2, IV.12",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=205953",
+    "cita": "IV.12 Zona de Salud Liébana. Centro de Salud: Potes. Comprende los municipios siguientes: Potes Cabezón de Liébana Camaleño Cillorigo de Liébana Pesaguero Peñarrubia Tresviso Vega de Liébana"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-zonas-municipios",
+   "ideas": {
+    "b": "t7-liebana-cabezon",
+    "c": "t7-localidad-sigue-municipio",
+    "d": "t7-centro-igual-zona"
+   },
+   "leccion": {
+    "porque": "IV.12 Liébana, centro en Potes, comprende Cabezón de Liébana entre sus municipios.",
+    "descartes": {
+     "b": "Ese es el otro Cabezón, el de la Sal.",
+     "c": "Nansa recibe a Carmona, no a Cabezón de Liébana.",
+     "d": "San Vicente es la costa occidental."
+    },
+    "truco": "Cada Cabezón con su apellido."
+   }
+  },
+  {
+   "id": "t7-p029",
+   "tema": "zonas-centro",
+   "subtema": "",
+   "materia": 7,
+   "enunciado": "En el mapa sanitario, el centro de salud de la Zona de Salud Cudeyo se denomina:",
+   "opciones": {
+    "a": "Cudeyo.",
+    "b": "Medio Cudeyo.",
+    "c": "Marina de Cudeyo.",
+    "d": "Entrambasaguas."
+   },
+   "correcta": "a",
+   "explicacion": "Cudeyo.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "DMAPA",
+    "articulo": "Anexo, 2, I.15",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=205953",
+    "cita": "I.15 Zona de Salud Cudeyo: Centro de Salud: Cudeyo. Comprende los municipios siguientes: Medio Cudeyo (salvo San Salvador, incluido en la Zona de Salud Astillero) Marina de Cudeyo. Entrambasaguas. Ribamontán al Mar. Ribamontán al Monte."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t7-zonas-centro",
+   "ideas": {
+    "b": "t7-centro-cudeyo",
+    "c": "t7-centro-cudeyo",
+    "d": "t7-centro-igual-zona"
+   },
+   "leccion": {
+    "porque": "La entrada I.15 dice: «Zona de Salud Cudeyo: Centro de Salud: Cudeyo».",
+    "descartes": {
+     "b": "Medio Cudeyo es un municipio de la zona, no el nombre del centro.",
+     "c": "Marina de Cudeyo es otro municipio de la zona.",
+     "d": "Entrambasaguas es un municipio de la zona, no su centro."
+    },
+    "truco": "Zona Cudeyo, centro Cudeyo."
    }
   },
   {
