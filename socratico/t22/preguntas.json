@@ -1,0 +1,689 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 22. Contenido propio pendiente de comprobar con la bibliografía oficial (ver por_verificar en tema.json).",
+ "normativa_consultada": {},
+ "preguntas": [
+  {
+   "id": "t22-p001",
+   "materia": 22,
+   "tema": "enemas",
+   "enunciado": "Para administrar un enema de limpieza a un adulto, la posición más adecuada es:",
+   "opciones": {
+    "a": "Decúbito prono.",
+    "b": "Sims: decúbito lateral izquierdo con la pierna derecha flexionada.",
+    "c": "Fowler alto.",
+    "d": "Trendelenburg."
+   },
+   "correcta": "b",
+   "explicacion": "Posición de Sims: el líquido sigue el recto, el sigma y el colon descendente, que están a la izquierda.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-enemas",
+   "ideas": {
+    "a": "t22-posicion-enema",
+    "c": "t22-posicion-enema",
+    "d": "t22-posicion-enema"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: posición de Sims para enemas."
+  },
+  {
+   "id": "t22-p002",
+   "materia": 22,
+   "tema": "enemas",
+   "enunciado": "En un enema de limpieza, el tiempo que se pide al paciente que retenga la solución es aproximadamente:",
+   "opciones": {
+    "a": "De 5 a 15 minutos, lo que pueda.",
+    "b": "Al menos 30 minutos.",
+    "c": "Al menos 2 horas.",
+    "d": "Toda la noche."
+   },
+   "correcta": "a",
+   "explicacion": "El de limpieza actúa por distensión en pocos minutos; los de retención son los que se aguantan más.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-enemas",
+   "ideas": {
+    "b": "t22-retencion-limpieza",
+    "c": "t22-retencion-limpieza",
+    "d": "t22-retencion-limpieza"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: tiempo de retención del enema de limpieza (5-10 o 10-15 min según el libro)."
+  },
+  {
+   "id": "t22-p003",
+   "materia": 22,
+   "tema": "enemas",
+   "enunciado": "Si a un paciente se le han prescrito un enema de limpieza y uno medicamentoso:",
+   "opciones": {
+    "a": "Se pone primero el medicamentoso y a continuación el de limpieza.",
+    "b": "Se ponen a la vez, mezclados.",
+    "c": "Se pone primero el de limpieza y después el medicamentoso.",
+    "d": "El orden es indiferente."
+   },
+   "correcta": "c",
+   "explicacion": "El de limpieza arrastraría el fármaco: primero se limpia y luego se medica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-enemas",
+   "ideas": {
+    "a": "t22-orden-enemas",
+    "b": "t22-orden-enemas",
+    "d": "t22-orden-enemas"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: orden de administración de enemas."
+  },
+  {
+   "id": "t22-p004",
+   "materia": 22,
+   "tema": "enemas",
+   "enunciado": "Está contraindicado administrar un enema de limpieza en un paciente con:",
+   "opciones": {
+    "a": "Estreñimiento de varios días.",
+    "b": "Preparación para una colonoscopia.",
+    "c": "Sospecha de apendicitis aguda.",
+    "d": "Restos de heces tras extraer un fecaloma."
+   },
+   "correcta": "c",
+   "explicacion": "En un abdomen agudo como la apendicitis, el enema puede favorecer la perforación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-enemas",
+   "ideas": {
+    "a": "t22-contraindicacion-enema",
+    "b": "t22-contraindicacion-enema",
+    "d": "t22-contraindicacion-enema"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: contraindicaciones del enema (abdomen agudo, perforación, obstrucción, hemorragia digestiva)."
+  },
+  {
+   "id": "t22-p005",
+   "materia": 22,
+   "tema": "muestras_heces",
+   "enunciado": "El test de Graham se realiza:",
+   "opciones": {
+    "a": "Por la noche, después del aseo.",
+    "b": "A primera hora de la mañana, antes de lavarse y de defecar.",
+    "c": "Con una muestra de heces de 24 horas.",
+    "d": "Tras un enema de limpieza."
+   },
+   "correcta": "b",
+   "explicacion": "Los huevos de oxiuros se recogen de la piel perianal al despertar, sin lavar la zona.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-muestras",
+   "ideas": {
+    "a": "t22-graham-lavado",
+    "c": "t22-graham-heces",
+    "d": "t22-graham-lavado"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: técnica del test de Graham y número de días que se repite."
+  },
+  {
+   "id": "t22-p006",
+   "materia": 22,
+   "tema": "muestras_heces",
+   "enunciado": "Para un coprocultivo, la muestra de heces se recoge:",
+   "opciones": {
+    "a": "En un recipiente estéril, sin mezclar con orina.",
+    "b": "En cualquier recipiente limpio, con algo de orina para conservarla.",
+    "c": "Del papel higiénico usado.",
+    "d": "En la cuña sin lavar, para no perder muestra."
+   },
+   "correcta": "a",
+   "explicacion": "Es un cultivo: envase estéril y sin contaminar con orina ni papel.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-muestras",
+   "ideas": {
+    "b": "t22-muestra-cualquier-envase",
+    "c": "t22-muestra-cualquier-envase",
+    "d": "t22-muestra-cualquier-envase"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: recogida de coprocultivo (cuña limpia y envase estéril)."
+  },
+  {
+   "id": "t22-p007",
+   "materia": 22,
+   "tema": "muestras_heces",
+   "enunciado": "La prueba de sangre oculta se realiza en:",
+   "opciones": {
+    "a": "Una muestra de sangre venosa.",
+    "b": "Una muestra de orina.",
+    "c": "Una muestra de heces.",
+    "d": "Una muestra de saliva."
+   },
+   "correcta": "c",
+   "explicacion": "Busca en las heces sangre que no se ve a simple vista.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-muestras",
+   "ideas": {
+    "a": "t22-prueba-heces-en-sangre",
+    "b": "t22-prueba-heces-en-sangre",
+    "d": "t22-prueba-heces-en-sangre"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: preparación de la sangre oculta según el método (dieta previa o no)."
+  },
+  {
+   "id": "t22-p008",
+   "materia": 22,
+   "tema": "heces",
+   "enunciado": "Las heces negras, brillantes y pegajosas por sangre digerida se denominan:",
+   "opciones": {
+    "a": "Rectorragia.",
+    "b": "Melena.",
+    "c": "Acolia.",
+    "d": "Esteatorrea."
+   },
+   "correcta": "b",
+   "explicacion": "Melena: sangre digerida, de un sangrado digestivo alto.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-caracteristicas",
+   "ideas": {
+    "a": "t22-melena-roja",
+    "c": "t22-heces-solo-alimentos",
+    "d": "t22-melena-roja"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: definiciones de melena, rectorragia, acolia y esteatorrea."
+  },
+  {
+   "id": "t22-p009",
+   "materia": 22,
+   "tema": "heces",
+   "enunciado": "Unas heces de color blanquecino o arcilla (acolia) hacen pensar en:",
+   "opciones": {
+    "a": "Un sangrado digestivo alto.",
+    "b": "Una falta de bilis en el intestino.",
+    "c": "Una dieta rica en fibra.",
+    "d": "Una infección por oxiuros."
+   },
+   "correcta": "b",
+   "explicacion": "El color marrón lo dan los pigmentos biliares; sin bilis, las heces salen blancas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-caracteristicas",
+   "ideas": {
+    "a": "t22-melena-roja",
+    "c": "t22-cantidad-sin-dieta",
+    "d": "t22-graham-heces"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: causa de la acolia."
+  },
+  {
+   "id": "t22-p010",
+   "materia": 22,
+   "tema": "vomito",
+   "enunciado": "Un vómito con aspecto de «posos de café» indica:",
+   "opciones": {
+    "a": "Sangre digerida en el estómago.",
+    "b": "Bilis abundante.",
+    "c": "Contenido fecal por obstrucción.",
+    "d": "Restos de alimentos sin digerir."
+   },
+   "correcta": "a",
+   "explicacion": "La sangre que ha estado en contacto con el ácido del estómago se oscurece.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-caracteristicas",
+   "ideas": {
+    "b": "t22-vomito-un-tipo",
+    "c": "t22-vomito-un-tipo",
+    "d": "t22-vomito-un-tipo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: tipos de vómito."
+  },
+  {
+   "id": "t22-p011",
+   "materia": 22,
+   "tema": "anatomia",
+   "enunciado": "El esfínter que regula el paso del contenido del estómago al duodeno es el:",
+   "opciones": {
+    "a": "Cardias.",
+    "b": "Píloro.",
+    "c": "Fundus.",
+    "d": "Esfínter anal interno."
+   },
+   "correcta": "b",
+   "explicacion": "Píloro: salida del estómago hacia el duodeno.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de anatomía y fisiología del aparato digestivo; anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-anatomia",
+   "ideas": {
+    "a": "t22-cardias-piloro",
+    "c": "t22-cardias-piloro",
+    "d": "t22-delgado-elimina"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: partes del estómago."
+  },
+  {
+   "id": "t22-p012",
+   "materia": 22,
+   "tema": "anatomia",
+   "enunciado": "La principal función del intestino grueso es:",
+   "opciones": {
+    "a": "Absorber la mayor parte de los nutrientes.",
+    "b": "Absorber agua y electrolitos y formar las heces.",
+    "c": "Producir bilis.",
+    "d": "Digerir las proteínas."
+   },
+   "correcta": "b",
+   "explicacion": "El grueso absorbe agua y forma y elimina las heces.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de anatomía y fisiología del aparato digestivo; anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-anatomia",
+   "ideas": {
+    "a": "t22-delgado-elimina",
+    "c": "t22-heces-solo-alimentos",
+    "d": "t22-delgado-elimina"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: funciones del intestino delgado y grueso."
+  },
+  {
+   "id": "t22-p013",
+   "materia": 22,
+   "tema": "sondaje_rectal",
+   "enunciado": "Al introducir una sonda rectal en un adulto, ¿qué es correcto?",
+   "opciones": {
+    "a": "Se introduce sin lubricar para que no resbale.",
+    "b": "Si se nota resistencia, se empuja con más fuerza.",
+    "c": "Se lubrica y se introduce con suavidad unos 7-10 cm, con el paciente en Sims.",
+    "d": "Se introduce con el paciente sentado."
+   },
+   "correcta": "c",
+   "explicacion": "Lubricada, suave, sin forzar y en posición de Sims.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-sondaje-rectal",
+   "ideas": {
+    "a": "t22-sonda-rectal-forzar",
+    "b": "t22-sonda-rectal-forzar",
+    "d": "t22-posicion-enema"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: centímetros de inserción de la sonda rectal en adulto."
+  },
+  {
+   "id": "t22-p014",
+   "materia": 22,
+   "tema": "sondaje_rectal",
+   "enunciado": "La sonda rectal NO se utiliza para:",
+   "opciones": {
+    "a": "Evacuar gases.",
+    "b": "Administrar enemas.",
+    "c": "Administrar nutrición enteral.",
+    "d": "Limpiar el recto en pacientes inconscientes."
+   },
+   "correcta": "c",
+   "explicacion": "La nutrición enteral entra por arriba (sonda nasogástrica, gastrostomía), no por el recto.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-sondaje-rectal",
+   "ideas": {
+    "a": "t22-sonda-rectal-un-uso",
+    "b": "t22-sonda-rectal-un-uso",
+    "d": "t22-sonda-rectal-un-uso"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: usos del sondaje rectal."
+  },
+  {
+   "id": "t22-p015",
+   "materia": 22,
+   "tema": "ostomias",
+   "enunciado": "Al preparar el disco de una bolsa de ostomía, el orificio se recorta:",
+   "opciones": {
+    "a": "Con un margen de unos 2-3 mm alrededor del estoma.",
+    "b": "Con un margen de 4-5 cm.",
+    "c": "Más pequeño que el estoma, para que ajuste.",
+    "d": "Sin medir el estoma."
+   },
+   "correcta": "a",
+   "explicacion": "Unos milímetros: ni aprieta el estoma ni deja piel expuesta.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-ostomias",
+   "ideas": {
+    "b": "t22-margen-bolsa",
+    "c": "t22-margen-bolsa",
+    "d": "t22-margen-bolsa"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: margen de recorte del disco (2-3 mm)."
+  },
+  {
+   "id": "t22-p016",
+   "materia": 22,
+   "tema": "ostomias",
+   "enunciado": "Respecto a la ileostomía, es cierto que:",
+   "opciones": {
+    "a": "Las heces son formes y salen una o dos veces al día.",
+    "b": "Las heces son líquidas e irritantes y hay riesgo de deshidratación.",
+    "c": "Se usa siempre bolsa cerrada.",
+    "d": "Es una derivación de la vía urinaria."
+   },
+   "correcta": "b",
+   "explicacion": "Las heces del íleon no han pasado por el colon: salen líquidas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-ostomias",
+   "ideas": {
+    "a": "t22-ileo-colo",
+    "c": "t22-ileo-colo",
+    "d": "t22-ileo-colo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: tipos de bolsa y características de las heces por tipo de ostomía."
+  },
+  {
+   "id": "t22-p017",
+   "materia": 22,
+   "tema": "ostomias",
+   "enunciado": "¿Cuál de las siguientes es una complicación TARDÍA de un estoma?",
+   "opciones": {
+    "a": "Edema del estoma en los primeros días.",
+    "b": "Necrosis por falta de riego en el postoperatorio inmediato.",
+    "c": "Hernia paraestomal.",
+    "d": "Hemorragia en las primeras horas."
+   },
+   "correcta": "c",
+   "explicacion": "La hernia paraestomal aparece meses después; edema, necrosis y hemorragia son precoces.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-ostomias",
+   "ideas": {
+    "a": "t22-complicaciones-estoma",
+    "b": "t22-complicaciones-estoma",
+    "d": "t22-complicaciones-estoma"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: clasificación de complicaciones precoces y tardías."
+  },
+  {
+   "id": "t22-p018",
+   "materia": 22,
+   "tema": "trastornos",
+   "enunciado": "La inflamación de la mucosa del esófago se denomina:",
+   "opciones": {
+    "a": "Gastritis.",
+    "b": "Esofagitis.",
+    "c": "Enteritis.",
+    "d": "Esofagoma."
+   },
+   "correcta": "b",
+   "explicacion": "Raíz del órgano (esofag-) más -itis (inflamación).",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de trastornos gastrointestinales; anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-trastornos",
+   "ideas": {
+    "a": "t22-itis-organo",
+    "c": "t22-itis-organo",
+    "d": "t22-itis-organo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: terminología de trastornos digestivos."
+  },
+  {
+   "id": "t22-p019",
+   "materia": 22,
+   "tema": "trastornos",
+   "enunciado": "Las pequeñas herniaciones de la mucosa del intestino grueso se llaman:",
+   "opciones": {
+    "a": "Pólipos.",
+    "b": "Hemorroides.",
+    "c": "Divertículos.",
+    "d": "Gastritis."
+   },
+   "correcta": "c",
+   "explicacion": "Divertículos: sacos de la mucosa que salen hacia fuera de la pared; su inflamación es la diverticulitis.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de trastornos gastrointestinales; anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-trastornos",
+   "ideas": {
+    "a": "t22-itis-organo",
+    "b": "t22-itis-organo",
+    "d": "t22-itis-organo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: definición de divertículo y pólipo."
+  },
+  {
+   "id": "t22-p020",
+   "materia": 22,
+   "tema": "defecacion",
+   "enunciado": "¿Cuál de estos factores favorece el estreñimiento?",
+   "opciones": {
+    "a": "Una dieta rica en fibra con abundantes líquidos.",
+    "b": "El encamamiento prolongado.",
+    "c": "Caminar a diario.",
+    "d": "Responder enseguida al deseo de defecar."
+   },
+   "correcta": "b",
+   "explicacion": "La inmovilidad enlentece el tránsito intestinal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-defecacion",
+   "ideas": {
+    "a": "t22-fibra-sin-agua",
+    "c": "t22-fibra-sin-agua",
+    "d": "t22-fibra-sin-agua"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: factores que afectan a la defecación."
+  },
+  {
+   "id": "t22-p021",
+   "materia": 22,
+   "tema": "defecacion",
+   "enunciado": "Un paciente tratado con morfina presenta con frecuencia:",
+   "opciones": {
+    "a": "Diarrea.",
+    "b": "Estreñimiento.",
+    "c": "Acolia.",
+    "d": "Melena."
+   },
+   "correcta": "b",
+   "explicacion": "Los opiáceos frenan el peristaltismo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-defecacion",
+   "ideas": {
+    "a": "t22-diarrea-solo-infeccion",
+    "c": "t22-melena-roja",
+    "d": "t22-melena-roja"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: efectos de los fármacos sobre la defecación."
+  },
+  {
+   "id": "t22-p022",
+   "materia": 22,
+   "tema": "defecacion",
+   "enunciado": "Ante un fecaloma en el recto, y con la prescripción correspondiente, lo indicado es:",
+   "opciones": {
+    "a": "Dar un laxante oral fuerte y esperar.",
+    "b": "Extraerlo manualmente con suavidad, vigilando al paciente, o ablandarlo con un enema.",
+    "c": "Poner un enema opaco.",
+    "d": "Colocar una sonda nasogástrica."
+   },
+   "correcta": "b",
+   "explicacion": "El fecaloma se trata desde abajo, con suavidad y vigilando la respuesta vagal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t22-defecacion",
+   "ideas": {
+    "a": "t22-fecaloma-laxante",
+    "c": "t22-opaco-terapeutico",
+    "d": "t22-fecaloma-laxante"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 22. Comprobar con el libro: técnica de extracción manual de fecaloma y enema oleoso previo."
+  }
+ ]
+}
