@@ -12,6 +12,11 @@ window.BANCO = {
    "ref": "BOE-A-1982-635",
    "ultima_actualizacion": "2021-03-25"
   },
+  "LGS": {
+   "nombre": "Ley 14/1986, General de Sanidad",
+   "ref": "BOE-A-1986-10499",
+   "ultima_actualizacion": "2023-04-12"
+  },
   "LOVG": {
    "nombre": "LO 1/2004, de Medidas de Protección Integral contra la Violencia de Género",
    "ref": "BOE-A-2004-21760",
@@ -275,6 +280,12 @@ window.BANCO = {
     "numero": 5,
     "reserva": false
    },
+   "subdestreza": "t2-objeto",
+   "ideas": {
+    "b": "t2-basica-solo-algunas",
+    "c": "t2-supletorio-al-reves",
+    "d": "t2-basica-148"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -305,6 +316,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 6,
     "reserva": false
+   },
+   "subdestreza": "t2-derechos",
+   "ideas": {
+    "a": "t2-obligaciones-lista",
+    "b": "t2-obligaciones-lista",
+    "d": "t2-obligaciones-lista"
    },
    "vigencia": {
     "estado": "vigente",
@@ -337,6 +354,12 @@ window.BANCO = {
     "numero": 7,
     "reserva": false
    },
+   "subdestreza": "t2-sns",
+   "ideas": {
+    "a": "t2-servicio-por-provincia",
+    "b": "t2-servicio-por-provincia",
+    "c": "t2-ccaa-sin-servicio"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -367,6 +390,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 8,
     "reserva": false
+   },
+   "subdestreza": "t2-zonas",
+   "ideas": {
+    "a": "t2-criterios-area-vs-zona",
+    "b": "t2-criterios-area-vs-zona",
+    "d": "t2-criterios-area-vs-zona"
    },
    "vigencia": {
     "estado": "vigente",
@@ -8544,6 +8573,12 @@ window.BANCO = {
     "numero": 6,
     "reserva": false
    },
+   "subdestreza": "t2-principios",
+   "ideas": {
+    "a": "t2-prioridad-curar",
+    "c": "t2-prioridad-curar",
+    "d": "t2-prioridad-curar"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -8574,6 +8609,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 7,
     "reserva": false
+   },
+   "subdestreza": "t2-objeto",
+   "ideas": {
+    "a": "t2-articulo-ce-vecino",
+    "b": "t2-articulo-ce-vecino",
+    "c": "t2-articulo-ce-vecino"
    },
    "vigencia": {
     "estado": "vigente",
@@ -14646,6 +14687,1098 @@ window.BANCO = {
      "d": "El artículo 6 reconoce su origen cántabro, pero en ningún caso derechos políticos."
     },
     "truco": "Español + empadronado en Cantabria."
+   }
+  },
+  {
+   "id": "t2-p001",
+   "tema": "objeto",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "La Ley 14/1986, General de Sanidad, regula las acciones que permiten hacer efectivo el derecho a la protección de la salud reconocido en:",
+   "opciones": {
+    "a": "El artículo 43 y concordantes de la Constitución.",
+    "b": "El artículo 45 y concordantes de la Constitución.",
+    "c": "El artículo 41 y concordantes de la Constitución.",
+    "d": "El artículo 149.1.16 de la Constitución, exclusivamente."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 1.1: derecho reconocido en el artículo 43 y concordantes.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "1.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#auno",
+    "cita": "La presente Ley tiene por objeto la regulación general de todas las acciones que permitan hacer efectivo el derecho a la protección de la salud reconocido en el artículo 43 y concordantes de la Constitución."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-objeto",
+   "ideas": {
+    "b": "t2-articulo-ce-vecino",
+    "c": "t2-articulo-ce-vecino",
+    "d": "t2-basica-148"
+   },
+   "leccion": {
+    "porque": "El 1.1 dice que la ley hace efectivo el derecho a la protección de la salud «reconocido en el artículo 43 y concordantes de la Constitución».",
+    "descartes": {
+     "b": "El 45 es el derecho a un medio ambiente adecuado.",
+     "c": "El 41 es el régimen público de Seguridad Social.",
+     "d": "El 149.1.16 es la competencia del Estado en la que se apoya el carácter básico (art. 2.1), no el derecho que desarrolla."
+    },
+    "truco": "El 43 es la salud; el 149.1.16, la competencia."
+   }
+  },
+  {
+   "id": "t2-p002",
+   "tema": "objeto",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 2.1 de la Ley General de Sanidad, los artículos 57 a 69:",
+   "opciones": {
+    "a": "Constituirán derecho supletorio en las comunidades autónomas que hayan dictado normas aplicables a esa materia.",
+    "b": "No se aplican en ninguna comunidad autónoma.",
+    "c": "Son los únicos artículos de la ley que se aplican a las comunidades autónomas.",
+    "d": "Solo se aplican en las comunidades que no tienen Estatuto de Autonomía."
+   },
+   "correcta": "a",
+   "explicacion": "Son derecho supletorio donde la comunidad haya regulado esa materia.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "2.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#ados",
+    "cita": "que constituirán derecho supletorio en aquellas Comunidades Autónomas que hayan dictado normas aplicables a la materia que en dichos preceptos se regula."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-objeto",
+   "ideas": {
+    "b": "t2-supletorio-al-reves",
+    "c": "t2-supletorio-al-reves",
+    "d": "t2-basica-solo-algunas"
+   },
+   "leccion": {
+    "porque": "El 2.1 exceptúa de la aplicación general los artículos 31.1 b) y c) y 57 a 69, que son derecho supletorio en las comunidades que hayan dictado normas sobre esa materia.",
+    "descartes": {
+     "b": "Sí se aplican: como derecho supletorio donde haya norma autonómica y directamente donde no la haya.",
+     "c": "La ley entera es básica y se aplica en todo el Estado; esos artículos son la excepción, no lo único que se aplica.",
+     "d": "Todas las comunidades tienen Estatuto; el criterio es si han dictado normas sobre esa materia."
+    },
+    "truco": "Supletorio = de repuesto."
+   }
+  },
+  {
+   "id": "t2-p003",
+   "tema": "objeto",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Son titulares del derecho a la protección de la salud y a la atención sanitaria, según el artículo 1.2 de la Ley General de Sanidad:",
+   "opciones": {
+    "a": "Todos los españoles y los extranjeros que tengan establecida su residencia en el territorio nacional.",
+    "b": "Solo los españoles residentes en España.",
+    "c": "Solo quienes coticen a la Seguridad Social.",
+    "d": "Todos los españoles y todos los extranjeros que se encuentren en España, aunque no residan."
+   },
+   "correcta": "a",
+   "explicacion": "Españoles y extranjeros con residencia en el territorio nacional.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "1.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#auno",
+    "cita": "Son titulares del derecho a la protección de la salud y a la atención sanitaria todos los españoles y los ciudadanos extranjeros que tengan establecida su residencia en el territorio nacional."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-objeto",
+   "ideas": {
+    "b": "t2-titulares-solo-espanoles",
+    "c": "t2-asistencia-solo-cotizantes",
+    "d": "t2-titulares-solo-espanoles"
+   },
+   "leccion": {
+    "porque": "El 1.2 hace titulares a todos los españoles y a los extranjeros que tengan establecida su residencia en España.",
+    "descartes": {
+     "b": "Los extranjeros residentes también son titulares.",
+     "c": "La ley no pone la cotización como requisito: la asistencia se extiende a toda la población (art. 3.2).",
+     "d": "Los extranjeros no residentes tienen el derecho según las leyes y convenios internacionales (1.3), no como titulares del 1.2."
+    },
+    "truco": "Españoles + extranjeros residentes."
+   }
+  },
+  {
+   "id": "t2-p004",
+   "tema": "objeto",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "La Ley General de Sanidad tiene la condición de norma básica en el sentido previsto en:",
+   "opciones": {
+    "a": "El artículo 149.1.16 de la Constitución.",
+    "b": "El artículo 148.1.21 de la Constitución.",
+    "c": "El artículo 43 de la Constitución, sin carácter de norma básica.",
+    "d": "El Estatuto de Autonomía de cada comunidad."
+   },
+   "correcta": "a",
+   "explicacion": "Norma básica del 149.1.16 CE.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "2.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#ados",
+    "cita": "Esta Ley tendrá la condición de norma básica en el sentido previsto en el artículo 149.1.16 de la Constitución y será de aplicación a todo el territorio del Estado"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-objeto",
+   "ideas": {
+    "b": "t2-basica-148",
+    "c": "t2-basica-148",
+    "d": "t2-basica-solo-algunas"
+   },
+   "leccion": {
+    "porque": "El 2.1 dice que la ley es norma básica en el sentido del artículo 149.1.16, que reserva al Estado las bases y la coordinación general de la sanidad.",
+    "descartes": {
+     "b": "El 148.1.21 es la sanidad e higiene que pueden asumir las comunidades, no las bases del Estado.",
+     "c": "El 43 es el derecho que desarrolla; su carácter básico viene del 149.1.16.",
+     "d": "Los Estatutos atribuyen competencias de desarrollo a las comunidades (2.2); el carácter básico viene de la Constitución."
+    },
+    "truco": "Bases = 149."
+   }
+  },
+  {
+   "id": "t2-p005",
+   "tema": "principios",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 3 de la Ley General de Sanidad, los medios y actuaciones del sistema sanitario estarán orientados prioritariamente:",
+   "opciones": {
+    "a": "A la promoción de la salud y a la prevención de las enfermedades.",
+    "b": "A la curación de las enfermedades y la recuperación funcional.",
+    "c": "A la asistencia hospitalaria y de urgencias.",
+    "d": "A la investigación biomédica."
+   },
+   "correcta": "a",
+   "explicacion": "Promoción y prevención (3.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "3.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#atres",
+    "cita": "Los medios y actuaciones del sistema sanitario estarán orientados prioritariamente a la promoción de la salud y a la prevención de las enfermedades."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-principios",
+   "ideas": {
+    "b": "t2-prioridad-curar",
+    "c": "t2-prioridad-curar",
+    "d": "t2-prioridad-curar"
+   },
+   "leccion": {
+    "porque": "El 3.1 orienta prioritariamente los medios y actuaciones a la promoción de la salud y a la prevención de las enfermedades.",
+    "descartes": {
+     "b": "La curación está garantizada, pero no es la orientación prioritaria: el 6 pide prevenir «y no sólo» curar.",
+     "c": "La asistencia hospitalaria es una parte de la especializada (18.3), no la prioridad del sistema.",
+     "d": "La investigación se fomenta (18.15), pero no es la orientación prioritaria del 3.1."
+    },
+    "truco": "Artículo 3: primero que no enfermes."
+   }
+  },
+  {
+   "id": "t2-p006",
+   "tema": "principios",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Los servicios del sistema de salud adecuarán su organización y funcionamiento, según el artículo 7 de la Ley General de Sanidad, a los principios de:",
+   "opciones": {
+    "a": "Eficacia, celeridad, economía y flexibilidad.",
+    "b": "Universalidad, gratuidad y equidad.",
+    "c": "Jerarquía, descentralización y desconcentración.",
+    "d": "Eficacia, gratuidad, igualdad y flexibilidad."
+   },
+   "correcta": "a",
+   "explicacion": "Eficacia, celeridad, economía y flexibilidad.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "7",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#asiete",
+    "cita": "adecuarán su organización y funcionamiento a los principios de eficacia, celeridad, economía y flexibilidad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-principios",
+   "ideas": {
+    "b": "t2-principios-funcionamiento",
+    "c": "t2-principios-funcionamiento",
+    "d": "t2-principios-funcionamiento"
+   },
+   "leccion": {
+    "porque": "El 7 cita cuatro principios de funcionamiento: eficacia, celeridad, economía y flexibilidad.",
+    "descartes": {
+     "b": "No es la lista del 7. La extensión a toda la población y la igualdad efectiva están en el 3.",
+     "c": "Son principios generales de la Administración, no los del artículo 7.",
+     "d": "Mezcla dos palabras ajenas: ni gratuidad ni igualdad están en el 7."
+    },
+    "truco": "«ECEF»."
+   }
+  },
+  {
+   "id": "t2-p007",
+   "tema": "principios",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 3.2 de la Ley General de Sanidad, la asistencia sanitaria pública:",
+   "opciones": {
+    "a": "Se extenderá a toda la población española, con acceso y prestaciones en condiciones de igualdad efectiva.",
+    "b": "Se extenderá a quienes coticen a la Seguridad Social y a sus beneficiarios.",
+    "c": "Se orientará prioritariamente a la curación.",
+    "d": "Funcionará según los principios de eficacia, gratuidad y equidad."
+   },
+   "correcta": "a",
+   "explicacion": "Toda la población, igualdad efectiva.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "3.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#atres",
+    "cita": "La asistencia sanitaria pública se extenderá a toda la población española. El acceso y las prestaciones sanitarias se realizarán en condiciones de igualdad efectiva."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-principios",
+   "ideas": {
+    "b": "t2-asistencia-solo-cotizantes",
+    "c": "t2-prioridad-curar",
+    "d": "t2-principios-funcionamiento"
+   },
+   "leccion": {
+    "porque": "El 3.2 extiende la asistencia pública a toda la población española, con acceso y prestaciones en igualdad efectiva.",
+    "descartes": {
+     "b": "No hay requisito de cotizar: la asistencia es para toda la población.",
+     "c": "La orientación prioritaria es promoción y prevención (3.1).",
+     "d": "Los principios de funcionamiento (art. 7) son eficacia, celeridad, economía y flexibilidad."
+    },
+    "truco": "Toda la población, igualdad efectiva."
+   }
+  },
+  {
+   "id": "t2-p008",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 11 de la Ley General de Sanidad, NO es una obligación de los ciudadanos con las instituciones del sistema sanitario:",
+   "opciones": {
+    "a": "Pedir cita con antelación mínima de una semana para ir al especialista.",
+    "b": "Cumplir las prescripciones generales de naturaleza sanitaria comunes a toda la población.",
+    "c": "Cuidar las instalaciones y colaborar en el mantenimiento de la habitabilidad de las instituciones sanitarias.",
+    "d": "Responsabilizarse del uso adecuado de las prestaciones ofrecidas por el sistema sanitario."
+   },
+   "correcta": "a",
+   "explicacion": "La única que no está en el 11 es la de la cita.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "11",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#aonce",
+    "cita": "Serán obligaciones de los ciudadanos con las instituciones y organismos del sistema sanitario:"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-derechos",
+   "ideas": {
+    "b": "t2-obligaciones-lista",
+    "c": "t2-obligaciones-lista",
+    "d": "t2-obligaciones-lista"
+   },
+   "leccion": {
+    "porque": "El 11 tiene tres obligaciones: cumplir las prescripciones, cuidar las instalaciones y usar bien las prestaciones. La de la cita no existe.",
+    "descartes": {
+     "b": "Es la primera obligación del 11.",
+     "c": "Es la segunda obligación del 11.",
+     "d": "Es la tercera obligación del 11, que incluye la baja laboral y la incapacidad permanente."
+    },
+    "truco": "Cumplir, cuidar, usar bien."
+   }
+  },
+  {
+   "id": "t2-p009",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 10.12 de la Ley General de Sanidad, quien utilice las vías de reclamación o de sugerencias:",
+   "opciones": {
+    "a": "Deberá recibir respuesta por escrito en los plazos que reglamentariamente se establezcan.",
+    "b": "Recibirá respuesta verbal del responsable del centro.",
+    "c": "Solo recibirá respuesta si se trata de una reclamación, no de una sugerencia.",
+    "d": "Solo podrá reclamar ante los tribunales."
+   },
+   "correcta": "a",
+   "explicacion": "Respuesta por escrito en los dos casos.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "10.12",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#adiez",
+    "cita": "A utilizar las vías de reclamación y de propuesta de sugerencias en los plazos previstos. En uno u otro caso deberá recibir respuesta por escrito en los plazos que reglamentariamente se establezcan."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-derechos",
+   "ideas": {
+    "b": "t2-reclamacion-verbal",
+    "c": "t2-reclamacion-verbal",
+    "d": "t2-reclamacion-verbal"
+   },
+   "leccion": {
+    "porque": "El 10.12: «En uno u otro caso deberá recibir respuesta por escrito en los plazos que reglamentariamente se establezcan».",
+    "descartes": {
+     "b": "La respuesta es por escrito.",
+     "c": "«En uno u otro caso»: reclamaciones y sugerencias tienen respuesta.",
+     "d": "El derecho es a usar las vías de reclamación del sistema, con respuesta escrita."
+    },
+    "truco": "Por escrito, siempre."
+   }
+  },
+  {
+   "id": "t2-p010",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Para que los procedimientos aplicados a un paciente se utilicen en un proyecto docente o de investigación, el artículo 10.4 de la Ley General de Sanidad exige en todo caso:",
+   "opciones": {
+    "a": "La previa autorización y por escrito del paciente y la aceptación del médico y de la Dirección del centro.",
+    "b": "Que se informe al paciente, sin necesidad de su autorización.",
+    "c": "La aceptación del médico responsable, sin más requisitos.",
+    "d": "La autorización verbal del paciente, aunque el proyecto suponga un peligro adicional para su salud."
+   },
+   "correcta": "a",
+   "explicacion": "Autorización previa y escrita del paciente + médico + Dirección.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "10.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#adiez",
+    "cita": "En todo caso será imprescindible la previa autorización y por escrito del paciente y la aceptación por parte del médico y de la Dirección del correspondiente Centro Sanitario."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-derechos",
+   "ideas": {
+    "b": "t2-docencia-sin-permiso",
+    "c": "t2-docencia-sin-permiso",
+    "d": "t2-docencia-sin-permiso"
+   },
+   "leccion": {
+    "porque": "El 10.4 exige siempre la autorización previa y por escrito del paciente y la aceptación del médico y de la Dirección del centro, y prohíbe todo peligro adicional.",
+    "descartes": {
+     "b": "Informar no basta: hace falta autorización previa y por escrito.",
+     "c": "Además del médico, la Dirección del centro y el paciente por escrito.",
+     "d": "Debe ser por escrito y en ningún caso puede comportar peligro adicional."
+    },
+    "truco": "Paciente por escrito, médico y Dirección."
+   }
+  },
+  {
+   "id": "t2-p011",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 14 de la Ley General de Sanidad, en los núcleos de población de más de 250.000 habitantes:",
+   "opciones": {
+    "a": "Se podrá elegir médico de atención primaria en el conjunto de la ciudad.",
+    "b": "Se constituirá un Servicio de Salud propio.",
+    "c": "Se podrá elegir médico entre todos los de la comunidad autónoma.",
+    "d": "Se podrá acudir directamente al hospital sin pasar por atención primaria."
+   },
+   "correcta": "a",
+   "explicacion": "Elección en toda la ciudad.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "14",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acatorce",
+    "cita": "Los poderes públicos procederán, mediante el correspondiente desarrollo normativo, a la aplicación de la facultad de elección de médico en la atención primaria del Área de Salud. En los núcleos de población de más de 250.000 habitantes se podrá elegir en el conjunto de la ciudad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-derechos",
+   "ideas": {
+    "b": "t2-servicio-por-provincia",
+    "c": "t2-eleccion-medico-ciudad",
+    "d": "t2-especializada-directa"
+   },
+   "leccion": {
+    "porque": "El 14 aplica la elección de médico en la atención primaria del Área; en ciudades de más de 250.000 habitantes, en el conjunto de la ciudad.",
+    "descartes": {
+     "b": "Servicio de Salud hay uno por comunidad (50.1), sea cual sea el tamaño de la ciudad.",
+     "c": "El marco es el Área de Salud o, en esas ciudades, la ciudad; no toda la comunidad.",
+     "d": "A la especializada se accede una vez superadas las posibilidades de la primaria (15.1)."
+    },
+    "truco": "Ciudad grande, eliges en toda la ciudad."
+   }
+  },
+  {
+   "id": "t2-p012",
+   "tema": "actuaciones",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 18.3 de la Ley General de Sanidad, la asistencia sanitaria especializada incluye:",
+   "opciones": {
+    "a": "La asistencia domiciliaria, la hospitalización y la rehabilitación.",
+    "b": "Solo la hospitalización.",
+    "c": "La hospitalización y la promoción de la salud de la comunidad, pero no la asistencia domiciliaria.",
+    "d": "Las urgencias y la educación sanitaria."
+   },
+   "correcta": "a",
+   "explicacion": "Domicilio, hospitalización y rehabilitación.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "18.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#adieciocho",
+    "cita": "La asistencia sanitaria especializada, que incluye la asistencia domiciliaria, la hospitalización y la rehabilitación."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-actuaciones",
+   "ideas": {
+    "b": "t2-especializada-sin-domicilio",
+    "c": "t2-especializada-sin-domicilio",
+    "d": "t2-educacion-sanitaria-secundaria"
+   },
+   "leccion": {
+    "porque": "El 18.3 define la especializada como la que incluye la asistencia domiciliaria, la hospitalización y la rehabilitación.",
+    "descartes": {
+     "b": "Incluye además domicilio y rehabilitación.",
+     "c": "La asistencia domiciliaria sí está; la promoción comunitaria es propia de la primaria integral (18.2).",
+     "d": "La educación sanitaria es una actuación propia (18.1), no parte de la especializada."
+    },
+    "truco": "Especializada «DHR»."
+   }
+  },
+  {
+   "id": "t2-p013",
+   "tema": "actuaciones",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "La atención primaria integral de la salud, según el artículo 18.2 de la Ley General de Sanidad, incluye:",
+   "opciones": {
+    "a": "Además de las acciones curativas y rehabilitadoras, las de promoción de la salud y prevención de la enfermedad del individuo y de la comunidad.",
+    "b": "Solo acciones curativas.",
+    "c": "Solo acciones de promoción y prevención, porque la curación es de la especializada.",
+    "d": "La hospitalización de corta estancia."
+   },
+   "correcta": "a",
+   "explicacion": "Curar, rehabilitar, promover y prevenir.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "18.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#adieciocho",
+    "cita": "La atención primaria integral de la salud, incluyendo, además de las acciones curativas y rehabilitadoras, las que tiendan a la promoción de la salud y a la prevención de la enfermedad del individuo y de la comunidad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-actuaciones",
+   "ideas": {
+    "b": "t2-ap-solo-curativa",
+    "c": "t2-ap-solo-curativa",
+    "d": "t2-especializada-sin-domicilio"
+   },
+   "leccion": {
+    "porque": "El 18.2: la atención primaria integral incluye acciones curativas y rehabilitadoras y las de promoción y prevención del individuo y de la comunidad.",
+    "descartes": {
+     "b": "Además de curar, rehabilita, promueve y previene.",
+     "c": "También cura y rehabilita: por eso es integral.",
+     "d": "La hospitalización es de la asistencia especializada (18.3)."
+    },
+    "truco": "Integral = todo."
+   }
+  },
+  {
+   "id": "t2-p014",
+   "tema": "actuaciones",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 18 de la Ley General de Sanidad, la educación sanitaria es:",
+   "opciones": {
+    "a": "Un elemento primordial para la mejora de la salud individual y comunitaria.",
+    "b": "Una actividad complementaria que se realiza cuando hay recursos.",
+    "c": "Competencia exclusiva del sistema educativo.",
+    "d": "Una función propia de la Inspección de Trabajo."
+   },
+   "correcta": "a",
+   "explicacion": "Elemento primordial (18.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "18.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#adieciocho",
+    "cita": "Adopción sistemática de acciones para la educación sanitaria como elemento primordial para la mejora de la salud individual y comunitaria"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-actuaciones",
+   "ideas": {
+    "b": "t2-educacion-sanitaria-secundaria",
+    "c": "t2-educacion-sanitaria-secundaria",
+    "d": "t2-salud-laboral-fuera"
+   },
+   "leccion": {
+    "porque": "El 18.1: adopción sistemática de acciones para la educación sanitaria como elemento primordial para la mejora de la salud individual y comunitaria.",
+    "descartes": {
+     "b": "Es sistemática y primordial, no algo que se hace si sobra.",
+     "c": "Es una actuación de las Administraciones sanitarias a través de sus Servicios de Salud.",
+     "d": "No tiene relación con la Inspección de Trabajo; es actuación del sistema sanitario."
+    },
+    "truco": "La primera del 18 es educar."
+   }
+  },
+  {
+   "id": "t2-p015",
+   "tema": "actuaciones",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "¿Cuál de las siguientes es una actuación de las Administraciones Públicas sanitarias según el artículo 18 de la Ley General de Sanidad?",
+   "opciones": {
+    "a": "La protección, promoción y mejora de la salud laboral, con especial atención al acoso sexual y al acoso por razón de sexo.",
+    "b": "La gestión de las prestaciones por desempleo.",
+    "c": "La inspección del cumplimiento de la normativa de prevención de riesgos laborales.",
+    "d": "La asistencia especializada sin asistencia domiciliaria."
+   },
+   "correcta": "a",
+   "explicacion": "Salud laboral, 18.9.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "18.9",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#adieciocho",
+    "cita": "La protección, promoción y mejora de la salud laboral, con especial atención al acoso sexual y al acoso por razón de sexo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-actuaciones",
+   "ideas": {
+    "b": "t2-salud-laboral-fuera",
+    "c": "t2-salud-laboral-fuera",
+    "d": "t2-especializada-sin-domicilio"
+   },
+   "leccion": {
+    "porque": "El 18.9 incluye la protección, promoción y mejora de la salud laboral, con especial atención al acoso sexual y al acoso por razón de sexo.",
+    "descartes": {
+     "b": "No es una actuación sanitaria.",
+     "c": "Esa vigilancia corresponde a la Inspección de Trabajo y Seguridad Social (Ley 31/1995, tema 8), no al artículo 18.",
+     "d": "La especializada incluye la asistencia domiciliaria (18.3)."
+    },
+    "truco": "El 18 llega al trabajo."
+   }
+  },
+  {
+   "id": "t2-p016",
+   "tema": "sns",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 50.1 de la Ley General de Sanidad:",
+   "opciones": {
+    "a": "En cada Comunidad Autónoma se constituirá un Servicio de Salud.",
+    "b": "En cada provincia se constituirá un Servicio de Salud.",
+    "c": "En cada Comunidad Autónoma se constituirán, como mínimo, dos Servicios de Salud.",
+    "d": "Las comunidades autónomas no constituirán Servicios de Salud propios."
+   },
+   "correcta": "a",
+   "explicacion": "Un Servicio de Salud por comunidad.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "50.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acincuenta",
+    "cita": "En cada Comunidad Autónoma se constituirá un Servicio de Salud integrado por todos los centros, servicios y establecimientos de la propia Comunidad, Diputaciones, Ayuntamientos y cualesquiera otras Administraciones territoriales intracomunitarias"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-sns",
+   "ideas": {
+    "b": "t2-servicio-por-provincia",
+    "c": "t2-servicio-por-provincia",
+    "d": "t2-ccaa-sin-servicio"
+   },
+   "leccion": {
+    "porque": "El 50.1 manda constituir un Servicio de Salud en cada comunidad, gestionado bajo su responsabilidad.",
+    "descartes": {
+     "b": "Por provincia hay al menos un Área de Salud, no un Servicio.",
+     "c": "Es uno, no dos.",
+     "d": "Las comunidades crean sus Servicios de Salud (4.2) y los gestionan (50.1)."
+    },
+    "truco": "Uno por comunidad."
+   }
+  },
+  {
+   "id": "t2-p017",
+   "tema": "sns",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "El Sistema Nacional de Salud es, según el artículo 44.2 de la Ley General de Sanidad:",
+   "opciones": {
+    "a": "El conjunto de los Servicios de Salud de la Administración del Estado y de los Servicios de Salud de las comunidades autónomas.",
+    "b": "El servicio de salud del Ministerio de Sanidad.",
+    "c": "El conjunto de los hospitales públicos y privados del país.",
+    "d": "El organismo que coordina a los Servicios de Salud de las provincias."
+   },
+   "correcta": "a",
+   "explicacion": "Conjunto de los Servicios de Salud del Estado y de las comunidades.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "44.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acuarentaycuatro",
+    "cita": "El Sistema Nacional de Salud es el conjunto de los Servicios de Salud de la Administración del Estado y de los Servicios de Salud de las Comunidades Autónomas en los términos establecidos en la presente Ley."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-sns",
+   "ideas": {
+    "b": "t2-sns-solo-estado",
+    "c": "t2-privados-lucro",
+    "d": "t2-servicio-por-provincia"
+   },
+   "leccion": {
+    "porque": "El 44.2 define el Sistema Nacional de Salud como el conjunto de los Servicios de Salud del Estado y de las comunidades autónomas.",
+    "descartes": {
+     "b": "No es solo del Estado: incluye los Servicios de Salud de las comunidades.",
+     "c": "Lo integran las estructuras y servicios públicos (44.1); los hospitales privados solo se vinculan por convenio singular.",
+     "d": "No hay Servicios de Salud provinciales: hay uno por comunidad."
+    },
+    "truco": "Nacional = suma de todos."
+   }
+  },
+  {
+   "id": "t2-p018",
+   "tema": "sns",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 50.2 de la Ley General de Sanidad, los centros dependientes de diputaciones y ayuntamientos al entrar en vigor la ley:",
+   "opciones": {
+    "a": "Pueden mantener su titularidad, con adscripción funcional al Servicio de Salud de la comunidad.",
+    "b": "Pasan a ser propiedad de la comunidad autónoma.",
+    "c": "Quedan fuera del Servicio de Salud de la comunidad.",
+    "d": "Pasan a depender orgánicamente del Ministerio."
+   },
+   "correcta": "a",
+   "explicacion": "Titularidad propia, adscripción funcional.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "50.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acincuenta",
+    "cita": "No obstante el carácter integrado del Servicio, cada Administración Territorial podrá mantener la titularidad de los centros y establecimientos dependientes de la misma, a la entrada en vigor de la presente Ley, aunque, en todo caso, con adscripción funcional al Servicio de Salud de cada Comunidad Autónoma."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-sns",
+   "ideas": {
+    "b": "t2-titularidad-se-pierde",
+    "c": "t2-titularidad-se-pierde",
+    "d": "t2-sns-solo-estado"
+   },
+   "leccion": {
+    "porque": "El 50.2 permite a cada administración territorial mantener la titularidad de sus centros, con adscripción funcional al Servicio de Salud.",
+    "descartes": {
+     "b": "No cambian de dueño: pueden mantener la titularidad.",
+     "c": "Están integrados en el Servicio de Salud (50.1), por adscripción funcional.",
+     "d": "La adscripción es al Servicio de Salud de la comunidad, no al Ministerio."
+    },
+    "truco": "Integrar no es expropiar."
+   }
+  },
+  {
+   "id": "t2-p019",
+   "tema": "areas",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Como regla general, el Área de Salud extenderá su acción a una población:",
+   "opciones": {
+    "a": "No inferior a 200.000 habitantes ni superior a 250.000.",
+    "b": "No inferior a 100.000 habitantes ni superior a 150.000.",
+    "c": "Que fije libremente cada comunidad, sin límites.",
+    "d": "De 5.000 a 25.000 habitantes, como la zona básica."
+   },
+   "correcta": "a",
+   "explicacion": "200.000 a 250.000 (56.5).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "56.5",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acincuentayseis",
+    "cita": "el Área de Salud extenderá su acción a una población no inferior a 200.000 habitantes ni superior a 250.000."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-areas",
+   "ideas": {
+    "b": "t2-area-poblacion",
+    "c": "t2-area-poblacion",
+    "d": "t2-criterios-area-vs-zona"
+   },
+   "leccion": {
+    "porque": "El 56.5 fija como regla general una población de entre 200.000 y 250.000 habitantes, con excepciones y al menos un Área por provincia.",
+    "descartes": {
+     "b": "Las cifras son 200.000 y 250.000.",
+     "c": "Hay una regla general de población, aunque admite excepciones.",
+     "d": "La ley no fija población para la zona básica: la delimita con los criterios del 62.2."
+    },
+    "truco": "Doscientos a doscientos cincuenta mil."
+   }
+  },
+  {
+   "id": "t2-p020",
+   "tema": "areas",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 57 de la Ley General de Sanidad, el órgano de gestión de las Áreas de Salud es:",
+   "opciones": {
+    "a": "El Gerente de Área.",
+    "b": "El Consejo de Salud de Área.",
+    "c": "El Consejo de Dirección de Área.",
+    "d": "El Consejo de Salud de la Comunidad Autónoma."
+   },
+   "correcta": "a",
+   "explicacion": "Gestión: el Gerente.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "57",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acincuentaysiete",
+    "cita": "De gestión: El Gerente de Área."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-areas",
+   "ideas": {
+    "b": "t2-organos-area-mezclados",
+    "c": "t2-organos-area-mezclados",
+    "d": "t2-organos-area-mezclados"
+   },
+   "leccion": {
+    "porque": "El 57 enumera: participación, Consejo de Salud de Área; dirección, Consejo de Dirección de Área; gestión, Gerente de Área.",
+    "descartes": {
+     "b": "Es el órgano de participación.",
+     "c": "Es el órgano de dirección.",
+     "d": "Es el órgano de participación de toda la comunidad (53.2), no un órgano del Área."
+    },
+    "truco": "P-D-G."
+   }
+  },
+  {
+   "id": "t2-p021",
+   "tema": "areas",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "En el Consejo de Dirección del Área de Salud, la representación de la comunidad autónoma supone:",
+   "opciones": {
+    "a": "El 60 por 100 de los miembros.",
+    "b": "El 50 por 100 de los miembros.",
+    "c": "El 40 por 100 de los miembros.",
+    "d": "El 25 por 100 de los miembros."
+   },
+   "correcta": "a",
+   "explicacion": "60 % (59.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "59.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acincuentaynueve",
+    "cita": "El Consejo de Dirección estará formado por la representación de la Comunidad Autónoma, que supondrá el 60 por 100 de los miembros de aquél"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-areas",
+   "ideas": {
+    "b": "t2-porcentajes-consejos",
+    "c": "t2-porcentajes-consejos",
+    "d": "t2-porcentajes-consejos"
+   },
+   "leccion": {
+    "porque": "El 59.2: la comunidad autónoma supone el 60 % del Consejo de Dirección; el resto son representantes de las corporaciones locales.",
+    "descartes": {
+     "b": "El 50 % es la representación ciudadana en el Consejo de Salud (58.2.a).",
+     "c": "El 40 % es el mínimo de las corporaciones locales en el órgano de dirección (56.3).",
+     "d": "El 25 % es el mínimo de los sindicatos en el Consejo de Salud (58.2.b)."
+    },
+    "truco": "Dirección 60/40; Salud 50/25."
+   }
+  },
+  {
+   "id": "t2-p022",
+   "tema": "areas",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "El Gerente del Área de Salud, según el artículo 60 de la Ley General de Sanidad:",
+   "opciones": {
+    "a": "Es nombrado y cesado por la Dirección del Servicio de Salud de la comunidad, a propuesta del Consejo de Dirección del Área.",
+    "b": "Es nombrado por el Consejo de Dirección y vota en sus reuniones.",
+    "c": "Es elegido por el Consejo de Salud de Área.",
+    "d": "Es el órgano de participación comunitaria del Área."
+   },
+   "correcta": "a",
+   "explicacion": "Nombra la Dirección del Servicio de Salud, a propuesta del Consejo de Dirección.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "60.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#asesenta",
+    "cita": "El Gerente del Área de salud será nombrado y cesado por la Dirección del Servicio de Salud de la Comunidad Autónoma, a propuesta del Consejo de Dirección del Área."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-areas",
+   "ideas": {
+    "b": "t2-gerente-nombrado",
+    "c": "t2-gerente-nombrado",
+    "d": "t2-organos-area-mezclados"
+   },
+   "leccion": {
+    "porque": "El 60.1: el Gerente es nombrado y cesado por la Dirección del Servicio de Salud de la comunidad, a propuesta del Consejo de Dirección.",
+    "descartes": {
+     "b": "El Consejo de Dirección solo propone, y el Gerente asiste con voz pero sin voto.",
+     "c": "El Consejo de Salud es de participación; no elige al Gerente.",
+     "d": "El Gerente es el órgano de gestión; el de participación es el Consejo de Salud de Área."
+    },
+    "truco": "El Consejo propone, el Servicio nombra."
+   }
+  },
+  {
+   "id": "t2-p023",
+   "tema": "zonas",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 62.2 de la Ley General de Sanidad, en la delimitación de las zonas básicas de salud deberá tenerse en cuenta:",
+   "opciones": {
+    "a": "El grado de concentración o dispersión de la población.",
+    "b": "Las condiciones climatológicas de la zona.",
+    "c": "El nivel sociocultural de la población.",
+    "d": "El número de hospitales de la zona."
+   },
+   "correcta": "a",
+   "explicacion": "Concentración o dispersión (62.2.b).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "62.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#asesentaydos",
+    "cita": "En la delimitación de las zonas básicas deberán tenerse en cuenta: a) Las distancias máximas de las agrupaciones de población más alejadas de los servicios y el tiempo normal a invertir en su recorrido usando los medios ordinarios. b) El grado de concentración o dispersión de la población. c) Las características epidemiológicas de la zona. d) Las instalaciones y recursos sanitarios de la zona."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-zonas",
+   "ideas": {
+    "b": "t2-criterios-area-vs-zona",
+    "c": "t2-criterios-area-vs-zona",
+    "d": "t2-hospital-por-zona"
+   },
+   "leccion": {
+    "porque": "El 62.2 da cuatro criterios: distancias y tiempo de recorrido, concentración o dispersión de la población, características epidemiológicas, e instalaciones y recursos sanitarios.",
+    "descartes": {
+     "b": "Los factores climatológicos son para delimitar las Áreas de Salud (56.4).",
+     "c": "Lo socioeconómico y cultural también es del Área (56.4).",
+     "d": "Los hospitales se asignan por Área (65.1); la zona básica tiene centro de salud."
+    },
+    "truco": "Zona: distancia, dispersión, epidemiología, recursos."
+   }
+  },
+  {
+   "id": "t2-p024",
+   "tema": "zonas",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 63 de la Ley General de Sanidad, la zona básica de salud es:",
+   "opciones": {
+    "a": "El marco territorial de la atención primaria de salud, donde desarrollan sus actividades los Centros de Salud.",
+    "b": "El marco territorial de la atención especializada.",
+    "c": "La estructura fundamental del sistema sanitario, responsable de la gestión unitaria de los centros.",
+    "d": "La demarcación que debe disponer al menos de un hospital general."
+   },
+   "correcta": "a",
+   "explicacion": "Marco de la atención primaria (63).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "63",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#asesentaytres",
+    "cita": "La zona básica de salud es el marco territorial de la atención primaria de salud donde desarrollan las actividades sanitarias los Centros de Salud, centros integrales de atención primaria."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-zonas",
+   "ideas": {
+    "b": "t2-zona-marco-especializada",
+    "c": "t2-zona-marco-especializada",
+    "d": "t2-hospital-por-zona"
+   },
+   "leccion": {
+    "porque": "El 63 define la zona básica como el marco territorial de la atención primaria, donde trabajan los Centros de Salud, centros integrales de atención primaria.",
+    "descartes": {
+     "b": "La especializada se organiza en el Área, con su hospital (15.1 y 65.1).",
+     "c": "Esa es la definición del Área de Salud (56.2).",
+     "d": "Es el Área la que debe tener al menos un hospital general (65.1)."
+    },
+    "truco": "Zona básica = primaria."
+   }
+  },
+  {
+   "id": "t2-p025",
+   "tema": "zonas",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "La vinculación a la red pública de los hospitales generales del sector privado se realiza, según el artículo 67 de la Ley General de Sanidad:",
+   "opciones": {
+    "a": "Mediante convenios singulares, que aseguran la gratuidad de la atención sanitaria a los usuarios del sistema.",
+    "b": "Mediante convenios que permiten cobrar la asistencia a los usuarios del sistema.",
+    "c": "Mediante la compra del hospital por la comunidad.",
+    "d": "De forma automática, al pedirlo el hospital."
+   },
+   "correcta": "a",
+   "explicacion": "Convenios singulares con gratuidad.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "67.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#asesentaysiete",
+    "cita": "La vinculación a la red pública de los hospitales a que se refiere el artículo anterior se realizará mediante convenios singulares."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-zonas",
+   "ideas": {
+    "b": "t2-privados-lucro",
+    "c": "t2-titularidad-se-pierde",
+    "d": "t2-privados-lucro"
+   },
+   "leccion": {
+    "porque": "El 67 exige convenio singular y asegura la gratuidad de la atención sanitaria a los usuarios del sistema (67.3).",
+    "descartes": {
+     "b": "La atención sanitaria debe ser gratuita y sin lucro (67.3).",
+     "c": "El sector privado vinculado mantiene la titularidad de sus centros (66.3).",
+     "d": "Hace falta solicitarlo, que sea homologable y que haya necesidad y dinero (66.1), y luego un convenio."
+    },
+    "truco": "Convenio singular + gratuidad."
+   }
+  },
+  {
+   "id": "t2-p026",
+   "tema": "coordinacion",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "La coordinación general sanitaria, según el artículo 73 de la Ley General de Sanidad, se ejercerá por:",
+   "opciones": {
+    "a": "El Estado.",
+    "b": "El Consejo Interterritorial del Sistema Nacional de Salud.",
+    "c": "Cada comunidad autónoma en su territorio.",
+    "d": "Los Consejos de Salud de Área."
+   },
+   "correcta": "a",
+   "explicacion": "El Estado (73.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "73.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#asetentaytres",
+    "cita": "La coordinación general sanitaria se ejercerá por el Estado, fijando medios y sistemas de relación para facilitar la información recíproca, la homogeneidad técnica en determinados aspectos y la acción conjunta de las Administraciones Públicas sanitarias"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-coordinacion",
+   "ideas": {
+    "b": "t2-coordinacion-ccaa",
+    "c": "t2-coordinacion-ccaa",
+    "d": "t2-organos-area-mezclados"
+   },
+   "leccion": {
+    "porque": "El 73.1: la coordinación general sanitaria se ejercerá por el Estado.",
+    "descartes": {
+     "b": "En el Consejo Interterritorial se formulan los planes conjuntos (71.1), pero quien coordina es el Estado.",
+     "c": "Las comunidades ordenan sus servicios; la coordinación general es estatal (149.1.16 CE).",
+     "d": "Son órganos de participación de cada Área."
+    },
+    "truco": "Coordina el Estado."
+   }
+  },
+  {
+   "id": "t2-p027",
+   "tema": "coordinacion",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "El Plan Integrado de Salud:",
+   "opciones": {
+    "a": "Recoge en un documento único los planes estatales, los de las comunidades autónomas y los conjuntos, y lo aprueba definitivamente el Gobierno.",
+    "b": "Es el plan de salud de cada comunidad autónoma.",
+    "c": "Lo aprueba definitivamente el Consejo Interterritorial.",
+    "d": "Se financia exclusivamente con impuestos generales."
+   },
+   "correcta": "a",
+   "explicacion": "Documento único; aprobación del Gobierno.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "74.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#asetentaycuatro",
+    "cita": "recogerá en un documento único los planes estatales, los planes de las Comunidades Autónomas y los planes conjuntos."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-coordinacion",
+   "ideas": {
+    "b": "t2-plan-integrado",
+    "c": "t2-plan-integrado",
+    "d": "t2-financiacion-solo-impuestos"
+   },
+   "leccion": {
+    "porque": "El 74.1 le da un documento único con todos los planes; el 76.1 atribuye al Gobierno su aprobación definitiva.",
+    "descartes": {
+     "b": "Cada comunidad tiene su Plan de Salud (54); el Integrado los junta todos.",
+     "c": "El Consejo Interterritorial lo conoce y puede hacer observaciones; lo aprueba el Gobierno.",
+     "d": "La ley prevé varias fuentes: cotizaciones, transferencias, tasas, aportaciones y tributos cedidos (79)."
+    },
+    "truco": "Integrado = todos; aprueba el Gobierno."
+   }
+  },
+  {
+   "id": "t2-p028",
+   "tema": "coordinacion",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 46.d) de la Ley General de Sanidad, la financiación de las obligaciones derivadas de la ley se realizará mediante:",
+   "opciones": {
+    "a": "Recursos de las Administraciones Públicas, cotizaciones y tasas por la prestación de determinados servicios.",
+    "b": "Exclusivamente impuestos generales.",
+    "c": "Exclusivamente cotizaciones a la Seguridad Social.",
+    "d": "El pago de cada servicio por el usuario."
+   },
+   "correcta": "a",
+   "explicacion": "Recursos públicos, cotizaciones y tasas.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "46.d)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acuarentayseis",
+    "cita": "La financiación de las obligaciones derivadas de esta Ley se realizará mediante recursos de las Administraciones Públicas, cotizaciones y tasas por la prestación de determinados servicios."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-coordinacion",
+   "ideas": {
+    "b": "t2-financiacion-solo-impuestos",
+    "c": "t2-asistencia-solo-cotizantes",
+    "d": "t2-privados-lucro"
+   },
+   "leccion": {
+    "porque": "El 46.d) fija tres fuentes: recursos de las Administraciones Públicas, cotizaciones y tasas por determinados servicios.",
+    "descartes": {
+     "b": "No solo impuestos: también cotizaciones y tasas.",
+     "c": "Las cotizaciones son una fuente, no la única.",
+     "d": "Las tasas son solo por determinados servicios; la asistencia del sistema es pública y en igualdad efectiva."
+    },
+    "truco": "Tres fuentes: recursos públicos, cotizaciones, tasas."
    }
   },
   {
