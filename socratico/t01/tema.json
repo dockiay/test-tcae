@@ -74,6 +74,17 @@
    ]
   },
   {
+   "id": "t1-eac-preliminar",
+   "nombre": "Estatuto: quién es cántabro y de dónde salen sus poderes",
+   "objetivo": "Saber de dónde emanan los poderes de Cantabria (art. 1), quién tiene la condición política de cántabro (art. 4) y qué se reconoce a las comunidades cántabras de fuera (art. 6).",
+   "articulos": [
+    "EAC 1",
+    "EAC 4",
+    "EAC 6"
+   ],
+   "nota": "El temario cita los Títulos I y II del Estatuto, pero el examen de 2024 preguntó tres veces por su Título Preliminar."
+  },
+  {
    "id": "t1-eac-instituciones",
    "nombre": "Instituciones de Cantabria",
    "objetivo": "Nombrar las instituciones de autogobierno con su nombre actual y saber cómo se elige al Presidente, cómo se le censura y cómo se aprueban las leyes.",
@@ -3029,6 +3040,248 @@
      }
     ]
    }
+  },
+  {
+   "id": "t1-eac-poderes-una-fuente",
+   "subdestreza": "t1-eac-preliminar",
+   "creencia": "Los poderes de Cantabria salen de una sola fuente: del pueblo, como en el Estado, o solo del Estatuto.",
+   "por_que_tienta": "En la Constitución los poderes del Estado emanan solo del pueblo (art. 1.2), y se traslada igual a la comunidad.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "Según el 1.2 de la Constitución, ¿de dónde emanan los poderes del Estado?",
+     "opciones": [
+      "Del pueblo español",
+      "De la Constitución",
+      "De las Cortes"
+     ],
+     "correcta": 0,
+     "pista": "Lee el final de la frase: «del que emanan los poderes del Estado». ¿A quién se refiere?",
+     "tras": "En el Estado, los poderes emanan solo del pueblo español.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "CE",
+      "articulo": "1.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1",
+      "cita": "La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Una comunidad autónoma existe porque la Constitución lo permite y su Estatuto la crea. Por eso el Estatuto dice que sus poderes emanan de la Constitución, del Estatuto y del pueblo.",
+     "correcta": true,
+     "fuente": {
+      "tipo": "norma",
+      "norma": "EAC",
+      "articulo": "1.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a1",
+      "cita": "Los poderes de la Comunidad Autónoma emanan de la Constitución, del presente Estatuto y del pueblo."
+     },
+     "tras": "No: por eso el Estatuto añade la Constitución y el propio Estatuto como fuentes de sus poderes, además del pueblo.",
+     "pista": "¿Podría existir Cantabria como comunidad sin la Constitución y sin su Estatuto?"
+    }
+   ],
+   "leccion": {
+    "texto": "El Estatuto nombra tres fuentes: los poderes de Cantabria emanan de la Constitución, del propio Estatuto y del pueblo (EAC 1.2). En el Estado solo hay una, el pueblo español (CE 1.2), porque el Estado no depende de una norma superior.",
+    "truco": "Cantabria tiene tres raíces: Constitución, Estatuto y pueblo.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "EAC",
+      "articulo": "1.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a1",
+      "cita": "Los poderes de la Comunidad Autónoma emanan de la Constitución, del presente Estatuto y del pueblo."
+     },
+     {
+      "tipo": "norma",
+      "norma": "CE",
+      "articulo": "1.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1",
+      "cita": "La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t1-eac-cantabro-por-nacimiento",
+   "subdestreza": "t1-eac-preliminar",
+   "creencia": "Es cántabro, a efectos políticos, quien ha nacido en Cantabria.",
+   "por_que_tienta": "En el día a día «ser de un sitio» es haber nacido allí.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué pide el artículo 4 del Estatuto, además de ser ciudadano español?",
+     "opciones": [
+      "Tener la vecindad administrativa en un municipio de Cantabria",
+      "Haber nacido en Cantabria",
+      "Tener padres cántabros"
+     ],
+     "correcta": 0,
+     "pista": "El artículo 4 habla de un requisito que se puede cambiar mudándose. ¿Cuál de las opciones se puede cambiar?",
+     "tras": "El artículo 4 pide la vecindad administrativa en un municipio de Cantabria, no haber nacido allí.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "EAC",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a4",
+      "cita": "gozan de la condición política de cántabros los ciudadanos españoles que, de acuerdo con las Leyes generales del Estado, tengan la vecindad administrativa en cualquiera de los municipios de Cantabria."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Alguien nacido en Torrelavega que vive y está empadronado en Madrid no tiene la condición política de cántabro.",
+     "correcta": true,
+     "fuente": {
+      "tipo": "norma",
+      "norma": "EAC",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a4",
+      "cita": "gozan de la condición política de cántabros los ciudadanos españoles que, de acuerdo con las Leyes generales del Estado, tengan la vecindad administrativa en cualquiera de los municipios de Cantabria."
+     },
+     "tras": "En Madrid. Sin vecindad en Cantabria no tiene la condición política de cántabro, aunque naciera allí.",
+     "pista": "¿Dónde tiene esa persona la vecindad administrativa?"
+    }
+   ],
+   "leccion": {
+    "texto": "La condición política de cántabro depende de la vecindad administrativa, no del nacimiento: la tienen los españoles con vecindad en cualquier municipio de Cantabria (EAC 4). Los que viven en el extranjero la conservan si su última vecindad fue en Cantabria y lo acreditan en el Consulado.",
+    "truco": "Cántabro es quien vive (está empadronado) en Cantabria, no quien nació allí.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "EAC",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a4",
+      "cita": "gozan de la condición política de cántabros los ciudadanos españoles que, de acuerdo con las Leyes generales del Estado, tengan la vecindad administrativa en cualquiera de los municipios de Cantabria."
+     },
+     {
+      "tipo": "norma",
+      "norma": "EAC",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a4",
+      "cita": "Como cántabros gozan de los derechos políticos definidos en este Estatuto los ciudadanos españoles residentes en el extranjero que hayan tenido la última vecindad administrativa en Cantabria y acrediten esta condición en el correspondiente Consulado de España."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t1-eac-cantabro-sin-nacionalidad",
+   "subdestreza": "t1-eac-preliminar",
+   "creencia": "Cualquier persona empadronada en Cantabria, sea española o no, tiene la condición política de cántabra.",
+   "por_que_tienta": "Se recuerda la vecindad administrativa y se olvida el primer requisito.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "Gozan de la condición política de cántabros los {} que tengan la vecindad administrativa en cualquiera de los municipios de Cantabria.",
+     "opciones": [
+      "ciudadanos españoles",
+      "residentes",
+      "nacidos en España"
+     ],
+     "correcta": 0,
+     "fuente": {
+      "tipo": "norma",
+      "norma": "EAC",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a4",
+      "cita": "gozan de la condición política de cántabros los ciudadanos españoles que, de acuerdo con las Leyes generales del Estado, tengan la vecindad administrativa en cualquiera de los municipios de Cantabria."
+     },
+     "tras": "El artículo 4 empieza por «los ciudadanos españoles»: la nacionalidad es el primer requisito.",
+     "pista": "Los derechos políticos de una comunidad autónoma, ¿se pueden tener sin ser ciudadano del Estado?"
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Una persona extranjera empadronada en Santander no tiene la condición política de cántabra según el artículo 4.",
+     "correcta": true,
+     "fuente": {
+      "tipo": "norma",
+      "norma": "EAC",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a4",
+      "cita": "gozan de la condición política de cántabros los ciudadanos españoles que, de acuerdo con las Leyes generales del Estado, tengan la vecindad administrativa en cualquiera de los municipios de Cantabria."
+     },
+     "tras": "Le falta ser ciudadano español. Con la vecindad sola no basta.",
+     "pista": "Le falta uno de los dos requisitos del artículo 4. ¿Cuál?"
+    }
+   ],
+   "leccion": {
+    "texto": "El artículo 4 pide dos cosas a la vez: ser ciudadano español y tener la vecindad administrativa en un municipio de Cantabria.",
+    "truco": "Español + empadronado en Cantabria.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "EAC",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a4",
+      "cita": "gozan de la condición política de cántabros los ciudadanos españoles que, de acuerdo con las Leyes generales del Estado, tengan la vecindad administrativa en cualquiera de los municipios de Cantabria."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t1-eac-casas-de-cantabria",
+   "subdestreza": "t1-eac-preliminar",
+   "creencia": "Las Casas de Cantabria y las comunidades cántabras de fuera dan la condición política de cántabro.",
+   "por_que_tienta": "El Estatuto les reconoce su origen cántabro, y parece que eso trae los mismos derechos.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué reconoce el artículo 6 a las comunidades cántabras asentadas fuera de Cantabria?",
+     "opciones": [
+      "Su origen cántabro y el derecho a colaborar en la vida social y cultural",
+      "La condición política de cántabros",
+      "El derecho a votar al Parlamento de Cantabria"
+     ],
+     "correcta": 0,
+     "pista": "El artículo 6 habla de compartir la «vida social y cultural». ¿Qué opción se queda en ese terreno?",
+     "tras": "El artículo 6 reconoce el origen cántabro y el derecho a colaborar en la vida social y cultural.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "EAC",
+      "articulo": "6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a6",
+      "cita": "Las comunidades montañesas o cántabras asentadas fuera del ámbito territorial de Cantabria, así como sus asociaciones y centros sociales, tendrán el reconocimiento de su origen cántabro y el derecho a colaborar y compartir la vida social y cultural de Cantabria."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Ese reconocimiento en ningún caso implicará la concesión de {}.",
+     "opciones": [
+      "derechos políticos",
+      "derechos culturales",
+      "ayudas públicas"
+     ],
+     "correcta": 0,
+     "fuente": {
+      "tipo": "norma",
+      "norma": "EAC",
+      "articulo": "6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a6",
+      "cita": "que en ningún caso implicará la concesión de derechos políticos."
+     },
+     "tras": "En ningún caso derechos políticos: esos dependen de la vecindad administrativa del artículo 4.",
+     "pista": "El Estatuto quiere dejar claro qué NO trae ese reconocimiento. ¿Qué es lo que se reserva a quien tiene vecindad en Cantabria?"
+    }
+   ],
+   "leccion": {
+    "texto": "El artículo 6 reconoce a las comunidades cántabras de fuera su origen cántabro y el derecho a participar en la vida social y cultural, pero en ningún caso derechos políticos. Esos dependen de la vecindad administrativa (art. 4).",
+    "truco": "Las Casas de Cantabria: cultura sí, voto no.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "EAC",
+      "articulo": "6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a6",
+      "cita": "Las comunidades montañesas o cántabras asentadas fuera del ámbito territorial de Cantabria, así como sus asociaciones y centros sociales, tendrán el reconocimiento de su origen cántabro y el derecho a colaborar y compartir la vida social y cultural de Cantabria."
+     },
+     {
+      "tipo": "norma",
+      "norma": "EAC",
+      "articulo": "6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a6",
+      "cita": "que en ningún caso implicará la concesión de derechos políticos."
+     }
+    ]
+   }
   }
  ],
  "recuerdo": [
@@ -3160,6 +3413,32 @@
     "articulo": "26.1",
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a26",
     "cita": "1. Gestión de la asistencia sanitaria de la Seguridad Social, de acuerdo con lo previsto en el número 17 del apartado 1 del artículo 149 de la Constitución, reservándose el Estado la alta inspección conducente al cumplimiento de la función a que se refiere este precepto."
+   }
+  },
+  {
+   "id": "t1-r11",
+   "subdestreza": "t1-eac-preliminar",
+   "pregunta": "¿De dónde emanan los poderes de Cantabria y quién tiene la condición política de cántabro?",
+   "respuesta": "De la Constitución, del Estatuto y del pueblo (1.2). Los ciudadanos españoles con vecindad administrativa en un municipio de Cantabria (4).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EAC",
+    "articulo": "1.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a1",
+    "cita": "Los poderes de la Comunidad Autónoma emanan de la Constitución, del presente Estatuto y del pueblo."
+   }
+  },
+  {
+   "id": "t1-r12",
+   "subdestreza": "t1-eac-preliminar",
+   "pregunta": "¿Qué reconoce el Estatuto a las Casas de Cantabria de fuera, y qué no?",
+   "respuesta": "Su origen cántabro y el derecho a colaborar en la vida social y cultural de Cantabria; en ningún caso derechos políticos (art. 6).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EAC",
+    "articulo": "6",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a6",
+    "cita": "que en ningún caso implicará la concesión de derechos políticos."
    }
   }
  ],
