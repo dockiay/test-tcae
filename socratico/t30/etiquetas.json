@@ -1,0 +1,180 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 30 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea escrita. scs-2023-143 (anulada) no se etiqueta.",
+ "etiquetas": {
+  "scs-2023-139": {
+   "subdestreza": "t30-rn-nacimiento",
+   "ideas": {
+    "a": "t30-neonatal-cuarentena",
+    "b": "t30-neonatal-corto"
+   }
+  },
+  "scs-2023-140": {
+   "subdestreza": "t30-rn-somatometria",
+   "ideas": {
+    "c": "t30-peso-no-protocolo"
+   }
+  },
+  "scs-2023-141": {
+   "subdestreza": "t30-rn-aspecto",
+   "ideas": {
+    "a": "t30-vernix-lanugo"
+   }
+  },
+  "scs-2023-142": {
+   "subdestreza": "t30-rn-aspecto"
+  },
+  "scs-2023-144": {
+   "subdestreza": "t30-reproduccion",
+   "ideas": {
+    "b": "t30-gonadas-secundarias"
+   }
+  },
+  "scs-2023-145": {
+   "subdestreza": "t30-reproduccion",
+   "ideas": {
+    "c": "t30-ovario-forma-pera"
+   }
+  },
+  "scs-2023-146": {
+   "subdestreza": "t30-reproduccion",
+   "ideas": {
+    "a": "t30-accesorios-primarios",
+    "b": "t30-accesorios-primarios",
+    "d": "t30-accesorios-primarios"
+   }
+  },
+  "scs-2023-147": {
+   "subdestreza": "t30-reproduccion"
+  },
+  "scs-2023-148": {
+   "subdestreza": "t30-reproduccion",
+   "ideas": {
+    "a": "t30-prostata-criptorquidia",
+    "b": "t30-prostata-criptorquidia"
+   }
+  },
+  "scs-2023-149": {
+   "subdestreza": "t30-reproduccion"
+  },
+  "scs-2023-150": {
+   "subdestreza": "t30-parto-puerperio",
+   "ideas": {
+    "a": "t30-puerperio-corto"
+   }
+  },
+  "scs-2023-r08": {
+   "subdestreza": "t30-rn-nacimiento",
+   "ideas": {
+    "a": "t30-transicion-solo-respirar"
+   }
+  },
+  "scs-2024-033": {
+   "subdestreza": "t30-rn-somatometria",
+   "ideas": {
+    "b": "t30-percentil-intrauterino"
+   }
+  },
+  "scs-2024-034": {
+   "subdestreza": "t30-rn-aspecto",
+   "ideas": {
+    "a": "t30-vernix-lanugo",
+    "c": "t30-perlas-epstein-piel"
+   }
+  },
+  "scs-2024-035": {
+   "subdestreza": "t30-rn-aspecto"
+  },
+  "scs-2024-036": {
+   "subdestreza": "t30-rn-constantes",
+   "ideas": {
+    "b": "t30-fc-como-adulto",
+    "c": "t30-fc-como-adulto",
+    "d": "t30-fc-100-120"
+   }
+  },
+  "scs-2024-037": {
+   "subdestreza": "t30-rn-somatometria",
+   "ideas": {
+    "a": "t30-antropometria-constantes",
+    "b": "t30-antropometria-constantes",
+    "c": "t30-antropometria-constantes"
+   }
+  },
+  "scs-2024-038": {
+   "subdestreza": "t30-embarazo",
+   "ideas": {
+    "b": "t30-termino-desde-35",
+    "c": "t30-termino-desde-35"
+   }
+  },
+  "scs-2024-062": {
+   "subdestreza": "t30-lactancia",
+   "ideas": {
+    "a": "t30-oxitocina-produce"
+   }
+  },
+  "scs-2024-r01": {
+   "subdestreza": "t30-rn-nacimiento",
+   "ideas": {
+    "b": "t30-incubadora-solo-calor"
+   }
+  },
+  "scs-2026-143": {
+   "subdestreza": "t30-rn-nacimiento",
+   "ideas": {
+    "a": "t30-apgar-somatometria",
+    "c": "t30-apgar-cribado",
+    "d": "t30-apgar-cribado"
+   }
+  },
+  "scs-2026-144": {
+   "subdestreza": "t30-rn-constantes",
+   "ideas": {
+    "b": "t30-fc-como-adulto",
+    "c": "t30-fc-como-adulto",
+    "d": "t30-fc-100-120"
+   }
+  },
+  "scs-2026-145": {
+   "subdestreza": "t30-embarazo",
+   "ideas": {
+    "a": "t30-osullivan-al-bebe",
+    "b": "t30-osullivan-al-bebe",
+    "d": "t30-osullivan-al-bebe"
+   }
+  },
+  "scs-2026-146": {
+   "subdestreza": "t30-rn-cuidados",
+   "ideas": {
+    "a": "t30-ojos-externo-interno",
+    "d": "t30-ojos-solo-secrecion"
+   }
+  },
+  "scs-2026-147": {
+   "subdestreza": "t30-rn-cuidados",
+   "ideas": {
+    "c": "t30-no-lavar-hasta-caida",
+    "d": "t30-cordon-antiseptico"
+   }
+  },
+  "scs-2026-148": {
+   "subdestreza": "t30-lactancia",
+   "ideas": {
+    "b": "t30-calostro-otro-nombre",
+    "d": "t30-calostro-otro-nombre"
+   }
+  },
+  "scs-2026-149": {
+   "subdestreza": "t30-rn-aspecto"
+  },
+  "scs-2026-150": {
+   "subdestreza": "t30-rn-somatometria",
+   "ideas": {
+    "a": "t30-antropometria-constantes",
+    "b": "t30-antropometria-constantes",
+    "c": "t30-antropometria-constantes"
+   }
+  }
+ }
+}
