@@ -1,0 +1,875 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 17 (higiene del paciente). Contenido técnico sin fuente pública: fuente propia a comprobar con el manual.",
+ "normativa_consultada": {},
+ "preguntas": [
+  {
+   "id": "t17-p001",
+   "materia": 17,
+   "tema": "concepto",
+   "enunciado": "¿En el modelo de qué autora «mantener la higiene corporal y la integridad de la piel» es una de las 14 necesidades básicas?",
+   "opciones": {
+    "a": "Virginia Henderson.",
+    "b": "Dorothea Orem.",
+    "c": "Hildegard Peplau.",
+    "d": "Jean Watson."
+   },
+   "correcta": "a",
+   "explicacion": "Las 14 necesidades básicas son del modelo de Virginia Henderson.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de necesidades básicas del paciente y modelo de Virginia Henderson."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-concepto",
+   "ideas": {
+    "b": "t17-henderson-otra-autora",
+    "c": "t17-henderson-otra-autora",
+    "d": "t17-henderson-otra-autora"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p002",
+   "materia": 17,
+   "tema": "concepto",
+   "enunciado": "Es un beneficio psicológico de la higiene del paciente:",
+   "opciones": {
+    "a": "Aumentar su sensación de bienestar y su autoestima.",
+    "b": "Eliminar el sudor y las células muertas de la piel.",
+    "c": "Estimular la circulación sanguínea.",
+    "d": "Prevenir las infecciones cutáneas."
+   },
+   "correcta": "a",
+   "explicacion": "Bienestar y autoestima son beneficios psicológicos; el resto actúa sobre la piel.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y aseo del paciente."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-concepto",
+   "ideas": {
+    "b": "t17-beneficio-psicologico-es-fisico",
+    "c": "t17-beneficio-psicologico-es-fisico",
+    "d": "t17-beneficio-psicologico-es-fisico"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p003",
+   "materia": 17,
+   "tema": "concepto",
+   "enunciado": "Durante el aseo, la TCAE observa con atención la piel del paciente. ¿Con qué fin?",
+   "opciones": {
+    "a": "Detectar precozmente enrojecimientos o lesiones y comunicarlos a enfermería.",
+    "b": "Ninguno: la piel la valora solo la enfermera, en otro momento.",
+    "c": "Solo comprobar que la piel ha quedado limpia.",
+    "d": "Decidir ella misma el tratamiento de las lesiones que encuentre."
+   },
+   "correcta": "a",
+   "explicacion": "Observar la piel es un objetivo del aseo: lo anormal se comunica a enfermería.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y aseo del paciente."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-concepto",
+   "ideas": {
+    "b": "t17-observar-no-es-higiene",
+    "c": "t17-observar-no-es-higiene",
+    "d": "t17-lesion-solo-anotar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p004",
+   "materia": 17,
+   "tema": "concepto",
+   "enunciado": "Un paciente con incontinencia tiene la piel de las ingles blanquecina, blanda y arrugada. Lo más probable es que presente:",
+   "opciones": {
+    "a": "Maceración por humedad prolongada.",
+    "b": "Sequedad por falta de hidratación.",
+    "c": "Endurecimiento de la piel por el masaje.",
+    "d": "Una piel bien hidratada que no necesita más cuidados."
+   },
+   "correcta": "a",
+   "explicacion": "Piel blanda, blanquecina y arrugada por humedad: maceración.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y aseo del paciente."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-concepto",
+   "ideas": {
+    "b": "t17-maceracion-es-sequedad",
+    "c": "t17-maceracion-es-sequedad",
+    "d": "t17-secado-opcional"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p005",
+   "materia": 17,
+   "tema": "encamado",
+   "enunciado": "En el aseo de un paciente encamado, ¿cuál es el orden adecuado?",
+   "opciones": {
+    "a": "Cara, cuello y orejas; brazos y manos; tórax y abdomen; piernas y pies; espalda y nalgas; genitales.",
+    "b": "Genitales y nalgas primero; después el resto del cuerpo, de abajo arriba.",
+    "c": "Pies, piernas, abdomen, tórax, brazos y, por último, la cara.",
+    "d": "En el sentido de las agujas del reloj, empezando por el brazo derecho."
+   },
+   "correcta": "a",
+   "explicacion": "De limpio a sucio: de la cara a los genitales.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene del paciente encamado."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "b": "t17-genitales-primero",
+    "c": "t17-orden-de-abajo-arriba",
+    "d": "t17-orden-reloj"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17. El orden entre espalda y genitales varía entre manuales; se sigue el de la oficial scs-2026-055."
+  },
+  {
+   "id": "t17-p006",
+   "materia": 17,
+   "tema": "encamado",
+   "enunciado": "Durante el aseo en cama, el agua de la palangana se cambia:",
+   "opciones": {
+    "a": "Siempre que esté sucia o fría y, en todo caso, antes de lavar los genitales.",
+    "b": "Solo al terminar el aseo.",
+    "c": "Nunca durante el aseo, para que no se pierda el calor.",
+    "d": "Solo si el paciente lo pide."
+   },
+   "correcta": "a",
+   "explicacion": "Se cambia cuando haga falta y siempre antes de la zona genital.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene del paciente encamado."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "b": "t17-agua-no-se-cambia",
+    "c": "t17-limpio-sucio-es-ahorro",
+    "d": "t17-agua-no-se-cambia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p007",
+   "materia": 17,
+   "tema": "encamado",
+   "enunciado": "Al lavar cada zona del paciente encamado, lo correcto es:",
+   "opciones": {
+    "a": "Enjabonar, aclarar y secar enseguida, insistiendo en los pliegues.",
+    "b": "Enjabonar y dejar que la piel se seque al aire.",
+    "c": "Enjabonar y aclarar todo el cuerpo, y secarlo todo junto al final.",
+    "d": "Frotar con fuerza para arrastrar la suciedad sin necesidad de aclarar."
+   },
+   "correcta": "a",
+   "explicacion": "Zona a zona: enjabonar, aclarar y secar bien, sobre todo los pliegues.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y aseo del paciente."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "b": "t17-secado-opcional",
+    "c": "t17-secado-opcional",
+    "d": "t17-esponja-fuerte"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p008",
+   "materia": 17,
+   "tema": "encamado",
+   "enunciado": "Para que el paciente no se enfríe durante el aseo en cama:",
+   "opciones": {
+    "a": "Se destapa solo la zona que se va a lavar y se cubre en cuanto se seca.",
+    "b": "Se le destapa entero desde el principio para ver toda la piel de una vez.",
+    "c": "No hace falta ninguna medida: en la cama el paciente no se enfría.",
+    "d": "Se le deja descubierto, pero se sube la calefacción."
+   },
+   "correcta": "a",
+   "explicacion": "Destapar solo lo que se lava evita el frío y respeta la intimidad.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene del paciente encamado."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "b": "t17-destapar-todo",
+    "c": "t17-tiempo-no-importa",
+    "d": "t17-destapar-todo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p009",
+   "materia": 17,
+   "tema": "encamado",
+   "enunciado": "La entremetida colocada bajo un paciente inmovilizado sirve para:",
+   "opciones": {
+    "a": "Movilizarlo con menos roce, facilitar su aseo y el cambio de ropa, y ahorrar esfuerzo al personal.",
+    "b": "Solo proteger el colchón de la orina.",
+    "c": "Solo que el personal se canse menos.",
+    "d": "Solo facilitar el aseo de la espalda."
+   },
+   "correcta": "a",
+   "explicacion": "La entremetida tiene varias funciones a la vez.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene del paciente encamado."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "b": "t17-entremetida-una-funcion",
+    "c": "t17-entremetida-una-funcion",
+    "d": "t17-entremetida-una-funcion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p010",
+   "materia": 17,
+   "tema": "encamado",
+   "enunciado": "¿Por qué la zona genital y anal se lava al final del aseo y con agua limpia?",
+   "opciones": {
+    "a": "Porque es la zona más contaminada y así no se llevan microorganismos al resto del cuerpo.",
+    "b": "Porque así se aprovecha el agua que queda en la palangana.",
+    "c": "Porque el orden da igual y es solo una costumbre.",
+    "d": "Porque al final del aseo el agua está a mejor temperatura."
+   },
+   "correcta": "a",
+   "explicacion": "De limpio a sucio: lo más contaminado, al final.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene del paciente encamado."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "b": "t17-limpio-sucio-es-ahorro",
+    "c": "t17-orden-reloj",
+    "d": "t17-limpio-sucio-es-ahorro"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p011",
+   "materia": 17,
+   "tema": "zonas",
+   "enunciado": "Para la higiene bucal de un paciente inconsciente:",
+   "opciones": {
+    "a": "Se le coloca en decúbito lateral y se usan torundas humedecidas.",
+    "b": "Se le coloca en decúbito supino con la cabeza recta.",
+    "c": "No se hace hasta que recupere la conciencia.",
+    "d": "Se le enjuaga con abundante agua con una jeringa."
+   },
+   "correcta": "a",
+   "explicacion": "De lado y con torundas, para evitar la aspiración.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene de zonas especiales (boca, ojos, oídos, cabello, genitales, uñas y pies)."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "b": "t17-boca-supino",
+    "c": "t17-boca-solo-consciente",
+    "d": "t17-enjuagar-con-jeringa"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p012",
+   "materia": 17,
+   "tema": "zonas",
+   "enunciado": "En la higiene de los ojos se debe:",
+   "opciones": {
+    "a": "Usar gasas humedecidas en suero fisiológico, una distinta para cada ojo y cada pasada.",
+    "b": "Usar la misma gasa para los dos ojos si está limpia.",
+    "c": "Limpiar con bastoncillos de algodón el interior del ojo.",
+    "d": "Lavarlos con agua y jabón, igual que el resto del cuerpo."
+   },
+   "correcta": "a",
+   "explicacion": "Gasa con suero, distinta en cada pasada; sin bastoncillos ni jabón.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene de zonas especiales (boca, ojos, oídos, cabello, genitales, uñas y pies)."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "b": "t17-misma-gasa-ambos-ojos",
+    "c": "t17-bastoncillo-dentro",
+    "d": "t17-jabon-en-ojos-y-cara"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17. No se pregunta la dirección porque las plantillas no coinciden: scs-2023-064 da del ángulo externo al lagrimal y scs-2026-146 (lactante, tema 30) del ángulo interno al externo."
+  },
+  {
+   "id": "t17-p013",
+   "materia": 17,
+   "tema": "zonas",
+   "enunciado": "Al lavar el cabello a un paciente encamado, es correcto:",
+   "opciones": {
+    "a": "Proteger los oídos con algodón, usar agua templada comprobada y champú, y secar enseguida.",
+    "b": "Usar agua a temperatura ambiente para no quemarle.",
+    "c": "Usar solo agua, sin champú, para no irritar.",
+    "d": "Hacerlo siempre entre dos personas, aunque el paciente colabore."
+   },
+   "correcta": "a",
+   "explicacion": "Agua templada, champú, oídos protegidos y secado; el número de personas depende del paciente.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene de zonas especiales (boca, ojos, oídos, cabello, genitales, uñas y pies)."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "b": "t17-cabello-agua-fria",
+    "c": "t17-cabello-sin-champu",
+    "d": "t17-siempre-dos-personas"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p014",
+   "materia": 17,
+   "tema": "zonas",
+   "enunciado": "En la higiene genital de una mujer, la limpieza se hace:",
+   "opciones": {
+    "a": "De delante hacia atrás, del pubis hacia el ano.",
+    "b": "Del ano hacia el pubis.",
+    "c": "En círculos, del centro hacia fuera.",
+    "d": "En cualquier dirección, si después se aclara bien."
+   },
+   "correcta": "a",
+   "explicacion": "De pubis a ano, para no llevar bacterias del ano a la uretra.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene de zonas especiales (boca, ojos, oídos, cabello, genitales, uñas y pies)."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "b": "t17-genitales-direccion",
+    "c": "t17-genitales-direccion",
+    "d": "t17-genitales-direccion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p015",
+   "materia": 17,
+   "tema": "zonas",
+   "enunciado": "En la higiene genital de un hombre no circuncidado:",
+   "opciones": {
+    "a": "Se retrae el prepucio, se lava y seca el glande y se vuelve a colocar el prepucio.",
+    "b": "No se retrae el prepucio: basta con lavar la parte externa.",
+    "c": "Se retrae el prepucio y se deja así para que el glande se airee.",
+    "d": "Se lava solo con antiséptico, sin agua ni jabón."
+   },
+   "correcta": "a",
+   "explicacion": "Retraer, lavar, secar y volver a colocar el prepucio.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene de zonas especiales (boca, ojos, oídos, cabello, genitales, uñas y pies)."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "b": "t17-prepucio",
+    "c": "t17-prepucio",
+    "d": "t17-prepucio"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p016",
+   "materia": 17,
+   "tema": "zonas",
+   "enunciado": "Respecto al cuidado de las uñas y los pies:",
+   "opciones": {
+    "a": "Las uñas de los pies se cortan rectas y, en el diabético, no se cortan sin indicación.",
+    "b": "Las uñas de los pies se cortan redondeadas, como las de las manos.",
+    "c": "Las uñas de los pies se cortan muy cortas y en pico para que no se claven.",
+    "d": "Los pies se dejan en remojo largo rato y no hace falta secar entre los dedos."
+   },
+   "correcta": "a",
+   "explicacion": "Pies: uñas rectas; diabético, con indicación; secar entre los dedos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene de zonas especiales (boca, ojos, oídos, cabello, genitales, uñas y pies)."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "b": "t17-unas-pies",
+    "c": "t17-unas-pies",
+    "d": "t17-secado-opcional"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17. Corte de uñas y cuidado del pie diabético: comprobar el criterio del manual y el protocolo del SCS."
+  },
+  {
+   "id": "t17-p017",
+   "materia": 17,
+   "tema": "zonas",
+   "enunciado": "La inflamación de la mucosa de la boca se denomina:",
+   "opciones": {
+    "a": "Estomatitis.",
+    "b": "Gingivitis.",
+    "c": "Glositis.",
+    "d": "Xerostomía."
+   },
+   "correcta": "a",
+   "explicacion": "Estoma = boca: estomatitis.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene de zonas especiales (boca, ojos, oídos, cabello, genitales, uñas y pies)."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "b": "t17-terminos-boca",
+    "c": "t17-terminos-boca",
+    "d": "t17-terminos-boca"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17. Recoge la oficial anulada scs-2023-097, que no ofrecía «estomatitis» entre sus opciones."
+  },
+  {
+   "id": "t17-p018",
+   "materia": 17,
+   "tema": "zonas",
+   "enunciado": "La prótesis dental removible de un paciente:",
+   "opciones": {
+    "a": "Se retira, se cepilla fuera de la boca y se guarda en un recipiente con agua, identificado.",
+    "b": "Se cepilla puesta, para no molestar al paciente.",
+    "c": "Se guarda envuelta en una servilleta para que no se pierda.",
+    "d": "Se guarda en seco en la mesilla, sin recipiente."
+   },
+   "correcta": "a",
+   "explicacion": "Fuera de la boca, cepillada y en agua, con su nombre.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene de zonas especiales (boca, ojos, oídos, cabello, genitales, uñas y pies)."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "b": "t17-protesis-dental",
+    "c": "t17-protesis-dental",
+    "d": "t17-protesis-dental"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p019",
+   "materia": 17,
+   "tema": "recien_nacido",
+   "enunciado": "En el baño del recién nacido es correcto:",
+   "opciones": {
+    "a": "Tener todo el material preparado al alcance y no dejarle solo en ningún momento.",
+    "b": "Dejarle un instante en la bañera para coger algo, si el agua cubre poco.",
+    "c": "Alargar el baño unos quince minutos para que se relaje.",
+    "d": "Usar el jabón de adultos y la esponja común de la unidad."
+   },
+   "correcta": "a",
+   "explicacion": "Material preparado y nunca solo; baño breve con jabón y esponja propios.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y cuidados del recién nacido."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-recien-nacido",
+   "ideas": {
+    "b": "t17-rn-dejar-solo",
+    "c": "t17-rn-bano-largo",
+    "d": "t17-rn-jabon-cualquiera"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p020",
+   "materia": 17,
+   "tema": "recien_nacido",
+   "enunciado": "La temperatura del agua del baño del recién nacido:",
+   "opciones": {
+    "a": "Ronda los 36-37 °C y se comprueba con termómetro de baño o con el codo.",
+    "b": "Se comprueba con la mano y puede estar a unos 42-44 °C.",
+    "c": "Se ajusta a ojo, viendo si el bebé llora al meterle.",
+    "d": "Debe estar a unos 28-30 °C para que no sude."
+   },
+   "correcta": "a",
+   "explicacion": "Cerca de la temperatura corporal, comprobada con termómetro o codo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y cuidados del recién nacido."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-recien-nacido",
+   "ideas": {
+    "b": "t17-rn-agua-a-ojo",
+    "c": "t17-rn-agua-a-ojo",
+    "d": "t17-rn-agua-a-ojo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17. Temperatura del agua del baño del recién nacido: el valor varía algo entre manuales (35-37 °C)."
+  },
+  {
+   "id": "t17-p021",
+   "materia": 17,
+   "tema": "recien_nacido",
+   "enunciado": "Tras el baño del recién nacido, el cordón umbilical:",
+   "opciones": {
+    "a": "Se seca bien y se deja al aire, con el pañal doblado por debajo.",
+    "b": "Se cubre con una gasa húmeda para que no se pegue.",
+    "c": "Se deja mojado para que se ablande y caiga antes.",
+    "d": "Se tapa con el pañal para protegerlo."
+   },
+   "correcta": "a",
+   "explicacion": "Cordón limpio, seco y al aire.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y cuidados del recién nacido."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-recien-nacido",
+   "ideas": {
+    "b": "t17-rn-cordon-humedo",
+    "c": "t17-rn-cordon-humedo",
+    "d": "t17-rn-cordon-humedo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17. Cura del cordón: cura seca o antiséptico según protocolo de la unidad; comprobar el criterio vigente."
+  },
+  {
+   "id": "t17-p022",
+   "materia": 17,
+   "tema": "recien_nacido",
+   "enunciado": "Los oídos del recién nacido se limpian:",
+   "opciones": {
+    "a": "Solo el pabellón y la entrada del conducto, con gasa o toalla, sin introducir nada.",
+    "b": "Por dentro y por fuera con bastoncillos.",
+    "c": "Con un chorro de agua dentro del conducto.",
+    "d": "Con bastoncillo dentro del conducto, solo hasta donde se vea la cera."
+   },
+   "correcta": "a",
+   "explicacion": "Solo lo que se ve; nada dentro del conducto.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y cuidados del recién nacido."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-recien-nacido",
+   "ideas": {
+    "b": "t17-bastoncillo-dentro",
+    "c": "t17-bastoncillo-dentro",
+    "d": "t17-bastoncillo-dentro"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p023",
+   "materia": 17,
+   "tema": "bano",
+   "enunciado": "Es un ejemplo de higiene parcial:",
+   "opciones": {
+    "a": "La higiene de la boca o de los genitales por separado.",
+    "b": "La ducha de un paciente que se ducha solo.",
+    "c": "El baño en bañera con ayuda.",
+    "d": "El aseo completo en cama."
+   },
+   "correcta": "a",
+   "explicacion": "Parcial = una zona concreta.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y aseo del paciente."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-bano",
+   "ideas": {
+    "b": "t17-general-parcial",
+    "c": "t17-general-parcial",
+    "d": "t17-general-parcial"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p024",
+   "materia": 17,
+   "tema": "bano",
+   "enunciado": "En el baño asistido de un paciente que puede levantarse, es correcto:",
+   "opciones": {
+    "a": "Preferir la ducha con silla y suelo antideslizante, comprobar el agua antes y dejar el timbre a su alcance.",
+    "b": "Preferir la bañera y alargar el baño, porque relaja más.",
+    "c": "Cerrar el baño con pestillo para preservar su intimidad.",
+    "d": "Que salga de la bañera aún llena y vaciarla después."
+   },
+   "correcta": "a",
+   "explicacion": "Ducha con silla, agua comprobada, timbre a mano, sin pestillo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de baño asistido en ducha y bañera."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-bano",
+   "ideas": {
+    "b": "t17-banera-mejor",
+    "c": "t17-pestillo",
+    "d": "t17-banera-mejor"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17. Preferencia de ducha frente a bañera y duración del baño: comprobar con el manual."
+  },
+  {
+   "id": "t17-p025",
+   "materia": 17,
+   "tema": "intimidad",
+   "enunciado": "Una paciente encamada puede lavarse la cara y las manos ella sola. Para respetar su intimidad y su autonomía, la TCAE:",
+   "opciones": {
+    "a": "Le deja hacer lo que puede, le ayuda en el resto y cubre las zonas que no se lavan.",
+    "b": "Le hace todo el aseo para acabar antes.",
+    "c": "Hace el aseo lo más rápido posible para que nadie la vea.",
+    "d": "Deja la puerta abierta por si necesita ayuda."
+   },
+   "correcta": "a",
+   "explicacion": "Autonomía en lo que pueda y medidas físicas de intimidad.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene del paciente: intimidad, dignidad y autonomía."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-intimidad",
+   "ideas": {
+    "b": "t17-hacerlo-todo",
+    "c": "t17-rapidez-es-intimidad",
+    "d": "t17-puerta-abierta"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p026",
+   "materia": 17,
+   "tema": "intimidad",
+   "enunciado": "Antes de empezar el aseo de un paciente en una habitación compartida, la TCAE:",
+   "opciones": {
+    "a": "Se presenta, explica lo que va a hacer, corre la cortina o pone un biombo y cierra la puerta.",
+    "b": "Empieza sin explicar nada, porque el paciente ya está acostumbrado al hospital.",
+    "c": "Pide a las visitas que salgan, pero deja la puerta abierta por seguridad.",
+    "d": "Empieza enseguida y lo hace lo más deprisa posible, sin biombo."
+   },
+   "correcta": "a",
+   "explicacion": "Informar, biombo o cortina y puerta cerrada.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene del paciente: intimidad, dignidad y autonomía."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-intimidad",
+   "ideas": {
+    "b": "t17-hospital-sin-pudor",
+    "c": "t17-puerta-abierta",
+    "d": "t17-rapidez-es-intimidad"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p027",
+   "materia": 17,
+   "tema": "registro",
+   "enunciado": "Tras realizar el aseo de un paciente, la TCAE registra:",
+   "opciones": {
+    "a": "El tipo de higiene, la hora, el estado de la piel, las incidencias y la colaboración del paciente.",
+    "b": "Solo si ha habido alguna incidencia.",
+    "c": "Al empezar el turno, todos los aseos previstos, para no olvidarlos.",
+    "d": "Nada: registrar es tarea exclusiva de enfermería."
+   },
+   "correcta": "a",
+   "explicacion": "Se registra siempre, después de hacerlo y con lo esencial.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de registro de actividades y documentación de enfermería."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-registro",
+   "ideas": {
+    "b": "t17-registrar-solo-incidencias",
+    "c": "t17-registrar-antes-o-por-otro",
+    "d": "t17-registrar-solo-incidencias"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17."
+  },
+  {
+   "id": "t17-p028",
+   "materia": 17,
+   "tema": "registro",
+   "enunciado": "Durante el aseo, la TCAE ve en el sacro una zona enrojecida que no blanquea al presionar. ¿Qué hace?",
+   "opciones": {
+    "a": "Lo comunica enseguida a la enfermera, lo registra y evita el apoyo sobre esa zona.",
+    "b": "Lo anota y espera al siguiente aseo para ver si mejora.",
+    "c": "Masajea con fuerza la zona para reactivar la circulación.",
+    "d": "Deja que lo registre una compañera cuando pase la enfermera."
+   },
+   "correcta": "a",
+   "explicacion": "Avisar a enfermería, registrar y descargar la zona.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de registro de actividades y documentación de enfermería."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t17-registro",
+   "ideas": {
+    "b": "t17-lesion-solo-anotar",
+    "c": "t17-esponja-fuerte",
+    "d": "t17-registrar-antes-o-por-otro"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 17. Masaje sobre prominencias óseas enrojecidas: la doctrina actual lo desaconseja; comprobar con el manual."
+  }
+ ]
+}

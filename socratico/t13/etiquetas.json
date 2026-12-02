@@ -1,0 +1,49 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 13 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita. En las preguntas que piden la afirmación incorrecta, las ideas van en las opciones verdaderas que se pueden creer falsas.",
+ "etiquetas": {
+  "scs-2023-041": {
+   "subdestreza": "t13-residuos-citostaticos",
+   "ideas": {
+    "a": "t13-epi-citostatico-bolsa-normal",
+    "b": "t13-color-citostatico-amarillo",
+    "c": "t13-citostaticos-autoclave"
+   }
+  },
+  "scs-2023-042": {
+   "subdestreza": "t13-envases",
+   "ideas": {
+    "a": "t13-envase-no-hermetico",
+    "b": "t13-cierre-dificil",
+    "c": "t13-opaco-biodegradable"
+   }
+  },
+  "scs-2023-043": {
+   "subdestreza": "t13-concepto"
+  },
+  "scs-2023-044": {
+   "subdestreza": "t13-envases",
+   "ideas": {
+    "a": "t13-residuo-es-basura",
+    "d": "t13-color-negro-riesgo"
+   }
+  },
+  "scs-2024-027": {
+   "subdestreza": "t13-citostaticos"
+  },
+  "scs-2026-034": {
+   "subdestreza": "t13-concepto",
+   "ideas": {
+    "c": "t13-residuo-es-basura"
+   }
+  },
+  "scs-2026-046": {
+   "subdestreza": "t13-gestion",
+   "ideas": {
+    "a": "t13-reciclar-sanitarios",
+    "b": "t13-cortantes-vertedero",
+    "d": "t13-almacenar-sin-limite"
+   }
+  }
+ }
+}

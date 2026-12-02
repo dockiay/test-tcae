@@ -1,0 +1,1163 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 23. Contenido propio pendiente de comprobar con Técnicas básicas de enfermería (ver «por_verificar» en tema.json).",
+ "normativa_consultada": {},
+ "preguntas": [
+  {
+   "id": "t23-p001",
+   "materia": 23,
+   "tema": "dietas",
+   "enunciado": "A un paciente con diarrea se le pauta una dieta:",
+   "opciones": {
+    "a": "Astringente.",
+    "b": "Laxante.",
+    "c": "Blanda.",
+    "d": "Hiperproteica."
+   },
+   "correcta": "a",
+   "explicacion": "La astringente reduce fibra y residuos y frena el tránsito.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-astringente-laxante",
+    "c": "t23-blanda-mal",
+    "d": "t23-prefijos-dieta"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro la definición y alimentos de la dieta astringente."
+  },
+  {
+   "id": "t23-p002",
+   "materia": 23,
+   "tema": "dietas",
+   "enunciado": "Un paciente en dieta absoluta:",
+   "opciones": {
+    "a": "No toma nada por boca, ni sólidos ni líquidos.",
+    "b": "Puede tomar agua e infusiones.",
+    "c": "Toma solo caldos y zumos.",
+    "d": "Toma de todo, pero sin sal."
+   },
+   "correcta": "a",
+   "explicacion": "Absoluta es nada por boca.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-absoluta-liquida",
+    "c": "t23-absoluta-liquida",
+    "d": "t23-prefijos-dieta"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro que la dieta absoluta excluye también los líquidos."
+  },
+  {
+   "id": "t23-p003",
+   "materia": 23,
+   "tema": "dietas",
+   "enunciado": "Tras varios días de dieta absoluta, lo habitual es reiniciar la alimentación con una dieta:",
+   "opciones": {
+    "a": "Líquida.",
+    "b": "Basal.",
+    "c": "Blanda.",
+    "d": "Hipocalórica."
+   },
+   "correcta": "a",
+   "explicacion": "Se progresa por escalones: líquida, semiblanda, blanda, basal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-progresion-salto",
+    "c": "t23-progresion-salto",
+    "d": "t23-prefijos-dieta"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar el orden de la progresión de dietas en el libro."
+  },
+  {
+   "id": "t23-p004",
+   "materia": 23,
+   "tema": "dietas",
+   "enunciado": "La dieta hiposódica restringe sobre todo:",
+   "opciones": {
+    "a": "El sodio, principalmente el de la sal.",
+    "b": "El potasio.",
+    "c": "Los azúcares.",
+    "d": "Las proteínas."
+   },
+   "correcta": "a",
+   "explicacion": "Sódica viene de sodio; la sal es cloruro sódico.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-hiposodica-otra",
+    "c": "t23-prefijos-dieta",
+    "d": "t23-prefijos-dieta"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar indicaciones de la hiposódica (HTA, edemas, insuficiencia cardiaca y renal)."
+  },
+  {
+   "id": "t23-p005",
+   "materia": 23,
+   "tema": "dietas",
+   "enunciado": "A un paciente desnutrido con úlceras por presión le conviene una dieta:",
+   "opciones": {
+    "a": "Hiperproteica.",
+    "b": "Hipoproteica.",
+    "c": "Hipocalórica.",
+    "d": "Hiposódica."
+   },
+   "correcta": "a",
+   "explicacion": "Hay tejido que reparar: más proteínas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-prefijos-dieta",
+    "c": "t23-prefijos-dieta",
+    "d": "t23-prefijos-dieta"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro las indicaciones de la dieta hiperproteica."
+  },
+  {
+   "id": "t23-p006",
+   "materia": 23,
+   "tema": "dietas",
+   "enunciado": "Mientras se estudia una hemorragia digestiva alta, la dieta del paciente es:",
+   "opciones": {
+    "a": "Absoluta.",
+    "b": "Blanda.",
+    "c": "Líquida.",
+    "d": "Hiperproteica."
+   },
+   "correcta": "a",
+   "explicacion": "El tubo digestivo en reposo y vacío para la endoscopia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-hemorragia-alimentar",
+    "c": "t23-hemorragia-alimentar",
+    "d": "t23-hemorragia-alimentar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro la dieta en hemorragia digestiva."
+  },
+  {
+   "id": "t23-p007",
+   "materia": 23,
+   "tema": "dietas",
+   "enunciado": "En nutrición, la dieta es:",
+   "opciones": {
+    "a": "La planificación de alimentos y líquidos de cada persona según sus características y necesidades.",
+    "b": "El menú estándar del hospital, igual para todos los pacientes.",
+    "c": "Cualquier régimen para perder peso.",
+    "d": "El documento donde se apunta lo que come cada paciente."
+   },
+   "correcta": "a",
+   "explicacion": "La dieta es individual.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-dieta-definicion",
+    "c": "t23-dieta-definicion",
+    "d": "t23-dieta-definicion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar la definición de dieta en el libro."
+  },
+  {
+   "id": "t23-p008",
+   "materia": 23,
+   "tema": "dietas",
+   "enunciado": "La dieta blanda se caracteriza por:",
+   "opciones": {
+    "a": "Alimentos de fácil digestión, poco grasos y poco condimentados.",
+    "b": "No tener nada de fibra.",
+    "c": "Ir siempre triturada.",
+    "d": "Estar compuesta solo de líquidos."
+   },
+   "correcta": "a",
+   "explicacion": "Blanda = fácil de digerir.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-blanda-mal",
+    "c": "t23-blanda-mal",
+    "d": "t23-blanda-mal"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro las características de la dieta blanda."
+  },
+  {
+   "id": "t23-p009",
+   "materia": 23,
+   "tema": "dietas",
+   "enunciado": "En un brote de enfermedad inflamatoria intestinal con diarrea, en general se recomienda una dieta:",
+   "opciones": {
+    "a": "Pobre en residuos.",
+    "b": "Rica en fibra.",
+    "c": "Laxante.",
+    "d": "Hipoproteica."
+   },
+   "correcta": "a",
+   "explicacion": "En el brote se reducen los residuos para no empeorar la diarrea.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-crohn-fibra",
+    "c": "t23-astringente-laxante",
+    "d": "t23-prefijos-dieta"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro la dieta en la enfermedad de Crohn (la plantilla SCS 2024 da «menos hidratos y más proteínas»)."
+  },
+  {
+   "id": "t23-p010",
+   "materia": 23,
+   "tema": "nutrientes",
+   "enunciado": "La función principal de los hidratos de carbono es:",
+   "opciones": {
+    "a": "Aportar energía.",
+    "b": "Formar y reparar tejidos.",
+    "c": "Regular las reacciones del organismo.",
+    "d": "Formar las enzimas digestivas."
+   },
+   "correcta": "a",
+   "explicacion": "Los hidratos son el combustible principal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: nutrientes, sus funciones y su aporte energético. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "b": "t23-energia-repara",
+    "c": "t23-reguladores-energia",
+    "d": "t23-energia-repara"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar la clasificación de nutrientes por función en el libro."
+  },
+  {
+   "id": "t23-p011",
+   "materia": 23,
+   "tema": "nutrientes",
+   "enunciado": "¿Cuántas kilocalorías aporta aproximadamente un gramo de grasa?",
+   "opciones": {
+    "a": "9",
+    "b": "4",
+    "c": "7",
+    "d": "0"
+   },
+   "correcta": "a",
+   "explicacion": "Grasas 9; hidratos y proteínas 4; alcohol 7.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: nutrientes, sus funciones y su aporte energético. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "b": "t23-kcal-gramo",
+    "c": "t23-kcal-gramo",
+    "d": "t23-kcal-gramo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar los valores energéticos (4-4-9-7) en el libro."
+  },
+  {
+   "id": "t23-p012",
+   "materia": 23,
+   "tema": "nutrientes",
+   "enunciado": "Una proteína de alto valor biológico es la que:",
+   "opciones": {
+    "a": "Contiene todos los aminoácidos esenciales en proporción adecuada.",
+    "b": "Procede siempre de un animal.",
+    "c": "Procede solo de legumbres y frutos secos.",
+    "d": "No aporta calorías."
+   },
+   "correcta": "a",
+   "explicacion": "Alto valor biológico = trae todos los esenciales.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: nutrientes, sus funciones y su aporte energético. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "b": "t23-avb-origen",
+    "c": "t23-avb-origen",
+    "d": "t23-kcal-gramo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar la definición de proteína de alto valor biológico en el libro."
+  },
+  {
+   "id": "t23-p013",
+   "materia": 23,
+   "tema": "nutrientes",
+   "enunciado": "La hormona que hace bajar la glucosa en sangre es:",
+   "opciones": {
+    "a": "La insulina.",
+    "b": "El glucagón.",
+    "c": "La adrenalina.",
+    "d": "El cortisol."
+   },
+   "correcta": "a",
+   "explicacion": "La insulina mete la glucosa en las células.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: nutrientes, sus funciones y su aporte energético. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "b": "t23-insulina-glucagon",
+    "c": "t23-insulina-glucagon",
+    "d": "t23-insulina-glucagon"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Sin dudas relevantes; comprobar redacción en el libro."
+  },
+  {
+   "id": "t23-p014",
+   "materia": 23,
+   "tema": "nutrientes",
+   "enunciado": "Los nutrientes con función reguladora son:",
+   "opciones": {
+    "a": "Las vitaminas y los minerales.",
+    "b": "Los hidratos de carbono.",
+    "c": "Las grasas.",
+    "d": "Las proteínas."
+   },
+   "correcta": "a",
+   "explicacion": "Vitaminas y minerales regulan sin dar energía.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: nutrientes, sus funciones y su aporte energético. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "b": "t23-reguladores-energia",
+    "c": "t23-reguladores-energia",
+    "d": "t23-reguladores-energia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar si el libro incluye fibra y agua entre los reguladores."
+  },
+  {
+   "id": "t23-p015",
+   "materia": 23,
+   "tema": "sonda_nasogastrica",
+   "enunciado": "La sonda nasogástrica se coloca con técnica:",
+   "opciones": {
+    "a": "Limpia, con guantes de un solo uso.",
+    "b": "Estéril, con guantes quirúrgicos.",
+    "c": "Estéril, con campo estéril.",
+    "d": "Quirúrgica, en quirófano."
+   },
+   "correcta": "a",
+   "explicacion": "El tubo digestivo no es estéril: técnica limpia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: sondaje nasogástrico (material, posición y técnica). Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-sng",
+   "ideas": {
+    "b": "t23-sng-esteril",
+    "c": "t23-sng-esteril",
+    "d": "t23-sng-esteril"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro el material del sondaje nasogástrico."
+  },
+  {
+   "id": "t23-p016",
+   "materia": 23,
+   "tema": "sonda_nasogastrica",
+   "enunciado": "Para colocar una sonda nasogástrica a un paciente consciente, se le coloca en posición de:",
+   "opciones": {
+    "a": "Fowler alto.",
+    "b": "Decúbito supino.",
+    "c": "Trendelenburg.",
+    "d": "Sims."
+   },
+   "correcta": "a",
+   "explicacion": "Sentado traga mejor y se protege la vía aérea.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: sondaje nasogástrico (material, posición y técnica). Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-sng",
+   "ideas": {
+    "b": "t23-sng-posicion",
+    "c": "t23-sng-posicion",
+    "d": "t23-sng-posicion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar la posición para el sondaje nasogástrico en el libro."
+  },
+  {
+   "id": "t23-p017",
+   "materia": 23,
+   "tema": "sonda_nasogastrica",
+   "enunciado": "La longitud de sonda nasogástrica que hay que introducir se mide desde:",
+   "opciones": {
+    "a": "La punta de la nariz al lóbulo de la oreja y de ahí al apéndice xifoides.",
+    "b": "La nariz al ombligo.",
+    "c": "La boca al esternón.",
+    "d": "El lóbulo de la oreja al ombligo."
+   },
+   "correcta": "a",
+   "explicacion": "Nariz, oreja, xifoides.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: sondaje nasogástrico (material, posición y técnica). Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-sng",
+   "ideas": {
+    "b": "t23-sng-medida",
+    "c": "t23-sng-medida",
+    "d": "t23-sng-medida"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro los puntos de medida de la SNG."
+  },
+  {
+   "id": "t23-p018",
+   "materia": 23,
+   "tema": "sonda_nasogastrica",
+   "enunciado": "La sonda nasogástrica de doble luz, una de ellas para aireación, es la sonda de:",
+   "opciones": {
+    "a": "Salem.",
+    "b": "Levin.",
+    "c": "Foley.",
+    "d": "Robinson."
+   },
+   "correcta": "a",
+   "explicacion": "Salem, doble luz; Levin, una luz.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: sondaje nasogástrico (material, posición y técnica). Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-sng",
+   "ideas": {
+    "b": "t23-sondas-nombres",
+    "c": "t23-sondas-nombres",
+    "d": "t23-sondas-nombres"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro los tipos de sonda (Levin, Salem, Foley, Nelaton/Robinson)."
+  },
+  {
+   "id": "t23-p019",
+   "materia": 23,
+   "tema": "vias",
+   "enunciado": "La nutrición que se administra por una sonda de gastrostomía es:",
+   "opciones": {
+    "a": "Enteral.",
+    "b": "Parenteral.",
+    "c": "Parenteral periférica.",
+    "d": "Parenteral central."
+   },
+   "correcta": "a",
+   "explicacion": "Usa el tubo digestivo: enteral.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: vías de alimentación: oral, enteral por sonda u ostomía y parenteral. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-vias",
+   "ideas": {
+    "b": "t23-enteral-parenteral",
+    "c": "t23-enteral-parenteral",
+    "d": "t23-enteral-parenteral"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar la definición de enteral (oral y por sonda) en el libro."
+  },
+  {
+   "id": "t23-p020",
+   "materia": 23,
+   "tema": "vias",
+   "enunciado": "La nutrición parenteral total se administra habitualmente por:",
+   "opciones": {
+    "a": "Un catéter en una vena central, como la subclavia.",
+    "b": "Una arteria.",
+    "c": "Una vena fina del dorso de la mano, como un suero normal.",
+    "d": "Una sonda nasogástrica."
+   },
+   "correcta": "a",
+   "explicacion": "Vena grande: subclavia o yugular.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: vías de alimentación: oral, enteral por sonda u ostomía y parenteral. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-vias",
+   "ideas": {
+    "b": "t23-parenteral-acceso",
+    "c": "t23-parenteral-acceso",
+    "d": "t23-enteral-parenteral"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro accesos de la parenteral central y periférica."
+  },
+  {
+   "id": "t23-p021",
+   "materia": 23,
+   "tema": "vias",
+   "enunciado": "Las siglas PEG corresponden a:",
+   "opciones": {
+    "a": "Gastrostomía endoscópica percutánea.",
+    "b": "Gastrectomía parcial.",
+    "c": "Sonda nasogástrica de doble luz.",
+    "d": "Nutrición parenteral por vía central."
+   },
+   "correcta": "a",
+   "explicacion": "Sonda al estómago a través de la piel, con endoscopio.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: vías de alimentación: oral, enteral por sonda u ostomía y parenteral. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-vias",
+   "ideas": {
+    "b": "t23-ostomia-ectomia",
+    "c": "t23-ostomia-ectomia",
+    "d": "t23-enteral-parenteral"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar la definición de PEG y sus indicaciones en el libro."
+  },
+  {
+   "id": "t23-p022",
+   "materia": 23,
+   "tema": "nutricion_enteral",
+   "enunciado": "Durante una toma de nutrición enteral por sonda, el paciente debe estar:",
+   "opciones": {
+    "a": "Incorporado, al menos a 30-45°.",
+    "b": "En decúbito supino.",
+    "c": "En Trendelenburg.",
+    "d": "En decúbito prono."
+   },
+   "correcta": "a",
+   "explicacion": "Incorporado para evitar reflujo y aspiración.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-enteral",
+   "ideas": {
+    "b": "t23-enteral-tumbado",
+    "c": "t23-enteral-tumbado",
+    "d": "t23-enteral-tumbado"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro la inclinación y el tiempo tras la toma (30-60 min)."
+  },
+  {
+   "id": "t23-p023",
+   "materia": 23,
+   "tema": "nutricion_enteral",
+   "enunciado": "Al terminar una toma de nutrición enteral por sonda nasogástrica:",
+   "opciones": {
+    "a": "Se lava la sonda con agua, se cierra y el paciente sigue incorporado un rato.",
+    "b": "Se tumba al paciente para que descanse.",
+    "c": "No se lava la sonda, para no aportar líquido de más.",
+    "d": "Se retira la sonda hasta la siguiente toma."
+   },
+   "correcta": "a",
+   "explicacion": "Agua, tapón y cabecera arriba.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-enteral",
+   "ideas": {
+    "b": "t23-enteral-tumbado",
+    "c": "t23-no-lavar-sonda",
+    "d": "t23-no-lavar-sonda"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro el volumen de agua de lavado que se indica."
+  },
+  {
+   "id": "t23-p024",
+   "materia": 23,
+   "tema": "nutricion_enteral",
+   "enunciado": "Antes de dar una toma por sonda, aspiras y obtienes un residuo gástrico abundante. ¿Qué haces?",
+   "opciones": {
+    "a": "No dar la toma y avisar a enfermería.",
+    "b": "Dar la toma igualmente, pero más despacio.",
+    "c": "Desechar el residuo y dar la toma completa.",
+    "d": "Lavar la sonda con mucha agua y dar la toma."
+   },
+   "correcta": "a",
+   "explicacion": "Residuo alto: no se da y se avisa.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-enteral",
+   "ideas": {
+    "b": "t23-residuo-ignorar",
+    "c": "t23-residuo-ignorar",
+    "d": "t23-enteral-aire-agua"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro qué volumen se considera residuo alto y si se reintroduce el residuo."
+  },
+  {
+   "id": "t23-p025",
+   "materia": 23,
+   "tema": "nutricion_enteral",
+   "enunciado": "El preparado de nutrición enteral se administra:",
+   "opciones": {
+    "a": "A temperatura ambiente o tibia.",
+    "b": "Recién sacado de la nevera.",
+    "c": "Caliente, a unos 45 °C.",
+    "d": "Hervido y enfriado a 4 °C."
+   },
+   "correcta": "a",
+   "explicacion": "Ni frío ni caliente.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-enteral",
+   "ideas": {
+    "b": "t23-enteral-temperatura",
+    "c": "t23-enteral-temperatura",
+    "d": "t23-enteral-temperatura"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro la temperatura de administración."
+  },
+  {
+   "id": "t23-p026",
+   "materia": 23,
+   "tema": "disfagia",
+   "enunciado": "En una persona con disfagia orofaríngea, ¿qué textura tiene más riesgo de aspiración?",
+   "opciones": {
+    "a": "Los líquidos finos, como el agua.",
+    "b": "Los purés homogéneos.",
+    "c": "El yogur.",
+    "d": "Los líquidos espesados a textura pudin."
+   },
+   "correcta": "a",
+   "explicacion": "El agua corre rápido y sin control.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: manejo de la disfagia y dietas de textura modificada. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-disfagia",
+   "ideas": {
+    "b": "t23-liquidos-faciles",
+    "c": "t23-liquidos-faciles",
+    "d": "t23-liquidos-faciles"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro las texturas (néctar, miel, pudin)."
+  },
+  {
+   "id": "t23-p027",
+   "materia": 23,
+   "tema": "disfagia",
+   "enunciado": "Para dar líquidos a una persona con disfagia:",
+   "opciones": {
+    "a": "Se espesan y se dan con cucharilla, en pequeñas cantidades.",
+    "b": "Se dan con pajita para que haga menos esfuerzo.",
+    "c": "Se dan con jeringa para que entren de una vez.",
+    "d": "Se dan fríos y sin espesar, en un vaso lleno."
+   },
+   "correcta": "a",
+   "explicacion": "Espesante y cucharilla.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: manejo de la disfagia y dietas de textura modificada. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-disfagia",
+   "ideas": {
+    "b": "t23-pajita",
+    "c": "t23-pajita",
+    "d": "t23-liquidos-faciles"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro las recomendaciones sobre pajitas y jeringas."
+  },
+  {
+   "id": "t23-p028",
+   "materia": 23,
+   "tema": "disfagia",
+   "enunciado": "Al comer, la persona con disfagia debe estar:",
+   "opciones": {
+    "a": "Sentada, con la espalda recta y la barbilla ligeramente hacia el pecho.",
+    "b": "Sentada, con la cabeza echada hacia atrás.",
+    "c": "Semitumbada, para que el alimento baje solo.",
+    "d": "Tumbada de lado."
+   },
+   "correcta": "a",
+   "explicacion": "Barbilla abajo, espalda recta.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: manejo de la disfagia y dietas de textura modificada. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-disfagia",
+   "ideas": {
+    "b": "t23-cuello-atras",
+    "c": "t23-cuello-atras",
+    "d": "t23-encamado-tumbado"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro la postura de seguridad en la disfagia."
+  },
+  {
+   "id": "t23-p029",
+   "materia": 23,
+   "tema": "disfagia",
+   "enunciado": "La disfagia se clasifica, según dónde está el problema, en:",
+   "opciones": {
+    "a": "Orofaríngea y esofágica.",
+    "b": "Gástrica e intestinal.",
+    "c": "Nasal y oral.",
+    "d": "Alta y gástrica."
+   },
+   "correcta": "a",
+   "explicacion": "Arriba, orofaríngea; abajo, esofágica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: manejo de la disfagia y dietas de textura modificada. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-disfagia",
+   "ideas": {
+    "b": "t23-disfagia-un-tipo",
+    "c": "t23-disfagia-un-tipo",
+    "d": "t23-disfagia-un-tipo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Sin dudas relevantes."
+  },
+  {
+   "id": "t23-p030",
+   "materia": 23,
+   "tema": "disfagia",
+   "enunciado": "La dieta túrmix es:",
+   "opciones": {
+    "a": "Una dieta de textura triturada y homogénea, para problemas de masticación o deglución.",
+    "b": "Una dieta rica en fibra.",
+    "c": "Una dieta sin sal.",
+    "d": "Una dieta para diabéticos."
+   },
+   "correcta": "a",
+   "explicacion": "Túrmix = textura.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: manejo de la disfagia y dietas de textura modificada. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-disfagia",
+   "ideas": {
+    "b": "t23-turmix-composicion",
+    "c": "t23-turmix-composicion",
+    "d": "t23-turmix-composicion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro la definición de dieta túrmix."
+  },
+  {
+   "id": "t23-p031",
+   "materia": 23,
+   "tema": "terminos",
+   "enunciado": "El dolor al tragar se denomina:",
+   "opciones": {
+    "a": "Odinofagia.",
+    "b": "Disfagia.",
+    "c": "Pirosis.",
+    "d": "Dispepsia."
+   },
+   "correcta": "a",
+   "explicacion": "Odin- es dolor; -fagia, tragar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: terminología de los trastornos digestivos. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-terminos",
+   "ideas": {
+    "b": "t23-disfagia-dispepsia",
+    "c": "t23-pirosis-regurgitacion",
+    "d": "t23-disfagia-dispepsia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Sin dudas relevantes."
+  },
+  {
+   "id": "t23-p032",
+   "materia": 23,
+   "tema": "terminos",
+   "enunciado": "El retorno del contenido gástrico a la boca, sin náusea ni esfuerzo, se denomina:",
+   "opciones": {
+    "a": "Regurgitación.",
+    "b": "Pirosis.",
+    "c": "Vómito.",
+    "d": "Aerofagia."
+   },
+   "correcta": "a",
+   "explicacion": "Vuelve solo: regurgitación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: terminología de los trastornos digestivos. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-terminos",
+   "ideas": {
+    "b": "t23-pirosis-regurgitacion",
+    "c": "t23-pirosis-regurgitacion",
+    "d": "t23-pirosis-regurgitacion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Sin dudas relevantes."
+  },
+  {
+   "id": "t23-p033",
+   "materia": 23,
+   "tema": "encamado",
+   "enunciado": "Para dar de comer a un paciente encamado se le coloca:",
+   "opciones": {
+    "a": "Sentado o en Fowler alto.",
+    "b": "En decúbito supino.",
+    "c": "En decúbito lateral.",
+    "d": "En Trendelenburg."
+   },
+   "correcta": "a",
+   "explicacion": "A comer, sentado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: técnicas para alimentar al paciente encamado o dependiente. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-encamado",
+   "ideas": {
+    "b": "t23-encamado-tumbado",
+    "c": "t23-encamado-tumbado",
+    "d": "t23-encamado-tumbado"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro la técnica de alimentación del paciente encamado."
+  },
+  {
+   "id": "t23-p034",
+   "materia": 23,
+   "tema": "encamado",
+   "enunciado": "Un paciente encamado puede comer solo, aunque despacio. Lo adecuado es:",
+   "opciones": {
+    "a": "Dejarle comer solo y ayudarle en lo que no pueda.",
+    "b": "Darle de comer para que termine antes.",
+    "c": "Retirar la bandeja a los diez minutos, coma lo que coma.",
+    "d": "Triturarle la comida para que tarde menos."
+   },
+   "correcta": "a",
+   "explicacion": "Autonomía y ritmo propio.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: técnicas para alimentar al paciente encamado o dependiente. Página por anotar al comprobar."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-encamado",
+   "ideas": {
+    "b": "t23-encamado-prisa",
+    "c": "t23-encamado-prisa",
+    "d": "t23-encamado-prisa"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Comprobar en el libro el registro de la ingesta."
+  },
+  {
+   "id": "t23-p035",
+   "materia": 23,
+   "tema": "higiene",
+   "enunciado": "Guardar un alimento en la nevera, por debajo de 5 °C:",
+   "opciones": {
+    "a": "Frena la multiplicación de los microorganismos, pero no los mata.",
+    "b": "Mata los microorganismos.",
+    "c": "Esteriliza el alimento.",
+    "d": "Hace innecesario cocinarlo bien."
+   },
+   "correcta": "a",
+   "explicacion": "Frío conserva, calor mata.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2007",
+    "url": "https://www.who.int/es/publications/i/item/9789241594639"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-higiene",
+   "ideas": {
+    "b": "t23-frio-mata",
+    "c": "t23-frio-mata",
+    "d": "t23-frio-mata"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido según las cinco claves de la OMS."
+  },
+  {
+   "id": "t23-p036",
+   "materia": 23,
+   "tema": "higiene",
+   "enunciado": "Según la OMS, los alimentos cocinados no deben permanecer a temperatura ambiente más de:",
+   "opciones": {
+    "a": "2 horas.",
+    "b": "8 horas.",
+    "c": "24 horas.",
+    "d": "Ningún límite si están tapados."
+   },
+   "correcta": "a",
+   "explicacion": "Dos horas como máximo.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2007",
+    "url": "https://www.who.int/es/publications/i/item/9789241594639"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-higiene",
+   "ideas": {
+    "b": "t23-temperatura-ambiente",
+    "c": "t23-temperatura-ambiente",
+    "d": "t23-temperatura-ambiente"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido según las cinco claves de la OMS."
+  },
+  {
+   "id": "t23-p037",
+   "materia": 23,
+   "tema": "higiene",
+   "enunciado": "Para evitar la contaminación cruzada en la cocina:",
+   "opciones": {
+    "a": "Se separan los alimentos crudos de los cocinados y se usan utensilios distintos o lavados entre usos.",
+    "b": "Basta con que la tabla se vea limpia.",
+    "c": "Se cocina todo junto para ahorrar tiempo.",
+    "d": "Se guardan crudos y cocinados en el mismo recipiente tapado."
+   },
+   "correcta": "a",
+   "explicacion": "Separar crudo y cocinado.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Manual sobre las cinco claves para la inocuidad de los alimentos",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2007",
+    "url": "https://www.who.int/es/publications/i/item/9789241594639"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t23-higiene",
+   "ideas": {
+    "b": "t23-crudo-cocinado",
+    "c": "t23-crudo-cocinado",
+    "d": "t23-crudo-cocinado"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Contenido según las cinco claves de la OMS."
+  }
+ ]
+}

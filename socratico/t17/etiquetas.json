@@ -1,0 +1,107 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 17 etiquetadas con las subdestrezas e ideas de tema.json. scs-2023-097 está anulada y no se etiqueta. En scs-2023-064 no se pone idea a la opción del lagrimal hacia el ángulo externo, que es la doctrina habitual aunque la plantilla dé otra.",
+ "etiquetas": {
+  "scs-2023-062": {
+   "subdestreza": "t17-concepto",
+   "ideas": {
+    "a": "t17-beneficio-psicologico-es-fisico",
+    "b": "t17-solo-un-beneficio-psicologico",
+    "c": "t17-solo-un-beneficio-psicologico"
+   }
+  },
+  "scs-2023-063": {
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "a": "t17-destapar-todo",
+    "b": "t17-tiempo-no-importa",
+    "d": "t17-esponja-fuerte"
+   }
+  },
+  "scs-2023-064": {
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "c": "t17-bastoncillo-dentro"
+   }
+  },
+  "scs-2024-040": {
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "a": "t17-entremetida-una-funcion",
+    "b": "t17-entremetida-una-funcion",
+    "c": "t17-entremetida-una-funcion"
+   }
+  },
+  "scs-2024-063": {
+   "subdestreza": "t17-recien-nacido",
+   "ideas": {
+    "a": "t17-rn-dejar-solo",
+    "b": "t17-rn-bano-largo",
+    "c": "t17-rn-jabon-cualquiera"
+   }
+  },
+  "scs-2026-048": {
+   "subdestreza": "t17-concepto",
+   "ideas": {
+    "a": "t17-maceracion-es-sequedad",
+    "c": "t17-maceracion-es-sequedad",
+    "d": "t17-maceracion-es-sequedad"
+   }
+  },
+  "scs-2026-050": {
+   "subdestreza": "t17-concepto",
+   "ideas": {
+    "a": "t17-henderson-otra-autora",
+    "c": "t17-henderson-otra-autora",
+    "d": "t17-henderson-otra-autora"
+   }
+  },
+  "scs-2026-051": {
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "b": "t17-limpio-sucio-es-ahorro",
+    "c": "t17-orden-reloj",
+    "d": "t17-limpio-sucio-es-ahorro"
+   }
+  },
+  "scs-2026-052": {
+   "subdestreza": "t17-concepto",
+   "ideas": {
+    "b": "t17-masaje-no-es-objetivo",
+    "d": "t17-observar-no-es-higiene"
+   }
+  },
+  "scs-2026-053": {
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "a": "t17-boca-supino",
+    "c": "t17-boca-solo-consciente",
+    "d": "t17-enjuagar-con-jeringa"
+   }
+  },
+  "scs-2026-054": {
+   "subdestreza": "t17-zonas",
+   "ideas": {
+    "a": "t17-cabello-agua-fria",
+    "c": "t17-cabello-sin-champu",
+    "d": "t17-siempre-dos-personas"
+   }
+  },
+  "scs-2026-055": {
+   "subdestreza": "t17-encamado",
+   "ideas": {
+    "a": "t17-orden-de-abajo-arriba",
+    "c": "t17-genitales-primero",
+    "d": "t17-agua-no-se-cambia"
+   }
+  },
+  "scs-2026-057": {
+   "subdestreza": "t17-intimidad",
+   "ideas": {
+    "a": "t17-rapidez-es-intimidad",
+    "b": "t17-puerta-abierta",
+    "d": "t17-hospital-sin-pudor"
+   }
+  }
+ }
+}

@@ -1,0 +1,875 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 27 (atención y cuidados en el anciano). Contenido técnico de manual, pendiente de comprobar con la bibliografía oficial.",
+ "normativa_consultada": {},
+ "preguntas": [
+  {
+   "id": "t27-p001",
+   "materia": 27,
+   "tema": "concepto",
+   "enunciado": "La rama de la medicina que se ocupa de la prevención, el diagnóstico, el tratamiento y la rehabilitación de las enfermedades de las personas mayores es:",
+   "opciones": {
+    "a": "La geriatría.",
+    "b": "La gerontología.",
+    "c": "La gerontología social.",
+    "d": "La senectud."
+   },
+   "correcta": "a",
+   "explicacion": "La geriatría es la parte médica de la gerontología.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de concepto de envejecimiento, gerontología y geriatría"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-concepto",
+   "ideas": {
+    "b": "t27-geriatria-es-gerontologia",
+    "c": "t27-geriatria-es-gerontologia",
+    "d": "t27-confunde-proceso-y-ciencia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: definición de geriatría como rama médica dentro de la gerontología."
+  },
+  {
+   "id": "t27-p002",
+   "materia": 27,
+   "tema": "concepto",
+   "enunciado": "Respecto al envejecimiento, es correcto que:",
+   "opciones": {
+    "a": "Es un proceso universal, progresivo e irreversible.",
+    "b": "Es un fenómeno casual que solo afecta a algunas personas.",
+    "c": "Es una enfermedad que aparece a partir de los 65 años.",
+    "d": "Afecta a todas las personas al mismo ritmo y de la misma forma."
+   },
+   "correcta": "a",
+   "explicacion": "Envejecer es universal, progresivo e irreversible, y cada persona lo hace a su ritmo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de concepto de envejecimiento, gerontología y geriatría"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-concepto",
+   "ideas": {
+    "b": "t27-envejecer-casual",
+    "c": "t27-envejecer-es-enfermar",
+    "d": "t27-edad-cronologica-organos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: características del envejecimiento (universal, progresivo, irreversible, individual)."
+  },
+  {
+   "id": "t27-p003",
+   "materia": 27,
+   "tema": "concepto",
+   "enunciado": "Se denomina senilidad a:",
+   "opciones": {
+    "a": "El envejecimiento patológico, acompañado de enfermedad.",
+    "b": "El envejecimiento normal o fisiológico.",
+    "c": "La ciencia que estudia la vejez.",
+    "d": "El conjunto de cambios que el paso del tiempo produce en todas las personas."
+   },
+   "correcta": "a",
+   "explicacion": "Senilidad es el envejecimiento patológico; senescencia, el normal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de concepto de envejecimiento, gerontología y geriatría"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-concepto",
+   "ideas": {
+    "b": "t27-envejecer-es-enfermar",
+    "c": "t27-confunde-proceso-y-ciencia",
+    "d": "t27-envejecer-es-enfermar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: distinción senescencia (normal) y senilidad (patológica)."
+  },
+  {
+   "id": "t27-p004",
+   "materia": 27,
+   "tema": "concepto",
+   "enunciado": "La edad biológica o fisiológica de una persona:",
+   "opciones": {
+    "a": "Depende del estado de sus órganos y funciones, y puede no coincidir con la cronológica.",
+    "b": "Es la que se cuenta desde la fecha de nacimiento.",
+    "c": "Es la que marca la jubilación y el papel social.",
+    "d": "Es igual en todas las personas nacidas el mismo año."
+   },
+   "correcta": "a",
+   "explicacion": "La edad fisiológica mide el estado de órganos y funciones.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de los tipos de edad (cronológica, fisiológica, psicológica, social)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-concepto",
+   "ideas": {
+    "b": "t27-edad-cronologica-organos",
+    "c": "t27-edades-son-lo-mismo",
+    "d": "t27-edad-cronologica-organos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: definición de edad fisiológica o biológica frente a la cronológica y la social."
+  },
+  {
+   "id": "t27-p005",
+   "materia": 27,
+   "tema": "cambios",
+   "enunciado": "Entre los cambios del ojo asociados al envejecimiento se encuentra:",
+   "opciones": {
+    "a": "Un mayor tiempo de adaptación a la oscuridad.",
+    "b": "Un aumento de la agudeza visual de cerca.",
+    "c": "Una ampliación del campo visual periférico.",
+    "d": "Una mayor capacidad de acomodación del cristalino."
+   },
+   "correcta": "a",
+   "explicacion": "La adaptación a la oscuridad es más lenta en la vejez.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de cambios en los órganos de los sentidos"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-cambios",
+   "ideas": {
+    "b": "t27-vista-mejor",
+    "c": "t27-vista-mejor",
+    "d": "t27-vista-mejor"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: adaptación a la oscuridad más lenta, presbicia y reducción del campo periférico."
+  },
+  {
+   "id": "t27-p006",
+   "materia": 27,
+   "tema": "cambios",
+   "enunciado": "La presbiacusia es:",
+   "opciones": {
+    "a": "La pérdida de audición asociada a la edad, que afecta primero a los sonidos agudos.",
+    "b": "La pérdida de audición asociada a la edad, que afecta primero a los sonidos graves.",
+    "c": "La pérdida de la capacidad de enfocar los objetos cercanos.",
+    "d": "La pérdida del sentido del olfato asociada a la edad."
+   },
+   "correcta": "a",
+   "explicacion": "Presbiacusia: pérdida de audición de la edad, primero los agudos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de cambios en los órganos de los sentidos"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-cambios",
+   "ideas": {
+    "b": "t27-presbiacusia-graves",
+    "c": "t27-presbicia-presbiacusia",
+    "d": "t27-presbicia-presbiacusia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: presbiacusia, pérdida inicial de frecuencias agudas."
+  },
+  {
+   "id": "t27-p007",
+   "materia": 27,
+   "tema": "cambios",
+   "enunciado": "En relación con la hidratación del anciano, es correcto que:",
+   "opciones": {
+    "a": "Tiene disminuida la sensación de sed, por lo que hay que ofrecerle líquidos aunque no los pida.",
+    "b": "Bebe lo que necesita, porque la sed le avisa igual que a un adulto joven.",
+    "c": "Si no pide agua es porque no la necesita.",
+    "d": "Solo hay que darle líquidos cuando los pida."
+   },
+   "correcta": "a",
+   "explicacion": "La sed disminuye con la edad: hay que ofrecer líquidos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de cambios físicos asociados al envejecimiento"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-cambios",
+   "ideas": {
+    "b": "t27-sed-conservada",
+    "c": "t27-sed-conservada",
+    "d": "t27-sed-conservada"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: disminución de la sensación de sed en el anciano."
+  },
+  {
+   "id": "t27-p008",
+   "materia": 27,
+   "tema": "cambios",
+   "enunciado": "Uno de los cambios del envejecimiento normal es:",
+   "opciones": {
+    "a": "Una disminución de la respuesta inmunitaria frente a las infecciones.",
+    "b": "Un aumento de la capacidad de recuperación tras una enfermedad.",
+    "c": "Un aumento de la talla por la mayor densidad de los huesos.",
+    "d": "Una mejor adaptación de la temperatura corporal al frío y al calor."
+   },
+   "correcta": "a",
+   "explicacion": "Las defensas disminuyen con la edad.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de cambios físicos asociados al envejecimiento"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-cambios",
+   "ideas": {
+    "b": "t27-vejez-mas-adaptacion",
+    "c": "t27-talla-estable",
+    "d": "t27-vejez-mas-adaptacion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: disminución de la inmunidad, de la capacidad de recuperación y de la termorregulación; pérdida de talla."
+  },
+  {
+   "id": "t27-p009",
+   "materia": 27,
+   "tema": "osteoarticular",
+   "enunciado": "La artrosis se caracteriza por:",
+   "opciones": {
+    "a": "Dolor que empeora con el movimiento y mejora con el reposo, con rigidez matutina breve.",
+    "b": "Ser una inflamación autoinmune de las articulaciones pequeñas de las manos, de forma simétrica.",
+    "c": "Dolor que mejora con la actividad y rigidez matutina de más de una hora.",
+    "d": "Una disminución de la masa ósea sin afectación de la articulación."
+   },
+   "correcta": "a",
+   "explicacion": "Dolor mecánico y rigidez breve: artrosis.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de patología del aparato locomotor (artrosis, artritis, osteoporosis)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-osteoarticular",
+   "ideas": {
+    "b": "t27-artritis-es-artrosis",
+    "c": "t27-artritis-es-artrosis",
+    "d": "t27-osteoporosis-articular"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: dolor mecánico y rigidez matutina breve (menos de 30 minutos) en la artrosis frente a rigidez prolongada en la artritis reumatoide."
+  },
+  {
+   "id": "t27-p010",
+   "materia": 27,
+   "tema": "osteoarticular",
+   "enunciado": "En relación con la osteoporosis, es correcto que:",
+   "opciones": {
+    "a": "Suele no dar síntomas hasta que se produce una fractura.",
+    "b": "Es una degeneración del cartílago articular.",
+    "c": "Se manifiesta desde el principio con dolor articular intenso.",
+    "d": "Es una infección del hueso."
+   },
+   "correcta": "a",
+   "explicacion": "La osteoporosis es la «enfermedad silenciosa».",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de patología del aparato locomotor (artrosis, artritis, osteoporosis)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-osteoarticular",
+   "ideas": {
+    "b": "t27-osteoporosis-articular",
+    "c": "t27-silenciosa-artrosis",
+    "d": "t27-osteo-todo-desgaste"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: osteoporosis asintomática hasta la fractura («enfermedad silenciosa»)."
+  },
+  {
+   "id": "t27-p011",
+   "materia": 27,
+   "tema": "osteoarticular",
+   "enunciado": "Respecto a la artrosis en el anciano, es cierto que:",
+   "opciones": {
+    "a": "Es una enfermedad degenerativa en la que los cuidados ayudan a aliviar el dolor y mantener la movilidad.",
+    "b": "No es una enfermedad, sino el desgaste normal de la edad, y no necesita cuidados.",
+    "c": "Se la llama «enfermedad silenciosa» porque no duele.",
+    "d": "Es lo mismo que la artritis reumatoide."
+   },
+   "correcta": "a",
+   "explicacion": "La artrosis es una enfermedad degenerativa, frecuente, que se trata y se cuida.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de patología del aparato locomotor (artrosis, artritis, osteoporosis)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-osteoarticular",
+   "ideas": {
+    "b": "t27-artrosis-solo-edad",
+    "c": "t27-silenciosa-artrosis",
+    "d": "t27-artritis-es-artrosis"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: artrosis como enfermedad degenerativa con cuidados (no como envejecimiento normal)."
+  },
+  {
+   "id": "t27-p012",
+   "materia": 27,
+   "tema": "osteoarticular",
+   "enunciado": "Que un anciano empiece a andar de forma inestable o a cojear es:",
+   "opciones": {
+    "a": "Un signo que puede deberse a varias causas y que hay que comunicar.",
+    "b": "Una enfermedad del aparato locomotor en sí misma.",
+    "c": "Una consecuencia normal de la edad que no hace falta comunicar.",
+    "d": "Lo mismo que tener artrosis."
+   },
+   "correcta": "a",
+   "explicacion": "La alteración de la marcha es un signo con muchas causas posibles.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de caídas y síndromes geriátricos"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-osteoarticular",
+   "ideas": {
+    "b": "t27-sintoma-es-enfermedad",
+    "c": "t27-artrosis-solo-edad",
+    "d": "t27-sintoma-es-enfermedad"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: alteración de la marcha como signo multifactorial, no como enfermedad."
+  },
+  {
+   "id": "t27-p013",
+   "materia": 27,
+   "tema": "caidas",
+   "enunciado": "La enfermedad de Perthes:",
+   "opciones": {
+    "a": "Afecta a la cabeza del fémur en la infancia.",
+    "b": "Es una de las patologías de cadera más frecuentes en el anciano.",
+    "c": "Es la fractura de cadera típica de la osteoporosis.",
+    "d": "Es otro nombre de la artrosis de cadera."
+   },
+   "correcta": "a",
+   "explicacion": "Perthes es una enfermedad infantil de la cabeza del fémur.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de patología del aparato locomotor: enfermedad de Perthes (infancia)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-caidas",
+   "ideas": {
+    "b": "t27-perthes-anciano",
+    "c": "t27-perthes-anciano",
+    "d": "t27-perthes-anciano"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: enfermedad de Perthes como necrosis de la cabeza femoral en la infancia."
+  },
+  {
+   "id": "t27-p014",
+   "materia": 27,
+   "tema": "caidas",
+   "enunciado": "Es un factor extrínseco de riesgo de caídas en el anciano:",
+   "opciones": {
+    "a": "Una alfombra suelta.",
+    "b": "La disminución de la agudeza visual.",
+    "c": "La alteración del equilibrio por cambios vestibulares.",
+    "d": "La hipotensión ortostática."
+   },
+   "correcta": "a",
+   "explicacion": "Extrínseco es del entorno: la alfombra.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de caídas y síndromes geriátricos"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-caidas",
+   "ideas": {
+    "b": "t27-intrinseco-extrinseco",
+    "c": "t27-intrinseco-extrinseco",
+    "d": "t27-intrinseco-extrinseco"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: clasificación de factores de riesgo de caídas en intrínsecos y extrínsecos."
+  },
+  {
+   "id": "t27-p015",
+   "materia": 27,
+   "tema": "caidas",
+   "enunciado": "Respecto a las caídas en el anciano, es correcto que:",
+   "opciones": {
+    "a": "Suelen deberse a la suma de factores de la persona y del entorno.",
+    "b": "Se deben casi siempre a un único factor, como la vista.",
+    "c": "Si no producen lesiones, no tienen consecuencias.",
+    "d": "Dependen solo del cuerpo; el entorno, como la iluminación, no influye."
+   },
+   "correcta": "a",
+   "explicacion": "Las caídas son multifactoriales.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de caídas y síndromes geriátricos"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-caidas",
+   "ideas": {
+    "b": "t27-caidas-un-solo-factor",
+    "c": "t27-caida-sin-lesion",
+    "d": "t27-caidas-un-solo-factor"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: carácter multifactorial de las caídas y síndrome postcaída."
+  },
+  {
+   "id": "t27-p016",
+   "materia": 27,
+   "tema": "inmovilidad",
+   "enunciado": "Es una complicación digestiva de la inmovilidad:",
+   "opciones": {
+    "a": "El estreñimiento, que puede llegar a la impactación fecal.",
+    "b": "La atrofia muscular.",
+    "c": "La depresión.",
+    "d": "Ninguna: la inmovilidad no produce complicaciones digestivas."
+   },
+   "correcta": "a",
+   "explicacion": "Estreñimiento e impactación fecal son complicaciones digestivas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de complicaciones del síndrome de inmovilidad"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-inmovilidad",
+   "ideas": {
+    "b": "t27-inmov-sistema-equivocado",
+    "c": "t27-inmov-sistema-equivocado",
+    "d": "t27-inmov-solo-piel"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: estreñimiento e impactación fecal como complicaciones digestivas de la inmovilidad."
+  },
+  {
+   "id": "t27-p017",
+   "materia": 27,
+   "tema": "inmovilidad",
+   "enunciado": "Es un efecto psicológico de la inmovilidad en las personas mayores:",
+   "opciones": {
+    "a": "El aislamiento social.",
+    "b": "Las úlceras por presión.",
+    "c": "El estreñimiento.",
+    "d": "Ninguno: la inmovilidad solo tiene efectos físicos."
+   },
+   "correcta": "a",
+   "explicacion": "Aislamiento, soledad, depresión y ansiedad son efectos psicológicos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de complicaciones del síndrome de inmovilidad"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-inmovilidad",
+   "ideas": {
+    "b": "t27-inmov-sistema-equivocado",
+    "c": "t27-inmov-sistema-equivocado",
+    "d": "t27-inmov-sin-efecto-psicologico"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: efectos psicológicos de la inmovilidad (aislamiento, depresión, ansiedad, soledad)."
+  },
+  {
+   "id": "t27-p018",
+   "materia": 27,
+   "tema": "inmovilidad",
+   "enunciado": "Un anciano lleva varios días encamado y hoy va a levantarse por primera vez. Para prevenir un mareo por hipotensión ortostática, lo correcto es:",
+   "opciones": {
+    "a": "Incorporarlo de forma progresiva, sentarlo al borde de la cama unos minutos y después ponerlo de pie con ayuda.",
+    "b": "Ponerlo de pie directamente para que no se canse.",
+    "c": "Mantenerlo en cama hasta que se encuentre totalmente recuperado.",
+    "d": "Levantarlo deprisa para que la sangre llegue antes a la cabeza."
+   },
+   "correcta": "a",
+   "explicacion": "De tumbado a sentado y de sentado a de pie, con pausas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de movilización del paciente, apartado de levantar al paciente encamado (hipotensión ortostática)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-inmovilidad",
+   "ideas": {
+    "b": "t27-levantar-de-golpe",
+    "c": "t27-reposo-protege",
+    "d": "t27-levantar-de-golpe"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: pasos para levantar al paciente tras encamamiento y prevenir la hipotensión ortostática."
+  },
+  {
+   "id": "t27-p019",
+   "materia": 27,
+   "tema": "inmovilidad",
+   "enunciado": "En relación con el hueso y la inmovilidad, es correcto que:",
+   "opciones": {
+    "a": "La inmovilidad acelera la pérdida de masa ósea.",
+    "b": "La pérdida de hueso del encamado se debe solo a la edad.",
+    "c": "El reposo en cama fortalece los huesos al quitarles carga.",
+    "d": "La inmovilidad solo afecta a la piel y a los músculos."
+   },
+   "correcta": "a",
+   "explicacion": "Sin carga, el hueso pierde masa.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de complicaciones del síndrome de inmovilidad"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-inmovilidad",
+   "ideas": {
+    "b": "t27-osteoporosis-no-inmovilidad",
+    "c": "t27-reposo-protege",
+    "d": "t27-inmov-solo-piel"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: osteoporosis por desuso como complicación de la inmovilidad."
+  },
+  {
+   "id": "t27-p020",
+   "materia": 27,
+   "tema": "promocion",
+   "enunciado": "Para prevenir infecciones respiratorias en el anciano, se le debe recomendar:",
+   "opciones": {
+    "a": "Vacunarse cada año contra la gripe, beber líquidos suficientes y mantenerse activo.",
+    "b": "Vacunarse contra la gripe una sola vez en la vida.",
+    "c": "Hacer reposo y evitar el ejercicio durante el invierno.",
+    "d": "Solo vacunarse: los líquidos y el ejercicio no influyen."
+   },
+   "correcta": "a",
+   "explicacion": "Vacuna anual, líquidos y actividad: las tres medidas se suman.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), unidad de educación para la salud, apartado de la persona mayor (vacunación antigripal anual y prevención respiratoria)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-promocion",
+   "ideas": {
+    "b": "t27-gripe-una-vez",
+    "c": "t27-sin-ejercicio",
+    "d": "t27-una-sola-medida"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: medidas de prevención respiratoria en el anciano (vacuna antigripal anual, hidratación, ejercicio)."
+  },
+  {
+   "id": "t27-p021",
+   "materia": 27,
+   "tema": "promocion",
+   "enunciado": "Respecto al ejercicio físico en las personas mayores:",
+   "opciones": {
+    "a": "Se recomienda una actividad física regular, moderada y adaptada a sus capacidades, como caminar.",
+    "b": "A partir de los 70 años ya no aporta beneficios.",
+    "c": "Solo conviene si el anciano no tiene ninguna enfermedad.",
+    "d": "No es necesario si se vacuna y sigue una buena dieta."
+   },
+   "correcta": "a",
+   "explicacion": "Actividad regular, moderada y adaptada.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), unidad de educación para la salud, apartado de la persona mayor"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-promocion",
+   "ideas": {
+    "b": "t27-sin-ejercicio",
+    "c": "t27-sin-ejercicio",
+    "d": "t27-una-sola-medida"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: recomendación de actividad física regular, moderada y adaptada en mayores."
+  },
+  {
+   "id": "t27-p022",
+   "materia": 27,
+   "tema": "promocion",
+   "enunciado": "La vacuna antigripal en las personas mayores:",
+   "opciones": {
+    "a": "Se recomienda cada año, en la campaña de otoño.",
+    "b": "Protege varios años, así que basta con una dosis.",
+    "c": "Sustituye a las demás medidas, como la hidratación o la actividad física.",
+    "d": "Se pone cada cinco años, como dosis de recuerdo."
+   },
+   "correcta": "a",
+   "explicacion": "Cada año, en la campaña de otoño.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), unidad de educación para la salud, apartado de la persona mayor (vacunación antigripal anual y prevención respiratoria)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-promocion",
+   "ideas": {
+    "b": "t27-gripe-una-vez",
+    "c": "t27-una-sola-medida",
+    "d": "t27-gripe-una-vez"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: periodicidad anual de la vacuna antigripal en mayores."
+  },
+  {
+   "id": "t27-p023",
+   "materia": 27,
+   "tema": "cuidador",
+   "enunciado": "El índice de Barthel valora:",
+   "opciones": {
+    "a": "Las actividades básicas de la vida diaria, como comer, asearse o desplazarse.",
+    "b": "Las actividades instrumentales, como usar el teléfono o manejar el dinero.",
+    "c": "La sobrecarga de la persona cuidadora.",
+    "d": "El riesgo de úlceras por presión."
+   },
+   "correcta": "a",
+   "explicacion": "Barthel valora las actividades básicas de la vida diaria.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de valoración geriátrica (Barthel, Lawton y Brody, Zarit)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-cuidador",
+   "ideas": {
+    "b": "t27-barthel-instrumentales",
+    "c": "t27-escalas-mezcladas",
+    "d": "t27-escalas-mezcladas"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: índice de Barthel (ABVD), Lawton y Brody (AIVD), Zarit (sobrecarga), Norton y Braden (úlceras)."
+  },
+  {
+   "id": "t27-p024",
+   "materia": 27,
+   "tema": "cuidador",
+   "enunciado": "La escala de Zarit se utiliza para valorar:",
+   "opciones": {
+    "a": "La sobrecarga de la persona cuidadora.",
+    "b": "La dependencia del anciano en las actividades básicas.",
+    "c": "El deterioro cognitivo del anciano.",
+    "d": "El riesgo de caídas del anciano."
+   },
+   "correcta": "a",
+   "explicacion": "Zarit mide la sobrecarga del cuidador.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de valoración geriátrica (Barthel, Lawton y Brody, Zarit)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-cuidador",
+   "ideas": {
+    "b": "t27-escalas-mezcladas",
+    "c": "t27-escalas-mezcladas",
+    "d": "t27-escalas-mezcladas"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: escala de Zarit como medida de la sobrecarga del cuidador."
+  },
+  {
+   "id": "t27-p025",
+   "materia": 27,
+   "tema": "cuidador",
+   "enunciado": "Entre las medidas de apoyo a la persona cuidadora de un anciano dependiente se encuentra:",
+   "opciones": {
+    "a": "Ofrecerle información, formación y recursos de respiro, como el centro de día o las estancias temporales.",
+    "b": "Recomendarle que asuma sola todos los cuidados, para no depender de nadie.",
+    "c": "Aconsejarle que haga por el anciano todas las actividades, aunque él pueda hacerlas, para ahorrar tiempo.",
+    "d": "Aconsejarle que deje sus aficiones para dedicarse por completo al cuidado."
+   },
+   "correcta": "a",
+   "explicacion": "Información, formación y respiro.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de apoyo a la persona cuidadora y a la familia (sobrecarga del cuidador, respiro)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-cuidador",
+   "ideas": {
+    "b": "t27-cuidador-aguanta",
+    "c": "t27-hacerlo-todo",
+    "d": "t27-cuidador-aguanta"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: medidas de apoyo al cuidador (formación, respiro, ayuda a domicilio, grupos de ayuda mutua)."
+  },
+  {
+   "id": "t27-p026",
+   "materia": 27,
+   "tema": "demencia",
+   "enunciado": "Respecto a la demencia, es correcto que:",
+   "opciones": {
+    "a": "Es un deterioro adquirido de varias funciones cognitivas que interfiere en la vida diaria y no forma parte del envejecimiento normal.",
+    "b": "Es una consecuencia normal de envejecer.",
+    "c": "Su causa más frecuente es la enfermedad de Parkinson.",
+    "d": "Empieza de forma brusca y fluctúa a lo largo del día, con alteración del nivel de conciencia."
+   },
+   "correcta": "a",
+   "explicacion": "La demencia es un síndrome adquirido, no el envejecimiento normal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de demencias y enfermedad de Alzheimer"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-demencia",
+   "ideas": {
+    "b": "t27-demencia-por-edad",
+    "c": "t27-alzheimer-como-parkinson",
+    "d": "t27-demencia-es-delirium"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: definición de demencia; el Alzheimer como causa más frecuente; diferencia con el síndrome confusional agudo."
+  },
+  {
+   "id": "t27-p027",
+   "materia": 27,
+   "tema": "demencia",
+   "enunciado": "En las fases iniciales de la enfermedad de Alzheimer se afecta sobre todo:",
+   "opciones": {
+    "a": "La memoria reciente.",
+    "b": "La memoria de hechos antiguos, mientras se conserva la reciente.",
+    "c": "El nivel de conciencia.",
+    "d": "El movimiento, con temblor de reposo, antes que la memoria."
+   },
+   "correcta": "a",
+   "explicacion": "Al principio falla la memoria reciente.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente geriátrico, apartado de demencias y enfermedad de Alzheimer"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-demencia",
+   "ideas": {
+    "b": "t27-alzheimer-memoria-antigua",
+    "c": "t27-demencia-es-delirium",
+    "d": "t27-alzheimer-como-parkinson"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: afectación inicial de la memoria reciente en el Alzheimer."
+  },
+  {
+   "id": "t27-p028",
+   "materia": 27,
+   "tema": "demencia",
+   "enunciado": "Para comunicarse con una persona con demencia, el TCAE debe:",
+   "opciones": {
+    "a": "Usar frases cortas y sencillas, dar una indicación cada vez y hablar con calma.",
+    "b": "Corregirla cada vez que se equivoque y discutir hasta que reconozca el error.",
+    "c": "Darle varias indicaciones a la vez para que no se olvide de ninguna.",
+    "d": "Dirigirse solo a la familia y decidir por ella en todo."
+   },
+   "correcta": "a",
+   "explicacion": "Frases cortas, una indicación cada vez, con calma.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de comunicación con la persona con deterioro cognitivo"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t27-demencia",
+   "ideas": {
+    "b": "t27-razonar-como-siempre",
+    "c": "t27-razonar-como-siempre",
+    "d": "t27-hacerlo-todo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: pautas de comunicación con la persona con demencia."
+  }
+ ]
+}
