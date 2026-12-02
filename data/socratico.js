@@ -210,6 +210,48 @@ window.SOCRATICO = Object.assign(window.SOCRATICO || {}, { temas: {
    }
   ]
  },
+ "7": {
+  "titulo": "El Servicio Cántabro de Salud y el mapa sanitario",
+  "fichero": "data/socratico/t07.js",
+  "subdestrezas": [
+   {
+    "id": "t7-naturaleza",
+    "nombre": "Qué es el Servicio Cántabro de Salud",
+    "objetivo": "Decir qué tipo de organismo es el SCS (organismo autónomo con personalidad jurídica), a qué Consejería está adscrito, cuáles son sus fines y funciones, y que su Estatuto está en el anexo de la Ley 10/2001.",
+    "preguntas": 4
+   },
+   {
+    "id": "t7-organos",
+    "nombre": "Órganos del SCS y Consejo Asesor de Salud",
+    "objetivo": "Clasificar los órganos de dirección, gestión y participación; saber quién nombra al Director Gerente y a los Directores de Área, y cómo es el Consejo Asesor de Salud.",
+    "preguntas": 4
+   },
+   {
+    "id": "t7-gerente",
+    "nombre": "Competencias del Director Gerente",
+    "objetivo": "Saber qué decide el Director Gerente (vacaciones, licencias y permisos; contratación; alzadas de órganos inferiores; reclamaciones previas; responsabilidad patrimonial hasta un límite) y qué queda para el Consejero o el Gobierno. Cayó en 2026.",
+    "preguntas": 6
+   },
+   {
+    "id": "t7-areas",
+    "nombre": "Áreas de Salud del mapa sanitario",
+    "objetivo": "Nombrar las cuatro Áreas con su número, saber cuál es la Especial (III Reinosa) y a qué Área pertenece cada zona. Cayó en 2023.",
+    "preguntas": 7
+   },
+   {
+    "id": "t7-zonas-centro",
+    "nombre": "Zonas de salud y su centro de salud",
+    "objetivo": "Asociar cada zona con su centro de salud, sobre todo cuando no se llaman igual (Nansa-Puentenansa, Saja-Cabezón de la Sal, Altamira-Puente San Miguel…). Cayó en 2026.",
+    "preguntas": 7
+   },
+   {
+    "id": "t7-zonas-municipios",
+    "nombre": "Qué municipios y localidades tiene cada zona",
+    "objetivo": "Saber qué municipios forman cada zona y las localidades que van a una zona distinta de la de su municipio (Carmona, San Salvador, Liencres y Mortera, Calseca, Valdició, Angustina). Cayó en 2023 y 2026.",
+    "preguntas": 7
+   }
+  ]
+ },
  "8": {
   "titulo": "Ley 31/1995, de Prevención de Riesgos Laborales, y Acuerdo Marco de salud laboral del SCS",
   "fichero": "data/socratico/t08.js",
