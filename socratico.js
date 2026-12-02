@@ -3,7 +3,9 @@
    data/socratico.js (índice) y data/socratico/tNN.js (contenido de cada tema, que se carga cuando hace falta).
 
    Tras un fallo en práctica, si la opción elegida delata una idea equivocada con escalera:
-     1. no se enseña la respuesta: se recorren las 2 o 3 preguntas guía de esa idea;
+     1. no se enseña la respuesta: se recorren las 2 o 3 preguntas guía de esa idea. Si se falla una,
+        primero llega su pista (otra pregunta, más pequeña) y un segundo intento; la respuesta solo se da
+        al segundo fallo. Cada paso se cierra siempre con su porqué y su cita, se acierte o no;
      2. se vuelve a plantear la pregunta, con las opciones en otro orden;
      3. si ahora se acierta, se pasa a la corrección de siempre (con la lección de la pregunta);
         si se vuelve a fallar, se enseña la lección de la idea y se añade a la tanda otra pregunta
@@ -83,22 +85,34 @@
   // replaceChildren escribe «null» si se le pasa un hueco: se quitan antes.
   const poner = (nodo, ...hijos) => nodo.replaceChildren(...hijos.flat(Infinity).filter(x => x != null && x !== false));
 
-  // Un paso de la escalera. fin(ok) se llama al responder. Devuelve { nodo, correcta: texto de la respuesta, teclas }.
-  function paso(st, fin) {
+  // Un paso de la escalera. El primer fallo no enseña la respuesta: llama a pista() y deja intentarlo otra vez
+  // (si el paso trae pista). fin(ok) se llama al cerrar el paso: al acertar o al segundo fallo.
+  // Devuelve { nodo, correcta: frase con la respuesta, teclas }.
+  function paso(st, pista, fin) {
+    let fallos = 0;
+    const otroIntento = () => !!st.pista && ++fallos === 1;
+    const sinPunto = t => String(t).replace(/\.$/, "");
     const opcionesDe = (textos, correcta, fijo) => {
       const orden = fijo ? textos.map((t, i) => i) : A.barajar(textos.map((t, i) => i));
       let hecho = false;
       const botones = orden.map((i, pos) => h("button", { class: "opcion", onclick: () => elegir(pos) },
         h("span", { class: "letra" }, pos + 1), h("span", { class: "texto" }, textos[i]), h("span", { class: "estado" })));
       const elegir = pos => {
-        if (hecho || !botones[pos]) return;
-        hecho = true;
+        if (hecho || !botones[pos] || botones[pos].disabled) return;
         const ok = orden[pos] === correcta;
+        if (!ok && otroIntento()) {
+          // Se tacha la elegida y las demás siguen vivas.
+          const b = botones[pos];
+          b.disabled = true; b.classList.add("incorrecta"); b.querySelector(".estado").append(ico("x"));
+          return pista();
+        }
+        hecho = true;
         botones.forEach((b, j) => {
+          const tachada = b.disabled;
           b.disabled = true;
           if (orden[j] === correcta) { b.classList.add("correcta"); b.querySelector(".estado").append(ico("check")); }
           else if (j === pos) { b.classList.add("incorrecta"); b.querySelector(".estado").append(ico("x")); }
-          else b.classList.add("apagada");
+          else if (!tachada) b.classList.add("apagada");
         });
         fin(ok);
       };
@@ -125,12 +139,18 @@
         h("ol", { class: "soc-puestos" }, puestos.map(i => h("li", {}, st.elementos[i]))),
         hecho ? null : h("div", { class: "soc-fichas" }, orden.filter(i => !puestos.includes(i)).map(i => h("button", { class: "soc-ficha", onclick: () => tocar(i) }, st.elementos[i]))),
         !hecho && puestos.length ? h("button", { class: "boton plano", onclick: () => { puestos.pop(); pintar(); } }, "Deshacer") : null);
-      const tocar = i => { puestos.push(i); if (puestos.length < n) return pintar(); pintar(true); fin(puestos.every((x, j) => x === j)); };
+      const tocar = i => {
+        puestos.push(i);
+        if (puestos.length < n) return pintar();
+        const ok = puestos.every((x, j) => x === j);
+        if (!ok && otroIntento()) { puestos.length = 0; pintar(); return pista(); }
+        pintar(true); fin(ok);
+      };
       pintar();
-      return { nodo: [h("p", { class: "soc-etiqueta" }, "Toca en orden"), h("p", { class: "soc-pregunta" }, st.pregunta), caja], teclas: {}, correcta: st.elementos.join(" → ") };
+      return { nodo: [h("p", { class: "soc-etiqueta" }, "Toca en orden"), h("p", { class: "soc-pregunta" }, st.pregunta), caja], teclas: {}, correcta: `El orden es: ${st.elementos.map(sinPunto).join(" → ")}.` };
     }
     const o = opcionesDe(st.opciones, st.correcta);
-    return { nodo: [h("p", { class: "soc-pregunta" }, st.pregunta), o.lista], teclas: o.teclas, correcta: st.opciones[st.correcta] };
+    return { nodo: [h("p", { class: "soc-pregunta" }, st.pregunta), o.lista], teclas: o.teclas, correcta: `Es «${sinPunto(st.opciones[st.correcta])}».` };
   }
 
   // ---------- El turno del tutor tras un fallo ----------
@@ -147,14 +167,21 @@
       if (!vivo()) return;
       const st = escalera[i], pie = h("div", { class: "soc-pie" });
       const seguir = () => (i + 1 < escalera.length ? verPaso(i + 1) : otraVez());
-      const x = paso(st, ok => {
+      const alPie = () => { if (pie.lastElementChild) pie.lastElementChild.scrollIntoView({ behavior: "auto", block: "nearest" }); };
+      const x = paso(st, () => {
+        // Primer fallo: no se da la respuesta, sino otra pregunta más pequeña que señala dónde mirar.
+        sonar("toque");
+        poner(pie, h("p", { class: "soc-veredicto pista" }, ico("bombilla"), h("span", {}, h("b", {}, "Todavía no. "), st.pista, h("small", {}, "Piénsalo y prueba otra vez."))));
+        alPie();
+      }, ok => {
+        // El paso se cierra siempre con su porqué y su cita, se acierte o no.
         sonar(ok ? "acierto" : "toque");
         poner(pie,
-          h("p", { class: "soc-veredicto " + (ok ? "bien" : "mal") }, ico(ok ? "check" : "x"), h("span", {}, ok ? (st.tras || "Eso es.") : [h("b", {}, "No. "), x.correcta])),
-          ok ? null : fuente(st.fuente));
+          h("p", { class: "soc-veredicto " + (ok ? "bien" : "mal") }, ico(ok ? "check" : "x"), h("span", {}, h("b", {}, ok ? "Eso es. " : x.correcta + " "), st.tras || "")),
+          fuente(st.fuente));
         teclas = { enter: seguir, arrowright: seguir };
         ctx.boton(i + 1 < escalera.length ? "Seguir" : "Volver a la pregunta", seguir);
-        if (pie.lastElementChild) pie.lastElementChild.scrollIntoView({ behavior: "auto", block: "nearest" });
+        alPie();
       });
       teclas = x.teclas;
       ctx.boton(null);
@@ -194,7 +221,7 @@
       teclas = { enter: salir, arrowright: salir };
       pintar(h("header", { class: "soc-cabeza" }, h("span", { class: "tesela t-naranja" }, ico("bombilla")),
         h("div", {}, h("p", { class: "etiqueta" }, "Lo que te ha despistado"), h("p", { class: "soc-creencia" }, `«${idea.creencia}»`))),
-        idea.por_que_tienta ? h("p", { class: "soc-tienta" }, idea.por_que_tienta) : null,
+        idea.por_que_tienta ? h("p", { class: "soc-tienta" }, "Es razonable: ", idea.por_que_tienta.charAt(0).toLowerCase() + idea.por_que_tienta.slice(1)) : null,
         h("p", { class: "soc-leccion" }, l.texto || ""),
         l.truco ? h("p", { class: "lec-truco" }, ico("bombilla"), h("span", {}, l.truco)) : null,
         (l.fuentes || []).map(fuente),

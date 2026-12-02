@@ -14,7 +14,7 @@ El plan completo está en el documento «Plan de port: de test-dgt a TCAE (prime
 - **Hecho (rediseño):** estilo de hospital: paleta sanitaria, pasillo en el camino, personaje, icono y sonidos.
 - **Aparcado:** `errores.js` y `tools/build_errores.py` (paso «¿Por qué?» y errores típicos) están en el repositorio pero la web no los carga. Su sitio lo ocupará el motor socrático.
 - **Hecho (fase 2):** el examen con el formato del SCS: 150 preguntas en 185 minutos, +0,40 por acierto y −0,10 por fallo, preguntas en blanco, nota sobre 60 comparada con las notas de 2026, simulacros cortos de 50 y 25 preguntas y modo «examen oficial».
-- **Hecho (fase 4, primera parte):** el tutor socrático sin IA tras un fallo en práctica (`socratico.js`): preguntas guía de la idea equivocada, segundo intento con las opciones en otro orden, lección de la idea y una pregunta de refuerzo. El contenido sale de `socratico/` (piloto: tema 1).
+- **Hecho (fase 4, primera parte):** el tutor socrático sin IA tras un fallo en práctica (`socratico.js`): preguntas guía de la idea equivocada (con pista y segundo intento si se falla una, y el porqué con su cita al cerrar cada paso), la pregunta otra vez con las opciones en otro orden, lección de la idea y una pregunta de refuerzo. El contenido sale de `socratico/` (piloto: tema 1).
 - **Siguiente:** camino por subdestrezas; seguridad al responder (Segura, Dudo, Ni idea), objeciones, preguntas de recuerdo y mapa de comprensión.
 
 ## Modos

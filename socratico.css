@@ -18,6 +18,8 @@
 .soc-veredicto svg.ico { flex: none; width: 22px; height: 22px; stroke-width: 3; margin-top: 1px; }
 .soc-veredicto.bien { background: var(--verde-suave); color: var(--verde-texto); }
 .soc-veredicto.mal { background: var(--rojo-suave); color: var(--rojo-texto); }
+.soc-veredicto.pista { background: var(--tinte-suave); color: var(--tinte-texto); }
+.soc-veredicto small { display: block; margin-top: 4px; font-size: .875rem; font-weight: 600; opacity: .85; }
 .soc-fuente { margin: 10px 0 0; font-size: .9375rem; }
 .soc-pie .soc-fuente { margin: 0; }
 .soc-fuente blockquote { margin: 0 0 6px; padding: 8px 12px; border-left: 4px solid var(--borde); color: var(--texto2); font-weight: 600; }
