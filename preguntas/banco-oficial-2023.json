@@ -29,7 +29,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 1 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 1 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Constitución (BOE-A-1978-31229) artículo 28 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Constitución (BOE-A-1978-31229)"
+   }
   },
   {
    "id": "scs-2023-002",
@@ -57,7 +62,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 2 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 2 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Constitución (BOE-A-1978-31229) artículo 137 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Constitución (BOE-A-1978-31229)"
+   }
   },
   {
    "id": "scs-2023-003",
@@ -85,7 +95,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 3 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 3 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Constitución (BOE-A-1978-31229) artículo 2 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Constitución (BOE-A-1978-31229)"
+   }
   },
   {
    "id": "scs-2023-004",
@@ -113,7 +128,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 4 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 4 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Constitución (BOE-A-1978-31229) artículo 3 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Constitución (BOE-A-1978-31229)"
+   }
   },
   {
    "id": "scs-2023-005",
@@ -141,7 +161,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 5 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 5 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Constitución (BOE-A-1978-31229), Ley 14/1986 (BOE-A-1986-10499) artículo 2.1 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Constitución (BOE-A-1978-31229), Ley 14/1986 (BOE-A-1986-10499)"
+   }
   },
   {
    "id": "scs-2023-006",
@@ -169,7 +194,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 6 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 6 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley 14/1986 (BOE-A-1986-10499) artículo 11 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley 14/1986 (BOE-A-1986-10499)"
+   }
   },
   {
    "id": "scs-2023-007",
@@ -197,7 +227,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 7 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 7 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley 14/1986 (BOE-A-1986-10499) artículo 50.1 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley 14/1986 (BOE-A-1986-10499)"
+   }
   },
   {
    "id": "scs-2023-008",
@@ -225,7 +260,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 8 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 8 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley 14/1986 (BOE-A-1986-10499) artículo 62.2 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley 14/1986 (BOE-A-1986-10499)"
+   }
   },
   {
    "id": "scs-2023-009",
@@ -253,7 +293,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 9 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 9 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley 55/2003 (BOE-A-2003-23101) artículo 6 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley 55/2003 (BOE-A-2003-23101)"
+   }
   },
   {
    "id": "scs-2023-010",
@@ -309,7 +354,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 11 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 11 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 7/2002 (BOE-A-2003-323) artículo 12 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 7/2002 (BOE-A-2003-323)"
+   }
   },
   {
    "id": "scs-2023-012",
@@ -337,7 +387,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 12 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 12 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 7/2002 (BOE-A-2003-323) artículo 50 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 7/2002 (BOE-A-2003-323)"
+   }
   },
   {
    "id": "scs-2023-013",
@@ -365,7 +420,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 13 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 13 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 7/2002 (BOE-A-2003-323) artículo 34 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 7/2002 (BOE-A-2003-323)"
+   }
   },
   {
    "id": "scs-2023-014",
@@ -393,7 +453,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 14 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 14 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley 55/2003 (BOE-A-2003-23101), Ley de Cantabria 9/2010 (BOE-A-2011-1142) artículo 27.2 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley 55/2003 (BOE-A-2003-23101), Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
   },
   {
    "id": "scs-2023-015",
@@ -421,7 +486,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 15 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 15 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 9/2010 (BOE-A-2011-1142) artículo 40 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
   },
   {
    "id": "scs-2023-016",
@@ -449,7 +519,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 16 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 16 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 9/2010 (BOE-A-2011-1142) artículo 73 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
   },
   {
    "id": "scs-2023-017",
@@ -477,7 +552,12 @@
    "imagen": null,
    "estado": "anulada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 17 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Plantilla: anulada; la sustituye la reserva 1 (151)."
+   "notas_revision": "Pregunta 17 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Plantilla: anulada; la sustituye la reserva 1 (151). Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 9/2010 (BOE-A-2011-1142) artículo 83 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
   },
   {
    "id": "scs-2023-018",
@@ -505,7 +585,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 18 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 18 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 9/2010 (BOE-A-2011-1142) artículo 85 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
   },
   {
    "id": "scs-2023-019",
@@ -533,7 +618,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 19 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 19 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: LO 3/2007 (BOE-A-2007-6115) sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "LO 3/2007 (BOE-A-2007-6115)"
+   }
   },
   {
    "id": "scs-2023-020",
@@ -561,7 +651,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 20 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 20 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: LO 3/2007 (BOE-A-2007-6115) sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "LO 3/2007 (BOE-A-2007-6115)"
+   }
   },
   {
    "id": "scs-2023-021",
@@ -589,7 +684,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 21 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 21 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: LO 3/2007 (BOE-A-2007-6115) sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "LO 3/2007 (BOE-A-2007-6115)"
+   }
   },
   {
    "id": "scs-2023-022",
@@ -617,7 +717,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 22 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 22 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Mapa sanitario (Decreto 27/2011, BOC): no se ha comprobado si ha cambiado desde el examen; el BOE no lo consolida."
   },
   {
    "id": "scs-2023-023",
@@ -645,7 +745,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 23 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 23 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Mapa sanitario (Decreto 27/2011, BOC): no se ha comprobado si ha cambiado desde el examen; el BOE no lo consolida."
   },
   {
    "id": "scs-2023-024",
@@ -673,7 +773,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 24 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 24 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Mapa sanitario (Decreto 27/2011, BOC): no se ha comprobado si ha cambiado desde el examen; el BOE no lo consolida."
   },
   {
    "id": "scs-2023-025",
@@ -701,7 +801,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 25 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 25 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley 31/1995 (BOE-A-1995-24292) artículo 3.1 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley 31/1995 (BOE-A-1995-24292)"
+   }
   },
   {
    "id": "scs-2023-026",
@@ -729,7 +834,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 26 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 26 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley 31/1995 (BOE-A-1995-24292) artículo 3.2 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley 31/1995 (BOE-A-1995-24292)"
+   }
   },
   {
    "id": "scs-2023-027",
@@ -757,7 +867,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 27 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 27 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley 31/1995 (BOE-A-1995-24292) artículo 9.1 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley 31/1995 (BOE-A-1995-24292)"
+   }
   },
   {
    "id": "scs-2023-028",
@@ -785,7 +900,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 28 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 28 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley 31/1995 (BOE-A-1995-24292) artículo 4 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley 31/1995 (BOE-A-1995-24292)"
+   }
   },
   {
    "id": "scs-2023-029",
@@ -813,7 +933,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 29 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 29 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley 31/1995 (BOE-A-1995-24292) artículo 22 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley 31/1995 (BOE-A-1995-24292)"
+   }
   },
   {
    "id": "scs-2023-030",
@@ -841,7 +966,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 30 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 30 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley 31/1995 (BOE-A-1995-24292) artículo 16. sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley 31/1995 (BOE-A-1995-24292)"
+   }
   },
   {
    "id": "scs-2023-031",
@@ -1203,9 +1333,15 @@
    "subdestreza": null,
    "ideas": null,
    "imagen": null,
-   "estado": "verificada",
+   "estado": "desactualizada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 43 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 43 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "desactualizada",
+    "revisado_el": "2026-12-02",
+    "motivo": "Cita el Plan de Residuos de Cantabria 2017-2023, ya caducado. La clasificación vigente de los residuos sanitarios es la del Decreto 68/2010.",
+    "norma": "Plan de Residuos de Cantabria 2017-2023"
+   }
   },
   {
    "id": "scs-2023-044",
@@ -1694,7 +1830,7 @@
     "d": "Aislamiento entérico."
    },
    "correcta": "c",
-   "explicacion": "",
+   "explicacion": "Usa la clasificación clásica de aislamientos (estricto, respiratorio, entérico, protector). Hoy se habla de precauciones estándar más precauciones de transmisión aérea, por gotas o por contacto; una enfermedad de transmisión aérea lleva precauciones de transmisión aérea. El temario actual recoge las dos formas de nombrarlo.",
    "fuente": {
     "tipo": "examen",
     "url": "https://procesos-seleccion.scsalud.es/storage/ope/348/1681382631-PLANTILLA%20TCAE.pdf"
@@ -1709,7 +1845,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 61 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 61 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "Usa la clasificación clásica de aislamientos (estricto, respiratorio, entérico, protector). Hoy se habla de precauciones estándar más precauciones de transmisión aérea, por gotas o por contacto; una enfermedad de transmisión aérea lleva precauciones de transmisión aérea. El temario actual recoge las dos formas de nombrarlo."
+   }
   },
   {
    "id": "scs-2023-062",
@@ -3639,9 +3780,15 @@
    "subdestreza": null,
    "ideas": null,
    "imagen": null,
-   "estado": "verificada",
+   "estado": "desactualizada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 130 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 130 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "desactualizada",
+    "revisado_el": "2026-12-02",
+    "motivo": "El Pacto Europeo para la Salud Mental y el Bienestar es de 2008 y no aparece en el temario actual (tema 28), que se centra en los dispositivos de atención en Cantabria.",
+    "norma": "Pacto Europeo para la Salud Mental y el Bienestar (2008)"
+   }
   },
   {
    "id": "scs-2023-131",
@@ -4369,7 +4516,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 156 del cuadernillo (reserva 6). Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 156 del cuadernillo (reserva 6). Texto extraído del PDF oficial; tema asignado a mano. La estructura del Servicio Cántabro de Salud cambió en 2026 (Ley de Cantabria 10/2001, artículos 5, 11 y 16 y capítulo III, modificados el 30/04/2026). Las líneas del área de calidad salen de la web del SCS y no se han vuelto a comprobar."
   },
   {
    "id": "scs-2023-r07",

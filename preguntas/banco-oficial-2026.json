@@ -29,7 +29,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 1 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 1 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Estatuto de Autonomía para Cantabria (BOE-A-1982-635) artículo 16 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Estatuto de Autonomía para Cantabria (BOE-A-1982-635)"
+   }
   },
   {
    "id": "scs-2026-002",
@@ -57,7 +62,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 2 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 2 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Estatuto de Autonomía para Cantabria (BOE-A-1982-635) sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Estatuto de Autonomía para Cantabria (BOE-A-1982-635)"
+   }
   },
   {
    "id": "scs-2026-003",
@@ -85,7 +95,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 3 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 3 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Estatuto de Autonomía para Cantabria (BOE-A-1982-635) sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Estatuto de Autonomía para Cantabria (BOE-A-1982-635)"
+   }
   },
   {
    "id": "scs-2026-004",
@@ -113,7 +128,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 4 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 4 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Constitución (BOE-A-1978-31229) sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Constitución (BOE-A-1978-31229)"
+   }
   },
   {
    "id": "scs-2026-005",
@@ -141,7 +161,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 5 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 5 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Constitución (BOE-A-1978-31229) sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Constitución (BOE-A-1978-31229)"
+   }
   },
   {
    "id": "scs-2026-006",
@@ -169,7 +194,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 6 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 6 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley 14/1986 (BOE-A-1986-10499) artículo 3 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley 14/1986 (BOE-A-1986-10499)"
+   }
   },
   {
    "id": "scs-2026-007",
@@ -197,7 +227,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 7 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 7 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Constitución (BOE-A-1978-31229), Ley 14/1986 (BOE-A-1986-10499) sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Constitución (BOE-A-1978-31229), Ley 14/1986 (BOE-A-1986-10499)"
+   }
   },
   {
    "id": "scs-2026-008",
@@ -225,7 +260,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 8 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 8 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 7/2002 (BOE-A-2003-323) artículo 9 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 7/2002 (BOE-A-2003-323)"
+   }
   },
   {
    "id": "scs-2026-009",
@@ -253,7 +293,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 9 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 9 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 7/2002 (BOE-A-2003-323) artículo 36 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 7/2002 (BOE-A-2003-323)"
+   }
   },
   {
    "id": "scs-2026-010",
@@ -281,7 +326,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 10 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 10 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley 55/2003 (BOE-A-2003-23101) sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley 55/2003 (BOE-A-2003-23101)"
+   }
   },
   {
    "id": "scs-2026-011",
@@ -309,7 +359,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 11 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 11 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: LO 3/2007 (BOE-A-2007-6115) sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "LO 3/2007 (BOE-A-2007-6115)"
+   }
   },
   {
    "id": "scs-2026-012",
@@ -421,7 +476,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 15 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 15 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley 31/1995 (BOE-A-1995-24292) artículo 15 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley 31/1995 (BOE-A-1995-24292)"
+   }
   },
   {
    "id": "scs-2026-016",
@@ -589,7 +649,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 21 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 21 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: RD 487/1997 (BOE-A-1997-8670) sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "RD 487/1997 (BOE-A-1997-8670)"
+   }
   },
   {
    "id": "scs-2026-022",
@@ -729,7 +794,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 26 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 26 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley 41/2002 (BOE-A-2002-22188) sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley 41/2002 (BOE-A-2002-22188)"
+   }
   },
   {
    "id": "scs-2026-027",
@@ -757,7 +827,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 27 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 27 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley 41/2002 (BOE-A-2002-22188) sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley 41/2002 (BOE-A-2002-22188)"
+   }
   },
   {
    "id": "scs-2026-028",
@@ -3794,7 +3869,7 @@
     "d": "Área Sanitaria I Santander: Hospital Universitario Marqués de Valdecilla (HUMV); Área Sanitaria II Laredo: Hospital Liencres; Áreas Sanitarias IV-III Torrelavega-Reinosa: Centro Hospitalario Padre Menni."
    },
    "correcta": "a",
-   "explicacion": "",
+   "explicacion": "Pregunta basada en el Plan de Salud Mental de Cantabria 2022-2026. Cuando se apruebe el plan siguiente habrá que comprobarla.",
    "fuente": {
     "tipo": "examen",
     "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
@@ -3809,7 +3884,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 136 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 136 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "Pregunta basada en el Plan de Salud Mental de Cantabria 2022-2026. Cuando se apruebe el plan siguiente habrá que comprobarla."
+   }
   },
   {
    "id": "scs-2026-137",
@@ -3822,7 +3902,7 @@
     "d": "En las áreas sanitarias de Torrelavega y Reinosa la atención ambulatoria de los TCA se realiza por un equipo específico de profesionales con formación en TCA, sin diferenciación por grupos de edad."
    },
    "correcta": "b",
-   "explicacion": "",
+   "explicacion": "Pregunta basada en el Plan de Salud Mental de Cantabria 2022-2026. Cuando se apruebe el plan siguiente habrá que comprobarla.",
    "fuente": {
     "tipo": "examen",
     "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
@@ -3837,7 +3917,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 137 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 137 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "Pregunta basada en el Plan de Salud Mental de Cantabria 2022-2026. Cuando se apruebe el plan siguiente habrá que comprobarla."
+   }
   },
   {
    "id": "scs-2026-138",
@@ -3850,7 +3935,7 @@
     "d": "El Programa de Alta Resolución para el Manejo de la Conducta Suicida y Prevención del Suicidio (CARS) para la prevención e intervención ante el riesgo suicida."
    },
    "correcta": "a",
-   "explicacion": "",
+   "explicacion": "Pregunta basada en el Plan de Salud Mental de Cantabria 2022-2026. Cuando se apruebe el plan siguiente habrá que comprobarla.",
    "fuente": {
     "tipo": "examen",
     "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
@@ -3865,7 +3950,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 138 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 138 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "Pregunta basada en el Plan de Salud Mental de Cantabria 2022-2026. Cuando se apruebe el plan siguiente habrá que comprobarla."
+   }
   },
   {
    "id": "scs-2026-139",

@@ -29,7 +29,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 1 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 1 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Estatuto de Autonomía para Cantabria (BOE-A-1982-635) artículo 1.3 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Estatuto de Autonomía para Cantabria (BOE-A-1982-635)"
+   }
   },
   {
    "id": "scs-2024-002",
@@ -57,7 +62,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 2 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 2 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Constitución (BOE-A-1978-31229), Estatuto de Autonomía para Cantabria (BOE-A-1982-635) artículo 1 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Constitución (BOE-A-1978-31229), Estatuto de Autonomía para Cantabria (BOE-A-1982-635)"
+   }
   },
   {
    "id": "scs-2024-003",
@@ -85,7 +95,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 3 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 3 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Estatuto de Autonomía para Cantabria (BOE-A-1982-635) artículo 4 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Estatuto de Autonomía para Cantabria (BOE-A-1982-635)"
+   }
   },
   {
    "id": "scs-2024-004",
@@ -113,7 +128,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 4 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 4 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Constitución (BOE-A-1978-31229) sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Constitución (BOE-A-1978-31229)"
+   }
   },
   {
    "id": "scs-2024-005",
@@ -141,7 +161,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 5 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 5 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Constitución (BOE-A-1978-31229) artículo 3 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Constitución (BOE-A-1978-31229)"
+   }
   },
   {
    "id": "scs-2024-006",
@@ -169,7 +194,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 6 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 6 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley 41/2002 (BOE-A-2002-22188) artículo 8 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley 41/2002 (BOE-A-2002-22188)"
+   }
   },
   {
    "id": "scs-2024-007",
@@ -197,7 +227,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 7 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 7 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 7/2002 (BOE-A-2003-323) artículo 4 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 7/2002 (BOE-A-2003-323)"
+   }
   },
   {
    "id": "scs-2024-008",
@@ -225,7 +260,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 8 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 8 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 7/2002 (BOE-A-2003-323) artículo 5 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 7/2002 (BOE-A-2003-323)"
+   }
   },
   {
    "id": "scs-2024-009",
@@ -253,7 +293,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 9 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 9 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 7/2002 (BOE-A-2003-323) artículo 9 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 7/2002 (BOE-A-2003-323)"
+   }
   },
   {
    "id": "scs-2024-010",
@@ -281,7 +326,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 10 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 10 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 7/2002 (BOE-A-2003-323) artículo 9 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 7/2002 (BOE-A-2003-323)"
+   }
   },
   {
    "id": "scs-2024-011",
@@ -309,7 +359,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 11 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 11 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 9/2010 (BOE-A-2011-1142) artículo 25 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
   },
   {
    "id": "scs-2024-012",
@@ -337,7 +392,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 12 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 12 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 9/2010 (BOE-A-2011-1142) artículo 60 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
   },
   {
    "id": "scs-2024-013",
@@ -365,7 +425,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 13 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 13 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 9/2010 (BOE-A-2011-1142) artículo 79 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
   },
   {
    "id": "scs-2024-014",
@@ -393,7 +458,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 14 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 14 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 9/2010 (BOE-A-2011-1142) artículo 6 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
   },
   {
    "id": "scs-2024-015",
@@ -421,7 +491,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 15 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 15 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 9/2010 (BOE-A-2011-1142) artículo 79 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
   },
   {
    "id": "scs-2024-016",
@@ -449,7 +524,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 16 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 16 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: LO 3/2007 (BOE-A-2007-6115) artículo 2 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "LO 3/2007 (BOE-A-2007-6115)"
+   }
   },
   {
    "id": "scs-2024-017",
@@ -477,7 +557,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 17 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 17 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 1/2004 (BOE-A-2004-7685) artículo 2 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 1/2004 (BOE-A-2004-7685)"
+   }
   },
   {
    "id": "scs-2024-018",
@@ -505,7 +590,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 18 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 18 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 9/2010 (BOE-A-2011-1142) sin cambios que afecten a la respuesta desde el examen. La Ley de Cantabria 9/2010 cambió su artículo 28 el 04/04/2025: las plazas de difícil cobertura pueden ir a concurso. El sistema general sigue siendo el concurso-oposición.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
   },
   {
    "id": "scs-2024-019",
@@ -533,7 +623,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 19 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 19 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 9/2010 (BOE-A-2011-1142) artículo 57 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
   },
   {
    "id": "scs-2024-020",
@@ -561,7 +656,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 20 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 20 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: LO 1/2004 (BOE-A-2004-21760) artículo 2 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "LO 1/2004 (BOE-A-2004-21760)"
+   }
   },
   {
    "id": "scs-2024-021",
@@ -686,7 +786,7 @@
     "d": "Universal."
    },
    "correcta": "c",
-   "explicacion": "",
+   "explicacion": "Usa la clasificación clásica de aislamientos. Con las precauciones actuales, el herpes zóster localizado en una persona sin inmunodepresión lleva precauciones estándar, y el diseminado o en inmunodeprimidos lleva precauciones de transmisión aérea y de contacto, que equivalen al antiguo aislamiento estricto.",
    "fuente": {
     "tipo": "examen",
     "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
@@ -701,7 +801,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 25 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 25 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "Usa la clasificación clásica de aislamientos. Con las precauciones actuales, el herpes zóster localizado en una persona sin inmunodepresión lleva precauciones estándar, y el diseminado o en inmunodeprimidos lleva precauciones de transmisión aérea y de contacto, que equivalen al antiguo aislamiento estricto."
+   }
   },
   {
    "id": "scs-2024-026",
@@ -854,7 +959,7 @@
     "d": "Ninguna es correcta."
    },
    "correcta": "c",
-   "explicacion": "",
+   "explicacion": "Usa la clasificación clásica: el aislamiento respiratorio de la tuberculosis corresponde hoy a las precauciones de transmisión aérea, con mascarilla de alta eficacia (FFP2 o superior) y habitación individual.",
    "fuente": {
     "tipo": "examen",
     "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
@@ -869,7 +974,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 31 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 31 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "Usa la clasificación clásica: el aislamiento respiratorio de la tuberculosis corresponde hoy a las precauciones de transmisión aérea, con mascarilla de alta eficacia (FFP2 o superior) y habitación individual."
+   }
   },
   {
    "id": "scs-2024-032",
@@ -938,7 +1048,7 @@
     "d": "Ninguna de las respuestas anteriores es correcta."
    },
    "correcta": "b",
-   "explicacion": "",
+   "explicacion": "El término correcto es «vérnix caseosa». El cuadernillo oficial lo escribió con errata y se mantiene tal cual.",
    "fuente": {
     "tipo": "examen",
     "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
@@ -953,7 +1063,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 34 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 34 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "El término correcto es «vérnix caseosa». El cuadernillo oficial lo escribió con errata y se mantiene tal cual."
+   }
   },
   {
    "id": "scs-2024-035",
@@ -994,7 +1109,7 @@
     "d": "100/120 latidos por minuto."
    },
    "correcta": "a",
-   "explicacion": "",
+   "explicacion": "En este examen la respuesta válida fue 100-160 latidos por minuto. En el examen de 2026 el tribunal dio como correcta 120-160, que es el rango que recogen los manuales actuales para el recién nacido sano en reposo.",
    "fuente": {
     "tipo": "examen",
     "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
@@ -1009,7 +1124,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 36 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 36 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "En este examen la respuesta válida fue 100-160 latidos por minuto. En el examen de 2026 el tribunal dio como correcta 120-160, que es el rango que recogen los manuales actuales para el recién nacido sano en reposo."
+   }
   },
   {
    "id": "scs-2024-037",
@@ -2114,7 +2234,7 @@
     "d": "No hay diferencia en que pueda o no hablar."
    },
    "correcta": "c",
-   "explicacion": "",
+   "explicacion": "Las recomendaciones actuales de reanimación indican primero animar a toser si la tos es eficaz. Si la tos deja de ser eficaz y la persona sigue consciente, se alternan cinco golpes en la espalda y cinco compresiones abdominales.",
    "fuente": {
     "tipo": "examen",
     "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
@@ -2129,7 +2249,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 76 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 76 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "Las recomendaciones actuales de reanimación indican primero animar a toser si la tos es eficaz. Si la tos deja de ser eficaz y la persona sigue consciente, se alternan cinco golpes en la espalda y cinco compresiones abdominales."
+   }
   },
   {
    "id": "scs-2024-077",
