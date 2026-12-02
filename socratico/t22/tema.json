@@ -8,10 +8,6 @@
  "tono": "Socrático y pedagógico: tú, frases cortas, sin elogios de relleno. Cada paso pregunta en vez de afirmar; si se falla, da una pista que es otra pregunta y deja intentarlo otra vez; al cerrar, explica el porqué. Reconoce que el error es razonable antes de corregirlo.",
  "nota_fuentes": "No hay norma ni guía pública que cubra este tema. Todo el contenido es propio, escrito para ser coherente con las plantillas oficiales del SCS y pendiente de comprobar con Técnicas básicas de enfermería (McGraw-Hill), de la bibliografía oficial. El sondaje nasogástrico (sondaje digestivo) se trata en el tema 23.",
  "por_verificar": [
-  "Tiempo de retención del enema de limpieza: aquí se dice 5-15 minutos (lo que pueda el paciente); el libro puede dar 5-10 o 10-15.",
-  "Retención de los enemas oleosos y medicamentosos: aquí, 30 minutos o más.",
-  "Volumen (500-1000 ml en adulto), temperatura (unos 37-40 °C) y altura del irrigador (unos 30-50 cm sobre el ano) del enema de limpieza: no se usan en preguntas, comprobar si el libro da otras cifras antes de añadirlas.",
-  "Longitud de inserción de la sonda rectal en el adulto: aquí 7-10 cm (pregunta t22-p013 y escalera de t22-sonda-rectal-forzar).",
   "Margen de recorte del disco de ostomía: aquí 2-3 mm (pregunta t22-p015; la oficial SCS 2026-086 da por incorrecto 4-5 cm).",
   "Proporción de agua en las heces (aquí, alrededor del 75 %).",
   "Clasificación de complicaciones precoces (edema, hemorragia, hematoma, necrosis, retracción, dehiscencia, infección) y tardías (hernia, prolapso, estenosis, retracción, dermatitis) del estoma: la retracción puede aparecer en las dos.",
@@ -174,8 +170,11 @@
      "pista": "¿Qué enema necesita tiempo para ablandar o absorberse?",
      "tras": "Los de retención (oleoso, medicamentoso) necesitan tiempo dentro. El de limpieza busca lo contrario: salir pronto con las heces.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: administración de enemas",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/preparacion-y-administracion-de-tratamiento/administracion-de-enemas/"
      }
     },
     {
@@ -185,8 +184,11 @@
      "pista": "¿Qué hace el intestino cuando se llena de líquido de golpe?",
      "tras": "La distensión dispara el reflejo de defecar. No hace falta aguantar media hora.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: administración de enemas",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/preparacion-y-administracion-de-tratamiento/administracion-de-enemas/"
      }
     },
     {
@@ -201,18 +203,24 @@
      "pista": "Si actúa por distensión y en pocos minutos, ¿cuál de las cifras es la más corta y razonable?",
      "tras": "Unos minutos, lo que se pueda (de 5 a 15). Media hora o más es cosa de los enemas de retención.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: administración de enemas",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/preparacion-y-administracion-de-tratamiento/administracion-de-enemas/"
      }
     }
    ],
    "leccion": {
-    "texto": "Hay enemas evacuadores (de limpieza), que actúan en pocos minutos porque distienden el colon y provocan la defecación, y enemas de retención (oleosos, medicamentosos), que deben quedarse dentro el tiempo que se indique, a menudo 30 minutos o más.",
+    "texto": "Hay enemas evacuadores (de limpieza), que se retienen unos 5-10 minutos y actúan porque distienden el colon y provocan la defecación, y enemas de retención (oleosos, medicamentosos), que deben quedarse dentro el tiempo que se indique, a menudo 30 minutos o más.",
     "truco": "Limpieza: minutos. Retención: media hora o más.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: administración de enemas",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/preparacion-y-administracion-de-tratamiento/administracion-de-enemas/"
      }
     ]
    }
@@ -1123,8 +1131,11 @@
      "pista": "La pared del recto es fina. ¿Qué le hace un tubo empujado con fuerza?",
      "tras": "Forzar puede romper la mucosa o perforar. Ante resistencia, se para.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: administración de enemas",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/preparacion-y-administracion-de-tratamiento/administracion-de-enemas/"
      }
     },
     {
@@ -1139,8 +1150,11 @@
      "pista": "El recto mide unos 12-15 cm. ¿Qué cifra deja la punta dentro del recto sin forzar?",
      "tras": "Basta con unos centímetros, lubricada y pidiendo al paciente que respire hondo.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: administración de enemas",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/preparacion-y-administracion-de-tratamiento/administracion-de-enemas/"
      }
     }
    ],
@@ -1149,8 +1163,11 @@
     "truco": "Lubricada, suave y sin forzar.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: administración de enemas",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/preparacion-y-administracion-de-tratamiento/administracion-de-enemas/"
      }
     ]
    }
@@ -1859,5 +1876,6 @@
    },
    "cierre": "Cada muestra tiene su preparación: aquí, la higiene se deja para después."
   }
- ]
+ ],
+ "verificado": "Ver socratico/VERIFICACION.md (comprobación con fuentes públicas del 2026-12-02)."
 }

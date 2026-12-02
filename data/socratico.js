@@ -54,6 +54,114 @@ window.SOCRATICO = Object.assign(window.SOCRATICO || {}, { temas: {
    }
   ]
  },
+ "2": {
+  "titulo": "Ley 14/1986, General de Sanidad",
+  "fichero": "data/socratico/t02.js",
+  "subdestrezas": [
+   {
+    "id": "t2-objeto",
+    "nombre": "Objeto, titulares y carácter básico de la ley",
+    "objetivo": "Decir qué artículo de la Constitución desarrolla la ley (43), quién es titular del derecho y qué significa que sea norma básica del 149.1.16, con su excepción de derecho supletorio. Cayó en 2023 y 2026.",
+    "preguntas": 6
+   },
+   {
+    "id": "t2-principios",
+    "nombre": "Principios generales del sistema de salud",
+    "objetivo": "Saber hacia dónde se orienta el sistema (promoción y prevención, art. 3), a quién llega y con qué principios funciona (art. 7).",
+    "preguntas": 4
+   },
+   {
+    "id": "t2-derechos",
+    "nombre": "Derechos y obligaciones de los ciudadanos",
+    "objetivo": "Distinguir los derechos del artículo 10 de las tres obligaciones del 11, y saber cómo se elige médico y cuándo se accede al especialista.",
+    "preguntas": 5
+   },
+   {
+    "id": "t2-actuaciones",
+    "nombre": "Actuaciones sanitarias del sistema",
+    "objetivo": "Reconocer las actuaciones del artículo 18: educación sanitaria, atención primaria integral, especializada con domicilio y rehabilitación, salud laboral y mental.",
+    "preguntas": 4
+   },
+   {
+    "id": "t2-sns",
+    "nombre": "Sistema Nacional de Salud y Servicios de Salud",
+    "objetivo": "Definir el Sistema Nacional de Salud (art. 44), sus características (46) y saber que en cada comunidad hay un Servicio de Salud (50) con su Consejo y su Plan de Salud.",
+    "preguntas": 4
+   },
+   {
+    "id": "t2-areas",
+    "nombre": "Áreas de Salud y sus órganos",
+    "objetivo": "Dar la población de un Área (200.000 a 250.000, al menos una por provincia) y distinguir sus órganos de participación, dirección y gestión, con sus porcentajes.",
+    "preguntas": 4
+   },
+   {
+    "id": "t2-zonas",
+    "nombre": "Zonas básicas, centros de salud y hospitales",
+    "objetivo": "Distinguir los criterios para delimitar una zona básica (62.2) de los factores de un Área (56.4), y saber qué es el centro de salud y qué hospital tiene cada Área. Cayó en 2023.",
+    "preguntas": 4
+   },
+   {
+    "id": "t2-coordinacion",
+    "nombre": "Coordinación, planes de salud y financiación",
+    "objetivo": "Saber quién coordina (el Estado), qué es el Plan Integrado de Salud y con qué se financia la asistencia.",
+    "preguntas": 3
+   }
+  ]
+ },
+ "3": {
+  "titulo": "Ley de Cantabria 7/2002, de Ordenación Sanitaria de Cantabria",
+  "fichero": "data/socratico/t03.js",
+  "subdestrezas": [
+   {
+    "id": "t3-principios",
+    "nombre": "Objeto, titulares y principios rectores",
+    "objetivo": "Saber a quién se aplica la ley (residentes en Cantabria; urgencias para todos), quién es el eje del sistema (el ciudadano, art. 4) y reconocer sus principios rectores. El art. 4 cayó en 2024.",
+    "preguntas": 4
+   },
+   {
+    "id": "t3-sistema",
+    "nombre": "Sistema Autonómico y Sistema Sanitario Público",
+    "objetivo": "Distinguir el Sistema Autonómico de Salud (público + privado, art. 5) del Sistema Sanitario Público de Cantabria (6 y 8), y saber qué hace el SCS y qué la Consejería. El art. 5 cayó en 2024.",
+    "preguntas": 4
+   },
+   {
+    "id": "t3-territorial",
+    "nombre": "Áreas de Salud, Área Única y Zonas Básicas",
+    "objetivo": "Decir cómo se llaman las demarcaciones (Áreas de Salud), quién aprueba el Mapa (decreto del Gobierno), cuándo Cantabria es Área Única y qué es la Zona Básica. El art. 9 cayó en 2024 (dos veces) y 2026.",
+    "preguntas": 7
+   },
+   {
+    "id": "t3-niveles",
+    "nombre": "Atención primaria y especializada",
+    "objetivo": "Saber dónde y cómo se presta la atención primaria (12) y la especializada (13). El art. 12 cayó en 2023.",
+    "preguntas": 4
+   },
+   {
+    "id": "t3-derechos",
+    "nombre": "Derechos: intimidad, libre elección e investigación",
+    "objetivo": "Reconocer qué incluye el derecho a la intimidad (36), los límites de la libre elección (28) y qué exige usar los datos en investigación (38). El art. 36 cayó en 2026.",
+    "preguntas": 6
+   },
+   {
+    "id": "t3-autonomia",
+    "nombre": "Consentimiento informado y voluntades previas",
+    "objetivo": "Saber cuándo el consentimiento va por escrito, cuándo no hace falta y cómo se otorgan y valen las voluntades previas (34). El art. 34 cayó en 2023.",
+    "preguntas": 5
+   },
+   {
+    "id": "t3-deberes",
+    "nombre": "Deberes de los ciudadanos y el alta",
+    "objetivo": "Enumerar los deberes (43 a 50) y los tres casos en que hay que aceptar el alta. El art. 50 cayó en 2023.",
+    "preguntas": 5
+   },
+   {
+    "id": "t3-participacion",
+    "nombre": "Participación y garantías",
+    "objetivo": "Distinguir el Consejo Asesor de Salud de Cantabria, los Consejos de Salud de Área y la unidad de atención al usuario.",
+    "preguntas": 2
+   }
+  ]
+ },
  "6": {
   "titulo": "Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres",
   "fichero": "data/socratico/t06.js",
@@ -362,7 +470,7 @@ window.SOCRATICO = Object.assign(window.SOCRATICO || {}, { temas: {
     "id": "t13-concepto",
     "nombre": "Qué es un residuo sanitario y cómo se clasifica",
     "objetivo": "Definir residuo sanitario y colocar cualquier residuo del hospital en su grupo: no peligroso (asimilable a urbano) o peligroso (biosanitario especial, citotóxico, químico, radiactivo).",
-    "preguntas": 6
+    "preguntas": 7
    },
    {
     "id": "t13-envases",

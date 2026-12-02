@@ -12,15 +12,25 @@ window.BANCO = {
    "ref": "BOE-A-1982-635",
    "ultima_actualizacion": "2021-03-25"
   },
+  "LGS": {
+   "nombre": "Ley 14/1986, General de Sanidad",
+   "ref": "BOE-A-1986-10499",
+   "ultima_actualizacion": "2023-04-12"
+  },
+  "LOSCAN": {
+   "nombre": "Ley de Cantabria 7/2002, de Ordenación Sanitaria",
+   "ref": "BOE-A-2003-323",
+   "ultima_actualizacion": "2026-12-02"
+  },
   "LOI": {
    "nombre": "LO 3/2007, para la igualdad efectiva de mujeres y hombres",
    "ref": "BOE-A-2007-6115",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   },
   "LPRL": {
    "nombre": "Ley 31/1995, de Prevención de Riesgos Laborales",
    "ref": "BOE-A-1995-24292",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   },
   "AMSL": {
    "nombre": "Acuerdo Marco de salud laboral del Servicio Cántabro de Salud",
@@ -30,52 +40,62 @@ window.BANCO = {
   "LOVG": {
    "nombre": "LO 1/2004, de Medidas de Protección Integral contra la Violencia de Género",
    "ref": "BOE-A-2004-21760",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   },
   "LVMCAN": {
    "nombre": "Ley de Cantabria 1/2004, integral para la prevención de la violencia contra las mujeres",
-   "ref": "pendiente",
-   "ultima_actualizacion": "pendiente"
+   "ref": "BOE-A-2004-7685",
+   "ultima_actualizacion": "2026-12-02"
   },
   "LGSS": {
    "nombre": "Texto refundido de la Ley General de la Seguridad Social (RDL 8/2015)",
    "ref": "BOE-A-2015-11724",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   },
   "RDMMC": {
    "nombre": "RD 487/1997, manipulación manual de cargas",
    "ref": "BOE-A-1997-8670",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   },
   "RDAB": {
    "nombre": "RD 664/1997, agentes biológicos",
-   "ref": "BOE-A-1997-11145",
-   "ultima_actualizacion": "pendiente"
+   "ref": "BOE-A-1997-11144",
+   "ultima_actualizacion": "2026-12-02"
   },
   "RDLT": {
    "nombre": "RD 486/1997, lugares de trabajo",
    "ref": "BOE-A-1997-8669",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
+  },
+  "RDPR": {
+   "nombre": "RD 1029/2022, protección frente a las radiaciones ionizantes",
+   "ref": "BOE-A-2022-21682",
+   "ultima_actualizacion": "2026-12-02"
   },
   "CP": {
    "nombre": "Código Penal (LO 10/1995)",
    "ref": "BOE-A-1995-25444",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   },
   "LAP": {
    "nombre": "Ley 41/2002, de autonomía del paciente",
    "ref": "BOE-A-2002-22188",
-   "ultima_actualizacion": "2023-03-01"
+   "ultima_actualizacion": "2026-12-02"
   },
   "LCC": {
    "nombre": "Ley 16/2003, de cohesión y calidad del Sistema Nacional de Salud",
    "ref": "BOE-A-2003-10715",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
+  },
+  "RDTS": {
+   "nombre": "RD 183/2004, tarjeta sanitaria individual",
+   "ref": "BOE-A-2004-2591",
+   "ultima_actualizacion": "2026-12-02"
   },
   "LRSC": {
    "nombre": "Ley 7/2022, de residuos y suelos contaminados",
    "ref": "BOE-A-2022-5809",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   }
  },
  "normas": {
@@ -91,7 +111,6 @@ window.BANCO = {
   "LPRL": "Ley 31/1995, de Prevención de Riesgos Laborales",
   "AMSL": "Acuerdo Marco de salud laboral del Servicio Cántabro de Salud",
   "LAP": "Ley 41/2002, de autonomía del paciente",
-  "LVGCAN": "Ley de Cantabria 13/2007, contra la violencia de género",
   "LOVG": "LO 1/2004, de Medidas de Protección Integral contra la Violencia de Género",
   "LVMCAN": "Ley de Cantabria 1/2004, integral para la prevención de la violencia contra las mujeres",
   "LGSS": "Texto refundido de la Ley General de la Seguridad Social (RDL 8/2015)",
@@ -100,7 +119,9 @@ window.BANCO = {
   "RDLT": "RD 486/1997, lugares de trabajo",
   "CP": "Código Penal (LO 10/1995)",
   "LCC": "Ley 16/2003, de cohesión y calidad del Sistema Nacional de Salud",
-  "LRSC": "Ley 7/2022, de residuos y suelos contaminados"
+  "LRSC": "Ley 7/2022, de residuos y suelos contaminados",
+  "RDTS": "RD 183/2004, tarjeta sanitaria individual",
+  "RDPR": "RD 1029/2022, protección frente a las radiaciones ionizantes"
  },
  "examenes": {
   "scs-2023": {
@@ -280,6 +301,12 @@ window.BANCO = {
     "numero": 5,
     "reserva": false
    },
+   "subdestreza": "t2-objeto",
+   "ideas": {
+    "b": "t2-basica-solo-algunas",
+    "c": "t2-supletorio-al-reves",
+    "d": "t2-basica-148"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -310,6 +337,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 6,
     "reserva": false
+   },
+   "subdestreza": "t2-derechos",
+   "ideas": {
+    "a": "t2-obligaciones-lista",
+    "b": "t2-obligaciones-lista",
+    "d": "t2-obligaciones-lista"
    },
    "vigencia": {
     "estado": "vigente",
@@ -342,6 +375,12 @@ window.BANCO = {
     "numero": 7,
     "reserva": false
    },
+   "subdestreza": "t2-sns",
+   "ideas": {
+    "a": "t2-servicio-por-provincia",
+    "b": "t2-servicio-por-provincia",
+    "c": "t2-ccaa-sin-servicio"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -372,6 +411,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 8,
     "reserva": false
+   },
+   "subdestreza": "t2-zonas",
+   "ideas": {
+    "a": "t2-criterios-area-vs-zona",
+    "b": "t2-criterios-area-vs-zona",
+    "d": "t2-criterios-area-vs-zona"
    },
    "vigencia": {
     "estado": "vigente",
@@ -461,6 +506,12 @@ window.BANCO = {
     "numero": 11,
     "reserva": false
    },
+   "subdestreza": "t3-niveles",
+   "ideas": {
+    "a": "t3-ap-solo-asistencia",
+    "c": "t3-ap-en-hospital",
+    "d": "t3-ap-solo-asistencia"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -492,6 +543,12 @@ window.BANCO = {
     "numero": 12,
     "reserva": false
    },
+   "subdestreza": "t3-deberes",
+   "ideas": {
+    "a": "t3-alta-a-criterio-gestion",
+    "c": "t3-alta-empeora",
+    "d": "t3-alta-a-criterio-gestion"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -522,6 +579,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 13,
     "reserva": false
+   },
+   "subdestreza": "t3-autonomia",
+   "ideas": {
+    "b": "t3-voluntades-sin-limites",
+    "c": "t3-voluntades-fuera-historia",
+    "d": "t3-voluntades-sin-limites"
    },
    "vigencia": {
     "estado": "vigente",
@@ -1433,6 +1496,45 @@ window.BANCO = {
     "a": "t13-envase-no-hermetico",
     "b": "t13-cierre-dificil",
     "c": "t13-opaco-biodegradable"
+   },
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "El Decreto 68/2010 de Cantabria (art. 8) sí exige que las bolsas y recipientes de residuos de riesgo sean opacos, además de un solo uso, estancos, resistentes y con cierre hermético. Lo que no exige es que sean «no biodegradables», y por eso la opción completa no es correcta.",
+    "norma": "Decreto 68/2010 de Cantabria"
+   }
+  },
+  {
+   "id": "scs-2023-043",
+   "tema": "",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Según el plan de residuos de Cantabria 2017/2023, ¿en cuántos grupos se clasifican los residuos sanitarios?",
+   "opciones": {
+    "a": "I grupo.",
+    "b": "II grupos.",
+    "c": "III grupos.",
+    "d": "IV grupos."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/348/1681382631-PLANTILLA%20TCAE.pdf"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "oficial": {
+    "examen": "scs-2023",
+    "numero": 43,
+    "reserva": false
+   },
+   "subdestreza": "t13-concepto",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "El enunciado cita el Plan de Residuos de Cantabria 2017-2023, que ya ha caducado, pero la respuesta sigue valiendo: el Decreto 68/2010, vigente, clasifica los residuos sanitarios en dos grupos (Grupo I, específicos sin riesgo, y Grupo II, específicos de riesgo).",
+    "norma": "Decreto 68/2010 de Cantabria, art. 3"
    }
   },
   {
@@ -2092,6 +2194,11 @@ window.BANCO = {
    "subdestreza": "t17-zonas",
    "ideas": {
     "c": "t17-bastoncillo-dentro"
+   },
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "La plantilla da la limpieza del ángulo externo al lagrimal. Los manuales de procedimientos consultados (H. U. Virgen del Rocío, higiene de ojos) y la plantilla del SCS de 2026 (pregunta 146) dicen lo contrario: del ángulo interno hacia el externo, con una gasa para cada ojo. Se conserva la respuesta oficial, pero conviene aprender el sentido interno-externo."
    }
   },
   {
@@ -5162,6 +5269,12 @@ window.BANCO = {
     "numero": 7,
     "reserva": false
    },
+   "subdestreza": "t3-principios",
+   "ideas": {
+    "a": "t3-eje-profesionales",
+    "b": "t3-eje-profesionales",
+    "c": "t3-eje-profesionales"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -5192,6 +5305,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 8,
     "reserva": false
+   },
+   "subdestreza": "t3-sistema",
+   "ideas": {
+    "b": "t3-autonomico-solo-publico",
+    "c": "t3-autonomico-solo-publico",
+    "d": "t3-sistema-nacional"
    },
    "vigencia": {
     "estado": "vigente",
@@ -5224,6 +5343,12 @@ window.BANCO = {
     "numero": 9,
     "reserva": false
    },
+   "subdestreza": "t3-territorial",
+   "ideas": {
+    "b": "t3-demarcacion-zona",
+    "c": "t3-area-unica-prohibida",
+    "d": "t3-demarcacion-zona"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -5254,6 +5379,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 10,
     "reserva": false
+   },
+   "subdestreza": "t3-territorial",
+   "ideas": {
+    "b": "t3-demarcacion-zona",
+    "c": "t3-zona-especializada",
+    "d": "t3-consejo-area-decide"
    },
    "vigencia": {
     "estado": "vigente",
@@ -7435,6 +7566,11 @@ window.BANCO = {
     "a": "t26-ovace-rcp-ya",
     "c": "t26-ovace-rcp-ya",
     "d": "t26-ovace-remedios"
+   },
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "Las guías ERC 2025 de primeros auxilios empiezan por animar a toser y, si la tos no es eficaz, por hasta 5 golpes en la espalda; las compresiones abdominales (Heimlich) van después, alternando 5 y 5."
    }
   },
   {
@@ -8344,7 +8480,12 @@ window.BANCO = {
     "numero": 8,
     "reserva": true
    },
-   "subdestreza": "t26-rcp"
+   "subdestreza": "t26-rcp",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "La opción que habla de «ausencia de respiración y pulso» está desfasada: las guías ERC 2025 piden empezar la RCP si la persona no responde y no respira con normalidad, sin buscar el pulso. La respuesta marcada como incorrecta por la plantilla sigue siendo la misma."
+   }
   },
   {
    "id": "scs-2024-r09",
@@ -8599,6 +8740,12 @@ window.BANCO = {
     "numero": 6,
     "reserva": false
    },
+   "subdestreza": "t2-principios",
+   "ideas": {
+    "a": "t2-prioridad-curar",
+    "c": "t2-prioridad-curar",
+    "d": "t2-prioridad-curar"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -8629,6 +8776,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 7,
     "reserva": false
+   },
+   "subdestreza": "t2-objeto",
+   "ideas": {
+    "a": "t2-articulo-ce-vecino",
+    "b": "t2-articulo-ce-vecino",
+    "c": "t2-articulo-ce-vecino"
    },
    "vigencia": {
     "estado": "vigente",
@@ -8661,6 +8814,12 @@ window.BANCO = {
     "numero": 8,
     "reserva": false
    },
+   "subdestreza": "t3-territorial",
+   "ideas": {
+    "a": "t3-demarcacion-zona",
+    "b": "t3-mapa-por-orden",
+    "c": "t3-area-unica-prohibida"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -8691,6 +8850,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 9,
     "reserva": false
+   },
+   "subdestreza": "t3-derechos",
+   "ideas": {
+    "b": "t3-intimidad-familia-restringida",
+    "c": "t3-intimidad-limitar-quien",
+    "d": "t3-intimidad-limitar-quien"
    },
    "vigencia": {
     "estado": "vigente",
@@ -9807,6 +9972,11 @@ window.BANCO = {
    "ideas": {
     "a": "t16-aislamiento-esteril",
     "b": "t16-aislamiento-por-gravedad"
+   },
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "La mascarilla quirúrgica del personal corresponde al aislamiento respiratorio clásico, por gotas. En las enfermedades de transmisión aérea, como la tuberculosis pulmonar, los CDC piden al personal protección respiratoria N95 (equivale a FFP2) y reservan la quirúrgica para el paciente cuando sale de la habitación."
    }
   },
   {
@@ -14714,6 +14884,2190 @@ window.BANCO = {
    }
   },
   {
+   "id": "t2-p001",
+   "tema": "objeto",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "La Ley 14/1986, General de Sanidad, regula las acciones que permiten hacer efectivo el derecho a la protección de la salud reconocido en:",
+   "opciones": {
+    "a": "El artículo 43 y concordantes de la Constitución.",
+    "b": "El artículo 45 y concordantes de la Constitución.",
+    "c": "El artículo 41 y concordantes de la Constitución.",
+    "d": "El artículo 149.1.16 de la Constitución, exclusivamente."
+   },
+   "correcta": "a",
+   "explicacion": "Artículo 1.1: derecho reconocido en el artículo 43 y concordantes.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "1.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#auno",
+    "cita": "La presente Ley tiene por objeto la regulación general de todas las acciones que permitan hacer efectivo el derecho a la protección de la salud reconocido en el artículo 43 y concordantes de la Constitución."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-objeto",
+   "ideas": {
+    "b": "t2-articulo-ce-vecino",
+    "c": "t2-articulo-ce-vecino",
+    "d": "t2-basica-148"
+   },
+   "leccion": {
+    "porque": "El 1.1 dice que la ley hace efectivo el derecho a la protección de la salud «reconocido en el artículo 43 y concordantes de la Constitución».",
+    "descartes": {
+     "b": "El 45 es el derecho a un medio ambiente adecuado.",
+     "c": "El 41 es el régimen público de Seguridad Social.",
+     "d": "El 149.1.16 es la competencia del Estado en la que se apoya el carácter básico (art. 2.1), no el derecho que desarrolla."
+    },
+    "truco": "El 43 es la salud; el 149.1.16, la competencia."
+   }
+  },
+  {
+   "id": "t2-p002",
+   "tema": "objeto",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 2.1 de la Ley General de Sanidad, los artículos 57 a 69:",
+   "opciones": {
+    "a": "Constituirán derecho supletorio en las comunidades autónomas que hayan dictado normas aplicables a esa materia.",
+    "b": "No se aplican en ninguna comunidad autónoma.",
+    "c": "Son los únicos artículos de la ley que se aplican a las comunidades autónomas.",
+    "d": "Solo se aplican en las comunidades que no tienen Estatuto de Autonomía."
+   },
+   "correcta": "a",
+   "explicacion": "Son derecho supletorio donde la comunidad haya regulado esa materia.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "2.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#ados",
+    "cita": "que constituirán derecho supletorio en aquellas Comunidades Autónomas que hayan dictado normas aplicables a la materia que en dichos preceptos se regula."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-objeto",
+   "ideas": {
+    "b": "t2-supletorio-al-reves",
+    "c": "t2-supletorio-al-reves",
+    "d": "t2-basica-solo-algunas"
+   },
+   "leccion": {
+    "porque": "El 2.1 exceptúa de la aplicación general los artículos 31.1 b) y c) y 57 a 69, que son derecho supletorio en las comunidades que hayan dictado normas sobre esa materia.",
+    "descartes": {
+     "b": "Sí se aplican: como derecho supletorio donde haya norma autonómica y directamente donde no la haya.",
+     "c": "La ley entera es básica y se aplica en todo el Estado; esos artículos son la excepción, no lo único que se aplica.",
+     "d": "Todas las comunidades tienen Estatuto; el criterio es si han dictado normas sobre esa materia."
+    },
+    "truco": "Supletorio = de repuesto."
+   }
+  },
+  {
+   "id": "t2-p003",
+   "tema": "objeto",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Son titulares del derecho a la protección de la salud y a la atención sanitaria, según el artículo 1.2 de la Ley General de Sanidad:",
+   "opciones": {
+    "a": "Todos los españoles y los extranjeros que tengan establecida su residencia en el territorio nacional.",
+    "b": "Solo los españoles residentes en España.",
+    "c": "Solo quienes coticen a la Seguridad Social.",
+    "d": "Todos los españoles y todos los extranjeros que se encuentren en España, aunque no residan."
+   },
+   "correcta": "a",
+   "explicacion": "Españoles y extranjeros con residencia en el territorio nacional.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "1.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#auno",
+    "cita": "Son titulares del derecho a la protección de la salud y a la atención sanitaria todos los españoles y los ciudadanos extranjeros que tengan establecida su residencia en el territorio nacional."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-objeto",
+   "ideas": {
+    "b": "t2-titulares-solo-espanoles",
+    "c": "t2-asistencia-solo-cotizantes",
+    "d": "t2-titulares-solo-espanoles"
+   },
+   "leccion": {
+    "porque": "El 1.2 hace titulares a todos los españoles y a los extranjeros que tengan establecida su residencia en España.",
+    "descartes": {
+     "b": "Los extranjeros residentes también son titulares.",
+     "c": "La ley no pone la cotización como requisito: la asistencia se extiende a toda la población (art. 3.2).",
+     "d": "Los extranjeros no residentes tienen el derecho según las leyes y convenios internacionales (1.3), no como titulares del 1.2."
+    },
+    "truco": "Españoles + extranjeros residentes."
+   }
+  },
+  {
+   "id": "t2-p004",
+   "tema": "objeto",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "La Ley General de Sanidad tiene la condición de norma básica en el sentido previsto en:",
+   "opciones": {
+    "a": "El artículo 149.1.16 de la Constitución.",
+    "b": "El artículo 148.1.21 de la Constitución.",
+    "c": "El artículo 43 de la Constitución, sin carácter de norma básica.",
+    "d": "El Estatuto de Autonomía de cada comunidad."
+   },
+   "correcta": "a",
+   "explicacion": "Norma básica del 149.1.16 CE.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "2.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#ados",
+    "cita": "Esta Ley tendrá la condición de norma básica en el sentido previsto en el artículo 149.1.16 de la Constitución y será de aplicación a todo el territorio del Estado"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-objeto",
+   "ideas": {
+    "b": "t2-basica-148",
+    "c": "t2-basica-148",
+    "d": "t2-basica-solo-algunas"
+   },
+   "leccion": {
+    "porque": "El 2.1 dice que la ley es norma básica en el sentido del artículo 149.1.16, que reserva al Estado las bases y la coordinación general de la sanidad.",
+    "descartes": {
+     "b": "El 148.1.21 es la sanidad e higiene que pueden asumir las comunidades, no las bases del Estado.",
+     "c": "El 43 es el derecho que desarrolla; su carácter básico viene del 149.1.16.",
+     "d": "Los Estatutos atribuyen competencias de desarrollo a las comunidades (2.2); el carácter básico viene de la Constitución."
+    },
+    "truco": "Bases = 149."
+   }
+  },
+  {
+   "id": "t2-p005",
+   "tema": "principios",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 3 de la Ley General de Sanidad, los medios y actuaciones del sistema sanitario estarán orientados prioritariamente:",
+   "opciones": {
+    "a": "A la promoción de la salud y a la prevención de las enfermedades.",
+    "b": "A la curación de las enfermedades y la recuperación funcional.",
+    "c": "A la asistencia hospitalaria y de urgencias.",
+    "d": "A la investigación biomédica."
+   },
+   "correcta": "a",
+   "explicacion": "Promoción y prevención (3.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "3.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#atres",
+    "cita": "Los medios y actuaciones del sistema sanitario estarán orientados prioritariamente a la promoción de la salud y a la prevención de las enfermedades."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-principios",
+   "ideas": {
+    "b": "t2-prioridad-curar",
+    "c": "t2-prioridad-curar",
+    "d": "t2-prioridad-curar"
+   },
+   "leccion": {
+    "porque": "El 3.1 orienta prioritariamente los medios y actuaciones a la promoción de la salud y a la prevención de las enfermedades.",
+    "descartes": {
+     "b": "La curación está garantizada, pero no es la orientación prioritaria: el 6 pide prevenir «y no sólo» curar.",
+     "c": "La asistencia hospitalaria es una parte de la especializada (18.3), no la prioridad del sistema.",
+     "d": "La investigación se fomenta (18.15), pero no es la orientación prioritaria del 3.1."
+    },
+    "truco": "Artículo 3: primero que no enfermes."
+   }
+  },
+  {
+   "id": "t2-p006",
+   "tema": "principios",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Los servicios del sistema de salud adecuarán su organización y funcionamiento, según el artículo 7 de la Ley General de Sanidad, a los principios de:",
+   "opciones": {
+    "a": "Eficacia, celeridad, economía y flexibilidad.",
+    "b": "Universalidad, gratuidad y equidad.",
+    "c": "Jerarquía, descentralización y desconcentración.",
+    "d": "Eficacia, gratuidad, igualdad y flexibilidad."
+   },
+   "correcta": "a",
+   "explicacion": "Eficacia, celeridad, economía y flexibilidad.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "7",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#asiete",
+    "cita": "adecuarán su organización y funcionamiento a los principios de eficacia, celeridad, economía y flexibilidad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-principios",
+   "ideas": {
+    "b": "t2-principios-funcionamiento",
+    "c": "t2-principios-funcionamiento",
+    "d": "t2-principios-funcionamiento"
+   },
+   "leccion": {
+    "porque": "El 7 cita cuatro principios de funcionamiento: eficacia, celeridad, economía y flexibilidad.",
+    "descartes": {
+     "b": "No es la lista del 7. La extensión a toda la población y la igualdad efectiva están en el 3.",
+     "c": "Son principios generales de la Administración, no los del artículo 7.",
+     "d": "Mezcla dos palabras ajenas: ni gratuidad ni igualdad están en el 7."
+    },
+    "truco": "«ECEF»."
+   }
+  },
+  {
+   "id": "t2-p007",
+   "tema": "principios",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 3.2 de la Ley General de Sanidad, la asistencia sanitaria pública:",
+   "opciones": {
+    "a": "Se extenderá a toda la población española, con acceso y prestaciones en condiciones de igualdad efectiva.",
+    "b": "Se extenderá a quienes coticen a la Seguridad Social y a sus beneficiarios.",
+    "c": "Se orientará prioritariamente a la curación.",
+    "d": "Funcionará según los principios de eficacia, gratuidad y equidad."
+   },
+   "correcta": "a",
+   "explicacion": "Toda la población, igualdad efectiva.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "3.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#atres",
+    "cita": "La asistencia sanitaria pública se extenderá a toda la población española. El acceso y las prestaciones sanitarias se realizarán en condiciones de igualdad efectiva."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-principios",
+   "ideas": {
+    "b": "t2-asistencia-solo-cotizantes",
+    "c": "t2-prioridad-curar",
+    "d": "t2-principios-funcionamiento"
+   },
+   "leccion": {
+    "porque": "El 3.2 extiende la asistencia pública a toda la población española, con acceso y prestaciones en igualdad efectiva.",
+    "descartes": {
+     "b": "No hay requisito de cotizar: la asistencia es para toda la población.",
+     "c": "La orientación prioritaria es promoción y prevención (3.1).",
+     "d": "Los principios de funcionamiento (art. 7) son eficacia, celeridad, economía y flexibilidad."
+    },
+    "truco": "Toda la población, igualdad efectiva."
+   }
+  },
+  {
+   "id": "t2-p008",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 11 de la Ley General de Sanidad, NO es una obligación de los ciudadanos con las instituciones del sistema sanitario:",
+   "opciones": {
+    "a": "Pedir cita con antelación mínima de una semana para ir al especialista.",
+    "b": "Cumplir las prescripciones generales de naturaleza sanitaria comunes a toda la población.",
+    "c": "Cuidar las instalaciones y colaborar en el mantenimiento de la habitabilidad de las instituciones sanitarias.",
+    "d": "Responsabilizarse del uso adecuado de las prestaciones ofrecidas por el sistema sanitario."
+   },
+   "correcta": "a",
+   "explicacion": "La única que no está en el 11 es la de la cita.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "11",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#aonce",
+    "cita": "Serán obligaciones de los ciudadanos con las instituciones y organismos del sistema sanitario:"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-derechos",
+   "ideas": {
+    "b": "t2-obligaciones-lista",
+    "c": "t2-obligaciones-lista",
+    "d": "t2-obligaciones-lista"
+   },
+   "leccion": {
+    "porque": "El 11 tiene tres obligaciones: cumplir las prescripciones, cuidar las instalaciones y usar bien las prestaciones. La de la cita no existe.",
+    "descartes": {
+     "b": "Es la primera obligación del 11.",
+     "c": "Es la segunda obligación del 11.",
+     "d": "Es la tercera obligación del 11, que incluye la baja laboral y la incapacidad permanente."
+    },
+    "truco": "Cumplir, cuidar, usar bien."
+   }
+  },
+  {
+   "id": "t2-p009",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 10.12 de la Ley General de Sanidad, quien utilice las vías de reclamación o de sugerencias:",
+   "opciones": {
+    "a": "Deberá recibir respuesta por escrito en los plazos que reglamentariamente se establezcan.",
+    "b": "Recibirá respuesta verbal del responsable del centro.",
+    "c": "Solo recibirá respuesta si se trata de una reclamación, no de una sugerencia.",
+    "d": "Solo podrá reclamar ante los tribunales."
+   },
+   "correcta": "a",
+   "explicacion": "Respuesta por escrito en los dos casos.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "10.12",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#adiez",
+    "cita": "A utilizar las vías de reclamación y de propuesta de sugerencias en los plazos previstos. En uno u otro caso deberá recibir respuesta por escrito en los plazos que reglamentariamente se establezcan."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-derechos",
+   "ideas": {
+    "b": "t2-reclamacion-verbal",
+    "c": "t2-reclamacion-verbal",
+    "d": "t2-reclamacion-verbal"
+   },
+   "leccion": {
+    "porque": "El 10.12: «En uno u otro caso deberá recibir respuesta por escrito en los plazos que reglamentariamente se establezcan».",
+    "descartes": {
+     "b": "La respuesta es por escrito.",
+     "c": "«En uno u otro caso»: reclamaciones y sugerencias tienen respuesta.",
+     "d": "El derecho es a usar las vías de reclamación del sistema, con respuesta escrita."
+    },
+    "truco": "Por escrito, siempre."
+   }
+  },
+  {
+   "id": "t2-p010",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Para que los procedimientos aplicados a un paciente se utilicen en un proyecto docente o de investigación, el artículo 10.4 de la Ley General de Sanidad exige en todo caso:",
+   "opciones": {
+    "a": "La previa autorización y por escrito del paciente y la aceptación del médico y de la Dirección del centro.",
+    "b": "Que se informe al paciente, sin necesidad de su autorización.",
+    "c": "La aceptación del médico responsable, sin más requisitos.",
+    "d": "La autorización verbal del paciente, aunque el proyecto suponga un peligro adicional para su salud."
+   },
+   "correcta": "a",
+   "explicacion": "Autorización previa y escrita del paciente + médico + Dirección.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "10.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#adiez",
+    "cita": "En todo caso será imprescindible la previa autorización y por escrito del paciente y la aceptación por parte del médico y de la Dirección del correspondiente Centro Sanitario."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-derechos",
+   "ideas": {
+    "b": "t2-docencia-sin-permiso",
+    "c": "t2-docencia-sin-permiso",
+    "d": "t2-docencia-sin-permiso"
+   },
+   "leccion": {
+    "porque": "El 10.4 exige siempre la autorización previa y por escrito del paciente y la aceptación del médico y de la Dirección del centro, y prohíbe todo peligro adicional.",
+    "descartes": {
+     "b": "Informar no basta: hace falta autorización previa y por escrito.",
+     "c": "Además del médico, la Dirección del centro y el paciente por escrito.",
+     "d": "Debe ser por escrito y en ningún caso puede comportar peligro adicional."
+    },
+    "truco": "Paciente por escrito, médico y Dirección."
+   }
+  },
+  {
+   "id": "t2-p011",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 14 de la Ley General de Sanidad, en los núcleos de población de más de 250.000 habitantes:",
+   "opciones": {
+    "a": "Se podrá elegir médico de atención primaria en el conjunto de la ciudad.",
+    "b": "Se constituirá un Servicio de Salud propio.",
+    "c": "Se podrá elegir médico entre todos los de la comunidad autónoma.",
+    "d": "Se podrá acudir directamente al hospital sin pasar por atención primaria."
+   },
+   "correcta": "a",
+   "explicacion": "Elección en toda la ciudad.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "14",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acatorce",
+    "cita": "Los poderes públicos procederán, mediante el correspondiente desarrollo normativo, a la aplicación de la facultad de elección de médico en la atención primaria del Área de Salud. En los núcleos de población de más de 250.000 habitantes se podrá elegir en el conjunto de la ciudad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-derechos",
+   "ideas": {
+    "b": "t2-servicio-por-provincia",
+    "c": "t2-eleccion-medico-ciudad",
+    "d": "t2-especializada-directa"
+   },
+   "leccion": {
+    "porque": "El 14 aplica la elección de médico en la atención primaria del Área; en ciudades de más de 250.000 habitantes, en el conjunto de la ciudad.",
+    "descartes": {
+     "b": "Servicio de Salud hay uno por comunidad (50.1), sea cual sea el tamaño de la ciudad.",
+     "c": "El marco es el Área de Salud o, en esas ciudades, la ciudad; no toda la comunidad.",
+     "d": "A la especializada se accede una vez superadas las posibilidades de la primaria (15.1)."
+    },
+    "truco": "Ciudad grande, eliges en toda la ciudad."
+   }
+  },
+  {
+   "id": "t2-p012",
+   "tema": "actuaciones",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 18.3 de la Ley General de Sanidad, la asistencia sanitaria especializada incluye:",
+   "opciones": {
+    "a": "La asistencia domiciliaria, la hospitalización y la rehabilitación.",
+    "b": "Solo la hospitalización.",
+    "c": "La hospitalización y la promoción de la salud de la comunidad, pero no la asistencia domiciliaria.",
+    "d": "Las urgencias y la educación sanitaria."
+   },
+   "correcta": "a",
+   "explicacion": "Domicilio, hospitalización y rehabilitación.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "18.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#adieciocho",
+    "cita": "La asistencia sanitaria especializada, que incluye la asistencia domiciliaria, la hospitalización y la rehabilitación."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-actuaciones",
+   "ideas": {
+    "b": "t2-especializada-sin-domicilio",
+    "c": "t2-especializada-sin-domicilio",
+    "d": "t2-educacion-sanitaria-secundaria"
+   },
+   "leccion": {
+    "porque": "El 18.3 define la especializada como la que incluye la asistencia domiciliaria, la hospitalización y la rehabilitación.",
+    "descartes": {
+     "b": "Incluye además domicilio y rehabilitación.",
+     "c": "La asistencia domiciliaria sí está; la promoción comunitaria es propia de la primaria integral (18.2).",
+     "d": "La educación sanitaria es una actuación propia (18.1), no parte de la especializada."
+    },
+    "truco": "Especializada «DHR»."
+   }
+  },
+  {
+   "id": "t2-p013",
+   "tema": "actuaciones",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "La atención primaria integral de la salud, según el artículo 18.2 de la Ley General de Sanidad, incluye:",
+   "opciones": {
+    "a": "Además de las acciones curativas y rehabilitadoras, las de promoción de la salud y prevención de la enfermedad del individuo y de la comunidad.",
+    "b": "Solo acciones curativas.",
+    "c": "Solo acciones de promoción y prevención, porque la curación es de la especializada.",
+    "d": "La hospitalización de corta estancia."
+   },
+   "correcta": "a",
+   "explicacion": "Curar, rehabilitar, promover y prevenir.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "18.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#adieciocho",
+    "cita": "La atención primaria integral de la salud, incluyendo, además de las acciones curativas y rehabilitadoras, las que tiendan a la promoción de la salud y a la prevención de la enfermedad del individuo y de la comunidad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-actuaciones",
+   "ideas": {
+    "b": "t2-ap-solo-curativa",
+    "c": "t2-ap-solo-curativa",
+    "d": "t2-especializada-sin-domicilio"
+   },
+   "leccion": {
+    "porque": "El 18.2: la atención primaria integral incluye acciones curativas y rehabilitadoras y las de promoción y prevención del individuo y de la comunidad.",
+    "descartes": {
+     "b": "Además de curar, rehabilita, promueve y previene.",
+     "c": "También cura y rehabilita: por eso es integral.",
+     "d": "La hospitalización es de la asistencia especializada (18.3)."
+    },
+    "truco": "Integral = todo."
+   }
+  },
+  {
+   "id": "t2-p014",
+   "tema": "actuaciones",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 18 de la Ley General de Sanidad, la educación sanitaria es:",
+   "opciones": {
+    "a": "Un elemento primordial para la mejora de la salud individual y comunitaria.",
+    "b": "Una actividad complementaria que se realiza cuando hay recursos.",
+    "c": "Competencia exclusiva del sistema educativo.",
+    "d": "Una función propia de la Inspección de Trabajo."
+   },
+   "correcta": "a",
+   "explicacion": "Elemento primordial (18.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "18.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#adieciocho",
+    "cita": "Adopción sistemática de acciones para la educación sanitaria como elemento primordial para la mejora de la salud individual y comunitaria"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-actuaciones",
+   "ideas": {
+    "b": "t2-educacion-sanitaria-secundaria",
+    "c": "t2-educacion-sanitaria-secundaria",
+    "d": "t2-salud-laboral-fuera"
+   },
+   "leccion": {
+    "porque": "El 18.1: adopción sistemática de acciones para la educación sanitaria como elemento primordial para la mejora de la salud individual y comunitaria.",
+    "descartes": {
+     "b": "Es sistemática y primordial, no algo que se hace si sobra.",
+     "c": "Es una actuación de las Administraciones sanitarias a través de sus Servicios de Salud.",
+     "d": "No tiene relación con la Inspección de Trabajo; es actuación del sistema sanitario."
+    },
+    "truco": "La primera del 18 es educar."
+   }
+  },
+  {
+   "id": "t2-p015",
+   "tema": "actuaciones",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "¿Cuál de las siguientes es una actuación de las Administraciones Públicas sanitarias según el artículo 18 de la Ley General de Sanidad?",
+   "opciones": {
+    "a": "La protección, promoción y mejora de la salud laboral, con especial atención al acoso sexual y al acoso por razón de sexo.",
+    "b": "La gestión de las prestaciones por desempleo.",
+    "c": "La inspección del cumplimiento de la normativa de prevención de riesgos laborales.",
+    "d": "La asistencia especializada sin asistencia domiciliaria."
+   },
+   "correcta": "a",
+   "explicacion": "Salud laboral, 18.9.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "18.9",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#adieciocho",
+    "cita": "La protección, promoción y mejora de la salud laboral, con especial atención al acoso sexual y al acoso por razón de sexo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-actuaciones",
+   "ideas": {
+    "b": "t2-salud-laboral-fuera",
+    "c": "t2-salud-laboral-fuera",
+    "d": "t2-especializada-sin-domicilio"
+   },
+   "leccion": {
+    "porque": "El 18.9 incluye la protección, promoción y mejora de la salud laboral, con especial atención al acoso sexual y al acoso por razón de sexo.",
+    "descartes": {
+     "b": "No es una actuación sanitaria.",
+     "c": "Esa vigilancia corresponde a la Inspección de Trabajo y Seguridad Social (Ley 31/1995, tema 8), no al artículo 18.",
+     "d": "La especializada incluye la asistencia domiciliaria (18.3)."
+    },
+    "truco": "El 18 llega al trabajo."
+   }
+  },
+  {
+   "id": "t2-p016",
+   "tema": "sns",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 50.1 de la Ley General de Sanidad:",
+   "opciones": {
+    "a": "En cada Comunidad Autónoma se constituirá un Servicio de Salud.",
+    "b": "En cada provincia se constituirá un Servicio de Salud.",
+    "c": "En cada Comunidad Autónoma se constituirán, como mínimo, dos Servicios de Salud.",
+    "d": "Las comunidades autónomas no constituirán Servicios de Salud propios."
+   },
+   "correcta": "a",
+   "explicacion": "Un Servicio de Salud por comunidad.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "50.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acincuenta",
+    "cita": "En cada Comunidad Autónoma se constituirá un Servicio de Salud integrado por todos los centros, servicios y establecimientos de la propia Comunidad, Diputaciones, Ayuntamientos y cualesquiera otras Administraciones territoriales intracomunitarias"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-sns",
+   "ideas": {
+    "b": "t2-servicio-por-provincia",
+    "c": "t2-servicio-por-provincia",
+    "d": "t2-ccaa-sin-servicio"
+   },
+   "leccion": {
+    "porque": "El 50.1 manda constituir un Servicio de Salud en cada comunidad, gestionado bajo su responsabilidad.",
+    "descartes": {
+     "b": "Por provincia hay al menos un Área de Salud, no un Servicio.",
+     "c": "Es uno, no dos.",
+     "d": "Las comunidades crean sus Servicios de Salud (4.2) y los gestionan (50.1)."
+    },
+    "truco": "Uno por comunidad."
+   }
+  },
+  {
+   "id": "t2-p017",
+   "tema": "sns",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "El Sistema Nacional de Salud es, según el artículo 44.2 de la Ley General de Sanidad:",
+   "opciones": {
+    "a": "El conjunto de los Servicios de Salud de la Administración del Estado y de los Servicios de Salud de las comunidades autónomas.",
+    "b": "El servicio de salud del Ministerio de Sanidad.",
+    "c": "El conjunto de los hospitales públicos y privados del país.",
+    "d": "El organismo que coordina a los Servicios de Salud de las provincias."
+   },
+   "correcta": "a",
+   "explicacion": "Conjunto de los Servicios de Salud del Estado y de las comunidades.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "44.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acuarentaycuatro",
+    "cita": "El Sistema Nacional de Salud es el conjunto de los Servicios de Salud de la Administración del Estado y de los Servicios de Salud de las Comunidades Autónomas en los términos establecidos en la presente Ley."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-sns",
+   "ideas": {
+    "b": "t2-sns-solo-estado",
+    "c": "t2-privados-lucro",
+    "d": "t2-servicio-por-provincia"
+   },
+   "leccion": {
+    "porque": "El 44.2 define el Sistema Nacional de Salud como el conjunto de los Servicios de Salud del Estado y de las comunidades autónomas.",
+    "descartes": {
+     "b": "No es solo del Estado: incluye los Servicios de Salud de las comunidades.",
+     "c": "Lo integran las estructuras y servicios públicos (44.1); los hospitales privados solo se vinculan por convenio singular.",
+     "d": "No hay Servicios de Salud provinciales: hay uno por comunidad."
+    },
+    "truco": "Nacional = suma de todos."
+   }
+  },
+  {
+   "id": "t2-p018",
+   "tema": "sns",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 50.2 de la Ley General de Sanidad, los centros dependientes de diputaciones y ayuntamientos al entrar en vigor la ley:",
+   "opciones": {
+    "a": "Pueden mantener su titularidad, con adscripción funcional al Servicio de Salud de la comunidad.",
+    "b": "Pasan a ser propiedad de la comunidad autónoma.",
+    "c": "Quedan fuera del Servicio de Salud de la comunidad.",
+    "d": "Pasan a depender orgánicamente del Ministerio."
+   },
+   "correcta": "a",
+   "explicacion": "Titularidad propia, adscripción funcional.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "50.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acincuenta",
+    "cita": "No obstante el carácter integrado del Servicio, cada Administración Territorial podrá mantener la titularidad de los centros y establecimientos dependientes de la misma, a la entrada en vigor de la presente Ley, aunque, en todo caso, con adscripción funcional al Servicio de Salud de cada Comunidad Autónoma."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-sns",
+   "ideas": {
+    "b": "t2-titularidad-se-pierde",
+    "c": "t2-titularidad-se-pierde",
+    "d": "t2-sns-solo-estado"
+   },
+   "leccion": {
+    "porque": "El 50.2 permite a cada administración territorial mantener la titularidad de sus centros, con adscripción funcional al Servicio de Salud.",
+    "descartes": {
+     "b": "No cambian de dueño: pueden mantener la titularidad.",
+     "c": "Están integrados en el Servicio de Salud (50.1), por adscripción funcional.",
+     "d": "La adscripción es al Servicio de Salud de la comunidad, no al Ministerio."
+    },
+    "truco": "Integrar no es expropiar."
+   }
+  },
+  {
+   "id": "t2-p019",
+   "tema": "areas",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Como regla general, el Área de Salud extenderá su acción a una población:",
+   "opciones": {
+    "a": "No inferior a 200.000 habitantes ni superior a 250.000.",
+    "b": "No inferior a 100.000 habitantes ni superior a 150.000.",
+    "c": "Que fije libremente cada comunidad, sin límites.",
+    "d": "De 5.000 a 25.000 habitantes, como la zona básica."
+   },
+   "correcta": "a",
+   "explicacion": "200.000 a 250.000 (56.5).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "56.5",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acincuentayseis",
+    "cita": "el Área de Salud extenderá su acción a una población no inferior a 200.000 habitantes ni superior a 250.000."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-areas",
+   "ideas": {
+    "b": "t2-area-poblacion",
+    "c": "t2-area-poblacion",
+    "d": "t2-criterios-area-vs-zona"
+   },
+   "leccion": {
+    "porque": "El 56.5 fija como regla general una población de entre 200.000 y 250.000 habitantes, con excepciones y al menos un Área por provincia.",
+    "descartes": {
+     "b": "Las cifras son 200.000 y 250.000.",
+     "c": "Hay una regla general de población, aunque admite excepciones.",
+     "d": "La ley no fija población para la zona básica: la delimita con los criterios del 62.2."
+    },
+    "truco": "Doscientos a doscientos cincuenta mil."
+   }
+  },
+  {
+   "id": "t2-p020",
+   "tema": "areas",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 57 de la Ley General de Sanidad, el órgano de gestión de las Áreas de Salud es:",
+   "opciones": {
+    "a": "El Gerente de Área.",
+    "b": "El Consejo de Salud de Área.",
+    "c": "El Consejo de Dirección de Área.",
+    "d": "El Consejo de Salud de la Comunidad Autónoma."
+   },
+   "correcta": "a",
+   "explicacion": "Gestión: el Gerente.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "57",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acincuentaysiete",
+    "cita": "De gestión: El Gerente de Área."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-areas",
+   "ideas": {
+    "b": "t2-organos-area-mezclados",
+    "c": "t2-organos-area-mezclados",
+    "d": "t2-organos-area-mezclados"
+   },
+   "leccion": {
+    "porque": "El 57 enumera: participación, Consejo de Salud de Área; dirección, Consejo de Dirección de Área; gestión, Gerente de Área.",
+    "descartes": {
+     "b": "Es el órgano de participación.",
+     "c": "Es el órgano de dirección.",
+     "d": "Es el órgano de participación de toda la comunidad (53.2), no un órgano del Área."
+    },
+    "truco": "P-D-G."
+   }
+  },
+  {
+   "id": "t2-p021",
+   "tema": "areas",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "En el Consejo de Dirección del Área de Salud, la representación de la comunidad autónoma supone:",
+   "opciones": {
+    "a": "El 60 por 100 de los miembros.",
+    "b": "El 50 por 100 de los miembros.",
+    "c": "El 40 por 100 de los miembros.",
+    "d": "El 25 por 100 de los miembros."
+   },
+   "correcta": "a",
+   "explicacion": "60 % (59.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "59.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acincuentaynueve",
+    "cita": "El Consejo de Dirección estará formado por la representación de la Comunidad Autónoma, que supondrá el 60 por 100 de los miembros de aquél"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-areas",
+   "ideas": {
+    "b": "t2-porcentajes-consejos",
+    "c": "t2-porcentajes-consejos",
+    "d": "t2-porcentajes-consejos"
+   },
+   "leccion": {
+    "porque": "El 59.2: la comunidad autónoma supone el 60 % del Consejo de Dirección; el resto son representantes de las corporaciones locales.",
+    "descartes": {
+     "b": "El 50 % es la representación ciudadana en el Consejo de Salud (58.2.a).",
+     "c": "El 40 % es el mínimo de las corporaciones locales en el órgano de dirección (56.3).",
+     "d": "El 25 % es el mínimo de los sindicatos en el Consejo de Salud (58.2.b)."
+    },
+    "truco": "Dirección 60/40; Salud 50/25."
+   }
+  },
+  {
+   "id": "t2-p022",
+   "tema": "areas",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "El Gerente del Área de Salud, según el artículo 60 de la Ley General de Sanidad:",
+   "opciones": {
+    "a": "Es nombrado y cesado por la Dirección del Servicio de Salud de la comunidad, a propuesta del Consejo de Dirección del Área.",
+    "b": "Es nombrado por el Consejo de Dirección y vota en sus reuniones.",
+    "c": "Es elegido por el Consejo de Salud de Área.",
+    "d": "Es el órgano de participación comunitaria del Área."
+   },
+   "correcta": "a",
+   "explicacion": "Nombra la Dirección del Servicio de Salud, a propuesta del Consejo de Dirección.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "60.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#asesenta",
+    "cita": "El Gerente del Área de salud será nombrado y cesado por la Dirección del Servicio de Salud de la Comunidad Autónoma, a propuesta del Consejo de Dirección del Área."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-areas",
+   "ideas": {
+    "b": "t2-gerente-nombrado",
+    "c": "t2-gerente-nombrado",
+    "d": "t2-organos-area-mezclados"
+   },
+   "leccion": {
+    "porque": "El 60.1: el Gerente es nombrado y cesado por la Dirección del Servicio de Salud de la comunidad, a propuesta del Consejo de Dirección.",
+    "descartes": {
+     "b": "El Consejo de Dirección solo propone, y el Gerente asiste con voz pero sin voto.",
+     "c": "El Consejo de Salud es de participación; no elige al Gerente.",
+     "d": "El Gerente es el órgano de gestión; el de participación es el Consejo de Salud de Área."
+    },
+    "truco": "El Consejo propone, el Servicio nombra."
+   }
+  },
+  {
+   "id": "t2-p023",
+   "tema": "zonas",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 62.2 de la Ley General de Sanidad, en la delimitación de las zonas básicas de salud deberá tenerse en cuenta:",
+   "opciones": {
+    "a": "El grado de concentración o dispersión de la población.",
+    "b": "Las condiciones climatológicas de la zona.",
+    "c": "El nivel sociocultural de la población.",
+    "d": "El número de hospitales de la zona."
+   },
+   "correcta": "a",
+   "explicacion": "Concentración o dispersión (62.2.b).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "62.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#asesentaydos",
+    "cita": "En la delimitación de las zonas básicas deberán tenerse en cuenta: a) Las distancias máximas de las agrupaciones de población más alejadas de los servicios y el tiempo normal a invertir en su recorrido usando los medios ordinarios. b) El grado de concentración o dispersión de la población. c) Las características epidemiológicas de la zona. d) Las instalaciones y recursos sanitarios de la zona."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-zonas",
+   "ideas": {
+    "b": "t2-criterios-area-vs-zona",
+    "c": "t2-criterios-area-vs-zona",
+    "d": "t2-hospital-por-zona"
+   },
+   "leccion": {
+    "porque": "El 62.2 da cuatro criterios: distancias y tiempo de recorrido, concentración o dispersión de la población, características epidemiológicas, e instalaciones y recursos sanitarios.",
+    "descartes": {
+     "b": "Los factores climatológicos son para delimitar las Áreas de Salud (56.4).",
+     "c": "Lo socioeconómico y cultural también es del Área (56.4).",
+     "d": "Los hospitales se asignan por Área (65.1); la zona básica tiene centro de salud."
+    },
+    "truco": "Zona: distancia, dispersión, epidemiología, recursos."
+   }
+  },
+  {
+   "id": "t2-p024",
+   "tema": "zonas",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 63 de la Ley General de Sanidad, la zona básica de salud es:",
+   "opciones": {
+    "a": "El marco territorial de la atención primaria de salud, donde desarrollan sus actividades los Centros de Salud.",
+    "b": "El marco territorial de la atención especializada.",
+    "c": "La estructura fundamental del sistema sanitario, responsable de la gestión unitaria de los centros.",
+    "d": "La demarcación que debe disponer al menos de un hospital general."
+   },
+   "correcta": "a",
+   "explicacion": "Marco de la atención primaria (63).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "63",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#asesentaytres",
+    "cita": "La zona básica de salud es el marco territorial de la atención primaria de salud donde desarrollan las actividades sanitarias los Centros de Salud, centros integrales de atención primaria."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-zonas",
+   "ideas": {
+    "b": "t2-zona-marco-especializada",
+    "c": "t2-zona-marco-especializada",
+    "d": "t2-hospital-por-zona"
+   },
+   "leccion": {
+    "porque": "El 63 define la zona básica como el marco territorial de la atención primaria, donde trabajan los Centros de Salud, centros integrales de atención primaria.",
+    "descartes": {
+     "b": "La especializada se organiza en el Área, con su hospital (15.1 y 65.1).",
+     "c": "Esa es la definición del Área de Salud (56.2).",
+     "d": "Es el Área la que debe tener al menos un hospital general (65.1)."
+    },
+    "truco": "Zona básica = primaria."
+   }
+  },
+  {
+   "id": "t2-p025",
+   "tema": "zonas",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "La vinculación a la red pública de los hospitales generales del sector privado se realiza, según el artículo 67 de la Ley General de Sanidad:",
+   "opciones": {
+    "a": "Mediante convenios singulares, que aseguran la gratuidad de la atención sanitaria a los usuarios del sistema.",
+    "b": "Mediante convenios que permiten cobrar la asistencia a los usuarios del sistema.",
+    "c": "Mediante la compra del hospital por la comunidad.",
+    "d": "De forma automática, al pedirlo el hospital."
+   },
+   "correcta": "a",
+   "explicacion": "Convenios singulares con gratuidad.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "67.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#asesentaysiete",
+    "cita": "La vinculación a la red pública de los hospitales a que se refiere el artículo anterior se realizará mediante convenios singulares."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-zonas",
+   "ideas": {
+    "b": "t2-privados-lucro",
+    "c": "t2-titularidad-se-pierde",
+    "d": "t2-privados-lucro"
+   },
+   "leccion": {
+    "porque": "El 67 exige convenio singular y asegura la gratuidad de la atención sanitaria a los usuarios del sistema (67.3).",
+    "descartes": {
+     "b": "La atención sanitaria debe ser gratuita y sin lucro (67.3).",
+     "c": "El sector privado vinculado mantiene la titularidad de sus centros (66.3).",
+     "d": "Hace falta solicitarlo, que sea homologable y que haya necesidad y dinero (66.1), y luego un convenio."
+    },
+    "truco": "Convenio singular + gratuidad."
+   }
+  },
+  {
+   "id": "t2-p026",
+   "tema": "coordinacion",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "La coordinación general sanitaria, según el artículo 73 de la Ley General de Sanidad, se ejercerá por:",
+   "opciones": {
+    "a": "El Estado.",
+    "b": "El Consejo Interterritorial del Sistema Nacional de Salud.",
+    "c": "Cada comunidad autónoma en su territorio.",
+    "d": "Los Consejos de Salud de Área."
+   },
+   "correcta": "a",
+   "explicacion": "El Estado (73.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "73.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#asetentaytres",
+    "cita": "La coordinación general sanitaria se ejercerá por el Estado, fijando medios y sistemas de relación para facilitar la información recíproca, la homogeneidad técnica en determinados aspectos y la acción conjunta de las Administraciones Públicas sanitarias"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-coordinacion",
+   "ideas": {
+    "b": "t2-coordinacion-ccaa",
+    "c": "t2-coordinacion-ccaa",
+    "d": "t2-organos-area-mezclados"
+   },
+   "leccion": {
+    "porque": "El 73.1: la coordinación general sanitaria se ejercerá por el Estado.",
+    "descartes": {
+     "b": "En el Consejo Interterritorial se formulan los planes conjuntos (71.1), pero quien coordina es el Estado.",
+     "c": "Las comunidades ordenan sus servicios; la coordinación general es estatal (149.1.16 CE).",
+     "d": "Son órganos de participación de cada Área."
+    },
+    "truco": "Coordina el Estado."
+   }
+  },
+  {
+   "id": "t2-p027",
+   "tema": "coordinacion",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "El Plan Integrado de Salud:",
+   "opciones": {
+    "a": "Recoge en un documento único los planes estatales, los de las comunidades autónomas y los conjuntos, y lo aprueba definitivamente el Gobierno.",
+    "b": "Es el plan de salud de cada comunidad autónoma.",
+    "c": "Lo aprueba definitivamente el Consejo Interterritorial.",
+    "d": "Se financia exclusivamente con impuestos generales."
+   },
+   "correcta": "a",
+   "explicacion": "Documento único; aprobación del Gobierno.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "74.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#asetentaycuatro",
+    "cita": "recogerá en un documento único los planes estatales, los planes de las Comunidades Autónomas y los planes conjuntos."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-coordinacion",
+   "ideas": {
+    "b": "t2-plan-integrado",
+    "c": "t2-plan-integrado",
+    "d": "t2-financiacion-solo-impuestos"
+   },
+   "leccion": {
+    "porque": "El 74.1 le da un documento único con todos los planes; el 76.1 atribuye al Gobierno su aprobación definitiva.",
+    "descartes": {
+     "b": "Cada comunidad tiene su Plan de Salud (54); el Integrado los junta todos.",
+     "c": "El Consejo Interterritorial lo conoce y puede hacer observaciones; lo aprueba el Gobierno.",
+     "d": "La ley prevé varias fuentes: cotizaciones, transferencias, tasas, aportaciones y tributos cedidos (79)."
+    },
+    "truco": "Integrado = todos; aprueba el Gobierno."
+   }
+  },
+  {
+   "id": "t2-p028",
+   "tema": "coordinacion",
+   "subtema": "",
+   "materia": 2,
+   "enunciado": "Según el artículo 46.d) de la Ley General de Sanidad, la financiación de las obligaciones derivadas de la ley se realizará mediante:",
+   "opciones": {
+    "a": "Recursos de las Administraciones Públicas, cotizaciones y tasas por la prestación de determinados servicios.",
+    "b": "Exclusivamente impuestos generales.",
+    "c": "Exclusivamente cotizaciones a la Seguridad Social.",
+    "d": "El pago de cada servicio por el usuario."
+   },
+   "correcta": "a",
+   "explicacion": "Recursos públicos, cotizaciones y tasas.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGS",
+    "articulo": "46.d)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acuarentayseis",
+    "cita": "La financiación de las obligaciones derivadas de esta Ley se realizará mediante recursos de las Administraciones Públicas, cotizaciones y tasas por la prestación de determinados servicios."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t2-coordinacion",
+   "ideas": {
+    "b": "t2-financiacion-solo-impuestos",
+    "c": "t2-asistencia-solo-cotizantes",
+    "d": "t2-privados-lucro"
+   },
+   "leccion": {
+    "porque": "El 46.d) fija tres fuentes: recursos de las Administraciones Públicas, cotizaciones y tasas por determinados servicios.",
+    "descartes": {
+     "b": "No solo impuestos: también cotizaciones y tasas.",
+     "c": "Las cotizaciones son una fuente, no la única.",
+     "d": "Las tasas son solo por determinados servicios; la asistencia del sistema es pública y en igualdad efectiva."
+    },
+    "truco": "Tres fuentes: recursos públicos, cotizaciones, tasas."
+   }
+  },
+  {
+   "id": "t3-p001",
+   "tema": "principios",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 4 de la Ley de Cantabria 7/2002, el eje fundamental del Sistema Autonómico de Salud es:",
+   "opciones": {
+    "a": "El ciudadano.",
+    "b": "El profesional sanitario.",
+    "c": "El Servicio Cántabro de Salud.",
+    "d": "El paciente hospitalizado."
+   },
+   "correcta": "a",
+   "explicacion": "El ciudadano (4.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "4.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a4",
+    "cita": "El ciudadano constituye el eje fundamental del Sistema Autonómico de Salud."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-principios",
+   "ideas": {
+    "b": "t3-eje-profesionales",
+    "c": "t3-direccion-scs",
+    "d": "t3-eje-profesionales"
+   },
+   "leccion": {
+    "porque": "El 4.1: «El ciudadano constituye el eje fundamental del Sistema Autonómico de Salud».",
+    "descartes": {
+     "b": "Los profesionales participan y se responsabilizan (4.2.k), pero el eje es el ciudadano.",
+     "c": "El SCS provee y gestiona la asistencia (8.3); no es el eje.",
+     "d": "La ley habla del ciudadano, sano o enfermo, no solo del paciente ingresado."
+    },
+    "truco": "Eje = ciudadano."
+   }
+  },
+  {
+   "id": "t3-p002",
+   "tema": "principios",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Son titulares de los derechos y deberes regulados en la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "Todas las personas que residan en cualquiera de los municipios de Cantabria.",
+    "b": "Todos los españoles, residan donde residan.",
+    "c": "Solo las personas afiliadas a la Seguridad Social en Cantabria.",
+    "d": "Solo los pacientes del Servicio Cántabro de Salud."
+   },
+   "correcta": "a",
+   "explicacion": "Residentes en Cantabria (3.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "3.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a3",
+    "cita": "Son titulares de los derechos y deberes regulados en esta Ley todas las personas que residan en cualquiera de los municipios de la Comunidad Autónoma de Cantabria."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-principios",
+   "ideas": {
+    "b": "t3-titulares-todos-espanoles",
+    "c": "t3-titulares-todos-espanoles",
+    "d": "t3-eje-profesionales"
+   },
+   "leccion": {
+    "porque": "El 3.1 hace titulares a todas las personas que residen en cualquier municipio de Cantabria; a todas, residan o no, se les garantiza la urgencia (3.3).",
+    "descartes": {
+     "b": "El criterio es residir en Cantabria, no la nacionalidad.",
+     "c": "La ley no exige afiliación: basta residir.",
+     "d": "Son titulares los residentes, sean o no pacientes en ese momento."
+    },
+    "truco": "Residir en Cantabria."
+   }
+  },
+  {
+   "id": "t3-p003",
+   "tema": "principios",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "¿Cuál de los siguientes es un principio rector del Sistema Autonómico de Salud según el artículo 4.2 de la Ley de Cantabria 7/2002?",
+   "opciones": {
+    "a": "Descentralización y desconcentración del Sistema Sanitario Público de Cantabria.",
+    "b": "Centralización de todas las decisiones en la Consejería.",
+    "c": "Atención solo a los ciudadanos con enfermedad.",
+    "d": "Eficacia, jerarquía, gratuidad y flexibilidad."
+   },
+   "correcta": "a",
+   "explicacion": "Letra g) del 4.2.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "4.2.g)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a4",
+    "cita": "Descentralización y desconcentración del Sistema Sanitario Público de Cantabria."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-principios",
+   "ideas": {
+    "b": "t3-principios-rectores-mezcla",
+    "c": "t3-eje-profesionales",
+    "d": "t3-principios-rectores-mezcla"
+   },
+   "leccion": {
+    "porque": "El 4.2.g) recoge la descentralización y desconcentración del Sistema Sanitario Público de Cantabria.",
+    "descartes": {
+     "b": "Es lo contrario de la letra g).",
+     "c": "La ley pone en el centro al ciudadano, sano o enfermo, con una concepción integral de la salud (4.2.a).",
+     "d": "La letra i) dice eficacia, efectividad, eficiencia y flexibilidad."
+    },
+    "truco": "Cantabria descentraliza."
+   }
+  },
+  {
+   "id": "t3-p004",
+   "tema": "sistema",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 5 de la Ley de Cantabria 7/2002, el Sistema Autonómico de Salud está integrado por:",
+   "opciones": {
+    "a": "El Sistema Sanitario Público de Cantabria y la red sanitaria de titularidad privada.",
+    "b": "Exclusivamente los centros de titularidad pública de Cantabria.",
+    "c": "Los centros sanitarios de todo el territorio nacional.",
+    "d": "Exclusivamente los centros del Servicio Cántabro de Salud."
+   },
+   "correcta": "a",
+   "explicacion": "Público + privado (5.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "5.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a5",
+    "cita": "el Sistema Autonómico de Salud está constituido por todos los establecimientos, centros y servicios sanitarios existentes en la Comunidad Autónoma de Cantabria, cualesquiera que sean su titularidad y dependencia. El Sistema Autonómico de Salud está integrado por: a) El Sistema Sanitario Público de Cantabria. b) La red sanitaria de titularidad privada."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-sistema",
+   "ideas": {
+    "b": "t3-autonomico-solo-publico",
+    "c": "t3-sistema-nacional",
+    "d": "t3-autonomico-solo-publico"
+   },
+   "leccion": {
+    "porque": "El 5.1: el Sistema Autonómico lo forman todos los centros existentes en Cantabria, cualquiera que sea su titularidad, y lo integran el Sistema Sanitario Público y la red privada.",
+    "descartes": {
+     "b": "Lo solo público es el Sistema Sanitario Público de Cantabria, que es una parte.",
+     "c": "Son los centros existentes en Cantabria.",
+     "d": "El SCS es solo una parte del Sistema Sanitario Público."
+    },
+    "truco": "Autonómico = público + privado."
+   }
+  },
+  {
+   "id": "t3-p005",
+   "tema": "sistema",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 8 de la Ley de Cantabria 7/2002, la dirección, control, inspección y evaluación del Sistema Sanitario Público de Cantabria corresponden:",
+   "opciones": {
+    "a": "A la Consejería competente en materia de sanidad.",
+    "b": "Al Servicio Cántabro de Salud.",
+    "c": "Al Consejo Asesor de Salud de Cantabria.",
+    "d": "A la unidad de atención al usuario."
+   },
+   "correcta": "a",
+   "explicacion": "Consejería (8.4).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "8.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a8",
+    "cita": "La dirección, control, inspección y evaluación de las actividades, servicios y recursos del Sistema Sanitario Público de Cantabria corresponden a la Consejería competente en materia de sanidad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-sistema",
+   "ideas": {
+    "b": "t3-direccion-scs",
+    "c": "t3-consejo-asesor-ejecutivo",
+    "d": "t3-unidad-usuario-scs"
+   },
+   "leccion": {
+    "porque": "El 8.4 atribuye a la Consejería la dirección, control, inspección y evaluación; el SCS provee y gestiona (8.3).",
+    "descartes": {
+     "b": "El SCS presta la asistencia y gestiona los centros (8.3).",
+     "c": "Es un órgano consultivo y de participación (52).",
+     "d": "Su objeto es la humanización y la atención de quejas (56)."
+    },
+    "truco": "SCS gestiona; Consejería dirige."
+   }
+  },
+  {
+   "id": "t3-p006",
+   "tema": "sistema",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Forma parte del Sistema Sanitario Público de Cantabria, según el artículo 8.1 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "La red de oficinas de farmacia, en lo relativo a la dispensación de medicamentos y productos sanitarios.",
+    "b": "Cualquier clínica privada de Cantabria, por estar en el territorio.",
+    "c": "Los hospitales de otras comunidades autónomas.",
+    "d": "Ningún centro municipal."
+   },
+   "correcta": "a",
+   "explicacion": "Farmacias, letra e).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "8.1.e)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a8",
+    "cita": "La red de oficinas de farmacia como establecimientos sanitarios en lo relativo a la dispensación de medicamentos y productos sanitarios a los ciudadanos"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-sistema",
+   "ideas": {
+    "b": "t3-autonomico-solo-publico",
+    "c": "t3-sistema-nacional",
+    "d": "t3-farmacias-fuera"
+   },
+   "leccion": {
+    "porque": "El 8.1.e) incluye la red de oficinas de farmacia en lo relativo a la dispensación y atención farmacéutica, por conciertos.",
+    "descartes": {
+     "b": "La red privada forma parte del Sistema Autonómico, no del Sistema Sanitario Público.",
+     "c": "Pueden usarse sus recursos (7.2), pero no integran el sistema de Cantabria.",
+     "d": "Los centros de los municipios sí están (8.1.d)."
+    },
+    "truco": "Farmacia: dispensa dentro del sistema."
+   }
+  },
+  {
+   "id": "t3-p007",
+   "tema": "territorial",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 9 de la Ley de Cantabria 7/2002, el Sistema Sanitario Público de Cantabria se organiza en demarcaciones territoriales denominadas:",
+   "opciones": {
+    "a": "Áreas de Salud.",
+    "b": "Zonas Básicas de Salud.",
+    "c": "Distritos de atención primaria.",
+    "d": "Comarcas sanitarias."
+   },
+   "correcta": "a",
+   "explicacion": "Áreas de Salud (9.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "9.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+    "cita": "El Sistema Sanitario Público de Cantabria se organiza en demarcaciones territoriales denominadas Áreas de Salud, que constituyen el marco de planificación y desarrollo de las actuaciones sanitarias, y tienen como misión fundamental asegurar la accesibilidad y la continuidad de la atención en los distintos niveles de atención sanitaria."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-territorial",
+   "ideas": {
+    "b": "t3-demarcacion-zona",
+    "c": "t3-demarcacion-zona",
+    "d": "t3-demarcacion-zona"
+   },
+   "leccion": {
+    "porque": "El 9.1 organiza el sistema en Áreas de Salud, marco de planificación y desarrollo de las actuaciones sanitarias.",
+    "descartes": {
+     "b": "Las Zonas Básicas son la división de cada Área (10.1).",
+     "c": "La ley no usa distritos; la atención primaria se organiza en Zonas Básicas.",
+     "d": "No existen comarcas sanitarias en la ley."
+    },
+    "truco": "Demarcaciones = Áreas."
+   }
+  },
+  {
+   "id": "t3-p008",
+   "tema": "territorial",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 9.3 de la Ley de Cantabria 7/2002, el conjunto del territorio de Cantabria:",
+   "opciones": {
+    "a": "Podrá ser considerado un Área Única a determinados efectos, como la asistencia en puestos de difícil cobertura.",
+    "b": "No podrá ser considerado un Área Única en ningún caso.",
+    "c": "Es un Área Única a todos los efectos, sin división en Áreas.",
+    "d": "Podrá ser Área Única solo para aprobar el Mapa Sanitario."
+   },
+   "correcta": "a",
+   "explicacion": "Área Única a efectos concretos.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "9.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+    "cita": "el conjunto del territorio la Comunidad Autónoma de Cantabria podrá ser considerada un Área Única a los siguientes efectos:"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-territorial",
+   "ideas": {
+    "b": "t3-area-unica-prohibida",
+    "c": "t3-area-unica-prohibida",
+    "d": "t3-mapa-por-orden"
+   },
+   "leccion": {
+    "porque": "El 9.3 permite considerar Cantabria Área Única a efectos de programas asistenciales, puestos de difícil cobertura y estratégicos, investigación y docencia, desarrollo curricular y libre elección.",
+    "descartes": {
+     "b": "Sí puede, a los efectos del 9.3.",
+     "c": "Solo a esos efectos; el sistema sigue organizado en Áreas (9.1).",
+     "d": "El Mapa se aprueba por decreto (9.2); el Área Única no tiene ese fin."
+    },
+    "truco": "Área Única «a efectos»."
+   }
+  },
+  {
+   "id": "t3-p009",
+   "tema": "territorial",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "El Mapa Sanitario Autonómico que delimita las Áreas de Salud se aprueba, según el artículo 9.2 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "Mediante decreto del Gobierno de Cantabria.",
+    "b": "Mediante orden de la Consejería de Sanidad.",
+    "c": "Mediante ley del Parlamento de Cantabria.",
+    "d": "Mediante resolución del director gerente del SCS."
+   },
+   "correcta": "a",
+   "explicacion": "Decreto del Gobierno (9.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "9.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+    "cita": "La delimitación territorial de las diferentes Áreas de Salud se establecerá a través del correspondiente Mapa Sanitario Autonómico, que se aprobará mediante decreto por el Gobierno de Cantabria"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-territorial",
+   "ideas": {
+    "b": "t3-mapa-por-orden",
+    "c": "t3-mapa-por-orden",
+    "d": "t3-direccion-scs"
+   },
+   "leccion": {
+    "porque": "El 9.2: el Mapa Sanitario Autonómico se aprobará mediante decreto por el Gobierno de Cantabria.",
+    "descartes": {
+     "b": "Es decreto del Gobierno, no orden.",
+     "c": "No hace falta ley: basta decreto.",
+     "d": "El SCS gestiona; el Mapa lo aprueba el Gobierno."
+    },
+    "truco": "Mapa = decreto."
+   }
+  },
+  {
+   "id": "t3-p010",
+   "tema": "territorial",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "La Zona Básica de Salud es, según el artículo 10 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "El marco territorial elemental para la prestación de la atención primaria y de acceso directo de la población.",
+    "b": "El marco de planificación y desarrollo de las actuaciones sanitarias de toda la comunidad.",
+    "c": "La demarcación a la que se asigna el hospital de referencia.",
+    "d": "Un sinónimo de Área de Salud."
+   },
+   "correcta": "a",
+   "explicacion": "Marco elemental de la primaria (10.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "10.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a10",
+    "cita": "La Zona Básica de Salud es el marco territorial elemental para la prestación de la atención primaria de salud y de acceso directo de la población a la asistencia sanitaria de manera continuada, integral y permanente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-territorial",
+   "ideas": {
+    "b": "t3-demarcacion-zona",
+    "c": "t3-zona-especializada",
+    "d": "t3-demarcacion-zona"
+   },
+   "leccion": {
+    "porque": "El 10.2 define la Zona Básica como marco territorial elemental de la atención primaria y del acceso directo.",
+    "descartes": {
+     "b": "Eso son las Áreas de Salud (9.1).",
+     "c": "El hospital de referencia se asigna a cada Área (13.4).",
+     "d": "Cada Área se divide en Zonas Básicas (10.1)."
+    },
+    "truco": "Zona → primaria."
+   }
+  },
+  {
+   "id": "t3-p011",
+   "tema": "niveles",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 12 de la Ley de Cantabria 7/2002, la atención primaria se prestará:",
+   "opciones": {
+    "a": "En el centro de salud, en los consultorios y en el domicilio de los usuarios.",
+    "b": "En los hospitales y en los centros especializados de diagnóstico y tratamiento.",
+    "c": "Solo en el centro de salud y a demanda.",
+    "d": "Solo en régimen de ingreso."
+   },
+   "correcta": "a",
+   "explicacion": "Centro de salud, consultorios y domicilio.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "12.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a12",
+    "cita": "La atención primaria de salud se prestará en el centro de salud, en los consultorios y en el domicilio de los usuarios, bien sea a demanda, de forma programada o bien con carácter urgente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-niveles",
+   "ideas": {
+    "b": "t3-ap-en-hospital",
+    "c": "t3-ap-solo-demanda",
+    "d": "t3-hospital-solo-ingreso"
+   },
+   "leccion": {
+    "porque": "El 12.2: la atención primaria se presta en el centro de salud, en los consultorios y en el domicilio, a demanda, programada o urgente.",
+    "descartes": {
+     "b": "Eso es la atención especializada (13.1).",
+     "c": "También en consultorios y domicilio, y también programada o urgente.",
+     "d": "El ingreso es un régimen de la especializada (13.2)."
+    },
+    "truco": "Primaria: centro, consultorio, casa."
+   }
+  },
+  {
+   "id": "t3-p012",
+   "tema": "niveles",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "La atención primaria de salud, según el artículo 12.1 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "Constituye el primer nivel de acceso ordinario de la población y presta atención integral a la salud.",
+    "b": "Es el segundo nivel, al que se accede por derivación del hospital.",
+    "c": "Solo realiza actividades asistenciales, sin promoción ni prevención.",
+    "d": "Se organiza en Áreas de Salud, no en Zonas Básicas."
+   },
+   "correcta": "a",
+   "explicacion": "Primer nivel, atención integral.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "12.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a12",
+    "cita": "La atención primaria de salud constituye el primer nivel de acceso ordinario de la población al Sistema Sanitario Público de Cantabria, y se caracteriza por prestar atención integral a la salud mediante el trabajo del equipo de atención primaria que desarrolla su actividad en la Zona Básica de Salud correspondiente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-niveles",
+   "ideas": {
+    "b": "t3-ap-solo-asistencia",
+    "c": "t3-ap-solo-asistencia",
+    "d": "t3-demarcacion-zona"
+   },
+   "leccion": {
+    "porque": "El 12.1: primer nivel de acceso ordinario, atención integral, a cargo del equipo de atención primaria de la Zona Básica.",
+    "descartes": {
+     "b": "Es el primer nivel; a la especializada se llega tras superar sus posibilidades (13.1).",
+     "c": "Su equipo hace promoción, prevención, asistencia, rehabilitación, investigación y docencia (12.3).",
+     "d": "El equipo trabaja en su Zona Básica de Salud (12.1)."
+    },
+    "truco": "Primera puerta, integral."
+   }
+  },
+  {
+   "id": "t3-p013",
+   "tema": "niveles",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "El hospital, junto a sus centros de especialidades, presta la atención especializada según el artículo 13.2 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "En régimen de ingreso, ambulatorio y domiciliario.",
+    "b": "Solo en régimen de ingreso.",
+    "c": "En el centro de salud y los consultorios.",
+    "d": "Solo de forma urgente."
+   },
+   "correcta": "a",
+   "explicacion": "Ingreso, ambulatorio y domiciliario.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "13.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a13",
+    "cita": "El hospital, junto a sus correspondientes centros de especialidades, constituye la estructura sanitaria responsable de la atención especializada, programada o urgente, de la población de su ámbito territorial, en régimen de ingreso, ambulatorio y domiciliario."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-niveles",
+   "ideas": {
+    "b": "t3-hospital-solo-ingreso",
+    "c": "t3-ap-en-hospital",
+    "d": "t3-hospital-solo-ingreso"
+   },
+   "leccion": {
+    "porque": "El 13.2: el hospital presta la atención especializada, programada o urgente, en régimen de ingreso, ambulatorio y domiciliario.",
+    "descartes": {
+     "b": "También ambulatoria y domiciliaria.",
+     "c": "Eso es la atención primaria (12.2).",
+     "d": "Programada o urgente."
+    },
+    "truco": "Hospital: ingreso, ambulatorio, domicilio."
+   }
+  },
+  {
+   "id": "t3-p014",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 36 de la Ley de Cantabria 7/2002, el derecho del usuario a ser atendido en un medio que garantice su intimidad incluye:",
+   "opciones": {
+    "a": "Conocer la identidad y la misión de los profesionales que intervienen en su atención sanitaria.",
+    "b": "Solicitar la presencia de familiares solo durante la intervención quirúrgica.",
+    "c": "Limitar, según el deseo de los profesionales, la presencia de estudiantes.",
+    "d": "Impedir la presencia de los profesionales que tienen responsabilidad directa en su atención."
+   },
+   "correcta": "a",
+   "explicacion": "Identidad y misión de los profesionales (36.1.a).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "36.1.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a36",
+    "cita": "Conocer la identidad y la misión de los profesionales que intervienen en su atención sanitaria."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-derechos",
+   "ideas": {
+    "b": "t3-intimidad-familia-restringida",
+    "c": "t3-intimidad-limitar-quien",
+    "d": "t3-intimidad-limitar-quien"
+   },
+   "leccion": {
+    "porque": "El 36.1 a) incluye conocer la identidad y la misión de los profesionales que intervienen.",
+    "descartes": {
+     "b": "La presencia de familiares puede pedirse en todo momento (36.1.c).",
+     "c": "Se limita según el deseo del usuario, no de los profesionales (36.1.b).",
+     "d": "Solo puede limitar a quienes no tienen responsabilidad directa en su atención."
+    },
+    "truco": "Intimidad: quién es, quién sobra, quién acompaña."
+   }
+  },
+  {
+   "id": "t3-p015",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Si el derecho a la intimidad del paciente entra en conflicto con su derecho a la salud, según el artículo 36.2 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "Prevalece el criterio del equipo médico responsable.",
+    "b": "Prevalece siempre el deseo del paciente.",
+    "c": "Decide la familia del paciente.",
+    "d": "Decide la unidad de atención al usuario."
+   },
+   "correcta": "a",
+   "explicacion": "Criterio del equipo médico.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "36.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a36",
+    "cita": "a juicio exclusivo del equipo médico responsable, cuyo criterio prevalecerá en situaciones de conflicto de intereses entre el derecho a la salud y el derecho a la intimidad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-derechos",
+   "ideas": {
+    "b": "t3-intimidad-familia-restringida",
+    "c": "t3-excepciones-consentimiento",
+    "d": "t3-unidad-usuario-scs"
+   },
+   "leccion": {
+    "porque": "El 36.2: a juicio exclusivo del equipo médico responsable, cuyo criterio prevalece en el conflicto entre salud e intimidad.",
+    "descartes": {
+     "b": "El derecho debe ser compatible con la correcta práctica médica, a juicio del equipo.",
+     "c": "La familia no decide en este conflicto.",
+     "d": "La unidad media en conflictos (56.3.c), pero aquí la ley da el criterio al equipo médico."
+    },
+    "truco": "Conflicto: decide el equipo médico."
+   }
+  },
+  {
+   "id": "t3-p016",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 28 de la Ley de Cantabria 7/2002, la indicación de derivación a un especialista corresponde:",
+   "opciones": {
+    "a": "Al médico de atención primaria, canalizando las preferencias del paciente.",
+    "b": "Al propio paciente, que elige libremente sin límites.",
+    "c": "A la dirección del hospital.",
+    "d": "Al Consejo de Salud de Área."
+   },
+   "correcta": "a",
+   "explicacion": "Médico de primaria (28.4).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "28.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a28",
+    "cita": "contar con el asesoramiento del médico de atención primaria, a quien corresponde establecer la indicación de derivación a un especialista o servicio de atención especializada, canalizando las preferencias del paciente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-derechos",
+   "ideas": {
+    "b": "t3-libre-eleccion-sin-limites",
+    "c": "t3-direccion-scs",
+    "d": "t3-consejo-area-decide"
+   },
+   "leccion": {
+    "porque": "El 28.4 atribuye al médico de atención primaria la indicación de derivación, canalizando las preferencias del paciente.",
+    "descartes": {
+     "b": "La libre elección tiene límites (28.2) y la derivación la indica el médico de primaria.",
+     "c": "No es una decisión de la dirección del hospital.",
+     "d": "Es un órgano consultivo y de participación (53.1)."
+    },
+    "truco": "Derivar: tu médico de primaria."
+   }
+  },
+  {
+   "id": "t3-p017",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Para utilizar en un proyecto de investigación los procedimientos aplicados a un paciente, el artículo 38 de la Ley de Cantabria 7/2002 exige en todo caso:",
+   "opciones": {
+    "a": "La autorización previa y por escrito del paciente o de su representante y la aceptación del médico y de la dirección del centro.",
+    "b": "Solo la aceptación del médico responsable.",
+    "c": "Solo informar verbalmente al paciente.",
+    "d": "La autorización del paciente, aunque el proyecto suponga peligro adicional para su salud."
+   },
+   "correcta": "a",
+   "explicacion": "Paciente por escrito, médico y dirección.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "38.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a38",
+    "cita": "En todo caso será imprescindible la autorización previa y por escrito del paciente o de su representante y la aceptación por parte del médico y dirección del centro sanitario correspondiente"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-derechos",
+   "ideas": {
+    "b": "t3-investigacion-sin-escrito",
+    "c": "t3-investigacion-sin-escrito",
+    "d": "t3-investigacion-sin-escrito"
+   },
+   "leccion": {
+    "porque": "El 38.2 exige autorización previa y por escrito del paciente o representante y aceptación del médico y de la dirección; el 38.1 prohíbe todo peligro adicional.",
+    "descartes": {
+     "b": "Además, el paciente por escrito y la dirección del centro.",
+     "c": "Informar no basta: hace falta autorización previa y escrita.",
+     "d": "En ningún caso puede comportar peligro adicional (38.1)."
+    },
+    "truco": "Tres conformidades y ningún riesgo extra."
+   }
+  },
+  {
+   "id": "t3-p018",
+   "tema": "autonomia",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 34 de la Ley de Cantabria 7/2002, el documento de voluntades previas:",
+   "opciones": {
+    "a": "Se incorpora a la historia clínica del paciente.",
+    "b": "No se incorpora a la historia clínica: solo consta en el Registro.",
+    "c": "Es vinculante desde que se firma, sin necesidad de inscripción.",
+    "d": "Se respeta aunque contenga previsiones contrarias a la buena práctica clínica."
+   },
+   "correcta": "a",
+   "explicacion": "A la historia clínica (34.4).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "34.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+    "cita": "El documento de voluntades se incorporará a la historia clínica del paciente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-autonomia",
+   "ideas": {
+    "b": "t3-voluntades-fuera-historia",
+    "c": "t3-voluntades-fuera-historia",
+    "d": "t3-voluntades-sin-limites"
+   },
+   "leccion": {
+    "porque": "El 34.4: el documento de voluntades se incorpora a la historia clínica del paciente.",
+    "descartes": {
+     "b": "Va a la historia clínica y además se inscribe en el Registro.",
+     "c": "Es vinculante una vez inscrito en el Registro (34.5).",
+     "d": "Esas voluntades no se tienen en cuenta (34.6)."
+    },
+    "truco": "Historia clínica + Registro."
+   }
+  },
+  {
+   "id": "t3-p019",
+   "tema": "autonomia",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "La voluntad expresada con carácter previo, según el artículo 34.2 de la Ley de Cantabria 7/2002, puede otorgarse:",
+   "opciones": {
+    "a": "Por escrito ante notario, sin necesidad de testigos.",
+    "b": "Verbalmente ante el médico responsable.",
+    "c": "Por escrito ante dos testigos, aunque sean familiares.",
+    "d": "Solo ante el juez."
+   },
+   "correcta": "a",
+   "explicacion": "Ante notario, sin testigos.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "34.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+    "cita": "Esta voluntad deberá otorgarse por escrito, formalizándose por alguno de los siguientes procedimientos: a) Ante notario. En este supuesto, no es precisa la presencia de testigos. b) Ante tres testigos mayores de edad y con plena capacidad de obrar"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-autonomia",
+   "ideas": {
+    "b": "t3-voluntades-forma",
+    "c": "t3-voluntades-forma",
+    "d": "t3-voluntades-forma"
+   },
+   "leccion": {
+    "porque": "El 34.2 exige forma escrita y tres vías: notario (sin testigos), tres testigos (dos sin parentesco ni relación) o funcionario habilitado de la Consejería.",
+    "descartes": {
+     "b": "Debe ser por escrito.",
+     "c": "Son tres testigos, y al menos dos sin parentesco ni relación con el otorgante.",
+     "d": "No interviene el juez: notario, testigos o funcionario habilitado."
+    },
+    "truco": "Notario sin testigos."
+   }
+  },
+  {
+   "id": "t3-p020",
+   "tema": "autonomia",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 30 de la Ley de Cantabria 7/2002, el consentimiento informado debe formalizarse por escrito:",
+   "opciones": {
+    "a": "En intervenciones quirúrgicas y procedimientos que impliquen riesgos o inconvenientes notorios y previsibles.",
+    "b": "En todos los procedimientos, sin excepción.",
+    "c": "Nunca: basta el consentimiento verbal.",
+    "d": "Solo cuando lo pida la familia."
+   },
+   "correcta": "a",
+   "explicacion": "Quirófano y riesgos notorios (30.3).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "30.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a30",
+    "cita": "En los supuestos de intervenciones quirúrgicas, procedimientos diagnósticos o prácticas médicas que impliquen riesgos o inconvenientes notorios y previsibles para la salud del usuario, el consentimiento deberá formalizarse por escrito"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-autonomia",
+   "ideas": {
+    "b": "t3-consentimiento-siempre-escrito",
+    "c": "t3-consentimiento-siempre-escrito",
+    "d": "t3-excepciones-consentimiento"
+   },
+   "leccion": {
+    "porque": "El 30.3 exige forma escrita en intervenciones quirúrgicas, procedimientos diagnósticos o prácticas con riesgos o inconvenientes notorios y previsibles.",
+    "descartes": {
+     "b": "La regla general es el consentimiento previo e inequívoco; por escrito, solo en esos supuestos.",
+     "c": "En esos supuestos es obligatorio por escrito.",
+     "d": "La familia no decide la forma; interviene en el consentimiento por representación (31)."
+    },
+    "truco": "Escrito si hay quirófano o riesgo notorio."
+   }
+  },
+  {
+   "id": "t3-p021",
+   "tema": "autonomia",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "No será preciso el consentimiento del usuario, según el artículo 33 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "Cuando exista un riesgo inmediato en el que la demora pueda ocasionar perjuicios irreversibles o el fallecimiento.",
+    "b": "Cuando la familia lo solicite.",
+    "c": "Cuando el procedimiento sea de rutina.",
+    "d": "Cuando el paciente haya expresado voluntades previas en contra."
+   },
+   "correcta": "a",
+   "explicacion": "Riesgo inmediato (33.b).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "33",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a33",
+    "cita": "No será preciso el consentimiento del usuario en los siguientes supuestos: a) Cuando la no realización del procedimiento diagnóstico o terapéutico represente un riesgo para la salud pública. En estos casos deberá comunicarse a la autoridad judicial, en el plazo de veinticuatro horas, las medidas adoptadas por las autoridades sanitarias. b) Cuando exista una situación de riesgo inmediato en la que la demora en la intervención médica pueda ocasionar perjuicios irreversibles o el fallecimiento del paciente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-autonomia",
+   "ideas": {
+    "b": "t3-excepciones-consentimiento",
+    "c": "t3-excepciones-consentimiento",
+    "d": "t3-voluntades-sin-limites"
+   },
+   "leccion": {
+    "porque": "El 33 exceptúa el consentimiento por riesgo para la salud pública (comunicando al juez en 24 horas) y por riesgo inmediato de perjuicios irreversibles o fallecimiento.",
+    "descartes": {
+     "b": "No es una excepción del 33.",
+     "c": "Lo rutinario también requiere consentimiento previo (30.1).",
+     "d": "Las voluntades previas se respetan dentro de la ley y la buena práctica (34)."
+    },
+    "truco": "Sin consentimiento: salud pública o riesgo inmediato."
+   }
+  },
+  {
+   "id": "t3-p022",
+   "tema": "deberes",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 50 de la Ley de Cantabria 7/2002, el ciudadano está obligado a aceptar el alta:",
+   "opciones": {
+    "a": "Cuando se hubiese comprobado que su situación clínica no mejoraría prolongando su estancia.",
+    "b": "Cuando la dirección del centro lo considere conveniente para la gestión.",
+    "c": "En todo caso, cuando se le comunique.",
+    "d": "Aunque su situación clínica empeoraría si abandona el centro."
+   },
+   "correcta": "a",
+   "explicacion": "No mejoraría prolongando la estancia (50.1.b).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "50.1.b)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a50",
+    "cita": "Cuando se hubiese comprobado que la situación clínica del paciente no mejoraría prolongando su estancia."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-deberes",
+   "ideas": {
+    "b": "t3-alta-a-criterio-gestion",
+    "c": "t3-alta-a-criterio-gestion",
+    "d": "t3-alta-empeora"
+   },
+   "leccion": {
+    "porque": "El 50.1 da tres supuestos: proceso finalizado, no mejoraría prolongando la estancia y traslado a centro de referencia.",
+    "descartes": {
+     "b": "Ningún supuesto del 50.1 es de gestión.",
+     "c": "Solo en los tres supuestos del 50.1.",
+     "d": "El supuesto es que no mejoraría quedándose, y el alta garantiza siempre la atención adecuada (50.2)."
+    },
+    "truco": "Terminó, no mejora, traslado."
+   }
+  },
+  {
+   "id": "t3-p023",
+   "tema": "deberes",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Según el artículo 49 de la Ley de Cantabria 7/2002, si el ciudadano se niega a firmar el documento de negativa a una actuación sanitaria:",
+   "opciones": {
+    "a": "La dirección del centro, a propuesta del facultativo de referencia, podrá darle el alta.",
+    "b": "No se le puede dar el alta.",
+    "c": "Se entiende que acepta la actuación propuesta.",
+    "d": "Debe aceptar el alta por cualquier motivo de gestión."
+   },
+   "correcta": "a",
+   "explicacion": "Alta por la dirección a propuesta del facultativo.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "49.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a49",
+    "cita": "En el supuesto de que el ciudadano se negara a firmar estos documentos, la dirección del correspondiente centro sanitario o servicio, en su caso, y a propuesta del facultativo de referencia, podrá dar el alta."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-deberes",
+   "ideas": {
+    "b": "t3-negativa-sin-firma",
+    "c": "t3-negativa-sin-firma",
+    "d": "t3-alta-a-criterio-gestion"
+   },
+   "leccion": {
+    "porque": "El 49.2: si se niega a firmar, la dirección del centro, a propuesta del facultativo de referencia, podrá dar el alta.",
+    "descartes": {
+     "b": "Sí puede darse el alta (49.2).",
+     "c": "Negarse a firmar no equivale a consentir; el consentimiento ha de ser previo e inequívoco (30.1).",
+     "d": "El alta obligatoria tiene supuestos clínicos (50.1), no de gestión."
+    },
+    "truco": "No firmas → la dirección puede darte el alta."
+   }
+  },
+  {
+   "id": "t3-p024",
+   "tema": "deberes",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "¿Cuál de los siguientes es un deber del ciudadano según la Ley de Cantabria 7/2002?",
+   "opciones": {
+    "a": "Mantener el respeto a las normas del centro y a la dignidad personal y profesional de sus trabajadores.",
+    "b": "Aceptar el alta cuando lo decida la gestión del centro.",
+    "c": "Permitir siempre la presencia de estudiantes en su atención.",
+    "d": "Otorgar voluntades previas antes de cualquier ingreso."
+   },
+   "correcta": "a",
+   "explicacion": "Deber del artículo 47.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "47",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a47",
+    "cita": "El ciudadano debe mantener el respeto a las normas establecidas en cada centro y a la dignidad personal y profesional de los trabajadores que prestan los servicios"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-deberes",
+   "ideas": {
+    "b": "t3-alta-a-criterio-gestion",
+    "c": "t3-intimidad-limitar-quien",
+    "d": "t3-voluntades-forma"
+   },
+   "leccion": {
+    "porque": "El 47 recoge el deber de respetar las normas del centro y la dignidad personal y profesional de los trabajadores y de los demás enfermos.",
+    "descartes": {
+     "b": "El alta obligatoria tiene supuestos clínicos (50.1).",
+     "c": "Al contrario: puede limitar su presencia según su deseo (36.1.b).",
+     "d": "Es un derecho que se ejerce si se quiere (34.1), no un deber."
+    },
+    "truco": "Respetar normas y profesionales (47)."
+   }
+  },
+  {
+   "id": "t3-p025",
+   "tema": "participacion",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "El Consejo Asesor de Salud de Cantabria es, según el artículo 52 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "El órgano superior de carácter consultivo y de participación del Sistema Sanitario Público de Cantabria.",
+    "b": "El órgano de dirección del Servicio Cántabro de Salud.",
+    "c": "El órgano que gestiona cada Área de Salud.",
+    "d": "La unidad que tramita las reclamaciones."
+   },
+   "correcta": "a",
+   "explicacion": "Superior, consultivo y de participación.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "52",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a52",
+    "cita": "es el órgano superior de carácter consultivo y de participación dentro del Sistema Sanitario Público de Cantabria."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-participacion",
+   "ideas": {
+    "b": "t3-consejo-asesor-ejecutivo",
+    "c": "t3-consejo-area-decide",
+    "d": "t3-unidad-usuario-scs"
+   },
+   "leccion": {
+    "porque": "El 52 lo define como el órgano superior de carácter consultivo y de participación dentro del Sistema Sanitario Público de Cantabria.",
+    "descartes": {
+     "b": "Asesora; no dirige el SCS.",
+     "c": "En cada Área hay un Consejo de Salud de Área, también consultivo (53).",
+     "d": "Las quejas no resueltas las canaliza la unidad de atención al usuario (56.3)."
+    },
+    "truco": "Asesor = consulta."
+   }
+  },
+  {
+   "id": "t3-p026",
+   "tema": "participacion",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "La unidad de atención al usuario del Sistema Autonómico de Salud de Cantabria, según el artículo 56 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "Depende orgánicamente de la Consejería competente en sanidad y ejerce su cometido con autonomía funcional.",
+    "b": "Depende del Servicio Cántabro de Salud y carece de autonomía.",
+    "c": "Es un órgano de dirección de cada Área.",
+    "d": "Es el órgano superior consultivo del sistema."
+   },
+   "correcta": "a",
+   "explicacion": "Consejería, con autonomía funcional.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "56.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a56",
+    "cita": "La unidad de atención al usuario dependerá orgánicamente de la Consejería competente en materia de sanidad y ejercerá su cometido con autonomía funcional."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-participacion",
+   "ideas": {
+    "b": "t3-unidad-usuario-scs",
+    "c": "t3-consejo-area-decide",
+    "d": "t3-consejo-asesor-ejecutivo"
+   },
+   "leccion": {
+    "porque": "El 56.2: depende orgánicamente de la Consejería y actúa con autonomía funcional; su objeto es un plan de humanización (56.1).",
+    "descartes": {
+     "b": "Depende de la Consejería, con autonomía funcional.",
+     "c": "No es un órgano de Área.",
+     "d": "Ese es el Consejo Asesor de Salud (52)."
+    },
+    "truco": "Consejería + autonomía + humanización."
+   }
+  },
+  {
+   "id": "t3-p027",
+   "tema": "deberes",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Respecto a la dignidad personal y profesional de los trabajadores de los centros, la Ley de Cantabria 7/2002 establece que:",
+   "opciones": {
+    "a": "El ciudadano debe mantener el respeto a las normas del centro y a la dignidad personal y profesional de los trabajadores.",
+    "b": "Es una simple recomendación de cortesía, sin rango de deber legal.",
+    "c": "Solo obliga a los profesionales entre sí, no a los usuarios.",
+    "d": "Solo es exigible en los centros de atención primaria."
+   },
+   "correcta": "a",
+   "explicacion": "Deber del artículo 47.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "47",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a47",
+    "cita": "El ciudadano debe mantener el respeto a las normas establecidas en cada centro y a la dignidad personal y profesional de los trabajadores que prestan los servicios"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-deberes",
+   "ideas": {
+    "b": "t3-deberes-respeto",
+    "c": "t3-deberes-respeto",
+    "d": "t3-deberes-respeto"
+   },
+   "leccion": {
+    "porque": "El 47 lo configura como deber del ciudadano: respetar las normas del centro y la dignidad personal y profesional de los trabajadores.",
+    "descartes": {
+     "b": "Está en el capítulo de deberes: es una obligación legal.",
+     "c": "El sujeto del deber es el ciudadano.",
+     "d": "Se refiere a cada centro, sin distinguir niveles."
+    },
+    "truco": "Respeto a profesionales = deber (47)."
+   }
+  },
+  {
+   "id": "t3-p028",
+   "tema": "derechos",
+   "subtema": "",
+   "materia": 3,
+   "enunciado": "Conocer la identidad y la misión de los profesionales que intervienen en su atención sanitaria es, según el artículo 36.1 de la Ley de Cantabria 7/2002:",
+   "opciones": {
+    "a": "Parte del derecho a ser atendido en un medio que garantice su intimidad, dignidad, autonomía y seguridad.",
+    "b": "Una información que solo se da si el profesional lo autoriza.",
+    "c": "Un derecho exclusivo de los pacientes ingresados en un hospital.",
+    "d": "Un deber del ciudadano hacia el centro."
+   },
+   "correcta": "a",
+   "explicacion": "Contenido del derecho a la intimidad (36.1.a).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "36.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a36",
+    "cita": "El usuario de los servicios sanitarios tiene derecho a ser atendido en un medio que garantice su intimidad, dignidad, autonomía y seguridad. La efectividad de ese derecho incluye, entre otros: a) Conocer la identidad y la misión de los profesionales que intervienen en su atención sanitaria. b) Limitar, según su deseo, la presencia de investigadores, estudiantes u otros profesionales que no tengan una responsabilidad directa en la atención. c) Solicitar la presencia de familiares o personas vinculadas a él, en todo momento."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t3-derechos",
+   "ideas": {
+    "b": "t3-identidad-profesionales",
+    "c": "t3-eje-profesionales",
+    "d": "t3-identidad-profesionales"
+   },
+   "leccion": {
+    "porque": "El 36.1 a) lo incluye en el derecho a ser atendido en un medio que garantice intimidad, dignidad, autonomía y seguridad.",
+    "descartes": {
+     "b": "Es un derecho del usuario; no depende del permiso del profesional.",
+     "c": "Es un derecho del usuario de los servicios sanitarios, en cualquier nivel.",
+     "d": "Es un derecho del usuario, no un deber."
+    },
+    "truco": "Saber quién te atiende protege tu intimidad."
+   }
+  },
+  {
    "id": "t6-p001",
    "tema": "objeto",
    "subtema": "",
@@ -17394,7 +19748,7 @@ window.BANCO = {
     "titulo": "Cartera común básica de servicios del SNS: programas de cribado poblacional de cáncer (Orden SSI/2065/2014)",
     "organismo": "Ministerio de Sanidad",
     "fecha": "2014",
-    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/home.htm"
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoCancer/home.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -17409,7 +19763,7 @@ window.BANCO = {
     "descartes": {
      "a": "Mama sí: mamografía bienal de 50 a 69 años.",
      "b": "Cérvix sí: mujeres de 25 a 65.",
-     "d": "Colorrectal sí: sangre oculta en heces de 50 a 69."
+     "d": "Colorrectal sí: sangre oculta en heces de 50 a 69 (la ampliación de 2026 llega a 74)."
     },
     "truco": "Mama, cuello y colon. Próstata, no."
    }
@@ -17505,7 +19859,7 @@ window.BANCO = {
     "titulo": "Cartera común básica de servicios del SNS: programas de cribado poblacional de cáncer (Orden SSI/2065/2014)",
     "organismo": "Ministerio de Sanidad",
     "fecha": "2014",
-    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/home.htm"
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoCancer/home.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -17769,7 +20123,7 @@ window.BANCO = {
     "tipo": "norma",
     "norma": "LVMCAN",
     "articulo": "2.1",
-    "url": "https://www.boe.es/buscar/legislacion.php",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
     "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
    },
    "imagen": null,
@@ -17886,7 +20240,7 @@ window.BANCO = {
     "tipo": "norma",
     "norma": "LVMCAN",
     "articulo": "2.1",
-    "url": "https://www.boe.es/buscar/legislacion.php",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-7685",
     "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
    },
    "imagen": null,
@@ -18547,8 +20901,8 @@ window.BANCO = {
     "tipo": "norma",
     "norma": "RDAB",
     "articulo": "3.1.a)",
-    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-11145#a3",
-    "cita": "aquél que resulte poco probable que cause enfermedad en el hombre"
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-11144#a3",
+    "cita": "aquél que resulta poco probable que cause una enfermedad en el hombre"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -18655,8 +21009,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Amarillo: permanencia limitada.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+    "tipo": "norma",
+    "norma": "RDPR",
+    "articulo": "Anexo IV.3.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#aiv",
+    "cita": "a) Zonas de permanencia limitada: en estas zonas, el trébol será de color amarillo sobre fondo blanco."
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -18691,8 +21048,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Controlada, verde.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+    "tipo": "norma",
+    "norma": "RDPR",
+    "articulo": "Anexo IV.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#aiv",
+    "cita": "3. Zonas controladas: en las zonas controladas, dicho trébol será de color verde sobre fondo blanco."
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -20096,16 +22456,19 @@ window.BANCO = {
    "materia": 11,
    "enunciado": "En Cantabria, el documento de voluntades previas puede formalizarse:",
    "opciones": {
-    "a": "Ante notario, ante tres testigos o ante personal de la Administración habilitado para ello.",
+    "a": "Ante notario, ante tres testigos o ante funcionarios de la Consejería de Sanidad habilitados para ello.",
     "b": "Solo ante notario.",
     "c": "Solo ante el médico de familia.",
     "d": "Solo ante un juez."
    },
    "correcta": "a",
-   "explicacion": "Notario, tres testigos o personal habilitado.",
+   "explicacion": "Notario, tres testigos o funcionario habilitado.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "34.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+    "cita": "c) Ante los funcionarios de la Consejería competente en materia de sanidad expresamente habilitados para tal función en los términos que reglamentariamente se establezcan."
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -20116,7 +22479,7 @@ window.BANCO = {
     "d": "t11-vp-solo-notario"
    },
    "leccion": {
-    "porque": "Hay tres vías: notario, tres testigos o personal de la Administración habilitado.",
+    "porque": "Hay tres vías: notario, tres testigos o funcionarios de la Consejería de Sanidad habilitados.",
     "descartes": {
      "b": "El notario es una de las tres vías, no la única.",
      "c": "El médico de familia no es una de las vías.",
@@ -20293,8 +22656,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "El CIP-SNS.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro: datos del anverso de la tarjeta sanitaria (nombre y apellidos del titular, CIP-SNS, CIP-AUT…) y entidad que la emite. Comprobar con el Real Decreto 183/2004, de 30 de enero, artículo 2 y anexo, en el BOE."
+    "tipo": "norma",
+    "norma": "RDTS",
+    "articulo": "3.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-2591#a3",
+    "cita": "Los datos básicos a incluir con carácter obligatorio en el anverso de la tarjeta sanitaria en soporte físico y en la imagen de la tarjeta sanitaria en soporte virtual son:"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -20329,8 +22695,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Es falso que no se incorpore: el documento se incorpora a la historia clínica.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "34.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+    "cita": "El documento de voluntades se incorporará a la historia clínica del paciente."
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -21556,8 +23925,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Un solo uso y cierre hermético, fácil y definitivo.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+    "tipo": "guia",
+    "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+    "fecha": "2010-10-21",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -21592,8 +23964,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Sin reencapuchar, en contenedor rígido.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+    "tipo": "guia",
+    "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+    "fecha": "2010-10-21",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -21628,8 +24003,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Rojo para el riesgo biológico, según el criterio del SCS.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+    "tipo": "guia",
+    "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+    "fecha": "2010-10-21",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -21640,7 +24018,7 @@ window.BANCO = {
     "d": "t13-envase-no-hermetico"
    },
    "leccion": {
-    "porque": "En las preguntas del SCS, el rojo identifica los residuos con riesgo de contaminación biológica; el azul queda para citostáticos y el negro para lo asimilable a urbano.",
+    "porque": "El Decreto 68/2010 de Cantabria pone en bolsa roja los residuos de riesgo infeccioso (art. 8) y en amarilla los del Grupo I, sin riesgo (art. 7). El azul queda para citostáticos, según la plantilla del SCS, y el negro para la basura corriente.",
     "descartes": {
      "b": "La negra es para lo que no tiene riesgo.",
      "c": "El azul suele reservarse para los citostáticos.",
@@ -21678,7 +24056,7 @@ window.BANCO = {
    "leccion": {
     "porque": "En el SCS los contenedores de citostáticos suelen ser azules. Lo que no cambia en ningún sitio: rígidos, de un solo uso y con la señal de citotóxico.",
     "descartes": {
-     "b": "El amarillo se usa en otros sitios; en el SCS los de citostáticos suelen ser azules.",
+     "b": "En Cantabria el amarillo es la bolsa del Grupo I, sin riesgo; los de citostáticos suelen ser azules según la plantilla del SCS.",
      "c": "La negra es para residuos sin riesgo.",
      "d": "Son de un solo uso."
     },
@@ -21700,8 +24078,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Incineración o esterilización en autoclave.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+    "tipo": "guia",
+    "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+    "fecha": "2010-10-21",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -22451,7 +24832,7 @@ window.BANCO = {
     "titulo": "Estudio Nacional sobre los Efectos Adversos ligados a la Hospitalización. ENEAS 2005",
     "organismo": "Ministerio de Sanidad y Consumo",
     "fecha": "2006",
-    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/proyectos/financiacionEstudios/estudiosEpidemiologicos/eneas.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -22490,7 +24871,7 @@ window.BANCO = {
     "titulo": "Estudio Nacional sobre los Efectos Adversos ligados a la Hospitalización. ENEAS 2005",
     "organismo": "Ministerio de Sanidad y Consumo",
     "fecha": "2006",
-    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/proyectos/financiacionEstudios/estudiosEpidemiologicos/eneas.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -22529,7 +24910,7 @@ window.BANCO = {
     "titulo": "SiNASP. Sistema de Notificación y Aprendizaje para la Seguridad del Paciente",
     "organismo": "Ministerio de Sanidad",
     "fecha": "2010",
-    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/proyectos/financiacionEstudios/sistemasInformacionNotificacion/incidentesEASNS/sinasp.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -22568,7 +24949,7 @@ window.BANCO = {
     "titulo": "SiNASP. Sistema de Notificación y Aprendizaje para la Seguridad del Paciente",
     "organismo": "Ministerio de Sanidad",
     "fecha": "2010",
-    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/proyectos/financiacionEstudios/sistemasInformacionNotificacion/incidentesEASNS/sinasp.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -22607,7 +24988,7 @@ window.BANCO = {
     "titulo": "SiNASP. Sistema de Notificación y Aprendizaje para la Seguridad del Paciente",
     "organismo": "Ministerio de Sanidad",
     "fecha": "2010",
-    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/proyectos/financiacionEstudios/sistemasInformacionNotificacion/incidentesEASNS/sinasp.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -22646,7 +25027,7 @@ window.BANCO = {
     "titulo": "SiNASP. Sistema de Notificación y Aprendizaje para la Seguridad del Paciente",
     "organismo": "Ministerio de Sanidad",
     "fecha": "2010",
-    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/proyectos/financiacionEstudios/sistemasInformacionNotificacion/incidentesEASNS/sinasp.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -22838,7 +25219,7 @@ window.BANCO = {
     "titulo": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Período 2015-2020",
     "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
     "fecha": "2016",
-    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/informacion/publicaciones/2026/home.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -22877,7 +25258,7 @@ window.BANCO = {
     "titulo": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Período 2015-2020",
     "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
     "fecha": "2016",
-    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/informacion/publicaciones/2026/home.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -22888,13 +25269,13 @@ window.BANCO = {
     "d": "t14-estrategia-lineas"
    },
    "leccion": {
-    "porque": "La participación de pacientes y ciudadanos es una de sus seis líneas.",
+    "porque": "La participación de pacientes y ciudadanos es una de sus seis líneas, y sigue siéndolo en la Estrategia 2025-2035, que tiene siete.",
     "descartes": {
      "b": "La estrategia promueve una cultura no punitiva.",
      "c": "La notificación es solo una parte de una de sus seis líneas.",
      "d": "El gasto no es una línea de la estrategia."
     },
-    "truco": "Seis líneas: cultura, prácticas, notificación, pacientes, investigación, internacional."
+    "truco": "Seis líneas en 2015-2020: cultura, prácticas, notificación, pacientes, investigación, internacional. En 2025-2035, siete: se añade «todos los ámbitos asistenciales»."
    }
   },
   {
@@ -22955,7 +25336,7 @@ window.BANCO = {
     "titulo": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Período 2015-2020",
     "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
     "fecha": "2016",
-    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/informacion/publicaciones/2026/home.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -23543,7 +25924,7 @@ window.BANCO = {
     "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
     "organismo": "Centers for Disease Control and Prevention (HICPAC)",
     "fecha": "2008",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -23582,7 +25963,7 @@ window.BANCO = {
     "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
     "organismo": "Centers for Disease Control and Prevention (HICPAC)",
     "fecha": "2008",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -23693,7 +26074,7 @@ window.BANCO = {
     "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
     "organismo": "Centers for Disease Control and Prevention (HICPAC)",
     "fecha": "2008",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -23927,7 +26308,7 @@ window.BANCO = {
     "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
     "organismo": "Centers for Disease Control and Prevention (HICPAC)",
     "fecha": "2008",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -23966,7 +26347,7 @@ window.BANCO = {
     "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
     "organismo": "Centers for Disease Control and Prevention (HICPAC)",
     "fecha": "2008",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -24044,7 +26425,7 @@ window.BANCO = {
     "titulo": "Guideline for Disinfection and Sterilization in Healthcare Facilities",
     "organismo": "Centers for Disease Control and Prevention (HICPAC)",
     "fecha": "2008",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -24599,7 +26980,7 @@ window.BANCO = {
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -24638,7 +27019,7 @@ window.BANCO = {
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -24677,7 +27058,7 @@ window.BANCO = {
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -24787,8 +27168,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Hepatitis A: transmisión fecal-oral, aislamiento entérico.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de las medidas de aislamiento (clasificación clásica de los aislamientos)."
+    "tipo": "guia",
+    "titulo": "Guideline for Isolation Precautions, Appendix A: Type and Duration of Precautions Recommended for Selected Infections and Conditions",
+    "organismo": "Centers for Disease Control and Prevention (CDC)",
+    "fecha": "2007, con actualizaciones; consultado el 2 de diciembre de 2026",
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -24827,7 +27211,7 @@ window.BANCO = {
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -24902,7 +27286,7 @@ window.BANCO = {
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -24941,7 +27325,7 @@ window.BANCO = {
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -24980,7 +27364,7 @@ window.BANCO = {
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -34633,8 +37017,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "No responde y no respira con normalidad: llamar y empezar.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+    "tipo": "guia",
+    "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+    "organismo": "European Resuscitation Council (revista Resuscitation)",
+    "fecha": "2025",
+    "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -34669,8 +37056,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "100-120 por minuto, 5-6 cm.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+    "tipo": "guia",
+    "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+    "organismo": "European Resuscitation Council (revista Resuscitation)",
+    "fecha": "2025",
+    "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -34741,8 +37131,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Donde está la víctima, boca arriba y sobre superficie dura.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+    "tipo": "guia",
+    "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+    "organismo": "European Resuscitation Council (revista Resuscitation)",
+    "fecha": "2025",
+    "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -34813,8 +37206,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Cinco golpes en la espalda y cinco compresiones abdominales, alternando.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), obstrucción de la vía aérea por cuerpo extraño; y Recomendaciones ERC 2025 (CERCP), atragantamiento (OVACE) en el adulto"
+    "tipo": "guia",
+    "titulo": "European Resuscitation Council Guidelines 2025: First Aid",
+    "organismo": "European Resuscitation Council (revista Resuscitation)",
+    "fecha": "2025",
+    "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00264-3/fulltext"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -39886,39 +42282,6 @@ window.BANCO = {
  ],
  "desactualizadas": [
   {
-   "id": "scs-2023-043",
-   "tema": "",
-   "subtema": "",
-   "materia": 13,
-   "enunciado": "Según el plan de residuos de Cantabria 2017/2023, ¿en cuántos grupos se clasifican los residuos sanitarios?",
-   "opciones": {
-    "a": "I grupo.",
-    "b": "II grupos.",
-    "c": "III grupos.",
-    "d": "IV grupos."
-   },
-   "correcta": "b",
-   "explicacion": "",
-   "fuente": {
-    "tipo": "examen",
-    "url": "https://procesos-seleccion.scsalud.es/storage/ope/348/1681382631-PLANTILLA%20TCAE.pdf"
-   },
-   "imagen": null,
-   "verificado_el": "2026-12-02",
-   "oficial": {
-    "examen": "scs-2023",
-    "numero": 43,
-    "reserva": false
-   },
-   "subdestreza": "t13-concepto",
-   "vigencia": {
-    "estado": "desactualizada",
-    "revisado_el": "2026-12-02",
-    "motivo": "Cita el Plan de Residuos de Cantabria 2017-2023, ya caducado. La clasificación vigente de los residuos sanitarios es la del Decreto 68/2010.",
-    "norma": "Plan de Residuos de Cantabria 2017-2023"
-   }
-  },
-  {
    "id": "scs-2023-130",
    "tema": "",
    "subtema": "",
@@ -39951,5 +42314,3129 @@ window.BANCO = {
     "norma": "Pacto Europeo para la Salud Mental y el Bienestar (2008)"
    }
   }
- ]
+ ],
+ "frecuencia": {
+  "examenes": [
+   "scs-2023",
+   "scs-2024",
+   "scs-2026"
+  ],
+  "preguntas": 430,
+  "repeticion": {
+   "scs-2024": {
+    "preguntas": 110,
+    "concepto_visto": 53,
+    "repetida": 8
+   },
+   "scs-2026": {
+    "preguntas": 160,
+    "concepto_visto": 106,
+    "repetida": 23
+   }
+  },
+  "temas": {
+   "1": {
+    "caidas": [
+     4,
+     5,
+     5
+    ],
+    "cuota": 3.4,
+    "esperadas": 5.1,
+    "puesto": 11
+   },
+   "2": {
+    "caidas": [
+     4,
+     0,
+     2
+    ],
+    "cuota": 1.3,
+    "esperadas": 1.9,
+    "puesto": 24
+   },
+   "3": {
+    "caidas": [
+     3,
+     4,
+     2
+    ],
+    "cuota": 2.3,
+    "esperadas": 3.4,
+    "puesto": 19
+   },
+   "4": {
+    "caidas": [
+     1,
+     2,
+     0
+    ],
+    "cuota": 0.8,
+    "esperadas": 1.2,
+    "puesto": 30
+   },
+   "5": {
+    "caidas": [
+     6,
+     5,
+     1
+    ],
+    "cuota": 3.0,
+    "esperadas": 4.5,
+    "puesto": 17
+   },
+   "6": {
+    "caidas": [
+     3,
+     1,
+     1
+    ],
+    "cuota": 1.1,
+    "esperadas": 1.7,
+    "puesto": 29
+   },
+   "7": {
+    "caidas": [
+     3,
+     0,
+     3
+    ],
+    "cuota": 1.2,
+    "esperadas": 1.9,
+    "puesto": 27
+   },
+   "8": {
+    "caidas": [
+     6,
+     0,
+     1
+    ],
+    "cuota": 1.5,
+    "esperadas": 2.2,
+    "puesto": 23
+   },
+   "9": {
+    "caidas": [
+     5,
+     2,
+     6
+    ],
+    "cuota": 2.9,
+    "esperadas": 4.3,
+    "puesto": 18
+   },
+   "10": {
+    "caidas": [
+     2,
+     0,
+     4
+    ],
+    "cuota": 1.3,
+    "esperadas": 1.9,
+    "puesto": 25
+   },
+   "11": {
+    "caidas": [
+     5,
+     3,
+     7
+    ],
+    "cuota": 3.4,
+    "esperadas": 5.1,
+    "puesto": 12
+   },
+   "12": {
+    "caidas": [
+     4,
+     0,
+     2
+    ],
+    "cuota": 1.3,
+    "esperadas": 1.9,
+    "puesto": 26
+   },
+   "13": {
+    "caidas": [
+     4,
+     1,
+     2
+    ],
+    "cuota": 1.6,
+    "esperadas": 2.3,
+    "puesto": 22
+   },
+   "14": {
+    "caidas": [
+     3,
+     0,
+     3
+    ],
+    "cuota": 1.2,
+    "esperadas": 1.9,
+    "puesto": 28
+   },
+   "15": {
+    "caidas": [
+     7,
+     1,
+     7
+    ],
+    "cuota": 3.2,
+    "esperadas": 4.8,
+    "puesto": 14
+   },
+   "16": {
+    "caidas": [
+     5,
+     9,
+     6
+    ],
+    "cuota": 5.0,
+    "esperadas": 7.5,
+    "puesto": 7
+   },
+   "17": {
+    "caidas": [
+     4,
+     2,
+     8
+    ],
+    "cuota": 3.1,
+    "esperadas": 4.7,
+    "puesto": 16
+   },
+   "18": {
+    "caidas": [
+     8,
+     9,
+     5
+    ],
+    "cuota": 5.4,
+    "esperadas": 8.2,
+    "puesto": 5
+   },
+   "19": {
+    "caidas": [
+     4,
+     11,
+     6
+    ],
+    "cuota": 5.4,
+    "esperadas": 8.1,
+    "puesto": 6
+   },
+   "20": {
+    "caidas": [
+     3,
+     4,
+     10
+    ],
+    "cuota": 3.9,
+    "esperadas": 5.9,
+    "puesto": 9
+   },
+   "21": {
+    "caidas": [
+     4,
+     1,
+     3
+    ],
+    "cuota": 1.8,
+    "esperadas": 2.6,
+    "puesto": 20
+   },
+   "22": {
+    "caidas": [
+     8,
+     3,
+     3
+    ],
+    "cuota": 3.2,
+    "esperadas": 4.8,
+    "puesto": 15
+   },
+   "23": {
+    "caidas": [
+     9,
+     4,
+     15
+    ],
+    "cuota": 6.2,
+    "esperadas": 9.3,
+    "puesto": 4
+   },
+   "24": {
+    "caidas": [
+     4,
+     4,
+     7
+    ],
+    "cuota": 3.5,
+    "esperadas": 5.3,
+    "puesto": 10
+   },
+   "25": {
+    "caidas": [
+     12,
+     8,
+     17
+    ],
+    "cuota": 8.5,
+    "esperadas": 12.7,
+    "puesto": 1
+   },
+   "26": {
+    "caidas": [
+     13,
+     8,
+     13
+    ],
+    "cuota": 7.8,
+    "esperadas": 11.8,
+    "puesto": 2
+   },
+   "27": {
+    "caidas": [
+     4,
+     9,
+     7
+    ],
+    "cuota": 5.0,
+    "esperadas": 7.5,
+    "puesto": 8
+   },
+   "28": {
+    "caidas": [
+     5,
+     0,
+     3
+    ],
+    "cuota": 1.7,
+    "esperadas": 2.5,
+    "puesto": 21
+   },
+   "29": {
+    "caidas": [
+     4,
+     6,
+     3
+    ],
+    "cuota": 3.3,
+    "esperadas": 4.9,
+    "puesto": 13
+   },
+   "30": {
+    "caidas": [
+     13,
+     8,
+     8
+    ],
+    "cuota": 6.8,
+    "esperadas": 10.2,
+    "puesto": 3
+   }
+  },
+  "conceptos": [
+   {
+    "id": "t01-c01",
+    "tema": 1,
+    "subtema": "Constitución Española",
+    "nombre": "Artículo 2: unidad de la Nación y derecho a la autonomía",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-003",
+     "scs-2026-005"
+    ]
+   },
+   {
+    "id": "t01-c02",
+    "tema": 1,
+    "subtema": "Constitución Española",
+    "nombre": "Artículo 3: el castellano y las demás lenguas",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-004",
+     "scs-2024-005"
+    ]
+   },
+   {
+    "id": "t01-c03",
+    "tema": 1,
+    "subtema": "Constitución Española",
+    "nombre": "La protección de la salud como principio rector (artículo 43)",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-004",
+     "scs-2026-004"
+    ]
+   },
+   {
+    "id": "t01-c04",
+    "tema": 1,
+    "subtema": "Constitución Española",
+    "nombre": "Artículo 28: libertad sindical",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-001"
+    ]
+   },
+   {
+    "id": "t01-c05",
+    "tema": 1,
+    "subtema": "Constitución Española",
+    "nombre": "Artículo 137: organización territorial del Estado",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-002"
+    ]
+   },
+   {
+    "id": "t01-c06",
+    "tema": 1,
+    "subtema": "Estatuto de Autonomía para Cantabria",
+    "nombre": "Artículo 1: denominación y de quién emanan los poderes",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-001",
+     "scs-2024-002"
+    ]
+   },
+   {
+    "id": "t01-c07",
+    "tema": 1,
+    "subtema": "Estatuto de Autonomía para Cantabria",
+    "nombre": "Artículo 4: condición política de cántabro",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-003"
+    ]
+   },
+   {
+    "id": "t01-c08",
+    "tema": 1,
+    "subtema": "Estatuto de Autonomía para Cantabria",
+    "nombre": "Parlamento de Cantabria",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-003"
+    ]
+   },
+   {
+    "id": "t01-c09",
+    "tema": 1,
+    "subtema": "Estatuto de Autonomía para Cantabria",
+    "nombre": "Defensor del Pueblo cántabro: mayoría de tres quintos",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-001"
+    ]
+   },
+   {
+    "id": "t01-c10",
+    "tema": 1,
+    "subtema": "Estatuto de Autonomía para Cantabria",
+    "nombre": "Competencias exclusivas: instituciones de autogobierno",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-002"
+    ]
+   },
+   {
+    "id": "t02-c01",
+    "tema": 2,
+    "subtema": "Ley 14/1986, General de Sanidad",
+    "nombre": "Objeto de la ley y carácter de norma básica (artículos 1 y 2)",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-005",
+     "scs-2026-007"
+    ]
+   },
+   {
+    "id": "t02-c02",
+    "tema": 2,
+    "subtema": "Ley 14/1986, General de Sanidad",
+    "nombre": "Artículo 3: promoción de la salud y prevención",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-006"
+    ]
+   },
+   {
+    "id": "t02-c03",
+    "tema": 2,
+    "subtema": "Ley 14/1986, General de Sanidad",
+    "nombre": "Artículo 11: obligaciones de los ciudadanos",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-006"
+    ]
+   },
+   {
+    "id": "t02-c04",
+    "tema": 2,
+    "subtema": "Ley 14/1986, General de Sanidad",
+    "nombre": "Artículo 50: un Servicio de Salud en cada comunidad",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-007"
+    ]
+   },
+   {
+    "id": "t02-c05",
+    "tema": 2,
+    "subtema": "Ley 14/1986, General de Sanidad",
+    "nombre": "Artículo 62: delimitación de las zonas básicas de salud",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-008"
+    ]
+   },
+   {
+    "id": "t03-c01",
+    "tema": 3,
+    "subtema": "Organización del Sistema Autonómico de Salud",
+    "nombre": "Artículo 9: las Áreas de Salud",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-009",
+     "scs-2024-010",
+     "scs-2026-008"
+    ]
+   },
+   {
+    "id": "t03-c02",
+    "tema": 3,
+    "subtema": "Organización del Sistema Autonómico de Salud",
+    "nombre": "Artículo 4: los ciudadanos, eje del sistema",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-007"
+    ]
+   },
+   {
+    "id": "t03-c03",
+    "tema": 3,
+    "subtema": "Organización del Sistema Autonómico de Salud",
+    "nombre": "Artículo 5: quién integra el Sistema Autonómico de Salud",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-008"
+    ]
+   },
+   {
+    "id": "t03-c04",
+    "tema": 3,
+    "subtema": "Organización del Sistema Autonómico de Salud",
+    "nombre": "Artículo 12: Atención Primaria",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-011"
+    ]
+   },
+   {
+    "id": "t03-c05",
+    "tema": 3,
+    "subtema": "Derechos y deberes de los ciudadanos",
+    "nombre": "Artículo 36: intimidad, dignidad y conocer a los profesionales",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-009"
+    ]
+   },
+   {
+    "id": "t03-c06",
+    "tema": 3,
+    "subtema": "Derechos y deberes de los ciudadanos",
+    "nombre": "Artículo 50: obligación de aceptar el alta",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-012"
+    ]
+   },
+   {
+    "id": "t04-c01",
+    "tema": 4,
+    "subtema": "Clasificación del personal estatutario",
+    "nombre": "Clasificación por función y por nivel del título",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-009",
+     "scs-2024-014"
+    ]
+   },
+   {
+    "id": "t04-c02",
+    "tema": 4,
+    "subtema": "Adquisición y pérdida de la condición",
+    "nombre": "Pérdida y recuperación de la condición de personal estatutario fijo",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-011"
+    ]
+   },
+   {
+    "id": "t05-c01",
+    "tema": 5,
+    "subtema": "Selección y provisión",
+    "nombre": "Sistema y principios de selección: concurso-oposición",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-014",
+     "scs-2024-018"
+    ]
+   },
+   {
+    "id": "t05-c02",
+    "tema": 5,
+    "subtema": "Selección y provisión",
+    "nombre": "Concurso de traslados: contenido de la convocatoria",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-015"
+    ]
+   },
+   {
+    "id": "t05-c03",
+    "tema": 5,
+    "subtema": "Carrera y retribuciones",
+    "nombre": "Carrera profesional: grados y años exigidos",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-019"
+    ]
+   },
+   {
+    "id": "t05-c04",
+    "tema": 5,
+    "subtema": "Carrera y retribuciones",
+    "nombre": "Retribuciones básicas: sueldo y trienios",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-012"
+    ]
+   },
+   {
+    "id": "t05-c05",
+    "tema": 5,
+    "subtema": "Situaciones administrativas",
+    "nombre": "Excedencia por cuidado de hijos y familiares: tres años",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-013",
+     "scs-2024-015"
+    ]
+   },
+   {
+    "id": "t05-c06",
+    "tema": 5,
+    "subtema": "Situaciones administrativas",
+    "nombre": "Servicios especiales y excedencia por prestar servicios en el sector público",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-016",
+     "scs-2026-010"
+    ]
+   },
+   {
+    "id": "t05-c07",
+    "tema": 5,
+    "subtema": "Régimen disciplinario",
+    "nombre": "Faltas, prescripción y sanciones",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-010",
+     "scs-2023-017",
+     "scs-2023-018"
+    ]
+   },
+   {
+    "id": "t06-c01",
+    "tema": 6,
+    "subtema": "Ley Orgánica 3/2007, de igualdad",
+    "nombre": "Definiciones: acoso sexual y discriminación directa",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-019",
+     "scs-2026-011"
+    ]
+   },
+   {
+    "id": "t06-c02",
+    "tema": 6,
+    "subtema": "Ley Orgánica 3/2007, de igualdad",
+    "nombre": "Igualdad en la política de salud y en las Administraciones",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-020",
+     "scs-2023-021"
+    ]
+   },
+   {
+    "id": "t06-c03",
+    "tema": 6,
+    "subtema": "Ley Orgánica 3/2007, de igualdad",
+    "nombre": "Artículo 2: ámbito de aplicación",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-016"
+    ]
+   },
+   {
+    "id": "t07-c01",
+    "tema": 7,
+    "subtema": "Mapa Sanitario de Cantabria",
+    "nombre": "Áreas de Salud: nombres y qué Zonas tiene cada una",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-022",
+     "scs-2023-023"
+    ]
+   },
+   {
+    "id": "t07-c02",
+    "tema": 7,
+    "subtema": "Mapa Sanitario de Cantabria",
+    "nombre": "Zonas de Salud: municipios y centro de salud",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-024",
+     "scs-2026-012",
+     "scs-2026-013"
+    ]
+   },
+   {
+    "id": "t07-c03",
+    "tema": 7,
+    "subtema": "Estatuto del Servicio Cántabro de Salud",
+    "nombre": "Competencias del Director Gerente",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-014"
+    ]
+   },
+   {
+    "id": "t08-c01",
+    "tema": 8,
+    "subtema": "Ley 31/1995, de Prevención de Riesgos Laborales",
+    "nombre": "Artículo 3: ámbito de aplicación y exclusiones",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-025",
+     "scs-2023-026"
+    ]
+   },
+   {
+    "id": "t08-c02",
+    "tema": 8,
+    "subtema": "Ley 31/1995, de Prevención de Riesgos Laborales",
+    "nombre": "Artículo 4: definiciones (equipo de protección individual)",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-028"
+    ]
+   },
+   {
+    "id": "t08-c03",
+    "tema": 8,
+    "subtema": "Ley 31/1995, de Prevención de Riesgos Laborales",
+    "nombre": "Artículo 9: Inspección de Trabajo y Seguridad Social",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-027"
+    ]
+   },
+   {
+    "id": "t08-c04",
+    "tema": 8,
+    "subtema": "Ley 31/1995, de Prevención de Riesgos Laborales",
+    "nombre": "Artículos 15 y 16: principios de la acción preventiva y plan de prevención",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-030",
+     "scs-2026-015"
+    ]
+   },
+   {
+    "id": "t08-c05",
+    "tema": 8,
+    "subtema": "Ley 31/1995, de Prevención de Riesgos Laborales",
+    "nombre": "Artículo 22: vigilancia de la salud",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-029"
+    ]
+   },
+   {
+    "id": "t09-c01",
+    "tema": 9,
+    "subtema": "Salud y enfermedad: conceptos",
+    "nombre": "La OMS: fundación y fines",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-035",
+     "scs-2023-036"
+    ]
+   },
+   {
+    "id": "t09-c02",
+    "tema": 9,
+    "subtema": "Salud y enfermedad: conceptos",
+    "nombre": "Indicadores de salud (Swaroop, indicadores indirectos)",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-r03",
+     "scs-2026-016"
+    ]
+   },
+   {
+    "id": "t09-c03",
+    "tema": 9,
+    "subtema": "Salud y enfermedad: conceptos",
+    "nombre": "Vocabulario clínico: etiología, diagnóstico, anemia",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-054",
+     "scs-2026-017",
+     "scs-2026-019"
+    ]
+   },
+   {
+    "id": "t09-c04",
+    "tema": 9,
+    "subtema": "Promoción y prevención",
+    "nombre": "Cribados poblacionales",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-036"
+    ]
+   },
+   {
+    "id": "t09-c05",
+    "tema": 9,
+    "subtema": "Promoción y prevención",
+    "nombre": "Promoción de la salud en la persona mayor",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-129"
+    ]
+   },
+   {
+    "id": "t09-c06",
+    "tema": 9,
+    "subtema": "Violencia de género",
+    "nombre": "Definición y fines en las leyes de violencia de género",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-017",
+     "scs-2024-020"
+    ]
+   },
+   {
+    "id": "t09-c07",
+    "tema": 9,
+    "subtema": "Violencia de género",
+    "nombre": "Protocolo común del SNS: funciones del sistema sanitario e indicadores de sospecha",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-018",
+     "scs-2026-r01"
+    ]
+   },
+   {
+    "id": "t10-c01",
+    "tema": 10,
+    "subtema": "Salud laboral",
+    "nombre": "Síndrome de burnout",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-033",
+     "scs-2026-020"
+    ]
+   },
+   {
+    "id": "t10-c02",
+    "tema": 10,
+    "subtema": "Salud laboral",
+    "nombre": "Manipulación manual de cargas",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-034",
+     "scs-2026-021"
+    ]
+   },
+   {
+    "id": "t10-c03",
+    "tema": 10,
+    "subtema": "Salud laboral",
+    "nombre": "Señalización de zonas con radiaciones",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-033"
+    ]
+   },
+   {
+    "id": "t10-c04",
+    "tema": 10,
+    "subtema": "Salud laboral",
+    "nombre": "Plan ante incidentes violentos en el ámbito sanitario de Cantabria",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-r02"
+    ]
+   },
+   {
+    "id": "t11-c01",
+    "tema": 11,
+    "subtema": "Autonomía del paciente (Ley 41/2002)",
+    "nombre": "Consentimiento informado: cuándo por escrito y cuándo no hace falta",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-006",
+     "scs-2026-027"
+    ]
+   },
+   {
+    "id": "t11-c02",
+    "tema": 11,
+    "subtema": "Autonomía del paciente (Ley 41/2002)",
+    "nombre": "Derecho a la información y renuncia a recibirla",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-025"
+    ]
+   },
+   {
+    "id": "t11-c03",
+    "tema": 11,
+    "subtema": "Autonomía del paciente (Ley 41/2002)",
+    "nombre": "Historia clínica: definición y acceso",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-038",
+     "scs-2026-026"
+    ]
+   },
+   {
+    "id": "t11-c04",
+    "tema": 11,
+    "subtema": "Secreto profesional",
+    "nombre": "Secreto profesional y cuándo cede",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-039",
+     "scs-2023-040"
+    ]
+   },
+   {
+    "id": "t11-c05",
+    "tema": 11,
+    "subtema": "Bioética",
+    "nombre": "Comité de ética asistencial",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-097",
+     "scs-2026-139"
+    ]
+   },
+   {
+    "id": "t11-c06",
+    "tema": 11,
+    "subtema": "Bioética",
+    "nombre": "Principios de la bioética en el paciente terminal",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-134",
+     "scs-2024-098"
+    ]
+   },
+   {
+    "id": "t11-c07",
+    "tema": 11,
+    "subtema": "Voluntades previas",
+    "nombre": "Voluntades previas: documento y Registro de Cantabria",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-013",
+     "scs-2023-r02",
+     "scs-2026-023"
+    ]
+   },
+   {
+    "id": "t11-c08",
+    "tema": 11,
+    "subtema": "Tarjeta sanitaria",
+    "nombre": "Tarjeta sanitaria individual",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-022",
+     "scs-2026-024"
+    ]
+   },
+   {
+    "id": "t12-c01",
+    "tema": 12,
+    "subtema": "Modelos y proceso de enfermería",
+    "nombre": "Virginia Henderson y las necesidades básicas",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-031",
+     "scs-2026-050"
+    ]
+   },
+   {
+    "id": "t12-c02",
+    "tema": 12,
+    "subtema": "Modelos y proceso de enfermería",
+    "nombre": "Otras autoras: Maslow y Gordon",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-032",
+     "scs-2023-r01"
+    ]
+   },
+   {
+    "id": "t12-c03",
+    "tema": 12,
+    "subtema": "Modelos y proceso de enfermería",
+    "nombre": "Etapas del proceso de atención de enfermería (PAE)",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-029"
+    ]
+   },
+   {
+    "id": "t12-c04",
+    "tema": 12,
+    "subtema": "Relación con el paciente",
+    "nombre": "Comunicación y relación de ayuda",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-037",
+     "scs-2026-031"
+    ]
+   },
+   {
+    "id": "t13-c01",
+    "tema": 13,
+    "subtema": "Residuos sanitarios",
+    "nombre": "Definición y clasificación de los residuos sanitarios",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-043",
+     "scs-2026-034"
+    ]
+   },
+   {
+    "id": "t13-c02",
+    "tema": 13,
+    "subtema": "Residuos sanitarios",
+    "nombre": "Envases y colores de recogida",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-042",
+     "scs-2023-044"
+    ]
+   },
+   {
+    "id": "t13-c03",
+    "tema": 13,
+    "subtema": "Residuos sanitarios",
+    "nombre": "Residuos citostáticos y su manipulación",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-041",
+     "scs-2024-027"
+    ]
+   },
+   {
+    "id": "t13-c04",
+    "tema": 13,
+    "subtema": "Residuos sanitarios",
+    "nombre": "Cortantes y punzantes: gestión final",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-046"
+    ]
+   },
+   {
+    "id": "t14-c01",
+    "tema": 14,
+    "subtema": "Seguridad del paciente",
+    "nombre": "SiNASP: notificación de incidentes",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-046",
+     "scs-2026-035"
+    ]
+   },
+   {
+    "id": "t14-c02",
+    "tema": 14,
+    "subtema": "Seguridad del paciente",
+    "nombre": "Identificación inequívoca del paciente",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-045",
+     "scs-2026-103"
+    ]
+   },
+   {
+    "id": "t14-c03",
+    "tema": 14,
+    "subtema": "Calidad asistencial",
+    "nombre": "Calidad asistencial: concepto y líneas de trabajo del SCS",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-r06",
+     "scs-2026-028"
+    ]
+   },
+   {
+    "id": "t15-c01",
+    "tema": 15,
+    "subtema": "Limpieza del instrumental",
+    "nombre": "Limpieza y descontaminación del instrumental",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-049",
+     "scs-2026-037",
+     "scs-2026-038",
+     "scs-2026-116"
+    ]
+   },
+   {
+    "id": "t15-c02",
+    "tema": 15,
+    "subtema": "Desinfección y antisepsia",
+    "nombre": "Desinfección: definición y métodos físicos",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-059",
+     "scs-2024-067"
+    ]
+   },
+   {
+    "id": "t15-c03",
+    "tema": 15,
+    "subtema": "Desinfección y antisepsia",
+    "nombre": "Antisépticos",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-050",
+     "scs-2026-039"
+    ]
+   },
+   {
+    "id": "t15-c04",
+    "tema": 15,
+    "subtema": "Desinfección y antisepsia",
+    "nombre": "Clasificación de Spaulding",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-108"
+    ]
+   },
+   {
+    "id": "t15-c05",
+    "tema": 15,
+    "subtema": "Esterilización",
+    "nombre": "Esterilización: definición y finalidad",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-051",
+     "scs-2026-040"
+    ]
+   },
+   {
+    "id": "t15-c06",
+    "tema": 15,
+    "subtema": "Esterilización",
+    "nombre": "Autoclave y otros métodos de esterilización",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-053",
+     "scs-2023-057",
+     "scs-2026-041"
+    ]
+   },
+   {
+    "id": "t15-c07",
+    "tema": 15,
+    "subtema": "Esterilización",
+    "nombre": "Central de esterilización: zonas",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-052"
+    ]
+   },
+   {
+    "id": "t16-c01",
+    "tema": 16,
+    "subtema": "Cadena epidemiológica e infección",
+    "nombre": "Cadena epidemiológica: eslabones, reservorio, huésped y vías de transmisión",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-022",
+     "scs-2024-030",
+     "scs-2026-043",
+     "scs-2026-044",
+     "scs-2026-047"
+    ]
+   },
+   {
+    "id": "t16-c02",
+    "tema": 16,
+    "subtema": "Cadena epidemiológica e infección",
+    "nombre": "Epidemiología y enfermedades infecciosas",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-028",
+     "scs-2024-029"
+    ]
+   },
+   {
+    "id": "t16-c03",
+    "tema": 16,
+    "subtema": "Cadena epidemiológica e infección",
+    "nombre": "Infecciones nosocomiales",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-055",
+     "scs-2024-023"
+    ]
+   },
+   {
+    "id": "t16-c04",
+    "tema": 16,
+    "subtema": "Precauciones y aislamientos",
+    "nombre": "Higiene de manos, guantes y precauciones estándar",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-047",
+     "scs-2023-060",
+     "scs-2026-042"
+    ]
+   },
+   {
+    "id": "t16-c05",
+    "tema": 16,
+    "subtema": "Precauciones y aislamientos",
+    "nombre": "Tipos de aislamiento y a quién se aplica cada uno",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-056",
+     "scs-2023-061",
+     "scs-2024-025",
+     "scs-2024-026",
+     "scs-2024-031",
+     "scs-2026-045"
+    ]
+   },
+   {
+    "id": "t16-c06",
+    "tema": 16,
+    "subtema": "Muestras biológicas",
+    "nombre": "Toma y transporte de muestras",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-024",
+     "scs-2026-115"
+    ]
+   },
+   {
+    "id": "t17-c01",
+    "tema": 17,
+    "subtema": "Higiene del paciente",
+    "nombre": "Aseo en cama: orden, jabón y de limpio a sucio",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-063",
+     "scs-2026-051",
+     "scs-2026-055"
+    ]
+   },
+   {
+    "id": "t17-c02",
+    "tema": 17,
+    "subtema": "Higiene del paciente",
+    "nombre": "Higiene de los ojos: sentido de la limpieza",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-064",
+     "scs-2026-146"
+    ]
+   },
+   {
+    "id": "t17-c03",
+    "tema": 17,
+    "subtema": "Higiene del paciente",
+    "nombre": "Higiene de la boca",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-097",
+     "scs-2026-053"
+    ]
+   },
+   {
+    "id": "t17-c04",
+    "tema": 17,
+    "subtema": "Higiene del paciente",
+    "nombre": "Lavado del cabello en cama (posición de Roser)",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-054"
+    ]
+   },
+   {
+    "id": "t17-c05",
+    "tema": 17,
+    "subtema": "Higiene del paciente",
+    "nombre": "Beneficios y objetivos de la higiene",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-062",
+     "scs-2026-052"
+    ]
+   },
+   {
+    "id": "t17-c06",
+    "tema": 17,
+    "subtema": "Higiene del paciente",
+    "nombre": "Intimidad durante el aseo",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-057"
+    ]
+   },
+   {
+    "id": "t17-c07",
+    "tema": 17,
+    "subtema": "Higiene del paciente",
+    "nombre": "Piel: maceración",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-048"
+    ]
+   },
+   {
+    "id": "t17-c08",
+    "tema": 17,
+    "subtema": "Higiene del paciente",
+    "nombre": "Sábana entremetida",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-040"
+    ]
+   },
+   {
+    "id": "t18-c01",
+    "tema": 18,
+    "subtema": "Anatomía del aparato locomotor",
+    "nombre": "Articulaciones: sinartrosis y articulación sinovial",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-065",
+     "scs-2023-066",
+     "scs-2024-041"
+    ]
+   },
+   {
+    "id": "t18-c02",
+    "tema": 18,
+    "subtema": "Anatomía del aparato locomotor",
+    "nombre": "Huesos: clasificación y partes del hueso largo",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-067",
+     "scs-2023-068",
+     "scs-2024-r02"
+    ]
+   },
+   {
+    "id": "t18-c03",
+    "tema": 18,
+    "subtema": "Anatomía del aparato locomotor",
+    "nombre": "Músculos sinérgicos",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-043"
+    ]
+   },
+   {
+    "id": "t18-c04",
+    "tema": 18,
+    "subtema": "Posiciones del paciente",
+    "nombre": "Posición de Fowler",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-069",
+     "scs-2024-046",
+     "scs-2026-059"
+    ]
+   },
+   {
+    "id": "t18-c05",
+    "tema": 18,
+    "subtema": "Posiciones del paciente",
+    "nombre": "Posición de Morestin o antitrendelenburg",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-070",
+     "scs-2026-060"
+    ]
+   },
+   {
+    "id": "t18-c06",
+    "tema": 18,
+    "subtema": "Posiciones del paciente",
+    "nombre": "Posición genupectoral o mahometana",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-050",
+     "scs-2026-062"
+    ]
+   },
+   {
+    "id": "t18-c07",
+    "tema": 18,
+    "subtema": "Posiciones del paciente",
+    "nombre": "Posición de Sims",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-049"
+    ]
+   },
+   {
+    "id": "t18-c08",
+    "tema": 18,
+    "subtema": "Movilización",
+    "nombre": "Cambios posturales: qué son y cada cuánto",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-072",
+     "scs-2024-042",
+     "scs-2026-061"
+    ]
+   },
+   {
+    "id": "t18-c09",
+    "tema": 18,
+    "subtema": "Movilización",
+    "nombre": "Movilización activa y pasiva, y deambulación",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-071",
+     "scs-2024-051",
+     "scs-2026-058"
+    ]
+   },
+   {
+    "id": "t18-c10",
+    "tema": 18,
+    "subtema": "Movilización",
+    "nombre": "Masaje: maniobras",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-039"
+    ]
+   },
+   {
+    "id": "t19-c01",
+    "tema": 19,
+    "subtema": "Úlceras por presión",
+    "nombre": "Escalas de riesgo: Norton y Braden",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-058",
+     "scs-2023-074",
+     "scs-2024-047",
+     "scs-2026-068"
+    ]
+   },
+   {
+    "id": "t19-c02",
+    "tema": 19,
+    "subtema": "Úlceras por presión",
+    "nombre": "Qué es una úlcera por presión: escara, tejidos afectados y categorías",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-073",
+     "scs-2024-044",
+     "scs-2026-064"
+    ]
+   },
+   {
+    "id": "t19-c03",
+    "tema": 19,
+    "subtema": "Úlceras por presión",
+    "nombre": "Localizaciones más frecuentes",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-053",
+     "scs-2026-066"
+    ]
+   },
+   {
+    "id": "t19-c04",
+    "tema": 19,
+    "subtema": "Úlceras por presión",
+    "nombre": "Isquemia de un tejido",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-r04",
+     "scs-2026-067"
+    ]
+   },
+   {
+    "id": "t19-c05",
+    "tema": 19,
+    "subtema": "Úlceras por presión",
+    "nombre": "Factores de riesgo: presión, cizallamiento y nutrición",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-055",
+     "scs-2024-057",
+     "scs-2026-063"
+    ]
+   },
+   {
+    "id": "t19-c06",
+    "tema": 19,
+    "subtema": "Úlceras por presión",
+    "nombre": "Desbridamiento y esfacelos",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-075",
+     "scs-2024-021",
+     "scs-2024-052"
+    ]
+   },
+   {
+    "id": "t19-c07",
+    "tema": 19,
+    "subtema": "Úlceras por presión",
+    "nombre": "Prevención: apósitos profilácticos",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-065"
+    ]
+   },
+   {
+    "id": "t19-c08",
+    "tema": 19,
+    "subtema": "La piel y sus lesiones",
+    "nombre": "Capas de la piel",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-056"
+    ]
+   },
+   {
+    "id": "t19-c09",
+    "tema": 19,
+    "subtema": "La piel y sus lesiones",
+    "nombre": "Lesiones elementales de la piel (telangiectasia, habón)",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-045",
+     "scs-2024-r03"
+    ]
+   },
+   {
+    "id": "t20-c01",
+    "tema": 20,
+    "subtema": "Termoterapia y crioterapia",
+    "nombre": "Termoterapia: concepto, factores y comprobaciones",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-076",
+     "scs-2023-077",
+     "scs-2024-068"
+    ]
+   },
+   {
+    "id": "t20-c02",
+    "tema": 20,
+    "subtema": "Termoterapia y crioterapia",
+    "nombre": "Efectos del calor y del frío sobre los vasos",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-071",
+     "scs-2026-073"
+    ]
+   },
+   {
+    "id": "t20-c03",
+    "tema": 20,
+    "subtema": "Termoterapia y crioterapia",
+    "nombre": "Técnicas de aplicación de calor",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-070",
+     "scs-2026-072",
+     "scs-2026-075"
+    ]
+   },
+   {
+    "id": "t20-c04",
+    "tema": 20,
+    "subtema": "Termoterapia y crioterapia",
+    "nombre": "Técnicas de aplicación de frío",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-074",
+     "scs-2026-076"
+    ]
+   },
+   {
+    "id": "t20-c05",
+    "tema": 20,
+    "subtema": "Termoterapia y crioterapia",
+    "nombre": "Hidroterapia: baños locales (maniluvio)",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-078"
+    ]
+   },
+   {
+    "id": "t20-c06",
+    "tema": 20,
+    "subtema": "Constantes vitales y equilibrio de líquidos",
+    "nombre": "Respiración y pulso: vocabulario (ortopnea, hiperpnea, taquicardia)",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-069",
+     "scs-2024-084",
+     "scs-2024-r09"
+    ]
+   },
+   {
+    "id": "t20-c07",
+    "tema": 20,
+    "subtema": "Constantes vitales y equilibrio de líquidos",
+    "nombre": "Pulsioxímetro",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-082"
+    ]
+   },
+   {
+    "id": "t20-c08",
+    "tema": 20,
+    "subtema": "Constantes vitales y equilibrio de líquidos",
+    "nombre": "Equilibrio hidroelectrolítico: aldosterona y deshidratación",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-078",
+     "scs-2026-079"
+    ]
+   },
+   {
+    "id": "t21-c01",
+    "tema": 21,
+    "subtema": "Eliminación urinaria",
+    "nombre": "Recogida de orina: urocultivo y diuresis de 24 horas",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-080",
+     "scs-2023-082"
+    ]
+   },
+   {
+    "id": "t21-c02",
+    "tema": 21,
+    "subtema": "Eliminación urinaria",
+    "nombre": "Función del aparato urinario y alteraciones de la orina",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-079",
+     "scs-2023-081"
+    ]
+   },
+   {
+    "id": "t21-c03",
+    "tema": 21,
+    "subtema": "Eliminación urinaria",
+    "nombre": "Cuidados de la sonda vesical",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-077"
+    ]
+   },
+   {
+    "id": "t21-c04",
+    "tema": 21,
+    "subtema": "Oxigenoterapia",
+    "nombre": "Oxigenoterapia y nebulizadores",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-080",
+     "scs-2026-081"
+    ]
+   },
+   {
+    "id": "t22-c01",
+    "tema": 22,
+    "subtema": "Eliminación intestinal",
+    "nombre": "Enemas: de limpieza y opaco",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-083",
+     "scs-2024-r05",
+     "scs-2026-084"
+    ]
+   },
+   {
+    "id": "t22-c02",
+    "tema": 22,
+    "subtema": "Eliminación intestinal",
+    "nombre": "Sondaje rectal",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-085"
+    ]
+   },
+   {
+    "id": "t22-c03",
+    "tema": 22,
+    "subtema": "Eliminación intestinal",
+    "nombre": "Heces: qué son y recogida de muestras",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-084",
+     "scs-2023-r04",
+     "scs-2024-054",
+     "scs-2024-058"
+    ]
+   },
+   {
+    "id": "t22-c04",
+    "tema": 22,
+    "subtema": "Eliminación intestinal",
+    "nombre": "Ostomías: cambio de bolsa y complicaciones",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-083",
+     "scs-2026-086"
+    ]
+   },
+   {
+    "id": "t22-c05",
+    "tema": 22,
+    "subtema": "Vómito y aparato digestivo",
+    "nombre": "Vómito: contenido y recogida de la muestra",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-086",
+     "scs-2023-087"
+    ]
+   },
+   {
+    "id": "t22-c06",
+    "tema": 22,
+    "subtema": "Vómito y aparato digestivo",
+    "nombre": "Estómago: cardias y gastritis",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-088",
+     "scs-2023-r10"
+    ]
+   },
+   {
+    "id": "t23-c01",
+    "tema": 23,
+    "subtema": "Dietas terapéuticas",
+    "nombre": "Dieta absoluta",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-091",
+     "scs-2026-090"
+    ]
+   },
+   {
+    "id": "t23-c02",
+    "tema": 23,
+    "subtema": "Dietas terapéuticas",
+    "nombre": "Dieta hiposódica",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-093",
+     "scs-2026-093"
+    ]
+   },
+   {
+    "id": "t23-c03",
+    "tema": 23,
+    "subtema": "Dietas terapéuticas",
+    "nombre": "Otras dietas: astringente, hipocalórica, túrmix y enfermedad de Crohn",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-090",
+     "scs-2023-094",
+     "scs-2024-r06",
+     "scs-2026-095"
+    ]
+   },
+   {
+    "id": "t23-c04",
+    "tema": 23,
+    "subtema": "Dietas terapéuticas",
+    "nombre": "Concepto de dieta",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-r09"
+    ]
+   },
+   {
+    "id": "t23-c05",
+    "tema": 23,
+    "subtema": "Nutrientes",
+    "nombre": "Proteínas: función y valor biológico",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-089",
+     "scs-2026-091",
+     "scs-2026-098"
+    ]
+   },
+   {
+    "id": "t23-c06",
+    "tema": 23,
+    "subtema": "Nutrientes",
+    "nombre": "Otros nutrientes y valor energético",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-092",
+     "scs-2026-r03"
+    ]
+   },
+   {
+    "id": "t23-c07",
+    "tema": 23,
+    "subtema": "Nutrientes",
+    "nombre": "Insulina y glucosa",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-096"
+    ]
+   },
+   {
+    "id": "t23-c08",
+    "tema": 23,
+    "subtema": "Nutrición enteral y parenteral",
+    "nombre": "Nutrición parenteral",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-095",
+     "scs-2024-061",
+     "scs-2026-096"
+    ]
+   },
+   {
+    "id": "t23-c09",
+    "tema": 23,
+    "subtema": "Nutrición enteral y parenteral",
+    "nombre": "Sonda nasogástrica: posición, tipo y técnica",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-060",
+     "scs-2026-087",
+     "scs-2026-088",
+     "scs-2026-089"
+    ]
+   },
+   {
+    "id": "t23-c10",
+    "tema": 23,
+    "subtema": "Nutrición enteral y parenteral",
+    "nombre": "Nutrición enteral: administración y gastrostomía",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-085",
+     "scs-2026-092",
+     "scs-2026-094"
+    ]
+   },
+   {
+    "id": "t23-c11",
+    "tema": 23,
+    "subtema": "Alteraciones de la deglución y la digestión",
+    "nombre": "Disfagia",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-097",
+     "scs-2026-135"
+    ]
+   },
+   {
+    "id": "t23-c12",
+    "tema": 23,
+    "subtema": "Alteraciones de la deglución y la digestión",
+    "nombre": "Pirosis",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-059"
+    ]
+   },
+   {
+    "id": "t24-c01",
+    "tema": 24,
+    "subtema": "Administración de medicamentos",
+    "nombre": "Los «correctos» de la administración",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-102",
+     "scs-2024-064"
+    ]
+   },
+   {
+    "id": "t24-c02",
+    "tema": 24,
+    "subtema": "Administración de medicamentos",
+    "nombre": "Conservación: fotosensibles, termolábiles, envase original y caducados",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-103",
+     "scs-2024-r07",
+     "scs-2026-032",
+     "scs-2026-r04"
+    ]
+   },
+   {
+    "id": "t24-c03",
+    "tema": 24,
+    "subtema": "Farmacología general",
+    "nombre": "Farmacocinética y absorción",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-100",
+     "scs-2024-065"
+    ]
+   },
+   {
+    "id": "t24-c04",
+    "tema": 24,
+    "subtema": "Farmacología general",
+    "nombre": "Interacción farmacológica",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-101",
+     "scs-2026-104"
+    ]
+   },
+   {
+    "id": "t24-c05",
+    "tema": 24,
+    "subtema": "Farmacología general",
+    "nombre": "Grupos de fármacos (carminativos)",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-066"
+    ]
+   },
+   {
+    "id": "t24-c06",
+    "tema": 24,
+    "subtema": "Farmacovigilancia y seguridad",
+    "nombre": "Farmacovigilancia: reacciones adversas y alergias",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-099",
+     "scs-2026-102"
+    ]
+   },
+   {
+    "id": "t24-c07",
+    "tema": 24,
+    "subtema": "Farmacovigilancia y seguridad",
+    "nombre": "Medicamentos de alto riesgo y de estrecho margen terapéutico",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-100",
+     "scs-2026-101"
+    ]
+   },
+   {
+    "id": "t25-c01",
+    "tema": 25,
+    "subtema": "Exploración y pruebas diagnósticas",
+    "nombre": "Exploración física y anamnesis",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-105",
+     "scs-2024-070",
+     "scs-2024-071",
+     "scs-2026-030",
+     "scs-2026-r06"
+    ]
+   },
+   {
+    "id": "t25-c02",
+    "tema": 25,
+    "subtema": "Exploración y pruebas diagnósticas",
+    "nombre": "Audiograma y audiometría",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-107",
+     "scs-2026-r05"
+    ]
+   },
+   {
+    "id": "t25-c03",
+    "tema": 25,
+    "subtema": "Exploración y pruebas diagnósticas",
+    "nombre": "Registros eléctricos: electrocardiograma y electroencefalograma",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-106",
+     "scs-2024-073",
+     "scs-2026-106"
+    ]
+   },
+   {
+    "id": "t25-c04",
+    "tema": 25,
+    "subtema": "Exploración y pruebas diagnósticas",
+    "nombre": "Gasometría arterial y espirometría",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-099",
+     "scs-2024-074",
+     "scs-2026-105"
+    ]
+   },
+   {
+    "id": "t25-c05",
+    "tema": 25,
+    "subtema": "Exploración y pruebas diagnósticas",
+    "nombre": "Punciones: paracentesis y toracocentesis",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-104",
+     "scs-2026-112",
+     "scs-2026-r08"
+    ]
+   },
+   {
+    "id": "t25-c06",
+    "tema": 25,
+    "subtema": "Exploración y pruebas diagnósticas",
+    "nombre": "Citología y biopsia",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-109",
+     "scs-2026-109",
+     "scs-2026-r07"
+    ]
+   },
+   {
+    "id": "t25-c07",
+    "tema": 25,
+    "subtema": "Exploración y pruebas diagnósticas",
+    "nombre": "Radiología con contraste y resonancia",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-108",
+     "scs-2023-110",
+     "scs-2024-072",
+     "scs-2026-110",
+     "scs-2026-111"
+    ]
+   },
+   {
+    "id": "t25-c08",
+    "tema": 25,
+    "subtema": "Quirófano",
+    "nombre": "Tipos de cirugía",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-111",
+     "scs-2023-112",
+     "scs-2024-081"
+    ]
+   },
+   {
+    "id": "t25-c09",
+    "tema": 25,
+    "subtema": "Quirófano",
+    "nombre": "Zonas del área quirúrgica",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-r05",
+     "scs-2026-117"
+    ]
+   },
+   {
+    "id": "t25-c10",
+    "tema": 25,
+    "subtema": "Quirófano",
+    "nombre": "Instrumental: diéresis",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-082",
+     "scs-2026-107"
+    ]
+   },
+   {
+    "id": "t25-c11",
+    "tema": 25,
+    "subtema": "Quirófano",
+    "nombre": "Drenajes: Penrose, redón y finalidad",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-083",
+     "scs-2026-114",
+     "scs-2026-118",
+     "scs-2026-r09"
+    ]
+   },
+   {
+    "id": "t25-c12",
+    "tema": 25,
+    "subtema": "Quirófano",
+    "nombre": "Posiciones quirúrgicas (Trendelenburg)",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-113"
+    ]
+   },
+   {
+    "id": "t25-c13",
+    "tema": 25,
+    "subtema": "Quirófano",
+    "nombre": "Lavado de manos quirúrgico",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-048"
+    ]
+   },
+   {
+    "id": "t26-c01",
+    "tema": 26,
+    "subtema": "Primeros auxilios y urgencias",
+    "nombre": "Conducta PAS y objetivos de los primeros auxilios",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-115",
+     "scs-2023-116",
+     "scs-2024-048"
+    ]
+   },
+   {
+    "id": "t26-c02",
+    "tema": 26,
+    "subtema": "Primeros auxilios y urgencias",
+    "nombre": "Urgencia y emergencia",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-117",
+     "scs-2026-127",
+     "scs-2026-r10"
+    ]
+   },
+   {
+    "id": "t26-c03",
+    "tema": 26,
+    "subtema": "Primeros auxilios y urgencias",
+    "nombre": "Asfixia, síncope y shock",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-118",
+     "scs-2023-120",
+     "scs-2023-r07"
+    ]
+   },
+   {
+    "id": "t26-c04",
+    "tema": 26,
+    "subtema": "Reanimación",
+    "nombre": "RCP básica y ambú",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-119",
+     "scs-2024-075",
+     "scs-2024-078",
+     "scs-2024-r08"
+    ]
+   },
+   {
+    "id": "t26-c05",
+    "tema": 26,
+    "subtema": "Reanimación",
+    "nombre": "Atragantamiento (OVACE) y maniobra de Heimlich",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-076",
+     "scs-2024-079"
+    ]
+   },
+   {
+    "id": "t26-c06",
+    "tema": 26,
+    "subtema": "Reanimación",
+    "nombre": "Carro de paradas",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-080",
+     "scs-2026-128",
+     "scs-2026-129"
+    ]
+   },
+   {
+    "id": "t26-c07",
+    "tema": 26,
+    "subtema": "Heridas, hemorragias y quemaduras",
+    "nombre": "Heridas según el agente: incisa y avulsión",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-121",
+     "scs-2026-120",
+     "scs-2026-121"
+    ]
+   },
+   {
+    "id": "t26-c08",
+    "tema": 26,
+    "subtema": "Heridas, hemorragias y quemaduras",
+    "nombre": "Heridas: profundidad, tiempo de evolución y cicatrización",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-114",
+     "scs-2023-122",
+     "scs-2026-069",
+     "scs-2026-122"
+    ]
+   },
+   {
+    "id": "t26-c09",
+    "tema": 26,
+    "subtema": "Heridas, hemorragias y quemaduras",
+    "nombre": "Hemorragias: tipos",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-077",
+     "scs-2026-123"
+    ]
+   },
+   {
+    "id": "t26-c10",
+    "tema": 26,
+    "subtema": "Heridas, hemorragias y quemaduras",
+    "nombre": "Hemoptisis",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-123",
+     "scs-2024-032"
+    ]
+   },
+   {
+    "id": "t26-c11",
+    "tema": 26,
+    "subtema": "Heridas, hemorragias y quemaduras",
+    "nombre": "Quemaduras: grados y regla de los 9",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-124",
+     "scs-2026-124"
+    ]
+   },
+   {
+    "id": "t26-c12",
+    "tema": 26,
+    "subtema": "Traumatismos y vendajes",
+    "nombre": "Traumatismos: fractura y calambre",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-119",
+     "scs-2026-125"
+    ]
+   },
+   {
+    "id": "t26-c13",
+    "tema": 26,
+    "subtema": "Traumatismos y vendajes",
+    "nombre": "Vendajes: técnicas y tijeras de Lister",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-113",
+     "scs-2026-126"
+    ]
+   },
+   {
+    "id": "t27-c01",
+    "tema": 27,
+    "subtema": "Envejecimiento",
+    "nombre": "Gerontología y concepto de envejecimiento",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-125",
+     "scs-2024-085",
+     "scs-2026-056"
+    ]
+   },
+   {
+    "id": "t27-c02",
+    "tema": 27,
+    "subtema": "Envejecimiento",
+    "nombre": "Edades: cronológica y fisiológica",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-r10",
+     "scs-2026-134"
+    ]
+   },
+   {
+    "id": "t27-c03",
+    "tema": 27,
+    "subtema": "Envejecimiento",
+    "nombre": "Cambios físicos con la edad",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-126",
+     "scs-2024-088",
+     "scs-2024-089"
+    ]
+   },
+   {
+    "id": "t27-c04",
+    "tema": 27,
+    "subtema": "Patologías y cuidados de la persona mayor",
+    "nombre": "Artrosis",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-086",
+     "scs-2026-049",
+     "scs-2026-131"
+    ]
+   },
+   {
+    "id": "t27-c05",
+    "tema": 27,
+    "subtema": "Patologías y cuidados de la persona mayor",
+    "nombre": "Otras patologías del aparato locomotor: osteoporosis y Perthes",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-127",
+     "scs-2024-090",
+     "scs-2026-130"
+    ]
+   },
+   {
+    "id": "t27-c06",
+    "tema": 27,
+    "subtema": "Patologías y cuidados de la persona mayor",
+    "nombre": "Complicaciones de la inmovilidad",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-087",
+     "scs-2024-092",
+     "scs-2026-132"
+    ]
+   },
+   {
+    "id": "t27-c07",
+    "tema": 27,
+    "subtema": "Patologías y cuidados de la persona mayor",
+    "nombre": "Caídas: factores de riesgo",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-128"
+    ]
+   },
+   {
+    "id": "t27-c08",
+    "tema": 27,
+    "subtema": "Patologías y cuidados de la persona mayor",
+    "nombre": "Demencias: Alzheimer",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-133"
+    ]
+   },
+   {
+    "id": "t27-c09",
+    "tema": 27,
+    "subtema": "Patologías y cuidados de la persona mayor",
+    "nombre": "Cuidados respiratorios de la persona mayor",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-091"
+    ]
+   },
+   {
+    "id": "t28-c01",
+    "tema": 28,
+    "subtema": "Trastornos mentales",
+    "nombre": "Trastornos: anorexia nerviosa, agorafobia y distimia",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-098",
+     "scs-2023-132",
+     "scs-2023-133"
+    ]
+   },
+   {
+    "id": "t28-c02",
+    "tema": 28,
+    "subtema": "Trastornos mentales",
+    "nombre": "Factores relacionados con los trastornos mentales",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-131"
+    ]
+   },
+   {
+    "id": "t28-c03",
+    "tema": 28,
+    "subtema": "Planes de salud mental",
+    "nombre": "Plan de Salud Mental de Cantabria 2022-2026",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-136",
+     "scs-2026-137",
+     "scs-2026-138"
+    ]
+   },
+   {
+    "id": "t28-c04",
+    "tema": 28,
+    "subtema": "Planes de salud mental",
+    "nombre": "Pacto Europeo por la Salud Mental",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-130"
+    ]
+   },
+   {
+    "id": "t29-c01",
+    "tema": 29,
+    "subtema": "Paciente terminal y duelo",
+    "nombre": "Etapas del duelo de Kübler-Ross",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-137",
+     "scs-2024-094",
+     "scs-2026-142"
+    ]
+   },
+   {
+    "id": "t29-c02",
+    "tema": 29,
+    "subtema": "Paciente terminal y duelo",
+    "nombre": "Enfermedad terminal y cuidados paliativos",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-136",
+     "scs-2024-093",
+     "scs-2024-099",
+     "scs-2024-100"
+    ]
+   },
+   {
+    "id": "t29-c03",
+    "tema": 29,
+    "subtema": "Muerte y cuidados post mortem",
+    "nombre": "Signos de muerte, agonía y vocabulario (óbito, exitus)",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-135",
+     "scs-2023-138",
+     "scs-2024-095",
+     "scs-2026-141"
+    ]
+   },
+   {
+    "id": "t29-c04",
+    "tema": 29,
+    "subtema": "Muerte y cuidados post mortem",
+    "nombre": "Amortajamiento",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-096",
+     "scs-2026-140"
+    ]
+   },
+   {
+    "id": "t30-c01",
+    "tema": 30,
+    "subtema": "Recién nacido",
+    "nombre": "Vérnix caseosa",
+    "examenes": [
+     "scs-2023",
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2023-141",
+     "scs-2024-034"
+    ]
+   },
+   {
+    "id": "t30-c02",
+    "tema": 30,
+    "subtema": "Recién nacido",
+    "nombre": "Meconio y fontanelas",
+    "examenes": [
+     "scs-2023",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-142",
+     "scs-2026-149"
+    ]
+   },
+   {
+    "id": "t30-c03",
+    "tema": 30,
+    "subtema": "Recién nacido",
+    "nombre": "Frecuencia cardíaca del recién nacido",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-143",
+     "scs-2024-036",
+     "scs-2026-144"
+    ]
+   },
+   {
+    "id": "t30-c04",
+    "tema": 30,
+    "subtema": "Recién nacido",
+    "nombre": "Antropometría: peso, talla, perímetro craneal y percentiles",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-140",
+     "scs-2024-033",
+     "scs-2024-037",
+     "scs-2026-150"
+    ]
+   },
+   {
+    "id": "t30-c05",
+    "tema": 30,
+    "subtema": "Recién nacido",
+    "nombre": "Periodo neonatal y adaptación a la vida extrauterina",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-139",
+     "scs-2023-r08"
+    ]
+   },
+   {
+    "id": "t30-c06",
+    "tema": 30,
+    "subtema": "Recién nacido",
+    "nombre": "Test de Apgar",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-143"
+    ]
+   },
+   {
+    "id": "t30-c07",
+    "tema": 30,
+    "subtema": "Recién nacido",
+    "nombre": "Higiene y baño del recién nacido",
+    "examenes": [
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2024-063",
+     "scs-2026-147"
+    ]
+   },
+   {
+    "id": "t30-c08",
+    "tema": 30,
+    "subtema": "Recién nacido",
+    "nombre": "Incubadora",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-r01"
+    ]
+   },
+   {
+    "id": "t30-c09",
+    "tema": 30,
+    "subtema": "Embarazo, parto y puerperio",
+    "nombre": "Parto a término y cordón umbilical",
+    "examenes": [
+     "scs-2024"
+    ],
+    "preguntas": [
+     "scs-2024-035",
+     "scs-2024-038"
+    ]
+   },
+   {
+    "id": "t30-c10",
+    "tema": 30,
+    "subtema": "Embarazo, parto y puerperio",
+    "nombre": "Puerperio y lactancia: duración, prolactina y calostro",
+    "examenes": [
+     "scs-2023",
+     "scs-2024",
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2023-150",
+     "scs-2024-062",
+     "scs-2026-148"
+    ]
+   },
+   {
+    "id": "t30-c11",
+    "tema": 30,
+    "subtema": "Embarazo, parto y puerperio",
+    "nombre": "Cribado de diabetes gestacional (test de O'Sullivan)",
+    "examenes": [
+     "scs-2026"
+    ],
+    "preguntas": [
+     "scs-2026-145"
+    ]
+   },
+   {
+    "id": "t30-c12",
+    "tema": 30,
+    "subtema": "Aparato reproductor",
+    "nombre": "Caracteres sexuales primarios",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-144",
+     "scs-2023-146"
+    ]
+   },
+   {
+    "id": "t30-c13",
+    "tema": 30,
+    "subtema": "Aparato reproductor",
+    "nombre": "Anatomía y patología del aparato genital",
+    "examenes": [
+     "scs-2023"
+    ],
+    "preguntas": [
+     "scs-2023-145",
+     "scs-2023-147",
+     "scs-2023-148",
+     "scs-2023-149"
+    ]
+   }
+  ]
+ }
 };

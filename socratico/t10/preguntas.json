@@ -4,27 +4,31 @@
  "normativa_consultada": {
   "LPRL": {
    "ref": "BOE-A-1995-24292",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   },
   "LGSS": {
    "ref": "BOE-A-2015-11724",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   },
   "RDMMC": {
    "ref": "BOE-A-1997-8670",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   },
   "RDAB": {
-   "ref": "BOE-A-1997-11145",
-   "ultima_actualizacion": "pendiente"
+   "ref": "BOE-A-1997-11144",
+   "ultima_actualizacion": "2026-12-02"
   },
   "RDLT": {
    "ref": "BOE-A-1997-8669",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
+  },
+  "RDPR": {
+   "ref": "BOE-A-2022-21682",
+   "ultima_actualizacion": "2026-12-02"
   },
   "CP": {
    "ref": "BOE-A-1995-25444",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   }
  },
  "preguntas": [
@@ -60,7 +64,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 10. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t10-p002",
@@ -94,7 +98,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 10. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t10-p003",
@@ -128,7 +132,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 10. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t10-p004",
@@ -162,7 +166,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 10. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t10-p005",
@@ -196,7 +200,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 10. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t10-p006",
@@ -230,7 +234,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 10. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t10-p007",
@@ -249,8 +253,8 @@
     "tipo": "norma",
     "norma": "RDAB",
     "articulo": "3.1.a)",
-    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-11145#a3",
-    "cita": "aquél que resulte poco probable que cause enfermedad en el hombre"
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-11144#a3",
+    "cita": "aquél que resulta poco probable que cause una enfermedad en el hombre"
    },
    "origen": {
     "tipo": "propia"
@@ -264,7 +268,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 10. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t10-p008",
@@ -342,8 +346,11 @@
    "correcta": "a",
    "explicacion": "Amarillo: permanencia limitada.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+    "tipo": "norma",
+    "norma": "RDPR",
+    "articulo": "Anexo IV.3.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#aiv",
+    "cita": "a) Zonas de permanencia limitada: en estas zonas, el trébol será de color amarillo sobre fondo blanco."
    },
    "origen": {
     "tipo": "propia"
@@ -357,7 +364,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 10. Misma respuesta que la plantilla de scs-2026-033; comprobar colores en el RD 1029/2022."
+   "notas_revision": "Pregunta propia del tema 10. Misma respuesta que la plantilla de scs-2026-033; colores cotejados con el RD 1029/2022, anexo IV, el 2026-12-02."
   },
   {
    "id": "t10-p011",
@@ -373,8 +380,11 @@
    "correcta": "a",
    "explicacion": "Controlada, verde.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+    "tipo": "norma",
+    "norma": "RDPR",
+    "articulo": "Anexo IV.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#aiv",
+    "cita": "3. Zonas controladas: en las zonas controladas, dicho trébol será de color verde sobre fondo blanco."
    },
    "origen": {
     "tipo": "propia"
@@ -388,7 +398,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 10. Comprobar colores en el RD 1029/2022."
+   "notas_revision": "Pregunta propia del tema 10. Colores cotejados con el RD 1029/2022, anexo IV, el 2026-12-02."
   },
   {
    "id": "t10-p012",
@@ -453,7 +463,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 10. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t10-p014",
@@ -518,7 +528,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE. Ver la pregunta oficial scs-2026-021."
+   "notas_revision": "Pregunta propia del tema 10. Cita cotejada con el BOE el 2026-12-02. Ver la pregunta oficial scs-2026-021."
   },
   {
    "id": "t10-p016",
@@ -920,7 +930,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 10. Cita cotejada con el BOE el 2026-12-02."
   }
  ]
 }

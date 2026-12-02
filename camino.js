@@ -92,6 +92,8 @@
         const u = { id, materia: n, k: i + 1, de: grupos.length, titulo, sub: sub || null, ids: lista.map(p => p.id), nodos: [] };
         // Una unidad pequeña (menos de un nivel de preguntas) tiene un solo nivel antes del test.
         u.niveles = Math.max(u.ids.length < NIVEL_N ? 1 : 2, Math.min(5, Math.ceil(u.ids.length / 20)));
+        // Una subdestreza que ha caído en dos o más exámenes oficiales lleva un nivel más: se practica más veces.
+        if (sub && A.vecesCaida && A.vecesCaida({ subdestreza: sub }) >= 2) u.niveles = Math.min(5, u.niveles + 1);
         u.paso = Math.min(PASO_N, u.ids.length); u.fallos = fallosPaso(u.paso);
         const cofre = Math.ceil(u.niveles / 2); // cofre de recompensa a mitad de unidad
         for (let j = 1; j <= u.niveles; j++) {
@@ -241,7 +243,10 @@
     const fiabilidad = (r.ok + 1) / (r.ok + r.ko + 2);               // las que ha fallado mucho se olvidan antes
     return Math.min(90, 0.75 * Math.pow(2.5, racha) * (0.5 + fiabilidad));
   }
-  function riesgo(r, ahora) { return 1 - Math.pow(2, -Math.max(0, ahora - (r.t || 0)) / DIA_MS / vidaMedia(r)); }
+  // Lo que cae mucho en los exámenes se da por olvidado antes (App.factorOlvido), así que vuelve más a menudo.
+  function riesgo(r, ahora, p) { return 1 - Math.pow(2, -Math.max(0, ahora - (r.t || 0)) / DIA_MS / (vidaMedia(r) / (p && A.factorOlvido ? A.factorOlvido(p) : 1))); }
+  // Riesgo de olvido de una pregunta ya vista (0 si es nueva): lo usa «Estudiar hoy» para el refuerzo.
+  function riesgoDe(id, ahora = Date.now()) { const r = A.datos.preguntas[id]; return r && r.h ? riesgo(r, ahora, A.POR_ID.get(id)) : 0; }
   // Candidatas: preguntas ya vistas de cualquier unidad o materia menos la actual. Las de «Mis fallos» solo
   // si ya les toca (las que aún no, esperan a su día para no adelantar el repaso espaciado); las que tocan
   // van primero y, al acertarlas aquí, avanzan en «Mis fallos» igual que si se repasaran allí.
@@ -262,8 +267,8 @@
       if (propias.has(id) || !r || !r.h || !A.POR_ID.has(id)) continue;
       if (reciente(r, ahora) || imgs.has(imagenDe(A.POR_ID.get(id)))) continue;
       if (r.c > 0 && r.p > ahora) continue;
-      const toca = r.c > 0;
-      out.push({ p: A.POR_ID.get(id), toca, riesgo: toca ? 1 + riesgo(r, ahora) : riesgo(r, ahora) });
+      const toca = r.c > 0, p = A.POR_ID.get(id);
+      out.push({ p, toca, riesgo: toca ? 1 + riesgo(r, ahora, p) : riesgo(r, ahora, p) });
     }
     return out.sort((a, b) => b.riesgo - a.riesgo);
   }
@@ -306,7 +311,8 @@
     }
     return A.barajar(propias.concat(aparte).slice(0, NIVEL_N - repaso.length).concat(repaso));
   }
-  const preguntasPaso = u => A.barajar(objs(u.ids)).slice(0, PASO_N);
+  // Test de paso: si la unidad tiene más preguntas de las que caben, entran con más probabilidad las de lo que más cae.
+  const preguntasPaso = u => A.barajar((A.porCaida || A.barajar)(objs(u.ids)).slice(0, PASO_N));
   const mezcla = (lista, u, nivel) => { try { return window.CaminoEjercicios ? CaminoEjercicios.mezclar(lista, u, nivel) : lista; } catch (e) { console.error(e); return lista; } };
 
   // Marca hechos varios nodos. Devuelve cuántos eran nuevos.
@@ -761,5 +767,5 @@
   reanudableCamino();
   A.lateralExtra({ id: "logros", href: "#/logros", icono: "medalla", color: "verde", texto: "Logros" });
 
-  window.Camino = { SUPERADA, CORONADA, LOGROS, etapas, construir, get UNIDADES() { construir(); return UNIDADES; }, get NODOS() { construir(); return NODOS; }, nodoActual, hecho: hechoN, legendaria, empezarNodo, NIVEL_N, PASO_N, PASO_FALLOS, fallosPaso, animarAvance, estadoLogros, revisar, normalizarLogros, combinarLogros, contexto, POR_ID_LOGRO };
+  window.Camino = { SUPERADA, CORONADA, LOGROS, etapas, construir, get UNIDADES() { construir(); return UNIDADES; }, get NODOS() { construir(); return NODOS; }, nodoActual, hecho: hechoN, legendaria, empezarNodo, NIVEL_N, PASO_N, PASO_FALLOS, fallosPaso, riesgoDe, animarAvance, estadoLogros, revisar, normalizarLogros, combinarLogros, contexto, POR_ID_LOGRO };
 })();

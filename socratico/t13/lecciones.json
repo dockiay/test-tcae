@@ -80,7 +80,7 @@
   {
    "id": "t13-p008",
    "huella": null,
-   "porque": "En las preguntas del SCS, el rojo identifica los residuos con riesgo de contaminación biológica; el azul queda para citostáticos y el negro para lo asimilable a urbano.",
+   "porque": "El Decreto 68/2010 de Cantabria pone en bolsa roja los residuos de riesgo infeccioso (art. 8) y en amarilla los del Grupo I, sin riesgo (art. 7). El azul queda para citostáticos, según la plantilla del SCS, y el negro para la basura corriente.",
    "descartes": {
     "b": "La negra es para lo que no tiene riesgo.",
     "c": "El azul suele reservarse para los citostáticos.",
@@ -93,7 +93,7 @@
    "huella": null,
    "porque": "En el SCS los contenedores de citostáticos suelen ser azules. Lo que no cambia en ningún sitio: rígidos, de un solo uso y con la señal de citotóxico.",
    "descartes": {
-    "b": "El amarillo se usa en otros sitios; en el SCS los de citostáticos suelen ser azules.",
+    "b": "En Cantabria el amarillo es la bolsa del Grupo I, sin riesgo; los de citostáticos suelen ser azules según la plantilla del SCS.",
     "c": "La negra es para residuos sin riesgo.",
     "d": "Son de un solo uso."
    },
