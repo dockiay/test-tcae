@@ -264,6 +264,12 @@
     return ordenes.get(p.id);
   }
   const letraVista = (p, k, orden) => "ABCD"[orden.indexOf(k)];
+  // Otro orden para volver a plantear una pregunta (el tutor): distinto del que ya se vio, si la pregunta se puede barajar.
+  function ordenNuevo(p, visto) {
+    if (NATURAL.some(k => DEPENDE_DEL_ORDEN.test(p.opciones[k]))) return NATURAL;
+    for (let i = 0; i < 8; i++) { const o = barajar(NATURAL); if (!visto || o.join("") !== visto.join("")) return o; }
+    return barajar(NATURAL);
+  }
   // Teclas para elegir opción: la letra o el número de su posición en pantalla.
   const teclasOpciones = (o, elegir) => Object.assign({}, ...o.map((k, i) => ({ ["abcd"[i]]: () => elegir(k), [i + 1]: () => elegir(k) })));
   function textoFuente(p) {
@@ -732,10 +738,14 @@
       registrar(p, ok);
       if (!ok && ALFALLAR.length) {
         const contenedor = h("div", { class: "al-fallar" });
-        const continuar = () => { if (s.pendiente === p.id) { s.pendiente = null; s.contenedor = null; if (sesion === s) pintarPractica(s, true); } };
+        const continuar = () => { if (s.pendiente === p.id) { s.pendiente = null; s.contenedor = null; s.sinPregunta = false; s.botonPendiente = null; if (sesion === s) pintarPractica(s, true); } };
+        // ocultarPregunta(true) deja en pantalla solo el bloque de la extensión (para volver a plantear la pregunta, por ejemplo).
+        const ocultarPregunta = v => { s.sinPregunta = !!v; if (sesion === s && s.pendiente === p.id) pintarPractica(s, true); };
+        // boton(texto, accion) pone el botón de la barra de abajo mientras dura el turno; sin texto, vuelve el de espera.
+        const boton = (texto, accion) => { s.botonPendiente = texto ? { texto, accion } : null; if (sesion === s && s.pendiente === p.id) pintarPractica(s, true); };
         for (const fn of ALFALLAR) {
           let quiere = false;
-          try { quiere = fn({ p, elegida: k, modo: s.modo, contenedor, continuar }) === true; } catch (e) { quiere = false; }
+          try { quiere = fn({ p, elegida: k, modo: s.modo, sesion: s, orden: o, contenedor, continuar, ocultarPregunta, boton }) === true; } catch (e) { console.error(e); quiere = false; }
           if (quiere) { s.pendiente = p.id; s.contenedor = contenedor; break; }
         }
       }
@@ -748,9 +758,9 @@
     if (s.pendiente === p.id) {
       return pantalla({ titulo: s.titulo, fijo: true, sesion: true, mantenerScroll: true,
         atras: { texto: "Terminar", icono: false, accion: () => finPractica(s) },
-        barra: [h("button", { class: "boton", disabled: true }, "Responde para continuar")] },
+        barra: [s.botonPendiente ? h("button", { class: "boton", onclick: s.botonPendiente.accion }, s.botonPendiente.texto) : h("button", { class: "boton", disabled: true }, "Responde para continuar")] },
         avance(`Pregunta ${s.i + 1} de ${n}`, `${plural(s.aciertos, "acierto", "aciertos")} · ${plural(hechas - s.aciertos, "fallo", "fallos")}`, s.i, n),
-        pregunta(p, elegida, false, null, false, o), s.contenedor);
+        s.sinPregunta ? null : pregunta(p, elegida, false, null, false, o), s.contenedor);
     }
     pantalla({ titulo: s.titulo, fijo: true, sesion: true, mantenerScroll: recien,
       atras: { texto: "Terminar", icono: false, accion: () => hechas ? finPractica(s) : (sesion = null, cerrarEnCurso(s), location.hash = s.vuelta, ruta()) },
@@ -1143,7 +1153,7 @@
   // Se cargan después de app.js; la primera pantalla se pinta cuando ya están todas (DOMContentLoaded).
   window.App = {
     h, ico, ICONOS, fila, grupo, cabecera, cifras, segmentos, pantalla, hoja, vacio, avance, pregunta, barajar, priorizar, plural, fechaES, fechaCorta, mmss,
-    materia, nombreTema, textoFuente, tarjetaRacha, tarjetaContinuar, extrasInicio, fallosDeHoy, sonar, seccionNube, textoNube, repintarSiSeguro, practicar, empezarExamen, pararReloj, repintar: () => ruta(),
+    materia, nombreTema, textoFuente, ordenNuevo, tarjetaRacha, tarjetaContinuar, extrasInicio, fallosDeHoy, sonar, seccionNube, textoNube, repintarSiSeguro, practicar, empezarExamen, pararReloj, repintar: () => ruta(),
     MATERIAS, TEMAS_GENERALES, LETRAS, EXAMENES, PREGUNTAS, DESACTUALIZADAS, POR_ID, POR_MATERIA, TODAS, EXAMEN, EXAMEN_PREGUNTAS, fmtNota, minutosExamen, componerSimulacro, cuentasExamen,
     get datos() { return datos; }, guardar,
     get sesion() { return sesion; },
@@ -1159,8 +1169,9 @@
     inicioExtra(fn, lugar = "abajo") { (INICIO[lugar] || INICIO.abajo).push(fn); },
     // Entrada en la barra lateral del ordenador, sección «Practicar»: { id, href, icono, color, texto, cuenta() }.
     lateralExtra(l) { LATERAL.push(l); },
-    // Tras un fallo en práctica (no en exámenes): fn({ p, elegida, modo, contenedor, continuar }) devuelve
-    // true si se queda el turno; entonces pinta en contenedor y llama a continuar() para ver la corrección.
+    // Tras un fallo en práctica (no en exámenes): fn({ p, elegida, modo, sesion, orden, contenedor, continuar, ocultarPregunta, boton })
+    // devuelve true si se queda el turno; entonces pinta en contenedor y llama a continuar() para ver la corrección.
+    // Mientras tanto puede dejar en pantalla solo su bloque (ocultarPregunta) y poner el botón de la barra (boton).
     alFallar(fn) { ALFALLAR.push(fn); },
     // Ejercicios que no son preguntas del banco: fn(id) devuelve el objeto que va en la lista de practicar (con p.ej) o null.
     items(fn) { ITEMS.push(fn); },

@@ -1,0 +1,41 @@
+/* Tutor socrático (socratico.js): el bloque que aparece tras un fallo, con las preguntas guía,
+   la pregunta otra vez y la lección de la idea. Usa los colores y medidas de estilos.css. */
+.soc { margin-top: 20px; padding: 16px var(--margen) 18px; background: var(--celda); border: 2px solid var(--borde); border-radius: var(--radio); }
+.soc-cabeza { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 14px; }
+.soc-cabeza .tesela { flex: none; }
+.soc-cabeza .etiqueta { margin: 2px 0 0; }
+.soc-intro { margin: 4px 0 0; font-weight: 700; color: var(--texto2); }
+.soc-etiqueta { margin: 0 0 4px; font-size: .8125rem; font-weight: 800; text-transform: uppercase; letter-spacing: .03em; color: var(--texto3); }
+.soc-pregunta { margin: 0 0 14px; font-size: 1.125rem; font-weight: 800; line-height: 1.35; }
+.soc-hueco { display: inline-block; min-width: 4.5em; margin: 0 4px; border-bottom: 3px solid var(--tinte); }
+.soc .opcion { min-height: 52px; }
+.soc .opcion .letra { width: 30px; height: 30px; }
+.soc .enunciado { margin-top: 0; }
+.soc-pie { margin-top: 14px; display: grid; gap: 12px; }
+.soc-pie:empty { display: none; }
+.soc-pie > * { scroll-margin-bottom: 120px; }
+.soc-veredicto { display: flex; gap: 8px; align-items: flex-start; margin: 0; padding: 10px 12px; border-radius: 12px; font-weight: 700; }
+.soc-veredicto svg.ico { flex: none; width: 22px; height: 22px; stroke-width: 3; margin-top: 1px; }
+.soc-veredicto.bien { background: var(--verde-suave); color: var(--verde-texto); }
+.soc-veredicto.mal { background: var(--rojo-suave); color: var(--rojo-texto); }
+.soc-veredicto.pista { background: var(--tinte-suave); color: var(--tinte-texto); }
+.soc-veredicto small { display: block; margin-top: 4px; font-size: .875rem; font-weight: 600; opacity: .85; }
+.soc-fuente { margin: 10px 0 0; font-size: .9375rem; }
+.soc-pie .soc-fuente { margin: 0; }
+.soc-fuente blockquote { margin: 0 0 6px; padding: 8px 12px; border-left: 4px solid var(--borde); color: var(--texto2); font-weight: 600; }
+.soc-fuente a, .soc-fuente span { display: inline-flex; gap: 6px; align-items: center; font-weight: 700; color: var(--tinte-texto); }
+.soc-fuente span { color: var(--texto2); }
+.soc-fuente svg.ico { width: 18px; height: 18px; }
+.soc-saltar { display: block; margin: 14px auto 0; }
+.soc-ordenar { display: grid; gap: 12px; }
+.soc-puestos { margin: 0; padding-left: 1.6em; display: grid; gap: 6px; font-weight: 700; }
+.soc-puestos:empty { display: none; }
+.soc-fichas { display: flex; flex-wrap: wrap; gap: 8px; }
+.soc-ficha { padding: 10px 14px; font-weight: 700; background: var(--celda); border: 2px solid var(--borde); border-radius: 12px; box-shadow: 0 3px 0 var(--borde); }
+.soc-ficha:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--borde); }
+.soc-creencia { margin: 4px 0 0; font-weight: 800; font-size: 1.0625rem; }
+.soc-tienta { margin: 0 0 10px; color: var(--texto2); font-weight: 600; }
+.soc-leccion { margin: 0; font-weight: 600; line-height: 1.5; }
+.soc-refuerzo { display: flex; gap: 8px; align-items: flex-start; margin: 14px 0 0; padding: 10px 12px; border-radius: 12px; background: var(--tinte-suave); color: var(--tinte-texto); font-weight: 700; font-size: .9375rem; }
+.soc-refuerzo svg.ico { flex: none; width: 20px; height: 20px; margin-top: 1px; }
+.soc-cargando { text-align: center; }

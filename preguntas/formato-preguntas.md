@@ -1,6 +1,6 @@
 # Formato de los bancos de preguntas
 
-Un fichero JSON por banco, en `preguntas/banco-<nombre>.json`. `python3 tools/build_data.py` los valida y genera `data/preguntas.js`, que es lo que lee la web. Si alguna pregunta no cumple, el script la lista y termina con error.
+Un fichero JSON por banco, en `preguntas/banco-<nombre>.json`. Las preguntas propias de cada tema del tutor socrático van en `socratico/tNN/preguntas.json`, con el mismo formato. `python3 tools/build_data.py` los valida todos y genera `data/preguntas.js`, que es lo que lee la web. Si alguna pregunta no cumple, el script la lista y termina con error.
 
 ```json
 {
@@ -49,6 +49,8 @@ Un fichero JSON por banco, en `preguntas/banco-<nombre>.json`. `python3 tools/bu
 | `estado` | Sí | `verificada` (se publica), `pendiente_revision` o `descartada` (dan error si están en un banco), `anulada` (se aplaza sin error) y `desactualizada` (oficial que ya no vale por un cambio de norma, temario o criterio; ver «Vigencia») |
 | `vigencia` | Solo en las desactualizadas | `{ "estado", "motivo", "revisado_el", "norma" }`. `motivo` es obligatorio en las desactualizadas. En las vigentes es opcional y deja constancia de la comprobación (`vigente` o `vigente_con_nota`) |
 | `verificado_el`, `notas_revision` | No | Fecha de la comprobación y notas para quien revise |
+
+Si el tema tiene ficha del tutor (`socratico/tNN/tema.json`), `subdestreza` e `ideas` tienen que existir en ella. Para ponérselas a una pregunta de otro banco (las oficiales) sin tocar ese banco, se usa `socratico/tNN/etiquetas.json`: `{ "version": 1, "etiquetas": { "scs-2026-003": { "subdestreza": "…", "ideas": { "a": "…" } } } }`.
 
 El orden de las opciones se baraja en la práctica, salvo cuando alguna se refiere a otra («todas las anteriores», «a y c son correctas»). Por eso las explicaciones y lecciones no deben nombrar las opciones por su letra.
 

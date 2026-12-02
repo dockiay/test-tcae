@@ -10,10 +10,12 @@ El plan completo está en el documento «Plan de port: de test-dgt a TCAE (prime
 
 - **Hecho (fase 0):** fuera el contenido y los módulos de tráfico (escenas, señales, «Explora», esquemas, bancos de preguntas), nombre y textos nuevos, los 30 temas del temario oficial y una clave de guardado propia.
 - **Hecho (fase 1, código):** formato de pregunta con cuatro opciones, tipos de fuente (norma, examen, guía, propio) y origen en examen oficial (`preguntas/formato-preguntas.md`), validadores y cuatro opciones en pantalla y teclado.
-- **Provisional:** el banco tiene 8 preguntas de prueba (`preguntas/banco-prueba.json`). El camino dibuja todavía una carretera y la celebración un coche: el rediseño visual está pendiente de decidir.
+- **Hecho (banco oficial):** los exámenes oficiales del SCS de 2023, 2024 y 2026 (`preguntas/banco-oficial-*.json`), con las anuladas aplazadas y las desactualizadas en lista aparte. `preguntas/banco-prueba.json` son 8 preguntas de prueba de otros temas.
+- **Hecho (rediseño):** estilo de hospital: paleta sanitaria, pasillo en el camino, personaje, icono y sonidos.
 - **Aparcado:** `errores.js` y `tools/build_errores.py` (paso «¿Por qué?» y errores típicos) están en el repositorio pero la web no los carga. Su sitio lo ocupará el motor socrático.
 - **Hecho (fase 2):** el examen con el formato del SCS: 150 preguntas en 185 minutos, +0,40 por acierto y −0,10 por fallo, preguntas en blanco, nota sobre 60 comparada con las notas de 2026, simulacros cortos de 50 y 25 preguntas y modo «examen oficial».
-- **Siguiente:** los exámenes oficiales de 2023, 2024 y 2026 en el banco; temario y camino por subdestrezas; motor socrático.
+- **Hecho (fase 4, primera parte):** el tutor socrático sin IA tras un fallo en práctica (`socratico.js`): preguntas guía de la idea equivocada (con pista y segundo intento si se falla una, y el porqué con su cita al cerrar cada paso), la pregunta otra vez con las opciones en otro orden, lección de la idea y una pregunta de refuerzo. El contenido sale de `socratico/` (piloto: tema 1).
+- **Siguiente:** camino por subdestrezas; seguridad al responder (Segura, Dudo, Ni idea), objeciones, preguntas de recuerdo y mapa de comprensión.
 
 ## Modos
 
@@ -34,6 +36,8 @@ El plan completo está en el documento «Plan de port: de test-dgt a TCAE (prime
 | `progreso.js`, `nube.js` | Modelo del progreso (con las constantes del examen y la fórmula de la nota, `Progreso.EXAMEN`) y sincronización con Firebase |
 | `ejercicios/`, `camino-ejercicios.js`, `data/ejercicios.js` | Ejercicios que no son tipo test (clasificar, caza el error, ¿y si…?, completar, ordenar, emparejar, «Piénsala antes»). Los motores se editan en `prototipos/` y se copian con `node tools/build_ejercicios.js`. Ahora no hay ejercicios cargados |
 | `data/preguntas.js` | Banco publicado. Se genera con `tools/build_data.py`; no se edita a mano |
+| `socratico.js`, `socratico.css`, `data/socratico.js`, `data/socratico/` | Tutor socrático sin IA y su contenido publicado (índice y un fichero por tema, que se carga cuando hace falta). También lo genera `tools/build_data.py` |
+| `socratico/` | Contenido del tutor por tema: ficha, preguntas, lecciones y etiquetas para preguntas de otros bancos. Formato en `socratico/FORMATO.md`; se valida con `tools/build_socratico.py` |
 | `preguntas/` | Bancos de preguntas (`banco-*.json`) y su formato |
 | `tools/` | Generadores y validadores |
 | `admin/` | Panel de administración, solo lectura |
