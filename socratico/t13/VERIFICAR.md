@@ -1,10 +1,10 @@
 # Tema 13: qué falta por comprobar
 
-Contenido escrito el 2026-12-02 desde la nube, sin acceso al BOE, al BOC ni a la web del SCS. Generador: `/mnt/project-files/tcae/autores/autor_t13.py`.
+Contenido escrito el 2026-12-02 desde la nube, sin acceso al BOC ni a la web del SCS. Las citas del BOE se cotejaron el 2026-12-02. Generador: `/mnt/project-files/tcae/autores/autor_t13.py`.
 
-## Citas que esperan comprobación letra a letra
+## Citas de normas: comprobadas
 
-- Ley 7/2022 de residuos (BOE-A-2022-5809), art. 2: definición de «residuo». Comprobar también la letra exacta del apartado.
+Todas las citas de normas de este tema se cotejaron letra a letra el 2026-12-02 con la versión vigente del texto consolidado del BOE (API de datos abiertos, leída desde el navegador del ordenador de Sergio). Coinciden todas.
 
 ## Con el Decreto 68/2010 de Cantabria (BOC) y tus libros
 

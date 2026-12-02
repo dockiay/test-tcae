@@ -1,0 +1,2321 @@
+{
+ "version": 1,
+ "tema": 3,
+ "titulo": "Ley de Cantabria 7/2002, de Ordenación Sanitaria de Cantabria",
+ "temario": "Tema 3. Ley de Cantabria 7/2002, de 10 de diciembre, de Ordenación Sanitaria de Cantabria: Título I Disposiciones generales, Título II Del sistema sanitario público de Cantabria y Título III De los ciudadanos en el sistema autonómico de salud.",
+ "normas": {
+  "LOSCAN": {
+   "nombre": "Ley de Cantabria 7/2002, de 10 de diciembre, de Ordenación Sanitaria de Cantabria",
+   "ref": "BOE-A-2003-323",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323",
+   "version_consultada": "2026-05-01",
+   "nota": "Texto consolidado del BOE, API de datos abiertos, leído el 2026-12-02."
+  }
+ },
+ "comprobado_el": "2026-12-02",
+ "tono": "Socrático y pedagógico: tú, frases cortas, sin elogios de relleno. Cada paso pregunta en vez de afirmar; si se falla, da una pista que es otra pregunta y deja intentarlo otra vez; al cerrar, explica el porqué. Reconoce que el error es razonable antes de corregirlo.",
+ "subdestrezas": [
+  {
+   "id": "t3-principios",
+   "nombre": "Objeto, titulares y principios rectores",
+   "objetivo": "Saber a quién se aplica la ley (residentes en Cantabria; urgencias para todos), quién es el eje del sistema (el ciudadano, art. 4) y reconocer sus principios rectores. El art. 4 cayó en 2024.",
+   "articulos": [
+    "LOSC 1",
+    "LOSC 3",
+    "LOSC 4"
+   ]
+  },
+  {
+   "id": "t3-sistema",
+   "nombre": "Sistema Autonómico y Sistema Sanitario Público",
+   "objetivo": "Distinguir el Sistema Autonómico de Salud (público + privado, art. 5) del Sistema Sanitario Público de Cantabria (6 y 8), y saber qué hace el SCS y qué la Consejería. El art. 5 cayó en 2024.",
+   "articulos": [
+    "LOSC 5",
+    "LOSC 6",
+    "LOSC 8"
+   ]
+  },
+  {
+   "id": "t3-territorial",
+   "nombre": "Áreas de Salud, Área Única y Zonas Básicas",
+   "objetivo": "Decir cómo se llaman las demarcaciones (Áreas de Salud), quién aprueba el Mapa (decreto del Gobierno), cuándo Cantabria es Área Única y qué es la Zona Básica. El art. 9 cayó en 2024 (dos veces) y 2026.",
+   "articulos": [
+    "LOSC 9",
+    "LOSC 10"
+   ]
+  },
+  {
+   "id": "t3-niveles",
+   "nombre": "Atención primaria y especializada",
+   "objetivo": "Saber dónde y cómo se presta la atención primaria (12) y la especializada (13). El art. 12 cayó en 2023.",
+   "articulos": [
+    "LOSC 11",
+    "LOSC 12",
+    "LOSC 13"
+   ]
+  },
+  {
+   "id": "t3-derechos",
+   "nombre": "Derechos: intimidad, libre elección e investigación",
+   "objetivo": "Reconocer qué incluye el derecho a la intimidad (36), los límites de la libre elección (28) y qué exige usar los datos en investigación (38). El art. 36 cayó en 2026.",
+   "articulos": [
+    "LOSC 28",
+    "LOSC 36",
+    "LOSC 38",
+    "LOSC 40"
+   ]
+  },
+  {
+   "id": "t3-autonomia",
+   "nombre": "Consentimiento informado y voluntades previas",
+   "objetivo": "Saber cuándo el consentimiento va por escrito, cuándo no hace falta y cómo se otorgan y valen las voluntades previas (34). El art. 34 cayó en 2023.",
+   "articulos": [
+    "LOSC 30",
+    "LOSC 33",
+    "LOSC 34"
+   ]
+  },
+  {
+   "id": "t3-deberes",
+   "nombre": "Deberes de los ciudadanos y el alta",
+   "objetivo": "Enumerar los deberes (43 a 50) y los tres casos en que hay que aceptar el alta. El art. 50 cayó en 2023.",
+   "articulos": [
+    "LOSC 44",
+    "LOSC 47",
+    "LOSC 49",
+    "LOSC 50"
+   ]
+  },
+  {
+   "id": "t3-participacion",
+   "nombre": "Participación y garantías",
+   "objetivo": "Distinguir el Consejo Asesor de Salud de Cantabria, los Consejos de Salud de Área y la unidad de atención al usuario.",
+   "articulos": [
+    "LOSC 52",
+    "LOSC 53",
+    "LOSC 55",
+    "LOSC 56"
+   ]
+  }
+ ],
+ "diagnostico": [
+  "t3-p001",
+  "t3-p004",
+  "t3-p007",
+  "t3-p011",
+  "t3-p014",
+  "t3-p018",
+  "t3-p022"
+ ],
+ "ideas": [
+  {
+   "id": "t3-eje-profesionales",
+   "subdestreza": "t3-principios",
+   "creencia": "El eje fundamental del Sistema Autonómico de Salud son los profesionales sanitarios, o los pacientes.",
+   "por_que_tienta": "Sin profesionales no hay sanidad, y quien usa los servicios es el paciente: las dos respuestas suenan razonables.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿A quién llama el artículo 4.1 «eje fundamental del Sistema Autonómico de Salud»?",
+     "opciones": [
+      "Al ciudadano",
+      "A los profesionales sanitarios",
+      "Al paciente ingresado"
+     ],
+     "correcta": 0,
+     "pista": "La ley regula los derechos y deberes de toda la población, esté enferma o no. ¿Qué palabra abarca a todos?",
+     "tras": "El ciudadano: la ley pone en el centro a toda la población, no solo a quien está enfermo.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "4.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a4",
+      "cita": "El ciudadano constituye el eje fundamental del Sistema Autonómico de Salud."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Llamar eje al ciudadano obliga a respetar su personalidad, intimidad y autonomía y a propiciar su capacidad de elección.",
+     "correcta": true,
+     "pista": "Lee lo que sigue a «A tal efecto se garantizará…».",
+     "tras": "Ser el eje tiene consecuencias: respeto a la personalidad, intimidad y autonomía, elección e igualdad efectiva en el acceso.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "4.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a4",
+      "cita": "El ciudadano constituye el eje fundamental del Sistema Autonómico de Salud. A tal efecto se garantizará el respeto a su personalidad, intimidad y autonomía, propiciando su capacidad de elección y el acceso a los servicios sanitarios en condiciones de igualdad efectiva."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 4.1 dice que el ciudadano es el eje fundamental del Sistema Autonómico de Salud. Por eso se garantiza el respeto a su personalidad, intimidad y autonomía, su capacidad de elección y el acceso en igualdad efectiva. «Ciudadano» es más amplio que «paciente»: incluye a quien está sano.",
+    "truco": "Eje = ciudadano (no profesional, no paciente).",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "4.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a4",
+      "cita": "El ciudadano constituye el eje fundamental del Sistema Autonómico de Salud. A tal efecto se garantizará el respeto a su personalidad, intimidad y autonomía, propiciando su capacidad de elección y el acceso a los servicios sanitarios en condiciones de igualdad efectiva."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-titulares-todos-espanoles",
+   "subdestreza": "t3-principios",
+   "creencia": "Son titulares de los derechos de esta ley todos los españoles, vivan donde vivan.",
+   "por_que_tienta": "Se mezcla con la Ley General de Sanidad, que habla de «todos los españoles».",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Quiénes son titulares de los derechos y deberes de la ley de Cantabria?",
+     "opciones": [
+      "Todas las personas que residan en cualquier municipio de Cantabria",
+      "Todos los españoles",
+      "Solo quienes tengan tarjeta sanitaria del SCS"
+     ],
+     "correcta": 0,
+     "pista": "Es una ley autonómica. ¿Qué vínculo con Cantabria tiene sentido exigir?",
+     "tras": "Residir en un municipio de Cantabria. La nacionalidad no es el criterio.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "3.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a3",
+      "cita": "Son titulares de los derechos y deberes regulados en esta Ley todas las personas que residan en cualquiera de los municipios de la Comunidad Autónoma de Cantabria."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "A una persona que no reside en Cantabria se le garantiza la atención en situación de urgencia o emergencia.",
+     "correcta": true,
+     "pista": "Lee el 3.3: «se garantizará a todas las personas…».",
+     "tras": "La urgencia y la emergencia se garantizan a todas las personas, residan o no.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "3.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a3",
+      "cita": "Sin perjuicio de lo previsto en el apartado anterior, se garantizará a todas las personas la atención en situación de urgencia o emergencia."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Son titulares todas las personas que residen en cualquier municipio de Cantabria (3.1). Los no residentes lo son según la legislación estatal y los convenios (3.2), y a todas las personas se les garantiza la atención en urgencia o emergencia (3.3).",
+    "truco": "Residir en Cantabria; urgencias, para todos.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "3.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a3",
+      "cita": "Son titulares de los derechos y deberes regulados en esta Ley todas las personas que residan en cualquiera de los municipios de la Comunidad Autónoma de Cantabria."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "3.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a3",
+      "cita": "Sin perjuicio de lo previsto en el apartado anterior, se garantizará a todas las personas la atención en situación de urgencia o emergencia."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-principios-rectores-mezcla",
+   "subdestreza": "t3-principios",
+   "creencia": "Entre los principios rectores del sistema está la centralización de la gestión en la Consejería.",
+   "por_que_tienta": "La Consejería dirige y controla (8.4), y eso se confunde con un principio de centralización.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuál de estos es un principio rector del artículo 4.2?",
+     "opciones": [
+      "Descentralización y desconcentración del Sistema Sanitario Público",
+      "Centralización de la gestión en la Consejería",
+      "Gestión exclusivamente privada"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en Áreas y Zonas: ¿el sistema se organiza acercando las decisiones al territorio o alejándolas?",
+     "tras": "Descentralización y desconcentración: es la letra g) del 4.2.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "4.2.g)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a4",
+      "cita": "Descentralización y desconcentración del Sistema Sanitario Público de Cantabria."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Otro principio rector es la eficacia, efectividad, eficiencia y {} de la organización sanitaria.",
+     "opciones": [
+      "flexibilidad",
+      "jerarquía",
+      "gratuidad"
+     ],
+     "correcta": 0,
+     "pista": "Es la misma última palabra que en la lista de la Ley General de Sanidad (art. 7).",
+     "tras": "Flexibilidad. Lista de la letra i): eficacia, efectividad, eficiencia y flexibilidad.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "4.2.i)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a4",
+      "cita": "Eficacia, efectividad, eficiencia y flexibilidad de la organización sanitaria."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 4.2 recoge principios como la concepción integral de la salud, la universalidad y equidad, la continuidad de cuidados, la humanización, la integración funcional de los recursos públicos, la descentralización y desconcentración, la eficacia, efectividad, eficiencia y flexibilidad y la participación comunitaria.",
+    "truco": "Cantabria descentraliza: g) descentralización y desconcentración.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "4.2.g)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a4",
+      "cita": "Descentralización y desconcentración del Sistema Sanitario Público de Cantabria."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "4.2.i)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a4",
+      "cita": "Eficacia, efectividad, eficiencia y flexibilidad de la organización sanitaria."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-autonomico-solo-publico",
+   "subdestreza": "t3-sistema",
+   "creencia": "El Sistema Autonómico de Salud está formado solo por los centros de titularidad pública.",
+   "por_que_tienta": "Se confunde con el Sistema Sanitario Público de Cantabria, que forma parte de él y tiene un nombre muy parecido.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El Sistema Autonómico de Salud incluye todos los centros sanitarios de Cantabria, cualquiera que sea su titularidad.",
+     "correcta": true,
+     "pista": "Lee el final del primer párrafo del 5.1: «cualesquiera que sean su…».",
+     "tras": "Todos, públicos y privados: «cualesquiera que sean su titularidad y dependencia».",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "5.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a5",
+      "cita": "el Sistema Autonómico de Salud está constituido por todos los establecimientos, centros y servicios sanitarios existentes en la Comunidad Autónoma de Cantabria, cualesquiera que sean su titularidad y dependencia."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué dos partes integran el Sistema Autonómico de Salud?",
+     "opciones": [
+      "El Sistema Sanitario Público de Cantabria y la red sanitaria de titularidad privada",
+      "Solo el Sistema Sanitario Público de Cantabria",
+      "El Servicio Cántabro de Salud y el Ministerio de Sanidad"
+     ],
+     "correcta": 0,
+     "pista": "Si incluye todos los centros sea cual sea su titularidad, ¿qué parte falta junto a la pública?",
+     "tras": "Lo público (Sistema Sanitario Público de Cantabria) más la red privada.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "5.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a5",
+      "cita": "el Sistema Autonómico de Salud está constituido por todos los establecimientos, centros y servicios sanitarios existentes en la Comunidad Autónoma de Cantabria, cualesquiera que sean su titularidad y dependencia. El Sistema Autonómico de Salud está integrado por: a) El Sistema Sanitario Público de Cantabria. b) La red sanitaria de titularidad privada."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El Sistema Autonómico de Salud está constituido por todos los establecimientos, centros y servicios sanitarios existentes en Cantabria, cualquiera que sea su titularidad. Lo integran el Sistema Sanitario Público de Cantabria y la red sanitaria de titularidad privada (5.1). El Sistema Sanitario Público es solo la parte pública (6.1).",
+    "truco": "Autonómico = público + privado; Público = solo lo público.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "5.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a5",
+      "cita": "el Sistema Autonómico de Salud está constituido por todos los establecimientos, centros y servicios sanitarios existentes en la Comunidad Autónoma de Cantabria, cualesquiera que sean su titularidad y dependencia. El Sistema Autonómico de Salud está integrado por: a) El Sistema Sanitario Público de Cantabria. b) La red sanitaria de titularidad privada."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "6.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a6",
+      "cita": "procedentes de las Administraciones públicas de la Comunidad Autónoma y de los organismos públicos y las entidades, de naturaleza o titularidad pública, vinculadas o dependientes de aquéllas y orientadas a satisfacer el derecho a la protección de la salud."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-sistema-nacional",
+   "subdestreza": "t3-sistema",
+   "creencia": "El Sistema Autonómico de Salud incluye los centros sanitarios de todo el territorio nacional.",
+   "por_que_tienta": "Se mezcla con el Sistema Nacional de Salud de la Ley General de Sanidad.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué centros forman el Sistema Autonómico de Salud?",
+     "opciones": [
+      "Los existentes en la Comunidad Autónoma de Cantabria",
+      "Los de todo el territorio nacional",
+      "Solo los del Servicio Cántabro de Salud"
+     ],
+     "correcta": 0,
+     "pista": "Es una ley de Cantabria. ¿Hasta dónde llega su ámbito?",
+     "tras": "Los existentes en Cantabria. El conjunto nacional es el Sistema Nacional de Salud de la otra ley.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "5.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a5",
+      "cita": "el Sistema Autonómico de Salud está constituido por todos los establecimientos, centros y servicios sanitarios existentes en la Comunidad Autónoma de Cantabria, cualesquiera que sean su titularidad y dependencia."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Para extender sus servicios, el Sistema Sanitario Público de Cantabria puede usar recursos acreditados de fuera de Cantabria, aunque eso no los convierte en parte del Sistema Autonómico.",
+     "correcta": true,
+     "pista": "Distingue entre «usar» un recurso y «formar parte» del sistema. ¿Qué dice el 7.2?",
+     "tras": "Puede usar recursos de fuera (7.2), pero el Sistema Autonómico lo forman los centros existentes en Cantabria.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "7.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a7",
+      "cita": "podrá utilizar cualquier recurso sanitario acreditado tanto en la Comunidad Autónoma de Cantabria como fuera de ella, utilizando con carácter preferente en la provisión de servicios los recursos sanitarios de titularidad pública."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El Sistema Autonómico de Salud lo forman los centros existentes en Cantabria (5.1). El Sistema Sanitario Público puede utilizar recursos acreditados de dentro o fuera de Cantabria, prefiriendo los públicos (7.2), pero eso no los integra en el sistema.",
+    "truco": "Autonómico = dentro de Cantabria.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "5.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a5",
+      "cita": "el Sistema Autonómico de Salud está constituido por todos los establecimientos, centros y servicios sanitarios existentes en la Comunidad Autónoma de Cantabria, cualesquiera que sean su titularidad y dependencia."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-farmacias-fuera",
+   "subdestreza": "t3-sistema",
+   "creencia": "Las oficinas de farmacia no forman parte del Sistema Sanitario Público de Cantabria porque son privadas.",
+   "por_que_tienta": "Las farmacias son negocios de titularidad privada, y parece que no pueden estar en un sistema público.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "La red de oficinas de farmacia está entre los integrantes del Sistema Sanitario Público de Cantabria, en lo relativo a la dispensación de medicamentos.",
+     "correcta": true,
+     "pista": "Recorre la lista del 8.1 hasta la letra e). ¿Qué nombra?",
+     "tras": "La letra e) incluye las farmacias, pero solo en lo relativo a la dispensación y la atención farmacéutica del catálogo, por conciertos.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "8.1.e)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a8",
+      "cita": "La red de oficinas de farmacia como establecimientos sanitarios en lo relativo a la dispensación de medicamentos y productos sanitarios a los ciudadanos"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Por qué vía entran las farmacias en el sistema público?",
+     "opciones": [
+      "Por los conciertos entre la Administración y las corporaciones farmacéuticas",
+      "Porque pasan a ser de titularidad pública",
+      "Por decisión de cada farmacéutico"
+     ],
+     "correcta": 0,
+     "pista": "Si siguen siendo privadas, hace falta un acuerdo con la Administración. ¿Cómo se llama?",
+     "tras": "Por conciertos con los colegios farmacéuticos: siguen siendo privadas, pero dispensan dentro del sistema público.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "8.1.e)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a8",
+      "cita": "en virtud de los conciertos que se establezcan entre la Administración y las corporaciones de derecho público competentes en materia farmacéutica."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 8.1 integra en el Sistema Sanitario Público los centros de la Consejería, del SCS, de otros entes públicos autonómicos, de los municipios y, en la letra e), la red de oficinas de farmacia en lo relativo a la dispensación y a la atención farmacéutica del catálogo, en virtud de conciertos.",
+    "truco": "Farmacia: privada, pero dispensa «en el sistema» por concierto.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "8.1.e)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a8",
+      "cita": "La red de oficinas de farmacia como establecimientos sanitarios en lo relativo a la dispensación de medicamentos y productos sanitarios a los ciudadanos"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-direccion-scs",
+   "subdestreza": "t3-sistema",
+   "creencia": "La dirección, control, inspección y evaluación del Sistema Sanitario Público corresponden al Servicio Cántabro de Salud.",
+   "por_que_tienta": "El SCS es el organismo sanitario más visible y se le atribuye todo.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿A quién corresponden la dirección, control, inspección y evaluación del Sistema Sanitario Público de Cantabria?",
+     "opciones": [
+      "A la Consejería competente en materia de sanidad",
+      "Al Servicio Cántabro de Salud",
+      "Al Consejo Asesor de Salud"
+     ],
+     "correcta": 0,
+     "pista": "Quien inspecciona no suele ser quien presta el servicio. ¿Quién está por encima del SCS?",
+     "tras": "La Consejería dirige, controla, inspecciona y evalúa.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "8.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a8",
+      "cita": "La dirección, control, inspección y evaluación de las actividades, servicios y recursos del Sistema Sanitario Público de Cantabria corresponden a la Consejería competente en materia de sanidad."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Y cuáles son los fines generales del Servicio Cántabro de Salud?",
+     "opciones": [
+      "La provisión de servicios de asistencia sanitaria y la gestión de centros",
+      "La inspección sanitaria",
+      "La aprobación del Mapa Sanitario"
+     ],
+     "correcta": 0,
+     "pista": "El SCS es quien tiene los hospitales y los centros de salud. ¿Qué hace con ellos?",
+     "tras": "Provisión de asistencia y gestión de centros. Regirse por la Ley 10/2001 es su norma de creación (tema 7).",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "8.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a8",
+      "cita": "El Servicio Cántabro de Salud es el organismo público cuyos fines generales son la provisión de servicios de asistencia sanitaria y la gestión de centros, servicios y establecimientos sanitarios de la Comunidad Autónoma de Cantabria."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El SCS es el organismo público que provee la asistencia y gestiona los centros (8.3). La Consejería competente en sanidad dirige, controla, inspecciona y evalúa el Sistema Sanitario Público (8.4).",
+    "truco": "SCS gestiona; Consejería dirige e inspecciona.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "8.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a8",
+      "cita": "La dirección, control, inspección y evaluación de las actividades, servicios y recursos del Sistema Sanitario Público de Cantabria corresponden a la Consejería competente en materia de sanidad."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "8.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a8",
+      "cita": "El Servicio Cántabro de Salud es el organismo público cuyos fines generales son la provisión de servicios de asistencia sanitaria y la gestión de centros, servicios y establecimientos sanitarios de la Comunidad Autónoma de Cantabria."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-demarcacion-zona",
+   "subdestreza": "t3-territorial",
+   "creencia": "El Sistema Sanitario Público de Cantabria se organiza en demarcaciones llamadas Zonas de Salud o Zonas Básicas.",
+   "por_que_tienta": "Las Zonas Básicas también son demarcaciones y son las más cercanas al ciudadano.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cómo se llaman las demarcaciones territoriales en las que se organiza el Sistema Sanitario Público de Cantabria?",
+     "opciones": [
+      "Áreas de Salud",
+      "Zonas Básicas de Salud",
+      "Distritos sanitarios"
+     ],
+     "correcta": 0,
+     "pista": "Es la demarcación grande, la que tiene hospital de referencia. ¿Cuál es?",
+     "tras": "Áreas de Salud. Las Zonas Básicas son la división de cada Área (10.1).",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "9.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+      "cita": "El Sistema Sanitario Público de Cantabria se organiza en demarcaciones territoriales denominadas Áreas de Salud, que constituyen el marco de planificación y desarrollo de las actuaciones sanitarias, y tienen como misión fundamental asegurar la accesibilidad y la continuidad de la atención en los distintos niveles de atención sanitaria."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Las Áreas de Salud constituyen el marco de planificación y desarrollo de las actuaciones sanitarias y su misión fundamental es asegurar la accesibilidad y {} de la atención.",
+     "opciones": [
+      "la continuidad",
+      "la gratuidad",
+      "la privacidad"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en el paso de primaria a especializada dentro de la misma Área. ¿Qué hay que asegurar?",
+     "tras": "Accesibilidad y continuidad en los distintos niveles de atención.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "9.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+      "cita": "El Sistema Sanitario Público de Cantabria se organiza en demarcaciones territoriales denominadas Áreas de Salud, que constituyen el marco de planificación y desarrollo de las actuaciones sanitarias, y tienen como misión fundamental asegurar la accesibilidad y la continuidad de la atención en los distintos niveles de atención sanitaria."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Cada Área se divide en Zonas Básicas de Salud.",
+     "correcta": true,
+     "pista": "¿Cuál de las dos es la grande y cuál la pequeña?",
+     "tras": "Área (grande) → Zonas Básicas (pequeñas).",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "10.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a10",
+      "cita": "cada Área se divide territorialmente en Zonas Básicas de Salud."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El Sistema Sanitario Público de Cantabria se organiza en Áreas de Salud: marco de planificación y desarrollo de las actuaciones sanitarias, con la misión de asegurar la accesibilidad y la continuidad de la atención (9.1). Cada Área se divide en Zonas Básicas de Salud (10.1).",
+    "truco": "Área: planificar y dar continuidad. Zona básica: primaria.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "9.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+      "cita": "El Sistema Sanitario Público de Cantabria se organiza en demarcaciones territoriales denominadas Áreas de Salud, que constituyen el marco de planificación y desarrollo de las actuaciones sanitarias, y tienen como misión fundamental asegurar la accesibilidad y la continuidad de la atención en los distintos niveles de atención sanitaria."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "10.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a10",
+      "cita": "cada Área se divide territorialmente en Zonas Básicas de Salud."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-area-unica-prohibida",
+   "subdestreza": "t3-territorial",
+   "creencia": "Cantabria nunca puede considerarse un Área Única: está dividida en Áreas.",
+   "por_que_tienta": "Si la ley divide el territorio en Áreas, suena contradictorio que todo sea una sola.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El conjunto de Cantabria puede considerarse Área Única a ciertos efectos.",
+     "correcta": true,
+     "pista": "Lee el 9.3: «podrá ser considerada un Área Única a los siguientes…».",
+     "tras": "Puede, pero solo a efectos concretos, y sin dejar de estar dividida en Áreas.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "9.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+      "cita": "el conjunto del territorio la Comunidad Autónoma de Cantabria podrá ser considerada un Área Única a los siguientes efectos:"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuál de estos es uno de esos efectos?",
+     "opciones": [
+      "La asistencia en puestos de difícil cobertura y en puestos declarados estratégicos",
+      "Suprimir las Áreas de Salud",
+      "Cerrar los hospitales de área"
+     ],
+     "correcta": 0,
+     "pista": "El objetivo del 9.3 es permitir la movilidad de usuarios y profesionales. ¿Qué efecto encaja?",
+     "tras": "Puestos de difícil cobertura y estratégicos: el Área Única facilita cubrirlos.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "9.3.b)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+      "cita": "La prestación de asistencia sanitaria en puestos de difícil cobertura y en puestos declarados estratégicos."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La movilidad del personal estatutario en esos supuestos es obligatoria.",
+     "correcta": false,
+     "pista": "Lee el 9.5: «En todo caso la movilidad … tendrá carácter…».",
+     "tras": "Es voluntaria (9.5, añadido en 2023).",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "9.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+      "cita": "En todo caso la movilidad de personal estatutario descrito en los supuestos recogidos en el apartado 3 tendrá carácter voluntario."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Para permitir la movilidad de usuarios y profesionales, Cantabria puede considerarse Área Única a efectos de programas asistenciales, puestos de difícil cobertura y estratégicos, investigación y docencia, desarrollo curricular y libre elección de médico, centro y servicio (9.3). La movilidad del personal estatutario en esos supuestos es voluntaria (9.5).",
+    "truco": "Área Única «a efectos», no para siempre; y la movilidad, voluntaria.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "9.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+      "cita": "el conjunto del territorio la Comunidad Autónoma de Cantabria podrá ser considerada un Área Única a los siguientes efectos:"
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "9.3.b)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+      "cita": "La prestación de asistencia sanitaria en puestos de difícil cobertura y en puestos declarados estratégicos."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-mapa-por-orden",
+   "subdestreza": "t3-territorial",
+   "creencia": "El Mapa Sanitario Autonómico se aprueba por orden del consejero o por ley del Parlamento.",
+   "por_que_tienta": "Las órdenes de la Consejería son frecuentes en sanidad y una ley parece más importante.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Mediante qué norma se aprueba el Mapa Sanitario Autonómico?",
+     "opciones": [
+      "Decreto del Gobierno de Cantabria",
+      "Orden de la Consejería de Sanidad",
+      "Ley del Parlamento de Cantabria"
+     ],
+     "correcta": 0,
+     "pista": "El mapa actual es el «Decreto 27/2011». ¿Qué tipo de norma es?",
+     "tras": "Decreto del Gobierno: el vigente es el Decreto 27/2011 (tema 7).",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "9.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+      "cita": "La delimitación territorial de las diferentes Áreas de Salud se establecerá a través del correspondiente Mapa Sanitario Autonómico, que se aprobará mediante decreto por el Gobierno de Cantabria"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué delimita el Mapa Sanitario?",
+     "opciones": [
+      "Las Áreas de Salud y las Zonas Básicas de Salud",
+      "Solo los hospitales",
+      "Las plantillas del personal"
+     ],
+     "correcta": 0,
+     "pista": "El 9.2 habla de Áreas y el 10.3 de Zonas Básicas. ¿Dónde se delimitan las dos?",
+     "tras": "Las dos demarcaciones, Áreas (9.2) y Zonas Básicas (10.3), se delimitan en el Mapa.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "10.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a10",
+      "cita": "Las Zonas Básicas de Salud serán delimitadas y modificadas en el Mapa Sanitario Autonómico por el Gobierno de Cantabria"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Las Áreas se delimitan en el Mapa Sanitario Autonómico, aprobado por decreto del Gobierno de Cantabria según factores geográficos, demográficos, socioeconómicos, epidemiológicos, culturales y ambientales (9.2). También las Zonas Básicas se delimitan y modifican en el Mapa (10.3).",
+    "truco": "Mapa = decreto (27/2011).",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "9.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+      "cita": "La delimitación territorial de las diferentes Áreas de Salud se establecerá a través del correspondiente Mapa Sanitario Autonómico, que se aprobará mediante decreto por el Gobierno de Cantabria"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-zona-especializada",
+   "subdestreza": "t3-territorial",
+   "creencia": "La Zona Básica de Salud es el marco de la atención especializada y del hospital.",
+   "por_que_tienta": "Zona y Área se cruzan con facilidad.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿De qué es marco territorial elemental la Zona Básica de Salud?",
+     "opciones": [
+      "De la atención primaria y del acceso directo de la población a la asistencia",
+      "De la atención especializada",
+      "De la planificación sanitaria de Cantabria"
+     ],
+     "correcta": 0,
+     "pista": "¿A qué nivel accede la población de forma directa, sin derivación?",
+     "tras": "De la atención primaria: el acceso directo, continuado, integral y permanente.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "10.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a10",
+      "cita": "La Zona Básica de Salud es el marco territorial elemental para la prestación de la atención primaria de salud y de acceso directo de la población a la asistencia sanitaria de manera continuada, integral y permanente."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Cada Área de Salud tiene asignado un centro hospitalario de referencia.",
+     "correcta": true,
+     "pista": "¿La ley asigna el hospital a la Zona Básica o al Área?",
+     "tras": "El hospital de referencia es del Área (13.4); la Zona Básica es de la primaria.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "13.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a13",
+      "cita": "A cada Área de Salud se le asignará un centro hospitalario de referencia"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La Zona Básica es el marco territorial elemental de la atención primaria y del acceso directo de la población, de forma continuada, integral y permanente (10.2). El hospital de referencia se asigna a cada Área (13.4).",
+    "truco": "Zona → primaria; Área → hospital.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "10.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a10",
+      "cita": "La Zona Básica de Salud es el marco territorial elemental para la prestación de la atención primaria de salud y de acceso directo de la población a la asistencia sanitaria de manera continuada, integral y permanente."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "13.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a13",
+      "cita": "A cada Área de Salud se le asignará un centro hospitalario de referencia"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-ap-en-hospital",
+   "subdestreza": "t3-niveles",
+   "creencia": "La atención primaria se presta también en los hospitales y en los centros especializados.",
+   "por_que_tienta": "En los hospitales hay urgencias y consultas a las que va la gente, y eso parece primaria.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Dónde se presta la atención primaria según el 12.2?",
+     "opciones": [
+      "En el centro de salud, en los consultorios y en el domicilio",
+      "En los hospitales y centros especializados",
+      "Solo en el centro de salud"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en el equipo de atención primaria de un pueblo. ¿Dónde trabaja además del centro de salud?",
+     "tras": "Centro de salud, consultorios y domicilio.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "12.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a12",
+      "cita": "La atención primaria de salud se prestará en el centro de salud, en los consultorios y en el domicilio de los usuarios, bien sea a demanda, de forma programada o bien con carácter urgente."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Dónde se presta, en cambio, la atención especializada?",
+     "opciones": [
+      "En los hospitales y en los centros especializados de diagnóstico y tratamiento",
+      "En los consultorios locales",
+      "En el domicilio, exclusivamente"
+     ],
+     "correcta": 0,
+     "pista": "El 13.1 es la frase que el examen de 2023 le atribuyó, falsamente, a la primaria.",
+     "tras": "Hospitales y centros especializados: esa es la especializada, no la primaria.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "13.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a13",
+      "cita": "La atención especializada, una vez superadas las posibilidades de diagnóstico y tratamiento de la atención primaria, se prestará en los hospitales y en los centros especializados de diagnóstico y tratamiento."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La atención primaria se presta en el centro de salud, en los consultorios y en el domicilio, a demanda, programada o urgente (12.2). Los hospitales y los centros especializados de diagnóstico y tratamiento son de la atención especializada (13.1).",
+    "truco": "Primaria: centro, consultorio, casa. Hospital: especializada.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "12.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a12",
+      "cita": "La atención primaria de salud se prestará en el centro de salud, en los consultorios y en el domicilio de los usuarios, bien sea a demanda, de forma programada o bien con carácter urgente."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "13.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a13",
+      "cita": "La atención especializada, una vez superadas las posibilidades de diagnóstico y tratamiento de la atención primaria, se prestará en los hospitales y en los centros especializados de diagnóstico y tratamiento."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-ap-solo-asistencia",
+   "subdestreza": "t3-niveles",
+   "creencia": "La atención primaria es un nivel más, sin un papel especial de entrada, y solo hace asistencia.",
+   "por_que_tienta": "Se piensa en la consulta del médico de familia como algo meramente asistencial.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "La atención primaria constituye el {} nivel de acceso ordinario de la población al Sistema Sanitario Público de Cantabria.",
+     "opciones": [
+      "primer",
+      "segundo",
+      "único"
+     ],
+     "correcta": 0,
+     "pista": "¿A dónde va una persona antes de ser derivada al especialista?",
+     "tras": "Primer nivel de acceso ordinario: es la puerta de entrada.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "12.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a12",
+      "cita": "La atención primaria de salud constituye el primer nivel de acceso ordinario de la población al Sistema Sanitario Público de Cantabria, y se caracteriza por prestar atención integral a la salud mediante el trabajo del equipo de atención primaria que desarrolla su actividad en la Zona Básica de Salud correspondiente."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La atención primaria se caracteriza por prestar atención integral a la salud.",
+     "correcta": true,
+     "pista": "Lee el resto del 12.1: «se caracteriza por prestar atención…».",
+     "tras": "Integral: promoción, prevención, asistencia, rehabilitación, investigación y docencia (12.3).",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "12.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a12",
+      "cita": "La atención primaria de salud constituye el primer nivel de acceso ordinario de la población al Sistema Sanitario Público de Cantabria, y se caracteriza por prestar atención integral a la salud mediante el trabajo del equipo de atención primaria que desarrolla su actividad en la Zona Básica de Salud correspondiente."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La atención primaria es el primer nivel de acceso ordinario y presta atención integral mediante el equipo de atención primaria de la Zona Básica (12.1). Ese equipo hace promoción, prevención, asistencia, rehabilitación, investigación y docencia (12.3).",
+    "truco": "Primaria: primera puerta, atención integral.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "12.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a12",
+      "cita": "La atención primaria de salud constituye el primer nivel de acceso ordinario de la población al Sistema Sanitario Público de Cantabria, y se caracteriza por prestar atención integral a la salud mediante el trabajo del equipo de atención primaria que desarrolla su actividad en la Zona Básica de Salud correspondiente."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "12.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a12",
+      "cita": "El equipo de atención primaria desarrollará funciones de promoción de la salud, prevención de la enfermedad, asistencia, rehabilitación, investigación y docencia"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-ap-solo-demanda",
+   "subdestreza": "t3-niveles",
+   "creencia": "La atención primaria se presta solo a demanda, cuando el usuario pide cita.",
+   "por_que_tienta": "Es la forma más habitual de ir al centro de salud.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "Según el 12.2, ¿de qué formas se presta la atención primaria?",
+     "opciones": [
+      "A demanda, de forma programada o con carácter urgente",
+      "Solo a demanda",
+      "Solo de forma programada"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en una vacunación (se programa) y en una urgencia en el pueblo. ¿Las cubre la primaria?",
+     "tras": "A demanda, programada o urgente.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "12.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a12",
+      "cita": "La atención primaria de salud se prestará en el centro de salud, en los consultorios y en el domicilio de los usuarios, bien sea a demanda, de forma programada o bien con carácter urgente."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "El equipo de atención primaria también hace investigación y docencia.",
+     "correcta": true,
+     "pista": "Lee la lista de funciones del 12.3 hasta el final.",
+     "tras": "Sí: promoción, prevención, asistencia, rehabilitación, investigación y docencia.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "12.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a12",
+      "cita": "El equipo de atención primaria desarrollará funciones de promoción de la salud, prevención de la enfermedad, asistencia, rehabilitación, investigación y docencia"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La atención primaria se presta a demanda, de forma programada o con carácter urgente (12.2), y su equipo desarrolla funciones de promoción, prevención, asistencia, rehabilitación, investigación y docencia (12.3).",
+    "truco": "Primaria: «a demanda, programada o urgente».",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "12.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a12",
+      "cita": "La atención primaria de salud se prestará en el centro de salud, en los consultorios y en el domicilio de los usuarios, bien sea a demanda, de forma programada o bien con carácter urgente."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "12.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a12",
+      "cita": "El equipo de atención primaria desarrollará funciones de promoción de la salud, prevención de la enfermedad, asistencia, rehabilitación, investigación y docencia"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-hospital-solo-ingreso",
+   "subdestreza": "t3-niveles",
+   "creencia": "La atención especializada del hospital se presta solo con ingreso.",
+   "por_que_tienta": "Hospital se asocia a cama e ingreso.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿En qué regímenes presta el hospital la atención especializada según el 13.2?",
+     "opciones": [
+      "De ingreso, ambulatorio y domiciliario",
+      "Solo de ingreso",
+      "De ingreso y urgencias"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en las consultas externas y en la hospitalización a domicilio. ¿Son del hospital?",
+     "tras": "Ingreso, ambulatorio y domiciliario.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "13.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a13",
+      "cita": "El hospital, junto a sus correspondientes centros de especialidades, constituye la estructura sanitaria responsable de la atención especializada, programada o urgente, de la población de su ámbito territorial, en régimen de ingreso, ambulatorio y domiciliario."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "A la atención especializada se llega una vez superadas las posibilidades de diagnóstico y tratamiento de la primaria.",
+     "correcta": true,
+     "pista": "¿Qué nivel es la puerta de entrada?",
+     "tras": "Primero primaria; superadas sus posibilidades, especializada.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "13.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a13",
+      "cita": "La atención especializada, una vez superadas las posibilidades de diagnóstico y tratamiento de la atención primaria, se prestará en los hospitales y en los centros especializados de diagnóstico y tratamiento."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El hospital, con sus centros de especialidades, presta la atención especializada programada o urgente, en régimen de ingreso, ambulatorio y domiciliario (13.2). Se accede a ella tras superar las posibilidades de la primaria (13.1).",
+    "truco": "Hospital: ingreso, ambulatorio y domicilio.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "13.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a13",
+      "cita": "El hospital, junto a sus correspondientes centros de especialidades, constituye la estructura sanitaria responsable de la atención especializada, programada o urgente, de la población de su ámbito territorial, en régimen de ingreso, ambulatorio y domiciliario."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "13.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a13",
+      "cita": "La atención especializada, una vez superadas las posibilidades de diagnóstico y tratamiento de la atención primaria, se prestará en los hospitales y en los centros especializados de diagnóstico y tratamiento."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-intimidad-familia-restringida",
+   "subdestreza": "t3-derechos",
+   "creencia": "La presencia de familiares solo puede pedirse en momentos concretos, como una intervención quirúrgica.",
+   "por_que_tienta": "En quirófano y en algunas pruebas no entran familiares, y eso se generaliza a la regla.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "El derecho a la intimidad incluye solicitar la presencia de familiares o personas vinculadas {}.",
+     "opciones": [
+      "en todo momento",
+      "solo durante la intervención quirúrgica",
+      "solo en horario de visitas"
+     ],
+     "correcta": 0,
+     "pista": "La letra c) del 36.1 termina con tres palabras que no ponen límites. ¿Cuáles?",
+     "tras": "«En todo momento»: el derecho a pedirlo no está restringido a un acto.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "36.1.c)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a36",
+      "cita": "Solicitar la presencia de familiares o personas vinculadas a él, en todo momento."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Si ese derecho choca con la correcta práctica médica, prevalece el criterio del equipo médico responsable.",
+     "correcta": true,
+     "pista": "Lee el 36.2: «a juicio exclusivo de…».",
+     "tras": "Se puede pedir en todo momento, pero el equipo médico decide si es compatible.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "36.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a36",
+      "cita": "a juicio exclusivo del equipo médico responsable, cuyo criterio prevalecerá en situaciones de conflicto de intereses entre el derecho a la salud y el derecho a la intimidad."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 36.1 c) reconoce el derecho a solicitar la presencia de familiares o personas vinculadas en todo momento. El 36.2 lo hace compatible con las normas del centro y la correcta práctica médica, a juicio exclusivo del equipo médico, cuyo criterio prevalece en caso de conflicto entre salud e intimidad.",
+    "truco": "Pedirlo, en todo momento; decidirlo, el equipo médico.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "36.1.c)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a36",
+      "cita": "Solicitar la presencia de familiares o personas vinculadas a él, en todo momento."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "36.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a36",
+      "cita": "a juicio exclusivo del equipo médico responsable, cuyo criterio prevalecerá en situaciones de conflicto de intereses entre el derecho a la salud y el derecho a la intimidad."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-intimidad-limitar-quien",
+   "subdestreza": "t3-derechos",
+   "creencia": "El paciente puede limitar la presencia de cualquier profesional, también de los que le atienden directamente, o lo deciden los profesionales.",
+   "por_que_tienta": "Las dos frases se parecen mucho a la de la ley y solo cambia una palabra.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Según el deseo de quién se limita la presencia de investigadores y estudiantes?",
+     "opciones": [
+      "Del propio usuario",
+      "De los profesionales que le atienden",
+      "De la dirección del centro"
+     ],
+     "correcta": 0,
+     "pista": "Es un derecho del usuario a su intimidad. ¿Quién debería decidir?",
+     "tras": "«Según su deseo»: el del usuario.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "36.1.b)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a36",
+      "cita": "Limitar, según su deseo, la presencia de investigadores, estudiantes u otros profesionales que no tengan una responsabilidad directa en la atención."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿A quién puede limitar?",
+     "opciones": [
+      "A investigadores, estudiantes u otros profesionales que no tengan responsabilidad directa en la atención",
+      "A cualquier profesional, tenga o no responsabilidad directa",
+      "Solo a los médicos"
+     ],
+     "correcta": 0,
+     "pista": "Si pudiera echar a quien le atiende, ¿quién le atendería?",
+     "tras": "Solo a quienes no tienen responsabilidad directa en su atención.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "36.1.b)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a36",
+      "cita": "Limitar, según su deseo, la presencia de investigadores, estudiantes u otros profesionales que no tengan una responsabilidad directa en la atención."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El 36.1 b) permite al usuario limitar, según su deseo, la presencia de investigadores, estudiantes u otros profesionales que no tengan una responsabilidad directa en su atención. Quien le atiende directamente no entra en ese límite.",
+    "truco": "Según SU deseo, a quien NO le atiende.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "36.1.b)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a36",
+      "cita": "Limitar, según su deseo, la presencia de investigadores, estudiantes u otros profesionales que no tengan una responsabilidad directa en la atención."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-identidad-profesionales",
+   "subdestreza": "t3-derechos",
+   "creencia": "Conocer quién atiende al paciente es un derecho de información, no tiene relación con la intimidad.",
+   "por_que_tienta": "Saber nombres parece información administrativa, no intimidad.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El 36.1 incluye, dentro del derecho a ser atendido en un medio que garantice la intimidad, conocer la identidad y la misión de los profesionales que intervienen.",
+     "correcta": true,
+     "pista": "Lee la letra a) del 36.1. ¿Bajo qué derecho la pone la ley?",
+     "tras": "Está en el artículo de la intimidad: saber quién entra y para qué protege la intimidad.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "36.1.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a36",
+      "cita": "Conocer la identidad y la misión de los profesionales que intervienen en su atención sanitaria."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué debe poder conocer el usuario de esos profesionales?",
+     "opciones": [
+      "Su identidad y su misión",
+      "Su sueldo y su categoría",
+      "Su domicilio"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué necesitas saber de alguien que entra en tu habitación?",
+     "tras": "Quién es y qué viene a hacer: identidad y misión.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "36.1.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a36",
+      "cita": "Conocer la identidad y la misión de los profesionales que intervienen en su atención sanitaria."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El derecho a ser atendido en un medio que garantice intimidad, dignidad, autonomía y seguridad incluye conocer la identidad y la misión de los profesionales que intervienen, limitar la presencia de quien no tiene responsabilidad directa y pedir la presencia de familiares en todo momento (36.1). En los centros también se informa de la identidad de los profesionales responsables (26.3.c).",
+    "truco": "Intimidad (36): quién es (a), quién sobra (b), quién me acompaña (c).",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "36.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a36",
+      "cita": "El usuario de los servicios sanitarios tiene derecho a ser atendido en un medio que garantice su intimidad, dignidad, autonomía y seguridad. La efectividad de ese derecho incluye, entre otros: a) Conocer la identidad y la misión de los profesionales que intervienen en su atención sanitaria. b) Limitar, según su deseo, la presencia de investigadores, estudiantes u otros profesionales que no tengan una responsabilidad directa en la atención. c) Solicitar la presencia de familiares o personas vinculadas a él, en todo momento."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-libre-eleccion-sin-limites",
+   "subdestreza": "t3-derechos",
+   "creencia": "La libre elección de médico, centro y servicio no tiene límites y el paciente decide solo a qué especialista va.",
+   "por_que_tienta": "«Libre» se entiende como sin condiciones.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "La libre elección del 28.2 tiene las limitaciones derivadas de las necesidades de la organización, la calidad, la continuidad de cuidados y la disponibilidad.",
+     "correcta": true,
+     "pista": "Lee el 28.2: «sin otras limitaciones que las…». ¿Hay limitaciones?",
+     "tras": "Sí hay límites, aunque tasados: organización, calidad, continuidad, procesos y disponibilidad.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "28.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a28",
+      "cita": "El ciudadano tiene derecho a la libre elección de médico, centro y servicio dentro del Sistema Sanitario Público de Cantabria, de acuerdo con lo establecido en la presente Ley, sin otras limitaciones que las derivadas de las necesidades de la organización sanitaria"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿A quién corresponde indicar la derivación a un especialista?",
+     "opciones": [
+      "Al médico de atención primaria, canalizando las preferencias del paciente",
+      "Al propio paciente",
+      "A la unidad de atención al usuario"
+     ],
+     "correcta": 0,
+     "pista": "Recuerda que la primaria es el primer nivel de acceso. ¿Quién abre la puerta al especialista?",
+     "tras": "El médico de atención primaria indica la derivación y canaliza las preferencias del paciente.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "28.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a28",
+      "cita": "contar con el asesoramiento del médico de atención primaria, a quien corresponde establecer la indicación de derivación a un especialista o servicio de atención especializada, canalizando las preferencias del paciente."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Se reconoce la libre elección de médico, centro y servicio, sin otras limitaciones que las de la organización, la calidad, la continuidad de cuidados, el tratamiento por procesos y la disponibilidad (28.2). La derivación al especialista la indica el médico de atención primaria, canalizando las preferencias del paciente (28.4).",
+    "truco": "Elegir sí, pero la derivación la firma tu médico de primaria.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "28.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a28",
+      "cita": "El ciudadano tiene derecho a la libre elección de médico, centro y servicio dentro del Sistema Sanitario Público de Cantabria, de acuerdo con lo establecido en la presente Ley, sin otras limitaciones que las derivadas de las necesidades de la organización sanitaria"
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "28.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a28",
+      "cita": "contar con el asesoramiento del médico de atención primaria, a quien corresponde establecer la indicación de derivación a un especialista o servicio de atención especializada, canalizando las preferencias del paciente."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-investigacion-sin-escrito",
+   "subdestreza": "t3-derechos",
+   "creencia": "Para usar los procedimientos de un paciente en investigación basta con que lo acepte el médico.",
+   "por_que_tienta": "El médico es quien conoce el caso y parece suficiente su visto bueno.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué es imprescindible en todo caso según el 38.2?",
+     "opciones": [
+      "Autorización previa y por escrito del paciente o su representante y aceptación del médico y de la dirección del centro",
+      "Solo la aceptación del médico",
+      "Solo informar al paciente"
+     ],
+     "correcta": 0,
+     "pista": "Cuenta cuántas partes tienen que estar de acuerdo en el 38.2.",
+     "tras": "Paciente (o representante) por escrito, médico y dirección: tres conformidades.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "38.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a38",
+      "cita": "En todo caso será imprescindible la autorización previa y por escrito del paciente o de su representante y la aceptación por parte del médico y dirección del centro sanitario correspondiente"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Ese uso puede comportar un peligro adicional para la salud si el paciente lo autoriza.",
+     "correcta": false,
+     "pista": "Lee el final del 38.1: «en ningún caso…».",
+     "tras": "En ningún caso: ni con autorización.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "38.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a38",
+      "cita": "pueden ser utilizados para un proyecto docente o de investigación que, en ningún caso, podrá comportar peligro adicional para su salud."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El paciente tiene derecho a saber si sus procedimientos se usan para docencia o investigación, que nunca pueden suponer peligro adicional (38.1). Siempre hace falta la autorización previa y por escrito del paciente o su representante y la aceptación del médico y de la dirección del centro (38.2).",
+    "truco": "Igual que en la Ley General de Sanidad: paciente por escrito + médico + dirección.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "38.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a38",
+      "cita": "En todo caso será imprescindible la autorización previa y por escrito del paciente o de su representante y la aceptación por parte del médico y dirección del centro sanitario correspondiente"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-voluntades-fuera-historia",
+   "subdestreza": "t3-autonomia",
+   "creencia": "El documento de voluntades previas se guarda aparte, en el Registro, y no se incorpora a la historia clínica.",
+   "por_que_tienta": "Como se inscribe en un Registro de la Consejería, parece que se queda allí.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El documento de voluntades se incorpora a la historia clínica del paciente.",
+     "correcta": true,
+     "pista": "Si el documento sirve para cuando el paciente no puede hablar, ¿dónde tiene que estar para que lo vea quien le atiende?",
+     "tras": "Se incorpora a la historia clínica (34.4).",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "El documento de voluntades se incorporará a la historia clínica del paciente."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuándo son vinculantes las declaraciones de voluntad previa?",
+     "opciones": [
+      "Una vez inscritas en el Registro de voluntades de la Consejería",
+      "Desde que se escriben, sin más",
+      "Cuando las aprueba el médico"
+     ],
+     "correcta": 0,
+     "pista": "El Registro también tiene su papel. ¿Cuál?",
+     "tras": "Son vinculantes una vez inscritas en el Registro. Historia clínica y Registro, las dos cosas.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "Las declaraciones de voluntad expresadas con carácter previo serán vinculantes una vez inscritas en el Registro de voluntades adscrito a la Consejería competente en materia de sanidad"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El documento de voluntades previas se incorpora a la historia clínica (34.4) y es vinculante una vez inscrito en el Registro de voluntades adscrito a la Consejería (34.5). El tema 11 lo amplía con la Ley 41/2002.",
+    "truco": "Voluntades: a la historia clínica y al Registro.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "El documento de voluntades se incorporará a la historia clínica del paciente."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "Las declaraciones de voluntad expresadas con carácter previo serán vinculantes una vez inscritas en el Registro de voluntades adscrito a la Consejería competente en materia de sanidad"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-voluntades-sin-limites",
+   "subdestreza": "t3-autonomia",
+   "creencia": "Las voluntades previas se respetan siempre, aunque contengan previsiones contrarias a la buena práctica clínica.",
+   "por_que_tienta": "El 34.1 habla de «respeto absoluto», y parece que no admite excepciones.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "No se pueden tener en cuenta las voluntades anticipadas contrarias al ordenamiento jurídico o a la buena práctica clínica.",
+     "correcta": true,
+     "pista": "Lee el 34.6: «No se podrán tener en cuenta…».",
+     "tras": "Respeto absoluto, sí, pero dentro de la ley y de la buena práctica clínica.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "No se podrán tener en cuenta las voluntades anticipadas que incorporen previsiones contrarias al ordenamiento jurídico o a la buena práctica clínica"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Quién tiene derecho a expresar voluntades previas según el 34.1?",
+     "opciones": [
+      "El usuario mayor de edad y con plena capacidad de obrar",
+      "Cualquier usuario, también menor",
+      "Solo quien padece una enfermedad terminal"
+     ],
+     "correcta": 0,
+     "pista": "Para firmar un documento que vale para el futuro, ¿qué capacidad hace falta?",
+     "tras": "Mayor de edad y con plena capacidad de obrar.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "El usuario del Sistema Autonómico de Salud, mayor de edad y con plena capacidad de obrar, tiene derecho al respeto absoluto de su voluntad expresada con carácter previo, para aquellos casos en que las circunstancias del momento le impidan expresarla de manera personal, actual y consciente."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El usuario mayor de edad y con plena capacidad de obrar tiene derecho al respeto absoluto de su voluntad expresada con carácter previo (34.1). Pero no se tienen en cuenta las voluntades contrarias al ordenamiento jurídico o a la buena práctica clínica, o que no se correspondan con el supuesto previsto; se anota de forma razonada en la historia clínica (34.6).",
+    "truco": "Absoluto, dentro de la ley y la buena práctica.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "El usuario del Sistema Autonómico de Salud, mayor de edad y con plena capacidad de obrar, tiene derecho al respeto absoluto de su voluntad expresada con carácter previo, para aquellos casos en que las circunstancias del momento le impidan expresarla de manera personal, actual y consciente."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "No se podrán tener en cuenta las voluntades anticipadas que incorporen previsiones contrarias al ordenamiento jurídico o a la buena práctica clínica"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-voluntades-forma",
+   "subdestreza": "t3-autonomia",
+   "creencia": "Las voluntades previas pueden darse de palabra al médico, o ante dos testigos cualesquiera.",
+   "por_que_tienta": "En la vida diaria, lo que el paciente dice al médico tiene valor.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cómo debe otorgarse la voluntad previa?",
+     "opciones": [
+      "Por escrito, ante notario, ante tres testigos o ante funcionarios habilitados de la Consejería",
+      "De palabra, ante el médico",
+      "Por escrito, ante dos testigos familiares"
+     ],
+     "correcta": 0,
+     "pista": "El 34.2 empieza: «Esta voluntad deberá otorgarse…». ¿Cómo?",
+     "tras": "Por escrito, por una de tres vías: notario, tres testigos o funcionario habilitado.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "Esta voluntad deberá otorgarse por escrito, formalizándose por alguno de los siguientes procedimientos: a) Ante notario. En este supuesto, no es precisa la presencia de testigos. b) Ante tres testigos mayores de edad y con plena capacidad de obrar"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Si se otorga ante notario, {} la presencia de testigos.",
+     "opciones": [
+      "no es precisa",
+      "es obligatoria",
+      "se requieren dos"
+     ],
+     "correcta": 0,
+     "pista": "El notario ya da fe del documento. ¿Hacen falta además testigos?",
+     "tras": "Ante notario no hacen falta testigos; ante testigos hacen falta tres, y dos sin parentesco ni relación con el otorgante.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "Esta voluntad deberá otorgarse por escrito, formalizándose por alguno de los siguientes procedimientos: a) Ante notario. En este supuesto, no es precisa la presencia de testigos. b) Ante tres testigos mayores de edad y con plena capacidad de obrar"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La voluntad previa se otorga por escrito ante notario (sin testigos), ante tres testigos mayores de edad y capaces (al menos dos sin parentesco hasta segundo grado ni relación laboral, patrimonial, de servicio o afectiva con el otorgante) o ante funcionarios habilitados de la Consejería (34.2).",
+    "truco": "Notario sin testigos; o tres testigos (dos «ajenos»); o funcionario.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "34.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+      "cita": "Esta voluntad deberá otorgarse por escrito, formalizándose por alguno de los siguientes procedimientos: a) Ante notario. En este supuesto, no es precisa la presencia de testigos. b) Ante tres testigos mayores de edad y con plena capacidad de obrar"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-consentimiento-siempre-escrito",
+   "subdestreza": "t3-autonomia",
+   "creencia": "El consentimiento informado siempre tiene que ser por escrito.",
+   "por_que_tienta": "En el hospital se ven muchos impresos de consentimiento y se generaliza.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Según el 30.3, el consentimiento se formaliza por escrito en las intervenciones quirúrgicas y en procedimientos con riesgos o inconvenientes notorios y previsibles.",
+     "correcta": true,
+     "pista": "¿El 30.3 habla de todos los procedimientos o de unos concretos?",
+     "tras": "Solo en esos supuestos es obligatorio por escrito; la regla general es el consentimiento previo e inequívoco (30.1).",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "30.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a30",
+      "cita": "En los supuestos de intervenciones quirúrgicas, procedimientos diagnósticos o prácticas médicas que impliquen riesgos o inconvenientes notorios y previsibles para la salud del usuario, el consentimiento deberá formalizarse por escrito"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Si el usuario rechaza un procedimiento, ¿qué debe hacer?",
+     "opciones": [
+      "Registrar la negativa por escrito",
+      "Nada, basta con decirlo",
+      "Pedir autorización judicial"
+     ],
+     "correcta": 0,
+     "pista": "Lee el 30.4: «estando obligados a…».",
+     "tras": "Puede rechazarlo, pero debe registrar la negativa por escrito.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "30.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a30",
+      "cita": "Los usuarios del sistema sanitario podrán rechazar cualquier procedimiento diagnóstico o terapéutico, estando obligados a registrar tal negativa por escrito"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "El consentimiento puede revocarse libremente en cualquier momento.",
+     "correcta": true,
+     "pista": "Lee el 30.5.",
+     "tras": "Sí: en cualquier momento, libremente.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "30.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a30",
+      "cita": "En cualquier momento la persona afectada podrá revocar libremente su consentimiento."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El consentimiento previo e inequívoco es requisito de cualquier procedimiento (30.1). Va por escrito en intervenciones quirúrgicas y procedimientos con riesgos notorios y previsibles (30.3). El usuario puede rechazar cualquier procedimiento registrando la negativa por escrito (30.4) y revocar el consentimiento en cualquier momento (30.5).",
+    "truco": "Siempre previo; por escrito si hay quirófano o riesgo notorio; la negativa, también por escrito.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "30.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a30",
+      "cita": "En los supuestos de intervenciones quirúrgicas, procedimientos diagnósticos o prácticas médicas que impliquen riesgos o inconvenientes notorios y previsibles para la salud del usuario, el consentimiento deberá formalizarse por escrito"
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "30.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a30",
+      "cita": "Los usuarios del sistema sanitario podrán rechazar cualquier procedimiento diagnóstico o terapéutico, estando obligados a registrar tal negativa por escrito"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-excepciones-consentimiento",
+   "subdestreza": "t3-autonomia",
+   "creencia": "No hace falta consentimiento cuando lo decide la familia o cuando el procedimiento es rutinario.",
+   "por_que_tienta": "En la práctica la familia decide a menudo, y lo rutinario parece no necesitar permiso.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿En qué supuestos no es preciso el consentimiento según el 33?",
+     "opciones": [
+      "Riesgo para la salud pública o riesgo inmediato con perjuicios irreversibles o fallecimiento",
+      "Cuando la familia lo pide",
+      "Cuando el procedimiento es rutinario"
+     ],
+     "correcta": 0,
+     "pista": "Las excepciones son situaciones en las que esperar el consentimiento haría daño. ¿Cuáles?",
+     "tras": "Dos: riesgo para la salud pública y riesgo inmediato grave.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "33",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a33",
+      "cita": "No será preciso el consentimiento del usuario en los siguientes supuestos: a) Cuando la no realización del procedimiento diagnóstico o terapéutico represente un riesgo para la salud pública. En estos casos deberá comunicarse a la autoridad judicial, en el plazo de veinticuatro horas, las medidas adoptadas por las autoridades sanitarias. b) Cuando exista una situación de riesgo inmediato en la que la demora en la intervención médica pueda ocasionar perjuicios irreversibles o el fallecimiento del paciente."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "En el caso de riesgo para la salud pública, las medidas se comunican a la autoridad judicial en el plazo de {}.",
+     "opciones": [
+      "veinticuatro horas",
+      "setenta y dos horas",
+      "diez días"
+     ],
+     "correcta": 0,
+     "pista": "Es el plazo más corto que se te ocurra para una medida que limita derechos: un día.",
+     "tras": "Veinticuatro horas.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "33.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a33",
+      "cita": "En estos casos deberá comunicarse a la autoridad judicial, en el plazo de veinticuatro horas, las medidas adoptadas por las autoridades sanitarias."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "No es preciso el consentimiento cuando no actuar supone un riesgo para la salud pública (comunicándolo a la autoridad judicial en 24 horas) o cuando hay riesgo inmediato de perjuicios irreversibles o fallecimiento (33). La familia actúa en el consentimiento por representación (31), que es otra cosa.",
+    "truco": "Sin consentimiento: salud pública (juez en 24 h) o riesgo inmediato.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "33",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a33",
+      "cita": "No será preciso el consentimiento del usuario en los siguientes supuestos: a) Cuando la no realización del procedimiento diagnóstico o terapéutico represente un riesgo para la salud pública. En estos casos deberá comunicarse a la autoridad judicial, en el plazo de veinticuatro horas, las medidas adoptadas por las autoridades sanitarias. b) Cuando exista una situación de riesgo inmediato en la que la demora en la intervención médica pueda ocasionar perjuicios irreversibles o el fallecimiento del paciente."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-alta-a-criterio-gestion",
+   "subdestreza": "t3-deberes",
+   "creencia": "El paciente debe aceptar el alta cuando la dirección del centro lo considere conveniente para la gestión, o en todo caso.",
+   "por_que_tienta": "Las altas se asocian a la presión de camas y a decisiones de gestión.",
+   "escalera": [
+    {
+     "tipo": "ordenar",
+     "pregunta": "Ordena los tres supuestos del 50.1 en que el ciudadano está obligado a aceptar el alta.",
+     "elementos": [
+      "Una vez finalizado su proceso asistencial",
+      "Cuando no mejoraría prolongando su estancia",
+      "Cuando la complejidad del cuadro aconseje su traslado a un centro de referencia"
+     ],
+     "pista": "Empieza por el caso más evidente (todo terminado), sigue por el de no mejorar y termina por el de traslado.",
+     "tras": "Proceso finalizado, no mejoraría quedándose y traslado a centro de referencia.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "50.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a50",
+      "cita": "El ciudadano, en aras de un correcto uso de los servicios sanitarios, está obligado a aceptar el alta: a) Una vez hubiese finalizado su proceso asistencial. b) Cuando se hubiese comprobado que la situación clínica del paciente no mejoraría prolongando su estancia. c) Cuando la complejidad del cuadro aconseje su traslado a un centro de referencia."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La conveniencia para la gestión del centro es uno de esos supuestos.",
+     "correcta": false,
+     "pista": "¿Alguno de los tres supuestos habla de gestión o de dirección?",
+     "tras": "No. Los tres supuestos son clínicos: ninguno es la conveniencia de gestión.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "50.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a50",
+      "cita": "El ciudadano, en aras de un correcto uso de los servicios sanitarios, está obligado a aceptar el alta: a) Una vez hubiese finalizado su proceso asistencial. b) Cuando se hubiese comprobado que la situación clínica del paciente no mejoraría prolongando su estancia. c) Cuando la complejidad del cuadro aconseje su traslado a un centro de referencia."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El ciudadano está obligado a aceptar el alta en tres supuestos: finalizado el proceso asistencial, cuando se ha comprobado que no mejoraría prolongando su estancia y cuando la complejidad aconseja el traslado a un centro de referencia (50.1). En cualquier caso el alta garantiza la atención más adecuada (50.2).",
+    "truco": "Alta obligatoria: «terminó, no mejora, traslado».",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "50.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a50",
+      "cita": "El ciudadano, en aras de un correcto uso de los servicios sanitarios, está obligado a aceptar el alta: a) Una vez hubiese finalizado su proceso asistencial. b) Cuando se hubiese comprobado que la situación clínica del paciente no mejoraría prolongando su estancia. c) Cuando la complejidad del cuadro aconseje su traslado a un centro de referencia."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "50.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a50",
+      "cita": "En cualquier caso el alta se realizará garantizando al paciente la atención más adecuada a su situación, si ésta fuera precisa."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-alta-empeora",
+   "subdestreza": "t3-deberes",
+   "creencia": "Hay que aceptar el alta aunque al salir la situación clínica fuera a empeorar.",
+   "por_que_tienta": "Si el alta es un deber, parece que no admite matices.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuál es exactamente el supuesto clínico del 50.1.b)?",
+     "opciones": [
+      "Que no mejoraría prolongando su estancia",
+      "Que empeoraría si abandona el centro",
+      "Que está estable"
+     ],
+     "correcta": 0,
+     "pista": "La ley mira lo que aporta quedarse ingresado. ¿Qué se tiene que haber comprobado?",
+     "tras": "Que quedarse no le haría mejorar. Si al salir fuera a empeorar, el supuesto no se cumple.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "50.1.b)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a50",
+      "cita": "Cuando se hubiese comprobado que la situación clínica del paciente no mejoraría prolongando su estancia."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "En cualquier caso el alta debe garantizar la atención más adecuada a la situación del paciente.",
+     "correcta": true,
+     "pista": "Lee el 50.2.",
+     "tras": "Sí: el alta nunca deja al paciente sin la atención que necesite.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "50.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a50",
+      "cita": "En cualquier caso el alta se realizará garantizando al paciente la atención más adecuada a su situación, si ésta fuera precisa."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El alta es obligatoria cuando se ha comprobado que la situación clínica no mejoraría prolongando la estancia (50.1.b), no cuando empeoraría al salir. Y siempre se da garantizando la atención más adecuada (50.2).",
+    "truco": "«No mejoraría quedándose» ≠ «empeoraría saliendo».",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "50.1.b)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a50",
+      "cita": "Cuando se hubiese comprobado que la situación clínica del paciente no mejoraría prolongando su estancia."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "50.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a50",
+      "cita": "En cualquier caso el alta se realizará garantizando al paciente la atención más adecuada a su situación, si ésta fuera precisa."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-negativa-sin-firma",
+   "subdestreza": "t3-deberes",
+   "creencia": "Si el paciente se niega a firmar la negativa a un tratamiento, no se le puede dar el alta.",
+   "por_que_tienta": "Sin firma parece que no hay documento y nada puede hacerse.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El ciudadano está obligado a firmar el documento pertinente si se niega a las actuaciones sanitarias propuestas.",
+     "correcta": true,
+     "pista": "Mira el título del artículo 49: «Deber de…».",
+     "tras": "Firmar la negativa es un deber del ciudadano.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "49.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a49",
+      "cita": "El ciudadano está obligado a firmar el documento pertinente en el caso de negarse a las actuaciones sanitarias propuestas"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué puede pasar si se niega también a firmar?",
+     "opciones": [
+      "La dirección del centro, a propuesta del facultativo, puede darle el alta",
+      "Nada: debe seguir ingresado",
+      "Se le traslada a otro centro"
+     ],
+     "correcta": 0,
+     "pista": "Lee el 49.2: «la dirección del correspondiente centro…».",
+     "tras": "La dirección, a propuesta del facultativo de referencia, puede dar el alta.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "49.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a49",
+      "cita": "En el supuesto de que el ciudadano se negara a firmar estos documentos, la dirección del correspondiente centro sanitario o servicio, en su caso, y a propuesta del facultativo de referencia, podrá dar el alta."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Quien se niega a una actuación sanitaria debe firmar el documento correspondiente, sobre todo en el alta voluntaria, pruebas, actuaciones preventivas y tratamientos relevantes (49.1). Si se niega a firmar, la dirección del centro, a propuesta del facultativo de referencia, puede dar el alta (49.2).",
+    "truco": "No firmas la negativa → la dirección puede darte el alta.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "49.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a49",
+      "cita": "En el supuesto de que el ciudadano se negara a firmar estos documentos, la dirección del correspondiente centro sanitario o servicio, en su caso, y a propuesta del facultativo de referencia, podrá dar el alta."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-deberes-respeto",
+   "subdestreza": "t3-deberes",
+   "creencia": "Los deberes del ciudadano se limitan a usar bien las instalaciones; respetar a los profesionales es una cuestión de educación, no un deber legal.",
+   "por_que_tienta": "El respeto se ve como algo moral, no jurídico.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Mantener el respeto a las normas del centro y a la dignidad personal y profesional de los trabajadores es un deber de la ley.",
+     "correcta": true,
+     "pista": "Busca entre los deberes del capítulo II uno que hable de los trabajadores.",
+     "tras": "Es el deber del artículo 47.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "47",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a47",
+      "cita": "El ciudadano debe mantener el respeto a las normas establecidas en cada centro y a la dignidad personal y profesional de los trabajadores que prestan los servicios"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuál de estos es también un deber del capítulo II?",
+     "opciones": [
+      "Cumplir las prescripciones sanitarias comunes y las específicas de los servicios",
+      "Elegir siempre el centro más cercano",
+      "Pagar la asistencia de urgencias"
+     ],
+     "correcta": 0,
+     "pista": "Es el mismo deber que aparece en la Ley General de Sanidad, artículo 11.1.",
+     "tras": "Cumplir las prescripciones sanitarias (44), sin perder la libre elección entre opciones terapéuticas.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "44",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a44",
+      "cita": "El ciudadano debe cumplir las prescripciones generales de naturaleza sanitaria y comunes a toda la población, así como aquellas específicas determinadas por los servicios sanitarios"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los deberes de los artículos 43 a 50 son: buen uso de derechos y prestaciones; cumplir las prescripciones sanitarias; respetar las medidas de salud pública; buen uso de instalaciones; respetar las normas y a los profesionales; identificación leal de datos y salud; firmar la negativa; y aceptar el alta.",
+    "truco": "Deberes 43-50: usar, cumplir, respetar, identificarse, firmar, aceptar el alta.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "47",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a47",
+      "cita": "El ciudadano debe mantener el respeto a las normas establecidas en cada centro y a la dignidad personal y profesional de los trabajadores que prestan los servicios"
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "44",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a44",
+      "cita": "El ciudadano debe cumplir las prescripciones generales de naturaleza sanitaria y comunes a toda la población, así como aquellas específicas determinadas por los servicios sanitarios"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-consejo-asesor-ejecutivo",
+   "subdestreza": "t3-participacion",
+   "creencia": "El Consejo Asesor de Salud de Cantabria es el órgano que dirige el sistema sanitario público.",
+   "por_que_tienta": "Tiene «Consejo» en el nombre y es el órgano «superior».",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué carácter tiene el Consejo Asesor de Salud de Cantabria?",
+     "opciones": [
+      "Órgano superior de carácter consultivo y de participación",
+      "Órgano de dirección del SCS",
+      "Órgano de inspección"
+     ],
+     "correcta": 0,
+     "pista": "Su nombre dice «Asesor». ¿Qué hace un asesor?",
+     "tras": "Consultivo y de participación: asesora, no dirige.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "52",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a52",
+      "cita": "es el órgano superior de carácter consultivo y de participación dentro del Sistema Sanitario Público de Cantabria."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Los Consejos de Salud de Área se coordinan con el Consejo Asesor de Salud de Cantabria.",
+     "correcta": true,
+     "pista": "Lee el 53.2.",
+     "tras": "Sí: el de Cantabria es el superior y los de Área se coordinan con él.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "53.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a53",
+      "cita": "Los Consejos de Salud de Área estarán coordinados con el Consejo Asesor de Salud de Cantabria."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El Consejo Asesor de Salud es el órgano superior de carácter consultivo y de participación del Sistema Sanitario Público de Cantabria (52). Los Consejos de Salud de Área, de participación ciudadana en cada Área, se coordinan con él (53).",
+    "truco": "Asesor = consulta y participa; no manda.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "52",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a52",
+      "cita": "es el órgano superior de carácter consultivo y de participación dentro del Sistema Sanitario Público de Cantabria."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-consejo-area-decide",
+   "subdestreza": "t3-participacion",
+   "creencia": "El Consejo de Salud de Área es el órgano que gestiona el Área.",
+   "por_que_tienta": "En la Ley General de Sanidad el Área tiene consejos de dirección y de salud, y se mezclan.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué carácter tiene el Consejo de Salud de Área en la ley de Cantabria?",
+     "opciones": [
+      "Órgano colegiado de participación ciudadana, consultivo y de asesoramiento",
+      "Órgano de gestión del Área",
+      "Órgano unipersonal de dirección"
+     ],
+     "correcta": 0,
+     "pista": "Lee el 53.1: «como órgano colegiado de…».",
+     "tras": "Participación ciudadana, consultivo y de asesoramiento.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "53.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a53",
+      "cita": "En cada Área de Salud se establecerá un Consejo de Salud de Área, como órgano colegiado de participación ciudadana, con carácter consultivo y de asesoramiento"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué función le da el 53.1?",
+     "opciones": [
+      "Seguimiento y evaluación de la política sanitaria y asesoramiento a los órganos de dirección y gestión",
+      "Nombrar al gerente",
+      "Aprobar el presupuesto del Área"
+     ],
+     "correcta": 0,
+     "pista": "Si es consultivo, ¿decide o acompaña a quien decide?",
+     "tras": "Sigue, evalúa y asesora a quien dirige y gestiona.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "53.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a53",
+      "cita": "con la finalidad de efectuar, en su ámbito, el seguimiento de la ejecución de la política sanitaria, evaluación de la misma y asesoramiento a los órganos de dirección y gestión de aquél."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "En cada Área hay un Consejo de Salud de Área, órgano colegiado de participación ciudadana, consultivo y de asesoramiento, que sigue y evalúa la política sanitaria y asesora a los órganos de dirección y gestión (53.1). Su composición garantiza la participación de administraciones locales, sindicatos, empresarios y organizaciones sociales (53.3).",
+    "truco": "Consejo de Salud de Área: participa y asesora.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "53.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a53",
+      "cita": "En cada Área de Salud se establecerá un Consejo de Salud de Área, como órgano colegiado de participación ciudadana, con carácter consultivo y de asesoramiento"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3-unidad-usuario-scs",
+   "subdestreza": "t3-participacion",
+   "creencia": "La unidad de atención al usuario depende del Servicio Cántabro de Salud y no tiene autonomía.",
+   "por_que_tienta": "Las reclamaciones se presentan en los centros del SCS, así que parece suya.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿De quién depende orgánicamente la unidad de atención al usuario?",
+     "opciones": [
+      "De la Consejería competente en materia de sanidad",
+      "Del Servicio Cántabro de Salud",
+      "Del Parlamento de Cantabria"
+     ],
+     "correcta": 0,
+     "pista": "Recuerda: quien inspecciona y garantiza derechos está por encima del SCS. ¿Quién es?",
+     "tras": "De la Consejería, como la dirección e inspección del sistema.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "56.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a56",
+      "cita": "La unidad de atención al usuario dependerá orgánicamente de la Consejería competente en materia de sanidad y ejercerá su cometido con autonomía funcional."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La unidad ejerce su cometido con autonomía funcional.",
+     "correcta": true,
+     "pista": "Lee el final del 56.2.",
+     "tras": "Depende orgánicamente de la Consejería pero funciona con autonomía.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "56.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a56",
+      "cita": "La unidad de atención al usuario dependerá orgánicamente de la Consejería competente en materia de sanidad y ejercerá su cometido con autonomía funcional."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuál es su objeto según el 56.1?",
+     "opciones": [
+      "El diseño y puesta en marcha de un plan de humanización de la asistencia sanitaria",
+      "La gestión de las listas de espera",
+      "La inspección de centros privados"
+     ],
+     "correcta": 0,
+     "pista": "Recuerda el principio rector de la letra e) del 4.2: humanización de los servicios.",
+     "tras": "Un plan de humanización de la asistencia.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "56.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a56",
+      "cita": "El Sistema Autonómico de Salud de Cantabria dispondrá de una unidad de atención al usuario, cuyo objeto será el diseño y puesta en marcha de un plan de humanización de la asistencia sanitaria."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El Sistema Autonómico de Salud tiene una unidad de atención al usuario para diseñar y poner en marcha un plan de humanización (56.1). Depende orgánicamente de la Consejería y actúa con autonomía funcional (56.2); recoge sugerencias, media en conflictos y canaliza quejas no resueltas (56.3). Además se elabora una Carta de Derechos y Deberes (55.2).",
+    "truco": "Unidad del usuario: Consejería, autonomía, humanización.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "56.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a56",
+      "cita": "La unidad de atención al usuario dependerá orgánicamente de la Consejería competente en materia de sanidad y ejercerá su cometido con autonomía funcional."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOSCAN",
+      "articulo": "56.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a56",
+      "cita": "El Sistema Autonómico de Salud de Cantabria dispondrá de una unidad de atención al usuario, cuyo objeto será el diseño y puesta en marcha de un plan de humanización de la asistencia sanitaria."
+     }
+    ]
+   }
+  }
+ ],
+ "recuerdo": [
+  {
+   "id": "t3-r01",
+   "subdestreza": "t3-principios",
+   "pregunta": "¿Quién es el eje fundamental del Sistema Autonómico de Salud?",
+   "respuesta": "El ciudadano (art. 4.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "4.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a4",
+    "cita": "El ciudadano constituye el eje fundamental del Sistema Autonómico de Salud."
+   }
+  },
+  {
+   "id": "t3-r02",
+   "subdestreza": "t3-principios",
+   "pregunta": "¿Quiénes son titulares de los derechos y deberes de la ley?",
+   "respuesta": "Todas las personas que residen en cualquier municipio de Cantabria; la urgencia se garantiza a todas las personas.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "3.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a3",
+    "cita": "Son titulares de los derechos y deberes regulados en esta Ley todas las personas que residan en cualquiera de los municipios de la Comunidad Autónoma de Cantabria."
+   }
+  },
+  {
+   "id": "t3-r03",
+   "subdestreza": "t3-sistema",
+   "pregunta": "¿Qué dos partes integran el Sistema Autonómico de Salud?",
+   "respuesta": "El Sistema Sanitario Público de Cantabria y la red sanitaria de titularidad privada (5.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "5.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a5",
+    "cita": "el Sistema Autonómico de Salud está constituido por todos los establecimientos, centros y servicios sanitarios existentes en la Comunidad Autónoma de Cantabria, cualesquiera que sean su titularidad y dependencia. El Sistema Autonómico de Salud está integrado por: a) El Sistema Sanitario Público de Cantabria. b) La red sanitaria de titularidad privada."
+   }
+  },
+  {
+   "id": "t3-r04",
+   "subdestreza": "t3-sistema",
+   "pregunta": "¿Quién dirige, controla, inspecciona y evalúa el Sistema Sanitario Público, y qué hace el SCS?",
+   "respuesta": "La Consejería competente en sanidad (8.4); el SCS provee la asistencia y gestiona los centros (8.3).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "8.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a8",
+    "cita": "La dirección, control, inspección y evaluación de las actividades, servicios y recursos del Sistema Sanitario Público de Cantabria corresponden a la Consejería competente en materia de sanidad."
+   }
+  },
+  {
+   "id": "t3-r05",
+   "subdestreza": "t3-territorial",
+   "pregunta": "¿Cómo se llaman las demarcaciones del Sistema Sanitario Público de Cantabria y cuál es su misión?",
+   "respuesta": "Áreas de Salud: marco de planificación y desarrollo de las actuaciones; aseguran la accesibilidad y la continuidad de la atención (9.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "9.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+    "cita": "El Sistema Sanitario Público de Cantabria se organiza en demarcaciones territoriales denominadas Áreas de Salud, que constituyen el marco de planificación y desarrollo de las actuaciones sanitarias, y tienen como misión fundamental asegurar la accesibilidad y la continuidad de la atención en los distintos niveles de atención sanitaria."
+   }
+  },
+  {
+   "id": "t3-r06",
+   "subdestreza": "t3-territorial",
+   "pregunta": "¿Puede Cantabria ser un Área Única? ¿Para qué?",
+   "respuesta": "Sí, a ciertos efectos: programas asistenciales, puestos de difícil cobertura y estratégicos, investigación y docencia, desarrollo curricular y libre elección (9.3). La movilidad del personal estatutario es voluntaria.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "9.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+    "cita": "el conjunto del territorio la Comunidad Autónoma de Cantabria podrá ser considerada un Área Única a los siguientes efectos:"
+   }
+  },
+  {
+   "id": "t3-r07",
+   "subdestreza": "t3-territorial",
+   "pregunta": "¿Con qué norma se aprueba el Mapa Sanitario Autonómico?",
+   "respuesta": "Decreto del Gobierno de Cantabria (9.2); hoy, el Decreto 27/2011.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "9.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+    "cita": "La delimitación territorial de las diferentes Áreas de Salud se establecerá a través del correspondiente Mapa Sanitario Autonómico, que se aprobará mediante decreto por el Gobierno de Cantabria"
+   }
+  },
+  {
+   "id": "t3-r08",
+   "subdestreza": "t3-niveles",
+   "pregunta": "¿Dónde y de qué formas se presta la atención primaria?",
+   "respuesta": "En el centro de salud, los consultorios y el domicilio; a demanda, programada o urgente (12.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "12.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a12",
+    "cita": "La atención primaria de salud se prestará en el centro de salud, en los consultorios y en el domicilio de los usuarios, bien sea a demanda, de forma programada o bien con carácter urgente."
+   }
+  },
+  {
+   "id": "t3-r09",
+   "subdestreza": "t3-derechos",
+   "pregunta": "Di los tres contenidos del derecho a la intimidad del artículo 36.1.",
+   "respuesta": "Conocer identidad y misión de los profesionales; limitar según su deseo la presencia de quien no tiene responsabilidad directa; pedir la presencia de familiares en todo momento.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "36.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a36",
+    "cita": "El usuario de los servicios sanitarios tiene derecho a ser atendido en un medio que garantice su intimidad, dignidad, autonomía y seguridad. La efectividad de ese derecho incluye, entre otros: a) Conocer la identidad y la misión de los profesionales que intervienen en su atención sanitaria. b) Limitar, según su deseo, la presencia de investigadores, estudiantes u otros profesionales que no tengan una responsabilidad directa en la atención. c) Solicitar la presencia de familiares o personas vinculadas a él, en todo momento."
+   }
+  },
+  {
+   "id": "t3-r10",
+   "subdestreza": "t3-autonomia",
+   "pregunta": "¿Dónde se incorpora el documento de voluntades previas y cuándo es vinculante?",
+   "respuesta": "En la historia clínica (34.4); es vinculante una vez inscrito en el Registro de voluntades de la Consejería (34.5).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "34.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+    "cita": "El documento de voluntades se incorporará a la historia clínica del paciente."
+   }
+  },
+  {
+   "id": "t3-r11",
+   "subdestreza": "t3-autonomia",
+   "pregunta": "¿En qué dos casos no hace falta consentimiento?",
+   "respuesta": "Riesgo para la salud pública (comunicando al juez en 24 horas) y riesgo inmediato de perjuicios irreversibles o fallecimiento (33).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "33",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a33",
+    "cita": "No será preciso el consentimiento del usuario en los siguientes supuestos: a) Cuando la no realización del procedimiento diagnóstico o terapéutico represente un riesgo para la salud pública. En estos casos deberá comunicarse a la autoridad judicial, en el plazo de veinticuatro horas, las medidas adoptadas por las autoridades sanitarias. b) Cuando exista una situación de riesgo inmediato en la que la demora en la intervención médica pueda ocasionar perjuicios irreversibles o el fallecimiento del paciente."
+   }
+  },
+  {
+   "id": "t3-r12",
+   "subdestreza": "t3-deberes",
+   "pregunta": "Di los tres supuestos en que hay que aceptar el alta.",
+   "respuesta": "Proceso asistencial finalizado; no mejoraría prolongando la estancia; complejidad que aconseja traslado a un centro de referencia (50.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "50.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a50",
+    "cita": "El ciudadano, en aras de un correcto uso de los servicios sanitarios, está obligado a aceptar el alta: a) Una vez hubiese finalizado su proceso asistencial. b) Cuando se hubiese comprobado que la situación clínica del paciente no mejoraría prolongando su estancia. c) Cuando la complejidad del cuadro aconseje su traslado a un centro de referencia."
+   }
+  },
+  {
+   "id": "t3-r13",
+   "subdestreza": "t3-participacion",
+   "pregunta": "¿Qué es el Consejo Asesor de Salud de Cantabria?",
+   "respuesta": "El órgano superior de carácter consultivo y de participación del Sistema Sanitario Público de Cantabria (52).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "52",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a52",
+    "cita": "es el órgano superior de carácter consultivo y de participación dentro del Sistema Sanitario Público de Cantabria."
+   }
+  }
+ ],
+ "objeciones": [
+  {
+   "id": "t3-o01",
+   "subdestreza": "t3-principios",
+   "tras_pregunta": "t3-p001",
+   "planteamiento": "Pero quien realmente sostiene el sistema son los profesionales. ¿Cómo no van a ser el eje?",
+   "paso": {
+    "tipo": "vf",
+    "afirmacion": "La ley reconoce el papel de los profesionales en sus principios, pero llama eje al ciudadano.",
+    "correcta": true,
+    "pista": "¿Qué palabra usa literalmente el 4.1?",
+    "tras": "El 4.1 dice «el ciudadano». Los profesionales aparecen en la letra k) del 4.2: responsabilidad y participación.",
+    "fuente": {
+     "tipo": "norma",
+     "norma": "LOSCAN",
+     "articulo": "4.1",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a4",
+     "cita": "El ciudadano constituye el eje fundamental del Sistema Autonómico de Salud."
+    }
+   },
+   "cierre": "En el examen manda la letra del artículo: el eje es el ciudadano."
+  },
+  {
+   "id": "t3-o02",
+   "subdestreza": "t3-territorial",
+   "tras_pregunta": "t3-p008",
+   "planteamiento": "Si Cantabria está dividida en cuatro Áreas, ¿no es una contradicción que sea Área Única?",
+   "paso": {
+    "tipo": "vf",
+    "afirmacion": "El Área Única del 9.3 funciona solo a efectos concretos, como la movilidad de usuarios y profesionales, sin suprimir las Áreas.",
+    "correcta": true,
+    "pista": "¿El 9.3 dice «a todos los efectos» o «a los siguientes efectos»?",
+    "tras": "«A los siguientes efectos»: una lista cerrada. El resto del tiempo, el sistema se organiza en Áreas.",
+    "fuente": {
+     "tipo": "norma",
+     "norma": "LOSCAN",
+     "articulo": "9.3",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a9",
+     "cita": "el conjunto del territorio la Comunidad Autónoma de Cantabria podrá ser considerada un Área Única a los siguientes efectos:"
+    }
+   },
+   "cierre": "Áreas para organizar; Área Única para moverse."
+  },
+  {
+   "id": "t3-o03",
+   "subdestreza": "t3-deberes",
+   "tras_pregunta": "t3-p022",
+   "planteamiento": "Si el hospital necesita la cama, ¿no puede dar el alta aunque el paciente no quiera?",
+   "paso": {
+    "tipo": "vf",
+    "afirmacion": "Los tres supuestos del deber de aceptar el alta son clínicos; la necesidad de camas no es uno de ellos.",
+    "correcta": true,
+    "pista": "Repasa los tres supuestos del 50.1: ¿alguno habla de camas o de gestión?",
+    "tras": "Ninguno. Proceso terminado, no mejoraría quedándose o traslado a centro de referencia.",
+    "fuente": {
+     "tipo": "norma",
+     "norma": "LOSCAN",
+     "articulo": "50.1",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a50",
+     "cita": "El ciudadano, en aras de un correcto uso de los servicios sanitarios, está obligado a aceptar el alta: a) Una vez hubiese finalizado su proceso asistencial. b) Cuando se hubiese comprobado que la situación clínica del paciente no mejoraría prolongando su estancia. c) Cuando la complejidad del cuadro aconseje su traslado a un centro de referencia."
+    }
+   },
+   "cierre": "El alta obligatoria se apoya en la situación clínica, no en la gestión."
+  }
+ ]
+}

@@ -1336,7 +1336,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 45 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 45 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "La mascarilla quirúrgica del personal corresponde al aislamiento respiratorio clásico, por gotas. En las enfermedades de transmisión aérea, como la tuberculosis pulmonar, los CDC piden al personal protección respiratoria N95 (equivale a FFP2) y reservan la quirúrgica para el paciente cuando sale de la habitación."
+   }
   },
   {
    "id": "scs-2026-046",

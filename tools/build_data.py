@@ -19,6 +19,8 @@ Solo entra una pregunta si:
   - si sale de un examen oficial, "oficial" dice de cuál y qué número de pregunta
   - su id no está repetido
   - si su tema tiene ficha del tutor, su subdestreza y sus ideas existen en ella
+Además publica en window.BANCO.frecuencia el análisis de tools/frecuencia.py (peso de cada tema y
+conceptos repetidos en los exámenes oficiales), que la web usa para dar prioridad a lo que más cae.
 Las que no cumplen se listan y NO se publican. Si alguna falla, el script termina con código 1
 (salvo --permitir-descartes), para que nada dudoso llegue a la web sin que nadie lo vea.
 """
@@ -41,7 +43,6 @@ NORMAS = {
     "LPRL": "Ley 31/1995, de Prevención de Riesgos Laborales",
     "AMSL": "Acuerdo Marco de salud laboral del Servicio Cántabro de Salud",
     "LAP": "Ley 41/2002, de autonomía del paciente",
-    "LVGCAN": "Ley de Cantabria 13/2007, contra la violencia de género",
     "LOVG": "LO 1/2004, de Medidas de Protección Integral contra la Violencia de Género",
     "LVMCAN": "Ley de Cantabria 1/2004, integral para la prevención de la violencia contra las mujeres",
     "LGSS": "Texto refundido de la Ley General de la Seguridad Social (RDL 8/2015)",
@@ -51,6 +52,8 @@ NORMAS = {
     "CP": "Código Penal (LO 10/1995)",
     "LCC": "Ley 16/2003, de cohesión y calidad del Sistema Nacional de Salud",
     "LRSC": "Ley 7/2022, de residuos y suelos contaminados",
+    "RDTS": "RD 183/2004, tarjeta sanitaria individual",
+    "RDPR": "RD 1029/2022, protección frente a las radiaciones ionizantes",
 }
 # Exámenes oficiales del Servicio Cántabro de Salud con plantilla definitiva publicada.
 EXAMENES = {
@@ -59,9 +62,12 @@ EXAMENES = {
     "scs-2026": {"nombre": "Examen oficial SCS 2026", "orden": "SAL/55/2023", "preguntas": 150, "reservas": 10, "minutos": 185},
 }
 # Webs admitidas en fuente.url: boletines para las normas y organismos públicos para las guías.
+# Desde la verificación del 2026-12-02 entran también el ERC (guías de reanimación, que publica la revista
+# Resuscitation), MedlinePlus (NIH) y los manuales de procedimientos de dos hospitales públicos.
 URL_NORMA = re.compile(r"^https://(www\.boe\.es|boc\.cantabria\.es)/")
 URL_OFICIAL = re.compile(r"^https://([a-z0-9-]+\.)*(boe\.es|boc\.cantabria\.es|sanidad\.gob\.es|insst\.es|aemps\.gob\.es|aesan\.gob\.es"
-                         r"|miteco\.gob\.es|scsalud\.es|saludcantabria\.es|cantabria\.es|who\.int|cdc\.gov)/")
+                         r"|miteco\.gob\.es|scsalud\.es|saludcantabria\.es|cantabria\.es|who\.int|cdc\.gov"
+                         r"|erc\.edu|resuscitationjournal\.com|medlineplus\.gov|hospitaluvrocio\.es|vallhebron\.com)/")
 ID_CORTO = re.compile(r"^[a-z0-9][a-z0-9-]{1,59}$")
 
 def main():
@@ -164,6 +170,14 @@ def main():
         print("DESCARTADA", x)
     if desfasadas:
         print(f"LECCIONES SIN PUBLICAR (pregunta cambiada o lección con fallos; ver tools/lecciones.py): {', '.join(desfasadas)}")
+    # Qué cae más (tools/frecuencia.py): peso de cada tema y conceptos que se repiten entre exámenes.
+    # Solo con el banco de la web; una pregunta oficial sin clasificar avisa, pero no impide publicar.
+    frec = None
+    if not args and os.path.exists(os.path.join(carpeta, "conceptos-oficiales.json")):
+        import frecuencia
+        frec, avisos = frecuencia.datos_web()
+        for x in avisos:
+            print("FRECUENCIA", x)
     salida = {
         "generado": datetime.date.today().isoformat(),
         "normativa": normas,
@@ -172,6 +186,8 @@ def main():
         "preguntas": preguntas,
         "desactualizadas": desactualizadas,
     }
+    if frec:
+        salida["frecuencia"] = frec
     destino = os.path.join(web, "data", "preguntas.js")
     with open(destino, "w", encoding="utf-8") as o:
         o.write("// Generado por tools/build_data.py. No editar a mano.\n")

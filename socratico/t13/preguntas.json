@@ -4,7 +4,7 @@
  "normativa_consultada": {
   "LRSC": {
    "ref": "BOE-A-2022-5809",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   }
  },
  "preguntas": [
@@ -40,7 +40,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 13. Cita de la Ley 7/2022 pendiente de comprobar en el BOE."
+   "notas_revision": "Pregunta propia del tema 13. Cita de la Ley 7/2022 cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t13-p002",
@@ -180,8 +180,11 @@
    "correcta": "a",
    "explicacion": "Un solo uso y cierre hermético, fácil y definitivo.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+    "tipo": "guia",
+    "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+    "fecha": "2010-10-21",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
    },
    "origen": {
     "tipo": "propia"
@@ -211,8 +214,11 @@
    "correcta": "a",
    "explicacion": "Sin reencapuchar, en contenedor rígido.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+    "tipo": "guia",
+    "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+    "fecha": "2010-10-21",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
    },
    "origen": {
     "tipo": "propia"
@@ -242,8 +248,11 @@
    "correcta": "a",
    "explicacion": "Rojo para el riesgo biológico, según el criterio del SCS.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+    "tipo": "guia",
+    "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+    "fecha": "2010-10-21",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
    },
    "origen": {
     "tipo": "propia"
@@ -304,8 +313,11 @@
    "correcta": "a",
    "explicacion": "Incineración o esterilización en autoclave.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+    "tipo": "guia",
+    "titulo": "Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria (arts. 3, 7, 8, 17 y 18)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 203)",
+    "fecha": "2010-10-21",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=186884"
    },
    "origen": {
     "tipo": "propia"

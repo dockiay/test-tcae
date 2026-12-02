@@ -1825,8 +1825,11 @@
      "pista": "¿Cicatriza mejor una herida mojada y tapada o limpia y seca?",
      "tras": "El cordón cae al secarse; la humedad lo retrasa y favorece la infección.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y cuidados del recién nacido."
+      "tipo": "guia",
+      "titulo": "Cuidado del cordón umbilical en recién nacidos (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/article/001926.htm"
      }
     },
     {
@@ -1836,8 +1839,11 @@
      "pista": "Si el pañal lo tapa, ¿se moja con la orina?",
      "tras": "Limpio, seco y al aire: el pañal doblado por debajo evita que se moje.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y cuidados del recién nacido."
+      "tipo": "guia",
+      "titulo": "Cuidado del cordón umbilical en recién nacidos (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/article/001926.htm"
      }
     }
    ],
@@ -1846,8 +1852,11 @@
     "truco": "Cordón: limpio, seco y al aire.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene y cuidados del recién nacido."
+      "tipo": "guia",
+      "titulo": "Cuidado del cordón umbilical en recién nacidos (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/article/001926.htm"
      }
     ]
    }
@@ -2349,7 +2358,7 @@
    "id": "t17-r04",
    "subdestreza": "t17-encamado",
    "pregunta": "Di el orden del aseo en cama.",
-   "respuesta": "Cara, cuello y orejas; brazos, axilas y manos; tórax y abdomen; piernas y pies; espalda y nalgas; genitales y zona anal al final, con agua limpia.",
+   "respuesta": "Cara, cuello y orejas; brazos, axilas y manos; tórax y abdomen; piernas y pies; espalda y nalgas; genitales y zona anal al final, con agua limpia. Algunos manuales de hospital lavan los genitales antes de girar al paciente y dejan espalda, nalgas y región anal para el final: la regla que no cambia es de limpio a sucio.",
    "fuente": {
     "tipo": "propio",
     "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene del paciente encamado."
@@ -2389,10 +2398,13 @@
    "id": "t17-r08",
    "subdestreza": "t17-zonas",
    "pregunta": "¿Cómo se hace la higiene de los ojos?",
-   "respuesta": "Con gasas humedecidas en suero fisiológico, sin jabón ni bastoncillos, una gasa distinta para cada ojo y cada pasada. Sentido: la doctrina habitual y la plantilla de 2026 (scs-2026-146) dicen del ángulo interno (lagrimal) al externo; la plantilla de 2023 (scs-2023-064, secreciones purulentas) dio del externo al lagrimal.",
+   "respuesta": "Con gasas humedecidas en suero fisiológico, sin jabón ni bastoncillos, una gasa distinta para cada ojo y cada pasada. Sentido: la doctrina habitual y la plantilla de 2026 (scs-2026-146) dicen del ángulo interno (lagrimal) al externo; la plantilla de 2023 (scs-2023-064, secreciones purulentas) dio del externo al lagrimal. Los manuales de procedimientos de hospital consultados (H. U. Virgen del Rocío) dicen del ángulo interno hacia el externo: es lo que conviene llevar aprendido.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de higiene de zonas especiales (boca, ojos, oídos, cabello, genitales, uñas y pies)."
+    "tipo": "guia",
+    "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: higiene de ojos",
+    "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/higiene-de-ojos/"
    }
   },
   {

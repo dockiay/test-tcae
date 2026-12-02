@@ -4,15 +4,23 @@
  "normativa_consultada": {
   "CP": {
    "ref": "BOE-A-1995-25444",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
   },
   "LAP": {
    "ref": "BOE-A-2002-22188",
-   "ultima_actualizacion": "2023-03-01"
+   "ultima_actualizacion": "2026-12-02"
   },
   "LCC": {
    "ref": "BOE-A-2003-10715",
-   "ultima_actualizacion": "pendiente"
+   "ultima_actualizacion": "2026-12-02"
+  },
+  "LOSCAN": {
+   "ref": "BOE-A-2003-323",
+   "ultima_actualizacion": "2026-12-02"
+  },
+  "RDTS": {
+   "ref": "BOE-A-2004-2591",
+   "ultima_actualizacion": "2026-12-02"
   }
  },
  "preguntas": [
@@ -79,7 +87,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p003",
@@ -237,7 +245,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p008",
@@ -271,7 +279,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p009",
@@ -305,7 +313,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p010",
@@ -339,7 +347,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p011",
@@ -373,7 +381,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p012",
@@ -407,7 +415,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p013",
@@ -441,7 +449,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p014",
@@ -475,7 +483,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p015",
@@ -509,7 +517,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p016",
@@ -543,7 +551,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Comprobar en el BOE la redacción actual del art. 9.4 (reforma de 2015 sobre grave riesgo)."
+   "notas_revision": "Pregunta propia del tema 11. Cita del art. 9.4 cotejada con el texto vigente del BOE el 2026-12-02."
   },
   {
    "id": "t11-p017",
@@ -577,7 +585,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p018",
@@ -611,7 +619,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p019",
@@ -645,7 +653,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p020",
@@ -679,7 +687,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p021",
@@ -687,19 +695,22 @@
    "tema": "voluntades",
    "enunciado": "En Cantabria, el documento de voluntades previas puede formalizarse:",
    "opciones": {
-    "a": "Ante notario, ante tres testigos o ante personal de la Administración habilitado para ello.",
+    "a": "Ante notario, ante tres testigos o ante funcionarios de la Consejería de Sanidad habilitados para ello.",
     "b": "Solo ante notario.",
     "c": "Solo ante el médico de familia.",
     "d": "Solo ante un juez."
    },
    "correcta": "a",
-   "explicacion": "Notario, tres testigos o personal habilitado.",
+   "explicacion": "Notario, tres testigos o funcionario habilitado.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "34.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+    "cita": "c) Ante los funcionarios de la Consejería competente en materia de sanidad expresamente habilitados para tal función en los términos que reglamentariamente se establezcan."
    },
    "origen": {
-    "tipo": "propia"
+    "tipo": "normativa_relacionada"
    },
    "subdestreza": "t11-voluntades",
    "ideas": {
@@ -710,7 +721,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Pendiente de comprobar con libro."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p022",
@@ -775,7 +786,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p024",
@@ -809,7 +820,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p025",
@@ -843,7 +854,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p026",
@@ -859,11 +870,14 @@
    "correcta": "a",
    "explicacion": "El CIP-SNS.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro: datos del anverso de la tarjeta sanitaria (nombre y apellidos del titular, CIP-SNS, CIP-AUT…) y entidad que la emite. Comprobar con el Real Decreto 183/2004, de 30 de enero, artículo 2 y anexo, en el BOE."
+    "tipo": "norma",
+    "norma": "RDTS",
+    "articulo": "3.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-2591#a3",
+    "cita": "Los datos básicos a incluir con carácter obligatorio en el anverso de la tarjeta sanitaria en soporte físico y en la imagen de la tarjeta sanitaria en soporte virtual son:"
    },
    "origen": {
-    "tipo": "propia"
+    "tipo": "normativa_relacionada"
    },
    "subdestreza": "t11-tarjeta",
    "ideas": {
@@ -874,7 +888,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Pendiente de comprobar con libro."
+   "notas_revision": "Pregunta propia del tema 11. Cita cotejada con el BOE el 2026-12-02."
   },
   {
    "id": "t11-p027",
@@ -890,11 +904,14 @@
    "correcta": "a",
    "explicacion": "Es falso que no se incorpore: el documento se incorpora a la historia clínica.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+    "tipo": "norma",
+    "norma": "LOSCAN",
+    "articulo": "34.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-323#a34",
+    "cita": "El documento de voluntades se incorporará a la historia clínica del paciente."
    },
    "origen": {
-    "tipo": "propia"
+    "tipo": "normativa_relacionada"
    },
    "subdestreza": "t11-voluntades",
    "ideas": {
@@ -905,7 +922,7 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta propia del tema 11. Inspirada en scs-2023-013 (el banco la tiene en el tema 3). Comprobar el art. 34 de la Ley de Cantabria 7/2002."
+   "notas_revision": "Pregunta propia del tema 11. Inspirada en scs-2023-013 (el banco la tiene en el tema 3). Art. 34 de la Ley de Cantabria 7/2002 cotejado con el BOE el 2026-12-02."
   }
  ]
 }

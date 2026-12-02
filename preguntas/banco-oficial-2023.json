@@ -1307,7 +1307,13 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 42 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 42 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "El Decreto 68/2010 de Cantabria (art. 8) sí exige que las bolsas y recipientes de residuos de riesgo sean opacos, además de un solo uso, estancos, resistentes y con cierre hermético. Lo que no exige es que sean «no biodegradables», y por eso la opción completa no es correcta.",
+    "norma": "Decreto 68/2010 de Cantabria"
+   }
   },
   {
    "id": "scs-2023-043",
@@ -1333,14 +1339,14 @@
    "subdestreza": null,
    "ideas": null,
    "imagen": null,
-   "estado": "desactualizada",
+   "estado": "verificada",
    "verificado_el": "2026-12-02",
    "notas_revision": "Pregunta 43 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
    "vigencia": {
-    "estado": "desactualizada",
+    "estado": "vigente_con_nota",
     "revisado_el": "2026-12-02",
-    "motivo": "Cita el Plan de Residuos de Cantabria 2017-2023, ya caducado. La clasificación vigente de los residuos sanitarios es la del Decreto 68/2010.",
-    "norma": "Plan de Residuos de Cantabria 2017-2023"
+    "motivo": "El enunciado cita el Plan de Residuos de Cantabria 2017-2023, que ya ha caducado, pero la respuesta sigue valiendo: el Decreto 68/2010, vigente, clasifica los residuos sanitarios en dos grupos (Grupo I, específicos sin riesgo, y Grupo II, específicos de riesgo).",
+    "norma": "Decreto 68/2010 de Cantabria, art. 3"
    }
   },
   {
@@ -1934,7 +1940,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 64 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 64 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "La plantilla da la limpieza del ángulo externo al lagrimal. Los manuales de procedimientos consultados (H. U. Virgen del Rocío, higiene de ojos) y la plantilla del SCS de 2026 (pregunta 146) dicen lo contrario: del ángulo interno hacia el externo, con una gasa para cada ojo. Se conserva la respuesta oficial, pero conviene aprender el sentido interno-externo."
+   }
   },
   {
    "id": "scs-2023-065",

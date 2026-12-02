@@ -368,7 +368,7 @@
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "origen": {
     "tipo": "propia"
@@ -402,7 +402,7 @@
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "origen": {
     "tipo": "propia"
@@ -436,7 +436,7 @@
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "origen": {
     "tipo": "propia"
@@ -531,8 +531,11 @@
    "correcta": "a",
    "explicacion": "Hepatitis A: transmisión fecal-oral, aislamiento entérico.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de las medidas de aislamiento (clasificación clásica de los aislamientos)."
+    "tipo": "guia",
+    "titulo": "Guideline for Isolation Precautions, Appendix A: Type and Duration of Precautions Recommended for Selected Infections and Conditions",
+    "organismo": "Centers for Disease Control and Prevention (CDC)",
+    "fecha": "2007, con actualizaciones; consultado el 2 de diciembre de 2026",
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "origen": {
     "tipo": "propia"
@@ -566,7 +569,7 @@
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "origen": {
     "tipo": "propia"
@@ -631,7 +634,7 @@
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "origen": {
     "tipo": "propia"
@@ -665,7 +668,7 @@
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "origen": {
     "tipo": "propia"
@@ -699,7 +702,7 @@
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    },
    "origen": {
     "tipo": "propia"

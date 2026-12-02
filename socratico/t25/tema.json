@@ -8,7 +8,6 @@
  "tono": "Socrático y pedagógico: tú, frases cortas, sin elogios de relleno. Cada paso pregunta en vez de afirmar; si se falla, da una pista que es otra pregunta y deja intentarlo otra vez; al cerrar, explica el porqué. Reconoce que el error es razonable antes de corregirlo.",
  "nota_fuentes": "Tema sin norma. Contenido propio redactado a partir del temario literal y de las 37 preguntas oficiales vigentes (2023, 2024 y 2026), pendiente de comprobar con la bibliografía oficial del Anexo I; dos fuentes de guía oficial (Ministerio de Sanidad 2015 y OMS 2009). Las subdestrezas y el diagnóstico van ordenados por la prioridad del análisis de frecuencia (frecuencia/t25.md).",
  "por_verificar": [
-  "Duración del lavado quirúrgico: la plantilla de 2023 da «5 minutos»; la OMS (2009) habla de 2 a 5 minutos según el producto. Comprobar qué cifra da el manual ICB.",
   "Audiograma frente a audiometría: scs-2023-107 da «audiograma» como registro gráfico del nivel de audición y scs-2026-r05 da «audiometría» como prueba que mide la capacidad de oír. No se contradicen (prueba y su gráfica), pero scs-2023-105 llama «audiograma» a la prueba. El contenido enseña la distinción; comprobar cómo lo nombra el libro.",
   "Duración del lavado higiénico (40-60 segundos) que se cita como contraste.",
   "Morestin como sinónimo de anti-Trendelenburg (aparece como distractor en scs-2026-113).",
@@ -19,8 +18,7 @@
   "Kehr como drenaje pasivo por gravedad en vía biliar (se nombra en las lecciones de drenajes).",
   "Posición en el postoperatorio inmediato tras anestesia general (de lado o con la cabeza ladeada).",
   "scs-2026-110 da la resonancia como técnica de «ondas electromagnéticas» por planos. La gammagrafía también usa radiación electromagnética (gamma), pero no obtiene planos con ondas externas; se respeta la respuesta oficial.",
-  "scs-2024-081: la plantilla da «urgente y programada» como clasificación por plazo; algunos manuales usan más categorías. Se respeta la oficial.",
-  "Preparación de la piel en el preoperatorio: los textos antiguos dicen rasurado y las guías actuales recomiendan no rasurar o usar cortapelo. No se pregunta en este tema hasta comprobarlo."
+  "scs-2024-081: la plantilla da «urgente y programada» como clasificación por plazo; algunos manuales usan más categorías. Se respeta la oficial."
  ],
  "subdestrezas": [
   {
@@ -1947,8 +1945,11 @@
      "pista": "Con bata estéril, ¿qué parte del brazo puede rozar el campo?",
      "tras": "El lavado quirúrgico llega hasta los codos. Más superficie, más tiempo.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo del bloque quirúrgico: zonas y circulación"
+      "tipo": "guia",
+      "titulo": "Guideline for Hand Hygiene in Health-Care Settings (MMWR 51, RR-16)",
+      "organismo": "Centers for Disease Control and Prevention (CDC)",
+      "fecha": "2002",
+      "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5116a1.htm"
      }
     },
     {
@@ -1973,7 +1974,7 @@
     }
    ],
    "leccion": {
-    "texto": "El lavado quirúrgico elimina la flora transitoria y reduce la residente de manos y antebrazos hasta los codos, con antiséptico. Dura varios minutos: el SCS dio por buena una duración aproximada de 5 minutos (la OMS habla de 2 a 5 según el producto).",
+    "texto": "El lavado quirúrgico elimina la flora transitoria y reduce la residente de manos y antebrazos hasta los codos, con antiséptico. Dura varios minutos: el SCS dio por buena una duración aproximada de 5 minutos (la OMS habla de 2 a 5 según el producto y los CDC de 2 a 6; los dos coinciden en que no hacen falta lavados de 10 minutos).",
     "truco": "Higiénico, un minuto; quirúrgico, unos cinco.",
     "fuentes": [
      {
@@ -1985,8 +1986,11 @@
       "pagina": "Capítulo de preparación quirúrgica de las manos"
      },
      {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), capítulo del bloque quirúrgico: zonas y circulación"
+      "tipo": "guia",
+      "titulo": "Guideline for Hand Hygiene in Health-Care Settings (MMWR 51, RR-16)",
+      "organismo": "Centers for Disease Control and Prevention (CDC)",
+      "fecha": "2002",
+      "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5116a1.htm"
      }
     ]
    }
@@ -2874,5 +2878,6 @@
    },
    "cierre": "Un registro gráfico no es una imagen: dibuja una señal, no el órgano."
   }
- ]
+ ],
+ "verificado": "Ver socratico/VERIFICACION.md (comprobación con fuentes públicas del 2026-12-02)."
 }
