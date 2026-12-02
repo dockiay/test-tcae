@@ -1,0 +1,132 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 16 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita.",
+ "etiquetas": {
+  "scs-2023-047": {
+   "subdestreza": "t16-barreras",
+   "ideas": {
+    "a": "t16-guantes-sustituyen",
+    "c": "t16-guantes-sustituyen",
+    "d": "t16-guantes-sustituyen"
+   }
+  },
+  "scs-2023-055": {
+   "subdestreza": "t16-nosocomial",
+   "ideas": {
+    "c": "t16-itu-tipo-sonda",
+    "d": "t16-in-culpa-paciente"
+   }
+  },
+  "scs-2023-056": {
+   "subdestreza": "t16-aislamientos",
+   "ideas": {
+    "a": "t16-inverso-para-contagiosos",
+    "b": "t16-aislamiento-por-gravedad",
+    "d": "t16-inverso-para-contagiosos"
+   }
+  },
+  "scs-2023-060": {
+   "subdestreza": "t16-estandar"
+  },
+  "scs-2023-061": {
+   "subdestreza": "t16-aislamientos",
+   "ideas": {
+    "a": "t16-inverso-para-contagiosos",
+    "b": "t16-inverso-para-contagiosos",
+    "d": "t16-aislamiento-por-gravedad"
+   }
+  },
+  "scs-2024-022": {
+   "subdestreza": "t16-cadena"
+  },
+  "scs-2024-023": {
+   "subdestreza": "t16-nosocomial"
+  },
+  "scs-2024-024": {
+   "subdestreza": "t16-muestras",
+   "ideas": {
+    "a": "t16-conjuntival-como-limpieza"
+   }
+  },
+  "scs-2024-025": {
+   "subdestreza": "t16-aislamientos",
+   "ideas": {
+    "a": "t16-inverso-para-contagiosos",
+    "d": "t16-estandar-bastan-siempre"
+   }
+  },
+  "scs-2024-026": {
+   "subdestreza": "t16-transmision",
+   "ideas": {
+    "b": "t16-mascarilla-dentro",
+    "d": "t16-mascarilla-reutilizar"
+   }
+  },
+  "scs-2024-028": {
+   "subdestreza": "t16-cadena"
+  },
+  "scs-2024-029": {
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "a": "t16-infecciosa-por-frecuencia",
+    "c": "t16-infecciosa-por-frecuencia",
+    "d": "t16-infecciosa-por-frecuencia"
+   }
+  },
+  "scs-2024-030": {
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "a": "t16-salida-es-fuente",
+    "c": "t16-entrada-es-huesped"
+   }
+  },
+  "scs-2024-031": {
+   "subdestreza": "t16-aislamientos",
+   "ideas": {
+    "b": "t16-inverso-para-contagiosos"
+   }
+  },
+  "scs-2026-042": {
+   "subdestreza": "t16-estandar",
+   "ideas": {
+    "a": "t16-estandar-solo-infecciosos",
+    "c": "t16-guantes-por-tecnica",
+    "d": "t16-guantes-por-tecnica"
+   }
+  },
+  "scs-2026-043": {
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "a": "t16-fomite-es-directa",
+    "c": "t16-fomite-es-vector"
+   }
+  },
+  "scs-2026-044": {
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "b": "t16-huesped-como-fuente"
+   }
+  },
+  "scs-2026-045": {
+   "subdestreza": "t16-transmision",
+   "ideas": {
+    "a": "t16-aislamiento-esteril",
+    "b": "t16-aislamiento-por-gravedad"
+   }
+  },
+  "scs-2026-047": {
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "a": "t16-fuente-donde-vive",
+    "c": "t16-huesped-como-fuente"
+   }
+  },
+  "scs-2026-115": {
+   "subdestreza": "t16-muestras",
+   "ideas": {
+    "b": "t16-biopsia-en-suero",
+    "d": "t16-sin-volante-en-mano"
+   }
+  }
+ }
+}

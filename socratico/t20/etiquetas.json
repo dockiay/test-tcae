@@ -1,0 +1,121 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 20 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita.",
+ "etiquetas": {
+  "scs-2023-076": {
+   "subdestreza": "t20-efectos",
+   "ideas": {
+    "a": "t20-termo-solo-calor"
+   }
+  },
+  "scs-2023-077": {
+   "subdestreza": "t20-efectos"
+  },
+  "scs-2023-078": {
+   "subdestreza": "t20-medios",
+   "ideas": {
+    "a": "t20-maniluvio-pediluvio",
+    "c": "t20-semicupio-zona"
+   }
+  },
+  "scs-2024-068": {
+   "subdestreza": "t20-efectos"
+  },
+  "scs-2024-069": {
+   "subdestreza": "t20-respiracion",
+   "ideas": {
+    "a": "t20-apnea-es-disnea",
+    "b": "t20-ortopnea-nombre",
+    "c": "t20-ortopnea-nombre"
+   }
+  },
+  "scs-2024-084": {
+   "subdestreza": "t20-pulso",
+   "ideas": {
+    "a": "t20-alteracion-es-constante",
+    "b": "t20-signo-vs-sintoma",
+    "d": "t20-alteracion-es-constante"
+   }
+  },
+  "scs-2024-r09": {
+   "subdestreza": "t20-respiracion",
+   "ideas": {
+    "b": "t20-hiperpnea-es-frecuencia",
+    "c": "t20-ortopnea-nombre"
+   }
+  },
+  "scs-2026-070": {
+   "subdestreza": "t20-medios",
+   "ideas": {
+    "b": "t20-semisolido-amolda",
+    "d": "t20-infrarrojo-contacto"
+   }
+  },
+  "scs-2026-071": {
+   "subdestreza": "t20-crio",
+   "ideas": {
+    "a": "t20-efectos-invertidos",
+    "c": "t20-efectos-invertidos"
+   }
+  },
+  "scs-2026-072": {
+   "subdestreza": "t20-medios",
+   "ideas": {
+    "a": "t20-infrarrojo-contacto",
+    "b": "t20-infrarrojo-contacto",
+    "c": "t20-infrarrojo-contacto"
+   }
+  },
+  "scs-2026-073": {
+   "subdestreza": "t20-efectos",
+   "ideas": {
+    "a": "t20-efectos-invertidos",
+    "c": "t20-calor-en-agudo",
+    "d": "t20-efectos-invertidos"
+   }
+  },
+  "scs-2026-074": {
+   "subdestreza": "t20-crio",
+   "ideas": {
+    "a": "t20-criocinetica-reposo",
+    "b": "t20-criocinetica-reposo"
+   }
+  },
+  "scs-2026-075": {
+   "subdestreza": "t20-medios",
+   "ideas": {
+    "a": "t20-profunda-mas-10",
+    "b": "t20-superficial-vs-profunda",
+    "c": "t20-superficial-vs-profunda"
+   }
+  },
+  "scs-2026-076": {
+   "subdestreza": "t20-crio",
+   "ideas": {
+    "a": "t20-criocirugia-fisioterapia",
+    "b": "t20-criocirugia-fisioterapia"
+   }
+  },
+  "scs-2026-078": {
+   "subdestreza": "t20-tension",
+   "ideas": {
+    "a": "t20-hormona-cortisol"
+   }
+  },
+  "scs-2026-079": {
+   "subdestreza": "t20-balance-graficas",
+   "ideas": {
+    "a": "t20-deshidratacion-potasio",
+    "c": "t20-deshidratacion-hipertension",
+    "d": "t20-edema-es-deshidratacion"
+   }
+  },
+  "scs-2026-082": {
+   "subdestreza": "t20-pulso",
+   "ideas": {
+    "b": "t20-pulsi-sustituye-gaso",
+    "d": "t20-spo2-normal-90"
+   }
+  }
+ }
+}

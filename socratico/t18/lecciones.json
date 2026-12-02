@@ -1,0 +1,312 @@
+{
+ "lecciones": [
+  {
+   "id": "t18-p001",
+   "huella": null,
+   "porque": "Las articulaciones sin movimiento son sinartrosis, y las suturas del cráneo son su ejemplo típico.",
+   "descartes": {
+    "b": "Las anfiartrosis son semimóviles, como la sínfisis del pubis.",
+    "c": "Las diartrosis son las articulaciones móviles.",
+    "d": "Las sinoviales son las diartrosis, las más móviles."
+   },
+   "truco": "Sin: sin moverse. Anfi: a medias. Di: de todo."
+  },
+  {
+   "id": "t18-p002",
+   "huella": null,
+   "porque": "La sinovial es una articulación móvil con cavidad: cartílago en las superficies, cápsula con membrana sinovial que produce el líquido, y ligamentos de refuerzo.",
+   "descartes": {
+    "b": "El cartílago es solo una parte.",
+    "c": "Lo que la define es precisamente la cavidad con líquido sinovial.",
+    "d": "Tejido fibroso sin cavidad describe una sinartrosis, como las suturas del cráneo."
+   },
+   "truco": "Sinovial: cartílago, cápsula, líquido y ligamentos; todas a la vez."
+  },
+  {
+   "id": "t18-p003",
+   "huella": null,
+   "porque": "El antagonista tiene la acción contraria a la del agonista y se relaja para que el movimiento ocurra.",
+   "descartes": {
+    "b": "El sinergista ayuda al agonista, no se opone.",
+    "c": "El agonista es el motor principal.",
+    "d": "El fijador estabiliza el punto de origen; no hace la acción contraria."
+   },
+   "truco": "Agonista hace, antagonista se opone, sinergista ayuda."
+  },
+  {
+   "id": "t18-p004",
+   "huella": null,
+   "porque": "Un hueso largo tiene dos epífisis, proximal y distal, que forman las articulaciones.",
+   "descartes": {
+    "b": "La diáfisis es el cuerpo, la parte media.",
+    "c": "La metáfisis es la zona entre diáfisis y epífisis.",
+    "d": "No es una de las partes del hueso largo."
+   },
+   "truco": "Epi, en la punta. Dia, en medio. Meta, entre las dos."
+  },
+  {
+   "id": "t18-p005",
+   "huella": null,
+   "porque": "La posición anatómica es una referencia: de pie, mirada al frente, brazos a lo largo del cuerpo con las palmas hacia delante y los pies hacia delante.",
+   "descartes": {
+    "b": "Esa es la postura relajada, no la de referencia.",
+    "c": "Con las palmas hacia atrás radio y cúbito se cruzan.",
+    "d": "Con las palmas hacia delante, los pulgares quedan por fuera."
+   },
+   "truco": "Palmas al frente, como quien enseña las manos."
+  },
+  {
+   "id": "t18-p006",
+   "huella": null,
+   "porque": "El plano sagital va de delante a atrás y separa la derecha de la izquierda.",
+   "descartes": {
+    "b": "El frontal o coronal separa delante de detrás.",
+    "c": "El transversal separa arriba de abajo.",
+    "d": "Horizontal es otro nombre del transversal."
+   },
+   "truco": "Sagital, como una flecha de frente."
+  },
+  {
+   "id": "t18-p007",
+   "huella": null,
+   "porque": "La base amplia da estabilidad, la flexión de rodillas baja el centro de gravedad y la espalda recta protege la columna; la fuerza sale de las piernas.",
+   "descartes": {
+    "b": "Con los pies juntos la base es más estrecha y se pierde estabilidad.",
+    "c": "Doblar la cintura con las piernas rectas carga la zona lumbar.",
+    "d": "La carga va pegada al cuerpo, y el giro se hace con los pies, no con el tronco."
+   },
+   "truco": "Espalda recta, rodillas dobladas, carga pegada, pies que giran."
+  },
+  {
+   "id": "t18-p008",
+   "huella": null,
+   "porque": "El decúbito prono o ventral es boca abajo, con la cabeza girada a un lado.",
+   "descartes": {
+    "b": "Supino es boca arriba.",
+    "c": "Dorsal es lo mismo que supino: sobre la espalda.",
+    "d": "La Sims es de lado, casi boca abajo, no completamente boca abajo."
+   },
+   "truco": "Supino, la sopa en la palma: boca arriba."
+  },
+  {
+   "id": "t18-p009",
+   "huella": null,
+   "porque": "La semi-Fowler eleva menos la cabecera, unos 30 grados; la Fowler, unos 45; la Fowler alta, unos 90.",
+   "descartes": {
+    "b": "A 90 grados es la Fowler alta.",
+    "c": "Semiprono es la Sims, otra posición.",
+    "d": "La semi-Fowler eleva menos que la Fowler, no más."
+   },
+   "truco": "30, 45, 90: semi, Fowler, alta."
+  },
+  {
+   "id": "t18-p010",
+   "huella": null,
+   "porque": "De lado y casi boca abajo, la boca queda inclinada hacia abajo: las secreciones salen y la lengua no cae hacia atrás.",
+   "descartes": {
+    "b": "Boca arriba el vómito va hacia la vía aérea.",
+    "c": "Boca arriba y con la cabeza baja aumenta el riesgo de aspiración.",
+    "d": "Sigue siendo boca arriba, con el mismo riesgo."
+   },
+   "truco": "Sims: enemas, secreciones y seguridad."
+  },
+  {
+   "id": "t18-p011",
+   "huella": null,
+   "porque": "La ortopneica deja al paciente sentado e inclinado hacia delante; el diafragma baja mejor y se usan los músculos accesorios.",
+   "descartes": {
+    "b": "En Trendelenburg el paciente está tumbado con la cabeza más baja: empeora la respiración.",
+    "c": "Boca abajo y tumbado no es la postura para la disnea.",
+    "d": "Sigue tumbado boca arriba, y la descripción es de un paciente sentado."
+   },
+   "truco": "Quien se ahoga, se sienta."
+  },
+  {
+   "id": "t18-p012",
+   "huella": null,
+   "porque": "En la Trendelenburg la cabeza queda más baja que los pies, para favorecer el riego cerebral.",
+   "descartes": {
+    "b": "Cabeza más alta es la antitrendelenburg o Morestin.",
+    "c": "Cabeza colgando fuera de la camilla es la Roser o Proetz.",
+    "d": "Rodillas flexionadas y estribos es la ginecológica, sin plano inclinado."
+   },
+   "truco": "Morestin, la mente arriba; Trendelenburg, al revés."
+  },
+  {
+   "id": "t18-p013",
+   "huella": null,
+   "porque": "Con la cabeza más alta que los pies, la gravedad dificulta que el contenido gástrico suba al esófago.",
+   "descartes": {
+    "b": "En shock y lipotimia se usa la Trendelenburg, con la cabeza abajo.",
+    "c": "El lavado de cabeza en cama se hace en Roser.",
+    "d": "Drenar las bases por gravedad exige la cabeza más baja, como en la Trendelenburg."
+   },
+   "truco": "Morestin, la mente arriba: el estómago no sube."
+  },
+  {
+   "id": "t18-p014",
+   "huella": null,
+   "porque": "En la Roser el paciente está boca arriba con la cabeza fuera de la cama y el cuello en hiperextensión, para intubar, lavar la cabeza o explorar la faringe.",
+   "descartes": {
+    "b": "De rodillas con el pecho en la cama es la genupectoral.",
+    "c": "Cabeza más alta en plano inclinado es la Morestin.",
+    "d": "Esa es la Sims."
+   },
+   "truco": "Roser, cabeza fuera y cuello atrás."
+  },
+  {
+   "id": "t18-p015",
+   "huella": null,
+   "porque": "La ginecológica o de litotomía deja la zona genital accesible: boca arriba, con caderas y rodillas flexionadas y piernas separadas.",
+   "descartes": {
+    "b": "La genupectoral es de rodillas, para exploración rectal.",
+    "c": "La Sims es de lado, para enemas o exploración rectal.",
+    "d": "La Roser es para la cabeza y la vía aérea."
+   },
+   "truco": "Ginecológica: boca arriba. Genupectoral: rodilla y pecho."
+  },
+  {
+   "id": "t18-p016",
+   "huella": null,
+   "porque": "En la pasiva el movimiento lo pone otro (profesional o aparato) y los músculos del paciente no trabajan.",
+   "descartes": {
+    "b": "Con ayuda parcial es activa asistida.",
+    "c": "Contra resistencia es activa resistida.",
+    "d": "Si la hace el paciente es activa, y además las movilizaciones se supervisan."
+   },
+   "truco": "Si el músculo del paciente trabaja, es activa, aunque le ayuden."
+  },
+  {
+   "id": "t18-p017",
+   "huella": null,
+   "porque": "La percusión o golpeteo son golpes rítmicos, a menudo con el borde cubital de la mano; es estimulante.",
+   "descartes": {
+    "b": "El amasamiento es coger, levantar y deslizar el músculo.",
+    "c": "La fricción son círculos con presión con las yemas.",
+    "d": "El rozamiento es deslizar las manos suavemente."
+   },
+   "truco": "Amasar, como el pan. Percutir, como un tambor."
+  },
+  {
+   "id": "t18-p018",
+   "huella": null,
+   "porque": "La abducción aleja el miembro del eje del cuerpo, como levantar el brazo de lado.",
+   "descartes": {
+    "b": "La aducción acerca el miembro al eje.",
+    "c": "La flexión dobla una articulación.",
+    "d": "La rotación gira el miembro sobre su eje."
+   },
+   "truco": "Abducción, te abducen: te alejan."
+  },
+  {
+   "id": "t18-p019",
+   "huella": null,
+   "porque": "La pauta general es cambiar cada 2-3 horas durante todo el día, también de noche, según el plan de cuidados.",
+   "descartes": {
+    "b": "Seis horas de presión bastan para dañar la piel.",
+    "c": "La presión daña igual de noche.",
+    "d": "Los pacientes de más riesgo son los que no notan o no pueden pedirlo."
+   },
+   "truco": "Dos o tres horas, día y noche."
+  },
+  {
+   "id": "t18-p020",
+   "huella": null,
+   "porque": "Al alternar los puntos de apoyo se alivia la presión y se previenen úlceras, rigideces y otras complicaciones.",
+   "descartes": {
+    "b": "Eso son movilizaciones activas resistidas.",
+    "c": "En el cambio postural la postura la cambia el personal.",
+    "d": "La comodidad cuenta, pero la finalidad principal es preventiva."
+   },
+   "truco": "Cambio postural: cambiar la postura para quitar presión."
+  },
+  {
+   "id": "t18-p021",
+   "huella": null,
+   "porque": "El bastón va en la mano contraria a la pierna afectada y avanza con ella, como el braceo cruzado de la marcha normal.",
+   "descartes": {
+    "b": "En la mano del lado afectado el peso se reparte mal y la marcha se desequilibra.",
+    "c": "El bastón debe acompañar a la pierna que necesita apoyo, la afectada.",
+    "d": "Va en la mano equivocada."
+   },
+   "truco": "Bastón en la mano buena, paso con la pierna mala."
+  },
+  {
+   "id": "t18-p022",
+   "huella": null,
+   "porque": "La pierna que sube primero levanta el cuerpo, así que debe ser la sana; el bastón acompaña después a la afectada.",
+   "descartes": {
+    "b": "La afectada no puede elevar el peso del cuerpo.",
+    "c": "Así se sube con la afectada por delante, que es como se baja.",
+    "d": "Se sube un escalón cada vez, primero la sana."
+   },
+   "truco": "Los buenos suben al cielo; los malos bajan al infierno."
+  },
+  {
+   "id": "t18-p023",
+   "huella": null,
+   "porque": "Apoyar en la axila comprime nervios y vasos del brazo. El peso va en las manos, con los codos algo flexionados.",
+   "descartes": {
+    "b": "Apoyar en la axila puede lesionar el plexo braquial.",
+    "c": "La axila no debe cargar peso, ni siquiera una parte.",
+    "d": "La almohadilla no es un apoyo de antebrazo; se sujeta entre brazo y tórax."
+   },
+   "truco": "Muleta: carga la mano, nunca la axila."
+  },
+  {
+   "id": "t18-p024",
+   "huella": null,
+   "porque": "Cama y camilla juntas, a la misma altura y frenadas forman una superficie continua por la que se desliza al paciente sin que se separen.",
+   "descartes": {
+    "b": "Sin frenos la camilla se aleja y el paciente puede caer.",
+    "c": "Con desnivel el paciente cae, no se desliza con control.",
+    "d": "El hueco entre las dos es por donde puede caer el paciente."
+   },
+   "truco": "Informa, protege, junta, frena y desliza."
+  },
+  {
+   "id": "t18-p025",
+   "huella": null,
+   "porque": "El paciente pivota sobre su pierna sana, la derecha; la silla, frenada, va por ese lado.",
+   "descartes": {
+    "b": "Por el lado izquierdo tendría que girar sobre la pierna paralizada.",
+    "c": "La silla siempre se frena en un traslado.",
+    "d": "A los pies de la cama obliga a dar pasos, y el paciente no puede hacerlo con seguridad."
+   },
+   "truco": "La silla, al lado bueno y frenada."
+  },
+  {
+   "id": "t18-p026",
+   "huella": null,
+   "porque": "Con la cama baja el paciente apoya los pies antes de levantarse y, si cae, cae desde menos altura; con el timbre a mano no se levanta solo para pedir ayuda.",
+   "descartes": {
+    "b": "Las barandillas se valoran en cada paciente; en el confuso pueden empeorar la caída.",
+    "c": "Desde una cama alta los pies no llegan al suelo y la caída es mayor.",
+    "d": "La oscuridad aumenta el riesgo; se deja una luz nocturna."
+   },
+   "truco": "Cama baja, frenada, timbre y luz."
+  },
+  {
+   "id": "t18-p027",
+   "huella": null,
+   "porque": "Puede haber una lesión que no se ve. Primero se comprueba el estado y se avisa; después se levanta con ayuda, y la caída se registra y se notifica.",
+   "descartes": {
+    "b": "Levantarlo sin valorar puede agravar una fractura o un golpe en la cabeza.",
+    "c": "Toda caída se registra, haya o no lesión.",
+    "d": "Se comunica en el momento, no al final del turno."
+   },
+   "truco": "Mira, avisa, levanta, registra."
+  },
+  {
+   "id": "t18-p028",
+   "huella": null,
+   "porque": "La escala de Downton valora el riesgo de caídas: caídas previas, medicación, déficits sensoriales, estado mental y deambulación.",
+   "descartes": {
+    "b": "Norton valora el riesgo de úlceras por presión.",
+    "c": "Braden también valora el riesgo de úlceras por presión.",
+    "d": "Barthel mide la dependencia en las actividades básicas de la vida diaria."
+   },
+   "truco": "Downton, down: al suelo."
+  }
+ ]
+}
