@@ -46,7 +46,8 @@ Un fichero JSON por banco, en `preguntas/banco-<nombre>.json`. Las preguntas pro
 | `subdestreza` | No | Identificador de la subdestreza de la ficha del tema, por ejemplo `t11-consentimiento`. Minúsculas, cifras y guiones |
 | `ideas` | No | Qué idea equivocada delata cada opción falsa: `{ "a": "t11-confunde-informar-con-consentir", "b": "…" }`. Solo letras de opciones falsas. Las usa el motor socrático |
 | `imagen` | No | `null` o `{ "src": "img/…", "alt": "…", "credito": "…" }`. Con `{ "pendiente": "…" }` la pregunta se aplaza |
-| `estado` | Sí | `verificada` (se publica), `pendiente_revision` o `descartada` (dan error si están en un banco) y `anulada` (se aplaza sin error) |
+| `estado` | Sí | `verificada` (se publica), `pendiente_revision` o `descartada` (dan error si están en un banco), `anulada` (se aplaza sin error) y `desactualizada` (oficial que ya no vale por un cambio de norma, temario o criterio; ver «Vigencia») |
+| `vigencia` | Solo en las desactualizadas | `{ "estado", "motivo", "revisado_el", "norma" }`. `motivo` es obligatorio en las desactualizadas. En las vigentes es opcional y deja constancia de la comprobación (`vigente` o `vigente_con_nota`) |
 | `verificado_el`, `notas_revision` | No | Fecha de la comprobación y notas para quien revise |
 
 Si el tema tiene ficha del tutor (`socratico/tNN/tema.json`), `subdestreza` e `ideas` tienen que existir en ella. Para ponérselas a una pregunta de otro banco (las oficiales) sin tocar ese banco, se usa `socratico/tNN/etiquetas.json`: `{ "version": 1, "etiquetas": { "scs-2026-003": { "subdestreza": "…", "ideas": { "a": "…" } } } }`.
@@ -78,6 +79,7 @@ Una pregunta oficial puede llevar una fuente mejor que `examen` cuando se conozc
 
 - `numero` es el número de la pregunta en el cuadernillo. Las de reserva llevan `"reserva": true` y su propio número, de 1 a 10.
 - Las preguntas que el tribunal anuló van en el banco con `"estado": "anulada"` y `"correcta": null`. No se publican, pero quedan guardadas para reconstruir el examen tal como fue.
+- Las preguntas oficiales que han quedado desfasadas por un cambio de norma, de temario o de criterio técnico llevan `"estado": "desactualizada"` y `vigencia.motivo`. Se validan como una verificada y conservan la respuesta de la plantilla, pero `build_data.py` las escribe aparte, en `window.BANCO.desactualizadas`: no salen en práctica y el examen oficial las enseña en su sitio sin puntuar ni hacer entrar una reserva. Nunca se cambia la respuesta de una oficial; si interesa una versión al día, se añade una pregunta nueva sin `oficial` (id `scs-AAAA-NNN-act`) con fuente de tipo `norma` o `guia`.
 - Un banco por examen: `banco-oficial-2023.json`, `banco-oficial-2024.json` y `banco-oficial-2026.json`.
 - La web monta con ellas el modo «examen oficial» (`oficiales.js`): las preguntas por su `numero`, las reservas al final y las opciones sin barajar. Por cada pregunta del cuadernillo que falta (anulada), puntúa una reserva, por orden. Si el examen no tiene `minutos`, el tiempo se calcula al ritmo del actual (185 minutos para 150 preguntas).
 

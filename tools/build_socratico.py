@@ -97,6 +97,10 @@ class Tema:
                 self.err(donde, "ordenar necesita pregunta y de 3 a 6 elementos distintos, en el orden correcto")
         else:
             self.err(donde, f"tipo de paso desconocido «{t}»")
+        if not s.get("pista"):
+            self.err(donde, "falta «pista»: la pregunta que reorienta tras el primer fallo del paso")
+        if not s.get("tras"):
+            self.err(donde, "falta «tras»: la explicación del porqué que se enseña al cerrar el paso")
         self.fuente(donde, s.get("fuente"))
 
     def validar(self):
@@ -123,8 +127,8 @@ class Tema:
             for n, s in enumerate(esc, 1):
                 self.paso(f"{i['id']} paso {n}", s)
             le = i.get("leccion") or {}
-            if not le.get("texto") or not le.get("fuentes"):
-                self.err(i["id"], "lección sin texto o sin fuentes")
+            if not le.get("texto") or not 1 <= len(le.get("fuentes") or []) <= 2:
+                self.err(i["id"], "la lección necesita texto y una o dos fuentes")
             for f in le.get("fuentes", []):
                 self.fuente(f"{i['id']} lección", f)
         usadas, por_sub, ids = set(), {s: 0 for s in subs}, set()

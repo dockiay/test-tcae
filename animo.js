@@ -189,17 +189,20 @@
     brillo: c => [0, 0.06, 0.12, 0.18].forEach((t, i) => campana(c, 1047 * Math.pow(2, [0, 4, 7, 12][i] / 12), t, 0.3, 0.16)),
     racha: c => { nota(c, 262, 0, 0.5, { tipo: "triangle", vol: 0.1, hasta: 784 }); [0, 4, 7, 12].forEach((s, i) => campana(c, 784 * Math.pow(2, s / 12), 0.45 + i * 0.07, 0.35, 0.12)); },
     logro: c => { [0, 7, 12, 16, 19].forEach((s, i) => campana(c, 587 * Math.pow(2, s / 12), i * 0.07, 0.4, 0.12)); nota(c, 2349, 0.36, 0.5, { vol: 0.035 }); },
-    // El coche de la celebración (celebracion.js los lanza con los eventos de su animación CSS, así van a la par):
-    // llega rodando y frenando, derrapa un poco y da saltitos.
-    llegada: (c, dur = 0.8) => { ruido(c, 0, dur * 0.85, { vol: 0.16, desde: 2600, hasta: 380 }); nota(c, 150, 0, dur * 0.85, { tipo: "triangle", vol: 0.09, hasta: 70, ataque: 0.04 }); },
-    frenazo: c => { nota(c, 1650, 0, 0.15, { tipo: "triangle", vol: 0.06, hasta: 1250 }); nota(c, 1480, 0.07, 0.15, { tipo: "triangle", vol: 0.05, hasta: 1100 }); ruido(c, 0, 0.2, { vol: 0.05, desde: 3200, hasta: 1800, q: 3 }); },
+    // El personaje de la celebración (celebracion.js los lanza con los eventos de su animación CSS, así van a la par):
+    // llega andando a pasitos, frena con un chirrido de zuecos en el suelo del hospital y da saltitos.
+    llegada: (c, dur = 0.8) => {
+      const n = 6;
+      for (let i = 0; i < n; i++) { const t = dur * 0.8 * i / n; pop(c, t, 0.16 + (i % 2) * 0.04); nota(c, i % 2 ? 196 : 247, t, 0.06, { tipo: "triangle", vol: 0.07, ataque: 0.003 }); }
+    },
+    frenazo: c => { nota(c, 1900, 0, 0.09, { tipo: "triangle", vol: 0.06, hasta: 2500 }); nota(c, 2300, 0.08, 0.13, { tipo: "triangle", vol: 0.05, hasta: 1600 }); },
     salto: (c, dur = 1.1) => { arco(c, dur * 0.15, 260, 640, dur * 0.3, dur * 0.3, { tipo: "triangle", vol: 0.13 }); pop(c, dur * 0.75, 0.2); },
-    // El camino del temario (camino.js): la carretera que se pinta hasta el siguiente nivel (sube con ella),
-    // el nivel que se abre y el globo «Sigue aquí» que se desplaza.
-    carretera: (c, dur = 0.65) => {
-      ruido(c, 0, dur, { vol: 0.07, desde: 500, hasta: 2400, q: 2 });
-      arco(c, 0, 330, 660, dur * 0.9, 0.08, { tipo: "triangle", vol: 0.07 });
-      [0, 4, 7, 12].forEach((s, i) => pop(c, dur * (0.15 + i * 0.25), 0.1 + i * 0.02));
+    // El camino del temario (camino.js): el pasillo que se pinta hasta el siguiente nivel (pasitos que suben con él
+    // y el «din-don» del aviso de planta al llegar), el nivel que se abre y el globo «Sigue aquí» que se desplaza.
+    pasillo: (c, dur = 0.65) => {
+      ruido(c, 0, dur, { vol: 0.04, desde: 600, hasta: 1800, q: 2 });
+      [0, 4, 7, 12].forEach((s, i) => { pop(c, dur * (0.1 + i * 0.2), 0.1 + i * 0.02); nota(c, 392 * Math.pow(2, s / 12), dur * (0.1 + i * 0.2), 0.08, { tipo: "triangle", vol: 0.05 }); });
+      campana(c, 659, dur * 0.88, 0.45, 0.13); campana(c, 880, dur * 0.88 + 0.16, 0.6, 0.15);
     },
     abrir: c => { pop(c, 0, 0.26); campana(c, 1047, 0.06, 0.3, 0.2); campana(c, 1568, 0.14, 0.4, 0.22); },
     globo: c => ruido(c, 0, 0.32, { vol: 0.06, desde: 900, hasta: 2600, q: 1.5 }),

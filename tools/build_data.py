@@ -11,7 +11,8 @@ Del tutor genera además data/socratico.js (índice: temas y subdestrezas) y dat
 subdestreza e ideas a preguntas de otros bancos (las oficiales) sin tocar esos bancos.
 
 Solo entra una pregunta si:
-  - estado == "verificada" (las de estado "anulada" se aplazan sin dar error)
+  - estado == "verificada" (las de estado "anulada" se aplazan sin dar error; las "desactualizadas"
+    se validan igual y van a la lista aparte window.BANCO.desactualizadas, que la práctica no usa)
   - tiene 4 opciones (a, b, c, d) y "correcta" es una de ellas
   - trae su tema del temario en el campo "materia" (1-30, Anexo I de la Orden SAL/55/2023)
   - su fuente está completa según su tipo (norma, examen, guia o propio)
@@ -103,7 +104,7 @@ def main():
     lecs = lec.cargar() if not args or os.path.isdir(os.path.join(carpeta, "lecciones")) else {}
     desfasadas = []
 
-    preguntas, normas, descartes, aplazadas, ids = [], {}, [], [], set()
+    preguntas, desactualizadas, normas, descartes, aplazadas, ids = [], [], {}, [], [], set()
     for f in ficheros:
         d = json.load(open(f, encoding="utf-8"))
         for k, v in d.get("normativa_consultada", {}).items():
@@ -126,15 +127,20 @@ def main():
                 continue
             ids.add(pid)
             materia = p["materia"]
-            preguntas.append({
+            # Las desactualizadas (oficiales que ya no valen por un cambio de norma o de criterio) van en
+            # una lista aparte: no salen en práctica, pero el examen oficial las enseña en su sitio.
+            lista = desactualizadas if p["estado"] == "desactualizada" else preguntas
+            lista.append({
                 "id": pid, "tema": p.get("tema", ""), "subtema": p.get("subtema", ""), "materia": materia,
                 "enunciado": p["enunciado"], "opciones": p["opciones"], "correcta": p["correcta"],
                 "explicacion": p.get("explicacion", ""), "fuente": p["fuente"],
                 "imagen": p.get("imagen"), "verificado_el": p.get("verificado_el", ""),
             })
-            for k in ("oficial", "subdestreza", "ideas"):
+            for k in ("oficial", "subdestreza", "ideas", "vigencia"):
                 if p.get(k):
-                    preguntas[-1][k] = p[k]
+                    lista[-1][k] = p[k]
+            if lista is desactualizadas:
+                continue
             l = lecs.get(pid)
             if l and lec.vigente(l, p) and not lec.problemas(l, p, comprobar_citas=False):
                 preguntas[-1]["leccion"] = lec.para_web(l)
@@ -155,6 +161,7 @@ def main():
         "normas": NORMAS,
         "examenes": EXAMENES,
         "preguntas": preguntas,
+        "desactualizadas": desactualizadas,
     }
     destino = os.path.join(web, "data", "preguntas.js")
     with open(destino, "w", encoding="utf-8") as o:
@@ -162,7 +169,7 @@ def main():
         o.write("window.BANCO = ")
         json.dump(salida, o, ensure_ascii=False, indent=1)
         o.write(";\n")
-    print(f"{len(preguntas)} preguntas publicadas en {destino}; {len(aplazadas)} aplazadas (imagen pendiente o anuladas); {len(descartes)} descartadas; {sum(1 for q in preguntas if "leccion" in q)} con lección.")
+    print(f"{len(preguntas)} preguntas publicadas en {destino}; {len(desactualizadas)} desactualizadas; {len(aplazadas)} aplazadas (imagen pendiente o anuladas); {len(descartes)} descartadas; {sum(1 for q in preguntas if "leccion" in q)} con lección.")
     escribir_tutor(web, temas_tutor, preguntas)
     if descartes and not permitir:
         sys.exit(1)
@@ -260,8 +267,12 @@ def validar_oficial(p):
 
 
 def validar(p, ids, web):
-    if p.get("estado") != "verificada":
+    if p.get("estado") not in ("verificada", "desactualizada"):
         return f"estado {p.get('estado')!r}"
+    if p["estado"] == "desactualizada":
+        v = p.get("vigencia")
+        if not (isinstance(v, dict) and str(v.get("motivo") or "").strip()):
+            return "desactualizada sin vigencia.motivo"
     if p.get("id") in ids:
         return "id repetido"
     if not str(p.get("enunciado", "")).strip():

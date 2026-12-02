@@ -1,0 +1,3212 @@
+{
+ "version": 2,
+ "nota": "Examen oficial TCAE del Servicio Cántabro de Salud (2024). Cuadernillo: https://procesos-seleccion.scsalud.es/storage/ope/214/1728139368-EXAMEN_TCAE.pdf. Respuestas de la plantilla oficial con las correcciones del tribunal.",
+ "normativa_consultada": {},
+ "preguntas": [
+  {
+   "id": "scs-2024-001",
+   "materia": 1,
+   "enunciado": "De acuerdo con el artículo 1.3 de la Ley Orgánica 8/1981, de 30 de diciembre, de Estatuto de Autonomía para Cantabria, la denominación de la Comunidad Autónoma será la de:",
+   "opciones": {
+    "a": "Santander.",
+    "b": "Provincia de los Nueve Valles.",
+    "c": "Cantabria.",
+    "d": "Ninguna de las opciones anteriores es correcta."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 1,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 1 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Estatuto de Autonomía para Cantabria (BOE-A-1982-635) artículo 1.3 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Estatuto de Autonomía para Cantabria (BOE-A-1982-635)"
+   }
+  },
+  {
+   "id": "scs-2024-002",
+   "materia": 1,
+   "enunciado": "De acuerdo con el artículo 1 de la Ley Orgánica 8/1981, de 30 de diciembre, de Estatuto de Autonomía para Cantabria, los poderes de la Comunidad Autónoma emanan de:",
+   "opciones": {
+    "a": "La Constitución.",
+    "b": "El Estatuto de Autonomía para Cantabria.",
+    "c": "El pueblo.",
+    "d": "Todas las respuestas anteriores son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 2,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 2 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Constitución (BOE-A-1978-31229), Estatuto de Autonomía para Cantabria (BOE-A-1982-635) artículo 1 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Constitución (BOE-A-1978-31229), Estatuto de Autonomía para Cantabria (BOE-A-1982-635)"
+   }
+  },
+  {
+   "id": "scs-2024-003",
+   "materia": 1,
+   "enunciado": "A los efectos del artículo 4 de la Ley Orgánica 8/1981, de 30 de diciembre, de Estatuto de Autonomía para Cantabria, gozan de la condición política de cántabros los ciudadanos españoles que, de acuerdo con las Leyes generales del Estado, señale la respuesta CORRECTA:",
+   "opciones": {
+    "a": "Tengan la vecindad administrativa en cualquiera de los municipios de Cantabria.",
+    "b": "Hayan nacido en Cantabria.",
+    "c": "Tengan la vecindad administrativa en Casas de Cantabria ubicadas en otras Comunidades Autónomas.",
+    "d": "Los nacidos en Cantabria residentes en el extranjero, aunque no hayan tenido la última vecindad administrativa en Cantabria ni acrediten esta condición en el correspondiente Consulado de España."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 3,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 3 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Estatuto de Autonomía para Cantabria (BOE-A-1982-635) artículo 4 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Estatuto de Autonomía para Cantabria (BOE-A-1982-635)"
+   }
+  },
+  {
+   "id": "scs-2024-004",
+   "materia": 1,
+   "enunciado": "En la Constitución Española de 1978, el derecho a la protección de la salud:",
+   "opciones": {
+    "a": "Está incluido dentro de los Principios Rectores de la Política Social y Económica.",
+    "b": "Forma parte de los Derechos y Deberes de los Ciudadanos.",
+    "c": "Está integrado en los Derechos Fundamentales y las Libertades Públicas.",
+    "d": "Pertenece al Capítulo II \"Derechos y Libertades\"."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 4,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 4 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Constitución (BOE-A-1978-31229) sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Constitución (BOE-A-1978-31229)"
+   }
+  },
+  {
+   "id": "scs-2024-005",
+   "materia": 1,
+   "enunciado": "De acuerdo con el artículo 3 de la Constitución Española de 1978, el castellano es la lengua española oficial del Estado:",
+   "opciones": {
+    "a": "Todos los españoles tienen el deber de usarla.",
+    "b": "Todos los españoles tienen el derecho a conocerla.",
+    "c": "Todos los españoles tienen el deber de conocerla y el derecho a usarla.",
+    "d": "Todos los españoles tienen el derecho a conocerla y el deber de usarla."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 5,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 5 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Constitución (BOE-A-1978-31229) artículo 3 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Constitución (BOE-A-1978-31229)"
+   }
+  },
+  {
+   "id": "scs-2024-006",
+   "materia": 11,
+   "enunciado": "De acuerdo con el artículo 8 de la Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica, señale en cual de los siguientes supuestos el consentimiento deberá prestarse por escrito:",
+   "opciones": {
+    "a": "En todo caso.",
+    "b": "Intervenciones quirúrgicas.",
+    "c": "Siempre que el paciente sea menor de edad.",
+    "d": "Para llevar a cabo cualquier tipo de procedimiento diagnóstico."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 6,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 6 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley 41/2002 (BOE-A-2002-22188) artículo 8 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley 41/2002 (BOE-A-2002-22188)"
+   }
+  },
+  {
+   "id": "scs-2024-007",
+   "materia": 3,
+   "enunciado": "Conforme el artículo 4 de la Ley 7/2002, de 10 de diciembre, de ordenación sanitaria de Cantabria, quien constituye el eje fundamental del Sistema Autonómico de Salud. Señale la respuesta CORRECTA:",
+   "opciones": {
+    "a": "Los profesionales sanitarios.",
+    "b": "Los pacientes.",
+    "c": "Directivos, personal y personas usuarias de los centros sanitarios.",
+    "d": "Los ciudadanos."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 7,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 7 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 7/2002 (BOE-A-2003-323) artículo 4 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 7/2002 (BOE-A-2003-323)"
+   }
+  },
+  {
+   "id": "scs-2024-008",
+   "materia": 3,
+   "enunciado": "De acuerdo con el artículo 5 de la Ley de Cantabria 7/2002, de 10 de diciembre, de Ordenación Sanitaria de Cantabria, el Sistema Autonómico de Salud está integrado por:",
+   "opciones": {
+    "a": "El Sistema Sanitario Público de Cantabria y la red sanitaria de titularidad privada.",
+    "b": "Exclusivamente por los establecimientos, centros y servicios sanitarios existentes en la Comunidad Autónoma de Cantabria de titularidad pública.",
+    "c": "Exclusivamente por los establecimientos, centros y servicios sanitarios existentes en la Comunidad Autónoma de Cantabria de titularidad privada.",
+    "d": "Los establecimientos, centros y servicios sanitarios existentes en todo el territorio nacional."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 8,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 8 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 7/2002 (BOE-A-2003-323) artículo 5 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 7/2002 (BOE-A-2003-323)"
+   }
+  },
+  {
+   "id": "scs-2024-009",
+   "materia": 3,
+   "enunciado": "De acuerdo con el artículo 9 de la Ley de Cantabria 7/2002, de 10 de diciembre, de Ordenación Sanitaria de Cantabria, el Sistema Sanitario Público de Cantabria se organiza en demarcaciones territoriales denominadas:",
+   "opciones": {
+    "a": "Áreas de Salud, que constituyen el marco de planificación y desarrollo de las actuaciones sanitarias, y tienen como misión fundamental asegurar la accesibilidad y la continuidad de la atención en los distintos niveles de atención sanitaria.",
+    "b": "Zonas de Salud, que constituyen el marco de planificación y desarrollo de las actuaciones sanitarias, y tienen como misión fundamental asegurar la accesibilidad y la continuidad de la atención en los distintos niveles de atención sanitaria.",
+    "c": "Área Única, que constituye el marco de planificación y desarrollo de las actuaciones sanitarias, y tiene como misión fundamental asegurar la accesibilidad y la continuidad de la atención en los distintos niveles de atención sanitaria.",
+    "d": "Zona de Salud Única, que constituye el marco de planificación y desarrollo de las actuaciones sanitarias, y tiene como misión fundamental asegurar la accesibilidad y la continuidad de la atención en los distintos niveles de atención sanitaria."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 9,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 9 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 7/2002 (BOE-A-2003-323) artículo 9 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 7/2002 (BOE-A-2003-323)"
+   }
+  },
+  {
+   "id": "scs-2024-010",
+   "materia": 3,
+   "enunciado": "De acuerdo con el artículo 9 de la Ley de Cantabria 7/2002, de 10 de diciembre, de Ordenación Sanitaria de Cantabria, el Sistema Sanitario Público de Cantabria se organiza en demarcaciones territoriales denominadas:",
+   "opciones": {
+    "a": "Áreas de Salud.",
+    "b": "Zonas básicas de salud.",
+    "c": "Centros de salud.",
+    "d": "Consejos de salud."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 10,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 10 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 7/2002 (BOE-A-2003-323) artículo 9 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 7/2002 (BOE-A-2003-323)"
+   }
+  },
+  {
+   "id": "scs-2024-011",
+   "materia": 4,
+   "enunciado": "De acuerdo con el artículo 25 de la Ley de Cantabria 9/2010, de 23 de diciembre, de personal estatutario de instituciones sanitarias de la Comunidad Autónoma de Cantabria, en el caso de pérdida de la condición de personal estatutario fijo como consecuencia de pérdida de la nacionalidad:",
+   "opciones": {
+    "a": "La persona interesada podrá recuperar dicha condición si acredita la desaparición de la causa que la motivó o adquiere otra nacionalidad que otorgue el derecho a acceder a tal condición.",
+    "b": "La persona interesada únicamente podrá recuperar dicha condición si adquiere la nacionalidad española.",
+    "c": "La persona interesada no podrá recuperar dicha condición en ningún caso.",
+    "d": "La persona interesada podrá recuperar dicha condición transcurridos dos años de la pérdida de la nacionalidad."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 11,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 11 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 9/2010 (BOE-A-2011-1142) artículo 25 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
+  },
+  {
+   "id": "scs-2024-012",
+   "materia": 5,
+   "enunciado": "De acuerdo con el artículo 60 de la Ley de Cantabria 9/2010, de 23 de diciembre, de personal estatutario de instituciones sanitarias de la Comunidad Autónoma de Cantabria, las retribuciones básicas son:",
+   "opciones": {
+    "a": "Sueldo y trienios.",
+    "b": "Sueldo, trienios y complemento específico.",
+    "c": "Sueldo y complemento de productividad.",
+    "d": "Sueldo, trienios, complemento de carrera profesional y pagas extraordinarias."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 12,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 12 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 9/2010 (BOE-A-2011-1142) artículo 60 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
+  },
+  {
+   "id": "scs-2024-013",
+   "materia": 5,
+   "enunciado": "De acuerdo con el artículo 79 de la Ley de Cantabria 9/2010, de 23 de diciembre, de personal estatutario de instituciones sanitarias de la Comunidad Autónoma de Cantabria, la excedencia por cuidado de familiares:",
+   "opciones": {
+    "a": "Tendrá una duración no superior a dos años para atender al cuidado de cada hijo o hija, tanto cuando lo sea por naturaleza como por adopción o acogimiento permanente o preadoptivo, a contar desde la fecha de nacimiento o, en su caso, de la resolución judicial o administrativa.",
+    "b": "No será computable a efectos de trienios, carrera y derechos en el régimen de Seguridad Social que sea de aplicación.",
+    "c": "Durante el tiempo de los tres años de excedencia, tendrá derecho a la reserva del mismo puesto o plaza de trabajo que desempeñaba.",
+    "d": "Constituye un derecho familiar del personal."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 13,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 13 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 9/2010 (BOE-A-2011-1142) artículo 79 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
+  },
+  {
+   "id": "scs-2024-014",
+   "materia": 4,
+   "enunciado": "Según el artículo 6 de la Ley de Cantabria 9/2010, de 23 de diciembre, de personal estatutario de instituciones sanitarias de la Comunidad Autónoma de Cantabria, atendiendo a la función desarrollada, el personal estatutario se clasifica en:",
+   "opciones": {
+    "a": "Personal sanitario y personal de gestión y servicios.",
+    "b": "Personal sanitario, personal de servicios y personal administrativo.",
+    "c": "Personal sanitario y personal no sanitario.",
+    "d": "Personal sanitario, personal administrativo, personal conductor y personal de limpieza."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 14,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 14 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 9/2010 (BOE-A-2011-1142) artículo 6 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
+  },
+  {
+   "id": "scs-2024-015",
+   "materia": 5,
+   "enunciado": "De acuerdo con el artículo 79 de la Ley de Cantabria 9/2010, de 23 de diciembre de personal estatutario de instituciones sanitarias de la Comunidad Autónoma de Cantabria, el personal estatutario tendrá derecho a un periodo de excedencia para atender al cuidado de cada hijo o hija, tanto cuando lo sea por naturaleza como por adopción o acogimiento permanente o preadoptivo, cuya duración no podrá ser superior a:",
+   "opciones": {
+    "a": "2 años.",
+    "b": "3 años.",
+    "c": "4 años.",
+    "d": "1 año."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 15,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 15 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 9/2010 (BOE-A-2011-1142) artículo 79 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
+  },
+  {
+   "id": "scs-2024-016",
+   "materia": 6,
+   "enunciado": "Según el artículo 2 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres:",
+   "opciones": {
+    "a": "Todas las personas gozarán de los derechos derivados del principio de igualdad de trato y de la prohibición de discriminación por razón de sexo.",
+    "b": "Las obligaciones establecidas en esta Ley serán de aplicación exclusivamente a las mujeres que se encuentren en territorio español, cualquiera que fuese su nacionalidad, domicilio o residencia.",
+    "c": "Las obligaciones establecidas en esta Ley serán de aplicación exclusivamente a las personas físicas que se encuentren o actúen en territorio español, cualquiera que fuese su nacionalidad, domicilio o residencia.",
+    "d": "Todas las personas gozarán de los derechos derivados del principio de igualdad de oportunidades y de la prohibición de discriminación por razón de género."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 16,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 16 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: LO 3/2007 (BOE-A-2007-6115) artículo 2 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "LO 3/2007 (BOE-A-2007-6115)"
+   }
+  },
+  {
+   "id": "scs-2024-017",
+   "materia": 9,
+   "enunciado": "En el artículo 2 de la Ley de Cantabria 1/2004, de 1 de abril, Integral para la Prevención de la Violencia contra las Mujeres y la Protección a sus Víctimas, se entiende por violencia de género:",
+   "opciones": {
+    "a": "Toda conducta activa u omisiva de violencia o agresión, basada en la pertenencia de la víctima a minorías étnicas.",
+    "b": "Toda conducta activa u omisiva de violencia o agresión, basada en la pertenencia de la víctima al sexo femenino, exclusivamente en el ámbito familiar o privado.",
+    "c": "Toda conducta activa u omisiva de violencia o agresión, basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada.",
+    "d": "Toda conducta activa u omisiva de violencia o agresión, basada en la pertenencia de la víctima al sexo femenino, exclusivamente en el ámbito público."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 17,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 17 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 1/2004 (BOE-A-2004-7685) artículo 2 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 1/2004 (BOE-A-2004-7685)"
+   }
+  },
+  {
+   "id": "scs-2024-018",
+   "materia": 5,
+   "enunciado": "De acuerdo con la Ley de Cantabria 9/2010, de 23 de diciembre, de personal estatutario de instituciones sanitarias de la Comunidad Autónoma de Cantabria, la selección de personal estatutario fijo se efectuará con carácter general a través del sistema de:",
+   "opciones": {
+    "a": "Oposición.",
+    "b": "Concurso.",
+    "c": "Libre designación.",
+    "d": "Concurso-oposición"
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 18,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 18 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 9/2010 (BOE-A-2011-1142) sin cambios que afecten a la respuesta desde el examen. La Ley de Cantabria 9/2010 cambió su artículo 28 el 04/04/2025: las plazas de difícil cobertura pueden ir a concurso. El sistema general sigue siendo el concurso-oposición.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
+  },
+  {
+   "id": "scs-2024-019",
+   "materia": 5,
+   "enunciado": "Según el artículo 57 de la Ley de Cantabria 9/2010, de 23 de diciembre, de personal estatutario de instituciones sanitarias de la Comunidad Autónoma de Cantabria, la carrera profesional se estructura en cuatro grados, para cuyo reconocimiento habrán de acreditarse los requisitos y méritos que se determinen, siempre que se cumpla el siguiente período mínimo de servicios prestados exigible en el Sistema Nacional de Salud:",
+   "opciones": {
+    "a": "Grado I: 4 años. Grado II: 8 años. Grado III: 12 años. Grado IV: 18 años.",
+    "b": "Grado I: 5 años. Grado II: 10 años. Grado III: 12 años. Grado IV: 16 años.",
+    "c": "Grado I: 5 años. Grado II: 10 años. Grado III: 15 años. Grado IV: 22 años.",
+    "d": "Grado I: 4 años. Grado II: 6 años. Grado III: 8 años. Grado IV: 10 años."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 19,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 19 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: Ley de Cantabria 9/2010 (BOE-A-2011-1142) artículo 57 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "Ley de Cantabria 9/2010 (BOE-A-2011-1142)"
+   }
+  },
+  {
+   "id": "scs-2024-020",
+   "materia": 9,
+   "enunciado": "Según los principios rectores del artículo 2 de la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, qué fines de los siguientes pretende alcanzar la Ley con las medidas que articula. Señale la respuesta CORRECTA:",
+   "opciones": {
+    "a": "Fortalecer las medidas de sensibilización ciudadana de prevención, dotando a los poderes públicos de instrumentos eficaces en el ámbito educativo, servicios sociales, sanitario, publicitario y mediático.",
+    "b": "Consagrar derechos de las mujeres víctimas de violencia de género, exigibles ante las Administraciones Públicas, y así asegurar un acceso rápido, transparente y eficaz a los servicios establecidos al efecto.",
+    "c": "Garantizar derechos en el ámbito laboral y funcionarial que concilien los requerimientos de la relación laboral y de empleo público con las circunstancias de aquellas trabajadoras o funcionarias que sufran violencia de género.",
+    "d": "Todas las anteriores son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 20,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 20 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Vigencia comprobada en el BOE el 2026-12-02: LO 1/2004 (BOE-A-2004-21760) artículo 2 sin cambios que afecten a la respuesta desde el examen.",
+   "vigencia": {
+    "estado": "vigente",
+    "revisado_el": "2026-12-02",
+    "norma": "LO 1/2004 (BOE-A-2004-21760)"
+   }
+  },
+  {
+   "id": "scs-2024-021",
+   "materia": 19,
+   "enunciado": "Algunos de los procedimientos o tratamientos que pretenden eliminar los tejidos necróticos y los restos no viables (exudados, esfacelos, pus, etc.), presentes en el lecho de la herida y así evitar la proliferación bacteriana y favorecer la regeneración son:",
+   "opciones": {
+    "a": "Desbridamiento quirúrgico o cortante.",
+    "b": "Desbridamiento enzimático o autolítico.",
+    "c": "Las respuestas A y B son correctas.",
+    "d": "Las respuestas A y B son falsas."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 21,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 21 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-022",
+   "materia": 16,
+   "enunciado": "¿Cuál de las siguientes es una fuente de infección?:",
+   "opciones": {
+    "a": "Insectos.",
+    "b": "Ratas.",
+    "c": "El ser humano.",
+    "d": "Todas son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 22,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 22 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-023",
+   "materia": 16,
+   "enunciado": "En las infecciones nosocomiales es cierto que:",
+   "opciones": {
+    "a": "Son uno de los problemas de salud pública más relevante.",
+    "b": "Son una causa importante de morbilidad y mortalidad.",
+    "c": "El paciente lo adquiere durante la hospitalización.",
+    "d": "Todas las respuestas son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 23,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 23 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-024",
+   "materia": 16,
+   "enunciado": "Un exudado conjuntival se debe realizar:",
+   "opciones": {
+    "a": "Del ángulo interno del ojo al externo.",
+    "b": "Indistintamente.",
+    "c": "Del ángulo externo del ojo al interno.",
+    "d": "Todas las respuestas son correctas."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 24,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 24 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-025",
+   "materia": 16,
+   "enunciado": "En un paciente con herpes zóster se utilizará un aislamiento:",
+   "opciones": {
+    "a": "Protector.",
+    "b": "Entérico.",
+    "c": "Estricto.",
+    "d": "Universal."
+   },
+   "correcta": "c",
+   "explicacion": "Usa la clasificación clásica de aislamientos. Con las precauciones actuales, el herpes zóster localizado en una persona sin inmunodepresión lleva precauciones estándar, y el diseminado o en inmunodeprimidos lleva precauciones de transmisión aérea y de contacto, que equivalen al antiguo aislamiento estricto.",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 25,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 25 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "Usa la clasificación clásica de aislamientos. Con las precauciones actuales, el herpes zóster localizado en una persona sin inmunodepresión lleva precauciones estándar, y el diseminado o en inmunodeprimidos lleva precauciones de transmisión aérea y de contacto, que equivalen al antiguo aislamiento estricto."
+   }
+  },
+  {
+   "id": "scs-2024-026",
+   "materia": 16,
+   "enunciado": "Ante cualquier caso de aislamiento, es cierto que la mascarilla:",
+   "opciones": {
+    "a": "Nos la ponemos al entrar en la habitación.",
+    "b": "Nos la ponemos dentro de la habitación.",
+    "c": "Nos la quitamos antes de salir de la habitación.",
+    "d": "Una vez que salimos de la habitación no es necesario desecharla."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 26,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 26 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-027",
+   "materia": 13,
+   "enunciado": "En relación con su manipulación, los fármacos citostáticos es cierto que:",
+   "opciones": {
+    "a": "En comprimidos no presentan riesgo especial.",
+    "b": "Se desecharán en contenedores específicos.",
+    "c": "Son resíduos específicos de riesgo.",
+    "d": "Todas las respuestas son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 27,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 27 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-028",
+   "materia": 16,
+   "enunciado": "Respecto a la epidemiología NO es cierto que:",
+   "opciones": {
+    "a": "Dicho término aparece en España por primera vez a finales del siglo XVI.",
+    "b": "Plantea el estudio de la enfermedad con la frecuencia y evolución en el tiempo.",
+    "c": "Lo que se pretende con los estudios epidemiológicos es llegar a un diagnóstico de salud individual.",
+    "d": "El primer objetivo es el estudio del medio ambiente."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 28,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 28 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-029",
+   "materia": 16,
+   "enunciado": "¿Cuál de las siguientes es una enfermedad infecciosa?",
+   "opciones": {
+    "a": "Artrosis.",
+    "b": "Poliomielitis.",
+    "c": "Enfermedad respiratoria crónica.",
+    "d": "A y B son correctas."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 29,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 29 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-030",
+   "materia": 16,
+   "enunciado": "Respecto a la cadena epidemiológica, señala la respuesta correcta:",
+   "opciones": {
+    "a": "La vía de salida es la fuente de infección.",
+    "b": "Está formada por tres eslabones.",
+    "c": "La vía de entrada es el huésped susceptible.",
+    "d": "Todas las respuestas son correctas."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 30,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 30 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-031",
+   "materia": 16,
+   "enunciado": "¿Qué tipo de aislamiento requerirá un paciente con tuberculosis?",
+   "opciones": {
+    "a": "Entérico.",
+    "b": "Inverso.",
+    "c": "Respiratorio.",
+    "d": "Ninguna es correcta."
+   },
+   "correcta": "c",
+   "explicacion": "Usa la clasificación clásica: el aislamiento respiratorio de la tuberculosis corresponde hoy a las precauciones de transmisión aérea, con mascarilla de alta eficacia (FFP2 o superior) y habitación individual.",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 31,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 31 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "Usa la clasificación clásica: el aislamiento respiratorio de la tuberculosis corresponde hoy a las precauciones de transmisión aérea, con mascarilla de alta eficacia (FFP2 o superior) y habitación individual."
+   }
+  },
+  {
+   "id": "scs-2024-032",
+   "materia": 21,
+   "enunciado": "¿Qué nombre recibe un esputo de sangre fresca cuyo origen es la vía respiratoria?",
+   "opciones": {
+    "a": "Hematemesis.",
+    "b": "Hemoptisis.",
+    "c": "Epístaxis.",
+    "d": "Otorragia."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 32,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 32 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-033",
+   "materia": 30,
+   "enunciado": "Los percentiles en el RN (recién nacido) son:",
+   "opciones": {
+    "a": "Medidas que forman parte de la estadística descriptiva del recien nacido.",
+    "b": "Medidas que forman parte del recién nacido en el espacio intrauterino.",
+    "c": "Las respuestas A y B son correctas.",
+    "d": "Las respuestas A y B son falsas."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 33,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 33 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-034",
+   "materia": 30,
+   "enunciado": "Al unto blanquecino que recubre el cuerpo del RN (recién nacido), mezcla de grasas y de células de descamación, se le denomina:",
+   "opciones": {
+    "a": "Lanugo.",
+    "b": "Vérmix gaseosa.",
+    "c": "Perlas de Epstein.",
+    "d": "Ninguna de las respuestas anteriores es correcta."
+   },
+   "correcta": "b",
+   "explicacion": "El término correcto es «vérnix caseosa». El cuadernillo oficial lo escribió con errata y se mantiene tal cual.",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 34,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 34 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "El término correcto es «vérnix caseosa». El cuadernillo oficial lo escribió con errata y se mantiene tal cual."
+   }
+  },
+  {
+   "id": "scs-2024-035",
+   "materia": 30,
+   "enunciado": "El nexo de unión entre la placenta y el feto que mide aproximadamente 50 cm y está formado por 2 arterias y una vena es:",
+   "opciones": {
+    "a": "Cordón umbilical.",
+    "b": "Fontanela mayor.",
+    "c": "Vérmix gaseosa.",
+    "d": "Ninguna de las respuestas anteriores es cierta."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 35,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 35 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-036",
+   "materia": 30,
+   "enunciado": "La frecuencia cardíaca del RN (recién nacido) sano oscila entre:",
+   "opciones": {
+    "a": "100/160 latidos por minuto.",
+    "b": "80/100 latidos por minuto.",
+    "c": "60/80 latidos por minuto.",
+    "d": "100/120 latidos por minuto."
+   },
+   "correcta": "a",
+   "explicacion": "En este examen la respuesta válida fue 100-160 latidos por minuto. En el examen de 2026 el tribunal dio como correcta 120-160, que es el rango que recogen los manuales actuales para el recién nacido sano en reposo.",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 36,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 36 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "En este examen la respuesta válida fue 100-160 latidos por minuto. En el examen de 2026 el tribunal dio como correcta 120-160, que es el rango que recogen los manuales actuales para el recién nacido sano en reposo."
+   }
+  },
+  {
+   "id": "scs-2024-037",
+   "materia": 30,
+   "enunciado": "Entre las características antropométricas del RN (recién nacido) están:",
+   "opciones": {
+    "a": "Longitud, peso, frecuencia cardíaca y coloración.",
+    "b": "Longitud, oxigenación, peso y coloración.",
+    "c": "Peso, frecuencia cardíaca y proceso de oxigenación.",
+    "d": "Peso, longitud y perímetro craneal."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 37,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 37 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-038",
+   "materia": 30,
+   "enunciado": "Es considerado un parto a término aquél que se produce:",
+   "opciones": {
+    "a": "Entre las semanas 37 y 42 de gestación.",
+    "b": "Entre las semanas 35 y 42 de gestación.",
+    "c": "Entre las semanas 36 y 42 de gestación.",
+    "d": "Ninguna de las respuestas anteriores es correcta."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 38,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 38 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-039",
+   "materia": 18,
+   "enunciado": "La maniobra de masaje que consiste en coger, levantar y deslizar el tejido muscular, realizando un estiramiento y presión al mismo tiempo, con el que se consigue un efecto estimulante en el paciente se llama:",
+   "opciones": {
+    "a": "Amasamiento.",
+    "b": "Percusión.",
+    "c": "Fricción.",
+    "d": "Todas las respuestas anteriores son falsas."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 39,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 39 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-040",
+   "materia": 17,
+   "enunciado": "La función de la entremetida o sábana de arrastre en pacientes inmovilizados, es facilitar:",
+   "opciones": {
+    "a": "El aseo del paciente.",
+    "b": "El trabajo del personal.",
+    "c": "El desplazamiento del paciente.",
+    "d": "Todas las respuestas son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 40,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 40 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-041",
+   "materia": 18,
+   "enunciado": "A las articulaciones que carecen de movimientos se las denomina:",
+   "opciones": {
+    "a": "Diartrosis.",
+    "b": "Sinartrosis.",
+    "c": "Anfiartrosis.",
+    "d": "Ninguna de las anteriores es correcta."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 41,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 41 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-042",
+   "materia": 18,
+   "enunciado": "Señala la respuesta incorrecta respecto a los cambios posturales:",
+   "opciones": {
+    "a": "La frecuencia de los cambios posturales debe realizarse cada dos o tres horas.",
+    "b": "La frecuencia de los cambios posturales dependerá de la comodidad del paciente exclusivamente.",
+    "c": "Los cambios posturales se realizarán durante todo el día, con los intervalos establecidos.",
+    "d": "Todas las respuestas anteriores son correctas."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 42,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 42 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-043",
+   "materia": 18,
+   "enunciado": "En relación con la acción de los músculos sinérgicos, es cierto que:",
+   "opciones": {
+    "a": "Ayudan a la acción muscular y la estabilización del movimiento.",
+    "b": "Realizan un movimiento en conjunto con otros músculos de modo controlado y eficiente.",
+    "c": "Ayudan a los músculos agonistas a realizar un movimiento más certero.",
+    "d": "Todas las respuestas anteriores son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 43,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 43 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-044",
+   "materia": 19,
+   "enunciado": "La necrosis de la piel y tejidos subyacentes debido a una compresión entre una protuberancia ósea y una superficie dura se conoce como:",
+   "opciones": {
+    "a": "Eccema.",
+    "b": "Eritema.",
+    "c": "Edema.",
+    "d": "Escara."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 44,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 44 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-045",
+   "materia": 19,
+   "enunciado": "¿Con qué otro nombre se conoce a la lesión de la piel llamada coloquialmente “araña vascular”?",
+   "opciones": {
+    "a": "Roncha vascular.",
+    "b": "Mácula purpúrea.",
+    "c": "Telangiectasia.",
+    "d": "Mácula eritematosa."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 45,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 45 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-046",
+   "materia": 18,
+   "enunciado": "¿Cómo se denomina a la postura que adopta un paciente que se encuentra semisentado, con las rodillas ligeramente flexionadas con el respaldo de la cama formando un ángulo de 45 grados?",
+   "opciones": {
+    "a": "Semiprona.",
+    "b": "Decúbito lateral.",
+    "c": "Fowler.",
+    "d": "Ninguna de las respuestas anteriores es correcta."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 46,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 46 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-047",
+   "materia": 19,
+   "enunciado": "Según la puntuación en la escala de Doreen Norton, ¿cuándo se considera que el paciente tiene más riesgo de padecer úlcera por presión?",
+   "opciones": {
+    "a": "Mayor puntuación, menor riesgo.",
+    "b": "Menor puntuación, mayor riesgo.",
+    "c": "Menor puntuación, menor riesgo.",
+    "d": "Mayor puntuación, mayor riesgo."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 47,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 47 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-048",
+   "materia": 26,
+   "enunciado": "La llamada técnica PAS, es un método conductual para saber cómo y cuándo actuar en caso de accidente; sus iniciales corresponden a:",
+   "opciones": {
+    "a": "Proteger, aliviar y socorrer.",
+    "b": "Proteger, acompañar y socorrer.",
+    "c": "Proteger, actuar y socorrer.",
+    "d": "Proteger, avisar y socorrer."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 48,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 48 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-049",
+   "materia": 18,
+   "enunciado": "¿En qué circunstancias colocaremos a un paciente en posición de SIMS?",
+   "opciones": {
+    "a": "Como posición de seguridad en paciente atragantado.",
+    "b": "Para la colocación de enemas o medicación vía rectal.",
+    "c": "Para facilitar la relajación muscular y el drenaje de mucosidades.",
+    "d": "Todas las respuestas anteriores son ciertas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 49,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 49 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-050",
+   "materia": 18,
+   "enunciado": "Un paciente apoyado sobre las rodillas, sobre una cama o camilla, con el tronco inclinado hacia adelante y los brazos sirviendo como apoyo al resto del cuerpo, se encuentra en posición de:",
+   "opciones": {
+    "a": "Genupectoral o mahometana.",
+    "b": "Ginecológica.",
+    "c": "Roser.",
+    "d": "Sims."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 50,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 50 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-051",
+   "materia": 18,
+   "enunciado": "Los tipos de movilización que podemos observar o monitorizar en el paciente son:",
+   "opciones": {
+    "a": "Movimientos activos.",
+    "b": "Movimientos pasivos.",
+    "c": "A y B son correctas.",
+    "d": "A y B son incorrectas."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 51,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 51 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-052",
+   "materia": 19,
+   "enunciado": "¿A qué llamamos esfacelos en una herida?",
+   "opciones": {
+    "a": "A los restos inflamatorios y necróticos de tejido desvitalizado.",
+    "b": "A los restos de tejido generados en los procesos infecciosos de las heridas.",
+    "c": "A los restos de tejido que deben retirarse para promover la cicatrización de las heridas.",
+    "d": "Todas las respuestas anteriores son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 52,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 52 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-053",
+   "materia": 19,
+   "enunciado": "Las localizaciones más frecuentes de las UPP (Úlceras por presión) son:",
+   "opciones": {
+    "a": "Tobillos o muñecas.",
+    "b": "Talones.",
+    "c": "Escápulas.",
+    "d": "Respuestas B y C son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 53,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 53 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-054",
+   "materia": 22,
+   "enunciado": "Respecto a las heces, señala la respuesta correcta:",
+   "opciones": {
+    "a": "La cantidad no depende del tipo de dieta que se ingiera.",
+    "b": "Son productos de desecho que se originan en el tubo digestivo.",
+    "c": "Sólo están compuestas por restos de alimentos.",
+    "d": "Todas las respuestas son correctas."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 54,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 54 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-055",
+   "materia": 19,
+   "enunciado": "¿Cuál es el factor intrínseco que predispone la aparición de úlceras por decúbito en pacientes encamados?",
+   "opciones": {
+    "a": "Presión.",
+    "b": "Humedad.",
+    "c": "Fricción.",
+    "d": "Deficiencia nutricional."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 55,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 55 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-056",
+   "materia": 19,
+   "enunciado": "La estructura de la piel está formada por tres capas, de interna a externa son:",
+   "opciones": {
+    "a": "Hipodermis, dermis y epidermis.",
+    "b": "Epidermis, dermis e hipodermis.",
+    "c": "Dermis, hipodermis y epidermis.",
+    "d": "Todas las respuestas anteriores son falsas."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 56,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 56 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-057",
+   "materia": 19,
+   "enunciado": "¿Qué factores predisponen la aparición de úlceras por presión?",
+   "opciones": {
+    "a": "Acumulación de grasa en la zona de aparición.",
+    "b": "Fluidez de la circulación sanguínea.",
+    "c": "Aporte insuficiente de sangre a los tejidos.",
+    "d": "Todas las respuestas anteriores son correctas."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 57,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 57 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-058",
+   "materia": 22,
+   "enunciado": "La eliminación de los productos de desecho se lleva a cabo en:",
+   "opciones": {
+    "a": "El intestino delgado.",
+    "b": "El duodeno.",
+    "c": "El intestino grueso.",
+    "d": "El íleon."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 58,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 58 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-059",
+   "materia": 23,
+   "enunciado": "La sensación de ardor por reflujo del contenido gástrico se denomina:",
+   "opciones": {
+    "a": "Aerofagia.",
+    "b": "Regurgitación.",
+    "c": "Disfagia.",
+    "d": "Pirosis."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 59,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 59 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-060",
+   "materia": 23,
+   "enunciado": "En un sondaje nasogástrico se coloca al paciente en posición:",
+   "opciones": {
+    "a": "De Sims.",
+    "b": "Trendelemburg.",
+    "c": "Decúbito supino.",
+    "d": "Fowler."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 60,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 60 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-061",
+   "materia": 23,
+   "enunciado": "Para administrar nutrición parenteral central, el catéter a través del cual se introduce habitualmente es colocado en la:",
+   "opciones": {
+    "a": "Arteria carótida.",
+    "b": "Arteria mesentérica.",
+    "c": "Vena subclavia.",
+    "d": "Vena cava."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 61,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 61 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-062",
+   "materia": 30,
+   "enunciado": "En la puérpera se produce una secrección láctea mamaria desencadenada por la hormona:",
+   "opciones": {
+    "a": "Oxitocina.",
+    "b": "Prolactina.",
+    "c": "Tiroxina.",
+    "d": "Vasopresina."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 62,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 62 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-063",
+   "materia": 17,
+   "enunciado": "¿Cuál de estas afirmaciones es FALSA en el protocolo de actuación del aseo del RN (recién nacido)?",
+   "opciones": {
+    "a": "Tener el material necesario preparado y accesible.",
+    "b": "El baño no debe exceder de cinco minutos.",
+    "c": "Utilizar un jabón específico y una esponja suave de uso exclusivo.",
+    "d": "Los conductos auditivos se limpiarán siempre por la parte interna y externa con bastoncillos."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 63,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 63 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-064",
+   "materia": 24,
+   "enunciado": "¿Qué comprobaremos en relación con la administración de medicamentos a un paciente?",
+   "opciones": {
+    "a": "Fármaco correcto, forma de administración y preparación, lugar y día correctos.",
+    "b": "Paciente, fármaco, dosis, hora, vía de administración y preparación correctas.",
+    "c": "Habitación, cama, día, administración y preparación, fármaco y vía correctas.",
+    "d": "Dosis, concentración, unidad, hora y forma de administración y preparación correctas."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 64,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 64 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-065",
+   "materia": 24,
+   "enunciado": "La rama de la farmacología que se ocupa del estudio de la evolución del fármaco en el organismo desde que se administra hasta que es eliminado, se denomina:",
+   "opciones": {
+    "a": "Farmacocinética.",
+    "b": "Farmacodinamia.",
+    "c": "Farmacoterapia.",
+    "d": "Farmacopea."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 65,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 65 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-066",
+   "materia": 24,
+   "enunciado": "¿Cómo se denominan los fámacos que previenen la formación de gases en el tubo digestivo facilitando su expulsión?",
+   "opciones": {
+    "a": "Laxantes.",
+    "b": "Antidiarréicos.",
+    "c": "Carminativos.",
+    "d": "Antiácidos."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 66,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 66 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-067",
+   "materia": 15,
+   "enunciado": "Dentro de los procedimientos físicos de desinfección NO se encuentran:",
+   "opciones": {
+    "a": "Los antisépticos.",
+    "b": "Los ultrasonidos.",
+    "c": "Ebullición.",
+    "d": "Pasteurización."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 67,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 67 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-068",
+   "materia": 20,
+   "enunciado": "Durante la aplicación terapéutica de frío o calor local, debe comprobarse:",
+   "opciones": {
+    "a": "Que no se observa palidez en la zona de aplicación.",
+    "b": "Que no se observa enrojecimiento en la zona de aplicación.",
+    "c": "Que no presenta cianosis en la zona de aplicación.",
+    "d": "Todas las respuestas anteriores son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 68,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 68 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-069",
+   "materia": 20,
+   "enunciado": "La disnea en posición de decúbito supino se denomina:",
+   "opciones": {
+    "a": "Apnea.",
+    "b": "Polipnea.",
+    "c": "Hiperpnea.",
+    "d": "Ortopnea."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 69,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 69 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-070",
+   "materia": 25,
+   "enunciado": "El conjunto de maniobras que el médico realiza de forma general, sistemática y minuciosa para estudiar los signos y valorar los síntomas que lo ayuden a orientar el diagnóstico es:",
+   "opciones": {
+    "a": "Anamnesis.",
+    "b": "Exploración física.",
+    "c": "Pruebas funcionales.",
+    "d": "A y B son correctas."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 70,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 70 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-071",
+   "materia": 25,
+   "enunciado": "Las maniobras que se incluyen en la exploración física del paciente son:",
+   "opciones": {
+    "a": "Inspección, palpación, percusión y auscultación.",
+    "b": "Anamnesis, inspección y auscultación.",
+    "c": "Anamnesis y pruebas de radiodiagnóstico.",
+    "d": "Todas las respuestas anteriores son falsas."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 71,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 71 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-072",
+   "materia": 25,
+   "enunciado": "Las radiografías que se realizan administrando al paciente contrastes radiopacos, como yodo o bario por ingestión o a través de una sonda, conducto natural o catéteres de inserción intravenosa son las:",
+   "opciones": {
+    "a": "Radiografías de contraste.",
+    "b": "Artrografías.",
+    "c": "Histerosalpingografía.",
+    "d": "Todas las respuestas anteriores son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 72,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 72 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-073",
+   "materia": 25,
+   "enunciado": "¿Cómo llamamos al registro gráfico de la actividad eléctrica del corazón?",
+   "opciones": {
+    "a": "Electroencefalograma.",
+    "b": "Electromiograma.",
+    "c": "Electrocardiograma.",
+    "d": "Ecografía."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 73,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 73 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-074",
+   "materia": 25,
+   "enunciado": "La gasometría arterial es:",
+   "opciones": {
+    "a": "La prueba funcional que sirve como diagnóstico para estudiar la capacidad de ventilación pulmonar, por tanto la función respiratoria.",
+    "b": "La prueba funcional que se lleva a cabo mediante punción arterial para determinar las concentraciones de oxígeno y dióxido de carbono en la sangre, y evaluar por lo tanto la eficacia de la ventilación y el estado del equilibrio ácido-base del organismo.",
+    "c": "La realización de un ejercicio controlado y creciente con un monitor y control de la presión cardiaca y respiratoria, midiendo el consumo de oxígeno del paciente en todo el proceso.",
+    "d": "Es el examen de los vasos sanguíneos en su conjunto, que permite realizar un estudio anatómico de las arterias y su recorrido en cualquier zona del cuerpo."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 74,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 74 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-075",
+   "materia": 26,
+   "enunciado": "Respecto al ambú, señale la respuesta correcta:",
+   "opciones": {
+    "a": "Es un equipo de ventilación autoinflable.",
+    "b": "Es utilizado para realizar una ventilación manual.",
+    "c": "Puede ir conectado a una fuente de Oxígeno.",
+    "d": "Todas las respuestas son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 75,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 75 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-076",
+   "materia": 26,
+   "enunciado": "Para liberar la vía aérea en un adulto consciente con OVACE (obstrucción parcial o total de la vía aérea), es cierto que:",
+   "opciones": {
+    "a": "Se coloca a la víctima en decúbito supino.",
+    "b": "Se inicia de inmediato las maniobras de RCP (reanimación cardiopulmonar).",
+    "c": "Nos colocamos por detrás de la víctima y presionamos su abdomen con fuerza.",
+    "d": "No hay diferencia en que pueda o no hablar."
+   },
+   "correcta": "c",
+   "explicacion": "Las recomendaciones actuales de reanimación indican primero animar a toser si la tos es eficaz. Si la tos deja de ser eficaz y la persona sigue consciente, se alternan cinco golpes en la espalda y cinco compresiones abdominales.",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 76,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 76 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "Las recomendaciones actuales de reanimación indican primero animar a toser si la tos es eficaz. Si la tos deja de ser eficaz y la persona sigue consciente, se alternan cinco golpes en la espalda y cinco compresiones abdominales."
+   }
+  },
+  {
+   "id": "scs-2024-077",
+   "materia": 26,
+   "enunciado": "¿Cómo se clasifican las hemorragias según su localización?",
+   "opciones": {
+    "a": "Superficiales, profundas, perforantes y contusas.",
+    "b": "Penetrantes, incisas, perforantes y mixtas.",
+    "c": "Profundas, punzantes y cortantes.",
+    "d": "Internas y externas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 77,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 77 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-078",
+   "materia": 26,
+   "enunciado": "El significado de las siglas RCPB es:",
+   "opciones": {
+    "a": "Reanimación cardio pulmonar.",
+    "b": "Reanimación cardíaca avanzada.",
+    "c": "Reanimación cardíaca básica.",
+    "d": "Reanimación cardio pulmonar básica."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 78,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 78 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-079",
+   "materia": 26,
+   "enunciado": "Si se produce una obstrucción de la vía aérea superior por un cuerpo extraño (OVACE) y como consecuencia un ahogamiento, ¿qué maniobra de desobstrucción utilizaremos?",
+   "opciones": {
+    "a": "RCP.",
+    "b": "Heimlich.",
+    "c": "CPR.",
+    "d": "Valsalva."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 79,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 79 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-080",
+   "materia": 26,
+   "enunciado": "¿Cuál de las siguientes medicaciones NO será almacenada en el carro de paradas?",
+   "opciones": {
+    "a": "Midazolam.",
+    "b": "Propofol.",
+    "c": "Dopamina.",
+    "d": "Cloruro de suxametonio."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 80,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 80 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-081",
+   "materia": 25,
+   "enunciado": "La asistencia operatoria o cirugía clasificada en función del plazo de tiempo que puede esperar para ser aplicada se clasifica en:",
+   "opciones": {
+    "a": "Urgente y programada.",
+    "b": "Mediata, inmediata o necesaria.",
+    "c": "Urgente, opcional o elegible.",
+    "d": "Programada, opcional o necesaria."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 81,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 81 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-082",
+   "materia": 25,
+   "enunciado": "El material de diéresis es aquél que:",
+   "opciones": {
+    "a": "Permite detener la hemorragia por compresión de los vasos sanguíneos.",
+    "b": "Permite sujetar los campos quirúrgicos.",
+    "c": "Sirve para separar los tejidos y se emplea como material cortante.",
+    "d": "Sirve para tomar muestras o elementos quirúrgicos complementarios."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 82,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 82 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-083",
+   "materia": 25,
+   "enunciado": "¿Cuál de los siguientes NO es un drenaje colector activo?",
+   "opciones": {
+    "a": "Penrose.",
+    "b": "De tubo.",
+    "c": "Redón.",
+    "d": "Todas las respuestas anteriores son falsas."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 83,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 83 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-084",
+   "materia": 20,
+   "enunciado": "La taquicardia es el témino que se utiliza para definir:",
+   "opciones": {
+    "a": "Una constante vital.",
+    "b": "Un síntoma.",
+    "c": "Una frecuencia cardíaca.",
+    "d": "Un latido cardíaco."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 84,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 84 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-085",
+   "materia": 27,
+   "enunciado": "La ciencia que estudia el proceso de envejecimiento, con la participación de las ciencias biológicas, psicológicas y sociales es:",
+   "opciones": {
+    "a": "Geriatría.",
+    "b": "Gerontología.",
+    "c": "Envejecimiento.",
+    "d": "Ancianidad."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 85,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 85 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-086",
+   "materia": 27,
+   "enunciado": "¿Con qué nombre conocemos a la enfermedad degenerativa del cartílago articular que va acompañado de cambios reactivos en las articulaciones y en el hueso?",
+   "opciones": {
+    "a": "Osteonecrosis ósea.",
+    "b": "Artrosis.",
+    "c": "Artritis.",
+    "d": "Osteomielitis."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 86,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 86 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-087",
+   "materia": 27,
+   "enunciado": "¿Cuál de las siguientes NO es una complicación derivada de la inmovilidad en el anciano?",
+   "opciones": {
+    "a": "Contracturas, hipotermia muscular y osteoporosis.",
+    "b": "Estreñimiento, anorexia y alteraciones en la deglución.",
+    "c": "Úlceras por presión y atrofia muscular.",
+    "d": "Anemia, hipoglucemia e hipotiroidismo."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 87,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 87 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-088",
+   "materia": 27,
+   "enunciado": "Después de los 70 años el organismo humano se caracteriza por:",
+   "opciones": {
+    "a": "Una mayor capacidad de adaptación.",
+    "b": "Un aumento progresivo de la capacidad de recuperación.",
+    "c": "Una menor capacidad inmunológica contra las infecciones.",
+    "d": "Ninguna respuesta es correcta."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 88,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 88 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-089",
+   "materia": 27,
+   "enunciado": "Señala las modificaciones que puede haber en los ojos de los ancianos:",
+   "opciones": {
+    "a": "Una mayor agudeza visual.",
+    "b": "Un menor tiempo de adaptación a la oscuridad.",
+    "c": "Una disminución del campo visual periférico.",
+    "d": "Una mayor sensibilidad a la luz."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 89,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 89 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-090",
+   "materia": 27,
+   "enunciado": "NO es una enfermedad del aparato locomotor:",
+   "opciones": {
+    "a": "Alteración de la marcha.",
+    "b": "Artrosis.",
+    "c": "Artritis.",
+    "d": "Osteoporosis."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 90,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 90 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-091",
+   "materia": 27,
+   "enunciado": "Respecto al aparato respiratorio hay que estimular al anciano para que:",
+   "opciones": {
+    "a": "Practique ejercicio con regularidad.",
+    "b": "Ingiera volúmenes adecuados de líquido.",
+    "c": "Se inmunice cada año contra la gripe.",
+    "d": "Todas las respuestas son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 91,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 91 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-092",
+   "materia": 27,
+   "enunciado": "¿Cúal de las siguientes complicaciones derivadas de la inmovilidad es de origen neurológico?",
+   "opciones": {
+    "a": "Atrofia muscular.",
+    "b": "Ansiedad.",
+    "c": "Alteración del sueño.",
+    "d": "Úlceras por presión."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 92,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 92 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-093",
+   "materia": 29,
+   "enunciado": "¿Cuál de los siguientes NO es un objetivo de los cuidados paliativos?",
+   "opciones": {
+    "a": "Aportar bienestar físico, psicológico y social.",
+    "b": "Mejorar el estado de salud.",
+    "c": "Tratar el dolor, la intranquilidad y la agitación.",
+    "d": "Todas las respuestas anteriores son correctas."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 93,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 93 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-094",
+   "materia": 29,
+   "enunciado": "La última etapa del duelo según Kubbler Ross es:",
+   "opciones": {
+    "a": "Depresión.",
+    "b": "Aceptación.",
+    "c": "Negociación o pacto.",
+    "d": "Negación."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 94,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 94 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-095",
+   "materia": 29,
+   "enunciado": "¿Cuál de los siguientes se pueden identificar como signos de muerte?",
+   "opciones": {
+    "a": "El cese de la función respiratoria.",
+    "b": "El cese de la función cardíaca.",
+    "c": "El cese de la función cerebral y/o encefálica.",
+    "d": "Todas las respuestas anteriores son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 95,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 95 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-096",
+   "materia": 29,
+   "enunciado": "Las atenciones o procedimientos que se prestan al fallecido desde que se produce la muerte hasta que su cadáver es trasladado, son parte del proceso de:",
+   "opciones": {
+    "a": "Amortajamiento.",
+    "b": "Enterramiento.",
+    "c": "Servicio del sepelio.",
+    "d": "Servicio de exequias."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 96,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 96 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-097",
+   "materia": 11,
+   "enunciado": "El órgano consultivo e interdisciplinar, constituido para asesorar en los posibles conflictos que puedan surgir como consecuencia de la labor asistencial, teniendo en cuenta la dimensión ética de los cuidados a los pacientes es el:",
+   "opciones": {
+    "a": "Comité de ética asistencial.",
+    "b": "Comité de detección y control de errores sanitarios.",
+    "c": "Comité de calidad de la atención sanitaria.",
+    "d": "Comité de seguridad y atención sanitaria justa."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 97,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 97 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-098",
+   "materia": 11,
+   "enunciado": "Entre los principios de la bioética en relación a los pacientes en fase terminal, están:",
+   "opciones": {
+    "a": "No maleficiencia.",
+    "b": "Dependencia.",
+    "c": "Autonomía.",
+    "d": "Las respuestas A y C son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 98,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 98 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-099",
+   "materia": 29,
+   "enunciado": "¿Cuál de los siguientes recursos se pueden utilizar en el apoyo psicológico del paciente terminal?",
+   "opciones": {
+    "a": "Comunicación verbal.",
+    "b": "Empatía.",
+    "c": "Comunicación no verbal.",
+    "d": "Todas las respuestas son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 99,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 99 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-100",
+   "materia": 29,
+   "enunciado": "La manera de aceptar la muerte dependerá de:",
+   "opciones": {
+    "a": "La personalidad del individuo.",
+    "b": "Los cuidados integrales que reciba.",
+    "c": "Valores y creencias.",
+    "d": "Todas las respuestas son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 100,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 100 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-r01",
+   "materia": 30,
+   "enunciado": "¿Qué función tiene la incubadora en el RN (recién nacido)?",
+   "opciones": {
+    "a": "Aislar el entorno del RN susceptible y protegerle del riesgo de infecciones.",
+    "b": "Mantener la temperatura en su interior entre 36.5 y 37.5 grados.",
+    "c": "Regular la temperatura interior y el flujo de oxígeno al RN.",
+    "d": "Todas las respuestas anteriores son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 1,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 101 del cuadernillo (reserva 1). Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-r02",
+   "materia": 18,
+   "enunciado": "¿Por qué nombre se conocen a los extremos distales de un hueso largo?",
+   "opciones": {
+    "a": "Diáfisis.",
+    "b": "Epífisis.",
+    "c": "Metáfisis.",
+    "d": "Ninguna de las respuestas anteriores es correcta."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 2,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 102 del cuadernillo (reserva 2). Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-r03",
+   "materia": 19,
+   "enunciado": "Aquella lesión de la piel de consistencia firme y ligeramente protuberante de forma y tamaño variable, que se encuentra rodeada por edema y, a menudo, tiene carácter pruriginoso es:",
+   "opciones": {
+    "a": "Roncha o habón.",
+    "b": "Nódulo.",
+    "c": "Pápula.",
+    "d": "Vesícula."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 3,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 103 del cuadernillo (reserva 3). Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-r04",
+   "materia": 19,
+   "enunciado": "¿Qué entendemos si hablamos de isquemia de un tejido?",
+   "opciones": {
+    "a": "Necrosis celular.",
+    "b": "Úlcera por presión.",
+    "c": "Esfacelos.",
+    "d": "Detención o disminución de la circulación sanguínea en un tejido."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 4,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 104 del cuadernillo (reserva 4). Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-r05",
+   "materia": 22,
+   "enunciado": "En los enemas de limpieza es cierto que:",
+   "opciones": {
+    "a": "Se utilizan en pacientes con estreñimiento.",
+    "b": "Se debe pedir al paciente que retenga la solución 30 minutos.",
+    "c": "Se colocará al paciente en posición decúbito prono.",
+    "d": "Se puede poner después de un enema medicamentoso."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 5,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 105 del cuadernillo (reserva 5). Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-r06",
+   "materia": 23,
+   "enunciado": "En la enfermedad de Chron existen alimentos que pueden empeorar la sintomatología, por ello es importante que el paciente consuma:",
+   "opciones": {
+    "a": "Mayor cantidad de hidratos de carbono y fibra alimentaria.",
+    "b": "Menor cantidad de hidratos de carbono y mayor cantidad de proteínas.",
+    "c": "Mayor cantidad de hidratos de carbono y mayor cantidad de proteínas.",
+    "d": "Menor cantidad de hidratos de carbono y menor cantidad de proteínas."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 6,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 106 del cuadernillo (reserva 6). Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-r07",
+   "materia": 24,
+   "enunciado": "Los medicamentos termolábiles, ¿qué temperatura necesitan para su conservación?",
+   "opciones": {
+    "a": "Entre 0º y 4º.",
+    "b": "Entre 2º y 8º.",
+    "c": "Entre 8º y 10º.",
+    "d": "Temperatura ambiente."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 7,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 107 del cuadernillo (reserva 7). Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-r08",
+   "materia": 26,
+   "enunciado": "Respecto a la RCPB, señale la respuesta incorrecta:",
+   "opciones": {
+    "a": "Se aplica cuando la víctima está inconsciente y hay ausencia de respiración y pulso.",
+    "b": "No es necesario que se resuelva en el mismo lugar en el que ocurre.",
+    "c": "Si se recupera se coloca al paciente en PLS (posición lateral de seguridad).",
+    "d": "Si no se recupera se continúa con las maniobras de RCP."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 8,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 108 del cuadernillo (reserva 8). Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-r09",
+   "materia": 20,
+   "enunciado": "¿A qué llamamos hiperpnea?",
+   "opciones": {
+    "a": "Al cese de la respiración.",
+    "b": "A la dificultad respiratoria ocasionada por la falta de aire.",
+    "c": "A la disnea en decúbito.",
+    "d": "Al aumento de la cantidad de aire ventilado por unidad de tiempo."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 9,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 109 del cuadernillo (reserva 9). Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2024-r10",
+   "materia": 27,
+   "enunciado": "La edad cronológica de una persona se establece:",
+   "opciones": {
+    "a": "Desde la fecha de nacimiento.",
+    "b": "Con la valoración de órganos y conservación de funciones.",
+    "c": "Según el envejecimiento individual de cada persona.",
+    "d": "Todas las respuestas anteriores son correctas."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/214/1729848465-PLANTILLA_TCAE_CORRECTA.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2024",
+    "numero": 10,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 110 del cuadernillo (reserva 10). Texto extraído del PDF oficial; tema asignado a mano."
+  }
+ ]
+}

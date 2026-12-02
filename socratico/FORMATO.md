@@ -50,14 +50,18 @@ Todos llevan el prefijo del tema (`t1-`, `t11-`…) y solo minúsculas, cifras y
 - **Subdestrezas**: de 4 a 10 por tema. Son las unidades del camino y las filas del mapa de comprensión (niveles 0 a 5).
 - **Ideas equivocadas**: cada opción falsa de cada pregunta apunta a una (`ideas` de la pregunta). Una idea puede servir a varias preguntas y a varias opciones.
 - **Escalera**: 2 o 3 pasos cerrados, cada uno más estrecho que el anterior. No dan la respuesta de la pregunta: la acercan, y el último casi obliga a decirla.
-- **Lección de la idea**: se enseña si, tras la escalera, se vuelve a fallar la pregunta. Lleva al menos una fuente.
+- **Lección de la idea**: se enseña si, tras la escalera, se vuelve a fallar la pregunta. Lleva una o dos fuentes (el motor las enseña todas con su cita).
 - **Recuerdo**: preguntas sin opciones para los niveles 4 y 5. La persona responde antes de ver la respuesta y se autoevalúa.
 - **Objeciones**: el abogado del diablo. Salen tras acertar una pregunta marcada como «Segura».
 - **Diagnóstico**: de 3 a 7 preguntas que cubren el tema, para el curso de un tema.
 
 ## Pasos
 
-Todos llevan `fuente` y, opcionalmente, `tras`: una frase corta que se enseña al acertar el paso y que tiende el puente al siguiente.
+Todos llevan tres campos además de los de su tipo:
+
+- `pista`: otra pregunta, más pequeña, que se enseña si se falla el paso a la primera. No da la respuesta: señala dónde mirar. Después se deja intentarlo otra vez.
+- `tras`: el porqué, en una o dos frases. Se enseña siempre al cerrar el paso (se acierte o no), para que cada paso enseñe algo y no solo compruebe.
+- `fuente`: de dónde sale la respuesta.
 
 | Tipo | Campos | Respuesta correcta |
 |---|---|---|
@@ -75,7 +79,7 @@ Los mismos tipos que las preguntas (`norma`, `guia`, `propio`). En `norma`, la `
 ## Cómo lo usa el motor tras un fallo
 
 1. La persona elige opción y dice su seguridad (Segura, Dudo, Ni idea).
-2. Si falla, el motor busca la idea de la opción elegida y recorre su escalera. Un paso fallado enseña su respuesta y su cita, y se sigue.
+2. Si falla, el motor busca la idea de la opción elegida y recorre su escalera. Si falla un paso, enseña su `pista` y deja un segundo intento; si vuelve a fallar, enseña la respuesta. En los dos casos cierra con `tras` y la cita.
 3. Vuelve a la pregunta, con las opciones barajadas.
 4. Si la acierta, enseña la lección de la pregunta. Si falla, enseña la lección de la idea y el descarte de esa opción, y añade a la sesión otra pregunta de la misma subdestreza.
 
@@ -83,4 +87,10 @@ El motor nunca actúa en simulacros ni en exámenes. La vista previa de `socrati
 
 ## Tono
 
-Tú, frases cortas, sin elogios de relleno. El tutor no da la respuesta antes de tiempo, y cuando la da, la da con su cita.
+Socrático y pedagógico (decisión de Sergio, 2026-12-02):
+
+- Pregunta en vez de afirmar. Cada paso es una pregunta que la persona responde, no un texto que lee.
+- Ante un fallo, primero una pista que es otra pregunta; la respuesta solo llega tras el segundo fallo.
+- Siempre explica el porqué al cerrar un paso, también cuando se acierta.
+- Reconoce que el error es razonable (`por_que_tienta`) antes de dar la lección.
+- Tú, frases cortas, sin elogios de relleno («¡Genial!», «¡Muy bien!»). Cuando da la respuesta, la da con su cita.

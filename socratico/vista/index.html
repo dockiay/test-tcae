@@ -78,7 +78,7 @@ aside h2,.rev h2{font-size:20px;margin:0 0 4px;letter-spacing:-.01em}
     <div class="card" id="stage"><p class="meta">Cargando el tema…</p></div>
     <aside>
       <h2>Mapa del tema</h2>
-      <p class="small">Toca una subdestreza para practicarla. Con tipo test se llega como mucho al nivel 3; el 4 y el 5 piden responder sin opciones. Ámbar: lo que has demostrado sin opciones.</p>
+      <p class="small">Si fallas una pregunta guía, te doy una pista y lo intentas otra vez. Toca una subdestreza para practicarla. Con tipo test se llega como mucho al nivel 3; el 4 y el 5 piden responder sin opciones. Ámbar: lo que has demostrado sin opciones.</p>
       <div id="map"></div>
       <div class="row"><button class="btn alt" id="bDiag">Empezar el diagnóstico</button></div>
     </aside>
@@ -170,14 +170,14 @@ function corregir(p, k, conf, o) {
     document.querySelectorAll(".op").forEach(b => { if (b.dataset.k === p.correcta) b.classList.add("ok"); });
     const otra = hermana(p);
     after.innerHTML = `<div class="say no"><p><b>Aún no.</b> Te lo explico y probamos con otra de la misma subdestreza.</p></div>
-      <div class="say"><p><b>La idea que te ha despistado:</b> ${esc(idea.creencia)}</p><p>${esc(idea.leccion.texto)}</p>${idea.leccion.truco ? `<p class="truco">${esc(idea.leccion.truco)}</p>` : ""}
+      <div class="say"><p><b>La idea que te ha despistado:</b> ${esc(idea.creencia)}</p><p>Es razonable: ${esc(idea.por_que_tienta.charAt(0).toLowerCase() + idea.por_que_tienta.slice(1))}</p><p>${esc(idea.leccion.texto)}</p>${idea.leccion.truco ? `<p class="truco">${esc(idea.leccion.truco)}</p>` : ""}
       <details><summary>Fuentes</summary>${idea.leccion.fuentes.map(ley).join("")}</details></div>
       <div class="say"><p><b>Y esta opción:</b> ${esc(lec.descartes[k])}</p></div>
       <div class="row"><button class="btn" id="bNext">${otra ? "Otra de la misma" : "Siguiente"}</button></div>`;
     $("#bNext").onclick = siguiente; return;
   }
   const idea = IDEA[p.ideas[k]];
-  after.innerHTML = `<div class="say no"><p><b>No es esa.</b> No te digo cuál es: vamos a mirarlo por partes.</p></div><div id="esc"></div>`;
+  after.innerHTML = `<div class="say no"><p><b>No es esa.</b> No te doy la respuesta todavía. Te hago unas preguntas más pequeñas y la vas a encontrar tú.</p></div><div id="esc"></div>`;
   escalera(idea.escalera, 0, $("#esc"), () => {
     const r = document.createElement("div"); r.className = "row";
     r.innerHTML = `<button class="btn" id="bVolver">Vuelve a la pregunta</button>`; $("#esc").append(r);
@@ -206,20 +206,34 @@ function paso(s, d, rot, fin) {
   }
   d.innerHTML = html + `<div class="res"></div>`;
   const res = d.querySelector(".res");
+  let intentos = 0;
   const cerrar = ok => {
     d.querySelectorAll("button").forEach(b => b.disabled = true);
     const sol = s.tipo === "elegir" || s.tipo === "completar" ? s.opciones[s.correcta] : s.tipo === "vf" ? (s.correcta ? "Verdadero" : "Falso") : s.elementos.join(" → ");
-    res.innerHTML = `<div class="say ${ok ? "ok" : ""}"><p><b>${ok ? "Sí." : "Era: " + esc(sol) + "."}</b> ${esc(s.tras || "")}</p>${ley(s.fuente)}</div><div class="row"><button class="btn alt">Seguir</button></div>`;
+    res.innerHTML = `<div class="say ${ok ? "ok" : ""}"><p><b>${ok ? "Eso es." : "Era: " + esc(sol) + "."}</b> ${esc(s.tras || "")}</p>${ley(s.fuente)}</div><div class="row"><button class="btn alt">Seguir</button></div>`;
     res.querySelector(".btn").onclick = e => { e.target.parentNode.remove(); fin(); };
   };
+  // Primer fallo: pista (otra pregunta) y segundo intento. Segundo fallo: respuesta y porqué.
+  const fallo = reintentar => {
+    intentos++;
+    if (intentos >= 2 || !s.pista) return cerrar(false);
+    res.innerHTML = `<div class="say no"><p><b>Todavía no.</b> ${esc(s.pista)}</p></div>`;
+    reintentar();
+  };
   if (s.tipo === "ordenar") {
-    const sel = [], box = d.querySelector(".ordered");
-    d.querySelectorAll(".chip").forEach(c => c.onclick = () => {
+    const box = d.querySelector(".ordered"); let sel = [];
+    const chips = [...d.querySelectorAll(".chip")];
+    const reset = () => { sel = []; box.innerHTML = ""; chips.forEach(c => c.classList.remove("on")); };
+    chips.forEach(c => c.onclick = () => {
       if (c.classList.contains("on")) return; c.classList.add("on"); sel.push(c.textContent);
       const e = document.createElement("span"); e.className = "chip on"; e.textContent = sel.length + ". " + c.textContent; box.append(e);
-      if (sel.length === s.elementos.length) cerrar(sel.every((t, i) => t === s.elementos[i]));
+      if (sel.length === s.elementos.length) { if (sel.every((t, i) => t === s.elementos[i])) cerrar(true); else fallo(reset); }
     });
-  } else d.querySelectorAll(".op").forEach(b => b.onclick = () => { const ok = buenas(b.dataset.j); b.classList.add(ok ? "ok" : "no"); cerrar(ok); });
+  } else d.querySelectorAll(".op").forEach(b => b.onclick = () => {
+    const ok = buenas(b.dataset.j); b.classList.add(ok ? "ok" : "no");
+    if (ok) return cerrar(true);
+    fallo(() => { b.disabled = true; });
+  });
 }
 function objecion(ob) {
   const c = $("#obj"); $("#nx").hidden = true;
@@ -250,7 +264,7 @@ function pintarRevision() {
       return `<div class="sb"><h2>${esc(s.nombre)}</h2><p class="small">${esc(s.objetivo)}</p>` + ideas.map(i => {
         const qs = P.filter(p => Object.values(p.ideas).includes(i.id)).map(p => p.id.replace("t1-p", "P")).join(", ");
         return `<details class="idea"><summary>${esc(i.creencia)}</summary><p class="small">Por qué tienta: ${esc(i.por_que_tienta)} · La delatan: ${esc(qs)}</p>
-          <ol>${i.escalera.map(s => `<li>${esc(enun(s))}<br><span class="right">${esc(sol(s))}</span></li>`).join("")}</ol>
+          <ol>${i.escalera.map(s => `<li>${esc(enun(s))}<br><span class="right">${esc(sol(s))}</span><br><span class="small">Pista: ${esc(s.pista)}</span><br><span class="small">Porqué: ${esc(s.tras)}</span></li>`).join("")}</ol>
           <div class="say"><p>${esc(i.leccion.texto)}</p>${i.leccion.truco ? `<p class="truco">${esc(i.leccion.truco)}</p>` : ""}</div></details>`;
       }).join("") + `</div>`;
     }).join("");
