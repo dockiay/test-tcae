@@ -104,20 +104,42 @@ Además, `tools/build_data.py` ya no lleva la clave `LVGCAN` («Ley de Cantabria
 - **Frecuencia cardíaca del recién nacido (t30):** MedlinePlus da 70-190 en reposo para el primer mes (incluye el sueño). La ficha sigue con «más de 100 y hasta unos 160», que es lo que dan las plantillas del SCS, y con que por debajo de 100 se comunica (en el Apgar puntúa 1).
 - **Sedestación (t19):** la ficha pide cambios cada hora sentado; ÚLCERAS.net dice «con la misma frecuencia que en los encamados». Cada hora es más prudente y se deja.
 
+## Tercera tanda (2026-12-02, noche): cierre de lo pendiente
+
+### Fuentes leídas
+
+| Clave | Fuente | Dirección |
+|---|---|---|
+| AN-PED | *Oxigenoterapia*, Anales de Pediatría (Asociación Española de Pediatría), vol. 105, n.º 5, noviembre de 2026: tabla de flujo y FiO2 de cada dispositivo en el adulto | https://www.analesdepediatria.org/es-oxigenoterapia-articulo-S1695403326001876 |
+| MSD | Manual MSD, versión para profesionales: *Hipoxia en pacientes hospitalizados* | https://www.msdmanuals.com/es/professional/cuidados-cr%C3%ADticos/abordaje-del-paciente-con-enfermedad-cr%C3%ADtica/hipoxia-en-pacientes-hospitalizados |
+| ENEAS | Ministerio de Sanidad, *Estudio Nacional sobre los Efectos Adversos ligados a la Hospitalización. ENEAS 2005* (PDF) | https://seguridaddelpaciente.sanidad.gob.es/proyectos/financiacionEstudios/estudiosEpidemiologicos/docs/ENEAS.pdf |
+| WIKI | Wikipedia en español (Proceso enfermero, Dorothea Orem, Callista Roy, Hildegard Peplau, Pirámide de Maslow, Asertividad, Escalera analgésica de la OMS, Modelo de Kübler-Ross, Distimia, Escala de Norton). Solo para contrastar: no se cita en las fichas | https://es.wikipedia.org/ |
+
+### Comprobado
+
+- **Litros por minuto del oxígeno (t21).** Anales de Pediatría (2026), tabla para el adulto: gafas nasales 1, 2, 3 y 4 l/min dan 24, 28, 32 y 36 %, y no se aconsejan por encima de 6 l/min porque irritan la mucosa y no suben la FiO2; mascarilla simple 5-6, 6-7 y 7-8 l/min dan 40, 50 y 60 %; mascarilla con reservorio 10-15 l/min da más del 80 %, con flujo suficiente para que la bolsa no se colapse; Venturi 4 a 15 l/min da 24 a 50 %, con una tabla en cada pieza. El Manual MSD coincide: cánula nasal de 1 a 6 l/min; mascarilla sin reinhalación hasta un 80-90 % por las fugas. La lección de bajo y alto flujo lleva ahora los litros por minuto y la segunda fuente.
+- **ENEAS (t14).** El 42,8 % de los efectos adversos se consideró evitable; el 37,4 % estaba relacionado con la medicación, el 25,3 % con infecciones nosocomiales y el 25,0 % con problemas técnicos de un procedimiento. Coincide con la ficha.
+
+### Conocimiento de referencia, sin cita
+
+Lo que sigue no tiene una fuente oficial legible, pero es contenido estándar de los manuales de enfermería y de las fuentes de consulta habituales. Se ha repasado con conocimiento propio y, donde se indica, con la Wikipedia. No se ha cambiado nada porque todo coincide con la ficha. En las fichas sigue como fuente «propio».
+
+- **Tema 12:** Orem, autocuidado; Roy, adaptación; Peplau, relación interpersonal; Nightingale, entorno (Orem, Roy y Peplau, también en la Wikipedia). PAE en cinco etapas: valoración, diagnóstico, planificación, ejecución y evaluación (Wikipedia). Maslow, de la base a la cima: fisiológicas, seguridad, afiliación, reconocimiento y autorrealización. Estilos pasivo, agresivo y asertivo (Wikipedia). Fases de integración del equipo de Tuckman (formación, conflicto, normalización y rendimiento). Elementos de la comunicación, consenso, motivación frente a incentivación y empatía.
+- **Temas 18 a 20:** Fowler alta, unos 90º; silla de ruedas al lado sano y frenada. Norton de 5 a 20 puntos, con riesgo a partir de 14 o menos (la Wikipedia da 13-14 medio, 10-12 alto y 5-9 muy alto). Braden de 6 a 23, con 12 o menos riesgo alto (el punto de corte varía entre 16 y 18 según la fuente). Frío local 15-20 minutos. Pérdidas insensibles del adulto en torno a 800-1000 ml al día.
+- **Tema 27:** Barthel, actividades básicas; Lawton y Brody, instrumentales; Zarit, sobrecarga del cuidador. La presbiacusia empieza por los agudos. En la artrosis la rigidez matutina dura menos de 30 minutos y en la artritis reumatoide más de una hora.
+- **Tema 28:** distimia, al menos dos años en adultos y uno en niños y adolescentes (Wikipedia, criterios DSM-5). Emoción expresada alta (críticas, hostilidad, sobreprotección) y más recaídas.
+- **Tema 29:** escalera analgésica de la OMS en tres escalones: no opioides, opioides débiles y opioides potentes, con coadyuvantes en cualquiera (Wikipedia). La vía subcutánea es la alternativa de elección cuando no se puede la oral. Las cinco fases de Kübler-Ross: negación, ira, negociación, depresión y aceptación (Wikipedia). Se considera que el oído es el último sentido que se pierde.
+- **Tema 30:** la mayoría de los recién nacidos a término expulsan el meconio en las primeras 24 horas, y pasadas 48 horas se considera un retraso. El test de O'Sullivan usa 50 g de glucosa, sin ayuno, con glucemia a la hora (punto de corte habitual, 140 mg/dl). Temperatura normal del recién nacido, 36,5-37,5 °C. La fontanela anterior es la mayor y la que más tarda en cerrarse.
+- **Temas 9 y 13:** determinantes de Lalonde (biología, medio ambiente, estilos de vida y sistema sanitario), índice de Swaroop (porcentaje de defunciones de 50 años o más) y gestión de almacén (stock mínimo, máximo y de seguridad, punto de pedido, rotación con lo nuevo detrás y cadena de frío de 2 a 8 °C).
+
 ## Lo que sigue sin comprobar
 
-No se encontró una fuente pública legible para estos puntos, o no dio tiempo a leerla. Siguen como contenido propio:
+Solo quedan documentos concretos que no se han podido leer:
 
-- **Oxigenoterapia (tema 21):** los litros por minuto de cada dispositivo (gafas 1 a 4-6, mascarilla simple 5-8, reservorio 10-15). Las concentraciones y la humidificación ya están comprobadas.
-- **Tema 12:** modelos de Orem, Roy, Nightingale y Peplau, PAE, equipo (fases de integración), comunicación y estilos. Solo se ha comprobado lo de atención primaria y especializada y, de forma no oficial, Henderson y Gordon. También la parte de almacén del tema 13.
-- **Tema 9:** determinantes de Lalonde, índice de Swaroop e indicadores; Carta de Ottawa y Constitución de la OMS (who.int no se consultó).
-- **Tema 10:** NTP del INSST y plan de agresiones del SCS.
-- **Tema 14:** definiciones de la OMS, SiNASP y porcentaje de evitables del ENEAS.
-- **Temas 18 a 20:** Fowler alta a 90º, silla de ruedas, escala de caídas que usa el SCS, cortes de Norton y Braden (solo resúmenes de buscador, que coinciden con la ficha y con las plantillas), frío y calor, balance hídrico. La guía rápida del GNEAUPP de 2019 es un PDF protegido que no se pudo leer.
-- **Tema 27:** definición de Binet y Bourlière, edades, artrosis, presbiacusia, escalas de Barthel, Lawton y Zarit, pérdida de talla.
-- **Tema 28:** distimia, comunidad terapéutica, agitación y sujeción, emoción expresada y mitos del suicidio.
-- **Tema 29:** escalera analgésica, vía subcutánea, fases de Kübler-Ross, signos de agonía y de muerte, tipos de duelo.
-- **Tema 30:** expulsión del meconio en 24-48 horas y los 50 g del test de O'Sullivan (solo resúmenes de buscador), temperatura del recién nacido y fontanelas.
+- **Documentos del SCS:** qué escala de caídas usa, el plan de prevención y atención ante incidentes violentos, las líneas del área de calidad asistencial y el protocolo de identificación de pacientes.
+- **INSST:** las direcciones directas de las NTP 704, 476 y 740 y de la guía de manipulación manual de cargas.
+- **OMS:** Constitución (definición de salud), Carta de Ottawa, nota sobre el burnout en la CIE-11 y documentos de seguridad del paciente (who.int no se consultó).
+- **Protocolo común de violencia de género (2012):** dirección del PDF y listas de funciones e indicadores.
 - La cita literal del Estatuto de 1973 (el PDF del BOE es una imagen con mal reconocimiento de texto).
 
 Los generadores de `/mnt/project-files/tcae/` no se han tocado: desde esta verificación mandan los JSON del repositorio.
