@@ -1,0 +1,11 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 12 etiquetadas con las subdestrezas e ideas de tema.json. La scs-2026-031 está anulada y no se etiqueta. La scs-2026-050 (Henderson e higiene) está en el tema 17 del banco y no se etiqueta aquí; su concepto lo cubre la pregunta propia t12-p006.",
+ "etiquetas": {
+  "scs-2023-031": {"subdestreza": "t12-modelos", "ideas": {"a": "t12-modelos-mezcla", "b": "t12-modelos-mezcla", "d": "t12-modelos-mezcla"}},
+  "scs-2023-032": {"subdestreza": "t12-necesidades", "ideas": {"a": "t12-maslow-orden", "b": "t12-maslow-orden", "d": "t12-maslow-orden"}},
+  "scs-2023-037": {"subdestreza": "t12-comunicacion", "ideas": {"a": "t12-relacion-ayuda-una-cualidad", "b": "t12-relacion-ayuda-una-cualidad", "c": "t12-relacion-ayuda-una-cualidad"}},
+  "scs-2023-r01": {"subdestreza": "t12-modelos", "ideas": {"a": "t12-gordon-henderson", "c": "t12-modelos-mezcla"}},
+  "scs-2026-029": {"subdestreza": "t12-pae", "ideas": {"a": "t12-pae-orden", "c": "t12-pae-etapa-inventada", "d": "t12-pae-etapa-inventada"}}
+ }
+}

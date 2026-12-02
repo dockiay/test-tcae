@@ -1,0 +1,312 @@
+{
+ "lecciones": [
+  {
+   "id": "t27-p001",
+   "huella": null,
+   "porque": "La geriatría es la rama de la medicina dedicada a las enfermedades del anciano. Se enmarca dentro de la gerontología, que estudia el envejecimiento en todos sus aspectos.",
+   "descartes": {
+    "b": "La gerontología es la ciencia general del envejecimiento (biológica, psicológica y social), no solo la parte médica.",
+    "c": "La gerontología social estudia los aspectos sociales del envejecimiento, no las enfermedades.",
+    "d": "La senectud es la etapa de la vida, no una disciplina."
+   },
+   "truco": "Geriatría, como pediatría: medicina de una edad."
+  },
+  {
+   "id": "t27-p002",
+   "huella": null,
+   "porque": "El envejecimiento afecta a todos los seres vivos (universal), avanza con el tiempo (progresivo) y no tiene vuelta atrás (irreversible). Además es individual: no todos envejecemos igual.",
+   "descartes": {
+    "b": "No es casual: afecta a todos.",
+    "c": "Envejecer no es enfermar; el envejecimiento normal se llama senescencia.",
+    "d": "Es individual: a igual edad cronológica, el estado de los órganos puede ser muy distinto."
+   },
+   "truco": "Universal, progresivo, irreversible e individual."
+  },
+  {
+   "id": "t27-p003",
+   "huella": null,
+   "porque": "La senilidad es el envejecimiento patológico, cuando se añade la enfermedad. El envejecimiento normal se llama senescencia.",
+   "descartes": {
+    "b": "Eso es la senescencia.",
+    "c": "La ciencia que estudia la vejez es la gerontología.",
+    "d": "Los cambios que el tiempo produce en todos son el envejecimiento normal, la senescencia."
+   },
+   "truco": "Senescencia, sana. Senilidad, con enfermedad."
+  },
+  {
+   "id": "t27-p004",
+   "huella": null,
+   "porque": "La edad fisiológica o biológica depende de cómo están los órganos y sus funciones. Por eso varía entre personas de la misma edad cronológica.",
+   "descartes": {
+    "b": "Esa es la edad cronológica.",
+    "c": "Esa es la edad social.",
+    "d": "Lo igual para los nacidos el mismo año es la edad cronológica; la fisiológica es individual."
+   },
+   "truco": "Cronológica, el calendario. Fisiológica, los órganos."
+  },
+  {
+   "id": "t27-p005",
+   "huella": null,
+   "porque": "Con la edad, el ojo tarda más en adaptarse a la oscuridad. Por eso conviene una luz de noche: ayuda a prevenir caídas.",
+   "descartes": {
+    "b": "La visión de cerca empeora por la presbicia.",
+    "c": "El campo visual periférico disminuye.",
+    "d": "El cristalino pierde capacidad de acomodación: eso es la presbicia."
+   },
+   "truco": "En el ojo mayor, todo va a menos y más lento."
+  },
+  {
+   "id": "t27-p006",
+   "huella": null,
+   "porque": "La presbiacusia es la pérdida progresiva de audición ligada a la edad, que afecta primero a las frecuencias altas (sonidos agudos).",
+   "descartes": {
+    "b": "Los graves se conservan más tiempo; se pierden antes los agudos.",
+    "c": "Eso es la presbicia, que es del ojo.",
+    "d": "«-acusia» es audición, no olfato."
+   },
+   "truco": "Presbi-acusia, acústica: oído y agudos."
+  },
+  {
+   "id": "t27-p007",
+   "huella": null,
+   "porque": "Con la edad disminuye la sensación de sed, así que el anciano se deshidrata con facilidad. Hay que ofrecerle líquidos con regularidad, salvo restricción indicada.",
+   "descartes": {
+    "b": "La sed no avisa igual: está disminuida.",
+    "c": "Puede necesitar agua sin sentir sed.",
+    "d": "Si se espera a que los pida, puede deshidratarse."
+   },
+   "truco": "En el mayor, la sed llega tarde: ofrece antes de que pida."
+  },
+  {
+   "id": "t27-p008",
+   "huella": null,
+   "porque": "Con el envejecimiento baja la respuesta inmunitaria: el anciano tiene más infecciones y más graves.",
+   "descartes": {
+    "b": "La recuperación es más lenta: hay menos reserva.",
+    "c": "La talla disminuye y los huesos pierden densidad.",
+    "d": "La termorregulación empeora: más riesgo de hipotermia y de golpe de calor."
+   },
+   "truco": "Más años, menos reserva: se adapta, se recupera y se defiende peor."
+  },
+  {
+   "id": "t27-p009",
+   "huella": null,
+   "porque": "La artrosis es degenerativa: da dolor mecánico (empeora con el uso y mejora con el reposo) y una rigidez matutina breve, de minutos.",
+   "descartes": {
+    "b": "Eso describe la artritis reumatoide, que es inflamatoria.",
+    "c": "Dolor que mejora con la actividad y rigidez larga son propios de la artritis inflamatoria.",
+    "d": "Eso es la osteoporosis, que afecta al hueso."
+   },
+   "truco": "Artrosis, duele al usarla. Artritis, duele y está rígida al levantarse."
+  },
+  {
+   "id": "t27-p010",
+   "huella": null,
+   "porque": "La osteoporosis es una pérdida de masa ósea que no da síntomas hasta que aparece una fractura. Por eso se la llama «enfermedad silenciosa».",
+   "descartes": {
+    "b": "La degeneración del cartílago articular es la artrosis.",
+    "c": "No duele mientras se pierde hueso: el dolor llega con la fractura.",
+    "d": "La infección del hueso es la osteomielitis."
+   },
+   "truco": "Silenciosa = no avisa. Habla por primera vez con una fractura."
+  },
+  {
+   "id": "t27-p011",
+   "huella": null,
+   "porque": "La artrosis es una enfermedad degenerativa del cartílago articular. Es muy frecuente en mayores, pero es una enfermedad: tiene tratamiento y cuidados que alivian el dolor y conservan la movilidad.",
+   "descartes": {
+    "b": "Frecuente no es normal: es una enfermedad del aparato locomotor.",
+    "c": "La artrosis duele. La «enfermedad silenciosa» es la osteoporosis.",
+    "d": "La artritis reumatoide es inflamatoria y autoinmune; la artrosis es degenerativa."
+   },
+   "truco": "Que sea frecuente en mayores no la hace normal."
+  },
+  {
+   "id": "t27-p012",
+   "huella": null,
+   "porque": "La alteración de la marcha es un signo: dice que algo pasa, pero puede deberse a artrosis, problemas neurológicos, de vista o a fármacos. Se comunica a enfermería, también porque aumenta el riesgo de caídas.",
+   "descartes": {
+    "b": "No es una enfermedad concreta, sino un signo.",
+    "c": "Un cambio en la marcha no se da por normal: se comunica.",
+    "d": "La artrosis es una de sus posibles causas, no lo mismo."
+   },
+   "truco": "Enfermedad, el porqué. Marcha alterada, lo que se ve."
+  },
+  {
+   "id": "t27-p013",
+   "huella": null,
+   "porque": "La enfermedad de Perthes es una necrosis de la cabeza del fémur que aparece en niños. Es rara en el anciano.",
+   "descartes": {
+    "b": "Es de la infancia, no de la vejez.",
+    "c": "La fractura de cadera del anciano no tiene ese nombre.",
+    "d": "La artrosis de cadera se llama coxartrosis."
+   },
+   "truco": "Perthes, cadera de niño."
+  },
+  {
+   "id": "t27-p014",
+   "huella": null,
+   "porque": "Los factores extrínsecos son los del entorno: alfombras sueltas, suelos mojados, mala iluminación, calzado inadecuado, escaleras sin barandilla.",
+   "descartes": {
+    "b": "La vista es de la persona: factor intrínseco.",
+    "c": "El equilibrio es de la persona: factor intrínseco.",
+    "d": "La tensión es de la persona: factor intrínseco."
+   },
+   "truco": "In-trínseco, dentro de la persona; ex-trínseco, fuera, en la casa."
+  },
+  {
+   "id": "t27-p015",
+   "huella": null,
+   "porque": "Las caídas en el anciano son multifactoriales: se suman cambios de la edad, enfermedades, fármacos y factores del entorno.",
+   "descartes": {
+    "b": "Pocas veces hay un solo factor; suelen sumarse varios.",
+    "c": "Aunque no haya lesión, puede aparecer el síndrome postcaída: miedo a caer e inmovilidad.",
+    "d": "El entorno cuenta: alfombras, suelos o luz son factores extrínsecos."
+   },
+   "truco": "Caída = cuerpo + entorno. Y sin herida no es sin daño."
+  },
+  {
+   "id": "t27-p016",
+   "huella": null,
+   "porque": "La inmovilidad enlentece el tránsito intestinal: estreñimiento, que puede llegar a impactación fecal. También favorece la anorexia.",
+   "descartes": {
+    "b": "La atrofia muscular es del aparato locomotor.",
+    "c": "La depresión es una complicación psicológica.",
+    "d": "La inmovilidad afecta a casi todos los aparatos, también al digestivo."
+   },
+   "truco": "Si se para el cuerpo, se para el intestino."
+  },
+  {
+   "id": "t27-p017",
+   "huella": null,
+   "porque": "La inmovilidad aísla: menos contactos, soledad, depresión y ansiedad. Son efectos psicológicos que también se cuidan.",
+   "descartes": {
+    "b": "Las úlceras por presión son una complicación de la piel.",
+    "c": "El estreñimiento es una complicación digestiva.",
+    "d": "La inmovilidad tiene también efectos psicológicos."
+   },
+   "truco": "Inmóvil por fuera, solo por dentro."
+  },
+  {
+   "id": "t27-p018",
+   "huella": null,
+   "porque": "Tras días en cama, la tensión tarda en ajustarse al ponerse de pie. Se le levanta por fases: incorporar, sentar al borde de la cama con los pies apoyados unos minutos y poner de pie con ayuda.",
+   "descartes": {
+    "b": "Pasar de tumbado a de pie sin pausa favorece el mareo y la caída.",
+    "c": "El reposo prolongado causa más complicaciones; se levanta en cuanto lo permita el plan de cuidados.",
+    "d": "Al levantarse deprisa, la sangre baja a las piernas, no a la cabeza."
+   },
+   "truco": "Tumbado, sentado, de pie: nunca dos pasos de golpe."
+  },
+  {
+   "id": "t27-p019",
+   "huella": null,
+   "porque": "El hueso necesita carga y movimiento. La inmovilidad produce o acelera la osteoporosis por desuso.",
+   "descartes": {
+    "b": "La edad influye, pero la inmovilidad acelera la pérdida.",
+    "c": "Es al revés: sin carga, el hueso se debilita.",
+    "d": "Afecta también al hueso, al intestino, al pulmón, al ánimo y a otros aparatos."
+   },
+   "truco": "Hueso sin carga, hueso que se vacía."
+  },
+  {
+   "id": "t27-p020",
+   "huella": null,
+   "porque": "Se recomienda la vacuna antigripal cada año, una hidratación suficiente para fluidificar secreciones y actividad física regular para mejorar la ventilación.",
+   "descartes": {
+    "b": "La vacuna de la gripe se pone cada año.",
+    "c": "El reposo empeora la ventilación; se recomienda actividad regular.",
+    "d": "Los líquidos y el ejercicio también protegen el aparato respiratorio."
+   },
+   "truco": "Respirar bien en la vejez: moverse, beber y vacunarse."
+  },
+  {
+   "id": "t27-p021",
+   "huella": null,
+   "porque": "La actividad física regular, moderada y adaptada mantiene la fuerza, el equilibrio, la masa ósea y la función respiratoria, y reduce las caídas.",
+   "descartes": {
+    "b": "Aporta beneficios a cualquier edad.",
+    "c": "Se adapta a la enfermedad; no se suprime por tenerla.",
+    "d": "La vacuna y la dieta no sustituyen al ejercicio: las medidas se suman."
+   },
+   "truco": "Mejor poco cada día que mucho de vez en cuando."
+  },
+  {
+   "id": "t27-p022",
+   "huella": null,
+   "porque": "El virus de la gripe cambia cada temporada y la vacuna se actualiza. Por eso se recomienda cada año a las personas mayores.",
+   "descartes": {
+    "b": "La protección dura una temporada.",
+    "c": "Se suma a las demás medidas, no las sustituye.",
+    "d": "No es una dosis de recuerdo: es anual."
+   },
+   "truco": "Gripe nueva cada otoño, vacuna nueva cada otoño."
+  },
+  {
+   "id": "t27-p023",
+   "huella": null,
+   "porque": "El índice de Barthel mide la dependencia en las actividades básicas: comer, lavarse, vestirse, arreglarse, continencia, retrete, traslados, deambulación y escaleras.",
+   "descartes": {
+    "b": "Las instrumentales se valoran con la escala de Lawton y Brody.",
+    "c": "La sobrecarga del cuidador se valora con la escala de Zarit.",
+    "d": "El riesgo de úlceras se valora con escalas como Norton o Braden."
+   },
+   "truco": "Barthel, básicas (cuerpo). Lawton, instrumentales (casa y calle)."
+  },
+  {
+   "id": "t27-p024",
+   "huella": null,
+   "porque": "La escala de Zarit la responde la persona cuidadora y mide su sobrecarga. Ayuda a detectar el síndrome del cuidador.",
+   "descartes": {
+    "b": "La dependencia en actividades básicas se mide con Barthel.",
+    "c": "El deterioro cognitivo se valora con pruebas como Pfeiffer o el miniexamen cognoscitivo.",
+    "d": "El riesgo de caídas tiene otras escalas; Zarit no mira al anciano."
+   },
+   "truco": "Zarit es la única que se pregunta al que cuida."
+  },
+  {
+   "id": "t27-p025",
+   "huella": null,
+   "porque": "Para prevenir la sobrecarga, la persona cuidadora necesita información y formación para cuidar, recursos de respiro (centro de día, estancias temporales), ayuda a domicilio y grupos de ayuda mutua.",
+   "descartes": {
+    "b": "Cuidar sola sin apoyos lleva a la sobrecarga.",
+    "c": "Hacerlo todo por el anciano aumenta su dependencia y la carga del cuidador.",
+    "d": "Mantener su vida propia protege a la persona cuidadora."
+   },
+   "truco": "Para cuidar, hay que cuidarse."
+  },
+  {
+   "id": "t27-p026",
+   "huella": null,
+   "porque": "La demencia es un síndrome adquirido de deterioro de varias funciones cognitivas que interfiere en la vida diaria. La edad es su principal factor de riesgo, pero no es parte del envejecimiento normal.",
+   "descartes": {
+    "b": "Hay muchas personas muy mayores sin demencia: no es lo normal.",
+    "c": "La causa más frecuente es la enfermedad de Alzheimer.",
+    "d": "Eso describe el síndrome confusional agudo; la demencia empieza de forma lenta."
+   },
+   "truco": "La edad es el riesgo, no la causa."
+  },
+  {
+   "id": "t27-p027",
+   "huella": null,
+   "porque": "El Alzheimer empieza por la memoria reciente: cuesta retener hechos nuevos, mientras los recuerdos antiguos se conservan hasta fases más avanzadas.",
+   "descartes": {
+    "b": "Es al revés: la memoria antigua se conserva más tiempo.",
+    "c": "La conciencia se conserva al principio; su alteración sugiere un síndrome confusional agudo.",
+    "d": "El temblor de reposo es típico del Parkinson, no del inicio del Alzheimer."
+   },
+   "truco": "El Alzheimer borra de lo último a lo primero."
+  },
+  {
+   "id": "t27-p028",
+   "huella": null,
+   "porque": "Con la persona con demencia se habla de frente, con calma, frases cortas y una indicación cada vez. Se evita discutir y se cuenta con ella en lo que pueda participar.",
+   "descartes": {
+    "b": "Discutir y corregir sin parar aumenta la ansiedad y la agitación.",
+    "c": "Varias indicaciones a la vez la confunden: una cada vez.",
+    "d": "Se le habla a ella y se fomenta su participación y autonomía en lo que pueda."
+   },
+   "truco": "Corto, calmado, de una en una. Reconducir, no discutir."
+  }
+ ]
+}

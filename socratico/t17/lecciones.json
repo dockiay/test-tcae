@@ -1,0 +1,312 @@
+{
+ "lecciones": [
+  {
+   "id": "t17-p001",
+   "huella": null,
+   "porque": "Virginia Henderson describe 14 necesidades básicas; una de ellas es mantener la higiene corporal y la integridad de la piel.",
+   "descartes": {
+    "b": "Orem es la autora del déficit de autocuidado, no de las 14 necesidades.",
+    "c": "Peplau trabaja la relación interpersonal enfermera-paciente.",
+    "d": "Watson es la autora de la teoría del cuidado humano."
+   },
+   "truco": "Henderson = 14 necesidades."
+  },
+  {
+   "id": "t17-p002",
+   "huella": null,
+   "porque": "Los beneficios psicológicos tienen que ver con cómo se siente la persona: bienestar, autoestima, imagen de sí misma y relación con el equipo.",
+   "descartes": {
+    "b": "Quitar sudor y células muertas es un beneficio físico.",
+    "c": "Activar la circulación es un beneficio físico.",
+    "d": "Prevenir infecciones de la piel es un beneficio físico."
+   },
+   "truco": "Físico, lo que gana la piel; psicológico, lo que gana la persona."
+  },
+  {
+   "id": "t17-p003",
+   "huella": null,
+   "porque": "El aseo es el momento en que se ve toda la piel. Observarla para detectar a tiempo enrojecimientos, lesiones o úlceras es uno de sus objetivos, y lo que no es normal se comunica a la enfermera.",
+   "descartes": {
+    "b": "La valoración es de enfermería, pero la detección precoz empieza en el aseo.",
+    "c": "Además de la limpieza, se buscan signos de lesión.",
+    "d": "El tratamiento lo decide enfermería; la TCAE observa, comunica y registra."
+   },
+   "truco": "Lavar es también mirar."
+  },
+  {
+   "id": "t17-p004",
+   "huella": null,
+   "porque": "La humedad mantenida de la orina y los pliegues reblandece la piel y la hace frágil: es la maceración. Se previene con cambios frecuentes y secando bien.",
+   "descartes": {
+    "b": "La sequedad da piel áspera y agrietada, no blanda y blanquecina.",
+    "c": "El masaje suave no endurece la piel.",
+    "d": "Es humedad de más, no buena hidratación: hay que secar y proteger."
+   },
+   "truco": "Macerar = dejar en remojo."
+  },
+  {
+   "id": "t17-p005",
+   "huella": null,
+   "porque": "El aseo va de las zonas más limpias a las más sucias para no llevar microorganismos a zonas limpias: cara, cuello y orejas, extremidades superiores, tórax y abdomen, extremidades inferiores, espalda y nalgas, y genitales al final.",
+   "descartes": {
+    "b": "Empezar por lo más sucio contaminaría todo lo que se lava después.",
+    "c": "Los pies están más sucios que la cara: así se llevaría su suciedad a la cara.",
+    "d": "El orden no lo marca el reloj, sino lo limpia o sucia que está cada zona."
+   },
+   "truco": "Como cae el agua de la ducha, y los genitales al final."
+  },
+  {
+   "id": "t17-p006",
+   "huella": null,
+   "porque": "El agua usada lleva suciedad y gérmenes aunque no se vea turbia, y además se enfría. Se cambia cuantas veces haga falta y siempre antes de lavar los genitales.",
+   "descartes": {
+    "b": "Al terminar ya se habría usado agua sucia en zonas limpias.",
+    "c": "Mantener el calor no justifica lavar con agua contaminada; se cambia por agua templada.",
+    "d": "Es una decisión técnica de la TCAE, no depende de que lo pida el paciente."
+   },
+   "truco": "Agua nueva para los genitales."
+  },
+  {
+   "id": "t17-p007",
+   "huella": null,
+   "porque": "Cada zona se enjabona, se aclara para no dejar restos de jabón y se seca enseguida, sin frotar, insistiendo en pliegues y entre los dedos para evitar la maceración.",
+   "descartes": {
+    "b": "Al aire el paciente se enfría y los pliegues quedan húmedos.",
+    "c": "Mientras se lava el resto, las zonas mojadas enfrían y se maceran.",
+    "d": "Frotar fuerte irrita la piel, y el jabón sin aclarar la reseca."
+   },
+   "truco": "Enjabonar, aclarar, secar. Zona a zona."
+  },
+  {
+   "id": "t17-p008",
+   "huella": null,
+   "porque": "La piel mojada y descubierta pierde calor. Se destapa solo la zona que se lava y se tapa al secarla; así se evita el enfriamiento y se preserva la intimidad.",
+   "descartes": {
+    "b": "Destapado entero se enfría y queda expuesto.",
+    "c": "La piel húmeda pierde calor también en la cama.",
+    "d": "La calefacción ayuda, pero no sustituye a tapar ni protege la intimidad."
+   },
+   "truco": "Destapa, lava, seca, tapa."
+  },
+  {
+   "id": "t17-p009",
+   "huella": null,
+   "porque": "La entremetida o sábana de arrastre sirve para desplazar al paciente sin arrastrar su piel, facilita el aseo y el cambio de ropa, y reduce el esfuerzo del personal.",
+   "descartes": {
+    "b": "Puede proteger algo la cama, pero no es su única función.",
+    "c": "Ahorra esfuerzo, pero también protege la piel del paciente al moverlo.",
+    "d": "Ayuda en el aseo, pero también a movilizar y a cambiar la ropa."
+   },
+   "truco": "Entremetida: mover, lavar y cambiar."
+  },
+  {
+   "id": "t17-p010",
+   "huella": null,
+   "porque": "Es la aplicación de la regla de limpio a sucio: la zona genital y anal es la más contaminada, por eso va la última y con agua limpia, para no llevar sus microorganismos a otras zonas.",
+   "descartes": {
+    "b": "Se usa agua nueva, no la que queda.",
+    "c": "El orden tiene un motivo de asepsia, no es costumbre.",
+    "d": "Al final el agua está más fría, no mejor; por eso se cambia."
+   },
+   "truco": "Lo sucio, al final, para que no viaje."
+  },
+  {
+   "id": "t17-p011",
+   "huella": null,
+   "porque": "El inconsciente no protege su vía aérea. Se le pone de lado o con la cabeza ladeada y se limpian dientes, encías y lengua con torundas humedecidas en solución bucal, sin meter agua abundante.",
+   "descartes": {
+    "b": "Boca arriba, el líquido puede pasar a la vía aérea.",
+    "c": "Necesita higiene bucal frecuente precisamente porque no come ni bebe.",
+    "d": "No puede escupir: el agua abundante puede aspirarse."
+   },
+   "truco": "Inconsciente: de lado y con torunda."
+  },
+  {
+   "id": "t17-p012",
+   "huella": null,
+   "porque": "Los ojos se limpian con gasas humedecidas en suero fisiológico, una distinta para cada ojo y cada pasada, con suavidad y sin jabón, para no llevar secreciones de un sitio a otro.",
+   "descartes": {
+    "b": "Tras la primera pasada la gasa ya lleva secreciones.",
+    "c": "El bastoncillo es rígido y puede lesionar el ojo.",
+    "d": "El jabón irrita los ojos: se usa jabón en todo el cuerpo salvo en ojos y cara."
+   },
+   "truco": "Una pasada, una gasa."
+  },
+  {
+   "id": "t17-p013",
+   "huella": null,
+   "porque": "Con el paciente en posición de Roser si no hay contraindicación, se protegen oídos y ojos, se lava con agua templada comprobada y champú, se aclara bien y se seca enseguida.",
+   "descartes": {
+    "b": "El agua fría enfría al paciente; se usa templada y comprobada.",
+    "c": "Sin champú no se elimina la grasa.",
+    "d": "El número de personas depende del estado y la colaboración del paciente."
+   },
+   "truco": "Templada, con champú y secado."
+  },
+  {
+   "id": "t17-p014",
+   "huella": null,
+   "porque": "Se lava de delante hacia atrás, de pubis a ano, con una parte limpia de la manopla o una gasa distinta en cada pasada. Así no se arrastran bacterias intestinales hacia la uretra y la vagina.",
+   "descartes": {
+    "b": "Llevaría bacterias del ano a la uretra.",
+    "c": "Los círculos mezclan la zona anal con la vulva.",
+    "d": "El aclarado no deshace el arrastre de bacterias hacia la uretra."
+   },
+   "truco": "De delante hacia atrás, siempre."
+  },
+  {
+   "id": "t17-p015",
+   "huella": null,
+   "porque": "Bajo el prepucio se acumulan secreciones: se retrae, se lavan glande y surco con agua y jabón, se secan y se vuelve a colocar el prepucio en su sitio para evitar una parafimosis.",
+   "descartes": {
+    "b": "Sin retraerlo quedan secreciones en el glande.",
+    "c": "Retraído puede comprimir el glande: parafimosis.",
+    "d": "La higiene genital se hace con agua y jabón, no con antiséptico."
+   },
+   "truco": "Retraer, lavar, secar y volver a cubrir."
+  },
+  {
+   "id": "t17-p016",
+   "huella": null,
+   "porque": "Las uñas de los pies se cortan rectas para evitar que se encarnen. En el diabético no se cortan sin indicación, se evitan los remojos largos y se seca muy bien entre los dedos.",
+   "descartes": {
+    "b": "Redondeadas, los bordes se clavan al crecer.",
+    "c": "Cortas y en pico favorecen la uña encarnada.",
+    "d": "El remojo largo macera la piel y la humedad entre los dedos favorece hongos."
+   },
+   "truco": "Manos en curva, pies en recta."
+  },
+  {
+   "id": "t17-p017",
+   "huella": null,
+   "porque": "Estomatitis es la inflamación de la mucosa bucal. Las demás nombran otra parte o problema de la boca.",
+   "descartes": {
+    "b": "Gingivitis es la inflamación de las encías.",
+    "c": "Glositis es la inflamación de la lengua.",
+    "d": "Xerostomía es la sequedad de boca."
+   },
+   "truco": "Estoma, boca; gingi, encía; glosa, lengua; xero, seco."
+  },
+  {
+   "id": "t17-p018",
+   "huella": null,
+   "porque": "La prótesis se retira, se cepilla fuera de la boca y se guarda en un recipiente con agua, tapado e identificado. Así se limpia entera, no se deforma y no se pierde.",
+   "descartes": {
+    "b": "Puesta no se limpia su cara interna ni las encías.",
+    "c": "Envuelta en papel se tira por error con facilidad.",
+    "d": "En seco se deforma."
+   },
+   "truco": "Fuera, cepillada y en agua con nombre."
+  },
+  {
+   "id": "t17-p019",
+   "huella": null,
+   "porque": "El recién nacido puede ahogarse con muy poca agua: el material se prepara antes y no se le suelta. El baño es breve, de unos cinco minutos, con jabón específico y esponja de uso exclusivo.",
+   "descartes": {
+    "b": "Unos segundos y poca agua bastan para un accidente.",
+    "c": "Se enfría con facilidad: el baño no debe exceder de unos cinco minutos.",
+    "d": "Su piel es delicada y la esponja compartida transmite infecciones."
+   },
+   "truco": "Primero el material; luego el bebé, y no se suelta."
+  },
+  {
+   "id": "t17-p020",
+   "huella": null,
+   "porque": "El agua debe estar cerca de la temperatura corporal, unos 36-37 °C, comprobada con termómetro de baño o con el codo antes de meter al bebé.",
+   "descartes": {
+    "b": "La mano tolera más calor que la piel del bebé; a esa temperatura puede quemarse.",
+    "c": "Si se comprueba metiéndole, el daño ya está hecho.",
+    "d": "A esa temperatura se enfría."
+   },
+   "truco": "Agua a 37: la del cuerpo. Se prueba con el codo."
+  },
+  {
+   "id": "t17-p021",
+   "huella": null,
+   "porque": "El cordón cae al secarse. Se mantiene limpio y seco, se vigila si huele, enrojece o supura, y el pañal se dobla por debajo para que no se moje con la orina.",
+   "descartes": {
+    "b": "La humedad retrasa la caída y favorece la infección.",
+    "c": "Mojado no cae antes: se retrasa y se puede infectar.",
+    "d": "Bajo el pañal se moja con la orina."
+   },
+   "truco": "Cordón: limpio, seco y al aire."
+  },
+  {
+   "id": "t17-p022",
+   "huella": null,
+   "porque": "Se limpia el pabellón y la entrada del conducto con una gasa o la toalla. Introducir algo empuja la cera hacia dentro y puede dañar el tímpano.",
+   "descartes": {
+    "b": "El bastoncillo dentro del conducto empuja la cera y puede lesionar.",
+    "c": "El agua dentro del conducto no se introduce: se seca bien la oreja.",
+    "d": "Cualquier introducción del bastoncillo empuja la cera hacia dentro."
+   },
+   "truco": "Del oído, solo lo que se ve."
+  },
+  {
+   "id": "t17-p023",
+   "huella": null,
+   "porque": "Higiene parcial es la de una zona concreta (boca, ojos, cabello, genitales, pies). Ducha, bañera y aseo completo en cama son higiene general porque abarcan todo el cuerpo.",
+   "descartes": {
+    "b": "Se lava todo el cuerpo: es general, aunque la haga el paciente.",
+    "c": "Abarca todo el cuerpo: general.",
+    "d": "Completo es todo el cuerpo: general, aunque sea en la cama."
+   },
+   "truco": "General = todo. Parcial = una parte."
+  },
+  {
+   "id": "t17-p024",
+   "huella": null,
+   "porque": "Se prefiere la ducha con silla y suelo antideslizante, con la temperatura del agua comprobada antes, el timbre al alcance y la puerta cerrada sin pestillo. En la bañera, el baño no se alarga y se vacía antes de salir.",
+   "descartes": {
+    "b": "La bañera tiene más riesgo de caída, y el baño largo y caliente puede producir lipotimia.",
+    "c": "Con pestillo no se puede entrar si se marea o se cae.",
+    "d": "Se vacía antes de salir para reducir resbalones y mareos."
+   },
+   "truco": "Ducha con silla, timbre a mano, sin pestillo."
+  },
+  {
+   "id": "t17-p025",
+   "huella": null,
+   "porque": "Se fomenta que haga lo que puede y se le ayuda en lo demás, tapando lo que no se lava, con la puerta cerrada y biombo o cortina.",
+   "descartes": {
+    "b": "Hacerlo todo por ella le resta autonomía y autoestima.",
+    "c": "La prisa no tapa nada y hace el aseo más brusco.",
+    "d": "La puerta se cierra; la ayuda se pide con el timbre."
+   },
+   "truco": "Suplir, no sustituir; tapar, no correr."
+  },
+  {
+   "id": "t17-p026",
+   "huella": null,
+   "porque": "Antes de empezar se informa al paciente y se colocan las barreras: cortina o biombo y puerta cerrada. Durante el aseo se tapa lo que no se lava.",
+   "descartes": {
+    "b": "Estar ingresado no quita el pudor; hay que informar y proteger.",
+    "c": "Sacar visitas no basta si la puerta queda abierta.",
+    "d": "La prisa no sustituye al biombo."
+   },
+   "truco": "Explicar, biombo, puerta."
+  },
+  {
+   "id": "t17-p027",
+   "huella": null,
+   "porque": "La actividad se registra siempre y después de hacerla: qué higiene, a qué hora, cómo estaba la piel, qué incidencias hubo y cómo colaboró el paciente.",
+   "descartes": {
+    "b": "Lo que no se registra no consta como hecho, aunque todo fuera bien.",
+    "c": "Se registra después; si no se llega a hacer, el registro sería falso.",
+    "d": "La TCAE registra las actividades que realiza."
+   },
+   "truco": "Lo que no se escribe, no se hizo."
+  },
+  {
+   "id": "t17-p028",
+   "huella": null,
+   "porque": "Un enrojecimiento que no blanquea es un signo de alarma de úlcera por presión. Se comunica de inmediato a la enfermera, se registra y se evita el apoyo, sin masajear la zona.",
+   "descartes": {
+    "b": "Esperar retrasa la actuación; hay que avisar ya.",
+    "c": "Sobre una zona enrojecida no se masajea: aumenta el daño.",
+    "d": "Cada profesional registra lo que ve y hace él mismo."
+   },
+   "truco": "Ver, avisar y anotar."
+  }
+ ]
+}

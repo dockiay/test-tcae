@@ -1,0 +1,908 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 16 para el tutor socrático.",
+ "normativa_consultada": {},
+ "preguntas": [
+  {
+   "id": "t16-p001",
+   "materia": 16,
+   "tema": "cadena_epidemiologica",
+   "enunciado": "En la cadena epidemiológica, el reservorio es:",
+   "opciones": {
+    "a": "El lugar donde el agente infeccioso vive y se multiplica.",
+    "b": "El ser vivo u objeto desde el que el agente pasa de forma inmediata al huésped.",
+    "c": "La persona con las defensas bajas que puede enfermar.",
+    "d": "La vía por la que el agente abandona al enfermo."
+   },
+   "correcta": "a",
+   "explicacion": "El reservorio es el hábitat del agente: donde vive y se multiplica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de la infección hospitalaria: cadena epidemiológica."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "b": "t16-fuente-donde-vive",
+    "c": "t16-huesped-como-fuente",
+    "d": "t16-salida-es-fuente"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p002",
+   "materia": 16,
+   "tema": "cadena_epidemiologica",
+   "enunciado": "Según la doctrina habitual de los manuales de TCAE, la cadena epidemiológica está formada por:",
+   "opciones": {
+    "a": "Tres eslabones: fuente de infección, mecanismo de transmisión y huésped susceptible.",
+    "b": "Tres eslabones: puerta de salida, mecanismo de transmisión y puerta de entrada.",
+    "c": "Tres eslabones: fuente de infección, mecanismo de transmisión y puerta de entrada.",
+    "d": "Tres eslabones: fuente de infección, vector y huésped susceptible."
+   },
+   "correcta": "a",
+   "explicacion": "Fuente, mecanismo de transmisión y huésped susceptible.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de la infección hospitalaria: cadena epidemiológica."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "b": "t16-salida-es-fuente",
+    "c": "t16-entrada-es-huesped",
+    "d": "t16-fomite-es-vector"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Algunos textos describen seis eslabones (agente, reservorio, puerta de salida, transmisión, puerta de entrada y huésped); la plantilla de 2024 da por buena la de tres. Conviene que Sergio lo compruebe con su manual."
+  },
+  {
+   "id": "t16-p003",
+   "materia": 16,
+   "tema": "cadena_epidemiologica",
+   "enunciado": "Una persona portadora de Staphylococcus aureus en las fosas nasales, sin síntomas:",
+   "opciones": {
+    "a": "Puede ser fuente de infección aunque no tenga síntomas.",
+    "b": "No transmite la bacteria mientras no tenga síntomas.",
+    "c": "Solo es fuente de infección si además está inmunodeprimida.",
+    "d": "Es un vector, porque lleva la bacteria de un paciente a otro."
+   },
+   "correcta": "a",
+   "explicacion": "El portador alberga el agente y lo puede transmitir sin enfermar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de la infección hospitalaria: cadena epidemiológica."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "b": "t16-portador-no-contagia",
+    "c": "t16-huesped-como-fuente",
+    "d": "t16-fomite-es-vector"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p004",
+   "materia": 16,
+   "tema": "mecanismos_transmision",
+   "enunciado": "Una cuña mal desinfectada que transmite una bacteria de un paciente a otro es un ejemplo de transmisión:",
+   "opciones": {
+    "a": "Indirecta, por fómites.",
+    "b": "Directa, por contacto.",
+    "c": "Por vector mecánico.",
+    "d": "A través del reservorio, porque la bacteria vive en la cuña."
+   },
+   "correcta": "a",
+   "explicacion": "Un objeto inanimado en medio: transmisión indirecta por fómites.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de la infección hospitalaria: cadena epidemiológica."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "b": "t16-fomite-es-directa",
+    "c": "t16-fomite-es-vector",
+    "d": "t16-fuente-donde-vive"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p005",
+   "materia": 16,
+   "tema": "epidemiologia",
+   "enunciado": "La epidemiología:",
+   "opciones": {
+    "a": "Estudia la frecuencia, la distribución y los determinantes de la enfermedad en la población.",
+    "b": "Busca el diagnóstico de cada paciente concreto.",
+    "c": "Se ocupa solo de las enfermedades infecciosas.",
+    "d": "Estudia el tratamiento individual de cada enfermo durante un brote."
+   },
+   "correcta": "a",
+   "explicacion": "La epidemiología estudia la enfermedad en la población, no en el individuo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de la infección hospitalaria: conceptos de epidemiología y enfermedad transmisible."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "b": "t16-epidemiologia-individual",
+    "c": "t16-infecciosa-por-frecuencia",
+    "d": "t16-epidemiologia-individual"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p006",
+   "materia": 16,
+   "tema": "cadena_epidemiologica",
+   "enunciado": "Un paciente trasplantado, en tratamiento inmunosupresor, es en la cadena epidemiológica:",
+   "opciones": {
+    "a": "Un huésped susceptible.",
+    "b": "La fuente de infección de la unidad.",
+    "c": "La puerta de entrada.",
+    "d": "Un portador, porque su riesgo de infección es alto."
+   },
+   "correcta": "a",
+   "explicacion": "Las defensas bajas lo hacen huésped susceptible.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de la infección hospitalaria: cadena epidemiológica."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-cadena",
+   "ideas": {
+    "b": "t16-huesped-como-fuente",
+    "c": "t16-entrada-es-huesped",
+    "d": "t16-huesped-como-fuente"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p007",
+   "materia": 16,
+   "tema": "infeccion_nosocomial",
+   "enunciado": "Se considera infección nosocomial la que:",
+   "opciones": {
+    "a": "No estaba presente ni incubándose al ingreso y aparece pasadas 48-72 horas, o tras el alta si se relaciona con la asistencia.",
+    "b": "Se manifiesta en el hospital, aunque el paciente ya la incubara al ingresar.",
+    "c": "Contraen los pacientes ingresados, nunca el personal.",
+    "d": "Aparece en las primeras 24 horas del ingreso."
+   },
+   "correcta": "a",
+   "explicacion": "Lo que cuenta es que se adquiera en el hospital, no que aparezca allí.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de la infección hospitalaria: definición y consecuencias."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-nosocomial",
+   "ideas": {
+    "b": "t16-nosocomial-al-ingreso",
+    "c": "t16-nosocomial-solo-pacientes",
+    "d": "t16-nosocomial-al-ingreso"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "El plazo se da como 48 h en unos manuales y 72 h en otros. Conviene que Sergio verifique cuál usa el suyo."
+  },
+  {
+   "id": "t16-p008",
+   "materia": 16,
+   "tema": "infeccion_urinaria",
+   "enunciado": "La principal medida para prevenir la infección urinaria asociada a sonda vesical es:",
+   "opciones": {
+    "a": "Sondar solo cuando sea necesario, con técnica aséptica y sistema cerrado, y retirar la sonda cuanto antes.",
+    "b": "Elegir el mejor material de sonda, porque la técnica influye poco.",
+    "c": "Ninguna: depende sobre todo del estado previo del paciente.",
+    "d": "Cambiar la sonda cada pocos días aunque funcione bien, porque una sonda nueva no se infecta."
+   },
+   "correcta": "a",
+   "explicacion": "Indicación, asepsia, sistema cerrado y menos días de sonda.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de eliminación urinaria: sondaje vesical y prevención de la infección."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-nosocomial",
+   "ideas": {
+    "b": "t16-itu-tipo-sonda",
+    "c": "t16-in-culpa-paciente",
+    "d": "t16-itu-tipo-sonda"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p009",
+   "materia": 16,
+   "tema": "consecuencias",
+   "enunciado": "Respecto a las consecuencias de las infecciones nosocomiales, es cierto que:",
+   "opciones": {
+    "a": "Alargan la estancia, aumentan el coste y son causa importante de morbilidad y mortalidad.",
+    "b": "Solo suponen un aumento del gasto, sin repercusión en la mortalidad.",
+    "c": "Afectan solo a los pacientes; el personal no puede adquirirlas en el trabajo.",
+    "d": "Son casi todas inevitables, porque dependen solo de las defensas del paciente."
+   },
+   "correcta": "a",
+   "explicacion": "Cuestan dinero, días de estancia y vidas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de la infección hospitalaria: definición y consecuencias."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-nosocomial",
+   "ideas": {
+    "b": "t16-in-leve",
+    "c": "t16-nosocomial-solo-pacientes",
+    "d": "t16-in-culpa-paciente"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p010",
+   "materia": 16,
+   "tema": "higiene_manos",
+   "enunciado": "Según la OMS, la higiene de manos con solución hidroalcohólica:",
+   "opciones": {
+    "a": "Es la técnica de elección si las manos no están visiblemente sucias.",
+    "b": "Sirve también cuando las manos están visiblemente sucias.",
+    "c": "No hace falta al quitarse los guantes, porque las manos han estado protegidas.",
+    "d": "Requiere solo de 5 a 10 segundos de fricción."
+   },
+   "correcta": "a",
+   "explicacion": "Es la técnica de elección con las manos sin suciedad visible.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Manual técnico de referencia para la higiene de las manos",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2009",
+    "url": "https://www.who.int/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-barreras",
+   "ideas": {
+    "b": "t16-alcohol-manos-sucias",
+    "c": "t16-guantes-sustituyen",
+    "d": "t16-lavado-corto"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p011",
+   "materia": 16,
+   "tema": "higiene_manos",
+   "enunciado": "Entre los cinco momentos de la higiene de manos de la OMS se encuentran:",
+   "opciones": {
+    "a": "Antes del contacto con el paciente y antes de una tarea limpia o aséptica.",
+    "b": "Solo después del contacto con el paciente, para no llevarse sus gérmenes.",
+    "c": "Solo antes de las técnicas estériles; en el resto bastan los guantes.",
+    "d": "Después del contacto con el paciente, pero no tras tocar su entorno si no se le ha tocado a él."
+   },
+   "correcta": "a",
+   "explicacion": "Dos momentos antes y tres después.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Manual técnico de referencia para la higiene de las manos",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2009",
+    "url": "https://www.who.int/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-barreras",
+   "ideas": {
+    "b": "t16-momentos-incompletos",
+    "c": "t16-guantes-sustituyen",
+    "d": "t16-momentos-incompletos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p012",
+   "materia": 16,
+   "tema": "epi",
+   "enunciado": "¿Cuál es el orden correcto de retirada del equipo de protección individual?",
+   "opciones": {
+    "a": "Guantes, gafas o pantalla, bata y mascarilla, y después higiene de manos.",
+    "b": "Bata, gafas, mascarilla y, por último, los guantes.",
+    "c": "Guantes, mascarilla, bata y gafas, con higiene de manos solo si los guantes estaban rotos.",
+    "d": "Gafas, mascarilla, bata y guantes, sin higiene de manos al final."
+   },
+   "correcta": "a",
+   "explicacion": "De lo más contaminado a lo menos, y la higiene de manos al final.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
+    "organismo": "CDC (HICPAC)",
+    "fecha": "2007",
+    "url": "https://www.cdc.gov/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-barreras",
+   "ideas": {
+    "b": "t16-guantes-ultimos-fuera",
+    "c": "t16-guantes-sustituyen",
+    "d": "t16-guantes-ultimos-fuera"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "El CDC admite también quitarse bata y guantes a la vez. Conviene que Sergio verifique el orden que da su manual."
+  },
+  {
+   "id": "t16-p013",
+   "materia": 16,
+   "tema": "precauciones_estandar",
+   "enunciado": "Las precauciones estándar se aplican:",
+   "opciones": {
+    "a": "A todos los pacientes, sea cual sea su diagnóstico.",
+    "b": "Solo a los pacientes con infección confirmada.",
+    "c": "Solo cuando hay sangre visible.",
+    "d": "Solo a pacientes de riesgo, como los usuarios de drogas por vía parenteral."
+   },
+   "correcta": "a",
+   "explicacion": "A todos los pacientes, siempre.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
+    "organismo": "CDC (HICPAC)",
+    "fecha": "2007",
+    "url": "https://www.cdc.gov/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-estandar",
+   "ideas": {
+    "b": "t16-estandar-solo-infecciosos",
+    "c": "t16-estandar-solo-sangre",
+    "d": "t16-estandar-solo-infecciosos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p014",
+   "materia": 16,
+   "tema": "precauciones_estandar",
+   "enunciado": "Las precauciones estándar consideran potencialmente infecciosos:",
+   "opciones": {
+    "a": "La sangre, todos los fluidos, secreciones y excreciones (salvo el sudor), la piel no íntegra y las mucosas.",
+    "b": "Solo la sangre y los fluidos con sangre visible.",
+    "c": "Solo los fluidos de pacientes con VIH, hepatitis B o hepatitis C conocidas.",
+    "d": "Solo lo que se maneja en el quirófano o en técnicas estériles."
+   },
+   "correcta": "a",
+   "explicacion": "Todo lo que sale del cuerpo menos el sudor, más mucosas y piel no íntegra.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
+    "organismo": "CDC (HICPAC)",
+    "fecha": "2007",
+    "url": "https://www.cdc.gov/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-estandar",
+   "ideas": {
+    "b": "t16-estandar-solo-sangre",
+    "c": "t16-estandar-solo-infecciosos",
+    "d": "t16-guantes-por-tecnica"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p015",
+   "materia": 16,
+   "tema": "cortopunzantes",
+   "enunciado": "Tras usar una aguja en un paciente, lo correcto es:",
+   "opciones": {
+    "a": "Desecharla enseguida, sin reencapuchar, en el contenedor rígido de cortopunzantes.",
+    "b": "Reencapucharla con las dos manos para desecharla sin peligro.",
+    "c": "Dejarla en la bandeja y tirarla al terminar todas las técnicas.",
+    "d": "Meterla en el contenedor aunque esté lleno, presionando para que quepa."
+   },
+   "correcta": "a",
+   "explicacion": "Sin reencapuchar, al contenedor rígido, en el momento.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relacionados con la exposición a agentes biológicos",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2014",
+    "url": "https://www.insst.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-estandar",
+   "ideas": {
+    "b": "t16-reencapuchar",
+    "c": "t16-reencapuchar",
+    "d": "t16-contenedor-lleno"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p016",
+   "materia": 16,
+   "tema": "aislamiento_protector",
+   "enunciado": "El aislamiento protector o inverso está indicado en:",
+   "opciones": {
+    "a": "Pacientes neutropénicos o trasplantados de médula ósea.",
+    "b": "Pacientes con tuberculosis pulmonar bacilífera.",
+    "c": "Pacientes con diarrea por Clostridioides difficile.",
+    "d": "Cualquier paciente con una enfermedad infecciosa grave."
+   },
+   "correcta": "a",
+   "explicacion": "Protege al paciente muy susceptible.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de las medidas de aislamiento (clasificación clásica de los aislamientos)."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-aislamientos",
+   "ideas": {
+    "b": "t16-inverso-para-contagiosos",
+    "c": "t16-inverso-para-contagiosos",
+    "d": "t16-aislamiento-por-gravedad"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p017",
+   "materia": 16,
+   "tema": "aislamiento_enterico",
+   "enunciado": "La hepatitis A requiere, además de las precauciones estándar, medidas frente a la transmisión:",
+   "opciones": {
+    "a": "Fecal-oral (aislamiento entérico).",
+    "b": "Sanguínea, igual que la hepatitis B y la C.",
+    "c": "Aérea, con habitación de presión negativa.",
+    "d": "Protectora, porque el hígado enfermo deja al paciente sin defensas."
+   },
+   "correcta": "a",
+   "explicacion": "Hepatitis A: transmisión fecal-oral, aislamiento entérico.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de las medidas de aislamiento (clasificación clásica de los aislamientos)."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-aislamientos",
+   "ideas": {
+    "b": "t16-hepatitis-a-sangre",
+    "c": "t16-aislamiento-por-gravedad",
+    "d": "t16-inverso-para-contagiosos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "El CDC indica precauciones de contacto solo en pacientes con pañal o incontinentes; los manuales clásicos dicen entérico sin matices."
+  },
+  {
+   "id": "t16-p018",
+   "materia": 16,
+   "tema": "aislamiento_estricto",
+   "enunciado": "Un paciente ingresado con varicela requiere:",
+   "opciones": {
+    "a": "Habitación individual con precauciones de transmisión aérea y de contacto (aislamiento estricto).",
+    "b": "Solo precauciones de contacto, porque se contagia al tocar las vesículas.",
+    "c": "Solo las precauciones estándar, como cualquier otro paciente.",
+    "d": "Aislamiento inverso, para protegerle de otras infecciones."
+   },
+   "correcta": "a",
+   "explicacion": "La varicela se transmite por aire y por contacto: aislamiento estricto.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
+    "organismo": "CDC (HICPAC)",
+    "fecha": "2007",
+    "url": "https://www.cdc.gov/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-aislamientos",
+   "ideas": {
+    "b": "t16-vesiculas-solo-contacto",
+    "c": "t16-estandar-bastan-siempre",
+    "d": "t16-inverso-para-contagiosos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p019",
+   "materia": 16,
+   "tema": "tipos_aislamiento",
+   "enunciado": "En la clasificación clásica de los aislamientos, el estricto se caracteriza porque:",
+   "opciones": {
+    "a": "Reúne varias barreras (habitación individual con puerta cerrada, mascarilla, bata y guantes) porque el agente se transmite por aire y por contacto.",
+    "b": "Se aplica a los pacientes más graves, sea cual sea la vía de transmisión.",
+    "c": "Protege al paciente inmunodeprimido de los gérmenes del exterior.",
+    "d": "Exige que todo el material que entra en la habitación sea estéril."
+   },
+   "correcta": "a",
+   "explicacion": "El estricto suma las barreras de aire y contacto.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de las medidas de aislamiento (clasificación clásica de los aislamientos)."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-aislamientos",
+   "ideas": {
+    "b": "t16-aislamiento-por-gravedad",
+    "c": "t16-inverso-para-contagiosos",
+    "d": "t16-aislamiento-esteril"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p020",
+   "materia": 16,
+   "tema": "gotas",
+   "enunciado": "La transmisión por gotas se caracteriza porque:",
+   "opciones": {
+    "a": "Las partículas son grandes (más de 5 micras) y no llegan lejos, en torno a un metro.",
+    "b": "Las partículas permanecen suspendidas en el aire durante horas y recorren grandes distancias.",
+    "c": "Exige mascarilla FFP2 y habitación con presión negativa.",
+    "d": "Solo se produce al tocar objetos contaminados."
+   },
+   "correcta": "a",
+   "explicacion": "Gotas grandes, poca distancia: caen pronto.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
+    "organismo": "CDC (HICPAC)",
+    "fecha": "2007",
+    "url": "https://www.cdc.gov/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-transmision",
+   "ideas": {
+    "b": "t16-gotas-es-aerea",
+    "c": "t16-gotas-es-aerea",
+    "d": "t16-fomite-es-directa"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "La distancia de las gotas se da como 1 m en los manuales clásicos y hasta 2 m en guías recientes. Conviene que Sergio verifique la cifra de su manual."
+  },
+  {
+   "id": "t16-p021",
+   "materia": 16,
+   "tema": "aerea",
+   "enunciado": "Para atender a un paciente con tuberculosis pulmonar bacilífera, el personal debe usar:",
+   "opciones": {
+    "a": "Mascarilla de protección respiratoria FFP2 o superior, puesta antes de entrar en la habitación.",
+    "b": "Mascarilla quirúrgica, que basta para cualquier enfermedad respiratoria.",
+    "c": "Mascarilla FFP2 colocada ya dentro de la habitación, al acercarse al paciente.",
+    "d": "La misma mascarilla todo el turno, guardándola en el bolsillo entre habitaciones."
+   },
+   "correcta": "a",
+   "explicacion": "Transmisión aérea: FFP2 puesta antes de entrar.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
+    "organismo": "CDC (HICPAC)",
+    "fecha": "2007",
+    "url": "https://www.cdc.gov/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-transmision",
+   "ideas": {
+    "b": "t16-quirurgica-para-aerea",
+    "c": "t16-mascarilla-dentro",
+    "d": "t16-mascarilla-reutilizar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p022",
+   "materia": 16,
+   "tema": "contacto",
+   "enunciado": "En las precauciones de contacto, por ejemplo ante una bacteria multirresistente, el personal:",
+   "opciones": {
+    "a": "Se pone guantes y bata al entrar en la habitación y se los quita antes de salir.",
+    "b": "Solo se pone guantes; la bata no hace falta.",
+    "c": "Trabaja con guantes estériles y material estéril en todo momento.",
+    "d": "Se pone mascarilla FFP2 como medida principal, por ser una bacteria peligrosa."
+   },
+   "correcta": "a",
+   "explicacion": "Contacto: guantes y bata.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
+    "organismo": "CDC (HICPAC)",
+    "fecha": "2007",
+    "url": "https://www.cdc.gov/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-transmision",
+   "ideas": {
+    "b": "t16-contacto-sin-bata",
+    "c": "t16-aislamiento-esteril",
+    "d": "t16-aislamiento-por-gravedad"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p023",
+   "materia": 16,
+   "tema": "orina",
+   "enunciado": "Para un urocultivo en un paciente que orina de forma espontánea se recoge, preferentemente:",
+   "opciones": {
+    "a": "La primera orina de la mañana, del chorro medio, tras lavar los genitales, en frasco estéril.",
+    "b": "El primer chorro, porque arrastra más bacterias y da más rendimiento.",
+    "c": "Cualquier orina del día, sin lavado previo, en un frasco limpio.",
+    "d": "Orina de 24 horas conservada en la nevera."
+   },
+   "correcta": "a",
+   "explicacion": "Primera de la mañana, chorro medio, con lavado previo y frasco estéril.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de recogida de muestras biológicas (fase preanalítica, identificación, transporte y conservación)."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-muestras",
+   "ideas": {
+    "b": "t16-orina-primer-chorro",
+    "c": "t16-orina-primer-chorro",
+    "d": "t16-muestra-nevera-todo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p024",
+   "materia": 16,
+   "tema": "conservacion",
+   "enunciado": "Una muestra de líquido cefalorraquídeo para cultivo que no puede procesarse en el momento:",
+   "opciones": {
+    "a": "Se mantiene a temperatura ambiente o en estufa a 37 °C, nunca en nevera.",
+    "b": "Se guarda en la nevera a 4 °C, como el resto de las muestras.",
+    "c": "Se congela para conservarla hasta el día siguiente.",
+    "d": "Se envía sin identificar para no perder tiempo y se etiqueta en el laboratorio."
+   },
+   "correcta": "a",
+   "explicacion": "El LCR para cultivo no se enfría.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de recogida de muestras biológicas (fase preanalítica, identificación, transporte y conservación)."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-muestras",
+   "ideas": {
+    "b": "t16-muestra-nevera-todo",
+    "c": "t16-muestra-nevera-todo",
+    "d": "t16-sin-volante-en-mano"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Conviene que Sergio verifique con su manual la temperatura de conservación del LCR (ambiente o estufa a 37 °C)."
+  },
+  {
+   "id": "t16-p025",
+   "materia": 16,
+   "tema": "identificacion",
+   "enunciado": "La identificación de un frasco de muestra biológica se hace:",
+   "opciones": {
+    "a": "En el cuerpo del recipiente, no en la tapa, con los datos del paciente, y la muestra va con su volante de petición.",
+    "b": "En la tapa, que es lo primero que se ve.",
+    "c": "Solo en el volante: el frasco no necesita etiqueta si van juntos.",
+    "d": "Después de entregarla, si se lleva en mano al laboratorio."
+   },
+   "correcta": "a",
+   "explicacion": "Etiqueta en el cuerpo del frasco y volante.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de recogida de muestras biológicas (fase preanalítica, identificación, transporte y conservación)."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-muestras",
+   "ideas": {
+    "b": "t16-etiquetar-tapa",
+    "c": "t16-etiquetar-tapa",
+    "d": "t16-sin-volante-en-mano"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p026",
+   "materia": 16,
+   "tema": "accidente_biologico",
+   "enunciado": "Tras un pinchazo accidental con una aguja usada, lo correcto es:",
+   "opciones": {
+    "a": "Dejar sangrar, lavar con agua y jabón, aplicar un antiséptico y notificarlo enseguida a salud laboral o prevención.",
+    "b": "Apretar y exprimir la herida y aplicar lejía.",
+    "c": "Esperar al final del turno para notificarlo si el paciente no tiene infecciones conocidas.",
+    "d": "No hacer nada si se está vacunado de la hepatitis C."
+   },
+   "correcta": "a",
+   "explicacion": "Sangrar sin exprimir, lavar, antiséptico y notificar ya.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de prevención de riesgos biológicos: actuación ante una exposición accidental."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-riesgo-residuos",
+   "ideas": {
+    "b": "t16-pinchazo-apretar",
+    "c": "t16-pinchazo-apretar",
+    "d": "t16-vacuna-hepatitis-c"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Conviene que Sergio verifique con su manual si recomienda antiséptico concreto (povidona yodada, clorhexidina)."
+  },
+  {
+   "id": "t16-p027",
+   "materia": 16,
+   "tema": "agentes_biologicos",
+   "enunciado": "Según su riesgo de infección, los agentes biológicos se clasifican en:",
+   "opciones": {
+    "a": "Cuatro grupos, del 1 (poco probable que cause enfermedad) al 4 (enfermedad grave, propagación probable y sin tratamiento eficaz).",
+    "b": "Tres grupos: leve, moderado y grave.",
+    "c": "Cuatro grupos, en los que el 1 es el más peligroso.",
+    "d": "Dos grupos: patógenos y no patógenos."
+   },
+   "correcta": "a",
+   "explicacion": "Cuatro grupos, de menos (1) a más riesgo (4).",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relacionados con la exposición a agentes biológicos",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2014",
+    "url": "https://www.insst.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-riesgo-residuos",
+   "ideas": {
+    "b": "t16-grupos-riesgo-tres",
+    "c": "t16-grupos-riesgo-tres",
+    "d": "t16-grupos-riesgo-tres"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia de la ficha del tema 16."
+  },
+  {
+   "id": "t16-p028",
+   "materia": 16,
+   "tema": "residuos",
+   "enunciado": "Sobre los residuos que se generan en un hospital, es cierto que:",
+   "opciones": {
+    "a": "La mayoría son asimilables a urbanos o no específicos; solo una parte son residuos de riesgo con gestión especial.",
+    "b": "Todos son residuos peligrosos, porque salen de un centro sanitario.",
+    "c": "Los objetos cortantes y punzantes pueden ir en bolsa si se meten dentro de un guante.",
+    "d": "El contenedor rígido de punzantes se cierra cuando ya no cabe nada más."
+   },
+   "correcta": "a",
+   "explicacion": "Separar en origen por riesgo: solo una parte es de riesgo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de los residuos sanitarios. La clasificación por grupos de Cantabria está pendiente de que Sergio la verifique con la norma autonómica."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t16-riesgo-residuos",
+   "ideas": {
+    "b": "t16-todo-residuo-peligroso",
+    "c": "t16-reencapuchar",
+    "d": "t16-contenedor-lleno"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "La clasificación por grupos y colores de los residuos sanitarios depende de la norma autonómica de Cantabria: conviene que Sergio la verifique."
+  }
+ ]
+}

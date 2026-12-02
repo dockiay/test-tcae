@@ -1,0 +1,235 @@
+{
+ "lecciones": [
+  {
+   "id": "t14-p001",
+   "huella": null,
+   "porque": "El evento adverso es el incidente que causa daño al paciente, ligado a la asistencia y no a su enfermedad.",
+   "descartes": {
+    "b": "Un incidente sin daño no es un evento adverso.",
+    "c": "El daño de un evento adverso lo causa la asistencia, no la enfermedad.",
+    "d": "Un error que no llega al paciente es un casi error."
+   },
+   "truco": "Todo evento adverso es un incidente; no todo incidente es un evento adverso."
+  },
+  {
+   "id": "t14-p002",
+   "huella": null,
+   "porque": "El incidente que no llega al paciente es un casi error. Se notifica igualmente, porque muestra el fallo antes de que dañe.",
+   "descartes": {
+    "b": "No hubo daño: no es un evento adverso.",
+    "c": "No tiene que ver con la enfermedad.",
+    "d": "Un incidente no implica negligencia."
+   },
+   "truco": "Casi error: el fallo que no llegó."
+  },
+  {
+   "id": "t14-p003",
+   "huella": null,
+   "porque": "En el estudio ENEAS se consideró evitable alrededor del 43 % de los eventos adversos: muchos, pero no todos.",
+   "descartes": {
+    "b": "Hay eventos adversos que ocurren aunque todo se haga bien.",
+    "c": "Muchos se pueden prevenir con prácticas seguras.",
+    "d": "Se pueden evitar en todos los ámbitos: medicación, infecciones, caídas…"
+   },
+   "truco": "Evitable no es lo mismo que culpable."
+  },
+  {
+   "id": "t14-p004",
+   "huella": null,
+   "porque": "En ENEAS la primera causa fue la medicación, seguida de la infección nosocomial y los procedimientos.",
+   "descartes": {
+    "b": "Las caídas son frecuentes, pero no la primera causa.",
+    "c": "Las úlceras son frecuentes, pero no la primera causa.",
+    "d": "Los errores de identificación son graves, pero no los más frecuentes."
+   },
+   "truco": "Primero, los medicamentos."
+  },
+  {
+   "id": "t14-p005",
+   "huella": null,
+   "porque": "El SiNASP existe para aprender de los incidentes, evitar que se repitan y mejorar la organización.",
+   "descartes": {
+    "b": "Es un sistema no punitivo.",
+    "c": "Su objetivo es la seguridad, no el ahorro.",
+    "d": "No es un trámite: se analiza lo notificado para cambiar."
+   },
+   "truco": "SiNASP: notificar para aprender."
+  },
+  {
+   "id": "t14-p006",
+   "huella": null,
+   "porque": "Se notifican incidentes con daño y sin daño. Los casi errores enseñan sin que nadie sufra.",
+   "descartes": {
+    "b": "Los incidentes sin daño también se notifican.",
+    "c": "No hace falta un daño grave.",
+    "d": "Se notifican incidentes de cualquier tipo."
+   },
+   "truco": "Notifica también lo que casi pasa."
+  },
+  {
+   "id": "t14-p007",
+   "huella": null,
+   "porque": "La notificación es voluntaria y confidencial, con opción anónima, y no punitiva. El análisis busca fallos del sistema.",
+   "descartes": {
+    "b": "Es voluntaria y puede ser anónima.",
+    "c": "No es punitiva.",
+    "d": "Se buscan fallos del sistema, no culpables."
+   },
+   "truco": "Voluntario, confidencial y, si quieres, anónimo."
+  },
+  {
+   "id": "t14-p008",
+   "huella": null,
+   "porque": "SiNASP: Sistema de Notificación y Aprendizaje para la Seguridad del Paciente.",
+   "descartes": {
+    "b": "Es una enfermedad respiratoria.",
+    "c": "Son las actividades básicas de la vida diaria.",
+    "d": "Es el ciclo de mejora continua de Deming."
+   },
+   "truco": "SiNASP: Notificar y Aprender para la Seguridad del Paciente."
+  },
+  {
+   "id": "t14-p009",
+   "huella": null,
+   "porque": "La pulsera se pone al inicio de la asistencia y se mantiene durante todo el proceso.",
+   "descartes": {
+    "b": "Debe estar puesta antes de cualquier técnica, no ponerse para ella.",
+    "c": "Debe estar puesta antes de la medicación.",
+    "d": "La llevan todos los pacientes, no solo los desorientados."
+   },
+   "truco": "Primero la pulsera, después todo lo demás."
+  },
+  {
+   "id": "t14-p010",
+   "huella": null,
+   "porque": "Se usan al menos dos identificadores propios de la persona. Nunca la cama ni la habitación.",
+   "descartes": {
+    "b": "La cama cambia con los traslados.",
+    "c": "Un solo dato puede coincidir en dos pacientes.",
+    "d": "La habitación y el diagnóstico no identifican a la persona."
+   },
+   "truco": "Dos datos de la persona, nunca de la cama."
+  },
+  {
+   "id": "t14-p011",
+   "huella": null,
+   "porque": "Con una pregunta abierta el paciente da sus datos, que se contrastan con la pulsera y con la petición.",
+   "descartes": {
+    "b": "A una pregunta cerrada se puede responder «sí» sin serlo.",
+    "c": "El cartel de la cama no identifica a la persona.",
+    "d": "La identificación se repite antes de cada técnica."
+   },
+   "truco": "Que lo diga él; no se lo digas tú."
+  },
+  {
+   "id": "t14-p012",
+   "huella": null,
+   "porque": "El primer paso es identificar al paciente. Fármaco, dosis y vía se comprueban después.",
+   "descartes": {
+    "b": "Se comprueba, pero después de saber a quién se le da.",
+    "c": "Se comprueba después de identificar.",
+    "d": "Se comprueba después de identificar."
+   },
+   "truco": "Antes del qué, el quién."
+  },
+  {
+   "id": "t14-p013",
+   "huella": null,
+   "porque": "Es una estrategia del SNS, impulsada por el Ministerio de Sanidad con las comunidades autónomas.",
+   "descartes": {
+    "b": "Es común a todo el SNS.",
+    "c": "La OMS recomienda; no impone esta estrategia.",
+    "d": "No la impulsan los colegios profesionales."
+   },
+   "truco": "Estrategia del SNS: Ministerio y comunidades juntos."
+  },
+  {
+   "id": "t14-p014",
+   "huella": null,
+   "porque": "La participación de pacientes y ciudadanos es una de sus seis líneas.",
+   "descartes": {
+    "b": "La estrategia promueve una cultura no punitiva.",
+    "c": "La notificación es solo una parte de una de sus seis líneas.",
+    "d": "El gasto no es una línea de la estrategia."
+   },
+   "truco": "Seis líneas: cultura, prácticas, notificación, pacientes, investigación, internacional."
+  },
+  {
+   "id": "t14-p015",
+   "huella": null,
+   "porque": "La higiene de manos se hace en los cinco momentos de la OMS, y los guantes no la sustituyen.",
+   "descartes": {
+    "b": "Hay que hacerla antes de ponerse los guantes y después de quitárselos.",
+    "c": "Se hace en cada uno de los cinco momentos.",
+    "d": "También después del contacto con el paciente y con su entorno."
+   },
+   "truco": "Cinco momentos; los guantes no cuentan como lavado."
+  },
+  {
+   "id": "t14-p016",
+   "huella": null,
+   "porque": "La seguridad es tarea de todo el equipo. El TCAE identifica, aplica prácticas seguras y puede notificar.",
+   "descartes": {
+    "b": "La seguridad es de todos los profesionales.",
+    "c": "Cualquier profesional puede notificar.",
+    "d": "La cultura de seguridad asume que hay errores y aprende de ellos."
+   },
+   "truco": "Seguridad: cosa de todo el equipo."
+  },
+  {
+   "id": "t14-p017",
+   "huella": null,
+   "porque": "La calidad asistencial busca prestar los mejores servicios posibles, de forma eficaz y eficiente y con un sistema que la gestione.",
+   "descartes": {
+    "b": "La ineficacia no es calidad.",
+    "c": "La calidad se gestiona: se planifica, se mide y se mejora.",
+    "d": "La satisfacción del paciente es parte de la calidad."
+   },
+   "truco": "Calidad: lo mejor posible, y gestionado."
+  },
+  {
+   "id": "t14-p018",
+   "huella": null,
+   "porque": "Donabedian evalúa la calidad en estructura (medios), proceso (lo que se hace) y resultado (lo que se consigue).",
+   "descartes": {
+    "b": "Además de los resultados, mira la estructura y el proceso.",
+    "c": "Eso es un análisis económico, no el modelo de Donabedian.",
+    "d": "Eso es el ciclo PDCA de Deming."
+   },
+   "truco": "Donabedian: tener, hacer, conseguir."
+  },
+  {
+   "id": "t14-p019",
+   "huella": null,
+   "porque": "La eficiencia relaciona los resultados con los recursos. La eficacia es el resultado en condiciones ideales, y la efectividad, en condiciones reales.",
+   "descartes": {
+    "b": "Eficacia es el resultado en condiciones ideales.",
+    "c": "Efectividad es el resultado en condiciones reales.",
+    "d": "Accesibilidad es la facilidad para recibir la asistencia."
+   },
+   "truco": "Eficacia, ideal. Efectividad, real. Eficiencia, real y barato."
+  },
+  {
+   "id": "t14-p020",
+   "huella": null,
+   "porque": "El ciclo PDCA: planificar, hacer, verificar y actuar, y se repite.",
+   "descartes": {
+    "b": "Se empieza por planificar.",
+    "c": "Se empieza por planificar, no por hacer.",
+    "d": "Se empieza por planificar, no por verificar."
+   },
+   "truco": "PDCA: planifica, haz, verifica, actúa."
+  },
+  {
+   "id": "t14-p021",
+   "huella": null,
+   "porque": "El área de Calidad asistencial del SCS trabaja varias líneas: satisfacción y calidad percibida, continuidad asistencial, bioseguridad ambiental, mejora de la práctica clínica y seguridad del paciente.",
+   "descartes": {
+    "b": "La técnica es solo una de las dimensiones.",
+    "c": "Ahorrar en personal no es una línea de calidad.",
+    "d": "Las reclamaciones son una fuente de información, no la única línea."
+   },
+   "truco": "La calidad también la percibe el paciente."
+  }
+ ]
+}

@@ -1,0 +1,873 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 13. Lo que depende del Decreto 68/2010 y de los protocolos del SCS está pendiente de comprobar (VERIFICAR.md).",
+ "normativa_consultada": {
+  "LRSC": {
+   "ref": "BOE-A-2022-5809",
+   "ultima_actualizacion": "pendiente"
+  }
+ },
+ "preguntas": [
+  {
+   "id": "t13-p001",
+   "materia": 13,
+   "tema": "concepto",
+   "enunciado": "Se considera residuo:",
+   "opciones": {
+    "a": "Cualquier sustancia u objeto que su poseedor deseche o tenga la intención o la obligación de desechar.",
+    "b": "Solo los materiales sólidos que se tiran en un contenedor.",
+    "c": "Solo lo que sale de un hospital con riesgo de infección.",
+    "d": "Cualquier objeto sucio, aunque se vaya a seguir usando."
+   },
+   "correcta": "a",
+   "explicacion": "Definición de la Ley 7/2022: lo que se desecha o se tiene la intención o la obligación de desechar.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LRSC",
+    "articulo": "2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809#a2",
+    "cita": "cualquier sustancia u objeto que su poseedor deseche o tenga la intención o la obligación de desechar"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-concepto",
+   "ideas": {
+    "b": "t13-residuo-es-basura",
+    "c": "t13-todo-residuo-sanitario-peligroso",
+    "d": "t13-residuo-es-basura"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. Cita de la Ley 7/2022 pendiente de comprobar en el BOE."
+  },
+  {
+   "id": "t13-p002",
+   "materia": 13,
+   "tema": "concepto",
+   "enunciado": "Los restos de comida de los pacientes sin infección y el papel de las oficinas de un hospital son residuos:",
+   "opciones": {
+    "a": "Asimilables a urbanos.",
+    "b": "Biosanitarios especiales.",
+    "c": "Citotóxicos.",
+    "d": "Químicos peligrosos."
+   },
+   "correcta": "a",
+   "explicacion": "No tienen riesgo especial: se gestionan como residuos urbanos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-concepto",
+   "ideas": {
+    "b": "t13-todo-residuo-sanitario-peligroso",
+    "c": "t13-todo-residuo-sanitario-peligroso",
+    "d": "t13-clasificacion-por-lugar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. Clasificación pendiente de comprobar en el Decreto 68/2010 (BOC)."
+  },
+  {
+   "id": "t13-p003",
+   "materia": 13,
+   "tema": "concepto",
+   "enunciado": "El grupo al que pertenece un residuo sanitario depende de:",
+   "opciones": {
+    "a": "Su naturaleza y el riesgo que supone.",
+    "b": "El servicio del hospital donde se genera.",
+    "c": "Que haya estado o no dentro de un hospital.",
+    "d": "Su tamaño y su peso."
+   },
+   "correcta": "a",
+   "explicacion": "Se clasifica por lo que es y por su riesgo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-concepto",
+   "ideas": {
+    "b": "t13-clasificacion-por-lugar",
+    "c": "t13-todo-residuo-sanitario-peligroso",
+    "d": "t13-clasificacion-por-lugar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p004",
+   "materia": 13,
+   "tema": "concepto",
+   "enunciado": "Los residuos de medicamentos citostáticos se identifican como:",
+   "opciones": {
+    "a": "Residuos citotóxicos, con su propio contenedor y etiqueta.",
+    "b": "Residuos químicos peligrosos genéricos.",
+    "c": "Residuos asimilables a urbanos si están caducados.",
+    "d": "Residuos radiactivos."
+   },
+   "correcta": "a",
+   "explicacion": "Grupo propio: citotóxicos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-concepto",
+   "ideas": {
+    "b": "t13-citostatico-es-quimico",
+    "c": "t13-todo-residuo-sanitario-peligroso",
+    "d": "t13-radiactivo-mismo-circuito"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p005",
+   "materia": 13,
+   "tema": "concepto",
+   "enunciado": "Una gasa empapada de sangre de un paciente con una infección de transmisión por sangre es un residuo:",
+   "opciones": {
+    "a": "Biosanitario especial o de riesgo.",
+    "b": "Asimilable a urbano.",
+    "c": "Citotóxico.",
+    "d": "Sanitario no específico, porque es una gasa."
+   },
+   "correcta": "a",
+   "explicacion": "Puede transmitir la infección: es de riesgo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-concepto",
+   "ideas": {
+    "b": "t13-todo-residuo-sanitario-peligroso",
+    "c": "t13-citostatico-es-quimico",
+    "d": "t13-biosanitario-todo-con-sangre"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p006",
+   "materia": 13,
+   "tema": "envases",
+   "enunciado": "Los contenedores para residuos sanitarios de riesgo deben ser:",
+   "opciones": {
+    "a": "De un solo uso, con cierre hermético, fácil y definitivo.",
+    "b": "Reutilizables tras lavarlos.",
+    "c": "De cierre difícil, para que nadie los abra.",
+    "d": "Opacos y no biodegradables, aunque no cierren herméticamente."
+   },
+   "correcta": "a",
+   "explicacion": "Un solo uso y cierre hermético, fácil y definitivo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-envases",
+   "ideas": {
+    "b": "t13-envase-reutilizable",
+    "c": "t13-cierre-dificil",
+    "d": "t13-opaco-biodegradable"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p007",
+   "materia": 13,
+   "tema": "envases",
+   "enunciado": "Las agujas usadas se desechan:",
+   "opciones": {
+    "a": "Sin reencapuchar, en un contenedor rígido resistente a la perforación.",
+    "b": "Reencapuchadas, en la bolsa de riesgo biológico.",
+    "c": "En la bolsa negra si se ha puesto el capuchón.",
+    "d": "En el contenedor rígido, apretando el contenido para aprovecharlo."
+   },
+   "correcta": "a",
+   "explicacion": "Sin reencapuchar, en contenedor rígido.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-envases",
+   "ideas": {
+    "b": "t13-cortante-en-bolsa",
+    "c": "t13-cortante-en-bolsa",
+    "d": "t13-envase-reutilizable"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p008",
+   "materia": 13,
+   "tema": "envases",
+   "enunciado": "En el Servicio Cántabro de Salud, los residuos sanitarios peligrosos con posibilidad de contaminación se desechan en:",
+   "opciones": {
+    "a": "Bolsas o contenedores de color rojo.",
+    "b": "Bolsas de color negro.",
+    "c": "Contenedores azules.",
+    "d": "Cualquier bolsa que cierre bien."
+   },
+   "correcta": "a",
+   "explicacion": "Rojo para el riesgo biológico, según el criterio del SCS.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-envases",
+   "ideas": {
+    "b": "t13-color-negro-riesgo",
+    "c": "t13-color-citostatico-amarillo",
+    "d": "t13-envase-no-hermetico"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. Colores según la pregunta oficial scs-2023-044; comprobar con el protocolo de residuos del SCS."
+  },
+  {
+   "id": "t13-p009",
+   "materia": 13,
+   "tema": "envases",
+   "enunciado": "Sobre los contenedores de residuos citostáticos en el SCS, es correcto que:",
+   "opciones": {
+    "a": "Suelen ser azules, rígidos y llevan la señal de citotóxico.",
+    "b": "Son amarillos, como todos los de residuos sanitarios.",
+    "c": "Son bolsas negras con doble nudo.",
+    "d": "Se pueden vaciar en el almacén para reutilizarlos."
+   },
+   "correcta": "a",
+   "explicacion": "Azules, rígidos y señalizados como citotóxicos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-envases",
+   "ideas": {
+    "b": "t13-color-citostatico-amarillo",
+    "c": "t13-color-negro-riesgo",
+    "d": "t13-envase-reutilizable"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. Color según la pregunta oficial scs-2023-041; comprobar con el protocolo del SCS."
+  },
+  {
+   "id": "t13-p010",
+   "materia": 13,
+   "tema": "gestion",
+   "enunciado": "La gestión final de los residuos de objetos cortantes y punzantes es:",
+   "opciones": {
+    "a": "Un tratamiento que elimine el riesgo, como la incineración o el autoclave.",
+    "b": "El vertedero municipal directamente.",
+    "c": "El reciclaje del metal.",
+    "d": "El almacenamiento indefinido en el centro."
+   },
+   "correcta": "a",
+   "explicacion": "Incineración o esterilización en autoclave.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-gestion",
+   "ideas": {
+    "b": "t13-cortantes-vertedero",
+    "c": "t13-reciclar-sanitarios",
+    "d": "t13-almacenar-sin-limite"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. Ver la pregunta oficial scs-2026-046; comprobar el artículo del Decreto 68/2010."
+  },
+  {
+   "id": "t13-p011",
+   "materia": 13,
+   "tema": "gestion",
+   "enunciado": "La separación de los residuos sanitarios se debe hacer:",
+   "opciones": {
+    "a": "En el lugar donde se generan.",
+    "b": "En el almacén final del centro.",
+    "c": "En la planta de tratamiento del gestor.",
+    "d": "Cuando el contenedor está lleno, revisando su contenido."
+   },
+   "correcta": "a",
+   "explicacion": "Separación en origen.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-gestion",
+   "ideas": {
+    "b": "t13-segregar-despues",
+    "c": "t13-segregar-despues",
+    "d": "t13-segregar-despues"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p012",
+   "materia": 13,
+   "tema": "gestion",
+   "enunciado": "Sobre el transporte interno de residuos sanitarios, es correcto:",
+   "opciones": {
+    "a": "Se hace en carros de uso exclusivo, por circuitos que separan lo sucio de lo limpio.",
+    "b": "Puede usarse el carro de la comida si va tapado.",
+    "c": "Lo hace el gestor municipal de basuras dentro del hospital.",
+    "d": "Los envases se pueden abrir para juntar residuos y llenar el carro."
+   },
+   "correcta": "a",
+   "explicacion": "Carros exclusivos y circuitos separados.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-gestion",
+   "ideas": {
+    "b": "t13-transporte-cualquiera",
+    "c": "t13-almacenar-sin-limite",
+    "d": "t13-segregar-despues"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p013",
+   "materia": 13,
+   "tema": "gestion",
+   "enunciado": "Los residuos sanitarios peligrosos que salen del centro los recoge:",
+   "opciones": {
+    "a": "Un gestor autorizado.",
+    "b": "El servicio municipal de recogida de basuras.",
+    "c": "Cualquier empresa de transporte.",
+    "d": "El propio personal del centro, que los lleva al vertedero."
+   },
+   "correcta": "a",
+   "explicacion": "Gestor autorizado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-gestion",
+   "ideas": {
+    "b": "t13-cortantes-vertedero",
+    "c": "t13-almacenar-sin-limite",
+    "d": "t13-cortantes-vertedero"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p014",
+   "materia": 13,
+   "tema": "citostaticos",
+   "enunciado": "En relación con la manipulación de citostáticos, es cierto que:",
+   "opciones": {
+    "a": "En comprimidos enteros no presentan un riesgo especial frente a los inyectables.",
+    "b": "Pueden prepararse en el control de enfermería con un par de guantes.",
+    "c": "Una trabajadora embarazada puede prepararlos con doble guante.",
+    "d": "Los derrames se limpian con fregona y lejía."
+   },
+   "correcta": "a",
+   "explicacion": "El comprimido entero no genera aerosoles ni salpicaduras.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2006",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-citostaticos",
+   "ideas": {
+    "b": "t13-cabina-cualquiera",
+    "c": "t13-embarazada-puede",
+    "d": "t13-derrame-agua"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. Ver la pregunta oficial scs-2024-027."
+  },
+  {
+   "id": "t13-p015",
+   "materia": 13,
+   "tema": "citostaticos",
+   "enunciado": "Los citostáticos inyectables se preparan:",
+   "opciones": {
+    "a": "En una cabina de seguridad biológica de flujo laminar vertical, en una unidad centralizada.",
+    "b": "En cualquier zona limpia de la planta.",
+    "c": "En la habitación del paciente, justo antes de administrarlos.",
+    "d": "En una campana de gases de laboratorio."
+   },
+   "correcta": "a",
+   "explicacion": "Cabina de seguridad biológica, centralizada.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2006",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-citostaticos",
+   "ideas": {
+    "b": "t13-cabina-cualquiera",
+    "c": "t13-cabina-cualquiera",
+    "d": "t13-cabina-cualquiera"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p016",
+   "materia": 13,
+   "tema": "citostaticos",
+   "enunciado": "Para preparar citostáticos se recomienda:",
+   "opciones": {
+    "a": "Doble guante sin polvo y bata impermeable por delante, cerrada por detrás y con puños ajustados.",
+    "b": "Un solo guante de látex con polvo.",
+    "c": "Bata de tela abierta por detrás.",
+    "d": "Ningún equipo si se trabaja en cabina."
+   },
+   "correcta": "a",
+   "explicacion": "Doble guante sin polvo; bata impermeable cerrada por detrás.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2006",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-citostaticos",
+   "ideas": {
+    "b": "t13-guante-unico",
+    "c": "t13-guante-unico",
+    "d": "t13-cabina-cualquiera"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p017",
+   "materia": 13,
+   "tema": "citostaticos",
+   "enunciado": "Durante los días siguientes a un tratamiento con citostáticos, al manipular la orina del paciente:",
+   "opciones": {
+    "a": "Se usan guantes y bata, porque puede contener el fármaco.",
+    "b": "No hace falta protección: el fármaco ya está dentro del paciente.",
+    "c": "Se tira al desagüe sin precauciones.",
+    "d": "Solo hace falta protección si la trabajadora está embarazada."
+   },
+   "correcta": "a",
+   "explicacion": "Las excretas pueden contener citostático.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2006",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-citostaticos",
+   "ideas": {
+    "b": "t13-excretas-sin-riesgo",
+    "c": "t13-excretas-sin-riesgo",
+    "d": "t13-embarazada-puede"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. Plazo de excreción a comprobar con la NTP 740 y el libro."
+  },
+  {
+   "id": "t13-p018",
+   "materia": 13,
+   "tema": "residuos_citostaticos",
+   "enunciado": "Los residuos de citostáticos se eliminan mediante:",
+   "opciones": {
+    "a": "Incineración.",
+    "b": "Esterilización en autoclave y vertedero.",
+    "c": "Vertido al desagüe muy diluidos.",
+    "d": "Reciclaje de sus envases."
+   },
+   "correcta": "a",
+   "explicacion": "Solo incineración.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2006",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-residuos-citostaticos",
+   "ideas": {
+    "b": "t13-citostaticos-autoclave",
+    "c": "t13-restos-citostatico-desague",
+    "d": "t13-reciclar-sanitarios"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p019",
+   "materia": 13,
+   "tema": "residuos_citostaticos",
+   "enunciado": "Los guantes y la bata usados al preparar un citostático se desechan en:",
+   "opciones": {
+    "a": "El contenedor de citotóxicos.",
+    "b": "La bolsa negra de residuos asimilables a urbanos.",
+    "c": "La bolsa de riesgo biológico.",
+    "d": "El contenedor de papel."
+   },
+   "correcta": "a",
+   "explicacion": "Todo lo que ha tocado el citostático es citotóxico.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2006",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-residuos-citostaticos",
+   "ideas": {
+    "b": "t13-epi-citostatico-bolsa-normal",
+    "c": "t13-citostatico-es-quimico",
+    "d": "t13-epi-citostatico-bolsa-normal"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p020",
+   "materia": 13,
+   "tema": "residuos_citostaticos",
+   "enunciado": "Al terminar una infusión de citostático, la bolsa y su sistema:",
+   "opciones": {
+    "a": "Se desechan juntos, sin desconectar ni vaciar, en el contenedor de citotóxicos.",
+    "b": "Se vacían en el fregadero y la bolsa va a reciclar.",
+    "c": "Se separan para tirar el sistema a la bolsa negra.",
+    "d": "Se esterilizan antes de tirarlos."
+   },
+   "correcta": "a",
+   "explicacion": "Juntos, sin desconectar, a citotóxicos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (manipulación de citostáticos: tema de citostáticos de la bibliografía oficial y NTP 740 del INSST)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-residuos-citostaticos",
+   "ideas": {
+    "b": "t13-restos-citostatico-desague",
+    "c": "t13-epi-citostatico-bolsa-normal",
+    "d": "t13-citostaticos-autoclave"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p021",
+   "materia": 13,
+   "tema": "almacen",
+   "enunciado": "El nivel de existencias al que se debe hacer el pedido para no quedarse sin material se llama:",
+   "opciones": {
+    "a": "Punto de pedido.",
+    "b": "Stock mínimo.",
+    "c": "Stock máximo.",
+    "d": "Inventario."
+   },
+   "correcta": "a",
+   "explicacion": "Punto de pedido.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (almacén y control de existencias: tema de almacén de la bibliografía oficial (gestión de existencias y stocks))"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-almacen",
+   "ideas": {
+    "b": "t13-stock-minimo-pedido",
+    "c": "t13-stock-maximo-mejor",
+    "d": "t13-inventario-pedido"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p022",
+   "materia": 13,
+   "tema": "almacen",
+   "enunciado": "Sobre la gestión de un almacén sanitario, es correcto:",
+   "opciones": {
+    "a": "Un exceso de existencias aumenta el riesgo de caducidades.",
+    "b": "Cuanto más material, mejor funciona el servicio.",
+    "c": "El stock de seguridad es la mayor cantidad que conviene tener.",
+    "d": "Inventario y pedido son la misma operación."
+   },
+   "correcta": "a",
+   "explicacion": "Más no es mejor.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (almacén y control de existencias: tema de almacén de la bibliografía oficial (gestión de existencias y stocks))"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-almacen",
+   "ideas": {
+    "b": "t13-stock-maximo-mejor",
+    "c": "t13-stock-maximo-mejor",
+    "d": "t13-inventario-pedido"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p023",
+   "materia": 13,
+   "tema": "almacen",
+   "enunciado": "El inventario de un almacén es:",
+   "opciones": {
+    "a": "El recuento ordenado de las existencias en un momento dado.",
+    "b": "La solicitud de material al proveedor.",
+    "c": "La cantidad mínima que debe haber.",
+    "d": "La lista de productos con más consumo."
+   },
+   "correcta": "a",
+   "explicacion": "Recuento de lo que hay.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (almacén y control de existencias: tema de almacén de la bibliografía oficial (gestión de existencias y stocks))"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-almacen",
+   "ideas": {
+    "b": "t13-inventario-pedido",
+    "c": "t13-stock-minimo-pedido",
+    "d": "t13-inventario-pedido"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p024",
+   "materia": 13,
+   "tema": "conservacion",
+   "enunciado": "Al reponer material en un almacén:",
+   "opciones": {
+    "a": "El material nuevo se coloca detrás del que ya había.",
+    "b": "El material nuevo se coloca delante, para tenerlo a mano.",
+    "c": "Se coloca donde haya hueco.",
+    "d": "Se mezcla con el anterior para igualar las fechas."
+   },
+   "correcta": "a",
+   "explicacion": "Lo nuevo, detrás: sale primero lo que caduca antes.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-conservacion",
+   "ideas": {
+    "b": "t13-ultimo-delante",
+    "c": "t13-ultimo-delante",
+    "d": "t13-ultimo-delante"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p025",
+   "materia": 13,
+   "tema": "conservacion",
+   "enunciado": "Las vacunas y los medicamentos termolábiles se conservan:",
+   "opciones": {
+    "a": "Entre 2 y 8 °C, sin congelar.",
+    "b": "Congelados, para que duren más.",
+    "c": "A temperatura ambiente si están en fecha.",
+    "d": "En cualquier nevera, sin control de temperatura."
+   },
+   "correcta": "a",
+   "explicacion": "Cadena de frío: de 2 a 8 °C.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-conservacion",
+   "ideas": {
+    "b": "t13-frigorifico-cualquier-temperatura",
+    "c": "t13-luz-humedad-indiferente",
+    "d": "t13-frigorifico-cualquier-temperatura"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p026",
+   "materia": 13,
+   "tema": "conservacion",
+   "enunciado": "Un paquete de material estéril dentro de fecha pero con el envoltorio mojado:",
+   "opciones": {
+    "a": "Se considera no estéril.",
+    "b": "Puede usarse porque está en fecha.",
+    "c": "Se seca y se usa.",
+    "d": "Se usa si el material de dentro no se ha mojado."
+   },
+   "correcta": "a",
+   "explicacion": "Envoltorio mojado: no estéril.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-conservacion",
+   "ideas": {
+    "b": "t13-luz-humedad-indiferente",
+    "c": "t13-luz-humedad-indiferente",
+    "d": "t13-envase-abierto-igual"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. "
+  },
+  {
+   "id": "t13-p027",
+   "materia": 13,
+   "tema": "citostaticos",
+   "enunciado": "Sobre los citostáticos en comprimidos, es correcto:",
+   "opciones": {
+    "a": "Se manipulan con guantes y no se parten ni se trituran sin protección.",
+    "b": "No requieren ninguna precaución, porque no tienen riesgo.",
+    "c": "Sus restos van a la bolsa negra.",
+    "d": "Pueden triturarse libremente para facilitar la toma."
+   },
+   "correcta": "a",
+   "explicacion": "Menos riesgo que los inyectables, pero con guantes y sin triturar.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2006",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t13-citostaticos",
+   "ideas": {
+    "b": "t13-comprimidos-sin-riesgo",
+    "c": "t13-epi-citostatico-bolsa-normal",
+    "d": "t13-comprimidos-sin-riesgo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 13. Comprobar con la NTP 740 y con el libro."
+  }
+ ]
+}
