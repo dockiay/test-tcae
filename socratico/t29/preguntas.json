@@ -17,8 +17,11 @@
    "correcta": "a",
    "explicacion": "Pronóstico de vida inferior a seis meses.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente terminal, concepto de enfermedad terminal; y Estrategia en Cuidados Paliativos del SNS (Ministerio de Sanidad, 2007), criterios de enfermedad terminal"
+    "tipo": "guia",
+    "titulo": "Plan Nacional de Cuidados Paliativos. Bases para su desarrollo (definición de enfermedad terminal y bases de la atención)",
+    "organismo": "Ministerio de Sanidad y Consumo",
+    "fecha": "2001",
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/cuidadosPaliativos/docs/opsc_est7.pdf.pdf"
    },
    "origen": {
     "tipo": "propia"
@@ -82,8 +85,11 @@
    "correcta": "a",
    "explicacion": "En cualquier enfermedad avanzada e incurable.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente terminal, concepto de enfermedad terminal; y Estrategia en Cuidados Paliativos del SNS (Ministerio de Sanidad, 2007), criterios de enfermedad terminal"
+    "tipo": "guia",
+    "titulo": "Estrategia en Cuidados Paliativos del SNS y Documento 2026-2030 para su desarrollo",
+    "organismo": "Ministerio de Sanidad",
+    "fecha": "2026-04-09; consultado el 2 de diciembre de 2026",
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/cuidadosPaliativos/home.htm"
    },
    "origen": {
     "tipo": "propia"

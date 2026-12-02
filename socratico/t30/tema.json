@@ -1183,8 +1183,11 @@
      "pista": "Se repite al minuto y a los cinco minutos: ¿qué puede cambiar tan deprisa?",
      "tras": "Valora la adaptación inmediata: corazón, respiración, tono, reflejos y color.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: atención inmediata, adaptación y test de Apgar"
+      "tipo": "guia",
+      "titulo": "La prueba de Apgar (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/article/003402.htm"
      }
     },
     {
@@ -1199,8 +1202,11 @@
      "pista": "¿Cuál de los tres puede cambiar entre el minuto 1 y el 5?",
      "tras": "La frecuencia cardíaca es uno de los cinco parámetros; peso y perímetros son antropometría.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: atención inmediata, adaptación y test de Apgar"
+      "tipo": "guia",
+      "titulo": "La prueba de Apgar (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/article/003402.htm"
      }
     },
     {
@@ -1215,8 +1221,11 @@
      "pista": "Cada parámetro puntúa de 0 a 2.",
      "tras": "Cinco parámetros por 2 puntos: máximo 10.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: atención inmediata, adaptación y test de Apgar"
+      "tipo": "guia",
+      "titulo": "La prueba de Apgar (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/article/003402.htm"
      }
     }
    ],
@@ -1225,8 +1234,11 @@
     "truco": "Apgar: corazón, respiración, tono, reflejos y color.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: atención inmediata, adaptación y test de Apgar"
+      "tipo": "guia",
+      "titulo": "La prueba de Apgar (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/article/003402.htm"
      }
     ]
    }
@@ -1779,8 +1791,11 @@
      "pista": "¿Qué sale y qué entra en esos días?",
      "tras": "Sale más de lo que entra: por eso baja el peso.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: somatometría, control de peso y percentiles"
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Urgencias de Pediatría: deshidratación neonatal (pérdida fisiológica de peso)",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/urgencias-de-pediatria/neonatologia/deshidratacion-neonatal/"
      }
     },
     {
@@ -1795,8 +1810,11 @@
      "pista": "Es una pérdida pequeña, menos de una quinta parte.",
      "tras": "Hasta un 10 %. Si se pasa de ahí, hay que comunicarlo.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: somatometría, control de peso y percentiles"
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Urgencias de Pediatría: deshidratación neonatal (pérdida fisiológica de peso)",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/urgencias-de-pediatria/neonatologia/deshidratacion-neonatal/"
      }
     }
    ],
@@ -1805,8 +1823,11 @@
     "truco": "Hasta un 10 %, normal; más, se avisa.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: somatometría, control de peso y percentiles"
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Urgencias de Pediatría: deshidratación neonatal (pérdida fisiológica de peso)",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/urgencias-de-pediatria/neonatologia/deshidratacion-neonatal/"
      }
     ]
    }
@@ -2147,8 +2168,11 @@
      "pista": "Hace falta que se acumule bilirrubina durante un tiempo: ¿al nacer o pasados unos días?",
      "tras": "Aparece pasadas las primeras 24 horas, hacia el segundo o tercer día.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: características físicas (piel, cráneo, cordón, deposiciones)"
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Urgencias de Pediatría: ictericia neonatal (diferencias entre la fisiológica y la patológica)",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/urgencias-de-pediatria/neonatologia/ictericia-neonatal/"
      }
     },
     {
@@ -2158,8 +2182,11 @@
      "pista": "Si la fisiológica tarda unos días, ¿qué indica que aparezca antes?",
      "tras": "En las primeras 24 horas se sospecha una causa patológica.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: características físicas (piel, cráneo, cordón, deposiciones)"
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Urgencias de Pediatría: ictericia neonatal (diferencias entre la fisiológica y la patológica)",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/urgencias-de-pediatria/neonatologia/ictericia-neonatal/"
      }
     }
    ],
@@ -2168,8 +2195,11 @@
     "truco": "Amarillo el primer día no es normal.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: características físicas (piel, cráneo, cordón, deposiciones)"
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Urgencias de Pediatría: ictericia neonatal (diferencias entre la fisiológica y la patológica)",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/urgencias-de-pediatria/neonatologia/ictericia-neonatal/"
      }
     ]
    }

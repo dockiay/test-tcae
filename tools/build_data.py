@@ -67,7 +67,7 @@ EXAMENES = {
 URL_NORMA = re.compile(r"^https://(www\.boe\.es|boc\.cantabria\.es)/")
 URL_OFICIAL = re.compile(r"^https://([a-z0-9-]+\.)*(boe\.es|boc\.cantabria\.es|sanidad\.gob\.es|insst\.es|aemps\.gob\.es|aesan\.gob\.es"
                          r"|miteco\.gob\.es|scsalud\.es|saludcantabria\.es|cantabria\.es|who\.int|cdc\.gov"
-                         r"|erc\.edu|resuscitationjournal\.com|medlineplus\.gov|hospitaluvrocio\.es|vallhebron\.com)/")
+                         r"|erc\.edu|resuscitationjournal\.com|medlineplus\.gov|hospitaluvrocio\.es|vallhebron\.com|murciasalud\.es)/")
 ID_CORTO = re.compile(r"^[a-z0-9][a-z0-9-]{1,59}$")
 
 def main():

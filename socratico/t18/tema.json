@@ -228,8 +228,11 @@
      "pista": "¿Qué palabra indica más elevación?",
      "tras": "La Fowler alta deja la cabecera casi vertical, unos 90 grados.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: movilización del paciente (posiciones)",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/movilizacion-del-paciente/"
      }
     },
     {
@@ -243,18 +246,24 @@
      "pista": "Si «semi» es la mitad y «alta» es la máxima, ¿dónde queda la Fowler a secas?",
      "tras": "Semi-Fowler 30, Fowler 45, Fowler alta 90. Hay manuales que dan rangos algo distintos.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: movilización del paciente (posiciones)",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/movilizacion-del-paciente/"
      }
     }
    ],
    "leccion": {
-    "texto": "La Fowler se escalona por grados de la cabecera: semi-Fowler, unos 30; Fowler, unos 45, con las rodillas algo flexionadas; Fowler alta, unos 90. Se usan para comer, respirar mejor, reflujo o descansar incorporado.",
+    "texto": "La Fowler se escalona por grados de la cabecera: semi-Fowler, unos 30 o algo menos; Fowler, unos 45 (el manual del Virgen del Rocío dice 45-60), con las rodillas algo flexionadas; Fowler alta, unos 90. Se usan para comer, respirar mejor, reflujo o descansar incorporado.",
     "truco": "30, 45, 90: semi, Fowler, alta.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: movilización del paciente (posiciones)",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/movilizacion-del-paciente/"
      }
     ]
    }
@@ -435,8 +444,11 @@
      "pista": "¿Qué le falta al cerebro en una lipotimia?",
      "tras": "En la Trendelenburg la cabeza queda más baja que los pies: la sangre vuelve hacia el cerebro.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: movilización del paciente (posiciones)",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/movilizacion-del-paciente/"
      }
     },
     {
@@ -446,8 +458,11 @@
      "pista": "¿Qué significa «anti» delante de una palabra?",
      "tras": "Antitrendelenburg, Trendelenburg invertida y Morestin son la misma posición.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: movilización del paciente (posiciones)",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/movilizacion-del-paciente/"
      }
     },
     {
@@ -462,8 +477,11 @@
      "pista": "Si Morestin es la antitrendelenburg, ¿qué le hace a la cabeza respecto a la Trendelenburg?",
      "tras": "Morestin: cabeza arriba, en un plano inclinado de unos 45 grados según la descripción del tribunal.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: movilización del paciente (posiciones)",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/movilizacion-del-paciente/"
      }
     }
    ],
@@ -472,8 +490,11 @@
     "truco": "Morestin, la mente arriba.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: movilización del paciente (posiciones)",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/movilizacion-del-paciente/"
      }
     ]
    }
@@ -2008,8 +2029,11 @@
      "pista": "Fíjate en cómo bracea alguien al andar: ¿mano y pie del mismo lado o cruzados?",
      "tras": "Al andar, brazo y pierna van cruzados. El bastón imita ese braceo.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+      "tipo": "guia",
+      "titulo": "Uso de un bastón (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000343.htm"
      }
     },
     {
@@ -2023,8 +2047,11 @@
      "pista": "Si el bastón debe avanzar con la pierna afectada, ¿en qué mano tiene que ir para que el paso sea cruzado?",
      "tras": "Bastón en la mano contraria a la pierna afectada; avanzan juntos y reparten el peso.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+      "tipo": "guia",
+      "titulo": "Uso de un bastón (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000343.htm"
      }
     }
    ],
@@ -2033,8 +2060,11 @@
     "truco": "Bastón en la mano buena, paso con la pierna mala.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+      "tipo": "guia",
+      "titulo": "Uso de un bastón (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000343.htm"
      }
     ]
    }
@@ -2056,8 +2086,11 @@
      "pista": "¿Por dónde llegan los nervios y la sangre al brazo?",
      "tras": "Por la axila pasan el plexo braquial y los vasos axilares. Cargar ahí puede lesionarlos.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+      "tipo": "guia",
+      "titulo": "Uso de muletas (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000344.htm"
      }
     },
     {
@@ -2072,18 +2105,24 @@
      "pista": "Si la axila no debe cargar, ¿qué parte de la muleta queda para empujar?",
      "tras": "Las manos cargan el peso en las empuñaduras, con los codos algo flexionados.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+      "tipo": "guia",
+      "titulo": "Uso de muletas (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000344.htm"
      }
     }
    ],
    "leccion": {
-    "texto": "Con muletas axilares el peso se apoya en las manos, en las empuñaduras, con los codos algo flexionados; la almohadilla queda a unos 3-4 traveses de dedo de la axila y se sujeta entre brazo y tórax, sin apoyar la axila.",
+    "texto": "Con muletas axilares el peso se apoya en las manos, en las empuñaduras, con los codos algo flexionados; la almohadilla queda unos 2,5-4 cm por debajo de la axila (un par de traveses de dedo), las empuñaduras a la altura de la cadera, y la muleta se sujeta entre brazo y tórax, sin apoyar la axila.",
     "truco": "Muleta: carga la mano, nunca la axila.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+      "tipo": "guia",
+      "titulo": "Uso de muletas (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000344.htm"
      }
     ]
    }
@@ -2105,8 +2144,11 @@
      "pista": "Sube un escalón despacio: ¿qué pierna se estira con todo tu peso?",
      "tras": "Al subir, la que va delante levanta el cuerpo: tiene que ser la fuerte.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+      "tipo": "guia",
+      "titulo": "Uso de un bastón (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000343.htm"
      }
     },
     {
@@ -2120,8 +2162,11 @@
      "pista": "Baja un escalón despacio: ¿qué rodilla frena tu peso?",
      "tras": "Al bajar, la que queda arriba frena el cuerpo: tiene que ser la fuerte.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+      "tipo": "guia",
+      "titulo": "Uso de un bastón (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000343.htm"
      }
     },
     {
@@ -2135,8 +2180,11 @@
      "pista": "Si al bajar la que trabaja es la que se queda arriba, ¿cuál debe bajar primero?",
      "tras": "Sube la buena, baja la mala; el bastón o las muletas van con la afectada.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+      "tipo": "guia",
+      "titulo": "Uso de un bastón (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000343.htm"
      }
     }
    ],
@@ -2145,8 +2193,11 @@
     "truco": "Los buenos suben al cielo; los malos bajan al infierno.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+      "tipo": "guia",
+      "titulo": "Uso de un bastón (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000343.htm"
      }
     ]
    }
@@ -2548,8 +2599,11 @@
    "pregunta": "Describe la posición de Fowler y di sus variantes por grados.",
    "respuesta": "Semisentado, con la cabecera elevada unos 45 grados y las rodillas ligeramente flexionadas. Semi-Fowler, unos 30; Fowler alta, unos 90.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+    "tipo": "guia",
+    "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: movilización del paciente (posiciones)",
+    "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/movilizacion-del-paciente/"
    }
   },
   {
@@ -2648,8 +2702,11 @@
    "pregunta": "¿En qué mano se lleva el bastón y cómo se suben y bajan escaleras?",
    "respuesta": "En la mano del lado sano, y avanza con la pierna afectada. Se sube primero con la sana y se baja primero con la afectada y el bastón.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+    "tipo": "guia",
+    "titulo": "Uso de un bastón (MedlinePlus, enciclopedia médica)",
+    "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000343.htm"
    }
   },
   {

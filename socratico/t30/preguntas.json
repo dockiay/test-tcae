@@ -450,8 +450,11 @@
    "correcta": "b",
    "explicacion": "Cinco parámetros, al minuto y a los cinco minutos.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: atención inmediata, adaptación y test de Apgar"
+    "tipo": "guia",
+    "titulo": "La prueba de Apgar (MedlinePlus, enciclopedia médica)",
+    "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://medlineplus.gov/spanish/ency/article/003402.htm"
    },
    "origen": {
     "tipo": "propia"
@@ -760,8 +763,11 @@
    "correcta": "d",
    "explicacion": "Meconio: verde negruzco y pegajoso.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: características físicas (piel, cráneo, cordón, deposiciones)"
+    "tipo": "guia",
+    "titulo": "Cambios en el recién nacido al momento de nacer (MedlinePlus, enciclopedia médica)",
+    "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://medlineplus.gov/spanish/ency/article/002395.htm"
    },
    "origen": {
     "tipo": "propia"
@@ -853,8 +859,11 @@
    "correcta": "a",
    "explicacion": "Ictericia el primer día: patológica.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: características físicas (piel, cráneo, cordón, deposiciones)"
+    "tipo": "guia",
+    "titulo": "Manual Clínico de Urgencias de Pediatría: ictericia neonatal (diferencias entre la fisiológica y la patológica)",
+    "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://manualclinico.hospitaluvrocio.es/urgencias-de-pediatria/neonatologia/ictericia-neonatal/"
    },
    "origen": {
     "tipo": "propia"

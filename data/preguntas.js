@@ -4403,6 +4403,11 @@ window.BANCO = {
     "a": "t29-terminal-plazo-largo",
     "b": "t29-terminal-plazo-largo",
     "d": "t29-terminal-plazo-largo"
+   },
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "El pronóstico de vida inferior a seis meses es el criterio clásico de enfermedad terminal (Plan Nacional de Cuidados Paliativos de 2001 y SECPAL), y la respuesta sigue valiendo. Ojo: desde abril de 2026, el documento 2026-2030 de la Estrategia de Cuidados Paliativos del SNS ya no limita los cuidados paliativos a ese pronóstico; los activa el sufrimiento y las necesidades paliativas."
    }
   },
   {
@@ -27605,8 +27610,11 @@ window.BANCO = {
    "correcta": "c",
    "explicacion": "La atención primaria se presta en centros de salud y consultorios y es la puerta de entrada al sistema.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+    "tipo": "norma",
+    "norma": "LCC",
+    "articulo": "Ley 16/2003, arts. 12 y 13",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715#a12",
+    "cita": "La atención primaria es el nivel básico e inicial de atención, que garantiza la globalidad y continuidad de la atención a lo largo de toda la vida del paciente"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -27641,8 +27649,11 @@ window.BANCO = {
    "correcta": "b",
    "explicacion": "La continuidad se apoya en herramientas de coordinación: informe de alta, interconsulta, historia compartida y comunicación entre profesionales.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+    "tipo": "norma",
+    "norma": "LCC",
+    "articulo": "Ley 16/2003, arts. 12 y 13",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715#a12",
+    "cita": "La atención primaria es el nivel básico e inicial de atención, que garantiza la globalidad y continuidad de la atención a lo largo de toda la vida del paciente"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -32993,8 +33004,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Semi-Fowler, unos 30 grados.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+    "tipo": "guia",
+    "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: movilización del paciente (posiciones)",
+    "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/movilizacion-del-paciente/"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -33101,8 +33115,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Trendelenburg: cabeza abajo.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+    "tipo": "guia",
+    "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: movilización del paciente (posiciones)",
+    "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/movilizacion-del-paciente/"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -33425,8 +33442,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Mano del lado sano; avanza con la pierna afectada.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+    "tipo": "guia",
+    "titulo": "Uso de un bastón (MedlinePlus, enciclopedia médica)",
+    "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000343.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -33461,8 +33481,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Sube la buena; baja la mala.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+    "tipo": "guia",
+    "titulo": "Uso de un bastón (MedlinePlus, enciclopedia médica)",
+    "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000343.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -33497,8 +33520,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Carga la mano, nunca la axila.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+    "tipo": "guia",
+    "titulo": "Uso de muletas (MedlinePlus, enciclopedia médica)",
+    "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000344.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -36140,8 +36166,11 @@ window.BANCO = {
    "correcta": "d",
    "explicacion": "La Venturi fija la mezcla de oxígeno y aire.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio y oxigenoterapia. Contenido propio; anotar la página al verificar."
+    "tipo": "guia",
+    "titulo": "Preevid: A una persona con oxigenoterapia, ¿es necesario humidificar el oxígeno durante todo el tiempo? (concentraciones de cada dispositivo y humidificación según la British Thoracic Society)",
+    "organismo": "Servicio Murciano de Salud (Murciasalud, Biblioteca Virtual)",
+    "fecha": "2019-11-26",
+    "url": "https://www.murciasalud.es/preevid/23308"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -36212,8 +36241,11 @@ window.BANCO = {
    "correcta": "c",
    "explicacion": "La mascarilla con reservorio alcanza las concentraciones más altas.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de aparato respiratorio y oxigenoterapia. Contenido propio; anotar la página al verificar."
+    "tipo": "guia",
+    "titulo": "Preevid: A una persona con oxigenoterapia, ¿es necesario humidificar el oxígeno durante todo el tiempo? (concentraciones de cada dispositivo y humidificación según la British Thoracic Society)",
+    "organismo": "Servicio Murciano de Salud (Murciasalud, Biblioteca Virtual)",
+    "fecha": "2019-11-26",
+    "url": "https://www.murciasalud.es/preevid/23308"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -43232,8 +43264,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Los tres recursos especializados para el TMG están en el Área I.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), recursos asistenciales para el trastorno mental grave. Coincide con la plantilla oficial de scs-2026-136"
+    "tipo": "guia",
+    "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+    "fecha": "2022-12-28",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -43268,8 +43303,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Atención Temprana: 0 a 6 años, desarrollo.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), programas de salud mental infanto-juvenil. Coincide con la plantilla oficial de scs-2026-138"
+    "tipo": "guia",
+    "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+    "fecha": "2022-12-28",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -43304,8 +43342,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Equipo específico con formación en TCA y por grupos de edad.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), atención a los trastornos de la conducta alimentaria por áreas. Coincide con la plantilla oficial de scs-2026-137"
+    "tipo": "guia",
+    "titulo": "Plan de Salud Mental de Cantabria 2022-2026 (situación de partida de las líneas 2 y 4 y programa de trastornos de la conducta alimentaria)",
+    "organismo": "Gobierno de Cantabria (BOC n.º 247, CVE-2022-9903)",
+    "fecha": "2022-12-28",
+    "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=381767"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -44135,8 +44176,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Pronóstico de vida inferior a seis meses.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente terminal, concepto de enfermedad terminal; y Estrategia en Cuidados Paliativos del SNS (Ministerio de Sanidad, 2007), criterios de enfermedad terminal"
+    "tipo": "guia",
+    "titulo": "Plan Nacional de Cuidados Paliativos. Bases para su desarrollo (definición de enfermedad terminal y bases de la atención)",
+    "organismo": "Ministerio de Sanidad y Consumo",
+    "fecha": "2001",
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/cuidadosPaliativos/docs/opsc_est7.pdf.pdf"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -44210,8 +44254,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "En cualquier enfermedad avanzada e incurable.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente terminal, concepto de enfermedad terminal; y Estrategia en Cuidados Paliativos del SNS (Ministerio de Sanidad, 2007), criterios de enfermedad terminal"
+    "tipo": "guia",
+    "titulo": "Estrategia en Cuidados Paliativos del SNS y Documento 2026-2030 para su desarrollo",
+    "organismo": "Ministerio de Sanidad",
+    "fecha": "2026-04-09; consultado el 2 de diciembre de 2026",
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/cuidadosPaliativos/home.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -45578,8 +45625,11 @@ window.BANCO = {
    "correcta": "b",
    "explicacion": "Cinco parámetros, al minuto y a los cinco minutos.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: atención inmediata, adaptación y test de Apgar"
+    "tipo": "guia",
+    "titulo": "La prueba de Apgar (MedlinePlus, enciclopedia médica)",
+    "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://medlineplus.gov/spanish/ency/article/003402.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -45938,8 +45988,11 @@ window.BANCO = {
    "correcta": "d",
    "explicacion": "Meconio: verde negruzco y pegajoso.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: características físicas (piel, cráneo, cordón, deposiciones)"
+    "tipo": "guia",
+    "titulo": "Cambios en el recién nacido al momento de nacer (MedlinePlus, enciclopedia médica)",
+    "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://medlineplus.gov/spanish/ency/article/002395.htm"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",
@@ -46046,8 +46099,11 @@ window.BANCO = {
    "correcta": "a",
    "explicacion": "Ictericia el primer día: patológica.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: características físicas (piel, cráneo, cordón, deposiciones)"
+    "tipo": "guia",
+    "titulo": "Manual Clínico de Urgencias de Pediatría: ictericia neonatal (diferencias entre la fisiológica y la patológica)",
+    "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://manualclinico.hospitaluvrocio.es/urgencias-de-pediatria/neonatologia/ictericia-neonatal/"
    },
    "imagen": null,
    "verificado_el": "2026-12-02",

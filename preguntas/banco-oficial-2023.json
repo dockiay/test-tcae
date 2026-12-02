@@ -3967,7 +3967,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 136 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 136 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "El pronóstico de vida inferior a seis meses es el criterio clásico de enfermedad terminal (Plan Nacional de Cuidados Paliativos de 2001 y SECPAL), y la respuesta sigue valiendo. Ojo: desde abril de 2026, el documento 2026-2030 de la Estrategia de Cuidados Paliativos del SNS ya no limita los cuidados paliativos a ese pronóstico; los activa el sufrimiento y las necesidades paliativas."
+   }
   },
   {
    "id": "scs-2023-137",

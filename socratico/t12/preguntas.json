@@ -699,8 +699,11 @@
    "correcta": "c",
    "explicacion": "La atención primaria se presta en centros de salud y consultorios y es la puerta de entrada al sistema.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+    "tipo": "norma",
+    "norma": "LCC",
+    "articulo": "Ley 16/2003, arts. 12 y 13",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715#a12",
+    "cita": "La atención primaria es el nivel básico e inicial de atención, que garantiza la globalidad y continuidad de la atención a lo largo de toda la vida del paciente"
    },
    "origen": {
     "tipo": "propia"
@@ -730,8 +733,11 @@
    "correcta": "b",
    "explicacion": "La continuidad se apoya en herramientas de coordinación: informe de alta, interconsulta, historia compartida y comunicación entre profesionales.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+    "tipo": "norma",
+    "norma": "LCC",
+    "articulo": "Ley 16/2003, arts. 12 y 13",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715#a12",
+    "cita": "La atención primaria es el nivel básico e inicial de atención, que garantiza la globalidad y continuidad de la atención a lo largo de toda la vida del paciente"
    },
    "origen": {
     "tipo": "propia"
