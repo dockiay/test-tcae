@@ -202,21 +202,32 @@
     return d;
   }
 
+  // Qué cae más (window.BANCO.frecuencia, de tools/frecuencia.py): peso de cada tema en los exámenes oficiales y
+  // conceptos en los que se agrupan sus preguntas. CONCEPTO_DE lleva de una pregunta oficial a su concepto.
+  const FRECUENCIA = Object.assign({ examenes: [], temas: {}, conceptos: [] }, BANCO.frecuencia || {});
+  const CONCEPTO_DE = new Map();
+  for (const c of FRECUENCIA.conceptos) for (const id of c.preguntas) CONCEPTO_DE.set(id, c);
+  const conceptoDe = p => (p && CONCEPTO_DE.get(p.id)) || null;
+  // En cuántos exámenes oficiales ha caído el concepto de la pregunta (0 si no es oficial o no está clasificada).
+  const vecesCaida = p => { const c = conceptoDe(p); return c ? c.examenes.length : 0; };
+
   function barajar(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-  // Prioridad visual para práctica (temario, Estudiar hoy, repasos), nunca para los exámenes: barajado
-  // ponderado (Efraimidis-Spirakis). Peso 2 si la pregunta tiene
-  // imagen y 1 el resto, así que las visuales salen antes y más a menudo sin dejar fuera a las demás.
-  // Una pregunta ya dominada vuelve a peso 1 para que la prioridad pase a las visuales que aún cuestan.
+  // Prioridad en la práctica (temario, Estudiar hoy, repasos, camino), nunca en los exámenes: barajado
+  // ponderado (Efraimidis-Spirakis). El peso de una pregunta es el producto de dos cosas: 2 si tiene imagen
+  // y, si su concepto ha caído en varios exámenes oficiales, el número de exámenes (2 o 3). Así lo visual y lo
+  // que el tribunal repite sale antes y más a menudo sin dejar fuera a lo demás.
+  // Una pregunta ya dominada vuelve a peso 1 para que la prioridad pase a las que aún cuestan.
   // Acepta ids o preguntas y devuelve una copia del mismo tipo.
   const PESO_IMAGEN = 2;
   function pesoVisual(p) {
     if (!p || P.estado(datos, p.id) === "dominada") return 1;
-    return p.imagen ? PESO_IMAGEN : 1;
+    return (p.imagen ? PESO_IMAGEN : 1) * Math.max(1, vecesCaida(p));
   }
   function priorizar(a) {
     return a.map(x => ({ x, k: Math.random() ** (1 / pesoVisual(typeof x === "string" ? POR_ID.get(x) : x)) }))
       .sort((u, v) => v.k - u.k).map(u => u.x);
   }
+  const fmtDecimal = x => String(Math.round(x * 10) / 10).replace(".", ",");
   function fechaES(iso) { if (!iso) return ""; const [y, m, d] = iso.slice(0, 10).split("-"); return [d, m, y].filter(Boolean).join("/"); }
   function fechaCorta(ms) {
     const d = new Date(ms), hoy0 = new Date(); hoy0.setHours(0, 0, 0, 0);
@@ -322,7 +333,17 @@
         h("span", { class: "fila-cuerpo" }, h("span", { class: "fila-titulo" }, textoFuente(p)),
           detalleFuente(p) ? h("span", { class: "fila-detalle" }, detalleFuente(p)) : null),
         f.url ? ico("enlace", "chevron") : null),
+      filaCaida(p),
       filaDudosa);
+  }
+  // «Cae mucho»: el concepto de la pregunta ha salido en más de un examen oficial.
+  function filaCaida(p) {
+    const c = conceptoDe(p);
+    if (!c || c.examenes.length < 2) return null;
+    const total = FRECUENCIA.examenes.length, anios = c.examenes.map(e => e.split("-").pop());
+    return h("div", { class: "fila fila-caida" }, ico("llama"),
+      h("span", { class: "fila-cuerpo" }, h("span", { class: "fila-titulo" }, c.examenes.length === total ? `Cae siempre: ha salido en los ${total} exámenes` : `Cae mucho: ha salido en ${c.examenes.length} de ${total} exámenes`),
+        h("span", { class: "fila-detalle" }, `${c.nombre} (${anios.slice(0, -1).join(", ")} y ${anios[anios.length - 1]})`)));
   }
   // Lección al fallar, en corto: la lógica de la respuesta, por qué no vale la que elegiste y un truco.
   function leccion(p, elegida, orden) {
@@ -649,6 +670,7 @@
     const disponibles = () => todas.filter(p => activos.has(p.tema));
     const empezar = () => { const d = disponibles(); if (d.length) practicar(priorizar(d).slice(0, cuantas || undefined), "temario", `Tema ${n}`, `#/temario/${n}`); };
     const boton = h("button", { class: "boton", onclick: empezar }, "Empezar");
+    const peso = FRECUENCIA.temas[n]; // peso del tema en los exámenes oficiales; enlaza con «Lo que más cae»
     const pintar = () => {
       listaTemas.replaceChildren(grupo("", temas.map(t => h("button", { class: "fila", role: "checkbox", "aria-checked": String(activos.has(t)), onclick: () => { activos.has(t) ? activos.delete(t) : activos.add(t); pintar(); } },
         h("span", { class: "fila-cuerpo" }, h("span", { class: "fila-titulo" }, nombreTema(t))),
@@ -659,7 +681,7 @@
       boton.disabled = !d;
     };
     pantalla({ titulo: `Tema ${n}`, atras: { texto: "Temario", href: "#/temario" }, barra: [boton], teclas: { enter: empezar } },
-      h("p", { class: "etiqueta", style: "margin:6px 0 0" }, `Tema ${n} de ${MATERIAS.length}`),
+      h("p", { class: "etiqueta", style: "margin:6px 0 0" }, `Tema ${n} de ${MATERIAS.length}`, peso ? [" · ", h("a", { href: `#/frecuencia/${n}` }, `unas ${fmtDecimal(peso.esperadas)} de 150 preguntas del examen`)] : null),
       h("h1", { class: "titulo-medio" }, m[1]),
       h("p", { class: "subtitulo" }, m[2]),
       temas.length > 1 ? [cabecera("Temas"), listaTemas] : null,
@@ -1179,7 +1201,7 @@
   // ---------- API para extensiones (estudiar.js, errores.js, camino.js, companero.js) ----------
   // Se cargan después de app.js; la primera pantalla se pinta cuando ya están todas (DOMContentLoaded).
   window.App = {
-    h, ico, ICONOS, fila, grupo, cabecera, cifras, segmentos, pantalla, hoja, vacio, avance, pregunta, barajar, priorizar, plural, fechaES, fechaCorta, mmss,
+    h, ico, ICONOS, fila, grupo, cabecera, cifras, segmentos, pantalla, hoja, vacio, avance, pregunta, barajar, priorizar, FRECUENCIA, conceptoDe, vecesCaida, fmtDecimal, plural, fechaES, fechaCorta, mmss,
     materia, nombreTema, textoFuente, ordenNuevo, tarjetaRacha, tarjetaContinuar, extrasInicio, fallosDeHoy, sonar, seccionNube, textoNube, repintarSiSeguro, practicar, empezarExamen, pararReloj, repintar: () => ruta(),
     MATERIAS, TEMAS_GENERALES, LETRAS, EXAMENES, PREGUNTAS, DESACTUALIZADAS, POR_ID, POR_MATERIA, TODAS, EXAMEN, EXAMEN_PREGUNTAS, fmtNota, minutosExamen, componerSimulacro, cuentasExamen,
     get datos() { return datos; }, guardar,

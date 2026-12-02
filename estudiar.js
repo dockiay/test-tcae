@@ -156,10 +156,12 @@
     const faltan = r.objetivo - r.hoy;
     return Math.max(SESION.min, Math.min(SESION.max, faltan > 0 ? faltan : SESION.min));
   }
-  // Peso de cada tema en el examen: cuántas preguntas suyas han caído en los exámenes oficiales del banco.
+  // Peso de cada tema en el examen: su cuota media en los exámenes oficiales (App.FRECUENCIA, que iguala
+  // exámenes de distinto tamaño) y, si no hay análisis, cuántas preguntas suyas han caído en los del banco.
   const PESO = {};
   for (const p of A.PREGUNTAS) if (p.oficial) PESO[p.materia] = (PESO[p.materia] || 0) + 1;
-  const peso = m => PESO[m] || 0;
+  const CUOTA = (A.FRECUENCIA && A.FRECUENCIA.temas) || {};
+  const peso = m => CUOTA[m] ? CUOTA[m].cuota : (PESO[m] || 0);
   // Las más flojas entre las empezadas. A igual flojera (mismo tramo de 10 puntos de dominio), antes el tema
   // que más preguntas trae al examen.
   function materiasFlojas() {

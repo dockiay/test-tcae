@@ -14,6 +14,7 @@ El plan completo está en el documento «Plan de port: de test-dgt a TCAE (prime
 - **Hecho (rediseño):** estilo de hospital: paleta sanitaria, pasillo en el camino, personaje, icono y sonidos.
 - **Aparcado:** `errores.js` y `tools/build_errores.py` (paso «¿Por qué?» y errores típicos) están en el repositorio pero la web no los carga. Su sitio lo ocupará el motor socrático.
 - **Hecho (fase 2):** el examen con el formato del SCS: 150 preguntas en 185 minutos, +0,40 por acierto y −0,10 por fallo, preguntas en blanco, nota sobre 60 comparada con las notas de 2026, simulacros cortos de 50 y 25 preguntas y modo «examen oficial».
+- **Hecho (lo que más cae):** análisis de los tres exámenes oficiales (peso de cada tema y conceptos que se repiten), pantalla «Lo que más cae», prioridad en la práctica para las preguntas de conceptos repetidos y aviso «Cae mucho» al corregir.
 - **Hecho (fase 4, primera parte):** el tutor socrático sin IA tras un fallo en práctica (`socratico.js`): preguntas guía de la idea equivocada (con pista y segundo intento si se falla una, y el porqué con su cita al cerrar cada paso), la pregunta otra vez con las opciones en otro orden, lección de la idea y una pregunta de refuerzo. El contenido sale de `socratico/` (piloto: tema 1).
 - **Hecho (fase 4, segunda parte):** en los temas con tutor se pregunta la seguridad antes de corregir (Segura, Dudo, Ni idea), el abogado del diablo pone una objeción tras un acierto seguro, y el mapa de comprensión (`mapa.js`, `#/mapa`) lleva cada subdestreza del nivel 0 al 5: hasta el 3 con tipo test y el 4 y el 5 con preguntas de recuerdo sin opciones. Incluye el diagnóstico del tema y la calibración (cuánto se acierta con cada seguridad).
 - **Hecho (fase 3):** el camino se construye de los datos: en un tema con ficha del tutor, cada subdestreza es una unidad (con su nivel de comprensión a la vista) y el resto de sus preguntas va en una última unidad; un tema sin ficha sigue siendo una unidad. El test de paso se ajusta al tamaño de la unidad. «Preparado» pide dominar el 85 % y «Estudiar hoy» da prioridad, a igual flojera, a los temas que más caen en los exámenes oficiales.
@@ -39,6 +40,7 @@ El plan completo está en el documento «Plan de port: de test-dgt a TCAE (prime
 | `ejercicios/`, `camino-ejercicios.js`, `data/ejercicios.js` | Ejercicios que no son tipo test (clasificar, caza el error, ¿y si…?, completar, ordenar, emparejar, «Piénsala antes»). Los motores se editan en `prototipos/` y se copian con `node tools/build_ejercicios.js`. Ahora no hay ejercicios cargados |
 | `data/preguntas.js` | Banco publicado. Se genera con `tools/build_data.py`; no se edita a mano |
 | `socratico.js`, `socratico.css`, `data/socratico.js`, `data/socratico/` | Tutor socrático sin IA y su contenido publicado (índice y un fichero por tema, que se carga cuando hace falta). También lo genera `tools/build_data.py` |
+| `frecuencia.js`, `preguntas/conceptos-oficiales.json`, `tools/frecuencia.py` | «Lo que más cae»: cada pregunta oficial está clasificada a mano en un subtema y un concepto; el script calcula el peso de cada tema y los conceptos que se repiten entre exámenes, `tools/build_data.py` lo publica en `window.BANCO.frecuencia` y la web da prioridad a esas preguntas en la práctica. `python3 -I tools/frecuencia.py --md DIR` escribe el informe por temas |
 | `socratico/` | Contenido del tutor por tema: ficha, preguntas, lecciones y etiquetas para preguntas de otros bancos. Formato en `socratico/FORMATO.md`; se valida con `tools/build_socratico.py` |
 | `preguntas/` | Bancos de preguntas (`banco-*.json`) y su formato |
 | `tools/` | Generadores y validadores |
@@ -56,6 +58,8 @@ En los datos, el número de tema (1 a 30) viaja en el campo `materia`, heredado 
 3. Sube los cambios. Cambia `VERSION` en `sw.js` para que los móviles con la app instalada recojan las preguntas nuevas.
 
 El script solo publica preguntas con `estado: "verificada"`, cuatro opciones, respuesta válida, tema de 1 a 30 y fuente completa según su tipo. Si alguna pregunta no cumple, la lista y termina con error. `python3 pruebas/banco/prueba_validador.py` prueba el validador y `python3 tools/cobertura.py` cuenta las preguntas por tema.
+
+Al añadir preguntas de un examen oficial, clasifícalas también en `preguntas/conceptos-oficiales.json` (un concepto por pregunta). `python3 -I tools/frecuencia.py` avisa de las que falten y `python3 pruebas/banco/prueba_frecuencia.py` lo comprueba.
 
 ## Publicar
 

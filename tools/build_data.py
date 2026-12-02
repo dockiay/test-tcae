@@ -19,6 +19,8 @@ Solo entra una pregunta si:
   - si sale de un examen oficial, "oficial" dice de cuál y qué número de pregunta
   - su id no está repetido
   - si su tema tiene ficha del tutor, su subdestreza y sus ideas existen en ella
+Además publica en window.BANCO.frecuencia el análisis de tools/frecuencia.py (peso de cada tema y
+conceptos repetidos en los exámenes oficiales), que la web usa para dar prioridad a lo que más cae.
 Las que no cumplen se listan y NO se publican. Si alguna falla, el script termina con código 1
 (salvo --permitir-descartes), para que nada dudoso llegue a la web sin que nadie lo vea.
 """
@@ -155,6 +157,14 @@ def main():
         print("DESCARTADA", x)
     if desfasadas:
         print(f"LECCIONES SIN PUBLICAR (pregunta cambiada o lección con fallos; ver tools/lecciones.py): {', '.join(desfasadas)}")
+    # Qué cae más (tools/frecuencia.py): peso de cada tema y conceptos que se repiten entre exámenes.
+    # Solo con el banco de la web; una pregunta oficial sin clasificar avisa, pero no impide publicar.
+    frec = None
+    if not args and os.path.exists(os.path.join(carpeta, "conceptos-oficiales.json")):
+        import frecuencia
+        frec, avisos = frecuencia.datos_web()
+        for x in avisos:
+            print("FRECUENCIA", x)
     salida = {
         "generado": datetime.date.today().isoformat(),
         "normativa": normas,
@@ -163,6 +173,8 @@ def main():
         "preguntas": preguntas,
         "desactualizadas": desactualizadas,
     }
+    if frec:
+        salida["frecuencia"] = frec
     destino = os.path.join(web, "data", "preguntas.js")
     with open(destino, "w", encoding="utf-8") as o:
         o.write("// Generado por tools/build_data.py. No editar a mano.\n")
