@@ -1,0 +1,19 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 9 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita.",
+ "etiquetas": {
+  "scs-2023-035": {"subdestreza": "t9-salud", "ideas": {"a": "t9-oms-fundada-1946"}},
+  "scs-2023-036": {"subdestreza": "t9-salud", "ideas": {"a": "t9-oms-dirige-paises", "b": "t9-oms-dirige-paises"}},
+  "scs-2023-054": {"subdestreza": "t9-conceptos", "ideas": {"a": "t9-anemia-otro-termino", "b": "t9-anemia-otro-termino", "c": "t9-anemia-otro-termino"}},
+  "scs-2023-129": {"subdestreza": "t9-promocion", "ideas": {"b": "t9-promocion-igual-prevencion", "c": "t9-anciano-menos-autonomia", "d": "t9-anciano-menos-autonomia"}},
+  "scs-2023-r03": {"subdestreza": "t9-indicadores", "ideas": {"a": "t9-swaroop-es-tasa", "c": "t9-swaroop-es-tasa", "d": "t9-swaroop-60"}},
+  "scs-2024-017": {"subdestreza": "t9-vg-ley", "ideas": {"a": "t9-vg-otra-base", "b": "t9-vg-cantabria-un-ambito", "d": "t9-vg-cantabria-un-ambito"}},
+  "scs-2024-020": {"subdestreza": "t9-vg-ley", "ideas": {"a": "t9-vg-fines-uno-solo", "b": "t9-vg-fines-uno-solo", "c": "t9-vg-fines-uno-solo"}},
+  "scs-2026-016": {"subdestreza": "t9-indicadores", "ideas": {"c": "t9-indirecto-mide-cuerpo"}},
+  "scs-2026-017": {"subdestreza": "t9-conceptos", "ideas": {"b": "t9-etimologia-etiologia", "c": "t9-semiologia-es-diagnostico", "d": "t9-patogenia-es-causa"}},
+  "scs-2026-018": {"subdestreza": "t9-vg-sanidad", "ideas": {"a": "t9-vg-no-registrar", "c": "t9-vg-preguntar-solo-sospecha", "d": "t9-vg-implicar-familia"}},
+  "scs-2026-019": {"subdestreza": "t9-conceptos", "ideas": {"a": "t9-semiologia-es-diagnostico", "d": "t9-semiologia-es-diagnostico"}},
+  "scs-2026-036": {"subdestreza": "t9-prevencion", "ideas": {"a": "t9-cribados-cancer", "b": "t9-cribados-cancer", "d": "t9-cribados-cancer"}},
+  "scs-2026-r01": {"subdestreza": "t9-vg-sanidad", "ideas": {"b": "t9-vg-usa-poco-servicios", "c": "t9-vg-sin-pareja-sospecha", "d": "t9-vg-usa-poco-servicios"}}
+ }
+}

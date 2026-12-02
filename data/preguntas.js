@@ -11,6 +11,66 @@ window.BANCO = {
    "nombre": "Estatuto de Autonomía para Cantabria (LO 8/1981)",
    "ref": "BOE-A-1982-635",
    "ultima_actualizacion": "2021-03-25"
+  },
+  "LOVG": {
+   "nombre": "LO 1/2004, de Medidas de Protección Integral contra la Violencia de Género",
+   "ref": "BOE-A-2004-21760",
+   "ultima_actualizacion": "pendiente"
+  },
+  "LVMCAN": {
+   "nombre": "Ley de Cantabria 1/2004, integral para la prevención de la violencia contra las mujeres",
+   "ref": "pendiente",
+   "ultima_actualizacion": "pendiente"
+  },
+  "LOI": {
+   "nombre": "LO 3/2007, para la igualdad efectiva de mujeres y hombres",
+   "ref": "BOE-A-2007-6115",
+   "ultima_actualizacion": "pendiente"
+  },
+  "LPRL": {
+   "nombre": "Ley 31/1995, de Prevención de Riesgos Laborales",
+   "ref": "BOE-A-1995-24292",
+   "ultima_actualizacion": "pendiente"
+  },
+  "LGSS": {
+   "nombre": "Texto refundido de la Ley General de la Seguridad Social (RDL 8/2015)",
+   "ref": "BOE-A-2015-11724",
+   "ultima_actualizacion": "pendiente"
+  },
+  "RDMMC": {
+   "nombre": "RD 487/1997, manipulación manual de cargas",
+   "ref": "BOE-A-1997-8670",
+   "ultima_actualizacion": "pendiente"
+  },
+  "RDAB": {
+   "nombre": "RD 664/1997, agentes biológicos",
+   "ref": "BOE-A-1997-11145",
+   "ultima_actualizacion": "pendiente"
+  },
+  "RDLT": {
+   "nombre": "RD 486/1997, lugares de trabajo",
+   "ref": "BOE-A-1997-8669",
+   "ultima_actualizacion": "pendiente"
+  },
+  "CP": {
+   "nombre": "Código Penal (LO 10/1995)",
+   "ref": "BOE-A-1995-25444",
+   "ultima_actualizacion": "pendiente"
+  },
+  "LAP": {
+   "nombre": "Ley 41/2002, de autonomía del paciente",
+   "ref": "BOE-A-2002-22188",
+   "ultima_actualizacion": "2023-03-01"
+  },
+  "LCC": {
+   "nombre": "Ley 16/2003, de cohesión y calidad del Sistema Nacional de Salud",
+   "ref": "BOE-A-2003-10715",
+   "ultima_actualizacion": "pendiente"
+  },
+  "LRSC": {
+   "nombre": "Ley 7/2022, de residuos y suelos contaminados",
+   "ref": "BOE-A-2022-5809",
+   "ultima_actualizacion": "pendiente"
   }
  },
  "normas": {
@@ -26,7 +86,16 @@ window.BANCO = {
   "LPRL": "Ley 31/1995, de Prevención de Riesgos Laborales",
   "AMSL": "Acuerdo Marco de salud laboral del Servicio Cántabro de Salud",
   "LAP": "Ley 41/2002, de autonomía del paciente",
-  "LVGCAN": "Ley de Cantabria 13/2007, contra la violencia de género"
+  "LVGCAN": "Ley de Cantabria 13/2007, contra la violencia de género",
+  "LOVG": "LO 1/2004, de Medidas de Protección Integral contra la Violencia de Género",
+  "LVMCAN": "Ley de Cantabria 1/2004, integral para la prevención de la violencia contra las mujeres",
+  "LGSS": "Texto refundido de la Ley General de la Seguridad Social (RDL 8/2015)",
+  "RDMMC": "RD 487/1997, manipulación manual de cargas",
+  "RDAB": "RD 664/1997, agentes biológicos",
+  "RDLT": "RD 486/1997, lugares de trabajo",
+  "CP": "Código Penal (LO 10/1995)",
+  "LCC": "Ley 16/2003, de cohesión y calidad del Sistema Nacional de Salud",
+  "LRSC": "Ley 7/2022, de residuos y suelos contaminados"
  },
  "examenes": {
   "scs-2023": {
@@ -960,6 +1029,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 31,
     "reserva": false
+   },
+   "subdestreza": "t12-modelos",
+   "ideas": {
+    "a": "t12-modelos-mezcla",
+    "b": "t12-modelos-mezcla",
+    "d": "t12-modelos-mezcla"
    }
   },
   {
@@ -986,6 +1061,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 32,
     "reserva": false
+   },
+   "subdestreza": "t12-necesidades",
+   "ideas": {
+    "a": "t12-maslow-orden",
+    "b": "t12-maslow-orden",
+    "d": "t12-maslow-orden"
    }
   },
   {
@@ -1012,6 +1093,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 33,
     "reserva": false
+   },
+   "subdestreza": "t10-psicosocial",
+   "ideas": {
+    "a": "t10-burnout-agresividad",
+    "b": "t10-burnout-agresividad",
+    "c": "t10-burnout-agresividad"
    }
   },
   {
@@ -1038,6 +1125,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 34,
     "reserva": false
+   },
+   "subdestreza": "t10-cargas",
+   "ideas": {
+    "a": "t10-piernas-rectas",
+    "b": "t10-movimiento-brusco",
+    "d": "t10-abdominales-relajados"
    }
   },
   {
@@ -1064,6 +1157,10 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 35,
     "reserva": false
+   },
+   "subdestreza": "t9-salud",
+   "ideas": {
+    "a": "t9-oms-fundada-1946"
    }
   },
   {
@@ -1090,6 +1187,11 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 36,
     "reserva": false
+   },
+   "subdestreza": "t9-salud",
+   "ideas": {
+    "a": "t9-oms-dirige-paises",
+    "b": "t9-oms-dirige-paises"
    }
   },
   {
@@ -1116,6 +1218,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 37,
     "reserva": false
+   },
+   "subdestreza": "t12-comunicacion",
+   "ideas": {
+    "a": "t12-relacion-ayuda-una-cualidad",
+    "b": "t12-relacion-ayuda-una-cualidad",
+    "c": "t12-relacion-ayuda-una-cualidad"
    }
   },
   {
@@ -1142,6 +1250,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 38,
     "reserva": false
+   },
+   "subdestreza": "t11-historia",
+   "ideas": {
+    "a": "t11-certificado",
+    "b": "t11-hc-es-documentacion",
+    "d": "t11-hc-es-documentacion"
    }
   },
   {
@@ -1168,6 +1282,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 39,
     "reserva": false
+   },
+   "subdestreza": "t11-secreto",
+   "ideas": {
+    "a": "t11-solo-confidencias",
+    "b": "t11-solo-confidencias",
+    "d": "t11-solo-confidencias"
    }
   },
   {
@@ -1194,6 +1314,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 40,
     "reserva": false
+   },
+   "subdestreza": "t11-secreto",
+   "ideas": {
+    "a": "t11-secreto-familia",
+    "c": "t11-secreto-autoridad",
+    "d": "t11-secreto-autoridad"
    }
   },
   {
@@ -1220,6 +1346,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 41,
     "reserva": false
+   },
+   "subdestreza": "t13-residuos-citostaticos",
+   "ideas": {
+    "a": "t13-epi-citostatico-bolsa-normal",
+    "b": "t13-color-citostatico-amarillo",
+    "c": "t13-citostaticos-autoclave"
    }
   },
   {
@@ -1246,6 +1378,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 42,
     "reserva": false
+   },
+   "subdestreza": "t13-envases",
+   "ideas": {
+    "a": "t13-envase-no-hermetico",
+    "b": "t13-cierre-dificil",
+    "c": "t13-opaco-biodegradable"
    }
   },
   {
@@ -1272,6 +1410,11 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 44,
     "reserva": false
+   },
+   "subdestreza": "t13-envases",
+   "ideas": {
+    "a": "t13-residuo-es-basura",
+    "d": "t13-color-negro-riesgo"
    }
   },
   {
@@ -1298,6 +1441,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 45,
     "reserva": false
+   },
+   "subdestreza": "t14-identificacion",
+   "ideas": {
+    "a": "t14-pulsera-tarde",
+    "c": "t14-pulsera-tarde",
+    "d": "t14-pulsera-tarde"
    }
   },
   {
@@ -1324,6 +1473,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 46,
     "reserva": false
+   },
+   "subdestreza": "t14-notificacion",
+   "ideas": {
+    "a": "t14-sinasp-nombre",
+    "b": "t14-sinasp-nombre",
+    "d": "t14-sinasp-nombre"
    }
   },
   {
@@ -1565,6 +1720,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 54,
     "reserva": false
+   },
+   "subdestreza": "t9-conceptos",
+   "ideas": {
+    "a": "t9-anemia-otro-termino",
+    "b": "t9-anemia-otro-termino",
+    "c": "t9-anemia-otro-termino"
    }
   },
   {
@@ -3729,6 +3890,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 129,
     "reserva": false
+   },
+   "subdestreza": "t9-promocion",
+   "ideas": {
+    "b": "t9-promocion-igual-prevencion",
+    "c": "t9-anciano-menos-autonomia",
+    "d": "t9-anciano-menos-autonomia"
    }
   },
   {
@@ -3833,6 +4000,10 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 134,
     "reserva": false
+   },
+   "subdestreza": "t11-bioetica",
+   "ideas": {
+    "c": "t11-dependencia-principio"
    }
   },
   {
@@ -4249,6 +4420,11 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 1,
     "reserva": true
+   },
+   "subdestreza": "t12-modelos",
+   "ideas": {
+    "a": "t12-gordon-henderson",
+    "c": "t12-modelos-mezcla"
    }
   },
   {
@@ -4275,6 +4451,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 2,
     "reserva": true
+   },
+   "subdestreza": "t11-voluntades",
+   "ideas": {
+    "a": "t11-vp-solo-notario",
+    "b": "t11-vp-solo-notario",
+    "c": "t11-vp-solo-notario"
    }
   },
   {
@@ -4301,6 +4483,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 3,
     "reserva": true
+   },
+   "subdestreza": "t9-indicadores",
+   "ideas": {
+    "a": "t9-swaroop-es-tasa",
+    "c": "t9-swaroop-es-tasa",
+    "d": "t9-swaroop-60"
    }
   },
   {
@@ -4391,7 +4579,8 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 6,
     "reserva": true
-   }
+   },
+   "subdestreza": "t14-calidad"
   },
   {
    "id": "scs-2023-r07",
@@ -4708,6 +4897,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 6,
     "reserva": false
+   },
+   "subdestreza": "t11-consentimiento",
+   "ideas": {
+    "a": "t11-ci-siempre-escrito",
+    "c": "t11-menor-siempre-padres",
+    "d": "t11-ci-siempre-escrito"
    },
    "vigencia": {
     "estado": "vigente",
@@ -5050,6 +5245,12 @@ window.BANCO = {
     "numero": 17,
     "reserva": false
    },
+   "subdestreza": "t9-vg-ley",
+   "ideas": {
+    "a": "t9-vg-otra-base",
+    "b": "t9-vg-cantabria-un-ambito",
+    "d": "t9-vg-cantabria-un-ambito"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -5142,6 +5343,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 20,
     "reserva": false
+   },
+   "subdestreza": "t9-vg-ley",
+   "ideas": {
+    "a": "t9-vg-fines-uno-solo",
+    "b": "t9-vg-fines-uno-solo",
+    "c": "t9-vg-fines-uno-solo"
    },
    "vigencia": {
     "estado": "vigente",
@@ -5356,7 +5563,8 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 27,
     "reserva": false
-   }
+   },
+   "subdestreza": "t13-citostaticos"
   },
   {
    "id": "scs-2024-028",
@@ -7424,6 +7632,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 97,
     "reserva": false
+   },
+   "subdestreza": "t11-bioetica",
+   "ideas": {
+    "b": "t11-cea-vs-ceim",
+    "c": "t11-cea-vs-ceim",
+    "d": "t11-cea-vs-ceim"
    }
   },
   {
@@ -7450,6 +7664,10 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 98,
     "reserva": false
+   },
+   "subdestreza": "t11-bioetica",
+   "ideas": {
+    "b": "t11-dependencia-principio"
    }
   },
   {
@@ -8288,6 +8506,10 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 16,
     "reserva": false
+   },
+   "subdestreza": "t9-indicadores",
+   "ideas": {
+    "c": "t9-indirecto-mide-cuerpo"
    }
   },
   {
@@ -8314,6 +8536,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 17,
     "reserva": false
+   },
+   "subdestreza": "t9-conceptos",
+   "ideas": {
+    "b": "t9-etimologia-etiologia",
+    "c": "t9-semiologia-es-diagnostico",
+    "d": "t9-patogenia-es-causa"
    }
   },
   {
@@ -8340,6 +8568,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 18,
     "reserva": false
+   },
+   "subdestreza": "t9-vg-sanidad",
+   "ideas": {
+    "a": "t9-vg-no-registrar",
+    "c": "t9-vg-preguntar-solo-sospecha",
+    "d": "t9-vg-implicar-familia"
    }
   },
   {
@@ -8366,6 +8600,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 19,
     "reserva": false
+   },
+   "subdestreza": "t9-conceptos",
+   "ideas": {
+    "a": "t9-semiologia-es-diagnostico",
+    "d": "t9-semiologia-es-diagnostico"
    }
   },
   {
@@ -8392,6 +8631,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 20,
     "reserva": false
+   },
+   "subdestreza": "t10-psicosocial",
+   "ideas": {
+    "a": "t10-burnout-baja-autoestima",
+    "c": "t10-burnout-riesgo-generico",
+    "d": "t10-burnout-enfermedad-comun"
    }
   },
   {
@@ -8418,6 +8663,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 21,
     "reserva": false
+   },
+   "subdestreza": "t10-cargas",
+   "ideas": {
+    "b": "t10-mmc-es-ergonomia",
+    "c": "t10-mmc-cervical",
+    "d": "t10-mmc-es-ergonomia"
    },
    "vigencia": {
     "estado": "vigente",
@@ -8449,6 +8700,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 22,
     "reserva": false
+   },
+   "subdestreza": "t11-tarjeta",
+   "ideas": {
+    "a": "t11-tsi-familiares",
+    "b": "t11-tsi-domicilio",
+    "d": "t11-tsi-domicilio"
    }
   },
   {
@@ -8475,6 +8732,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 23,
     "reserva": false
+   },
+   "subdestreza": "t11-voluntades",
+   "ideas": {
+    "a": "t11-vp-registro",
+    "b": "t11-vp-registro",
+    "d": "t11-vp-registro"
    }
   },
   {
@@ -8501,6 +8764,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 24,
     "reserva": false
+   },
+   "subdestreza": "t11-tarjeta",
+   "ideas": {
+    "a": "t11-tsi-familiares",
+    "b": "t11-tsi-para-que",
+    "d": "t11-tsi-familiares"
    }
   },
   {
@@ -8527,6 +8796,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 25,
     "reserva": false
+   },
+   "subdestreza": "t11-informacion",
+   "ideas": {
+    "a": "t11-renuncia-imposible",
+    "c": "t11-renuncia-ilimitada",
+    "d": "t11-renuncia-imposible"
    }
   },
   {
@@ -8553,6 +8828,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 26,
     "reserva": false
+   },
+   "subdestreza": "t11-historia",
+   "ideas": {
+    "a": "t11-hc-admin-libre",
+    "c": "t11-hc-admin-libre",
+    "d": "t11-hc-admin-libre"
    },
    "vigencia": {
     "estado": "vigente",
@@ -8585,6 +8866,12 @@ window.BANCO = {
     "numero": 27,
     "reserva": false
    },
+   "subdestreza": "t11-consentimiento",
+   "ideas": {
+    "a": "t11-ci-sin-familia",
+    "c": "t11-ci-sin-familia",
+    "d": "t11-ci-sin-excepciones"
+   },
    "vigencia": {
     "estado": "vigente",
     "revisado_el": "2026-12-02",
@@ -8615,6 +8902,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 28,
     "reserva": false
+   },
+   "subdestreza": "t14-calidad",
+   "ideas": {
+    "b": "t14-calidad-mas-recursos",
+    "c": "t14-calidad-sin-gestion"
    }
   },
   {
@@ -8641,6 +8933,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 29,
     "reserva": false
+   },
+   "subdestreza": "t12-pae",
+   "ideas": {
+    "a": "t12-pae-orden",
+    "c": "t12-pae-etapa-inventada",
+    "d": "t12-pae-etapa-inventada"
    }
   },
   {
@@ -8731,6 +9029,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 33,
     "reserva": false
+   },
+   "subdestreza": "t10-fisico-quimico",
+   "ideas": {
+    "a": "t10-amarillo-controlada",
+    "d": "t10-amarillo-controlada"
    }
   },
   {
@@ -8757,6 +9060,10 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 34,
     "reserva": false
+   },
+   "subdestreza": "t13-concepto",
+   "ideas": {
+    "c": "t13-residuo-es-basura"
    }
   },
   {
@@ -8783,6 +9090,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 35,
     "reserva": false
+   },
+   "subdestreza": "t14-notificacion",
+   "ideas": {
+    "a": "t14-sinasp-sancion",
+    "c": "t14-sinasp-gasto",
+    "d": "t14-sinasp-gasto"
    }
   },
   {
@@ -8809,6 +9122,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 36,
     "reserva": false
+   },
+   "subdestreza": "t9-prevencion",
+   "ideas": {
+    "a": "t9-cribados-cancer",
+    "b": "t9-cribados-cancer",
+    "d": "t9-cribados-cancer"
    }
   },
   {
@@ -9117,6 +9436,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 46,
     "reserva": false
+   },
+   "subdestreza": "t13-gestion",
+   "ideas": {
+    "a": "t13-reciclar-sanitarios",
+    "b": "t13-cortantes-vertedero",
+    "d": "t13-almacenar-sin-limite"
    }
   },
   {
@@ -10906,6 +11231,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 103,
     "reserva": false
+   },
+   "subdestreza": "t14-identificacion",
+   "ideas": {
+    "a": "t14-identificar-despues",
+    "b": "t14-identificar-despues",
+    "c": "t14-identificar-despues"
    }
   },
   {
@@ -11945,6 +12276,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 139,
     "reserva": false
+   },
+   "subdestreza": "t11-bioetica",
+   "ideas": {
+    "b": "t11-cea-vs-ceim",
+    "c": "t11-cea-vs-ceim",
+    "d": "t11-cea-vs-ceim"
    }
   },
   {
@@ -12257,6 +12594,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 1,
     "reserva": true
+   },
+   "subdestreza": "t9-vg-sanidad",
+   "ideas": {
+    "b": "t9-vg-usa-poco-servicios",
+    "c": "t9-vg-sin-pareja-sospecha",
+    "d": "t9-vg-usa-poco-servicios"
    }
   },
   {
@@ -12283,6 +12626,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 2,
     "reserva": true
+   },
+   "subdestreza": "t10-agresiones",
+   "ideas": {
+    "a": "t10-plan-para-pacientes",
+    "c": "t10-plan-para-pacientes"
    }
   },
   {
@@ -13778,6 +14126,6264 @@ window.BANCO = {
      "d": "El artículo 6 reconoce su origen cántabro, pero en ningún caso derechos políticos."
     },
     "truco": "Español + empadronado en Cantabria."
+   }
+  },
+  {
+   "id": "t9-p001",
+   "tema": "salud",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Según la Organización Mundial de la Salud, la salud es:",
+   "opciones": {
+    "a": "Un estado de completo bienestar físico, mental y social, y no solamente la ausencia de afecciones o enfermedades.",
+    "b": "La ausencia de afecciones o enfermedades.",
+    "c": "Un estado de completo bienestar físico y mental.",
+    "d": "Un estado que depende sobre todo de la asistencia sanitaria que se recibe."
+   },
+   "correcta": "a",
+   "explicacion": "La definición de la OMS es positiva: completo bienestar físico, mental y social, no solo ausencia de enfermedad.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Constitución de la Organización Mundial de la Salud",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "1946 (en vigor el 7 de abril de 1948)",
+    "url": "https://www.who.int/es/about/governance/constitution",
+    "cita": "La salud es un estado de completo bienestar físico, mental y social, y no solamente la ausencia de afecciones o enfermedades."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-salud",
+   "ideas": {
+    "b": "t9-salud-ausencia-enfermedad",
+    "c": "t9-salud-ausencia-enfermedad",
+    "d": "t9-determinante-no-habitos"
+   },
+   "leccion": {
+    "porque": "La definición de la OMS es positiva: completo bienestar físico, mental y social, no solo ausencia de enfermedad.",
+    "descartes": {
+     "b": "La definición dice expresamente «y no solamente» la ausencia de enfermedad.",
+     "c": "Falta la dimensión social.",
+     "d": "La definición no habla de asistencia sanitaria, y además el sistema sanitario es el determinante que menos influye."
+    },
+    "truco": "Salud OMS = físico + mental + social."
+   }
+  },
+  {
+   "id": "t9-p002",
+   "tema": "oms",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "¿Qué ocurrió en 1946 en la historia de la Organización Mundial de la Salud?",
+   "opciones": {
+    "a": "La OMS empezó a funcionar.",
+    "b": "Se firmó su Constitución en Nueva York.",
+    "c": "Se aprobó la Carta de Ottawa.",
+    "d": "Se celebró la conferencia de Alma-Ata."
+   },
+   "correcta": "b",
+   "explicacion": "En 1946 se firmó la Constitución de la OMS en la Conferencia Sanitaria Internacional de Nueva York.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Constitución de la Organización Mundial de la Salud",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "1946 (en vigor el 7 de abril de 1948)",
+    "url": "https://www.who.int/es/about/governance/constitution"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-salud",
+   "ideas": {
+    "a": "t9-oms-fundada-1946",
+    "c": "t9-ottawa-alma-ata",
+    "d": "t9-ottawa-alma-ata"
+   },
+   "leccion": {
+    "porque": "En 1946 se firmó la Constitución de la OMS en la Conferencia Sanitaria Internacional de Nueva York. Entró en vigor el 7 de abril de 1948.",
+    "descartes": {
+     "a": "Empezó a funcionar en 1948, al entrar en vigor su Constitución.",
+     "c": "La Carta de Ottawa es de 1986.",
+     "d": "Alma-Ata es de 1978."
+    },
+    "truco": "Se firma en el 46, nace en el 48."
+   }
+  },
+  {
+   "id": "t9-p003",
+   "tema": "determinantes",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Según el modelo de Lalonde, el determinante que más influye en el nivel de salud de una población es:",
+   "opciones": {
+    "a": "El sistema de asistencia sanitaria.",
+    "b": "La biología humana.",
+    "c": "El estilo de vida.",
+    "d": "El medio ambiente."
+   },
+   "correcta": "c",
+   "explicacion": "El estilo de vida es el determinante que más influye en la salud según Lalonde; el sistema sanitario es el que menos influye y el que más gasto recibe.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: unidades de salud y enfermedad y de determinantes de la salud)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-salud",
+   "ideas": {
+    "a": "t9-determinante-no-habitos",
+    "b": "t9-determinante-no-habitos",
+    "d": "t9-determinante-no-habitos"
+   },
+   "leccion": {
+    "porque": "El estilo de vida es el determinante que más influye en la salud según Lalonde; el sistema sanitario es el que menos influye y el que más gasto recibe.",
+    "descartes": {
+     "a": "Es el que menos influye, aunque reciba más recursos.",
+     "b": "La biología cuenta, pero pesa menos que los hábitos.",
+     "d": "El medio ambiente influye, pero menos que el estilo de vida."
+    },
+    "truco": "Lalonde: lo que haces pesa más que el hospital."
+   }
+  },
+  {
+   "id": "t9-p004",
+   "tema": "oms",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "La Organización Mundial de la Salud es:",
+   "opciones": {
+    "a": "El organismo de Naciones Unidas especializado en salud, que coordina la acción sanitaria internacional.",
+    "b": "Un organismo que dicta normas obligatorias sobre la sanidad interna de cada país.",
+    "c": "Un organismo de la Unión Europea que dirige los sistemas de salud de sus miembros.",
+    "d": "Un organismo que empezó a funcionar en 1946."
+   },
+   "correcta": "a",
+   "explicacion": "La OMS es la agencia de Naciones Unidas para la salud: coordina y busca unificar criterios y estrategias, sin gestionar la sanidad de cada país.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Constitución de la Organización Mundial de la Salud",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "1946 (en vigor el 7 de abril de 1948)",
+    "url": "https://www.who.int/es/about/governance/constitution"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-salud",
+   "ideas": {
+    "b": "t9-oms-dirige-paises",
+    "c": "t9-oms-dirige-paises",
+    "d": "t9-oms-fundada-1946"
+   },
+   "leccion": {
+    "porque": "La OMS es la agencia de Naciones Unidas para la salud: coordina y busca unificar criterios y estrategias, sin gestionar la sanidad de cada país.",
+    "descartes": {
+     "b": "Cada Estado organiza su sanidad; la OMS recomienda y coordina.",
+     "c": "Es de Naciones Unidas, no de la Unión Europea.",
+     "d": "Su Constitución se firmó en 1946, pero empezó a funcionar en 1948."
+    },
+    "truco": "La OMS coordina; no gobierna."
+   }
+  },
+  {
+   "id": "t9-p005",
+   "tema": "swaroop",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "El índice de Swaroop expresa:",
+   "opciones": {
+    "a": "La proporción de defunciones de personas de 65 o más años sobre el total de defunciones.",
+    "b": "El número de defunciones en un año por cada 1.000 habitantes.",
+    "c": "La proporción de defunciones de personas de 50 o más años sobre el total de defunciones.",
+    "d": "La edad media a la que muere la población."
+   },
+   "correcta": "c",
+   "explicacion": "El índice de Swaroop es el porcentaje de defunciones de personas de 50 o más años respecto al total de defunciones.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-indicadores",
+   "ideas": {
+    "a": "t9-swaroop-60",
+    "b": "t9-swaroop-es-tasa",
+    "d": "t9-swaroop-es-tasa"
+   },
+   "leccion": {
+    "porque": "El índice de Swaroop es el porcentaje de defunciones de personas de 50 o más años respecto al total de defunciones.",
+    "descartes": {
+     "a": "El corte del índice está en 50 años, no en 65.",
+     "b": "Eso es la tasa bruta de mortalidad, que divide entre la población.",
+     "d": "No es una edad media: es una proporción entre defunciones."
+    },
+    "truco": "Swaroop: muertes de 50 o más entre todas las muertes."
+   }
+  },
+  {
+   "id": "t9-p006",
+   "tema": "mortalidad",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "La tasa de mortalidad infantil relaciona:",
+   "opciones": {
+    "a": "Las defunciones de menores de cinco años con los nacidos vivos.",
+    "b": "Las defunciones de menores de un año con la población total.",
+    "c": "Las defunciones de menores de 28 días con los nacidos vivos.",
+    "d": "Las defunciones de menores de un año con los nacidos vivos del mismo año."
+   },
+   "correcta": "d",
+   "explicacion": "La mortalidad infantil cuenta las defunciones de menores de un año por cada 1.000 nacidos vivos del mismo año.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-indicadores",
+   "ideas": {
+    "a": "t9-mortalidad-infantil-5-anos",
+    "b": "t9-mortalidad-infantil-5-anos",
+    "c": "t9-mortalidad-infantil-5-anos"
+   },
+   "leccion": {
+    "porque": "La mortalidad infantil cuenta las defunciones de menores de un año por cada 1.000 nacidos vivos del mismo año.",
+    "descartes": {
+     "a": "Los menores de cinco años tienen su propio indicador.",
+     "b": "El denominador son los nacidos vivos, no la población total.",
+     "c": "Los primeros 28 días son la mortalidad neonatal."
+    },
+    "truco": "Infantil: menos de 1 año, por 1.000 nacidos vivos."
+   }
+  },
+  {
+   "id": "t9-p007",
+   "tema": "swaroop",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Un índice de Swaroop alto en un país indica:",
+   "opciones": {
+    "a": "Que la mayoría de las personas mueren a edades avanzadas, señal de buen nivel de salud.",
+    "b": "Un mal nivel de salud, porque mueren muchas personas.",
+    "c": "Una mortalidad infantil elevada.",
+    "d": "Que la población es muy joven."
+   },
+   "correcta": "a",
+   "explicacion": "Un Swaroop alto significa que casi todas las defunciones son de personas de 50 o más años: buen nivel de salud.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-indicadores",
+   "ideas": {
+    "b": "t9-swaroop-alto-malo",
+    "c": "t9-swaroop-alto-malo",
+    "d": "t9-swaroop-alto-malo"
+   },
+   "leccion": {
+    "porque": "Un Swaroop alto significa que casi todas las defunciones son de personas de 50 o más años: buen nivel de salud.",
+    "descartes": {
+     "b": "El índice no cuenta cuántos mueren, sino a qué edad.",
+     "c": "Con mucha mortalidad infantil el índice baja, porque mueren más menores de 50.",
+     "d": "El índice habla de la edad al morir, no de la edad de la población viva."
+    },
+    "truco": "Swaroop alto, salud alta."
+   }
+  },
+  {
+   "id": "t9-p008",
+   "tema": "indirectos",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Se considera un indicador indirecto del nivel de salud de una población:",
+   "opciones": {
+    "a": "El peso y la talla de los niños.",
+    "b": "La renta per cápita.",
+    "c": "La tasa de mortalidad infantil.",
+    "d": "La tasa de morbilidad."
+   },
+   "correcta": "b",
+   "explicacion": "La renta per cápita es un indicador indirecto: no mide la salud, sino una condición económica que influye en ella.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores directos e indirectos. La clave del examen SCS 2026 (pregunta 16) da la esperanza de vida al nacer y la renta per cápita como indirectos)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-indicadores",
+   "ideas": {
+    "a": "t9-indirecto-mide-cuerpo",
+    "c": "t9-indirecto-mide-cuerpo",
+    "d": "t9-indirecto-mide-cuerpo"
+   },
+   "leccion": {
+    "porque": "La renta per cápita es un indicador indirecto: no mide la salud, sino una condición económica que influye en ella.",
+    "descartes": {
+     "a": "Los índices antropométricos miden el cuerpo; el SCS no los da como indirectos.",
+     "c": "La mortalidad mide la salud directamente.",
+     "d": "La morbilidad mide la enfermedad de la población: es directa."
+    },
+    "truco": "Indirecto = lo que rodea a la salud."
+   }
+  },
+  {
+   "id": "t9-p009",
+   "tema": "patologia",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "La patogenia estudia:",
+   "opciones": {
+    "a": "Las causas de la enfermedad.",
+    "b": "El mecanismo por el que se produce y desarrolla la enfermedad.",
+    "c": "El origen de las palabras médicas.",
+    "d": "Los signos y síntomas."
+   },
+   "correcta": "b",
+   "explicacion": "La patogenia estudia el mecanismo: cómo una causa produce la enfermedad y cómo evoluciona.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-conceptos",
+   "ideas": {
+    "a": "t9-patogenia-es-causa",
+    "c": "t9-etimologia-etiologia",
+    "d": "t9-semiologia-es-diagnostico"
+   },
+   "leccion": {
+    "porque": "La patogenia estudia el mecanismo: cómo una causa produce la enfermedad y cómo evoluciona.",
+    "descartes": {
+     "a": "Las causas son la etiología.",
+     "c": "Eso es la etimología, que no es medicina.",
+     "d": "Los signos y síntomas los estudia la semiología."
+    },
+    "truco": "Etiología, ¿por qué?; patogenia, ¿cómo?"
+   }
+  },
+  {
+   "id": "t9-p010",
+   "tema": "patologia",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Se denomina etiología a:",
+   "opciones": {
+    "a": "El estudio del origen de las palabras.",
+    "b": "El estudio de los signos y síntomas.",
+    "c": "El mecanismo de producción de la lesión.",
+    "d": "El estudio de las causas de las enfermedades."
+   },
+   "correcta": "d",
+   "explicacion": "La etiología estudia las causas, orígenes o motivos de las enfermedades.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-conceptos",
+   "ideas": {
+    "a": "t9-etimologia-etiologia",
+    "b": "t9-semiologia-es-diagnostico",
+    "c": "t9-patogenia-es-causa"
+   },
+   "leccion": {
+    "porque": "La etiología estudia las causas, orígenes o motivos de las enfermedades.",
+    "descartes": {
+     "a": "Eso es la etimología.",
+     "b": "Eso es la semiología.",
+     "c": "Eso es la patogenia."
+    },
+    "truco": "EtIOlogía, causa; etiMOlogía, palabras."
+   }
+  },
+  {
+   "id": "t9-p011",
+   "tema": "signos",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Es un signo, y no un síntoma:",
+   "opciones": {
+    "a": "Dolor de cabeza.",
+    "b": "Náuseas.",
+    "c": "Una temperatura de 38,5 °C medida con termómetro.",
+    "d": "Sensación de cansancio."
+   },
+   "correcta": "c",
+   "explicacion": "Un signo es objetivo: se observa o se mide.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-conceptos",
+   "ideas": {
+    "a": "t9-signo-sintoma-igual",
+    "b": "t9-signo-sintoma-igual",
+    "d": "t9-signo-sintoma-igual"
+   },
+   "leccion": {
+    "porque": "Un signo es objetivo: se observa o se mide. La fiebre medida con termómetro lo es.",
+    "descartes": {
+     "a": "El dolor solo lo percibe la persona: es síntoma.",
+     "b": "Las náuseas son una sensación: síntoma.",
+     "d": "El cansancio lo refiere la persona: síntoma."
+    },
+    "truco": "Síntoma lo siente el paciente; signo lo ve el sanitario."
+   }
+  },
+  {
+   "id": "t9-p012",
+   "tema": "enfermar",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Respecto a los efectos generales del hecho de enfermar, es correcto que:",
+   "opciones": {
+    "a": "Solo hay efectos físicos; lo demás depende del carácter de cada uno.",
+    "b": "La ansiedad, la negación o la regresión indican un trastorno psiquiátrico añadido.",
+    "c": "La familia no se ve afectada si la persona está bien atendida.",
+    "d": "Afectan a la persona en lo físico, lo psicológico y lo social, y también a su familia."
+   },
+   "correcta": "d",
+   "explicacion": "Enfermar afecta a la persona entera, en sus dimensiones física, psicológica y social, y a su familia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el hecho de enfermar y las reacciones psicológicas ante la enfermedad)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-conceptos",
+   "ideas": {
+    "a": "t9-enfermar-solo-fisico",
+    "b": "t9-reaccion-patologica",
+    "c": "t9-enfermar-solo-fisico"
+   },
+   "leccion": {
+    "porque": "Enfermar afecta a la persona entera, en sus dimensiones física, psicológica y social, y a su familia.",
+    "descartes": {
+     "a": "Hay efectos psicológicos y sociales esperables en cualquiera.",
+     "b": "Son reacciones frecuentes de adaptación, no un trastorno.",
+     "c": "La familia también vive la enfermedad: cuidados, miedo, cambios de rol."
+    },
+    "truco": "Se enferma entero."
+   }
+  },
+  {
+   "id": "t9-p013",
+   "tema": "niveles",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Un programa de cribado de cáncer colorrectal es una actividad de:",
+   "opciones": {
+    "a": "Prevención primaria.",
+    "b": "Prevención terciaria.",
+    "c": "Prevención secundaria.",
+    "d": "Promoción de la salud."
+   },
+   "correcta": "c",
+   "explicacion": "El cribado detecta la enfermedad en fase precoz, sin síntomas: prevención secundaria.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-prevencion",
+   "ideas": {
+    "a": "t9-cribado-primaria",
+    "b": "t9-terciaria-curar",
+    "d": "t9-promocion-igual-prevencion"
+   },
+   "leccion": {
+    "porque": "El cribado detecta la enfermedad en fase precoz, sin síntomas: prevención secundaria.",
+    "descartes": {
+     "a": "La primaria evita que la enfermedad aparezca; el cribado la encuentra.",
+     "b": "La terciaria reduce secuelas de una enfermedad ya establecida.",
+     "d": "La promoción no se dirige a una enfermedad concreta."
+    },
+    "truco": "Primaria evita, secundaria encuentra, terciaria repara."
+   }
+  },
+  {
+   "id": "t9-p014",
+   "tema": "cribados",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "NO forma parte de los programas de cribado poblacional de cáncer de la cartera común del SNS el cáncer de:",
+   "opciones": {
+    "a": "Mama.",
+    "b": "Cérvix.",
+    "c": "Próstata.",
+    "d": "Colon y recto."
+   },
+   "correcta": "c",
+   "explicacion": "Los tres cribados poblacionales de cáncer del SNS son mama, cérvix y colorrectal.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Cartera común básica de servicios del SNS: programas de cribado poblacional de cáncer (Orden SSI/2065/2014)",
+    "organismo": "Ministerio de Sanidad",
+    "fecha": "2014",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/home.htm"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-prevencion",
+   "ideas": {
+    "a": "t9-cribados-cancer",
+    "b": "t9-cribados-cancer",
+    "d": "t9-cribados-cancer"
+   },
+   "leccion": {
+    "porque": "Los tres cribados poblacionales de cáncer del SNS son mama, cérvix y colorrectal. El de próstata no está.",
+    "descartes": {
+     "a": "Mama sí: mamografía bienal de 50 a 69 años.",
+     "b": "Cérvix sí: mujeres de 25 a 65.",
+     "d": "Colorrectal sí: sangre oculta en heces de 50 a 69."
+    },
+    "truco": "Mama, cuello y colon. Próstata, no."
+   }
+  },
+  {
+   "id": "t9-p015",
+   "tema": "niveles",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "La vacunación antigripal de las personas mayores de 65 años es prevención:",
+   "opciones": {
+    "a": "Primaria.",
+    "b": "Secundaria.",
+    "c": "Terciaria.",
+    "d": "Cuaternaria."
+   },
+   "correcta": "a",
+   "explicacion": "La vacuna evita que aparezca la gripe: prevención primaria, sea cual sea la edad.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-prevencion",
+   "ideas": {
+    "b": "t9-vacuna-no-primaria",
+    "c": "t9-vacuna-no-primaria",
+    "d": "t9-vacuna-no-primaria"
+   },
+   "leccion": {
+    "porque": "La vacuna evita que aparezca la gripe: prevención primaria, sea cual sea la edad.",
+    "descartes": {
+     "b": "La secundaria detecta una enfermedad ya iniciada.",
+     "c": "La terciaria reduce secuelas de una enfermedad establecida.",
+     "d": "La cuaternaria evita el exceso de intervenciones médicas."
+    },
+    "truco": "Vacuna = primaria."
+   }
+  },
+  {
+   "id": "t9-p016",
+   "tema": "niveles",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "La rehabilitación tras un ictus para reducir las secuelas es prevención:",
+   "opciones": {
+    "a": "Secundaria.",
+    "b": "Terciaria.",
+    "c": "Primaria.",
+    "d": "No es prevención, es promoción de la salud."
+   },
+   "correcta": "b",
+   "explicacion": "Reducir secuelas de una enfermedad ya establecida es prevención terciaria.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-prevencion",
+   "ideas": {
+    "a": "t9-terciaria-curar",
+    "c": "t9-terciaria-curar",
+    "d": "t9-promocion-igual-prevencion"
+   },
+   "leccion": {
+    "porque": "Reducir secuelas de una enfermedad ya establecida es prevención terciaria.",
+    "descartes": {
+     "a": "La secundaria detecta antes de que haya síntomas; el ictus ya ha ocurrido.",
+     "c": "La primaria actúa antes del ictus.",
+     "d": "La rehabilitación se dirige a una enfermedad concreta: es prevención."
+    },
+    "truco": "Terciaria repara."
+   }
+  },
+  {
+   "id": "t9-p017",
+   "tema": "cribados",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "En el cribado de cáncer de mama del SNS, la población diana y la prueba son:",
+   "opciones": {
+    "a": "Todas las mujeres desde los 40 años, con mamografía anual.",
+    "b": "Mujeres de 25 a 65 años, con citología.",
+    "c": "Mujeres de 50 a 69 años, con mamografía cada dos años.",
+    "d": "Mujeres de 50 a 69 años, con ecografía anual."
+   },
+   "correcta": "c",
+   "explicacion": "El cribado de mama se ofrece a mujeres de 50 a 69 años con mamografía cada dos años.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Cartera común básica de servicios del SNS: programas de cribado poblacional de cáncer (Orden SSI/2065/2014)",
+    "organismo": "Ministerio de Sanidad",
+    "fecha": "2014",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/home.htm"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-prevencion",
+   "ideas": {
+    "a": "t9-cribados-cancer",
+    "b": "t9-cribados-cancer",
+    "d": "t9-cribados-cancer"
+   },
+   "leccion": {
+    "porque": "El cribado de mama se ofrece a mujeres de 50 a 69 años con mamografía cada dos años.",
+    "descartes": {
+     "a": "La edad diana empieza a los 50 y el intervalo es de dos años.",
+     "b": "Esa es la población del cribado de cérvix.",
+     "d": "La prueba es la mamografía, no la ecografía."
+    },
+    "truco": "Mama: 50-69, mamografía bienal."
+   }
+  },
+  {
+   "id": "t9-p018",
+   "tema": "promocion",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "La Carta de Ottawa (1986) entiende la promoción de la salud como:",
+   "opciones": {
+    "a": "El conjunto de medidas para evitar la aparición de una enfermedad concreta.",
+    "b": "Proporcionar a los pueblos los medios necesarios para mejorar su salud y ejercer un mayor control sobre ella.",
+    "c": "La asistencia sanitaria esencial, accesible a todos, que es el primer contacto con el sistema.",
+    "d": "La transmisión de información sanitaria a la población."
+   },
+   "correcta": "b",
+   "explicacion": "Para Ottawa, promover la salud es dar a las personas los medios para mejorarla y controlarla mejor.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Carta de Ottawa para la Promoción de la Salud",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "1986",
+    "url": "https://www.who.int/teams/health-promotion/enhanced-wellbeing/first-global-conference",
+    "cita": "La promoción de la salud consiste en proporcionar a los pueblos los medios necesarios para mejorar su salud y ejercer un mayor control sobre la misma."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-promocion",
+   "ideas": {
+    "a": "t9-promocion-igual-prevencion",
+    "c": "t9-ottawa-alma-ata",
+    "d": "t9-eps-solo-informar"
+   },
+   "leccion": {
+    "porque": "Para Ottawa, promover la salud es dar a las personas los medios para mejorarla y controlarla mejor.",
+    "descartes": {
+     "a": "Eso es prevención: tiene una enfermedad diana.",
+     "c": "Eso es la atención primaria de Alma-Ata (1978).",
+     "d": "Informar es solo una herramienta; la promoción va más allá."
+    },
+    "truco": "Promover es capacitar."
+   }
+  },
+  {
+   "id": "t9-p019",
+   "tema": "mayores",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "En la población anciana, NO es un objetivo de la promoción de la salud:",
+   "opciones": {
+    "a": "Mantener un menor grado de autonomía.",
+    "b": "Evitar la aparición de enfermedades.",
+    "c": "Mejorar la calidad de vida.",
+    "d": "Fomentar comportamientos que favorezcan un estilo de vida adecuado."
+   },
+   "correcta": "a",
+   "explicacion": "En mayores se busca mantener la máxima autonomía posible.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: promoción de la salud en las personas mayores)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-promocion",
+   "ideas": {
+    "b": "t9-promocion-igual-prevencion",
+    "c": "t9-anciano-menos-autonomia",
+    "d": "t9-anciano-menos-autonomia"
+   },
+   "leccion": {
+    "porque": "En mayores se busca mantener la máxima autonomía posible. Reducirla no es un objetivo.",
+    "descartes": {
+     "b": "Evitar enfermedades sí es objetivo; promoción y prevención van juntas.",
+     "c": "Mejorar la calidad de vida es un objetivo central.",
+     "d": "Fomentar estilos de vida saludables es un objetivo."
+    },
+    "truco": "Con los mayores, más autonomía, nunca menos."
+   }
+  },
+  {
+   "id": "t9-p020",
+   "tema": "eps",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Es un método indirecto de educación para la salud:",
+   "opciones": {
+    "a": "Una charla en el centro de salud.",
+    "b": "El diálogo en la consulta.",
+    "c": "Una clase en un colegio.",
+    "d": "Un folleto informativo."
+   },
+   "correcta": "d",
+   "explicacion": "En el folleto hay un medio entre quien educa y quien recibe el mensaje: es indirecto.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: educación para la salud, métodos y medios)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-promocion",
+   "ideas": {
+    "a": "t9-eps-metodo-directo",
+    "b": "t9-eps-metodo-directo",
+    "c": "t9-eps-metodo-directo"
+   },
+   "leccion": {
+    "porque": "En el folleto hay un medio entre quien educa y quien recibe el mensaje: es indirecto.",
+    "descartes": {
+     "a": "En la charla hay contacto directo.",
+     "b": "El diálogo es el método directo por excelencia.",
+     "c": "En la clase el educador está presente."
+    },
+    "truco": "Directo = cara a cara; indirecto = papel o pantalla en medio."
+   }
+  },
+  {
+   "id": "t9-p021",
+   "tema": "eps",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "El objetivo final de la educación para la salud es:",
+   "opciones": {
+    "a": "Que la población conozca los riesgos para su salud.",
+    "b": "Que las personas obedezcan las indicaciones del personal sanitario.",
+    "c": "Detectar precozmente las enfermedades.",
+    "d": "Que las personas adopten y mantengan conductas saludables por decisión propia."
+   },
+   "correcta": "d",
+   "explicacion": "La educación para la salud busca cambios de conducta voluntarios y mantenidos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: educación para la salud, métodos y medios)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-promocion",
+   "ideas": {
+    "a": "t9-eps-solo-informar",
+    "b": "t9-eps-solo-informar",
+    "c": "t9-promocion-igual-prevencion"
+   },
+   "leccion": {
+    "porque": "La educación para la salud busca cambios de conducta voluntarios y mantenidos.",
+    "descartes": {
+     "a": "Conocer es un paso, pero no garantiza el cambio.",
+     "b": "Obedecer no es elegir: el cambio debe ser propio.",
+     "c": "La detección precoz es prevención secundaria."
+    },
+    "truco": "EpS: capacitar para cambiar."
+   }
+  },
+  {
+   "id": "t9-p022",
+   "tema": "lovg",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Según la Ley Orgánica 1/2004, la violencia de género que regula es la que se ejerce sobre las mujeres por:",
+   "opciones": {
+    "a": "Su cónyuge actual.",
+    "b": "Quien conviva con ellas.",
+    "c": "Quienes sean o hayan sido sus cónyuges o estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia.",
+    "d": "Cualquier hombre, sea o no conocido."
+   },
+   "correcta": "c",
+   "explicacion": "El artículo 1.1 incluye a cónyuges y parejas, actuales o pasadas, aun sin convivencia.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOVG",
+    "articulo": "1.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a1",
+    "cita": "por parte de quienes sean o hayan sido sus cónyuges o de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-vg-ley",
+   "ideas": {
+    "a": "t9-vg-solo-convivencia",
+    "b": "t9-vg-solo-convivencia",
+    "d": "t9-vg-lovg-cualquier-agresor"
+   },
+   "leccion": {
+    "porque": "El artículo 1.1 incluye a cónyuges y parejas, actuales o pasadas, aun sin convivencia.",
+    "descartes": {
+     "a": "También incluye exparejas y parejas no casadas.",
+     "b": "No hace falta convivir.",
+     "d": "La LO 1/2004 se centra en la pareja o expareja; la ley de Cantabria es más amplia."
+    },
+    "truco": "Pareja o ex, casados o no, convivan o no."
+   }
+  },
+  {
+   "id": "t9-p023",
+   "tema": "lovg",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Según la Ley Orgánica 1/2004, la violencia de género comprende:",
+   "opciones": {
+    "a": "Solo las agresiones físicas que causan lesión.",
+    "b": "Todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad.",
+    "c": "La violencia física y la sexual, pero no la psicológica.",
+    "d": "Solo las conductas por las que exista condena firme."
+   },
+   "correcta": "b",
+   "explicacion": "El artículo 1.3 incluye la violencia física y psicológica, las agresiones sexuales, amenazas, coacciones y privación de libertad.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOVG",
+    "articulo": "1.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a1",
+    "cita": "comprende todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-vg-ley",
+   "ideas": {
+    "a": "t9-vg-solo-fisica",
+    "c": "t9-vg-solo-fisica",
+    "d": "t9-vg-solo-fisica"
+   },
+   "leccion": {
+    "porque": "El artículo 1.3 incluye la violencia física y psicológica, las agresiones sexuales, amenazas, coacciones y privación de libertad.",
+    "descartes": {
+     "a": "No hace falta lesión física.",
+     "c": "La violencia psicológica está incluida expresamente.",
+     "d": "La ley define la violencia, no exige condena."
+    },
+    "truco": "Física, psicológica, sexual, amenazas, coacciones y privación de libertad."
+   }
+  },
+  {
+   "id": "t9-p024",
+   "tema": "cantabria",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Según el artículo 2 de la Ley de Cantabria 1/2004, la violencia de género puede darse:",
+   "opciones": {
+    "a": "Solo en el ámbito familiar o privado.",
+    "b": "Solo en el ámbito público.",
+    "c": "Tanto en público como en la vida familiar o privada.",
+    "d": "Solo entre personas que son o han sido pareja."
+   },
+   "correcta": "c",
+   "explicacion": "La ley de Cantabria cubre la violencia tanto si ocurre en público como en la vida familiar o privada.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LVMCAN",
+    "articulo": "2.1",
+    "url": "https://www.boe.es/buscar/legislacion.php",
+    "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-vg-ley",
+   "ideas": {
+    "a": "t9-vg-cantabria-un-ambito",
+    "b": "t9-vg-cantabria-un-ambito",
+    "d": "t9-vg-cantabria-solo-pareja"
+   },
+   "leccion": {
+    "porque": "La ley de Cantabria cubre la violencia tanto si ocurre en público como en la vida familiar o privada.",
+    "descartes": {
+     "a": "También cubre el ámbito público.",
+     "b": "También cubre el ámbito familiar o privado.",
+     "d": "La ley de Cantabria no exige relación de pareja."
+    },
+    "truco": "En Cantabria: en público y en privado."
+   }
+  },
+  {
+   "id": "t9-p025",
+   "tema": "lovg",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Según la Ley Orgánica 1/2004, las Administraciones sanitarias promoverán actuaciones de los profesionales sanitarios para:",
+   "opciones": {
+    "a": "La investigación policial de los casos.",
+    "b": "La detección precoz de la violencia de género.",
+    "c": "Tratar solo las lesiones físicas.",
+    "d": "La mediación entre la víctima y el agresor."
+   },
+   "correcta": "b",
+   "explicacion": "El artículo 15 encarga a los profesionales sanitarios la detección precoz de la violencia de género.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOVG",
+    "articulo": "15.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a15",
+    "cita": "promoverán e impulsarán actuaciones de los profesionales sanitarios para la detección precoz de la violencia de género"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-vg-ley",
+   "ideas": {
+    "a": "t9-vg-no-es-sanitario",
+    "c": "t9-vg-solo-fisica",
+    "d": "t9-vg-no-es-sanitario"
+   },
+   "leccion": {
+    "porque": "El artículo 15 encarga a los profesionales sanitarios la detección precoz de la violencia de género.",
+    "descartes": {
+     "a": "Investigar no es función sanitaria.",
+     "c": "La atención es integral, no solo física.",
+     "d": "La mediación no es tarea sanitaria y no procede en violencia de género."
+    },
+    "truco": "En sanidad: detectar pronto."
+   }
+  },
+  {
+   "id": "t9-p026",
+   "tema": "lovg",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Según el artículo 2 de la Ley Orgánica 1/2004, la ley articula:",
+   "opciones": {
+    "a": "Solo medidas penales contra el agresor.",
+    "b": "Un conjunto integral de medidas encaminadas a alcanzar varios fines, como la sensibilización, los derechos de las víctimas y sus derechos laborales.",
+    "c": "Solo campañas de sensibilización.",
+    "d": "Solo medidas que obligan a la víctima a denunciar."
+   },
+   "correcta": "b",
+   "explicacion": "El artículo 2 habla de un conjunto integral de medidas con varios fines.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOVG",
+    "articulo": "2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a2",
+    "cita": "A través de esta Ley se articula un conjunto integral de medidas encaminadas a alcanzar los siguientes fines"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-vg-ley",
+   "ideas": {
+    "a": "t9-vg-fines-uno-solo",
+    "c": "t9-vg-fines-uno-solo",
+    "d": "t9-vg-fines-uno-solo"
+   },
+   "leccion": {
+    "porque": "El artículo 2 habla de un conjunto integral de medidas con varios fines.",
+    "descartes": {
+     "a": "Hay medidas penales, pero también educativas, sanitarias, laborales y sociales.",
+     "c": "La sensibilización es solo uno de los fines.",
+     "d": "La ley no condiciona los derechos a que la víctima denuncie de forma obligatoria."
+    },
+    "truco": "Ley integral: muchos fines a la vez."
+   }
+  },
+  {
+   "id": "t9-p027",
+   "tema": "cantabria",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Según la Ley de Cantabria 1/2004, la violencia de género es la basada en:",
+   "opciones": {
+    "a": "La pertenencia de la víctima a una minoría étnica.",
+    "b": "La relación de pareja entre la víctima y el agresor.",
+    "c": "La pertenencia de la víctima al sexo femenino.",
+    "d": "La dependencia económica de la víctima."
+   },
+   "correcta": "c",
+   "explicacion": "La ley de Cantabria la basa en la pertenencia de la víctima al sexo femenino.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LVMCAN",
+    "articulo": "2.1",
+    "url": "https://www.boe.es/buscar/legislacion.php",
+    "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-vg-ley",
+   "ideas": {
+    "a": "t9-vg-otra-base",
+    "b": "t9-vg-cantabria-solo-pareja",
+    "d": "t9-vg-otra-base"
+   },
+   "leccion": {
+    "porque": "La ley de Cantabria la basa en la pertenencia de la víctima al sexo femenino.",
+    "descartes": {
+     "a": "La etnia no es el fundamento.",
+     "b": "No exige relación de pareja.",
+     "d": "La dependencia es un factor de riesgo, no el fundamento."
+    },
+    "truco": "Género: por ser mujer."
+   }
+  },
+  {
+   "id": "t9-p028",
+   "tema": "protocolo",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Según el Protocolo común del SNS, NO es una función del personal sanitario ante la violencia de género:",
+   "opciones": {
+    "a": "Preguntar con regularidad a todas las mujeres sobre la violencia, como actividad preventiva.",
+    "b": "Registrar la atención en la historia clínica.",
+    "c": "Informar a la familia de la mujer para que la proteja.",
+    "d": "Mantener la privacidad y la confidencialidad."
+   },
+   "correcta": "c",
+   "explicacion": "Se informa y se remite a la propia mujer, con confidencialidad.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+    "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "fecha": "2012",
+    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+    "pagina": "Funciones del personal sanitario (recomendaciones de la OMS)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-vg-sanidad",
+   "ideas": {
+    "a": "t9-vg-preguntar-solo-sospecha",
+    "b": "t9-vg-no-registrar",
+    "d": "t9-vg-implicar-familia"
+   },
+   "leccion": {
+    "porque": "Se informa y se remite a la propia mujer, con confidencialidad. Informar a la familia por su cuenta no es una función.",
+    "descartes": {
+     "a": "Preguntar a todas es una función expresa.",
+     "b": "Registrar en la historia es una función expresa.",
+     "d": "La confidencialidad es una función expresa."
+    },
+    "truco": "A la mujer, no a la familia."
+   }
+  },
+  {
+   "id": "t9-p029",
+   "tema": "sospecha",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Según el Protocolo común, es un indicador de sospecha en la utilización de servicios sanitarios:",
+   "opciones": {
+    "a": "No acudir nunca al centro de salud.",
+    "b": "El uso repetitivo de los servicios de urgencias.",
+    "c": "Acudir sin la pareja cuando antes venía con ella.",
+    "d": "Cumplir siempre las citas."
+   },
+   "correcta": "b",
+   "explicacion": "El uso repetitivo de urgencias es un indicador de sospecha, junto con la hiperfrecuentación alternada con abandonos.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+    "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "fecha": "2012",
+    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+    "pagina": "Indicadores de sospecha"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-vg-sanidad",
+   "ideas": {
+    "a": "t9-vg-usa-poco-servicios",
+    "c": "t9-vg-sin-pareja-sospecha",
+    "d": "t9-vg-usa-poco-servicios"
+   },
+   "leccion": {
+    "porque": "El uso repetitivo de urgencias es un indicador de sospecha, junto con la hiperfrecuentación alternada con abandonos.",
+    "descartes": {
+     "a": "Lo sospechoso es alternar periodos de mucho uso con largas ausencias.",
+     "c": "Es al revés: acudir con la pareja cuando antes no lo hacía.",
+     "d": "Lo sospechoso es incumplir citas y tratamientos."
+    },
+    "truco": "Mucho y luego nada; urgencias una y otra vez."
+   }
+  },
+  {
+   "id": "t9-p030",
+   "tema": "sospecha",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Ante una mujer que acude con lesiones, es un indicador de sospecha de maltrato:",
+   "opciones": {
+    "a": "Que la lesión sea grave.",
+    "b": "Que la pareja la deje entrar sola a la consulta.",
+    "c": "Que acuda en cuanto se produce la lesión.",
+    "d": "El retraso en pedir asistencia y la incongruencia entre la lesión y la explicación."
+   },
+   "correcta": "d",
+   "explicacion": "El retraso en la demanda de asistencia y la incongruencia entre lesión y explicación son indicadores clásicos.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+    "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "fecha": "2012",
+    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+    "pagina": "Indicadores de sospecha"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-vg-sanidad",
+   "ideas": {
+    "a": "t9-vg-lesion-explicada",
+    "b": "t9-vg-sin-pareja-sospecha",
+    "c": "t9-vg-lesion-explicada"
+   },
+   "leccion": {
+    "porque": "El retraso en la demanda de asistencia y la incongruencia entre lesión y explicación son indicadores clásicos.",
+    "descartes": {
+     "a": "La gravedad no es lo que define la sospecha.",
+     "b": "Lo sospechoso es la pareja que no la deja sola.",
+     "c": "Lo sospechoso es el retraso."
+    },
+    "truco": "Tarde y sin encajar: sospecha."
+   }
+  },
+  {
+   "id": "t9-p031",
+   "tema": "protocolo",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Según el Protocolo común, ¿a quién se pregunta por la violencia de género?",
+   "opciones": {
+    "a": "Solo a las mujeres que presentan lesiones.",
+    "b": "Solo si la mujer saca el tema.",
+    "c": "A la pareja, para contrastar lo que cuenta la mujer.",
+    "d": "A todas las mujeres, con regularidad y cuando sea factible, como actividad preventiva habitual."
+   },
+   "correcta": "d",
+   "explicacion": "Se pregunta con regularidad a todas las mujeres, como tarea habitual de las actividades preventivas.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+    "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "fecha": "2012",
+    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+    "pagina": "Funciones del personal sanitario (recomendaciones de la OMS)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-vg-sanidad",
+   "ideas": {
+    "a": "t9-vg-preguntar-solo-sospecha",
+    "b": "t9-vg-preguntar-solo-sospecha",
+    "c": "t9-vg-implicar-familia"
+   },
+   "leccion": {
+    "porque": "Se pregunta con regularidad a todas las mujeres, como tarea habitual de las actividades preventivas.",
+    "descartes": {
+     "a": "Muchas violencias no dejan lesiones.",
+     "b": "Esperar a que lo cuente deja casos sin detectar.",
+     "c": "Preguntar a la pareja puede poner en peligro a la mujer."
+    },
+    "truco": "Pregunta a todas."
+   }
+  },
+  {
+   "id": "t9-p032",
+   "tema": "discriminacion",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Según la Ley Orgánica 3/2007, una práctica aparentemente neutra que pone a personas de un sexo en desventaja particular, sin justificación objetiva, es:",
+   "opciones": {
+    "a": "Discriminación directa.",
+    "b": "Discriminación indirecta.",
+    "c": "Acoso por razón de sexo.",
+    "d": "Una acción positiva."
+   },
+   "correcta": "b",
+   "explicacion": "Es la definición de discriminación indirecta del artículo 6.2.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "6.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a6",
+    "cita": "una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-igualdad",
+   "ideas": {
+    "a": "t9-igualdad-solo-directa",
+    "c": "t9-acoso-sexual-igual-razon-sexo",
+    "d": "t9-accion-positiva-discrimina"
+   },
+   "leccion": {
+    "porque": "Es la definición de discriminación indirecta del artículo 6.2.",
+    "descartes": {
+     "a": "La directa trata peor a alguien por su sexo de forma expresa.",
+     "c": "El acoso es un comportamiento contra la dignidad de una persona.",
+     "d": "La acción positiva corrige desigualdades a favor de las mujeres."
+    },
+    "truco": "Indirecta: neutra en la forma, desigual en el efecto."
+   }
+  },
+  {
+   "id": "t9-p033",
+   "tema": "acoso",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Según la Ley Orgánica 3/2007, un comportamiento verbal o físico de naturaleza sexual que atenta contra la dignidad de una persona es:",
+   "opciones": {
+    "a": "Acoso por razón de sexo.",
+    "b": "Discriminación indirecta.",
+    "c": "Acoso sexual.",
+    "d": "Trato desfavorable por maternidad."
+   },
+   "correcta": "c",
+   "explicacion": "El contenido sexual es lo que define el acoso sexual del artículo 7.1.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "7.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a7",
+    "cita": "constituye acoso sexual cualquier comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-igualdad",
+   "ideas": {
+    "a": "t9-acoso-sexual-igual-razon-sexo",
+    "b": "t9-igualdad-solo-directa",
+    "d": "t9-acoso-sexual-igual-razon-sexo"
+   },
+   "leccion": {
+    "porque": "El contenido sexual es lo que define el acoso sexual del artículo 7.1.",
+    "descartes": {
+     "a": "El acoso por razón de sexo no tiene contenido sexual.",
+     "b": "No es una práctica neutra: es un comportamiento contra una persona.",
+     "d": "El trato desfavorable por maternidad es discriminación directa, sin contenido sexual."
+    },
+    "truco": "Sexual: contenido sexual."
+   }
+  },
+  {
+   "id": "t9-p034",
+   "tema": "equilibrada",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Según la Ley Orgánica 3/2007, hay composición equilibrada cuando las personas de cada sexo:",
+   "opciones": {
+    "a": "Son exactamente el 50 %.",
+    "b": "No superan el 70 % ni son menos del 30 %.",
+    "c": "No superan el 60 % ni son menos del 40 %.",
+    "d": "Las mujeres son al menos la mitad."
+   },
+   "correcta": "c",
+   "explicacion": "La disposición adicional primera fija el margen del 40 al 60 % para cada sexo.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "Disposición adicional primera",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#daprimera",
+    "cita": "las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-igualdad",
+   "ideas": {
+    "a": "t9-equilibrada-50",
+    "b": "t9-equilibrada-50",
+    "d": "t9-equilibrada-50"
+   },
+   "leccion": {
+    "porque": "La disposición adicional primera fija el margen del 40 al 60 % para cada sexo.",
+    "descartes": {
+     "a": "No hace falta el 50 % exacto.",
+     "b": "El margen es 40-60, no 30-70.",
+     "d": "El criterio es el mismo para los dos sexos."
+    },
+    "truco": "Equilibrada: 40-60."
+   }
+  },
+  {
+   "id": "t9-p035",
+   "tema": "accion-positiva",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Las medidas específicas a favor de las mujeres para corregir situaciones patentes de desigualdad de hecho se llaman, en la Ley Orgánica 3/2007:",
+   "opciones": {
+    "a": "Acciones positivas.",
+    "b": "Discriminación inversa, prohibida por la ley.",
+    "c": "Discriminación indirecta.",
+    "d": "Composición equilibrada."
+   },
+   "correcta": "a",
+   "explicacion": "El artículo 11 las llama acciones positivas y obliga a los poderes públicos a adoptarlas.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "11.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a11",
+    "cita": "los Poderes Públicos adoptarán medidas específicas en favor de las mujeres para corregir situaciones patentes de desigualdad de hecho respecto de los hombres"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-igualdad",
+   "ideas": {
+    "b": "t9-accion-positiva-discrimina",
+    "c": "t9-igualdad-solo-directa",
+    "d": "t9-equilibrada-50"
+   },
+   "leccion": {
+    "porque": "El artículo 11 las llama acciones positivas y obliga a los poderes públicos a adoptarlas.",
+    "descartes": {
+     "b": "La ley las permite y las exige mientras exista la desigualdad.",
+     "c": "La discriminación indirecta es un perjuicio, no una medida correctora.",
+     "d": "La composición equilibrada es el reparto 40-60 en órganos y listas."
+    },
+    "truco": "Acción positiva: igualar lo que la realidad desiguala."
+   }
+  },
+  {
+   "id": "t9-p036",
+   "tema": "patologia",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "La disminución de la concentración de hemoglobina y del hematocrito por debajo de los valores normales se denomina:",
+   "opciones": {
+    "a": "Trombocitosis.",
+    "b": "Anemia.",
+    "c": "Leucemia.",
+    "d": "Hemocromatosis."
+   },
+   "correcta": "b",
+   "explicacion": "La anemia es la falta de hemoglobina o de glóbulos rojos: baja la hemoglobina y baja el hematocrito.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-conceptos",
+   "ideas": {
+    "a": "t9-anemia-otro-termino",
+    "c": "t9-anemia-otro-termino",
+    "d": "t9-anemia-otro-termino"
+   },
+   "leccion": {
+    "porque": "La anemia es la falta de hemoglobina o de glóbulos rojos: baja la hemoglobina y baja el hematocrito.",
+    "descartes": {
+     "a": "La trombocitosis es un exceso de plaquetas.",
+     "c": "La leucemia es un cáncer de los glóbulos blancos.",
+     "d": "La hemocromatosis es una acumulación de hierro."
+    },
+    "truco": "An-emia: falta de sangre roja."
+   }
+  },
+  {
+   "id": "t9-p037",
+   "tema": "patologia",
+   "subtema": "",
+   "materia": 9,
+   "enunciado": "Identificar una enfermedad a partir de los signos, los síntomas, la historia clínica, la exploración y las pruebas complementarias se denomina:",
+   "opciones": {
+    "a": "Semiología.",
+    "b": "Fisiopatología.",
+    "c": "Diagnóstico.",
+    "d": "Patogenia."
+   },
+   "correcta": "c",
+   "explicacion": "Diagnosticar es identificar la enfermedad usando todos esos datos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t9-conceptos",
+   "ideas": {
+    "a": "t9-semiologia-es-diagnostico",
+    "b": "t9-semiologia-es-diagnostico",
+    "d": "t9-patogenia-es-causa"
+   },
+   "leccion": {
+    "porque": "Diagnosticar es identificar la enfermedad usando todos esos datos.",
+    "descartes": {
+     "a": "La semiología estudia los signos y síntomas, pero no es el acto de identificar la enfermedad.",
+     "b": "La fisiopatología estudia cómo se alteran las funciones del organismo.",
+     "d": "La patogenia estudia el mecanismo de la enfermedad."
+    },
+    "truco": "Señales (semiología) → nombre (diagnóstico)."
+   }
+  },
+  {
+   "id": "t10-p001",
+   "tema": "conceptos",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Según la Ley 31/1995, de Prevención de Riesgos Laborales, se entiende como «riesgo laboral»:",
+   "opciones": {
+    "a": "La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo.",
+    "b": "Las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo.",
+    "c": "El conjunto de medidas para evitar los daños.",
+    "d": "La lesión corporal sufrida con ocasión del trabajo."
+   },
+   "correcta": "a",
+   "explicacion": "Riesgo es posibilidad de daño.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "4.2.º",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+    "cita": "la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-conceptos",
+   "ideas": {
+    "b": "t10-riesgo-es-dano",
+    "c": "t10-prevencion-solo-tras-accidente",
+    "d": "t10-riesgo-es-dano"
+   },
+   "leccion": {
+    "porque": "La ley define el riesgo laboral como la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo.",
+    "descartes": {
+     "b": "Eso son los daños derivados del trabajo.",
+     "c": "Eso es la prevención.",
+     "d": "Eso se parece a la definición de accidente de trabajo de la LGSS."
+    },
+    "truco": "Riesgo, lo que puede pasar."
+   }
+  },
+  {
+   "id": "t10-p002",
+   "tema": "conceptos",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Entre los principios de la acción preventiva de la Ley 31/1995 está:",
+   "opciones": {
+    "a": "Anteponer la protección colectiva a la individual.",
+    "b": "Anteponer la protección individual a la colectiva.",
+    "c": "Empezar siempre por entregar equipos de protección individual.",
+    "d": "Actuar solo cuando se produce un daño."
+   },
+   "correcta": "a",
+   "explicacion": "Lo colectivo, antes que lo individual.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "15.1.h)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+    "cita": "Adoptar medidas que antepongan la protección colectiva a la individual."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-conceptos",
+   "ideas": {
+    "b": "t10-epi-primero",
+    "c": "t10-epi-primero",
+    "d": "t10-prevencion-solo-tras-accidente"
+   },
+   "leccion": {
+    "porque": "El art. 15 pide evitar los riesgos, combatirlos en su origen y anteponer la protección colectiva a la individual.",
+    "descartes": {
+     "b": "Es al revés.",
+     "c": "El EPI es el último recurso.",
+     "d": "Prevenir es actuar antes del daño."
+    },
+    "truco": "Colectivo antes que individual."
+   }
+  },
+  {
+   "id": "t10-p003",
+   "tema": "conceptos",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "El primero de los principios de la acción preventiva es:",
+   "opciones": {
+    "a": "Evitar los riesgos.",
+    "b": "Proporcionar equipos de protección individual.",
+    "c": "Investigar los accidentes.",
+    "d": "Indemnizar los daños."
+   },
+   "correcta": "a",
+   "explicacion": "Evitar los riesgos.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "15.1.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+    "cita": "Evitar los riesgos."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-conceptos",
+   "ideas": {
+    "b": "t10-epi-primero",
+    "c": "t10-prevencion-solo-tras-accidente",
+    "d": "t10-prevencion-solo-tras-accidente"
+   },
+   "leccion": {
+    "porque": "La acción preventiva empieza por evitar los riesgos; los que no se puedan evitar se evalúan y se combaten en su origen.",
+    "descartes": {
+     "b": "Es la última barrera, no la primera.",
+     "c": "Investigar llega después del accidente.",
+     "d": "Indemnizar no previene."
+    },
+    "truco": "Primero, evitar."
+   }
+  },
+  {
+   "id": "t10-p004",
+   "tema": "at_ep",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "El accidente que sufre una TCAE al ir desde su casa al hospital para empezar su turno:",
+   "opciones": {
+    "a": "Es accidente de trabajo (in itinere).",
+    "b": "No es accidente de trabajo, porque no ocurre en el centro.",
+    "c": "Es enfermedad profesional.",
+    "d": "Solo es accidente de trabajo si lleva el uniforme puesto."
+   },
+   "correcta": "a",
+   "explicacion": "Al ir o volver del trabajo: accidente in itinere.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGSS",
+    "articulo": "156.2.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a156",
+    "cita": "Los que sufra el trabajador al ir o al volver del lugar de trabajo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-at-ep",
+   "ideas": {
+    "b": "t10-in-itinere-no",
+    "c": "t10-ep-cualquier-enfermedad",
+    "d": "t10-in-itinere-no"
+   },
+   "leccion": {
+    "porque": "La LGSS incluye expresamente como accidente de trabajo el que se sufre al ir o al volver del lugar de trabajo.",
+    "descartes": {
+     "b": "La ley no exige estar en el centro.",
+     "c": "Una lesión por accidente no es enfermedad profesional.",
+     "d": "El uniforme no tiene nada que ver."
+    },
+    "truco": "De camino también cuenta."
+   }
+  },
+  {
+   "id": "t10-p005",
+   "tema": "at_ep",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Para que una enfermedad sea enfermedad profesional es necesario que:",
+   "opciones": {
+    "a": "Esté en el cuadro oficial y la provoque, en esa actividad, el agente que el cuadro indica.",
+    "b": "La cause el trabajo, aunque no esté en ningún cuadro.",
+    "c": "Se produzca en el centro de trabajo.",
+    "d": "La declare el propio trabajador."
+   },
+   "correcta": "a",
+   "explicacion": "Cuadro, actividad y agente.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGSS",
+    "articulo": "157",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a157",
+    "cita": "Se entenderá por enfermedad profesional la contraída a consecuencia del trabajo ejecutado por cuenta ajena en las actividades que se especifiquen en el cuadro que se apruebe por las disposiciones de aplicación y desarrollo de esta ley"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-at-ep",
+   "ideas": {
+    "b": "t10-ep-cualquier-enfermedad",
+    "c": "t10-in-itinere-no",
+    "d": "t10-presuncion-contraria"
+   },
+   "leccion": {
+    "porque": "La LGSS exige que la enfermedad se contraiga en las actividades del cuadro y la provoquen los elementos o sustancias que el cuadro indica.",
+    "descartes": {
+     "b": "Las que no están en el cuadro se protegen como accidente de trabajo.",
+     "c": "No depende del lugar, sino del cuadro.",
+     "d": "No basta con declararlo."
+    },
+    "truco": "Profesional = está en el cuadro."
+   }
+  },
+  {
+   "id": "t10-p006",
+   "tema": "at_ep",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Las lesiones que sufre el trabajador durante el tiempo y en el lugar del trabajo:",
+   "opciones": {
+    "a": "Se presumen accidente de trabajo, salvo prueba en contrario.",
+    "b": "Son accidente de trabajo solo si el trabajador prueba la relación con su tarea.",
+    "c": "Son siempre enfermedad común.",
+    "d": "Son enfermedad profesional."
+   },
+   "correcta": "a",
+   "explicacion": "Presunción a favor del trabajador.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGSS",
+    "articulo": "156.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a156",
+    "cita": "Se presumirá, salvo prueba en contrario, que son constitutivas de accidente de trabajo las lesiones que sufra el trabajador durante el tiempo y en el lugar del trabajo."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-at-ep",
+   "ideas": {
+    "b": "t10-presuncion-contraria",
+    "c": "t10-presuncion-contraria",
+    "d": "t10-ep-cualquier-enfermedad"
+   },
+   "leccion": {
+    "porque": "La LGSS presume, salvo prueba en contrario, que son accidente de trabajo las lesiones sufridas en tiempo y lugar de trabajo.",
+    "descartes": {
+     "b": "La presunción libera al trabajador de esa prueba.",
+     "c": "Se presume lo contrario.",
+     "d": "Una lesión no es enfermedad profesional."
+    },
+    "truco": "Tiempo y lugar de trabajo: se presume."
+   }
+  },
+  {
+   "id": "t10-p007",
+   "tema": "biologico",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Según el RD 664/1997, un agente biológico del grupo 1 es:",
+   "opciones": {
+    "a": "Aquel que resulte poco probable que cause enfermedad en el hombre.",
+    "b": "El de mayor riesgo, sin tratamiento eficaz.",
+    "c": "El que siempre se propaga a la colectividad.",
+    "d": "El que causa una enfermedad grave con tratamiento eficaz."
+   },
+   "correcta": "a",
+   "explicacion": "Grupo 1: poco probable que cause enfermedad.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "RDAB",
+    "articulo": "3.1.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-11145#a3",
+    "cita": "aquél que resulte poco probable que cause enfermedad en el hombre"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-biologico",
+   "ideas": {
+    "b": "t10-grupo-4-leve",
+    "c": "t10-grupo-4-leve",
+    "d": "t10-grupo-4-leve"
+   },
+   "leccion": {
+    "porque": "Los grupos van del 1 al 4 con riesgo creciente; el 1 es el de menor riesgo.",
+    "descartes": {
+     "b": "Eso describe al grupo 4.",
+     "c": "La propagación a la colectividad es propia de los grupos 3 y 4.",
+     "d": "Eso se acerca al grupo 3."
+    },
+    "truco": "Más número, más peligro."
+   }
+  },
+  {
+   "id": "t10-p008",
+   "tema": "biologico",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Ante un pinchazo accidental con una aguja usada, lo correcto es:",
+   "opciones": {
+    "a": "Dejar sangrar, lavar con agua y jabón, aplicar antiséptico y notificarlo de inmediato.",
+    "b": "Apretar la herida y aplicar lejía.",
+    "c": "Seguir trabajando y notificarlo al final del turno.",
+    "d": "Reencapuchar la aguja para que no pinche a nadie más y seguir."
+   },
+   "correcta": "a",
+   "explicacion": "Sangrar, lavar, antiséptico, notificar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (accidente con riesgo biológico y prevención: tema de salud laboral de la bibliografía oficial y protocolo de Salud Laboral del SCS)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-biologico",
+   "ideas": {
+    "b": "t10-pinchazo-lejia",
+    "c": "t10-notificar-luego",
+    "d": "t10-reencapuchar"
+   },
+   "leccion": {
+    "porque": "Se deja sangrar sin exprimir, se lava, se aplica un antiséptico y se notifica enseguida para valorar el riesgo y la profilaxis.",
+    "descartes": {
+     "b": "La lejía daña la piel; no se exprime.",
+     "c": "La profilaxis es más eficaz cuanto antes.",
+     "d": "Reencapuchar provoca más pinchazos."
+    },
+    "truco": "Sangra, lava, antiséptico, avisa."
+   }
+  },
+  {
+   "id": "t10-p009",
+   "tema": "biologico",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Para prevenir los pinchazos accidentales:",
+   "opciones": {
+    "a": "Las agujas usadas se tiran sin reencapuchar a un contenedor rígido cercano.",
+    "b": "Las agujas se reencapuchan antes de tirarlas.",
+    "c": "Las agujas se doblan para que no pinchen.",
+    "d": "Los pinchazos pequeños no se notifican."
+   },
+   "correcta": "a",
+   "explicacion": "Sin reencapuchar, al contenedor.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (accidente con riesgo biológico y prevención: tema de salud laboral de la bibliografía oficial y protocolo de Salud Laboral del SCS)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-biologico",
+   "ideas": {
+    "b": "t10-reencapuchar",
+    "c": "t10-reencapuchar",
+    "d": "t10-notificar-luego"
+   },
+   "leccion": {
+    "porque": "No reencapuchar, doblar ni romper: directas al contenedor rígido, que debe estar al alcance.",
+    "descartes": {
+     "b": "Reencapuchar es causa frecuente de pinchazos.",
+     "c": "Doblarlas también expone.",
+     "d": "Todo accidente biológico se notifica."
+    },
+    "truco": "Aguja usada, al contenedor sin tapar."
+   }
+  },
+  {
+   "id": "t10-p010",
+   "tema": "fisico_quimico",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "En la señalización de zonas con radiaciones ionizantes, el color amarillo del trébol significa:",
+   "opciones": {
+    "a": "Zona de permanencia limitada.",
+    "b": "Zona controlada.",
+    "c": "Zona de acceso prohibido.",
+    "d": "Zona vigilada."
+   },
+   "correcta": "a",
+   "explicacion": "Amarillo: permanencia limitada.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-fisico-quimico",
+   "ideas": {
+    "b": "t10-amarillo-controlada",
+    "c": "t10-rojo-controlada",
+    "d": "t10-amarillo-controlada"
+   },
+   "leccion": {
+    "porque": "Gris azulado, vigilada; verde, controlada; amarillo, permanencia limitada; naranja, permanencia reglamentada; rojo, acceso prohibido.",
+    "descartes": {
+     "b": "La controlada es verde.",
+     "c": "El acceso prohibido es rojo.",
+     "d": "La vigilada es gris azulado."
+    },
+    "truco": "Limitada, amarilla."
+   }
+  },
+  {
+   "id": "t10-p011",
+   "tema": "fisico_quimico",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "La zona controlada se señaliza con un trébol de color:",
+   "opciones": {
+    "a": "Verde.",
+    "b": "Rojo.",
+    "c": "Amarillo.",
+    "d": "Naranja."
+   },
+   "correcta": "a",
+   "explicacion": "Controlada, verde.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-fisico-quimico",
+   "ideas": {
+    "b": "t10-rojo-controlada",
+    "c": "t10-amarillo-controlada",
+    "d": "t10-amarillo-controlada"
+   },
+   "leccion": {
+    "porque": "La zona controlada lleva trébol verde; dentro se trabaja con control dosimétrico.",
+    "descartes": {
+     "b": "El rojo es el acceso prohibido.",
+     "c": "El amarillo es la permanencia limitada.",
+     "d": "El naranja es la permanencia reglamentada."
+    },
+    "truco": "Controlada, verde."
+   }
+  },
+  {
+   "id": "t10-p012",
+   "tema": "fisico_quimico",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Para reducir la dosis de radiación recibida se actúa sobre:",
+   "opciones": {
+    "a": "El tiempo, la distancia y el blindaje.",
+    "b": "Solo el blindaje.",
+    "c": "La ventilación de la sala.",
+    "d": "Los guantes y la mascarilla."
+   },
+   "correcta": "a",
+   "explicacion": "Tiempo, distancia, blindaje.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-fisico-quimico",
+   "ideas": {
+    "b": "t10-radiacion-solo-blindaje",
+    "c": "t10-quimico-solo-laboratorio",
+    "d": "t10-radiacion-solo-blindaje"
+   },
+   "leccion": {
+    "porque": "Menos tiempo, más distancia y blindajes reducen la dosis.",
+    "descartes": {
+     "b": "El blindaje es uno de tres factores.",
+     "c": "La ventilación protege de agentes químicos, no de la radiación.",
+     "d": "Guantes y mascarilla no frenan la radiación."
+    },
+    "truco": "Tiempo, distancia, blindaje."
+   }
+  },
+  {
+   "id": "t10-p013",
+   "tema": "fisico_quimico",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Según el RD 486/1997, la temperatura de los locales de trabajo sedentario propio de oficinas estará entre:",
+   "opciones": {
+    "a": "17 y 27 °C.",
+    "b": "14 y 25 °C.",
+    "c": "20 y 30 °C.",
+    "d": "No hay límites legales."
+   },
+   "correcta": "a",
+   "explicacion": "Sedentario: 17 a 27 °C.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "RDLT",
+    "articulo": "Anexo III.3.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-8669#an-3",
+    "cita": "La temperatura de los locales donde se realicen trabajos sedentarios propios de oficinas o similares estará comprendida entre 17 y 27 ºC."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-fisico-quimico",
+   "ideas": {
+    "b": "t10-temperatura-cualquiera",
+    "c": "t10-temperatura-cualquiera",
+    "d": "t10-temperatura-cualquiera"
+   },
+   "leccion": {
+    "porque": "El anexo III del RD 486/1997 fija 17 a 27 °C para trabajos sedentarios y 14 a 25 °C para trabajos ligeros.",
+    "descartes": {
+     "b": "Ese es el rango del trabajo ligero.",
+     "c": "No es el rango de la norma.",
+     "d": "Sí los hay: anexo III del RD 486/1997."
+    },
+    "truco": "Sedentario 17-27."
+   }
+  },
+  {
+   "id": "t10-p014",
+   "tema": "fisico_quimico",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Es un riesgo químico habitual en una unidad de hospitalización o un quirófano:",
+   "opciones": {
+    "a": "La exposición a desinfectantes, gases anestésicos o citostáticos.",
+    "b": "La manipulación de cargas.",
+    "c": "El trabajo a turnos.",
+    "d": "Ninguno: el riesgo químico es exclusivo del laboratorio."
+   },
+   "correcta": "a",
+   "explicacion": "Desinfectantes, anestésicos, citostáticos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (riesgos químicos en el hospital: tema de salud laboral de la bibliografía oficial)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-fisico-quimico",
+   "ideas": {
+    "b": "t10-mmc-es-ergonomia",
+    "c": "t10-estres-siempre-malo",
+    "d": "t10-quimico-solo-laboratorio"
+   },
+   "leccion": {
+    "porque": "En todo el hospital hay agentes químicos: desinfectantes y esterilizantes, gases anestésicos, citostáticos y sensibilizantes como el látex.",
+    "descartes": {
+     "b": "Es un riesgo ergonómico.",
+     "c": "Es un riesgo psicosocial.",
+     "d": "Hay riesgo químico en plantas y quirófanos."
+    },
+    "truco": "Química hay en toda la planta."
+   }
+  },
+  {
+   "id": "t10-p015",
+   "tema": "cargas",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Según el RD 487/1997, se entiende por manipulación manual de cargas cualquier operación de transporte o sujeción de una carga que, por sus características o condiciones ergonómicas inadecuadas, entrañe riesgos, en particular:",
+   "opciones": {
+    "a": "Dorsolumbares.",
+    "b": "Cervicales.",
+    "c": "Cardiovasculares.",
+    "d": "Psicosociales."
+   },
+   "correcta": "a",
+   "explicacion": "Dorsolumbares.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "RDMMC",
+    "articulo": "2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-8670#a2",
+    "cita": "cualquier operación de transporte o sujeción de una carga por parte de uno o varios trabajadores, como el levantamiento, la colocación, el empuje, la tracción o el desplazamiento, que por sus características o condiciones ergonómicas inadecuadas entrañe riesgos, en particular dorsolumbares, para los trabajadores"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-cargas",
+   "ideas": {
+    "b": "t10-mmc-cervical",
+    "c": "t10-mmc-cervical",
+    "d": "t10-mmc-es-ergonomia"
+   },
+   "leccion": {
+    "porque": "El RD 487/1997 nombra en particular los riesgos dorsolumbares.",
+    "descartes": {
+     "b": "La definición dice dorsolumbares, no cervicales.",
+     "c": "No es el riesgo que nombra el real decreto.",
+     "d": "Los psicosociales son otra familia de riesgos."
+    },
+    "truco": "Cargas: dorsolumbar."
+   }
+  },
+  {
+   "id": "t10-p016",
+   "tema": "cargas",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Al levantar una carga desde el suelo, se debe:",
+   "opciones": {
+    "a": "Flexionar las rodillas, mantener la espalda recta y la carga pegada al cuerpo.",
+    "b": "Mantener la espalda y las piernas rectas.",
+    "c": "Hacer el movimiento enérgico y rápido.",
+    "d": "Relajar los abdominales para evitar lesiones."
+   },
+   "correcta": "a",
+   "explicacion": "Rodillas flexionadas, espalda recta, carga cerca.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relativos a la manipulación manual de cargas",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2003",
+    "url": "https://www.insst.es/documentacion/catalogo-de-publicaciones/guias-tecnicas"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-cargas",
+   "ideas": {
+    "b": "t10-piernas-rectas",
+    "c": "t10-movimiento-brusco",
+    "d": "t10-abdominales-relajados"
+   },
+   "leccion": {
+    "porque": "La fuerza la hacen las piernas; la espalda se mantiene recta y la carga, pegada al cuerpo.",
+    "descartes": {
+     "b": "Con las piernas rectas, la espalda acaba doblándose.",
+     "c": "Los tirones sobrecargan la columna.",
+     "d": "Los abdominales contraídos estabilizan la columna."
+    },
+    "truco": "Espalda recta, rodillas dobladas."
+   }
+  },
+  {
+   "id": "t10-p017",
+   "tema": "cargas",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Cuando la movilización de una carga la hacen dos o más profesionales:",
+   "opciones": {
+    "a": "Deben coordinar cómo y cuándo hacerlo.",
+    "b": "Cada uno levanta cuando está preparado.",
+    "c": "Debe hacerse de forma enérgica y rápida.",
+    "d": "No hace falta seguir ninguna técnica."
+   },
+   "correcta": "a",
+   "explicacion": "Coordinar cómo y cuándo.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relativos a la manipulación manual de cargas",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2003",
+    "url": "https://www.insst.es/documentacion/catalogo-de-publicaciones/guias-tecnicas"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-cargas",
+   "ideas": {
+    "b": "t10-equipo-sin-coordinar",
+    "c": "t10-movimiento-brusco",
+    "d": "t10-equipo-sin-coordinar"
+   },
+   "leccion": {
+    "porque": "Una persona dirige y da la señal para que todos actúen a la vez y el peso se reparta.",
+    "descartes": {
+     "b": "Si cada uno va a su ritmo, alguien carga de golpe con todo.",
+     "c": "Los movimientos deben ser suaves.",
+     "d": "La técnica es la misma; además hay que coordinarse."
+    },
+    "truco": "En equipo: uno cuenta, todos a la vez."
+   }
+  },
+  {
+   "id": "t10-p018",
+   "tema": "cargas",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "La adaptación del trabajo, los productos, las herramientas y los entornos a las capacidades y limitaciones de las personas es:",
+   "opciones": {
+    "a": "La ergonomía.",
+    "b": "La manipulación manual de cargas.",
+    "c": "La mecánica corporal.",
+    "d": "La prevención de riesgos psicosociales."
+   },
+   "correcta": "a",
+   "explicacion": "Ergonomía.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (ergonomía y mecánica corporal: tema de salud laboral de la bibliografía oficial)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-cargas",
+   "ideas": {
+    "b": "t10-mmc-es-ergonomia",
+    "c": "t10-mmc-es-ergonomia",
+    "d": "t10-estres-siempre-malo"
+   },
+   "leccion": {
+    "porque": "La ergonomía adapta el trabajo a la persona. La manipulación de cargas y la mecánica corporal son aspectos concretos.",
+    "descartes": {
+     "b": "Es una tarea concreta de transporte o sujeción de cargas.",
+     "c": "Es el uso correcto del cuerpo al moverse y cargar.",
+     "d": "Se ocupa de estrés, burnout o acoso."
+    },
+    "truco": "Ergonomía, adaptar el trabajo."
+   }
+  },
+  {
+   "id": "t10-p019",
+   "tema": "cargas",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Según la guía técnica del INSST, el peso máximo recomendado en condiciones ideales para la población trabajadora en general es de:",
+   "opciones": {
+    "a": "25 kg.",
+    "b": "40 kg.",
+    "c": "50 kg.",
+    "d": "No existe ninguna referencia."
+   },
+   "correcta": "a",
+   "explicacion": "25 kg en condiciones ideales.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relativos a la manipulación manual de cargas",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2003",
+    "url": "https://www.insst.es/documentacion/catalogo-de-publicaciones/guias-tecnicas"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-cargas",
+   "ideas": {
+    "b": "t10-peso-sin-limite",
+    "c": "t10-peso-sin-limite",
+    "d": "t10-peso-sin-limite"
+   },
+   "leccion": {
+    "porque": "La guía toma 25 kg como referencia en condiciones ideales y 15 kg si se quiere proteger a la mayoría de la población.",
+    "descartes": {
+     "b": "40 kg se admite solo de forma excepcional, con trabajadores entrenados.",
+     "c": "Es un valor muy por encima de la referencia.",
+     "d": "Sí existe: la de la guía técnica del INSST."
+    },
+    "truco": "25 kg es el techo ideal."
+   }
+  },
+  {
+   "id": "t10-p020",
+   "tema": "psicosocial",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "La Organización Mundial de la Salud considera el síndrome de burnout:",
+   "opciones": {
+    "a": "Un síndrome resultado del estrés crónico en el lugar de trabajo que no se ha manejado con éxito.",
+    "b": "Un déficit emocional y de autoestima profesional.",
+    "c": "Una enfermedad común sin relación con el trabajo.",
+    "d": "Cualquier problema relacionado con un riesgo laboral."
+   },
+   "correcta": "a",
+   "explicacion": "Estrés crónico laboral mal manejado.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Burn-out an «occupational phenomenon»: International Classification of Diseases (CIE-11, código QD85)",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2019-05-28",
+    "url": "https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-psicosocial",
+   "ideas": {
+    "b": "t10-burnout-baja-autoestima",
+    "c": "t10-burnout-enfermedad-comun",
+    "d": "t10-burnout-riesgo-generico"
+   },
+   "leccion": {
+    "porque": "La CIE-11 define el burnout como un síndrome resultado del estrés crónico en el trabajo que no se ha manejado con éxito.",
+    "descartes": {
+     "b": "La baja autoestima es una manifestación, no la definición.",
+     "c": "La OMS lo refiere solo al ámbito laboral.",
+     "d": "Es un problema laboral concreto, nacido del estrés crónico."
+    },
+    "truco": "Burnout: estrés crónico del trabajo mal manejado."
+   }
+  },
+  {
+   "id": "t10-p021",
+   "tema": "psicosocial",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Son dimensiones del síndrome de burnout:",
+   "opciones": {
+    "a": "Agotamiento emocional, despersonalización y baja realización personal.",
+    "b": "Agresividad, hostilidad y violencia hacia los pacientes.",
+    "c": "Alarma, resistencia y agotamiento.",
+    "d": "Acoso repetido durante al menos seis meses."
+   },
+   "correcta": "a",
+   "explicacion": "Agotamiento, despersonalización, baja realización.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 704: Síndrome de estar quemado por el trabajo o «burnout» (I): definición y proceso de generación",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2005",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-psicosocial",
+   "ideas": {
+    "b": "t10-burnout-agresividad",
+    "c": "t10-estres-siempre-malo",
+    "d": "t10-mobbing-conflicto"
+   },
+   "leccion": {
+    "porque": "El burnout tiene tres dimensiones: agotamiento emocional, despersonalización (distancia o cinismo) y baja realización o eficacia profesional.",
+    "descartes": {
+     "b": "La conducta típica es de retirada e irritabilidad más que de agresión.",
+     "c": "Son las fases del estrés según Selye.",
+     "d": "Eso describe el mobbing."
+    },
+    "truco": "Agotado, distante y sin sentirse eficaz."
+   }
+  },
+  {
+   "id": "t10-p022",
+   "tema": "psicosocial",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Las fases del síndrome general de adaptación al estrés descritas por Selye son:",
+   "opciones": {
+    "a": "Alarma, resistencia y agotamiento.",
+    "b": "Agotamiento, despersonalización y baja realización.",
+    "c": "Alarma, agresividad y aislamiento.",
+    "d": "Eustrés, distrés y burnout."
+   },
+   "correcta": "a",
+   "explicacion": "Alarma, resistencia, agotamiento.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (estrés laboral y sus fases: tema de salud laboral de la bibliografía oficial)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-psicosocial",
+   "ideas": {
+    "b": "t10-burnout-agresividad",
+    "c": "t10-burnout-agresividad",
+    "d": "t10-estres-siempre-malo"
+   },
+   "leccion": {
+    "porque": "El organismo se activa (alarma), intenta adaptarse (resistencia) y, si el estrés persiste, se agota.",
+    "descartes": {
+     "b": "Son las dimensiones del burnout.",
+     "c": "No son las fases de Selye.",
+     "d": "Eustrés y distrés son tipos de estrés; el burnout es un síndrome."
+    },
+    "truco": "Alarma, resistencia, agotamiento."
+   }
+  },
+  {
+   "id": "t10-p023",
+   "tema": "psicosocial",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "El acoso psicológico en el trabajo (mobbing) se caracteriza por:",
+   "opciones": {
+    "a": "Una violencia psicológica sistemática y prolongada dirigida contra una persona.",
+    "b": "Una discusión puntual entre compañeros.",
+    "c": "El agotamiento por estrés crónico.",
+    "d": "Un nivel de estrés que mejora el rendimiento."
+   },
+   "correcta": "a",
+   "explicacion": "Sistemático, prolongado, contra una persona.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 476: El hostigamiento psicológico en el trabajo: mobbing",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "1998",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-psicosocial",
+   "ideas": {
+    "b": "t10-mobbing-conflicto",
+    "c": "t10-burnout-enfermedad-comun",
+    "d": "t10-estres-siempre-malo"
+   },
+   "leccion": {
+    "porque": "El mobbing es repetido y prolongado (en la definición clásica, al menos semanal durante seis meses) y se dirige contra una persona.",
+    "descartes": {
+     "b": "Un conflicto puntual no es acoso.",
+     "c": "Eso es el burnout.",
+     "d": "Eso es el eustrés."
+    },
+    "truco": "Mobbing: contra alguien, a menudo y durante meses."
+   }
+  },
+  {
+   "id": "t10-p024",
+   "tema": "psicosocial",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Entre las alteraciones de conducta del profesional con burnout se encuentran:",
+   "opciones": {
+    "a": "Baja autoestima, falta de motivación, irritabilidad y aislamiento.",
+    "b": "Agresividad, hostilidad y violencia física.",
+    "c": "Mayor implicación y entusiasmo por el trabajo.",
+    "d": "Euforia y aumento del rendimiento."
+   },
+   "correcta": "a",
+   "explicacion": "Patrón de desgaste y retirada.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 704: Síndrome de estar quemado por el trabajo o «burnout» (I): definición y proceso de generación",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2005",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-psicosocial",
+   "ideas": {
+    "b": "t10-burnout-agresividad",
+    "c": "t10-burnout-enfermedad-comun",
+    "d": "t10-estres-siempre-malo"
+   },
+   "leccion": {
+    "porque": "El profesional quemado se desgasta y se retira: baja autoestima, desmotivación, irritabilidad y aislamiento.",
+    "descartes": {
+     "b": "La conducta típica es de retirada, no de violencia.",
+     "c": "Es lo contrario del burnout.",
+     "d": "El burnout reduce la eficacia, no la aumenta."
+    },
+    "truco": "Quemado: se apaga y se aísla."
+   }
+  },
+  {
+   "id": "t10-p025",
+   "tema": "agresiones",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "El Plan de prevención y atención ante incidentes violentos en el ámbito sanitario público de Cantabria tiene como objetivo general:",
+   "opciones": {
+    "a": "Que el profesional conozca y utilice las herramientas para prevenir y actuar ante un incidente violento.",
+    "b": "Garantizar a los pacientes asistencia sanitaria y jurídica.",
+    "c": "Que el paciente esté en un entorno seguro, sin contar con el profesional.",
+    "d": "Sancionar a los profesionales implicados en incidentes."
+   },
+   "correcta": "a",
+   "explicacion": "El plan se dirige al profesional.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Plan de prevención y atención ante incidentes violentos en el ámbito sanitario público de Cantabria",
+    "organismo": "Servicio Cántabro de Salud",
+    "fecha": "pendiente de comprobar",
+    "url": "https://www.scsalud.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-agresiones",
+   "ideas": {
+    "b": "t10-plan-para-pacientes",
+    "c": "t10-plan-para-pacientes",
+    "d": "t10-agresion-no-notificar"
+   },
+   "leccion": {
+    "porque": "El plan busca que los profesionales sepan prevenir y actuar ante incidentes violentos, y apoyarlos cuando los sufren.",
+    "descartes": {
+     "b": "El plan protege a los profesionales, no a los pacientes.",
+     "c": "Su foco son los profesionales.",
+     "d": "No es un plan sancionador: protege a quien sufre la agresión."
+    },
+    "truco": "El plan es para el profesional."
+   }
+  },
+  {
+   "id": "t10-p026",
+   "tema": "agresiones",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Un paciente insulta y amenaza a un TCAE durante su turno. Lo correcto es:",
+   "opciones": {
+    "a": "Notificarlo como incidente violento según el procedimiento del centro.",
+    "b": "No notificarlo: solo cuentan las agresiones físicas.",
+    "c": "Responder de la misma manera.",
+    "d": "Dejarlo pasar porque va con el trabajo."
+   },
+   "correcta": "a",
+   "explicacion": "Lo verbal también se notifica.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Plan de prevención y atención ante incidentes violentos en el ámbito sanitario público de Cantabria",
+    "organismo": "Servicio Cántabro de Salud",
+    "fecha": "pendiente de comprobar",
+    "url": "https://www.scsalud.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-agresiones",
+   "ideas": {
+    "b": "t10-agresion-no-notificar",
+    "c": "t10-agresion-falta-leve",
+    "d": "t10-agresion-no-notificar"
+   },
+   "leccion": {
+    "porque": "Insultos y amenazas son incidentes violentos: se notifican para recibir apoyo y que el servicio pueda prevenir.",
+    "descartes": {
+     "b": "La violencia verbal también es un incidente violento.",
+     "c": "Responder con violencia agrava el incidente.",
+     "d": "La violencia no forma parte del trabajo."
+    },
+    "truco": "Lo verbal también se notifica."
+   }
+  },
+  {
+   "id": "t10-p027",
+   "tema": "agresiones",
+   "subtema": "",
+   "materia": 10,
+   "enunciado": "Según el Código Penal, la agresión a un sanitario público en el ejercicio de sus funciones:",
+   "opciones": {
+    "a": "Se considera atentado.",
+    "b": "Es una simple falta sin especial protección.",
+    "c": "Solo es delito si causa lesiones graves.",
+    "d": "Solo está protegida si ocurre dentro del hospital."
+   },
+   "correcta": "a",
+   "explicacion": "Atentado (art. 550.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CP",
+    "articulo": "550.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a550",
+    "cita": "En todo caso, se considerarán actos de atentado los cometidos contra los funcionarios docentes o sanitarios que se hallen en el ejercicio de las funciones propias de su cargo, o con ocasión de ellas."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t10-agresiones",
+   "ideas": {
+    "b": "t10-agresion-falta-leve",
+    "c": "t10-agresion-falta-leve",
+    "d": "t10-agresion-falta-leve"
+   },
+   "leccion": {
+    "porque": "El art. 550.1 considera atentado la agresión a funcionarios docentes o sanitarios en el ejercicio de sus funciones o con ocasión de ellas.",
+    "descartes": {
+     "b": "Tiene protección reforzada como atentado.",
+     "c": "No exige lesiones graves.",
+     "d": "Basta el ejercicio de las funciones o la ocasión de ellas."
+    },
+    "truco": "Agredir a un sanitario público es atentado."
+   }
+  },
+  {
+   "id": "t11-p001",
+   "tema": "bioetica",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "Son los cuatro principios clásicos de la bioética:",
+   "opciones": {
+    "a": "Autonomía, beneficencia, no maleficencia y justicia.",
+    "b": "Autonomía, beneficencia, dependencia y justicia.",
+    "c": "Autonomía, beneficencia y justicia, porque la no maleficencia ya está incluida en la beneficencia.",
+    "d": "Autonomía, beneficencia, no maleficencia y dependencia."
+   },
+   "correcta": "a",
+   "explicacion": "Autonomía, beneficencia, no maleficencia y justicia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: principios de la bioética (Beauchamp y Childress) y comités de ética. Comprobar en «Técnicas básicas de enfermería» (Pérez de la Plaza, McGraw-Hill), unidad de ética y legislación, o en «Operaciones administrativas y documentación sanitaria» (McGraw-Hill)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-bioetica",
+   "ideas": {
+    "b": "t11-dependencia-principio",
+    "c": "t11-nomaleficencia-dentro",
+    "d": "t11-dependencia-principio"
+   },
+   "leccion": {
+    "porque": "Los cuatro principios son autonomía, beneficencia, no maleficencia y justicia.",
+    "descartes": {
+     "b": "La dependencia es una situación del paciente, no un principio.",
+     "c": "No hacer daño y hacer el bien son dos principios distintos.",
+     "d": "Falta la justicia y sobra la dependencia, que no es un principio."
+    },
+    "truco": "«A-B-N-J»: autonomía, beneficencia, no maleficencia, justicia."
+   }
+  },
+  {
+   "id": "t11-p002",
+   "tema": "bioetica",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "Un paciente en fase terminal, capaz y bien informado, rechaza un tratamiento. ¿Qué principio obliga a respetar su decisión?",
+   "opciones": {
+    "a": "Autonomía.",
+    "b": "Beneficencia, porque el tratamiento le haría bien.",
+    "c": "Dependencia.",
+    "d": "Ninguno: en fase terminal decide la familia."
+   },
+   "correcta": "a",
+   "explicacion": "La autonomía: el paciente capaz puede negarse al tratamiento.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "2.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a2",
+    "cita": "Todo paciente o usuario tiene derecho a negarse al tratamiento, excepto en los casos determinados en la Ley. Su negativa al tratamiento constará por escrito."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-bioetica",
+   "ideas": {
+    "b": "t11-paternalismo",
+    "c": "t11-dependencia-principio",
+    "d": "t11-autonomia-familia"
+   },
+   "leccion": {
+    "porque": "La autonomía protege la decisión del paciente capaz. La Ley 41/2002 reconoce su derecho a negarse al tratamiento, que consta por escrito.",
+    "descartes": {
+     "b": "La beneficencia no permite tratar contra la voluntad de un paciente capaz.",
+     "c": "La dependencia no es un principio de la bioética.",
+     "d": "Mientras sea capaz, decide el paciente, también en fase terminal."
+    },
+    "truco": "Capaz e informado: decide él."
+   }
+  },
+  {
+   "id": "t11-p003",
+   "tema": "bioetica",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "El órgano consultivo e interdisciplinar que asesora sobre los conflictos éticos que surgen en la labor asistencial es:",
+   "opciones": {
+    "a": "El comité de ética asistencial.",
+    "b": "El comité de ética de la investigación con medicamentos.",
+    "c": "La comisión de calidad asistencial.",
+    "d": "La comisión de seguridad del paciente."
+   },
+   "correcta": "a",
+   "explicacion": "El comité de ética asistencial.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: el comité de ética asistencial es consultivo, interdisciplinar y sus informes no son vinculantes. Comprobar con el manual de la bibliografía y con la norma de Cantabria que regula los comités de ética asistencial."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-bioetica",
+   "ideas": {
+    "b": "t11-cea-vs-ceim",
+    "c": "t11-cea-vs-ceim",
+    "d": "t11-cea-vs-ceim"
+   },
+   "leccion": {
+    "porque": "El comité de ética asistencial es consultivo e interdisciplinar, y asesora en los conflictos éticos de la asistencia.",
+    "descartes": {
+     "b": "Ese comité evalúa ensayos e investigación, no conflictos de la asistencia diaria.",
+     "c": "La comisión de calidad mejora procesos, no resuelve dilemas éticos.",
+     "d": "La seguridad del paciente trata de evitar daños por la asistencia, no de dilemas éticos."
+    },
+    "truco": "Asistencia: CEA. Investigación: CEIm."
+   }
+  },
+  {
+   "id": "t11-p004",
+   "tema": "bioetica",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "Sobre los informes del comité de ética asistencial, es cierto que:",
+   "opciones": {
+    "a": "Son recomendaciones que no obligan al profesional.",
+    "b": "Obligan al profesional a seguirlos.",
+    "c": "Sirven para sancionar al profesional que actuó mal.",
+    "d": "Solo tratan sobre ensayos clínicos."
+   },
+   "correcta": "a",
+   "explicacion": "Son consultivos: no vinculan.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: el comité de ética asistencial es consultivo, interdisciplinar y sus informes no son vinculantes. Comprobar con el manual de la bibliografía y con la norma de Cantabria que regula los comités de ética asistencial."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-bioetica",
+   "ideas": {
+    "b": "t11-cea-vinculante",
+    "c": "t11-cea-vinculante",
+    "d": "t11-cea-vs-ceim"
+   },
+   "leccion": {
+    "porque": "El comité es consultivo: sus informes aconsejan, pero la decisión y la responsabilidad siguen en el profesional y el paciente.",
+    "descartes": {
+     "b": "Un órgano consultivo no obliga.",
+     "c": "El comité no juzga ni sanciona.",
+     "d": "Los ensayos son del comité de ética de la investigación."
+    },
+    "truco": "El CEA aconseja; no manda ni castiga."
+   }
+  },
+  {
+   "id": "t11-p005",
+   "tema": "secreto",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "El secreto profesional es el deber de mantener en secreto:",
+   "opciones": {
+    "a": "Lo referente al paciente, conocido o descubierto en el ejercicio de la profesión.",
+    "b": "Solo lo que el paciente comunica de forma confidencial.",
+    "c": "Solo lo que la familia del paciente cuenta sobre él de forma confidencial.",
+    "d": "Lo que conoce el médico responsable, pero no el resto del personal."
+   },
+   "correcta": "a",
+   "explicacion": "Todo lo conocido o descubierto por el trabajo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: concepto de secreto profesional (lo conocido o descubierto en el ejercicio de la profesión) y casos en que puede revelarse. Comprobar en «Técnicas básicas de enfermería» o en «Operaciones administrativas y documentación sanitaria», unidad de secreto profesional."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-secreto",
+   "ideas": {
+    "b": "t11-solo-confidencias",
+    "c": "t11-solo-confidencias",
+    "d": "t11-solo-medicos"
+   },
+   "leccion": {
+    "porque": "El secreto cubre todo lo referente al paciente que se conoce o descubre ejerciendo la profesión, se haya confiado o no.",
+    "descartes": {
+     "b": "También cubre lo que se ve o se deduce, aunque no se cuente.",
+     "c": "No depende de quién lo cuente: cubre todo lo que se sabe por el trabajo.",
+     "d": "Obliga a todo el que accede a la información clínica, también al TCAE."
+    },
+    "truco": "Conocido o descubierto."
+   }
+  },
+  {
+   "id": "t11-p006",
+   "tema": "secreto",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "Se puede revelar información de un paciente protegida por el secreto profesional:",
+   "opciones": {
+    "a": "Cuando el profesional declara en un juicio a requerimiento judicial.",
+    "b": "Cuando lo pide un familiar directo del paciente.",
+    "c": "Cuando la dirección del centro lo considera necesario.",
+    "d": "Cuando lo pide verbalmente la policía."
+   },
+   "correcta": "a",
+   "explicacion": "Declarar en un juicio a requerimiento del juez.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: concepto de secreto profesional (lo conocido o descubierto en el ejercicio de la profesión) y casos en que puede revelarse. Comprobar en «Técnicas básicas de enfermería» o en «Operaciones administrativas y documentación sanitaria», unidad de secreto profesional."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-secreto",
+   "ideas": {
+    "b": "t11-secreto-familia",
+    "c": "t11-secreto-autoridad",
+    "d": "t11-secreto-autoridad"
+   },
+   "leccion": {
+    "porque": "El secreto solo cede en los casos previstos por la ley, como declarar ante el juez en un juicio.",
+    "descartes": {
+     "b": "La familia se informa si el paciente lo permite; pedirlo no basta.",
+     "c": "La dirección no puede crear excepciones al secreto.",
+     "d": "Una petición policial, por sí sola, no levanta el secreto."
+    },
+    "truco": "Rompe el secreto la ley o el juez, no el cargo."
+   }
+  },
+  {
+   "id": "t11-p007",
+   "tema": "secreto",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "Un TCAE comenta fuera del hospital el diagnóstico de un paciente que falleció hace días. Es correcto afirmar que:",
+   "opciones": {
+    "a": "Vulnera el secreto profesional, que continúa tras la muerte del paciente.",
+    "b": "No hay problema, porque el paciente ha fallecido.",
+    "c": "No vulnera nada, porque el secreto es solo del médico.",
+    "d": "Solo puede tener consecuencias disciplinarias, nunca penales."
+   },
+   "correcta": "a",
+   "explicacion": "El secreto no termina con la muerte del paciente.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CP",
+    "articulo": "199.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a199",
+    "cita": "El profesional que, con incumplimiento de su obligación de sigilo o reserva, divulgue los secretos de otra persona, será castigado con la pena de prisión de uno a cuatro años"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-secreto",
+   "ideas": {
+    "b": "t11-secreto-tras-muerte",
+    "c": "t11-solo-medicos",
+    "d": "t11-secreto-sin-sancion"
+   },
+   "leccion": {
+    "porque": "El secreto obliga a todo el que conoce la información por su trabajo y no termina con el alta ni con la muerte. Revelarlo puede ser delito.",
+    "descartes": {
+     "b": "El secreto no caduca al morir el paciente.",
+     "c": "Obliga a todo el que accede a la información clínica.",
+     "d": "El Código Penal castiga la revelación de secretos por un profesional."
+    },
+    "truco": "El secreto no tiene fecha de caducidad."
+   }
+  },
+  {
+   "id": "t11-p008",
+   "tema": "informacion",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "Según la Ley 41/2002, la información clínica al paciente se proporcionará, como regla general:",
+   "opciones": {
+    "a": "Verbalmente, dejando constancia en la historia clínica.",
+    "b": "Por escrito, con la firma del paciente.",
+    "c": "Por escrito y solo si el paciente lo pide.",
+    "d": "Verbalmente y sin dejar constancia."
+   },
+   "correcta": "a",
+   "explicacion": "Verbal y anotada en la historia clínica.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "4.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a4",
+    "cita": "La información, que como regla general se proporcionará verbalmente dejando constancia en la historia clínica, comprende, como mínimo, la finalidad y la naturaleza de cada intervención, sus riesgos y sus consecuencias."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-informacion",
+   "ideas": {
+    "b": "t11-info-escrita",
+    "c": "t11-info-escrita",
+    "d": "t11-info-escrita"
+   },
+   "leccion": {
+    "porque": "La regla general es informar de palabra y dejar constancia en la historia clínica.",
+    "descartes": {
+     "b": "Lo escrito con firma es propio del consentimiento en ciertos casos, no de la información.",
+     "c": "La regla general es verbal.",
+     "d": "Verbal sí, pero con constancia en la historia clínica."
+    },
+    "truco": "Se informa de palabra y se apunta en la historia."
+   }
+  },
+  {
+   "id": "t11-p009",
+   "tema": "informacion",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "La renuncia del paciente a recibir información sobre su salud:",
+   "opciones": {
+    "a": "Está limitada por el interés de su salud, de terceros, de la colectividad y por las exigencias terapéuticas del caso.",
+    "b": "No es posible, porque la información es obligatoria por ley.",
+    "c": "Se respeta sin necesidad de que conste documentalmente.",
+    "d": "Solo es posible en enfermedad terminal y si la familia lo solicita."
+   },
+   "correcta": "a",
+   "explicacion": "Es posible, con límites, y se documenta.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "9.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a9",
+    "cita": "La renuncia del paciente a recibir información está limitada por el interés de la salud del propio paciente, de terceros, de la colectividad y por las exigencias terapéuticas del caso."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-informacion",
+   "ideas": {
+    "b": "t11-renuncia-imposible",
+    "c": "t11-renuncia-ilimitada",
+    "d": "t11-renuncia-imposible"
+   },
+   "leccion": {
+    "porque": "El paciente puede renunciar, pero la renuncia está limitada por el interés de su salud, de terceros, de la colectividad y por las exigencias terapéuticas.",
+    "descartes": {
+     "b": "La ley reconoce el derecho a no ser informado.",
+     "c": "La renuncia se hace constar documentalmente.",
+     "d": "No exige enfermedad terminal ni depende de la familia."
+    },
+    "truco": "Renuncia con límites y por escrito."
+   }
+  },
+  {
+   "id": "t11-p010",
+   "tema": "informacion",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "El derecho del paciente a la información sanitaria puede limitarse:",
+   "opciones": {
+    "a": "Por la existencia acreditada de un estado de necesidad terapéutica.",
+    "b": "Cuando la familia lo solicite.",
+    "c": "Cuando el paciente tenga más de 80 años.",
+    "d": "Nunca, en ningún caso."
+   },
+   "correcta": "a",
+   "explicacion": "Por necesidad terapéutica acreditada.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "5.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a5",
+    "cita": "El derecho a la información sanitaria de los pacientes puede limitarse por la existencia acreditada de un estado de necesidad terapéutica."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-informacion",
+   "ideas": {
+    "b": "t11-necesidad-terapeutica",
+    "c": "t11-necesidad-terapeutica",
+    "d": "t11-renuncia-imposible"
+   },
+   "leccion": {
+    "porque": "Solo la necesidad terapéutica acreditada limita la información, y el médico la deja razonada en la historia.",
+    "descartes": {
+     "b": "La petición de la familia no limita el derecho del paciente.",
+     "c": "La edad no es un límite.",
+     "d": "Existe un límite: la necesidad terapéutica."
+    },
+    "truco": "Solo calla la necesidad terapéutica."
+   }
+  },
+  {
+   "id": "t11-p011",
+   "tema": "informacion",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "Según la Ley 41/2002, es titular del derecho a la información asistencial:",
+   "opciones": {
+    "a": "El paciente.",
+    "b": "La familia del paciente, en todo caso.",
+    "c": "El médico responsable.",
+    "d": "El representante legal, siempre."
+   },
+   "correcta": "a",
+   "explicacion": "El paciente.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "5.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a5",
+    "cita": "El titular del derecho a la información es el paciente. También serán informadas las personas vinculadas a él, por razones familiares o de hecho, en la medida que el paciente lo permita de manera expresa o tácita."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-informacion",
+   "ideas": {
+    "b": "t11-secreto-familia",
+    "c": "t11-necesidad-terapeutica",
+    "d": "t11-secreto-familia"
+   },
+   "leccion": {
+    "porque": "El titular es el paciente. Las personas vinculadas se informan en la medida en que él lo permita.",
+    "descartes": {
+     "b": "La familia se informa si el paciente lo permite.",
+     "c": "El médico garantiza la información, pero no es su titular.",
+     "d": "El representante actúa solo cuando el paciente no puede; el titular sigue siendo el paciente."
+    },
+    "truco": "La información es del paciente."
+   }
+  },
+  {
+   "id": "t11-p012",
+   "tema": "consentimiento",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "De acuerdo con el artículo 8 de la Ley 41/2002, el consentimiento deberá prestarse por escrito en:",
+   "opciones": {
+    "a": "Las intervenciones quirúrgicas.",
+    "b": "Todo caso.",
+    "c": "Cualquier actuación si el paciente es menor de edad.",
+    "d": "Cualquier tipo de procedimiento diagnóstico."
+   },
+   "correcta": "a",
+   "explicacion": "Intervención quirúrgica, procedimientos invasores y de riesgo notorio.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "8.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a8",
+    "cita": "Sin embargo, se prestará por escrito en los casos siguientes: intervención quirúrgica, procedimientos diagnósticos y terapéuticos invasores y, en general, aplicación de procedimientos que suponen riesgos o inconvenientes de notoria y previsible repercusión negativa sobre la salud del paciente."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-consentimiento",
+   "ideas": {
+    "b": "t11-ci-siempre-escrito",
+    "c": "t11-menor-siempre-padres",
+    "d": "t11-ci-siempre-escrito"
+   },
+   "leccion": {
+    "porque": "El consentimiento es verbal por regla general y escrito en la intervención quirúrgica, en los procedimientos invasores y en los de riesgo notorio.",
+    "descartes": {
+     "b": "La regla general es el consentimiento verbal.",
+     "c": "La forma depende de la actuación, no de la edad.",
+     "d": "Solo los procedimientos diagnósticos invasores o de riesgo exigen escrito."
+    },
+    "truco": "Verbal por defecto; escrito si es quirófano, invasivo o arriesgado."
+   }
+  },
+  {
+   "id": "t11-p013",
+   "tema": "consentimiento",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "Los facultativos pueden llevar a cabo intervenciones clínicas indispensables sin el consentimiento del paciente:",
+   "opciones": {
+    "a": "Cuando existe riesgo para la salud pública a causa de razones sanitarias establecidas por la ley.",
+    "b": "Siempre que el paciente no tenga familiares presentes.",
+    "c": "Cuando el paciente sea menor de edad.",
+    "d": "Nunca, sin excepciones."
+   },
+   "correcta": "a",
+   "explicacion": "Riesgo para la salud pública, o riesgo inmediato grave sin poder obtener autorización.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "9.2.a",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a9",
+    "cita": "Cuando existe riesgo para la salud pública a causa de razones sanitarias establecidas por la Ley."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-consentimiento",
+   "ideas": {
+    "b": "t11-ci-sin-familia",
+    "c": "t11-ci-sin-familia",
+    "d": "t11-ci-sin-excepciones"
+   },
+   "leccion": {
+    "porque": "Son las dos excepciones del 9.2: riesgo para la salud pública y riesgo inmediato grave para el enfermo cuando no se puede obtener su autorización.",
+    "descartes": {
+     "b": "La falta de familia no es una excepción.",
+     "c": "Con un menor consiente él o su representante.",
+     "d": "Hay dos excepciones en el 9.2."
+    },
+    "truco": "Sin consentimiento solo en dos: salud pública y urgencia grave."
+   }
+  },
+  {
+   "id": "t11-p014",
+   "tema": "consentimiento",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "Un paciente que firmó el consentimiento para una cirugía programada cambia de opinión el día antes. ¿Qué es correcto?",
+   "opciones": {
+    "a": "Puede revocarlo libremente por escrito en cualquier momento.",
+    "b": "No puede, porque ya lo firmó.",
+    "c": "Solo puede si lo autoriza el cirujano.",
+    "d": "Tiene que revocarlo su familia."
+   },
+   "correcta": "a",
+   "explicacion": "Puede revocarlo libremente por escrito.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "8.5",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a8",
+    "cita": "El paciente puede revocar libremente por escrito su consentimiento en cualquier momento."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-consentimiento",
+   "ideas": {
+    "b": "t11-ci-revocacion",
+    "c": "t11-ci-revocacion",
+    "d": "t11-autonomia-familia"
+   },
+   "leccion": {
+    "porque": "El paciente puede revocar libremente por escrito su consentimiento en cualquier momento.",
+    "descartes": {
+     "b": "Lo firmado se puede revocar.",
+     "c": "No necesita permiso del médico.",
+     "d": "La decisión es del paciente capaz, no de su familia."
+    },
+    "truco": "Lo que se firma, se puede desfirmar."
+   }
+  },
+  {
+   "id": "t11-p015",
+   "tema": "consentimiento",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "La negativa del paciente a un tratamiento:",
+   "opciones": {
+    "a": "Es un derecho, salvo en los casos previstos por la ley, y constará por escrito.",
+    "b": "No es posible si el tratamiento es beneficioso para él.",
+    "c": "Es válida, pero basta con que la diga de palabra.",
+    "d": "Solo la puede decidir su familia."
+   },
+   "correcta": "a",
+   "explicacion": "Derecho a negarse, con constancia por escrito.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "2.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a2",
+    "cita": "Todo paciente o usuario tiene derecho a negarse al tratamiento, excepto en los casos determinados en la Ley. Su negativa al tratamiento constará por escrito."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-consentimiento",
+   "ideas": {
+    "b": "t11-paternalismo",
+    "c": "t11-negativa-sin-constancia",
+    "d": "t11-autonomia-familia"
+   },
+   "leccion": {
+    "porque": "Todo paciente tiene derecho a negarse al tratamiento, salvo en los casos de la ley, y su negativa constará por escrito.",
+    "descartes": {
+     "b": "Que sea beneficioso no permite imponerlo a un paciente capaz.",
+     "c": "La negativa debe constar por escrito.",
+     "d": "La decide el paciente capaz."
+    },
+    "truco": "Decir no es un derecho, y queda por escrito."
+   }
+  },
+  {
+   "id": "t11-p016",
+   "tema": "consentimiento",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "Una paciente de 17 años, capaz y no emancipada, va a someterse a una intervención de cirugía menor sin riesgo grave. El consentimiento:",
+   "opciones": {
+    "a": "Lo presta ella misma.",
+    "b": "Lo prestan sus padres, porque es menor de edad.",
+    "c": "Tiene que ir por escrito por ser menor.",
+    "d": "No hace falta, por ser menor."
+   },
+   "correcta": "a",
+   "explicacion": "Con más de 16 años y capaz, consiente ella.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "9.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a9",
+    "cita": "Cuando se trate de menores emancipados o mayores de 16 años que no se encuentren en los supuestos b) y c) del apartado anterior, no cabe prestar el consentimiento por representación."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-consentimiento",
+   "ideas": {
+    "b": "t11-menor-siempre-padres",
+    "c": "t11-menor-siempre-padres",
+    "d": "t11-ci-sin-familia"
+   },
+   "leccion": {
+    "porque": "A partir de los 16 años, si es capaz y no hay grave riesgo, no cabe el consentimiento por representación: consiente la propia paciente.",
+    "descartes": {
+     "b": "Desde los 16 años y capaz no cabe la representación, salvo grave riesgo.",
+     "c": "La forma depende de la actuación, no de la edad.",
+     "d": "Ser menor no elimina el consentimiento."
+    },
+    "truco": "16 años y capaz: decide ella."
+   }
+  },
+  {
+   "id": "t11-p017",
+   "tema": "historia",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "Según la Ley 41/2002, el conjunto de los documentos relativos a los procesos asistenciales de cada paciente, con la identificación de los profesionales que han intervenido en ellos, es:",
+   "opciones": {
+    "a": "La historia clínica.",
+    "b": "La documentación clínica.",
+    "c": "El certificado médico.",
+    "d": "La información clínica."
+   },
+   "correcta": "a",
+   "explicacion": "La historia clínica.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "14.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a14",
+    "cita": "La historia clínica comprende el conjunto de los documentos relativos a los procesos asistenciales de cada paciente, con la identificación de los médicos y de los demás profesionales que han intervenido en ellos"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-historia",
+   "ideas": {
+    "b": "t11-hc-es-documentacion",
+    "c": "t11-certificado",
+    "d": "t11-hc-es-documentacion"
+   },
+   "leccion": {
+    "porque": "La historia clínica comprende el conjunto de documentos de los procesos asistenciales de cada paciente, con la identificación de los profesionales.",
+    "descartes": {
+     "b": "La documentación clínica es cualquier soporte con datos asistenciales.",
+     "c": "El certificado es una declaración del estado de salud en un momento.",
+     "d": "La información clínica es cualquier dato sobre la salud."
+    },
+    "truco": "Dato: información. Soporte: documentación. Conjunto del paciente: historia."
+   }
+  },
+  {
+   "id": "t11-p018",
+   "tema": "historia",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "El personal de administración y gestión de un centro sanitario puede acceder a la historia clínica:",
+   "opciones": {
+    "a": "Solo a los datos relacionados con sus propias funciones.",
+    "b": "A toda la historia, por trabajar en el centro.",
+    "c": "Nunca: solo el médico puede verla.",
+    "d": "Con el permiso verbal de cualquier facultativo."
+   },
+   "correcta": "a",
+   "explicacion": "Solo a los datos de sus funciones.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "16.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a16",
+    "cita": "El personal de administración y gestión de los centros sanitarios sólo puede acceder a los datos de la historia clínica relacionados con sus propias funciones."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-historia",
+   "ideas": {
+    "b": "t11-hc-acceso-todos",
+    "c": "t11-hc-solo-medico",
+    "d": "t11-hc-acceso-todos"
+   },
+   "leccion": {
+    "porque": "El personal de administración y gestión solo puede acceder a los datos de la historia relacionados con sus propias funciones.",
+    "descartes": {
+     "b": "Trabajar en el centro no da acceso a toda la historia.",
+     "c": "Acceden los profesionales asistenciales y, en lo suyo, administración y gestión.",
+     "d": "El permiso de un facultativo no amplía el acceso que da la ley."
+    },
+    "truco": "Se mira la historia para trabajar, no por curiosidad."
+   }
+  },
+  {
+   "id": "t11-p019",
+   "tema": "historia",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "Cuando sea necesario para prevenir un riesgo o peligro grave para la salud de la población, las Administraciones sanitarias:",
+   "opciones": {
+    "a": "Pueden acceder a los datos identificativos por razones epidemiológicas o de protección de la salud pública, mediante un profesional sujeto a secreto y previa motivación.",
+    "b": "Pueden acceder a los datos identificativos por razones sociales.",
+    "c": "Pueden acceder a los datos identificativos por razones demográficas.",
+    "d": "Pueden acceder mediante cualquier persona con deber de secreto, sin necesidad de motivar la petición."
+   },
+   "correcta": "a",
+   "explicacion": "Razones epidemiológicas o de salud pública, con secreto y motivación.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "16.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a16",
+    "cita": "El acceso habrá de realizarse, en todo caso, por un profesional sanitario sujeto al secreto profesional o por otra persona sujeta, asimismo, a una obligación equivalente de secreto, previa motivación por parte de la Administración que solicitase el acceso a los datos."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-historia",
+   "ideas": {
+    "b": "t11-hc-admin-libre",
+    "c": "t11-hc-admin-libre",
+    "d": "t11-hc-admin-libre"
+   },
+   "leccion": {
+    "porque": "La ley permite ese acceso solo por razones epidemiológicas o de protección de la salud pública, a través de alguien sujeto a secreto y previa motivación de la Administración.",
+    "descartes": {
+     "b": "Las razones sociales no están previstas.",
+     "c": "Las razones demográficas no están previstas.",
+     "d": "La Administración debe motivar su petición."
+    },
+    "truco": "Salud pública, sí; sin motivo, no."
+   }
+  },
+  {
+   "id": "t11-p020",
+   "tema": "historia",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "La documentación clínica debe conservarse, como mínimo:",
+   "opciones": {
+    "a": "Cinco años desde la fecha del alta de cada proceso asistencial.",
+    "b": "Hasta el alta del paciente.",
+    "c": "Un año desde la última consulta.",
+    "d": "Solo mientras el paciente vive."
+   },
+   "correcta": "a",
+   "explicacion": "Cinco años desde el alta.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "17.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a17",
+    "cita": "como mínimo, cinco años contados desde la fecha del alta de cada proceso asistencial."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-historia",
+   "ideas": {
+    "b": "t11-hc-conservacion",
+    "c": "t11-hc-conservacion",
+    "d": "t11-hc-conservacion"
+   },
+   "leccion": {
+    "porque": "Como mínimo cinco años contados desde la fecha del alta de cada proceso asistencial.",
+    "descartes": {
+     "b": "Se conserva después del alta.",
+     "c": "El mínimo son cinco años y se cuentan desde el alta.",
+     "d": "El plazo se cuenta desde el alta, no desde la muerte."
+    },
+    "truco": "Cinco años desde el alta."
+   }
+  },
+  {
+   "id": "t11-p021",
+   "tema": "voluntades",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "En Cantabria, el documento de voluntades previas puede formalizarse:",
+   "opciones": {
+    "a": "Ante notario, ante tres testigos o ante personal de la Administración habilitado para ello.",
+    "b": "Solo ante notario.",
+    "c": "Solo ante el médico de familia.",
+    "d": "Solo ante un juez."
+   },
+   "correcta": "a",
+   "explicacion": "Notario, tres testigos o personal habilitado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-voluntades",
+   "ideas": {
+    "b": "t11-vp-solo-notario",
+    "c": "t11-vp-solo-notario",
+    "d": "t11-vp-solo-notario"
+   },
+   "leccion": {
+    "porque": "Hay tres vías: notario, tres testigos o personal de la Administración habilitado.",
+    "descartes": {
+     "b": "El notario es una de las tres vías, no la única.",
+     "c": "El médico de familia no es una de las vías.",
+     "d": "No hace falta un juez."
+    },
+    "truco": "Tres puertas: notario, testigos o funcionario."
+   }
+  },
+  {
+   "id": "t11-p022",
+   "tema": "voluntades",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "Son funciones del Registro de Voluntades Previas de Cantabria:",
+   "opciones": {
+    "a": "Inscribir, recopilar y custodiar los documentos de voluntades previas.",
+    "b": "Permitir que los familiares consulten los documentos cuando lo necesiten.",
+    "c": "Coordinarse con el registro nacional, pero no con los de otras comunidades.",
+    "d": "Ninguna: en Cantabria no existe ese registro."
+   },
+   "correcta": "a",
+   "explicacion": "Inscribir, recopilar y custodiar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: funciones del Registro de Voluntades Previas de Cantabria (inscribir, recopilar y custodiar; coordinarse con el registro nacional y con los de otras comunidades). Comprobar con el Decreto de Cantabria que crea el registro (BOC)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-voluntades",
+   "ideas": {
+    "b": "t11-vp-registro",
+    "c": "t11-vp-registro",
+    "d": "t11-vp-registro"
+   },
+   "leccion": {
+    "porque": "El registro inscribe, recopila y custodia los documentos y se coordina con el registro nacional.",
+    "descartes": {
+     "b": "Lo consultan los profesionales que atienden al paciente, no la familia a voluntad.",
+     "c": "La coordinación busca que el documento sea conocido en todo el Estado.",
+     "d": "El registro existe en Cantabria."
+    },
+    "truco": "Registro: inscribe, recopila y custodia."
+   }
+  },
+  {
+   "id": "t11-p023",
+   "tema": "voluntades",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "Según la Ley 41/2002, puede otorgar un documento de instrucciones previas:",
+   "opciones": {
+    "a": "Una persona mayor de edad, capaz y libre.",
+    "b": "Cualquier persona, también un menor maduro.",
+    "c": "Solo una persona con una enfermedad terminal diagnosticada.",
+    "d": "La familia, en nombre del paciente."
+   },
+   "correcta": "a",
+   "explicacion": "Mayor de edad, capaz y libre.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "11.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a11",
+    "cita": "Por el documento de instrucciones previas, una persona mayor de edad, capaz y libre, manifiesta anticipadamente su voluntad"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-voluntades",
+   "ideas": {
+    "b": "t11-vp-quien",
+    "c": "t11-vp-quien",
+    "d": "t11-autonomia-familia"
+   },
+   "leccion": {
+    "porque": "Las instrucciones previas las otorga una persona mayor de edad, capaz y libre, esté o no enferma.",
+    "descartes": {
+     "b": "Se exige la mayoría de edad.",
+     "c": "No hace falta estar enfermo.",
+     "d": "Es una voluntad propia: no la otorga la familia."
+    },
+    "truco": "Mayor, capaz y libre."
+   }
+  },
+  {
+   "id": "t11-p024",
+   "tema": "voluntades",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "Las instrucciones previas, una vez otorgadas:",
+   "opciones": {
+    "a": "Pueden revocarse libremente en cualquier momento, dejando constancia por escrito.",
+    "b": "No se pueden modificar.",
+    "c": "Solo pueden modificarse ante notario.",
+    "d": "Caducan a los cinco años."
+   },
+   "correcta": "a",
+   "explicacion": "Revocables libremente por escrito.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "11.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a11",
+    "cita": "Las instrucciones previas podrán revocarse libremente en cualquier momento dejando constancia por escrito."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-voluntades",
+   "ideas": {
+    "b": "t11-vp-irrevocable",
+    "c": "t11-vp-solo-notario",
+    "d": "t11-vp-irrevocable"
+   },
+   "leccion": {
+    "porque": "Las instrucciones previas pueden revocarse libremente en cualquier momento, dejando constancia por escrito.",
+    "descartes": {
+     "b": "Se pueden revocar cuando se quiera.",
+     "c": "Basta con dejar constancia por escrito.",
+     "d": "No caducan solas."
+    },
+    "truco": "Se hacen y se deshacen por escrito."
+   }
+  },
+  {
+   "id": "t11-p025",
+   "tema": "tarjeta",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "La tarjeta sanitaria individual:",
+   "opciones": {
+    "a": "Facilita el acceso de los ciudadanos a las prestaciones de la atención sanitaria del Sistema Nacional de Salud.",
+    "b": "Incluye los datos de identificación del titular y de sus familiares.",
+    "c": "Permite a cualquier profesional abrir la historia clínica completa del titular.",
+    "d": "Sustituye al DNI como documento de identidad."
+   },
+   "correcta": "a",
+   "explicacion": "Facilita el acceso a las prestaciones del SNS.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LCC",
+    "articulo": "57.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715#a57",
+    "cita": "El acceso de los ciudadanos a las prestaciones de la atención sanitaria que proporciona el Sistema Nacional de Salud se facilitará a través de la tarjeta sanitaria individual"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-tarjeta",
+   "ideas": {
+    "b": "t11-tsi-familiares",
+    "c": "t11-tsi-para-que",
+    "d": "t11-tsi-para-que"
+   },
+   "leccion": {
+    "porque": "La tarjeta sanitaria individual facilita el acceso a las prestaciones sanitarias del Sistema Nacional de Salud.",
+    "descartes": {
+     "b": "Es individual: lleva los datos del titular.",
+     "c": "El acceso a la historia lo regula la Ley 41/2002.",
+     "d": "No sustituye al DNI."
+    },
+    "truco": "Tarjeta: la puerta a las prestaciones."
+   }
+  },
+  {
+   "id": "t11-p026",
+   "tema": "tarjeta",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "Entre los datos que figuran obligatoriamente en el anverso de la tarjeta sanitaria está:",
+   "opciones": {
+    "a": "El código de identificación personal único del Sistema Nacional de Salud (CIP-SNS).",
+    "b": "El nombre y apellidos del titular y de sus familiares de primer grado.",
+    "c": "La dirección completa del domicilio del titular.",
+    "d": "El código del médico de familia asignado."
+   },
+   "correcta": "a",
+   "explicacion": "El CIP-SNS.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: datos del anverso de la tarjeta sanitaria (nombre y apellidos del titular, CIP-SNS, CIP-AUT…) y entidad que la emite. Comprobar con el Real Decreto 183/2004, de 30 de enero, artículo 2 y anexo, en el BOE."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-tarjeta",
+   "ideas": {
+    "b": "t11-tsi-familiares",
+    "c": "t11-tsi-domicilio",
+    "d": "t11-tsi-domicilio"
+   },
+   "leccion": {
+    "porque": "El anverso lleva, entre otros, el nombre y apellidos del titular y su CIP-SNS.",
+    "descartes": {
+     "b": "Solo van los datos del titular.",
+     "c": "El domicilio no figura en el anverso.",
+     "d": "El código del médico no figura en el anverso."
+    },
+    "truco": "En la tarjeta, quién eres para el SNS."
+   }
+  },
+  {
+   "id": "t11-p027",
+   "tema": "voluntades",
+   "subtema": "",
+   "materia": 11,
+   "enunciado": "En relación con las voluntades expresadas con carácter previo en Cantabria (art. 34 de la Ley 7/2002), señale la respuesta FALSA:",
+   "opciones": {
+    "a": "El documento de voluntades previas no se incorpora a la historia clínica del paciente.",
+    "b": "Su titular debe ser mayor de edad y con plena capacidad de obrar.",
+    "c": "Las declaraciones serán vinculantes una vez inscritas en el Registro de voluntades.",
+    "d": "No se tendrán en cuenta las previsiones contrarias al ordenamiento jurídico o a la buena práctica clínica."
+   },
+   "correcta": "a",
+   "explicacion": "Es falso que no se incorpore: el documento se incorpora a la historia clínica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t11-voluntades",
+   "ideas": {
+    "b": "t11-vp-quien",
+    "c": "t11-vp-registro",
+    "d": "t11-vp-fuera-historia"
+   },
+   "leccion": {
+    "porque": "El documento de voluntades previas se incorpora a la historia clínica del paciente. Las otras tres afirmaciones recogen el artículo 34.",
+    "descartes": {
+     "b": "Es cierto: se exige mayoría de edad y plena capacidad de obrar.",
+     "c": "Es cierto: inscritas en el Registro, son vinculantes.",
+     "d": "Es cierto: no se aplican las previsiones contrarias a la ley o a la buena práctica."
+    },
+    "truco": "Voluntades previas: dentro de la historia y dentro de la ley."
+   }
+  },
+  {
+   "id": "t12-p001",
+   "tema": "modelos",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "El modelo de enfermería que pone el acento en ayudar a la persona a recuperar su independencia lo más rápido posible es el de:",
+   "opciones": {
+    "a": "Dorothea Orem.",
+    "b": "Callista Roy.",
+    "c": "Virginia Henderson.",
+    "d": "Florence Nightingale."
+   },
+   "correcta": "c",
+   "explicacion": "Henderson concibe la enfermería como ayuda para cubrir las necesidades básicas y busca que la persona recupere su independencia cuanto antes.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-modelos",
+   "ideas": {
+    "a": "t12-henderson-otra-autora",
+    "b": "t12-modelos-mezcla",
+    "d": "t12-modelos-mezcla"
+   },
+   "leccion": {
+    "porque": "Henderson concibe la enfermería como ayuda para cubrir las necesidades básicas y busca que la persona recupere su independencia cuanto antes.",
+    "descartes": {
+     "a": "Orem se centra en el autocuidado.",
+     "b": "Roy se centra en la adaptación.",
+     "d": "Nightingale se centra en el entorno."
+    },
+    "truco": "Henderson: independencia cuanto antes."
+   }
+  },
+  {
+   "id": "t12-p002",
+   "tema": "modelos",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "La autora de los 11 patrones funcionales de salud es:",
+   "opciones": {
+    "a": "Virginia Henderson.",
+    "b": "Marjory Gordon.",
+    "c": "Abraham Maslow.",
+    "d": "Dorothea Orem."
+   },
+   "correcta": "b",
+   "explicacion": "Marjory Gordon propuso los 11 patrones funcionales de salud para la valoración.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-modelos",
+   "ideas": {
+    "a": "t12-gordon-henderson",
+    "c": "t12-modelos-mezcla",
+    "d": "t12-modelos-mezcla"
+   },
+   "leccion": {
+    "porque": "Marjory Gordon propuso los 11 patrones funcionales de salud para la valoración.",
+    "descartes": {
+     "a": "Henderson describe 14 necesidades básicas.",
+     "c": "Maslow es el psicólogo de la pirámide de necesidades.",
+     "d": "Orem es la autora del autocuidado."
+    },
+    "truco": "Gordon, 11; Henderson, 14."
+   }
+  },
+  {
+   "id": "t12-p003",
+   "tema": "modelos",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "La teoría que da especial importancia al entorno del enfermo (aire puro, luz, limpieza y silencio) es la de:",
+   "opciones": {
+    "a": "Florence Nightingale.",
+    "b": "Virginia Henderson.",
+    "c": "Callista Roy.",
+    "d": "Hildegard Peplau."
+   },
+   "correcta": "a",
+   "explicacion": "Nightingale centró los cuidados en el entorno: ventilación, luz, limpieza, silencio y alimentación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-modelos",
+   "ideas": {
+    "b": "t12-modelos-mezcla",
+    "c": "t12-modelos-mezcla",
+    "d": "t12-modelos-mezcla"
+   },
+   "leccion": {
+    "porque": "Nightingale centró los cuidados en el entorno: ventilación, luz, limpieza, silencio y alimentación.",
+    "descartes": {
+     "b": "Henderson se centra en las necesidades básicas.",
+     "c": "Roy se centra en la adaptación.",
+     "d": "Peplau se centra en la relación interpersonal."
+    },
+    "truco": "Nightingale: entorno."
+   }
+  },
+  {
+   "id": "t12-p004",
+   "tema": "modelos",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "En el modelo de Dorothea Orem, el concepto central es:",
+   "opciones": {
+    "a": "El autocuidado.",
+    "b": "La independencia en las 14 necesidades básicas.",
+    "c": "La adaptación a los estímulos del entorno.",
+    "d": "El entorno físico del enfermo."
+   },
+   "correcta": "a",
+   "explicacion": "Orem centra su teoría en el autocuidado y en los déficits de autocuidado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-modelos",
+   "ideas": {
+    "b": "t12-henderson-otra-autora",
+    "c": "t12-modelos-mezcla",
+    "d": "t12-modelos-mezcla"
+   },
+   "leccion": {
+    "porque": "Orem centra su teoría en el autocuidado y en los déficits de autocuidado.",
+    "descartes": {
+     "b": "Las 14 necesidades son de Henderson.",
+     "c": "La adaptación es de Roy.",
+     "d": "El entorno es de Nightingale."
+    },
+    "truco": "Orem: autocuidado."
+   }
+  },
+  {
+   "id": "t12-p005",
+   "tema": "maslow",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "La pirámide de Maslow, en sentido ascendente, es:",
+   "opciones": {
+    "a": "Fisiológicas, seguridad, reconocimiento, afiliación y autorrealización.",
+    "b": "Fisiológicas, reconocimiento, seguridad, afiliación y autorrealización.",
+    "c": "Fisiológicas, seguridad, afiliación, reconocimiento y autorrealización.",
+    "d": "Autorrealización, reconocimiento, afiliación, seguridad y fisiológicas."
+   },
+   "correcta": "c",
+   "explicacion": "De la base a la cima: fisiológicas, seguridad, afiliación, reconocimiento y autorrealización.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-necesidades",
+   "ideas": {
+    "a": "t12-maslow-orden",
+    "b": "t12-maslow-orden",
+    "d": "t12-maslow-orden"
+   },
+   "leccion": {
+    "porque": "De la base a la cima: fisiológicas, seguridad, afiliación, reconocimiento y autorrealización.",
+    "descartes": {
+     "a": "La afiliación va antes que el reconocimiento.",
+     "b": "La seguridad va justo después de las fisiológicas.",
+     "d": "Ese es el orden descendente, de la cima a la base."
+    },
+    "truco": "Fi-Se-A-Re-Au."
+   }
+  },
+  {
+   "id": "t12-p006",
+   "tema": "henderson",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "Según el modelo de Virginia Henderson, mantener la higiene corporal y la integridad de la piel es:",
+   "opciones": {
+    "a": "Una de las 14 necesidades básicas.",
+    "b": "Un cuidado de confort, no una necesidad básica.",
+    "c": "Uno de los 11 patrones funcionales de Henderson.",
+    "d": "Una necesidad de autorrealización."
+   },
+   "correcta": "a",
+   "explicacion": "La higiene y la integridad de la piel son una de las 14 necesidades básicas de Henderson.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-necesidades",
+   "ideas": {
+    "b": "t12-henderson-higiene-no-basica",
+    "c": "t12-gordon-henderson",
+    "d": "t12-henderson-higiene-no-basica"
+   },
+   "leccion": {
+    "porque": "La higiene y la integridad de la piel son una de las 14 necesidades básicas de Henderson.",
+    "descartes": {
+     "b": "Para Henderson es una necesidad básica, no un extra.",
+     "c": "Henderson no tiene patrones: los 11 patrones son de Gordon.",
+     "d": "La autorrealización es un nivel de Maslow, no una necesidad de Henderson."
+    },
+    "truco": "Henderson: la higiene es necesidad básica."
+   }
+  },
+  {
+   "id": "t12-p007",
+   "tema": "henderson",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "¿Cuántas necesidades básicas describe Virginia Henderson?",
+   "opciones": {
+    "a": "Once.",
+    "b": "Catorce.",
+    "c": "Cinco.",
+    "d": "Diez."
+   },
+   "correcta": "b",
+   "explicacion": "Henderson describe 14 necesidades básicas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-necesidades",
+   "ideas": {
+    "a": "t12-henderson-numero",
+    "c": "t12-henderson-numero",
+    "d": "t12-henderson-numero"
+   },
+   "leccion": {
+    "porque": "Henderson describe 14 necesidades básicas.",
+    "descartes": {
+     "a": "Once son los patrones funcionales de Gordon.",
+     "c": "Cinco son los niveles de la pirámide de Maslow.",
+     "d": "Son catorce."
+    },
+    "truco": "5-11-14: Maslow, Gordon, Henderson."
+   }
+  },
+  {
+   "id": "t12-p008",
+   "tema": "cuidados",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "Los autocuidados son:",
+   "opciones": {
+    "a": "Los cuidados que presta el TCAE al paciente dependiente.",
+    "b": "Los cuidados que se prestan en las unidades de críticos.",
+    "c": "Las actividades que la persona realiza por sí misma para mantener su vida, su salud y su bienestar.",
+    "d": "Los cuidados que presta la familia en el domicilio."
+   },
+   "correcta": "c",
+   "explicacion": "El autocuidado lo realiza la propia persona para mantener su vida, su salud y su bienestar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-necesidades",
+   "ideas": {
+    "a": "t12-cuidado-basico-autocuidado",
+    "b": "t12-cuidado-basico-autocuidado",
+    "d": "t12-cuidado-basico-autocuidado"
+   },
+   "leccion": {
+    "porque": "El autocuidado lo realiza la propia persona para mantener su vida, su salud y su bienestar.",
+    "descartes": {
+     "a": "Esos son cuidados básicos prestados por el personal.",
+     "b": "No depende de la unidad, sino de quién cuida.",
+     "d": "Si los presta otra persona, aunque sea de la familia, no son autocuidados."
+    },
+    "truco": "Auto = yo mismo."
+   }
+  },
+  {
+   "id": "t12-p009",
+   "tema": "pae",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "Las cinco etapas del proceso de atención de enfermería (PAE) son:",
+   "opciones": {
+    "a": "Diagnóstico, valoración, planificación, ejecución y evaluación.",
+    "b": "Valoración, diagnóstico, planificación, ejecución y evaluación.",
+    "c": "Valoración, planificación, diagnóstico, ejecución y evaluación.",
+    "d": "Valoración, diagnóstico, prevención, ejecución y evaluación."
+   },
+   "correcta": "b",
+   "explicacion": "Valoración, diagnóstico, planificación, ejecución y evaluación, en ese orden.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el proceso de atención de enfermería)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-pae",
+   "ideas": {
+    "a": "t12-pae-orden",
+    "c": "t12-pae-orden",
+    "d": "t12-pae-etapa-inventada"
+   },
+   "leccion": {
+    "porque": "Valoración, diagnóstico, planificación, ejecución y evaluación, en ese orden.",
+    "descartes": {
+     "a": "Sin valoración no se puede diagnosticar: va primero.",
+     "c": "Hay que diagnosticar antes de planificar.",
+     "d": "La prevención no es una etapa del PAE."
+    },
+    "truco": "Valorar, diagnosticar, planificar, ejecutar, evaluar."
+   }
+  },
+  {
+   "id": "t12-p010",
+   "tema": "pae",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "La primera etapa del proceso de atención de enfermería es:",
+   "opciones": {
+    "a": "El diagnóstico.",
+    "b": "La planificación.",
+    "c": "El análisis.",
+    "d": "La valoración."
+   },
+   "correcta": "d",
+   "explicacion": "La valoración, la recogida de datos, es la primera etapa.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el proceso de atención de enfermería)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-pae",
+   "ideas": {
+    "a": "t12-pae-orden",
+    "b": "t12-pae-orden",
+    "c": "t12-pae-etapa-inventada"
+   },
+   "leccion": {
+    "porque": "La valoración, la recogida de datos, es la primera etapa.",
+    "descartes": {
+     "a": "El diagnóstico necesita antes los datos de la valoración.",
+     "b": "Solo se planifica sobre problemas ya diagnosticados.",
+     "c": "El análisis no es una etapa del PAE."
+    },
+    "truco": "Sin datos no hay nada: primero valorar."
+   }
+  },
+  {
+   "id": "t12-p011",
+   "tema": "pae",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "En el proceso de atención de enfermería, el TCAE colabora sobre todo en:",
+   "opciones": {
+    "a": "La formulación de los diagnósticos de enfermería.",
+    "b": "La recogida de datos en la valoración y la ejecución de los cuidados.",
+    "c": "La elaboración del plan de cuidados.",
+    "d": "La evaluación final, que realiza en solitario."
+   },
+   "correcta": "b",
+   "explicacion": "El TCAE observa y recoge datos para la valoración y presta los cuidados que le corresponden en la ejecución.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el proceso de atención de enfermería)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-pae",
+   "ideas": {
+    "a": "t12-pae-tcae-diagnostica",
+    "c": "t12-pae-tcae-diagnostica",
+    "d": "t12-pae-tcae-diagnostica"
+   },
+   "leccion": {
+    "porque": "El TCAE observa y recoge datos para la valoración y presta los cuidados que le corresponden en la ejecución.",
+    "descartes": {
+     "a": "Los diagnósticos de enfermería los formula la enfermera.",
+     "c": "Planificar corresponde a la enfermera.",
+     "d": "La evaluación la dirige la enfermera, aunque el TCAE aporte observaciones."
+    },
+    "truco": "TCAE: observa y ejecuta."
+   }
+  },
+  {
+   "id": "t12-p012",
+   "tema": "equipo",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "Un equipo de trabajo, a diferencia de un simple grupo, se caracteriza por:",
+   "opciones": {
+    "a": "Compartir el mismo lugar de trabajo.",
+    "b": "Tener un objetivo común, coordinación y complementariedad entre sus miembros.",
+    "c": "Tener un jefe.",
+    "d": "Que todos sus miembros tengan la misma profesión."
+   },
+   "correcta": "b",
+   "explicacion": "El equipo comparte un objetivo, coordina el trabajo y sus miembros se complementan.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-equipo",
+   "ideas": {
+    "a": "t12-grupo-es-equipo",
+    "c": "t12-grupo-es-equipo",
+    "d": "t12-grupo-es-equipo"
+   },
+   "leccion": {
+    "porque": "El equipo comparte un objetivo, coordina el trabajo y sus miembros se complementan.",
+    "descartes": {
+     "a": "Compartir espacio no convierte a un grupo en equipo.",
+     "c": "Tener jefe no basta para ser equipo.",
+     "d": "Un equipo suele reunir profesiones distintas que se complementan."
+    },
+    "truco": "Equipo = objetivo común + coordinación."
+   }
+  },
+  {
+   "id": "t12-p013",
+   "tema": "equipo",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "Lo que distingue el trabajo interdisciplinar del meramente multidisciplinar es que:",
+   "opciones": {
+    "a": "Los profesionales integran sus conocimientos y trabajan con objetivos comunes.",
+    "b": "Cada profesional trabaja por su cuenta.",
+    "c": "Solo participa una profesión.",
+    "d": "No hace falta coordinación."
+   },
+   "correcta": "a",
+   "explicacion": "En el trabajo interdisciplinar las disciplinas se integran y fijan objetivos comunes.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-equipo",
+   "ideas": {
+    "b": "t12-multi-inter-igual",
+    "c": "t12-grupo-es-equipo",
+    "d": "t12-multi-inter-igual"
+   },
+   "leccion": {
+    "porque": "En el trabajo interdisciplinar las disciplinas se integran y fijan objetivos comunes.",
+    "descartes": {
+     "b": "Trabajar por separado es justo lo contrario.",
+     "c": "Varias disciplinas siempre; una sola sería unidisciplinar.",
+     "d": "Integrarse exige más coordinación, no menos."
+    },
+    "truco": "Multi = varios juntos; inter = varios integrados."
+   }
+  },
+  {
+   "id": "t12-p014",
+   "tema": "consenso",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "En un equipo, el consenso es:",
+   "opciones": {
+    "a": "La decisión que vota la mayoría.",
+    "b": "La decisión que toma el responsable del equipo.",
+    "c": "Un acuerdo que todos aceptan como propio tras dialogar.",
+    "d": "Una unanimidad sin necesidad de debate."
+   },
+   "correcta": "c",
+   "explicacion": "El consenso es un acuerdo alcanzado por diálogo que todos aceptan y apoyan.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-equipo",
+   "ideas": {
+    "a": "t12-consenso-mayoria",
+    "b": "t12-consenso-mayoria",
+    "d": "t12-consenso-mayoria"
+   },
+   "leccion": {
+    "porque": "El consenso es un acuerdo alcanzado por diálogo que todos aceptan y apoyan.",
+    "descartes": {
+     "a": "Votar por mayoría deja a una parte sin asumir la decisión.",
+     "b": "Si decide el jefe no hay acuerdo del grupo.",
+     "d": "El consenso nace del diálogo, no de saltárselo."
+    },
+    "truco": "Consenso: todos lo hacen suyo."
+   }
+  },
+  {
+   "id": "t12-p015",
+   "tema": "motivacion",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "Sobre la motivación en los equipos de trabajo, es correcto que:",
+   "opciones": {
+    "a": "Motivar es lo mismo que dar incentivos económicos.",
+    "b": "En un equipo motivado no aparecen conflictos.",
+    "c": "La motivación es un impulso interno y la incentivación son estímulos externos que la refuerzan.",
+    "d": "La motivación no influye en el rendimiento."
+   },
+   "correcta": "c",
+   "explicacion": "La motivación nace de dentro; la incentivación viene de fuera y puede reforzarla.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-equipo",
+   "ideas": {
+    "a": "t12-motivacion-incentivo",
+    "b": "t12-equipo-sin-conflicto",
+    "d": "t12-motivacion-incentivo"
+   },
+   "leccion": {
+    "porque": "La motivación nace de dentro; la incentivación viene de fuera y puede reforzarla.",
+    "descartes": {
+     "a": "Los incentivos pueden ser económicos o no, y no sustituyen a la motivación.",
+     "b": "Los conflictos aparecen en todo equipo; lo importante es gestionarlos.",
+     "d": "Un equipo motivado rinde y aprende más."
+    },
+    "truco": "Motivación, de dentro; incentivo, de fuera."
+   }
+  },
+  {
+   "id": "t12-p016",
+   "tema": "integracion",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "En el proceso de integración de un equipo de trabajo:",
+   "opciones": {
+    "a": "Un equipo maduro nunca tiene conflictos.",
+    "b": "La integración es inmediata desde el primer día.",
+    "c": "Es normal que aparezcan conflictos antes de que se asienten las normas y las funciones.",
+    "d": "Se integra mejor quien menos participa."
+   },
+   "correcta": "c",
+   "explicacion": "La integración pasa por fases, y el conflicto es una de ellas antes de la normalización.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-equipo",
+   "ideas": {
+    "a": "t12-equipo-sin-conflicto",
+    "b": "t12-equipo-sin-conflicto",
+    "d": "t12-grupo-es-equipo"
+   },
+   "leccion": {
+    "porque": "La integración pasa por fases, y el conflicto es una de ellas antes de la normalización.",
+    "descartes": {
+     "a": "Los conflictos existen en todo equipo; el maduro los gestiona.",
+     "b": "Integrarse lleva tiempo y pasa por fases.",
+     "d": "La participación favorece la integración."
+    },
+    "truco": "Formación, conflicto, normalización, rendimiento."
+   }
+  },
+  {
+   "id": "t12-p017",
+   "tema": "estilos",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "El estilo de comunicación asertivo consiste en:",
+   "opciones": {
+    "a": "Imponer la propia opinión con firmeza.",
+    "b": "Ceder siempre para evitar conflictos.",
+    "c": "Expresar opiniones y defender los derechos propios respetando los de los demás.",
+    "d": "No expresar nunca el desacuerdo."
+   },
+   "correcta": "c",
+   "explicacion": "La asertividad es expresar lo que se piensa y defender los derechos propios respetando los ajenos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-comunicacion",
+   "ideas": {
+    "a": "t12-asertivo-agresivo",
+    "b": "t12-pasivo-respetuoso",
+    "d": "t12-pasivo-respetuoso"
+   },
+   "leccion": {
+    "porque": "La asertividad es expresar lo que se piensa y defender los derechos propios respetando los ajenos.",
+    "descartes": {
+     "a": "Eso es el estilo agresivo.",
+     "b": "Eso es el estilo pasivo.",
+     "d": "Callar el desacuerdo es pasividad."
+    },
+    "truco": "Pasivo cede, agresivo pisa, asertivo dice y respeta."
+   }
+  },
+  {
+   "id": "t12-p018",
+   "tema": "empatia",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "La empatía es:",
+   "opciones": {
+    "a": "Sentir lo mismo que el paciente y sufrir con él.",
+    "b": "Comprender lo que siente y piensa el paciente y transmitirle esa comprensión.",
+    "c": "Dar la razón al paciente.",
+    "d": "Sentir lástima por el paciente."
+   },
+   "correcta": "b",
+   "explicacion": "La empatía es comprender al otro y hacérselo notar, sin perder la propia perspectiva.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-comunicacion",
+   "ideas": {
+    "a": "t12-empatia-simpatia",
+    "c": "t12-empatia-simpatia",
+    "d": "t12-empatia-simpatia"
+   },
+   "leccion": {
+    "porque": "La empatía es comprender al otro y hacérselo notar, sin perder la propia perspectiva.",
+    "descartes": {
+     "a": "Quedarse atrapado en la emoción impide ayudar.",
+     "c": "Se puede comprender sin estar de acuerdo.",
+     "d": "La lástima es compasión, no empatía."
+    },
+    "truco": "Te entiendo y te lo hago saber."
+   }
+  },
+  {
+   "id": "t12-p019",
+   "tema": "escucha",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "Es una conducta propia de la escucha activa:",
+   "opciones": {
+    "a": "Permanecer callado sin reaccionar.",
+    "b": "Preparar la respuesta mientras el otro habla.",
+    "c": "Interrumpir para dar soluciones rápidas.",
+    "d": "Parafrasear para comprobar que se ha entendido."
+   },
+   "correcta": "d",
+   "explicacion": "Parafrasear demuestra atención y comprueba la comprensión.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-comunicacion",
+   "ideas": {
+    "a": "t12-escucha-es-oir",
+    "b": "t12-escucha-es-oir",
+    "c": "t12-escucha-es-oir"
+   },
+   "leccion": {
+    "porque": "Parafrasear demuestra atención y comprueba la comprensión.",
+    "descartes": {
+     "a": "Escuchar activamente se nota: mirada, gestos y respuesta.",
+     "b": "Pensar la respuesta impide atender a lo que se dice.",
+     "c": "Interrumpir corta al paciente."
+    },
+    "truco": "Se escucha y se nota."
+   }
+  },
+  {
+   "id": "t12-p020",
+   "tema": "relacion-ayuda",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "En la relación de ayuda con el paciente son necesarias:",
+   "opciones": {
+    "a": "La empatía y el respeto.",
+    "b": "La calidez y la confianza.",
+    "c": "La comunicación.",
+    "d": "Todas las respuestas son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "La relación de ayuda necesita a la vez empatía, respeto, calidez, confianza y buena comunicación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-comunicacion",
+   "ideas": {
+    "a": "t12-relacion-ayuda-una-cualidad",
+    "b": "t12-relacion-ayuda-una-cualidad",
+    "c": "t12-relacion-ayuda-una-cualidad"
+   },
+   "leccion": {
+    "porque": "La relación de ayuda necesita a la vez empatía, respeto, calidez, confianza y buena comunicación.",
+    "descartes": {
+     "a": "Son necesarias, pero no son las únicas.",
+     "b": "Son necesarias, pero no son las únicas.",
+     "c": "Es necesaria, pero no es la única."
+    },
+    "truco": "Todas las cualidades suman."
+   }
+  },
+  {
+   "id": "t12-p021",
+   "tema": "no-verbal",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "Sobre la comunicación no verbal, es correcto que:",
+   "opciones": {
+    "a": "Gestos, mirada, postura y tono transmiten emociones y pesan mucho en cómo se recibe el mensaje.",
+    "b": "Es secundaria: lo importante son las palabras.",
+    "c": "Solo tiene importancia con niños pequeños.",
+    "d": "No influye en la respuesta del receptor."
+   },
+   "correcta": "a",
+   "explicacion": "Lo no verbal transmite emociones y actitudes; si choca con las palabras, se le cree más.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-comunicacion",
+   "ideas": {
+    "b": "t12-solo-verbal",
+    "c": "t12-solo-verbal",
+    "d": "t12-sin-retroalimentacion"
+   },
+   "leccion": {
+    "porque": "Lo no verbal transmite emociones y actitudes; si choca con las palabras, se le cree más.",
+    "descartes": {
+     "b": "Lo no verbal pesa tanto o más que las palabras.",
+     "c": "Es importante a cualquier edad.",
+     "d": "Influye y forma parte de la respuesta del receptor."
+    },
+    "truco": "Se comunica con todo el cuerpo."
+   }
+  },
+  {
+   "id": "t12-p022",
+   "tema": "proceso",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "En el proceso de comunicación, la retroalimentación es:",
+   "opciones": {
+    "a": "El medio por el que viaja el mensaje.",
+    "b": "El conjunto de signos que se usa para el mensaje.",
+    "c": "La respuesta del receptor, que permite saber si el mensaje ha llegado.",
+    "d": "Cualquier interferencia que distorsiona el mensaje."
+   },
+   "correcta": "c",
+   "explicacion": "La retroalimentación es la respuesta del receptor que cierra el circuito.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-comunicacion",
+   "ideas": {
+    "a": "t12-sin-retroalimentacion",
+    "b": "t12-sin-retroalimentacion",
+    "d": "t12-sin-retroalimentacion"
+   },
+   "leccion": {
+    "porque": "La retroalimentación es la respuesta del receptor que cierra el circuito.",
+    "descartes": {
+     "a": "Eso es el canal.",
+     "b": "Eso es el código.",
+     "d": "Eso es el ruido."
+    },
+    "truco": "Sin vuelta no hay comunicación completa."
+   }
+  },
+  {
+   "id": "t12-p023",
+   "tema": "niveles",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "La atención primaria se presta principalmente en:",
+   "opciones": {
+    "a": "Los hospitales.",
+    "b": "Los centros de especialidades.",
+    "c": "Los centros de salud y consultorios, como puerta de entrada al sistema.",
+    "d": "Las urgencias hospitalarias."
+   },
+   "correcta": "c",
+   "explicacion": "La atención primaria se presta en centros de salud y consultorios y es la puerta de entrada al sistema.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-niveles",
+   "ideas": {
+    "a": "t12-ap-en-hospital",
+    "b": "t12-ap-en-hospital",
+    "d": "t12-ap-en-hospital"
+   },
+   "leccion": {
+    "porque": "La atención primaria se presta en centros de salud y consultorios y es la puerta de entrada al sistema.",
+    "descartes": {
+     "a": "El hospital es atención especializada.",
+     "b": "Los centros de especialidades son atención especializada.",
+     "d": "Las urgencias del hospital son especializada."
+    },
+    "truco": "Primaria: centro de salud."
+   }
+  },
+  {
+   "id": "t12-p024",
+   "tema": "coordinacion",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "La continuidad asistencial entre atención primaria y especializada se apoya en:",
+   "opciones": {
+    "a": "Que cada nivel trabaje de forma independiente.",
+    "b": "El informe de alta, la interconsulta y la comunicación entre profesionales.",
+    "c": "Que el alta hospitalaria cierre el proceso asistencial.",
+    "d": "Que el paciente cuente de nuevo su historia en cada nivel."
+   },
+   "correcta": "b",
+   "explicacion": "La continuidad se apoya en herramientas de coordinación: informe de alta, interconsulta, historia compartida y comunicación entre profesionales.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-niveles",
+   "ideas": {
+    "a": "t12-niveles-sin-coordinacion",
+    "c": "t12-niveles-sin-coordinacion",
+    "d": "t12-niveles-sin-coordinacion"
+   },
+   "leccion": {
+    "porque": "La continuidad se apoya en herramientas de coordinación: informe de alta, interconsulta, historia compartida y comunicación entre profesionales.",
+    "descartes": {
+     "a": "Trabajar por separado rompe la continuidad.",
+     "c": "El alta traslada la atención a primaria, no la cierra.",
+     "d": "Precisamente se busca que no tenga que repetirla."
+    },
+    "truco": "El alta pasa el testigo."
+   }
+  },
+  {
+   "id": "t12-p025",
+   "tema": "tcae",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "Es una actividad del TCAE en un centro de salud:",
+   "opciones": {
+    "a": "Diagnosticar a los pacientes de la consulta.",
+    "b": "Prescribir medicación.",
+    "c": "Ninguna: el TCAE solo trabaja en hospitales.",
+    "d": "Preparar la consulta y el material, y colaborar en su limpieza y esterilización."
+   },
+   "correcta": "d",
+   "explicacion": "En primaria el TCAE prepara consultas y material y colabora en su limpieza, desinfección y esterilización.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-niveles",
+   "ideas": {
+    "a": "t12-tcae-sin-funciones-ap",
+    "b": "t12-tcae-sin-funciones-ap",
+    "c": "t12-tcae-sin-funciones-ap"
+   },
+   "leccion": {
+    "porque": "En primaria el TCAE prepara consultas y material y colabora en su limpieza, desinfección y esterilización.",
+    "descartes": {
+     "a": "Diagnosticar no es función del TCAE.",
+     "b": "Prescribir no es función del TCAE.",
+     "c": "El TCAE trabaja también en atención primaria."
+    },
+    "truco": "Consulta lista, material listo."
+   }
+  },
+  {
+   "id": "t12-p026",
+   "tema": "hospitalizado",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "Es un problema psicosocial frecuente del paciente hospitalizado:",
+   "opciones": {
+    "a": "Ninguno, si la enfermedad es leve.",
+    "b": "La pérdida de intimidad y la despersonalización.",
+    "c": "Solo el dolor físico.",
+    "d": "Una mayor autonomía."
+   },
+   "correcta": "b",
+   "explicacion": "El ingreso suele traer pérdida de intimidad y sensación de ser un número.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el paciente hospitalizado y el estrés)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-hospitalizado",
+   "ideas": {
+    "a": "t12-ingreso-solo-fisico",
+    "c": "t12-ingreso-solo-fisico",
+    "d": "t12-ingreso-solo-fisico"
+   },
+   "leccion": {
+    "porque": "El ingreso suele traer pérdida de intimidad y sensación de ser un número.",
+    "descartes": {
+     "a": "Cualquier ingreso puede generar ansiedad e incertidumbre.",
+     "c": "El dolor es físico; el temario pregunta por lo psicosocial.",
+     "d": "Al ingresar la autonomía suele disminuir."
+    },
+    "truco": "Ingresa una persona."
+   }
+  },
+  {
+   "id": "t12-p027",
+   "tema": "adaptacion",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "Para favorecer la adaptación del paciente al hospital es adecuado:",
+   "opciones": {
+    "a": "Llamarle por el número de cama para agilizar.",
+    "b": "Evitar explicarle nada para no preocuparle.",
+    "c": "Presentarse, llamarle por su nombre y explicarle normas y rutinas.",
+    "d": "Limitar sus preguntas al pase de visita."
+   },
+   "correcta": "c",
+   "explicacion": "La acogida, el trato por el nombre y la información reducen la ansiedad y favorecen la adaptación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el paciente hospitalizado y el estrés)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-hospitalizado",
+   "ideas": {
+    "a": "t12-despersonalizacion-normal",
+    "b": "t12-despersonalizacion-normal",
+    "d": "t12-despersonalizacion-normal"
+   },
+   "leccion": {
+    "porque": "La acogida, el trato por el nombre y la información reducen la ansiedad y favorecen la adaptación.",
+    "descartes": {
+     "a": "Llamarle por un número despersonaliza.",
+     "b": "La falta de información aumenta la ansiedad.",
+     "d": "Responder sus dudas forma parte del cuidado."
+    },
+    "truco": "Nombre, presentación y explicación."
+   }
+  },
+  {
+   "id": "t12-p028",
+   "tema": "estres",
+   "subtema": "",
+   "materia": 12,
+   "enunciado": "Sobre el estrés, es correcto que:",
+   "opciones": {
+    "a": "Siempre es perjudicial.",
+    "b": "Se controla evitando cualquier tarea que lo produzca.",
+    "c": "Es una respuesta de adaptación que se vuelve dañina cuando es intensa o se mantiene.",
+    "d": "No se puede controlar."
+   },
+   "correcta": "c",
+   "explicacion": "El estrés es una respuesta de adaptación: moderado ayuda, intenso o mantenido perjudica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el paciente hospitalizado y el estrés)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t12-hospitalizado",
+   "ideas": {
+    "a": "t12-estres-siempre-malo",
+    "b": "t12-estres-siempre-malo",
+    "d": "t12-estres-siempre-malo"
+   },
+   "leccion": {
+    "porque": "El estrés es una respuesta de adaptación: moderado ayuda, intenso o mantenido perjudica.",
+    "descartes": {
+     "a": "En dosis moderadas ayuda a rendir.",
+     "b": "Se controla organizando el trabajo y con técnicas de relajación, no evitando las tareas.",
+     "d": "Hay técnicas eficaces para controlarlo."
+    },
+    "truco": "Un poco empuja; mucho y mantenido rompe."
+   }
+  },
+  {
+   "id": "t13-p001",
+   "tema": "concepto",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Se considera residuo:",
+   "opciones": {
+    "a": "Cualquier sustancia u objeto que su poseedor deseche o tenga la intención o la obligación de desechar.",
+    "b": "Solo los materiales sólidos que se tiran en un contenedor.",
+    "c": "Solo lo que sale de un hospital con riesgo de infección.",
+    "d": "Cualquier objeto sucio, aunque se vaya a seguir usando."
+   },
+   "correcta": "a",
+   "explicacion": "Definición de la Ley 7/2022: lo que se desecha o se tiene la intención o la obligación de desechar.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LRSC",
+    "articulo": "2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809#a2",
+    "cita": "cualquier sustancia u objeto que su poseedor deseche o tenga la intención o la obligación de desechar"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-concepto",
+   "ideas": {
+    "b": "t13-residuo-es-basura",
+    "c": "t13-todo-residuo-sanitario-peligroso",
+    "d": "t13-residuo-es-basura"
+   },
+   "leccion": {
+    "porque": "La ley define residuo por lo que hace su poseedor: desecharlo, o tener la intención o la obligación de hacerlo. No importa si es sólido, líquido o gaseoso.",
+    "descartes": {
+     "b": "También son residuos los líquidos y los gases que se desechan.",
+     "c": "Hay residuos sin riesgo; y la definición no depende del lugar.",
+     "d": "Si se sigue usando, no se desecha: no es residuo."
+    },
+    "truco": "Residuo = lo que se desecha."
+   }
+  },
+  {
+   "id": "t13-p002",
+   "tema": "concepto",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Los restos de comida de los pacientes sin infección y el papel de las oficinas de un hospital son residuos:",
+   "opciones": {
+    "a": "Asimilables a urbanos.",
+    "b": "Biosanitarios especiales.",
+    "c": "Citotóxicos.",
+    "d": "Químicos peligrosos."
+   },
+   "correcta": "a",
+   "explicacion": "No tienen riesgo especial: se gestionan como residuos urbanos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-concepto",
+   "ideas": {
+    "b": "t13-todo-residuo-sanitario-peligroso",
+    "c": "t13-todo-residuo-sanitario-peligroso",
+    "d": "t13-clasificacion-por-lugar"
+   },
+   "leccion": {
+    "porque": "Lo que no tiene riesgo biológico, químico ni citotóxico se asimila a un residuo urbano, aunque se genere en un hospital.",
+    "descartes": {
+     "b": "No pueden transmitir una infección.",
+     "c": "No han estado en contacto con citostáticos.",
+     "d": "No son sustancias químicas peligrosas; salir de un hospital no las hace peligrosas."
+    },
+    "truco": "Lo que tirarías en casa, asimilable a urbano."
+   }
+  },
+  {
+   "id": "t13-p003",
+   "tema": "concepto",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "El grupo al que pertenece un residuo sanitario depende de:",
+   "opciones": {
+    "a": "Su naturaleza y el riesgo que supone.",
+    "b": "El servicio del hospital donde se genera.",
+    "c": "Que haya estado o no dentro de un hospital.",
+    "d": "Su tamaño y su peso."
+   },
+   "correcta": "a",
+   "explicacion": "Se clasifica por lo que es y por su riesgo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-concepto",
+   "ideas": {
+    "b": "t13-clasificacion-por-lugar",
+    "c": "t13-todo-residuo-sanitario-peligroso",
+    "d": "t13-clasificacion-por-lugar"
+   },
+   "leccion": {
+    "porque": "La clasificación atiende a la naturaleza del residuo y a su riesgo (biológico, químico, citotóxico, radiactivo), no al servicio ni al tamaño.",
+    "descartes": {
+     "b": "En cualquier servicio hay residuos de varios grupos.",
+     "c": "En un hospital la mayoría de residuos no son peligrosos.",
+     "d": "Una aguja pesa poco y es de riesgo; el tamaño no clasifica."
+    },
+    "truco": "Mira el residuo, no el servicio."
+   }
+  },
+  {
+   "id": "t13-p004",
+   "tema": "concepto",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Los residuos de medicamentos citostáticos se identifican como:",
+   "opciones": {
+    "a": "Residuos citotóxicos, con su propio contenedor y etiqueta.",
+    "b": "Residuos químicos peligrosos genéricos.",
+    "c": "Residuos asimilables a urbanos si están caducados.",
+    "d": "Residuos radiactivos."
+   },
+   "correcta": "a",
+   "explicacion": "Grupo propio: citotóxicos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-concepto",
+   "ideas": {
+    "b": "t13-citostatico-es-quimico",
+    "c": "t13-todo-residuo-sanitario-peligroso",
+    "d": "t13-radiactivo-mismo-circuito"
+   },
+   "leccion": {
+    "porque": "Los citostáticos tienen un grupo propio de residuos, los citotóxicos, con contenedor y etiqueta propios, porque son cancerígenos, mutágenos o teratógenos.",
+    "descartes": {
+     "b": "No se etiquetan como químicos genéricos: el gestor necesita saber que son citotóxicos.",
+     "c": "Caducados siguen siendo citostáticos y siguen siendo peligrosos.",
+     "d": "No emiten radiaciones; los radiactivos son otro circuito."
+    },
+    "truco": "Citostático: grupo citotóxico."
+   }
+  },
+  {
+   "id": "t13-p005",
+   "tema": "concepto",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Una gasa empapada de sangre de un paciente con una infección de transmisión por sangre es un residuo:",
+   "opciones": {
+    "a": "Biosanitario especial o de riesgo.",
+    "b": "Asimilable a urbano.",
+    "c": "Citotóxico.",
+    "d": "Sanitario no específico, porque es una gasa."
+   },
+   "correcta": "a",
+   "explicacion": "Puede transmitir la infección: es de riesgo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-concepto",
+   "ideas": {
+    "b": "t13-todo-residuo-sanitario-peligroso",
+    "c": "t13-citostatico-es-quimico",
+    "d": "t13-biosanitario-todo-con-sangre"
+   },
+   "leccion": {
+    "porque": "Lo que puede transmitir una infección es residuo biosanitario especial. Empapada de sangre de un paciente infeccioso, la gasa cumple los dos criterios.",
+    "descartes": {
+     "b": "Tiene riesgo biológico real.",
+     "c": "No contiene citostáticos.",
+     "d": "Que sea una gasa no decide el grupo: decide el riesgo. Empapada y de un paciente infeccioso, es de riesgo."
+    },
+    "truco": "¿Puede contagiar? Entonces es de riesgo."
+   }
+  },
+  {
+   "id": "t13-p006",
+   "tema": "envases",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Los contenedores para residuos sanitarios de riesgo deben ser:",
+   "opciones": {
+    "a": "De un solo uso, con cierre hermético, fácil y definitivo.",
+    "b": "Reutilizables tras lavarlos.",
+    "c": "De cierre difícil, para que nadie los abra.",
+    "d": "Opacos y no biodegradables, aunque no cierren herméticamente."
+   },
+   "correcta": "a",
+   "explicacion": "Un solo uso y cierre hermético, fácil y definitivo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-envases",
+   "ideas": {
+    "b": "t13-envase-reutilizable",
+    "c": "t13-cierre-dificil",
+    "d": "t13-opaco-biodegradable"
+   },
+   "leccion": {
+    "porque": "Los envases de riesgo se usan una vez y se cierran de forma hermética, fácil y definitiva, para que nadie se exponga en el transporte.",
+    "descartes": {
+     "b": "No se vacían ni se reutilizan.",
+     "c": "Debe ser fácil de cerrar; lo imposible es abrirlo después.",
+     "d": "El cierre hermético es imprescindible; opaco y no biodegradable no sustituyen eso."
+    },
+    "truco": "Un solo uso, cierre fácil, hermético y para siempre."
+   }
+  },
+  {
+   "id": "t13-p007",
+   "tema": "envases",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Las agujas usadas se desechan:",
+   "opciones": {
+    "a": "Sin reencapuchar, en un contenedor rígido resistente a la perforación.",
+    "b": "Reencapuchadas, en la bolsa de riesgo biológico.",
+    "c": "En la bolsa negra si se ha puesto el capuchón.",
+    "d": "En el contenedor rígido, apretando el contenido para aprovecharlo."
+   },
+   "correcta": "a",
+   "explicacion": "Sin reencapuchar, en contenedor rígido.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-envases",
+   "ideas": {
+    "b": "t13-cortante-en-bolsa",
+    "c": "t13-cortante-en-bolsa",
+    "d": "t13-envase-reutilizable"
+   },
+   "leccion": {
+    "porque": "Lo que corta o pincha va directo, sin reencapuchar, a un contenedor rígido e imperforable, que se llena solo hasta su línea.",
+    "descartes": {
+     "b": "Reencapuchar provoca pinchazos y una bolsa no resiste una aguja.",
+     "c": "El capuchón no quita el riesgo: va al contenedor rígido.",
+     "d": "Apretar el contenido provoca pinchazos; se respeta la línea de llenado."
+    },
+    "truco": "Lo que pincha, a lo rígido y sin capuchón."
+   }
+  },
+  {
+   "id": "t13-p008",
+   "tema": "envases",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "En el Servicio Cántabro de Salud, los residuos sanitarios peligrosos con posibilidad de contaminación se desechan en:",
+   "opciones": {
+    "a": "Bolsas o contenedores de color rojo.",
+    "b": "Bolsas de color negro.",
+    "c": "Contenedores azules.",
+    "d": "Cualquier bolsa que cierre bien."
+   },
+   "correcta": "a",
+   "explicacion": "Rojo para el riesgo biológico, según el criterio del SCS.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-envases",
+   "ideas": {
+    "b": "t13-color-negro-riesgo",
+    "c": "t13-color-citostatico-amarillo",
+    "d": "t13-envase-no-hermetico"
+   },
+   "leccion": {
+    "porque": "En las preguntas del SCS, el rojo identifica los residuos con riesgo de contaminación biológica; el azul queda para citostáticos y el negro para lo asimilable a urbano.",
+    "descartes": {
+     "b": "La negra es para lo que no tiene riesgo.",
+     "c": "El azul suele reservarse para los citostáticos.",
+     "d": "Cada grupo tiene su envase identificado; no vale cualquiera."
+    },
+    "truco": "Rojo, riesgo biológico."
+   }
+  },
+  {
+   "id": "t13-p009",
+   "tema": "envases",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Sobre los contenedores de residuos citostáticos en el SCS, es correcto que:",
+   "opciones": {
+    "a": "Suelen ser azules, rígidos y llevan la señal de citotóxico.",
+    "b": "Son amarillos, como todos los de residuos sanitarios.",
+    "c": "Son bolsas negras con doble nudo.",
+    "d": "Se pueden vaciar en el almacén para reutilizarlos."
+   },
+   "correcta": "a",
+   "explicacion": "Azules, rígidos y señalizados como citotóxicos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-envases",
+   "ideas": {
+    "b": "t13-color-citostatico-amarillo",
+    "c": "t13-color-negro-riesgo",
+    "d": "t13-envase-reutilizable"
+   },
+   "leccion": {
+    "porque": "En el SCS los contenedores de citostáticos suelen ser azules. Lo que no cambia en ningún sitio: rígidos, de un solo uso y con la señal de citotóxico.",
+    "descartes": {
+     "b": "El amarillo se usa en otros sitios; en el SCS los de citostáticos suelen ser azules.",
+     "c": "La negra es para residuos sin riesgo.",
+     "d": "Son de un solo uso."
+    },
+    "truco": "Citostático, azul."
+   }
+  },
+  {
+   "id": "t13-p010",
+   "tema": "gestion",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "La gestión final de los residuos de objetos cortantes y punzantes es:",
+   "opciones": {
+    "a": "Un tratamiento que elimine el riesgo, como la incineración o el autoclave.",
+    "b": "El vertedero municipal directamente.",
+    "c": "El reciclaje del metal.",
+    "d": "El almacenamiento indefinido en el centro."
+   },
+   "correcta": "a",
+   "explicacion": "Incineración o esterilización en autoclave.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-gestion",
+   "ideas": {
+    "b": "t13-cortantes-vertedero",
+    "c": "t13-reciclar-sanitarios",
+    "d": "t13-almacenar-sin-limite"
+   },
+   "leccion": {
+    "porque": "Los cortantes y punzantes son residuos de riesgo biológico: se tratan con incineración o esterilización (autoclave) antes de ir a un destino final.",
+    "descartes": {
+     "b": "Primero hay que eliminar el riesgo.",
+     "c": "Los residuos de riesgo no se reciclan.",
+     "d": "El almacenamiento tiene un tiempo máximo."
+    },
+    "truco": "Primero se quita el riesgo, después se tira."
+   }
+  },
+  {
+   "id": "t13-p011",
+   "tema": "gestion",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "La separación de los residuos sanitarios se debe hacer:",
+   "opciones": {
+    "a": "En el lugar donde se generan.",
+    "b": "En el almacén final del centro.",
+    "c": "En la planta de tratamiento del gestor.",
+    "d": "Cuando el contenedor está lleno, revisando su contenido."
+   },
+   "correcta": "a",
+   "explicacion": "Separación en origen.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-gestion",
+   "ideas": {
+    "b": "t13-segregar-despues",
+    "c": "t13-segregar-despues",
+    "d": "t13-segregar-despues"
+   },
+   "leccion": {
+    "porque": "Cada residuo se coloca en su envase en el momento y lugar en que se genera; después los envases no se abren.",
+    "descartes": {
+     "b": "En el almacén los envases ya van cerrados.",
+     "c": "El gestor recibe los residuos ya separados.",
+     "d": "Revisar un contenedor lleno expone a quien lo hace."
+    },
+    "truco": "Se separa donde se tira."
+   }
+  },
+  {
+   "id": "t13-p012",
+   "tema": "gestion",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Sobre el transporte interno de residuos sanitarios, es correcto:",
+   "opciones": {
+    "a": "Se hace en carros de uso exclusivo, por circuitos que separan lo sucio de lo limpio.",
+    "b": "Puede usarse el carro de la comida si va tapado.",
+    "c": "Lo hace el gestor municipal de basuras dentro del hospital.",
+    "d": "Los envases se pueden abrir para juntar residuos y llenar el carro."
+   },
+   "correcta": "a",
+   "explicacion": "Carros exclusivos y circuitos separados.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-gestion",
+   "ideas": {
+    "b": "t13-transporte-cualquiera",
+    "c": "t13-almacenar-sin-limite",
+    "d": "t13-segregar-despues"
+   },
+   "leccion": {
+    "porque": "El transporte interno usa carros solo para residuos y rutas y horarios que no se cruzan con pacientes, comida ni material limpio.",
+    "descartes": {
+     "b": "Lo sucio y lo limpio no comparten carro.",
+     "c": "Dentro lo hace el personal del centro; fuera, un gestor autorizado, no el municipal.",
+     "d": "Los envases cerrados no se abren."
+    },
+    "truco": "Origen, carro, almacén, gestor."
+   }
+  },
+  {
+   "id": "t13-p013",
+   "tema": "gestion",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Los residuos sanitarios peligrosos que salen del centro los recoge:",
+   "opciones": {
+    "a": "Un gestor autorizado.",
+    "b": "El servicio municipal de recogida de basuras.",
+    "c": "Cualquier empresa de transporte.",
+    "d": "El propio personal del centro, que los lleva al vertedero."
+   },
+   "correcta": "a",
+   "explicacion": "Gestor autorizado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-gestion",
+   "ideas": {
+    "b": "t13-cortantes-vertedero",
+    "c": "t13-almacenar-sin-limite",
+    "d": "t13-cortantes-vertedero"
+   },
+   "leccion": {
+    "porque": "Solo un gestor autorizado puede transportar y tratar residuos peligrosos.",
+    "descartes": {
+     "b": "El servicio municipal recoge solo lo asimilable a urbano.",
+     "c": "Hace falta autorización para residuos peligrosos.",
+     "d": "Los peligrosos no van al vertedero sin tratar."
+    },
+    "truco": "Peligroso sale con gestor autorizado."
+   }
+  },
+  {
+   "id": "t13-p014",
+   "tema": "citostaticos",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "En relación con la manipulación de citostáticos, es cierto que:",
+   "opciones": {
+    "a": "En comprimidos enteros no presentan un riesgo especial frente a los inyectables.",
+    "b": "Pueden prepararse en el control de enfermería con un par de guantes.",
+    "c": "Una trabajadora embarazada puede prepararlos con doble guante.",
+    "d": "Los derrames se limpian con fregona y lejía."
+   },
+   "correcta": "a",
+   "explicacion": "El comprimido entero no genera aerosoles ni salpicaduras.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2006",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-citostaticos",
+   "ideas": {
+    "b": "t13-cabina-cualquiera",
+    "c": "t13-embarazada-puede",
+    "d": "t13-derrame-agua"
+   },
+   "leccion": {
+    "porque": "La forma oral entera expone mucho menos que la inyectable, porque no genera aerosoles ni salpicaduras. Las demás afirmaciones contradicen las medidas de prevención.",
+    "descartes": {
+     "b": "Se preparan en cabina de seguridad biológica, de forma centralizada.",
+     "c": "Embarazadas y lactantes no deben manipularlos.",
+     "d": "Se usa el equipo de derrames y todo va a citotóxicos."
+    },
+    "truco": "Entero, poco riesgo; triturado, riesgo."
+   }
+  },
+  {
+   "id": "t13-p015",
+   "tema": "citostaticos",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Los citostáticos inyectables se preparan:",
+   "opciones": {
+    "a": "En una cabina de seguridad biológica de flujo laminar vertical, en una unidad centralizada.",
+    "b": "En cualquier zona limpia de la planta.",
+    "c": "En la habitación del paciente, justo antes de administrarlos.",
+    "d": "En una campana de gases de laboratorio."
+   },
+   "correcta": "a",
+   "explicacion": "Cabina de seguridad biológica, centralizada.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2006",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-citostaticos",
+   "ideas": {
+    "b": "t13-cabina-cualquiera",
+    "c": "t13-cabina-cualquiera",
+    "d": "t13-cabina-cualquiera"
+   },
+   "leccion": {
+    "porque": "La cabina de seguridad biológica de flujo laminar vertical recoge los aerosoles y protege a quien prepara y al producto. Centralizar limita las personas expuestas.",
+    "descartes": {
+     "b": "Sin cabina, los aerosoles llegan a quien prepara.",
+     "c": "No hay protección en la habitación.",
+     "d": "No es la cabina indicada para preparar medicamentos estériles."
+    },
+    "truco": "Cabina, centralizada, personal formado."
+   }
+  },
+  {
+   "id": "t13-p016",
+   "tema": "citostaticos",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Para preparar citostáticos se recomienda:",
+   "opciones": {
+    "a": "Doble guante sin polvo y bata impermeable por delante, cerrada por detrás y con puños ajustados.",
+    "b": "Un solo guante de látex con polvo.",
+    "c": "Bata de tela abierta por detrás.",
+    "d": "Ningún equipo si se trabaja en cabina."
+   },
+   "correcta": "a",
+   "explicacion": "Doble guante sin polvo; bata impermeable cerrada por detrás.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2006",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-citostaticos",
+   "ideas": {
+    "b": "t13-guante-unico",
+    "c": "t13-guante-unico",
+    "d": "t13-cabina-cualquiera"
+   },
+   "leccion": {
+    "porque": "El doble guante sin polvo da más barrera y no dispersa el fármaco. La bata impermeable por delante, cerrada por detrás y de puños ajustados evita el contacto con la piel.",
+    "descartes": {
+     "b": "Un guante es poca barrera y el polvo dispersa el fármaco.",
+     "c": "La bata debe ser impermeable por delante y cerrada por detrás.",
+     "d": "La cabina no sustituye al equipo de protección."
+    },
+    "truco": "Doble guante, sin polvo; bata cerrada por detrás."
+   }
+  },
+  {
+   "id": "t13-p017",
+   "tema": "citostaticos",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Durante los días siguientes a un tratamiento con citostáticos, al manipular la orina del paciente:",
+   "opciones": {
+    "a": "Se usan guantes y bata, porque puede contener el fármaco.",
+    "b": "No hace falta protección: el fármaco ya está dentro del paciente.",
+    "c": "Se tira al desagüe sin precauciones.",
+    "d": "Solo hace falta protección si la trabajadora está embarazada."
+   },
+   "correcta": "a",
+   "explicacion": "Las excretas pueden contener citostático.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2006",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-citostaticos",
+   "ideas": {
+    "b": "t13-excretas-sin-riesgo",
+    "c": "t13-excretas-sin-riesgo",
+    "d": "t13-embarazada-puede"
+   },
+   "leccion": {
+    "porque": "El paciente elimina parte del citostático por orina, heces, vómitos y sudor durante días. Se manejan con guantes y bata y evitando salpicaduras.",
+    "descartes": {
+     "b": "El fármaco sale del paciente por sus excretas.",
+     "c": "Hay que evitar las salpicaduras al manipularla.",
+     "d": "La protección es para todo el personal; la embarazada, además, evita la exposición."
+    },
+    "truco": "El fármaco sale del paciente: protégete de sus excretas."
+   }
+  },
+  {
+   "id": "t13-p018",
+   "tema": "residuos_citostaticos",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Los residuos de citostáticos se eliminan mediante:",
+   "opciones": {
+    "a": "Incineración.",
+    "b": "Esterilización en autoclave y vertedero.",
+    "c": "Vertido al desagüe muy diluidos.",
+    "d": "Reciclaje de sus envases."
+   },
+   "correcta": "a",
+   "explicacion": "Solo incineración.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2006",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-residuos-citostaticos",
+   "ideas": {
+    "b": "t13-citostaticos-autoclave",
+    "c": "t13-restos-citostatico-desague",
+    "d": "t13-reciclar-sanitarios"
+   },
+   "leccion": {
+    "porque": "El riesgo de un citostático es químico: solo la incineración a alta temperatura lo destruye.",
+    "descartes": {
+     "b": "El autoclave mata microorganismos, pero no destruye el fármaco.",
+     "c": "Nada de citostático va al desagüe.",
+     "d": "Sus envases son residuo citotóxico y no se reciclan."
+    },
+    "truco": "Microbio, autoclave; citostático, incineración."
+   }
+  },
+  {
+   "id": "t13-p019",
+   "tema": "residuos_citostaticos",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Los guantes y la bata usados al preparar un citostático se desechan en:",
+   "opciones": {
+    "a": "El contenedor de citotóxicos.",
+    "b": "La bolsa negra de residuos asimilables a urbanos.",
+    "c": "La bolsa de riesgo biológico.",
+    "d": "El contenedor de papel."
+   },
+   "correcta": "a",
+   "explicacion": "Todo lo que ha tocado el citostático es citotóxico.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2006",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-residuos-citostaticos",
+   "ideas": {
+    "b": "t13-epi-citostatico-bolsa-normal",
+    "c": "t13-citostatico-es-quimico",
+    "d": "t13-epi-citostatico-bolsa-normal"
+   },
+   "leccion": {
+    "porque": "Es residuo citotóxico todo material en contacto con el citostático, también los equipos de protección.",
+    "descartes": {
+     "b": "Lleva restos del fármaco: no es asimilable a urbano.",
+     "c": "Su riesgo no es biológico, sino citotóxico.",
+     "d": "No es papel limpio: está contaminado."
+    },
+    "truco": "Si lo ha tocado, es citotóxico."
+   }
+  },
+  {
+   "id": "t13-p020",
+   "tema": "residuos_citostaticos",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Al terminar una infusión de citostático, la bolsa y su sistema:",
+   "opciones": {
+    "a": "Se desechan juntos, sin desconectar ni vaciar, en el contenedor de citotóxicos.",
+    "b": "Se vacían en el fregadero y la bolsa va a reciclar.",
+    "c": "Se separan para tirar el sistema a la bolsa negra.",
+    "d": "Se esterilizan antes de tirarlos."
+   },
+   "correcta": "a",
+   "explicacion": "Juntos, sin desconectar, a citotóxicos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (manipulación de citostáticos: tema de citostáticos de la bibliografía oficial y NTP 740 del INSST)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-residuos-citostaticos",
+   "ideas": {
+    "b": "t13-restos-citostatico-desague",
+    "c": "t13-epi-citostatico-bolsa-normal",
+    "d": "t13-citostaticos-autoclave"
+   },
+   "leccion": {
+    "porque": "Desconectar o vaciar provoca salpicaduras. Todo el conjunto va al contenedor de citotóxicos para incinerarlo.",
+    "descartes": {
+     "b": "Nada de citostático va al desagüe ni a reciclar.",
+     "c": "El sistema ha tocado el fármaco: es citotóxico.",
+     "d": "Esterilizar no destruye el fármaco."
+    },
+    "truco": "Todo junto, sin vaciar, a citotóxicos."
+   }
+  },
+  {
+   "id": "t13-p021",
+   "tema": "almacen",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "El nivel de existencias al que se debe hacer el pedido para no quedarse sin material se llama:",
+   "opciones": {
+    "a": "Punto de pedido.",
+    "b": "Stock mínimo.",
+    "c": "Stock máximo.",
+    "d": "Inventario."
+   },
+   "correcta": "a",
+   "explicacion": "Punto de pedido.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (almacén y control de existencias: tema de almacén de la bibliografía oficial (gestión de existencias y stocks))"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-almacen",
+   "ideas": {
+    "b": "t13-stock-minimo-pedido",
+    "c": "t13-stock-maximo-mejor",
+    "d": "t13-inventario-pedido"
+   },
+   "leccion": {
+    "porque": "El punto de pedido se calcula para que lo pedido llegue antes de bajar del stock mínimo, teniendo en cuenta el consumo y lo que tarda el proveedor.",
+    "descartes": {
+     "b": "Si se pide en el mínimo, se bajará de él mientras llega el pedido.",
+     "c": "El máximo es el techo, no el aviso para pedir.",
+     "d": "El inventario es el recuento de lo que hay."
+    },
+    "truco": "Se pide en el punto de pedido."
+   }
+  },
+  {
+   "id": "t13-p022",
+   "tema": "almacen",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Sobre la gestión de un almacén sanitario, es correcto:",
+   "opciones": {
+    "a": "Un exceso de existencias aumenta el riesgo de caducidades.",
+    "b": "Cuanto más material, mejor funciona el servicio.",
+    "c": "El stock de seguridad es la mayor cantidad que conviene tener.",
+    "d": "Inventario y pedido son la misma operación."
+   },
+   "correcta": "a",
+   "explicacion": "Más no es mejor.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (almacén y control de existencias: tema de almacén de la bibliografía oficial (gestión de existencias y stocks))"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-almacen",
+   "ideas": {
+    "b": "t13-stock-maximo-mejor",
+    "c": "t13-stock-maximo-mejor",
+    "d": "t13-inventario-pedido"
+   },
+   "leccion": {
+    "porque": "Acumular inmoviliza dinero y espacio y hace que el material caduque. Por eso existe un stock máximo.",
+    "descartes": {
+     "b": "Lo que sobra caduca y ocupa.",
+     "c": "El de seguridad es la reserva más baja, para imprevistos; el máximo es el techo.",
+     "d": "El inventario cuenta; el pedido solicita."
+    },
+    "truco": "Ni que falte ni que sobre."
+   }
+  },
+  {
+   "id": "t13-p023",
+   "tema": "almacen",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "El inventario de un almacén es:",
+   "opciones": {
+    "a": "El recuento ordenado de las existencias en un momento dado.",
+    "b": "La solicitud de material al proveedor.",
+    "c": "La cantidad mínima que debe haber.",
+    "d": "La lista de productos con más consumo."
+   },
+   "correcta": "a",
+   "explicacion": "Recuento de lo que hay.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (almacén y control de existencias: tema de almacén de la bibliografía oficial (gestión de existencias y stocks))"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-almacen",
+   "ideas": {
+    "b": "t13-inventario-pedido",
+    "c": "t13-stock-minimo-pedido",
+    "d": "t13-inventario-pedido"
+   },
+   "leccion": {
+    "porque": "El inventario cuenta lo que hay para compararlo con lo registrado y detectar diferencias, pérdidas o caducidades.",
+    "descartes": {
+     "b": "Eso es el pedido.",
+     "c": "Eso es el stock mínimo.",
+     "d": "El consumo se analiza aparte; el inventario cuenta todo."
+    },
+    "truco": "Inventario cuenta; pedido pide."
+   }
+  },
+  {
+   "id": "t13-p024",
+   "tema": "conservacion",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Al reponer material en un almacén:",
+   "opciones": {
+    "a": "El material nuevo se coloca detrás del que ya había.",
+    "b": "El material nuevo se coloca delante, para tenerlo a mano.",
+    "c": "Se coloca donde haya hueco.",
+    "d": "Se mezcla con el anterior para igualar las fechas."
+   },
+   "correcta": "a",
+   "explicacion": "Lo nuevo, detrás: sale primero lo que caduca antes.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-conservacion",
+   "ideas": {
+    "b": "t13-ultimo-delante",
+    "c": "t13-ultimo-delante",
+    "d": "t13-ultimo-delante"
+   },
+   "leccion": {
+    "porque": "La rotación por caducidad pide usar primero lo que caduca antes; por eso lo nuevo se pone detrás o debajo.",
+    "descartes": {
+     "b": "Así se usaría primero lo nuevo y caducaría lo antiguo.",
+     "c": "Sin orden se pierde el control de las fechas.",
+     "d": "Mezclar no iguala fechas: impide ver cuál sale primero."
+    },
+    "truco": "Lo nuevo, detrás."
+   }
+  },
+  {
+   "id": "t13-p025",
+   "tema": "conservacion",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Las vacunas y los medicamentos termolábiles se conservan:",
+   "opciones": {
+    "a": "Entre 2 y 8 °C, sin congelar.",
+    "b": "Congelados, para que duren más.",
+    "c": "A temperatura ambiente si están en fecha.",
+    "d": "En cualquier nevera, sin control de temperatura."
+   },
+   "correcta": "a",
+   "explicacion": "Cadena de frío: de 2 a 8 °C.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-conservacion",
+   "ideas": {
+    "b": "t13-frigorifico-cualquier-temperatura",
+    "c": "t13-luz-humedad-indiferente",
+    "d": "t13-frigorifico-cualquier-temperatura"
+   },
+   "leccion": {
+    "porque": "Los termolábiles pierden eficacia con el calor y también al congelarse. Se mantienen entre 2 y 8 °C con registro de temperatura.",
+    "descartes": {
+     "b": "Congelar también los estropea.",
+     "c": "La fecha no basta si no se respeta la temperatura.",
+     "d": "Hay que registrar la temperatura y avisar si sale de rango."
+    },
+    "truco": "Nevera: de 2 a 8."
+   }
+  },
+  {
+   "id": "t13-p026",
+   "tema": "conservacion",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Un paquete de material estéril dentro de fecha pero con el envoltorio mojado:",
+   "opciones": {
+    "a": "Se considera no estéril.",
+    "b": "Puede usarse porque está en fecha.",
+    "c": "Se seca y se usa.",
+    "d": "Se usa si el material de dentro no se ha mojado."
+   },
+   "correcta": "a",
+   "explicacion": "Envoltorio mojado: no estéril.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-conservacion",
+   "ideas": {
+    "b": "t13-luz-humedad-indiferente",
+    "c": "t13-luz-humedad-indiferente",
+    "d": "t13-envase-abierto-igual"
+   },
+   "leccion": {
+    "porque": "La esterilidad depende de la integridad del envoltorio. Mojado o roto deja de ser barrera, aunque esté en fecha.",
+    "descartes": {
+     "b": "La fecha vale solo si el envase está íntegro.",
+     "c": "Secarlo no devuelve la esterilidad.",
+     "d": "No se puede saber: un envoltorio mojado deja pasar microorganismos."
+    },
+    "truco": "Mojado o roto: no estéril."
+   }
+  },
+  {
+   "id": "t13-p027",
+   "tema": "citostaticos",
+   "subtema": "",
+   "materia": 13,
+   "enunciado": "Sobre los citostáticos en comprimidos, es correcto:",
+   "opciones": {
+    "a": "Se manipulan con guantes y no se parten ni se trituran sin protección.",
+    "b": "No requieren ninguna precaución, porque no tienen riesgo.",
+    "c": "Sus restos van a la bolsa negra.",
+    "d": "Pueden triturarse libremente para facilitar la toma."
+   },
+   "correcta": "a",
+   "explicacion": "Menos riesgo que los inyectables, pero con guantes y sin triturar.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2006",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t13-citostaticos",
+   "ideas": {
+    "b": "t13-comprimidos-sin-riesgo",
+    "c": "t13-epi-citostatico-bolsa-normal",
+    "d": "t13-comprimidos-sin-riesgo"
+   },
+   "leccion": {
+    "porque": "Entero, el comprimido no genera aerosoles, así que expone menos que un inyectable. Pero sigue siendo un citostático: se toca con guantes, no se tritura sin protección y sus restos son citotóxicos.",
+    "descartes": {
+     "b": "Menos riesgo no es riesgo cero.",
+     "c": "Sus restos son residuo citotóxico.",
+     "d": "Triturar libera polvo del fármaco."
+    },
+    "truco": "Entero, poco riesgo; triturado, riesgo."
+   }
+  },
+  {
+   "id": "t14-p001",
+   "tema": "eventos",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "En seguridad del paciente, un evento adverso es:",
+   "opciones": {
+    "a": "Un incidente que produce daño al paciente.",
+    "b": "Cualquier incidente, cause o no daño.",
+    "c": "Una complicación debida a la evolución natural de la enfermedad.",
+    "d": "Un error que no llega a alcanzar al paciente."
+   },
+   "correcta": "a",
+   "explicacion": "Un incidente con daño para el paciente.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Marco conceptual de la Clasificación Internacional para la Seguridad del Paciente",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2009",
+    "url": "https://www.who.int/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-eventos",
+   "ideas": {
+    "b": "t14-incidente-es-ea",
+    "c": "t14-ea-por-enfermedad",
+    "d": "t14-incidente-es-ea"
+   },
+   "leccion": {
+    "porque": "El evento adverso es el incidente que causa daño al paciente, ligado a la asistencia y no a su enfermedad.",
+    "descartes": {
+     "b": "Un incidente sin daño no es un evento adverso.",
+     "c": "El daño de un evento adverso lo causa la asistencia, no la enfermedad.",
+     "d": "Un error que no llega al paciente es un casi error."
+    },
+    "truco": "Todo evento adverso es un incidente; no todo incidente es un evento adverso."
+   }
+  },
+  {
+   "id": "t14-p002",
+   "tema": "eventos",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "Un incidente que no llega a alcanzar al paciente porque se detecta a tiempo se denomina:",
+   "opciones": {
+    "a": "Casi error.",
+    "b": "Evento adverso.",
+    "c": "Complicación de la enfermedad.",
+    "d": "Negligencia profesional."
+   },
+   "correcta": "a",
+   "explicacion": "Casi error.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Marco conceptual de la Clasificación Internacional para la Seguridad del Paciente",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2009",
+    "url": "https://www.who.int/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-eventos",
+   "ideas": {
+    "b": "t14-incidente-es-ea",
+    "c": "t14-ea-por-enfermedad",
+    "d": "t14-ea-siempre-error"
+   },
+   "leccion": {
+    "porque": "El incidente que no llega al paciente es un casi error. Se notifica igualmente, porque muestra el fallo antes de que dañe.",
+    "descartes": {
+     "b": "No hubo daño: no es un evento adverso.",
+     "c": "No tiene que ver con la enfermedad.",
+     "d": "Un incidente no implica negligencia."
+    },
+    "truco": "Casi error: el fallo que no llegó."
+   }
+  },
+  {
+   "id": "t14-p003",
+   "tema": "eventos",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "Sobre la evitabilidad de los eventos adversos, es correcto afirmar que:",
+   "opciones": {
+    "a": "Una parte importante se considera evitable, pero no todos.",
+    "b": "Todos son evitables, porque siempre hay un error detrás.",
+    "c": "Ninguno es evitable: son el precio de la medicina.",
+    "d": "Solo son evitables los que ocurren en quirófano."
+   },
+   "correcta": "a",
+   "explicacion": "Una parte importante es evitable.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Estudio Nacional sobre los Efectos Adversos ligados a la Hospitalización. ENEAS 2005",
+    "organismo": "Ministerio de Sanidad y Consumo",
+    "fecha": "2006",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-eventos",
+   "ideas": {
+    "b": "t14-ea-siempre-error",
+    "c": "t14-ea-inevitables",
+    "d": "t14-ea-inevitables"
+   },
+   "leccion": {
+    "porque": "En el estudio ENEAS se consideró evitable alrededor del 43 % de los eventos adversos: muchos, pero no todos.",
+    "descartes": {
+     "b": "Hay eventos adversos que ocurren aunque todo se haga bien.",
+     "c": "Muchos se pueden prevenir con prácticas seguras.",
+     "d": "Se pueden evitar en todos los ámbitos: medicación, infecciones, caídas…"
+    },
+    "truco": "Evitable no es lo mismo que culpable."
+   }
+  },
+  {
+   "id": "t14-p004",
+   "tema": "eventos",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "Según el estudio ENEAS, la causa más frecuente de eventos adversos en los hospitales fue:",
+   "opciones": {
+    "a": "La medicación.",
+    "b": "Las caídas.",
+    "c": "Las úlceras por presión.",
+    "d": "Los errores de identificación."
+   },
+   "correcta": "a",
+   "explicacion": "La medicación.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Estudio Nacional sobre los Efectos Adversos ligados a la Hospitalización. ENEAS 2005",
+    "organismo": "Ministerio de Sanidad y Consumo",
+    "fecha": "2006",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-eventos",
+   "ideas": {
+    "b": "t14-ea-causa-principal",
+    "c": "t14-ea-causa-principal",
+    "d": "t14-ea-causa-principal"
+   },
+   "leccion": {
+    "porque": "En ENEAS la primera causa fue la medicación, seguida de la infección nosocomial y los procedimientos.",
+    "descartes": {
+     "b": "Las caídas son frecuentes, pero no la primera causa.",
+     "c": "Las úlceras son frecuentes, pero no la primera causa.",
+     "d": "Los errores de identificación son graves, pero no los más frecuentes."
+    },
+    "truco": "Primero, los medicamentos."
+   }
+  },
+  {
+   "id": "t14-p005",
+   "tema": "notificacion",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "La finalidad principal del Sistema de Notificación y Aprendizaje para la Seguridad del Paciente (SiNASP) es:",
+   "opciones": {
+    "a": "Aprender de los incidentes para evitar que se repitan y mejorar la organización.",
+    "b": "Identificar a los profesionales que cometen errores para sancionarlos.",
+    "c": "Reducir el gasto en indemnizaciones.",
+    "d": "Cumplir con un requisito documental."
+   },
+   "correcta": "a",
+   "explicacion": "Aprender para mejorar.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "SiNASP. Sistema de Notificación y Aprendizaje para la Seguridad del Paciente",
+    "organismo": "Ministerio de Sanidad",
+    "fecha": "2010",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-notificacion",
+   "ideas": {
+    "b": "t14-sinasp-sancion",
+    "c": "t14-sinasp-gasto",
+    "d": "t14-sinasp-gasto"
+   },
+   "leccion": {
+    "porque": "El SiNASP existe para aprender de los incidentes, evitar que se repitan y mejorar la organización.",
+    "descartes": {
+     "b": "Es un sistema no punitivo.",
+     "c": "Su objetivo es la seguridad, no el ahorro.",
+     "d": "No es un trámite: se analiza lo notificado para cambiar."
+    },
+    "truco": "SiNASP: notificar para aprender."
+   }
+  },
+  {
+   "id": "t14-p006",
+   "tema": "notificacion",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "Al SiNASP se pueden notificar:",
+   "opciones": {
+    "a": "Incidentes con daño y sin daño, incluidos los que no llegan al paciente.",
+    "b": "Solo los incidentes que causaron daño.",
+    "c": "Solo los que causaron la muerte del paciente.",
+    "d": "Solo los errores de medicación."
+   },
+   "correcta": "a",
+   "explicacion": "Con y sin daño.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "SiNASP. Sistema de Notificación y Aprendizaje para la Seguridad del Paciente",
+    "organismo": "Ministerio de Sanidad",
+    "fecha": "2010",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-notificacion",
+   "ideas": {
+    "b": "t14-sinasp-solo-dano",
+    "c": "t14-sinasp-solo-dano",
+    "d": "t14-sinasp-solo-dano"
+   },
+   "leccion": {
+    "porque": "Se notifican incidentes con daño y sin daño. Los casi errores enseñan sin que nadie sufra.",
+    "descartes": {
+     "b": "Los incidentes sin daño también se notifican.",
+     "c": "No hace falta un daño grave.",
+     "d": "Se notifican incidentes de cualquier tipo."
+    },
+    "truco": "Notifica también lo que casi pasa."
+   }
+  },
+  {
+   "id": "t14-p007",
+   "tema": "notificacion",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "Es una característica de la notificación en el SiNASP:",
+   "opciones": {
+    "a": "Es voluntaria y confidencial, y puede hacerse de forma anónima.",
+    "b": "Es obligatoria y siempre con el nombre de quien notifica.",
+    "c": "Sus datos se usan para abrir expedientes disciplinarios.",
+    "d": "Su análisis busca qué persona concreta falló."
+   },
+   "correcta": "a",
+   "explicacion": "Voluntaria, confidencial y con opción anónima.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "SiNASP. Sistema de Notificación y Aprendizaje para la Seguridad del Paciente",
+    "organismo": "Ministerio de Sanidad",
+    "fecha": "2010",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-notificacion",
+   "ideas": {
+    "b": "t14-sinasp-obligatorio",
+    "c": "t14-sinasp-sancion",
+    "d": "t14-sinasp-culpa-individual"
+   },
+   "leccion": {
+    "porque": "La notificación es voluntaria y confidencial, con opción anónima, y no punitiva. El análisis busca fallos del sistema.",
+    "descartes": {
+     "b": "Es voluntaria y puede ser anónima.",
+     "c": "No es punitiva.",
+     "d": "Se buscan fallos del sistema, no culpables."
+    },
+    "truco": "Voluntario, confidencial y, si quieres, anónimo."
+   }
+  },
+  {
+   "id": "t14-p008",
+   "tema": "notificacion",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "El sistema de notificación y registro de incidentes y eventos adversos desarrollado por el Ministerio de Sanidad dentro de la Estrategia de Seguridad del Paciente se conoce por las siglas:",
+   "opciones": {
+    "a": "SiNASP.",
+    "b": "EPOC.",
+    "c": "ABVD.",
+    "d": "PDCA."
+   },
+   "correcta": "a",
+   "explicacion": "SiNASP.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "SiNASP. Sistema de Notificación y Aprendizaje para la Seguridad del Paciente",
+    "organismo": "Ministerio de Sanidad",
+    "fecha": "2010",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-notificacion",
+   "ideas": {
+    "b": "t14-sinasp-nombre",
+    "c": "t14-sinasp-nombre",
+    "d": "t14-pdca-orden"
+   },
+   "leccion": {
+    "porque": "SiNASP: Sistema de Notificación y Aprendizaje para la Seguridad del Paciente.",
+    "descartes": {
+     "b": "Es una enfermedad respiratoria.",
+     "c": "Son las actividades básicas de la vida diaria.",
+     "d": "Es el ciclo de mejora continua de Deming."
+    },
+    "truco": "SiNASP: Notificar y Aprender para la Seguridad del Paciente."
+   }
+  },
+  {
+   "id": "t14-p009",
+   "tema": "identificacion",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "La pulsera identificativa debe colocarse al paciente:",
+   "opciones": {
+    "a": "En el momento en que acude al hospital para recibir asistencia.",
+    "b": "Antes de la primera extracción analítica.",
+    "c": "Antes de administrarle cualquier medicación.",
+    "d": "Solo si está desorientado o inconsciente."
+   },
+   "correcta": "a",
+   "explicacion": "Desde que acude al hospital.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Soluciones para la seguridad del paciente. Solución 2: identificación de pacientes",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2007",
+    "url": "https://www.who.int/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-identificacion",
+   "ideas": {
+    "b": "t14-pulsera-tarde",
+    "c": "t14-pulsera-tarde",
+    "d": "t14-pulsera-tarde"
+   },
+   "leccion": {
+    "porque": "La pulsera se pone al inicio de la asistencia y se mantiene durante todo el proceso.",
+    "descartes": {
+     "b": "Debe estar puesta antes de cualquier técnica, no ponerse para ella.",
+     "c": "Debe estar puesta antes de la medicación.",
+     "d": "La llevan todos los pacientes, no solo los desorientados."
+    },
+    "truco": "Primero la pulsera, después todo lo demás."
+   }
+  },
+  {
+   "id": "t14-p010",
+   "tema": "identificacion",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "Para la identificación inequívoca del paciente se recomienda usar:",
+   "opciones": {
+    "a": "Al menos dos identificadores, como nombre y apellidos y fecha de nacimiento.",
+    "b": "El número de cama.",
+    "c": "Solo el nombre.",
+    "d": "El número de habitación y el diagnóstico."
+   },
+   "correcta": "a",
+   "explicacion": "Dos identificadores de la persona.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Soluciones para la seguridad del paciente. Solución 2: identificación de pacientes",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2007",
+    "url": "https://www.who.int/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-identificacion",
+   "ideas": {
+    "b": "t14-un-identificador",
+    "c": "t14-un-identificador",
+    "d": "t14-un-identificador"
+   },
+   "leccion": {
+    "porque": "Se usan al menos dos identificadores propios de la persona. Nunca la cama ni la habitación.",
+    "descartes": {
+     "b": "La cama cambia con los traslados.",
+     "c": "Un solo dato puede coincidir en dos pacientes.",
+     "d": "La habitación y el diagnóstico no identifican a la persona."
+    },
+    "truco": "Dos datos de la persona, nunca de la cama."
+   }
+  },
+  {
+   "id": "t14-p011",
+   "tema": "identificacion",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "Para confirmar la identidad de un paciente consciente antes de una técnica, lo adecuado es:",
+   "opciones": {
+    "a": "Pedirle que diga su nombre completo y su fecha de nacimiento y contrastarlo con la pulsera.",
+    "b": "Preguntarle «¿Es usted el señor García?».",
+    "c": "Mirar el nombre del cartel de la cama.",
+    "d": "Dar por buena la identificación que se hizo al ingreso."
+   },
+   "correcta": "a",
+   "explicacion": "Pregunta abierta y contraste con la pulsera.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: práctica de la identificación inequívoca (pulsera desde la llegada, dos identificadores, pregunta abierta, nunca número de cama). Comprobar con «Técnicas básicas de enfermería» (Pérez de la Plaza, McGraw-Hill) y con el protocolo de identificación del SCS."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-identificacion",
+   "ideas": {
+    "b": "t14-preguntar-confirmando",
+    "c": "t14-un-identificador",
+    "d": "t14-identificar-despues"
+   },
+   "leccion": {
+    "porque": "Con una pregunta abierta el paciente da sus datos, que se contrastan con la pulsera y con la petición.",
+    "descartes": {
+     "b": "A una pregunta cerrada se puede responder «sí» sin serlo.",
+     "c": "El cartel de la cama no identifica a la persona.",
+     "d": "La identificación se repite antes de cada técnica."
+    },
+    "truco": "Que lo diga él; no se lo digas tú."
+   }
+  },
+  {
+   "id": "t14-p012",
+   "tema": "identificacion",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "Antes de administrar cualquier fármaco, el primer paso que debe verificarse es:",
+   "opciones": {
+    "a": "La identificación inequívoca del paciente con al menos dos identificadores.",
+    "b": "Que el fármaco sea el adecuado y esté en su envase original.",
+    "c": "Que la dosis coincida con la hoja de medicación.",
+    "d": "Que la vía de administración sea la adecuada."
+   },
+   "correcta": "a",
+   "explicacion": "Primero identificar al paciente.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Soluciones para la seguridad del paciente. Solución 2: identificación de pacientes",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2007",
+    "url": "https://www.who.int/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-identificacion",
+   "ideas": {
+    "b": "t14-identificar-despues",
+    "c": "t14-identificar-despues",
+    "d": "t14-identificar-despues"
+   },
+   "leccion": {
+    "porque": "El primer paso es identificar al paciente. Fármaco, dosis y vía se comprueban después.",
+    "descartes": {
+     "b": "Se comprueba, pero después de saber a quién se le da.",
+     "c": "Se comprueba después de identificar.",
+     "d": "Se comprueba después de identificar."
+    },
+    "truco": "Antes del qué, el quién."
+   }
+  },
+  {
+   "id": "t14-p013",
+   "tema": "estrategia",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "La Estrategia de Seguridad del Paciente del Sistema Nacional de Salud la impulsa:",
+   "opciones": {
+    "a": "El Ministerio de Sanidad, junto con las comunidades autónomas.",
+    "b": "Cada hospital por su cuenta.",
+    "c": "La OMS, de obligado cumplimiento.",
+    "d": "Los colegios profesionales."
+   },
+   "correcta": "a",
+   "explicacion": "Ministerio de Sanidad y comunidades autónomas.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Período 2015-2020",
+    "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "fecha": "2016",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-estrategia",
+   "ideas": {
+    "b": "t14-estrategia-autonomica",
+    "c": "t14-estrategia-autonomica",
+    "d": "t14-estrategia-autonomica"
+   },
+   "leccion": {
+    "porque": "Es una estrategia del SNS, impulsada por el Ministerio de Sanidad con las comunidades autónomas.",
+    "descartes": {
+     "b": "Es común a todo el SNS.",
+     "c": "La OMS recomienda; no impone esta estrategia.",
+     "d": "No la impulsan los colegios profesionales."
+    },
+    "truco": "Estrategia del SNS: Ministerio y comunidades juntos."
+   }
+  },
+  {
+   "id": "t14-p014",
+   "tema": "estrategia",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "Es una línea estratégica de la Estrategia de Seguridad del Paciente del SNS 2015-2020:",
+   "opciones": {
+    "a": "La participación de los pacientes y ciudadanos por su seguridad.",
+    "b": "La sanción de los profesionales responsables de errores.",
+    "c": "Solo la notificación de errores; lo demás lo decide cada centro.",
+    "d": "El control del gasto farmacéutico."
+   },
+   "correcta": "a",
+   "explicacion": "Participación de pacientes y ciudadanos.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Período 2015-2020",
+    "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "fecha": "2016",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-estrategia",
+   "ideas": {
+    "b": "t14-cultura-culpa",
+    "c": "t14-estrategia-lineas",
+    "d": "t14-estrategia-lineas"
+   },
+   "leccion": {
+    "porque": "La participación de pacientes y ciudadanos es una de sus seis líneas.",
+    "descartes": {
+     "b": "La estrategia promueve una cultura no punitiva.",
+     "c": "La notificación es solo una parte de una de sus seis líneas.",
+     "d": "El gasto no es una línea de la estrategia."
+    },
+    "truco": "Seis líneas: cultura, prácticas, notificación, pacientes, investigación, internacional."
+   }
+  },
+  {
+   "id": "t14-p015",
+   "tema": "estrategia",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "Sobre la higiene de manos, es correcto que:",
+   "opciones": {
+    "a": "Los guantes no la sustituyen.",
+    "b": "Si se usan guantes, no hace falta.",
+    "c": "Basta con hacerla al empezar y al acabar el turno.",
+    "d": "Solo es necesaria antes de tocar al paciente, no después."
+   },
+   "correcta": "a",
+   "explicacion": "Los guantes no la sustituyen.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Directrices de la OMS sobre higiene de las manos en la atención sanitaria (los cinco momentos)",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2009",
+    "url": "https://www.who.int/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-estrategia",
+   "ideas": {
+    "b": "t14-higiene-manos-reducida",
+    "c": "t14-higiene-manos-reducida",
+    "d": "t14-higiene-manos-reducida"
+   },
+   "leccion": {
+    "porque": "La higiene de manos se hace en los cinco momentos de la OMS, y los guantes no la sustituyen.",
+    "descartes": {
+     "b": "Hay que hacerla antes de ponerse los guantes y después de quitárselos.",
+     "c": "Se hace en cada uno de los cinco momentos.",
+     "d": "También después del contacto con el paciente y con su entorno."
+    },
+    "truco": "Cinco momentos; los guantes no cuentan como lavado."
+   }
+  },
+  {
+   "id": "t14-p016",
+   "tema": "estrategia",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "En relación con la seguridad del paciente, el TCAE:",
+   "opciones": {
+    "a": "Participa: identifica al paciente, aplica prácticas seguras y puede notificar incidentes.",
+    "b": "No interviene, porque es responsabilidad del médico.",
+    "c": "Solo debe avisar a la supervisión, sin notificar.",
+    "d": "Contribuye no equivocándose nunca, porque cultura de seguridad es error cero."
+   },
+   "correcta": "a",
+   "explicacion": "Participa activamente.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Período 2015-2020",
+    "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "fecha": "2016",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-estrategia",
+   "ideas": {
+    "b": "t14-practicas-solo-medicos",
+    "c": "t14-practicas-solo-medicos",
+    "d": "t14-cultura-culpa"
+   },
+   "leccion": {
+    "porque": "La seguridad es tarea de todo el equipo. El TCAE identifica, aplica prácticas seguras y puede notificar.",
+    "descartes": {
+     "b": "La seguridad es de todos los profesionales.",
+     "c": "Cualquier profesional puede notificar.",
+     "d": "La cultura de seguridad asume que hay errores y aprende de ellos."
+    },
+    "truco": "Seguridad: cosa de todo el equipo."
+   }
+  },
+  {
+   "id": "t14-p017",
+   "tema": "calidad",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "Para que haya calidad asistencial es necesario:",
+   "opciones": {
+    "a": "Prestar los mejores servicios posibles.",
+    "b": "Cubrir todas las necesidades aunque sea con ineficacia.",
+    "c": "Nada más que la buena voluntad, sin sistema de gestión de la calidad.",
+    "d": "Solo una técnica clínica correcta, aunque el paciente esté insatisfecho."
+   },
+   "correcta": "a",
+   "explicacion": "Los mejores servicios posibles.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: concepto de calidad asistencial, eficacia, efectividad y eficiencia, modelo de Donabedian y ciclo PDCA. Comprobar en «Operaciones administrativas y documentación sanitaria» (McGraw-Hill), unidad de calidad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-calidad",
+   "ideas": {
+    "b": "t14-calidad-mas-recursos",
+    "c": "t14-calidad-sin-gestion",
+    "d": "t14-calidad-solo-tecnica"
+   },
+   "leccion": {
+    "porque": "La calidad asistencial busca prestar los mejores servicios posibles, de forma eficaz y eficiente y con un sistema que la gestione.",
+    "descartes": {
+     "b": "La ineficacia no es calidad.",
+     "c": "La calidad se gestiona: se planifica, se mide y se mejora.",
+     "d": "La satisfacción del paciente es parte de la calidad."
+    },
+    "truco": "Calidad: lo mejor posible, y gestionado."
+   }
+  },
+  {
+   "id": "t14-p018",
+   "tema": "calidad",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "El modelo de Donabedian evalúa la calidad asistencial a través de:",
+   "opciones": {
+    "a": "La estructura, el proceso y el resultado.",
+    "b": "Solo los resultados en salud.",
+    "c": "El coste, el beneficio y el riesgo.",
+    "d": "Planificar, hacer, verificar y actuar."
+   },
+   "correcta": "a",
+   "explicacion": "Estructura, proceso y resultado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: concepto de calidad asistencial, eficacia, efectividad y eficiencia, modelo de Donabedian y ciclo PDCA. Comprobar en «Operaciones administrativas y documentación sanitaria» (McGraw-Hill), unidad de calidad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-calidad",
+   "ideas": {
+    "b": "t14-donabedian",
+    "c": "t14-donabedian",
+    "d": "t14-pdca-orden"
+   },
+   "leccion": {
+    "porque": "Donabedian evalúa la calidad en estructura (medios), proceso (lo que se hace) y resultado (lo que se consigue).",
+    "descartes": {
+     "b": "Además de los resultados, mira la estructura y el proceso.",
+     "c": "Eso es un análisis económico, no el modelo de Donabedian.",
+     "d": "Eso es el ciclo PDCA de Deming."
+    },
+    "truco": "Donabedian: tener, hacer, conseguir."
+   }
+  },
+  {
+   "id": "t14-p019",
+   "tema": "calidad",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "La relación entre los resultados obtenidos y los recursos empleados se denomina:",
+   "opciones": {
+    "a": "Eficiencia.",
+    "b": "Eficacia.",
+    "c": "Efectividad.",
+    "d": "Accesibilidad."
+   },
+   "correcta": "a",
+   "explicacion": "Eficiencia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: concepto de calidad asistencial, eficacia, efectividad y eficiencia, modelo de Donabedian y ciclo PDCA. Comprobar en «Operaciones administrativas y documentación sanitaria» (McGraw-Hill), unidad de calidad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-calidad",
+   "ideas": {
+    "b": "t14-eficacia-eficiencia",
+    "c": "t14-eficacia-eficiencia",
+    "d": "t14-calidad-mas-recursos"
+   },
+   "leccion": {
+    "porque": "La eficiencia relaciona los resultados con los recursos. La eficacia es el resultado en condiciones ideales, y la efectividad, en condiciones reales.",
+    "descartes": {
+     "b": "Eficacia es el resultado en condiciones ideales.",
+     "c": "Efectividad es el resultado en condiciones reales.",
+     "d": "Accesibilidad es la facilidad para recibir la asistencia."
+    },
+    "truco": "Eficacia, ideal. Efectividad, real. Eficiencia, real y barato."
+   }
+  },
+  {
+   "id": "t14-p020",
+   "tema": "calidad",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "El ciclo de mejora continua de Deming (PDCA) sigue este orden:",
+   "opciones": {
+    "a": "Planificar, hacer, verificar y actuar.",
+    "b": "Actuar, planificar, hacer y verificar.",
+    "c": "Hacer, verificar, planificar y actuar.",
+    "d": "Verificar, planificar, actuar y hacer."
+   },
+   "correcta": "a",
+   "explicacion": "Planificar, hacer, verificar, actuar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: concepto de calidad asistencial, eficacia, efectividad y eficiencia, modelo de Donabedian y ciclo PDCA. Comprobar en «Operaciones administrativas y documentación sanitaria» (McGraw-Hill), unidad de calidad."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-calidad",
+   "ideas": {
+    "b": "t14-pdca-orden",
+    "c": "t14-pdca-orden",
+    "d": "t14-pdca-orden"
+   },
+   "leccion": {
+    "porque": "El ciclo PDCA: planificar, hacer, verificar y actuar, y se repite.",
+    "descartes": {
+     "b": "Se empieza por planificar.",
+     "c": "Se empieza por planificar, no por hacer.",
+     "d": "Se empieza por planificar, no por verificar."
+    },
+    "truco": "PDCA: planifica, haz, verifica, actúa."
+   }
+  },
+  {
+   "id": "t14-p021",
+   "tema": "calidad",
+   "subtema": "",
+   "materia": 14,
+   "enunciado": "Son líneas de trabajo del área de Calidad asistencial del Servicio Cántabro de Salud:",
+   "opciones": {
+    "a": "La satisfacción y calidad percibida, la continuidad asistencial, la bioseguridad ambiental y la mejora de la práctica clínica.",
+    "b": "Solo la mejora de la técnica clínica.",
+    "c": "La reducción del gasto en personal.",
+    "d": "Solo la gestión de reclamaciones."
+   },
+   "correcta": "a",
+   "explicacion": "Satisfacción, continuidad, bioseguridad y práctica clínica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: líneas de trabajo del área de Calidad asistencial del Servicio Cántabro de Salud (satisfacción y calidad percibida, continuidad asistencial, bioseguridad ambiental, mejora de la práctica clínica, seguridad del paciente). Comprobar en la web del SCS (scsalud.es)."
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t14-calidad",
+   "ideas": {
+    "b": "t14-calidad-solo-tecnica",
+    "c": "t14-calidad-mas-recursos",
+    "d": "t14-calidad-solo-tecnica"
+   },
+   "leccion": {
+    "porque": "El área de Calidad asistencial del SCS trabaja varias líneas: satisfacción y calidad percibida, continuidad asistencial, bioseguridad ambiental, mejora de la práctica clínica y seguridad del paciente.",
+    "descartes": {
+     "b": "La técnica es solo una de las dimensiones.",
+     "c": "Ahorrar en personal no es una línea de calidad.",
+     "d": "Las reclamaciones son una fuente de información, no la única línea."
+    },
+    "truco": "La calidad también la percibe el paciente."
    }
   },
   {
@@ -25054,6 +31660,7 @@ window.BANCO = {
     "numero": 43,
     "reserva": false
    },
+   "subdestreza": "t13-concepto",
    "vigencia": {
     "estado": "desactualizada",
     "revisado_el": "2026-12-02",

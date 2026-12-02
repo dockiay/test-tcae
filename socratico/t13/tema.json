@@ -1,0 +1,1945 @@
+{
+ "version": 1,
+ "tema": 13,
+ "titulo": "Residuos sanitarios, citostáticos y almacén",
+ "temario": "Tema 13. Gestión de residuos sanitarios: Definición, clasificación, transporte, eliminación y tratamiento. Manipulación de Citostáticos. Almacenamiento y control de existencias de un almacén, normativa de conservación y mantenimiento de productos o materiales.",
+ "normas": {
+  "LRSC": {
+   "nombre": "Ley 7/2022, de 8 de abril, de residuos y suelos contaminados para una economía circular",
+   "ref": "BOE-A-2022-5809",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809",
+   "version_consultada": "pendiente",
+   "nota": "Definición de residuo en el art. 2. Cita pendiente de comprobar letra a letra en el BOE."
+  }
+ },
+ "comprobado_el": "2026-12-02",
+ "tono": "Socrático y pedagógico: tú, frases cortas, sin elogios de relleno. Cada paso pregunta en vez de afirmar; si se falla, da una pista que es otra pregunta y deja intentarlo otra vez; al cerrar, explica el porqué. Reconoce que el error es razonable antes de corregirlo.",
+ "nota_fuentes": "El Decreto 68/2010 de Cantabria y los protocolos de residuos del SCS no se han podido leer desde la nube: lo que depende de ellos va como contenido propio pendiente de comprobar (ver VERIFICAR.md).",
+ "subdestrezas": [
+  {
+   "id": "t13-concepto",
+   "nombre": "Qué es un residuo sanitario y cómo se clasifica",
+   "objetivo": "Definir residuo sanitario y colocar cualquier residuo del hospital en su grupo: no peligroso (asimilable a urbano) o peligroso (biosanitario especial, citotóxico, químico, radiactivo).",
+   "articulos": [
+    "Ley 7/2022, art. 2 (residuo)",
+    "Decreto 68/2010 de Cantabria (clasificación)"
+   ]
+  },
+  {
+   "id": "t13-envases",
+   "nombre": "Bolsas, contenedores y colores",
+   "objetivo": "Elegir el envase de cada residuo y saber qué debe cumplir: un solo uso, cierre hermético, resistencia, contenedor rígido para cortantes y punzantes.",
+   "articulos": [
+    "Decreto 68/2010 de Cantabria",
+    "Protocolo de residuos del SCS"
+   ]
+  },
+  {
+   "id": "t13-gestion",
+   "nombre": "Recogida, transporte, almacenamiento y eliminación",
+   "objetivo": "Seguir el circuito del residuo desde que se genera hasta su tratamiento final, y saber qué tratamiento recibe cada grupo.",
+   "articulos": [
+    "Decreto 68/2010 de Cantabria",
+    "Ley 7/2022"
+   ]
+  },
+  {
+   "id": "t13-citostaticos",
+   "nombre": "Manipulación de citostáticos",
+   "objetivo": "Saber por qué los citostáticos son peligrosos para quien los manipula y qué medidas protegen: cabina, equipos de protección, derrames y personal que no debe manipularlos.",
+   "articulos": [
+    "INSST, NTP 740"
+   ]
+  },
+  {
+   "id": "t13-residuos-citostaticos",
+   "nombre": "Residuos de citostáticos",
+   "objetivo": "Identificar qué es residuo citotóxico, en qué contenedor va y cómo se elimina.",
+   "articulos": [
+    "Decreto 68/2010 de Cantabria",
+    "INSST, NTP 740"
+   ]
+  },
+  {
+   "id": "t13-almacen",
+   "nombre": "Almacén y control de existencias",
+   "objetivo": "Manejar los conceptos de stock mínimo, máximo, de seguridad y punto de pedido, inventario y reposición.",
+   "articulos": []
+  },
+  {
+   "id": "t13-conservacion",
+   "nombre": "Conservación y mantenimiento de productos",
+   "objetivo": "Colocar y conservar cada producto según su caducidad, temperatura, luz y humedad, y respetar la cadena de frío.",
+   "articulos": []
+  }
+ ],
+ "diagnostico": [
+  "t13-p002",
+  "t13-p006",
+  "t13-p010",
+  "t13-p014",
+  "t13-p018",
+  "t13-p021",
+  "t13-p024"
+ ],
+ "ideas": [
+  {
+   "id": "t13-residuo-es-basura",
+   "subdestreza": "t13-concepto",
+   "creencia": "Un residuo sanitario es simplemente la basura que sale de un hospital.",
+   "por_que_tienta": "En el día a día se tira todo a «la basura», y la palabra residuo suena a lo mismo.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Un residuo puede ser líquido o gaseoso, no solo una bolsa de basura sólida.",
+     "correcta": true,
+     "pista": "Piensa en un resto de un medicamento líquido o en un gas anestésico: ¿se pueden desechar?",
+     "tras": "Residuo es cualquier sustancia u objeto que se desecha, sea sólido, líquido o gaseoso.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LRSC",
+      "articulo": "2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809#a2",
+      "cita": "cualquier sustancia u objeto que su poseedor deseche o tenga la intención o la obligación de desechar"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué hace que algo sea un residuo?",
+     "opciones": [
+      "Que quien lo tiene lo deseche o deba desecharlo",
+      "Que esté sucio",
+      "Que salga de un hospital"
+     ],
+     "correcta": 0,
+     "pista": "La ley no mira lo sucio que está, sino lo que hace con ello su poseedor.",
+     "tras": "La definición legal mira la intención o la obligación de desechar, no el aspecto.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LRSC",
+      "articulo": "2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809#a2",
+      "cita": "cualquier sustancia u objeto que su poseedor deseche o tenga la intención o la obligación de desechar"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Residuo es cualquier sustancia u objeto que su poseedor desecha o tiene la intención o la obligación de desechar (Ley 7/2022, art. 2). El residuo sanitario es el que se genera en la actividad sanitaria y puede ser sólido, líquido o gaseoso. No todo es «basura»: algunos residuos son peligrosos y tienen su propio circuito.",
+    "truco": "Sólido, líquido o gaseoso: si se desecha, es residuo.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LRSC",
+      "articulo": "2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809#a2",
+      "cita": "cualquier sustancia u objeto que su poseedor deseche o tenga la intención o la obligación de desechar"
+     },
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-todo-residuo-sanitario-peligroso",
+   "subdestreza": "t13-concepto",
+   "creencia": "Todo lo que sale de un hospital es peligroso y va al mismo contenedor especial.",
+   "por_que_tienta": "En un hospital todo parece contaminado, así que tratarlo todo igual parece lo más prudente.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "Los restos de comida de la cafetería del hospital son…",
+     "opciones": [
+      "Residuos asimilables a urbanos",
+      "Residuos biosanitarios especiales",
+      "Residuos citotóxicos"
+     ],
+     "correcta": 0,
+     "pista": "¿Se diferencian en algo de los restos de comida de un restaurante?",
+     "tras": "Lo que no ha tenido contacto con pacientes ni riesgo especial se asimila a un residuo urbano.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Mezclar residuos no peligrosos con peligrosos encarece la gestión, porque todo pasa a tratarse como peligroso.",
+     "correcta": true,
+     "pista": "Si echas papel en el contenedor de riesgo biológico, ¿cómo se tratará ese papel?",
+     "tras": "Por eso se separan en origen: lo que entra en el contenedor peligroso se trata como peligroso.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La mayoría de los residuos de un centro sanitario no son peligrosos: se asimilan a los urbanos (papel, restos de comida, envases sin contacto con fluidos). Solo una parte es peligrosa (biosanitarios especiales, citotóxicos, químicos, radiactivos) y lleva un circuito propio. Separar en origen protege y abarata.",
+    "truco": "Peligroso es la excepción, no la regla.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-clasificacion-por-lugar",
+   "subdestreza": "t13-concepto",
+   "creencia": "El grupo de un residuo depende de la planta o el servicio donde se genera.",
+   "por_que_tienta": "Hay servicios que asociamos a riesgo (quirófano, laboratorio) y parece que todo lo que sale de ellos es igual.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué decide el grupo de un residuo?",
+     "opciones": [
+      "Su naturaleza y el riesgo que supone",
+      "El servicio donde se produce",
+      "Su volumen"
+     ],
+     "correcta": 0,
+     "pista": "Un folio del quirófano y un folio de admisión, ¿suponen distinto riesgo?",
+     "tras": "Se clasifica por lo que es y el riesgo que tiene, no por el sitio.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Un envoltorio de papel de una gasa estéril, tirado en quirófano, es un residuo asimilable a urbano.",
+     "correcta": true,
+     "pista": "¿Ha tocado sangre o fluidos ese envoltorio?",
+     "tras": "Sin contacto con fluidos ni riesgo especial, el envoltorio es asimilable a urbano aunque salga del quirófano.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El grupo depende de la naturaleza del residuo y de su riesgo (biológico, químico, citotóxico, radiactivo), no del servicio donde se genera. En quirófano también hay residuos asimilables a urbanos, y en una planta normal puede haber biosanitarios especiales.",
+    "truco": "Mira el residuo, no la puerta del servicio.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-biosanitario-todo-con-sangre",
+   "subdestreza": "t13-concepto",
+   "creencia": "Cualquier gasa o algodón con una gota de sangre es residuo biosanitario especial.",
+   "por_que_tienta": "La sangre se asocia siempre a riesgo de infección, así que parece que basta con verla.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué residuos van al grupo de riesgo biológico (biosanitarios especiales)?",
+     "opciones": [
+      "Los que pueden transmitir una infección: cortantes y punzantes, sangre y fluidos en cantidad, residuos de pacientes con infecciones de riesgo, cultivos",
+      "Todo lo que haya tocado a un paciente",
+      "Solo las agujas"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en el riesgo real: ¿transmite lo mismo una tirita usada que un tubo de sangre?",
+     "tras": "El grupo de riesgo lo forman los residuos con capacidad real de transmitir una infección.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Una gasa ligeramente manchada de una cura sin infección se suele gestionar como residuo sanitario no específico, sin riesgo especial.",
+     "correcta": true,
+     "pista": "¿Tiene esa gasa líquido que gotee o un microorganismo de riesgo?",
+     "tras": "Lo manchado sin riesgo especial va con los no específicos; lo que puede contagiar, con los de riesgo. Comprueba el criterio del protocolo de tu hospital.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los residuos biosanitarios especiales son los que pueden transmitir una infección: objetos cortantes y punzantes, sangre y hemoderivados líquidos, residuos de pacientes con infecciones de riesgo, cultivos y material de laboratorio contaminado, restos anatómicos pequeños. Las curas y apósitos poco manchados se tratan como residuos sanitarios no específicos.",
+    "truco": "La pregunta es: ¿puede contagiar?",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-citostatico-es-quimico",
+   "subdestreza": "t13-concepto",
+   "creencia": "Los residuos de citostáticos son residuos químicos sin más.",
+   "por_que_tienta": "Los citostáticos son medicamentos, es decir, sustancias químicas.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cómo se identifican los residuos de citostáticos?",
+     "opciones": [
+      "Como residuos citotóxicos, con su propio grupo y contenedor",
+      "Como residuos químicos generales",
+      "Como residuos asimilables a urbanos"
+     ],
+     "correcta": 0,
+     "pista": "Su riesgo no es solo químico: ¿qué hacen a las células?",
+     "tras": "Tienen un grupo propio, el de citotóxicos o citostáticos, porque su riesgo (mutágeno, cancerígeno) es especial.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Un contenedor de citostáticos se etiqueta con la palabra «citotóxico» o «citostático», no solo como «químico».",
+     "correcta": true,
+     "pista": "Si lo etiquetaras como químico, ¿sabría el gestor que necesita incineración?",
+     "tras": "Etiqueta propia para que el tratamiento final sea el adecuado: incineración.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (manipulación de citostáticos: tema de citostáticos de la bibliografía oficial y NTP 740 del INSST)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los residuos de citostáticos forman su propio grupo: residuos citotóxicos. No se señalan como residuos químicos genéricos, sino con su etiqueta propia, porque son cancerígenos, mutágenos o teratógenos y su único tratamiento final admitido es la incineración.",
+    "truco": "Citostático: grupo propio, etiqueta propia, incineración.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+     },
+     {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-radiactivo-mismo-circuito",
+   "subdestreza": "t13-concepto",
+   "creencia": "Los residuos radiactivos de medicina nuclear van al mismo circuito que los demás peligrosos.",
+   "por_que_tienta": "Si son peligrosos, parece lógico que vayan con los otros peligrosos.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Quién gestiona los residuos radiactivos?",
+     "opciones": [
+      "Un circuito específico regulado por la normativa nuclear, con la empresa pública de residuos radiactivos",
+      "El mismo gestor de los biosanitarios",
+      "El servicio municipal de basuras"
+     ],
+     "correcta": 0,
+     "pista": "¿Se pueden incinerar o esterilizar las radiaciones?",
+     "tras": "La radiactividad no desaparece al incinerar ni al esterilizar: tiene su propio circuito y su propia norma.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Los residuos radiactivos quedan fuera del circuito ordinario de residuos sanitarios.",
+     "correcta": true,
+     "pista": "Piensa en quién controla las instalaciones radiactivas: ¿es el mismo que controla la basura?",
+     "tras": "Se rigen por la normativa de energía nuclear y protección radiológica.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los residuos radiactivos tienen su propio régimen (normativa nuclear y de protección radiológica) y su gestión final la hace la empresa pública de residuos radiactivos (ENRESA). No entran en el circuito de los biosanitarios ni de los citotóxicos.",
+    "truco": "Radiactivo: otra ley, otro circuito.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-envase-no-hermetico",
+   "subdestreza": "t13-envases",
+   "creencia": "Las bolsas y contenedores de residuos no necesitan cerrar herméticamente; basta con que se puedan cerrar.",
+   "por_que_tienta": "Una bolsa de basura de casa se cierra con un nudo y nadie habla de hermeticidad.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Un contenedor de residuos de riesgo debe quedar cerrado de forma hermética y definitiva antes de salir del servicio.",
+     "correcta": true,
+     "pista": "Si el contenedor gotea por el pasillo, ¿a quién expone?",
+     "tras": "El cierre hermético evita derrames y contactos durante el transporte.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cómo debe ser el cierre?",
+     "opciones": [
+      "Hermético, fácil de hacer y definitivo",
+      "Difícil de cerrar, para que nadie lo abra",
+      "Reutilizable, para abrirlo y vaciarlo"
+     ],
+     "correcta": 0,
+     "pista": "Si cuesta cerrarlo, ¿qué pasa cuando hay prisa en la planta?",
+     "tras": "Fácil de cerrar y que, una vez cerrado, no se pueda abrir: así nadie se expone.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los envases de residuos sanitarios de riesgo son de un solo uso, con cierre hermético, fácil de hacer y definitivo. Si son para cortantes y punzantes, además rígidos y resistentes a la perforación. No se reutilizan ni se vacían.",
+    "truco": "Un solo uso, cierre fácil, hermético y para siempre.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-cierre-dificil",
+   "subdestreza": "t13-envases",
+   "creencia": "Un contenedor seguro es el que tiene un cierre difícil de hacer.",
+   "por_que_tienta": "Se confunde «difícil de abrir una vez cerrado» con «difícil de cerrar».",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué interesa que sea difícil en un contenedor de residuos de riesgo?",
+     "opciones": [
+      "Abrirlo una vez cerrado",
+      "Cerrarlo",
+      "Las dos cosas"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué riesgo hay si cerrar cuesta mucho?",
+     "tras": "Debe cerrarse con facilidad y no volver a abrirse.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Un cierre difícil de hacer aumenta el riesgo de pinchazos y de dejar el contenedor abierto.",
+     "correcta": true,
+     "pista": "Imagina que forcejeas con la tapa de un contenedor lleno de agujas.",
+     "tras": "Por eso se pide cierre fácil y definitivo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El cierre debe ser fácil de hacer, hermético y definitivo. Lo difícil (en realidad, imposible) debe ser volver a abrirlo.",
+    "truco": "Fácil de cerrar, imposible de abrir.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-envase-reutilizable",
+   "subdestreza": "t13-envases",
+   "creencia": "Los contenedores rígidos de agujas se pueden vaciar y volver a usar.",
+   "por_que_tienta": "Son de plástico duro y parecen resistentes, como un cubo cualquiera.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Los contenedores de residuos sanitarios de riesgo son de un solo uso.",
+     "correcta": true,
+     "pista": "¿Quién tendría que vaciarlo, y con qué riesgo?",
+     "tras": "Se elimina con su contenido: vaciarlo sería exponerse.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Hasta dónde se llena un contenedor de cortantes y punzantes?",
+     "opciones": [
+      "Hasta la línea de llenado, sin superarla ni apretar",
+      "Hasta arriba, apretando para aprovecharlo",
+      "Hasta la mitad y se vacía"
+     ],
+     "correcta": 0,
+     "pista": "Si sobresale una aguja al cerrar, ¿qué puede pasar?",
+     "tras": "Se respeta la línea de llenado (en torno a tres cuartos): llenar de más provoca pinchazos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los envases de residuos de riesgo son de un solo uso: se cierran y se eliminan con su contenido. Los de cortantes y punzantes se llenan solo hasta la línea marcada, sin empujar el contenido.",
+    "truco": "Lleno hasta la línea, cerrado y fuera.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-cortante-en-bolsa",
+   "subdestreza": "t13-envases",
+   "creencia": "Las agujas y bisturís pueden ir en la bolsa de riesgo biológico si se tiene cuidado.",
+   "por_que_tienta": "Son residuos de riesgo biológico, y la bolsa es precisamente la de riesgo biológico.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Dónde va una aguja usada?",
+     "opciones": [
+      "En un contenedor rígido, resistente a la perforación",
+      "En la bolsa de riesgo biológico",
+      "En la bolsa negra si va tapada"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué le hace una aguja a una bolsa de plástico?",
+     "tras": "Una aguja atraviesa una bolsa. Por eso va en contenedor rígido imperforable.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Las agujas usadas no se reencapuchan antes de tirarlas al contenedor.",
+     "correcta": true,
+     "pista": "¿En qué momento ocurren muchos pinchazos accidentales?",
+     "tras": "Reencapuchar es una causa clásica de pinchazos: se tira directa al contenedor.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Los objetos cortantes y punzantes se desechan en contenedores rígidos y resistentes a la {}.",
+     "opciones": [
+      "perforación",
+      "humedad",
+      "luz"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué daño pueden hacer al envase?",
+     "tras": "Rígido e imperforable: lo que corta o pincha no puede salir.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Agujas, bisturís, lancetas y cualquier objeto que corte o pinche van en contenedores rígidos, resistentes a la perforación, de un solo uso y con cierre definitivo. Nunca en bolsas y nunca reencapuchados.",
+    "truco": "Lo que pincha, a lo rígido.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-color-negro-riesgo",
+   "subdestreza": "t13-envases",
+   "creencia": "Los residuos con riesgo de contaminación van en bolsa negra.",
+   "por_que_tienta": "La negra es la bolsa de basura más conocida, y parece la «fuerte».",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "En las preguntas del SCS, ¿de qué color es la bolsa de los residuos peligrosos con posibilidad de contaminación?",
+     "opciones": [
+      "Roja",
+      "Negra",
+      "Verde"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué color se usa para avisar de peligro?",
+     "tras": "El rojo avisa del riesgo biológico; la negra queda para lo que no tiene riesgo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "El color de bolsas y contenedores no lo fija una ley estatal: lo establece cada comunidad o cada centro en su protocolo.",
+     "correcta": true,
+     "pista": "¿Has visto colores distintos en hospitales de distintas comunidades?",
+     "tras": "Por eso conviene conocer el protocolo del propio servicio de salud.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "En las preguntas del Servicio Cántabro de Salud, los residuos sanitarios peligrosos con posibilidad de contaminación van en bolsas o contenedores rojos, los citostáticos en contenedores azules y los asimilables a urbanos en bolsas negras o de color neutro. Los colores los fija cada protocolo, así que hay que estudiarlos con el del propio servicio.",
+    "truco": "Rojo, riesgo biológico; azul, citostáticos; negro, lo de casa.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-color-citostatico-amarillo",
+   "subdestreza": "t13-envases",
+   "creencia": "Los contenedores de citostáticos son amarillos, como los de riesgo biológico de otros sitios.",
+   "por_que_tienta": "En muchos países y comunidades el amarillo se usa para residuos sanitarios, y se mezcla en la memoria.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "En la pregunta oficial del SCS de 2023, ¿de qué color «suelen ser» los contenedores de citostáticos?",
+     "opciones": [
+      "Azul",
+      "Amarillo",
+      "Negro"
+     ],
+     "correcta": 0,
+     "pista": "Esa pregunta pedía la afirmación incorrecta, y el color no era la falsa.",
+     "tras": "Para el tribunal del SCS, los contenedores de citostáticos suelen ser azules.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Lo importante de un contenedor de citostáticos, además del color, es que sea rígido, de un solo uso y lleve la etiqueta de citotóxico.",
+     "correcta": true,
+     "pista": "El color cambia de un sitio a otro; ¿qué es lo que no cambia?",
+     "tras": "Color según protocolo; rigidez, cierre y etiqueta, siempre.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (manipulación de citostáticos: tema de citostáticos de la bibliografía oficial y NTP 740 del INSST)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "En el SCS los contenedores de citostáticos suelen ser azules, rígidos, de un solo uso, con cierre hermético y la señal de citotóxico. El color depende del protocolo; lo que no cambia es que van separados y se incineran.",
+    "truco": "Citostático, azul y a incinerar.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+     },
+     {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-opaco-biodegradable",
+   "subdestreza": "t13-envases",
+   "creencia": "El requisito clave de un contenedor de residuos es que sea opaco y no biodegradable.",
+   "por_que_tienta": "Opaco suena a discreto y no biodegradable a resistente: parecen buenas cualidades.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuáles son los requisitos que siempre se piden a un contenedor de residuos de riesgo?",
+     "opciones": [
+      "Un solo uso, estanco, resistente y con cierre hermético",
+      "Que sea opaco y no biodegradable",
+      "Que sea transparente para ver lo que hay dentro"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en lo que protege a quien lo manipula y lo transporta.",
+     "tras": "Lo que protege es que no se rompa, no gotee y no se abra.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Que un contenedor no sea biodegradable no lo hace más seguro para quien lo manipula.",
+     "correcta": true,
+     "pista": "¿Se degrada un contenedor en las horas que tarda en llegar al gestor?",
+     "tras": "La seguridad viene del cierre, la resistencia y el solo uso, no de que dure siglos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "A los envases de residuos de riesgo se les exige ser de un solo uso, estancos, resistentes (a la perforación si son para cortantes), con cierre hermético y definitivo, e identificados con su señal. «Opaco y no biodegradable» no es la definición que se pide.",
+    "truco": "Un solo uso, estanco, resistente, cerrado.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-cortantes-vertedero",
+   "subdestreza": "t13-gestion",
+   "creencia": "Los cortantes y punzantes, una vez en su contenedor, pueden ir directos al vertedero.",
+   "por_que_tienta": "Si ya van en un contenedor cerrado e imperforable, parece que ya no hay riesgo.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué gestión final reciben los cortantes y punzantes según el Decreto 68/2010 de Cantabria?",
+     "opciones": [
+      "Un tratamiento que elimine el riesgo, como la incineración o el autoclave",
+      "El vertedero municipal directamente",
+      "El reciclaje"
+     ],
+     "correcta": 0,
+     "pista": "¿Desaparece el riesgo biológico por meterlo en un contenedor?",
+     "tras": "El contenedor protege durante el transporte; el riesgo se elimina con incineración o esterilización en autoclave.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Tras esterilizarlos en autoclave, los residuos biosanitarios pueden ir a vertedero como residuos no peligrosos.",
+     "correcta": true,
+     "pista": "¿Qué queda de peligroso tras esterilizar?",
+     "tras": "La esterilización elimina el riesgo biológico; después ya se gestionan como residuo no peligroso.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los residuos biosanitarios especiales, entre ellos los cortantes y punzantes, se tratan para eliminar el riesgo biológico: incineración o esterilización (autoclave). Solo después pueden ir a vertedero. Nunca se reciclan ni van directos al vertedero municipal.",
+    "truco": "Primero se quita el riesgo, después se tira.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-reciclar-sanitarios",
+   "subdestreza": "t13-gestion",
+   "creencia": "Los residuos de riesgo biológico se pueden reciclar si se separan bien.",
+   "por_que_tienta": "El reciclaje está muy presente y parece aplicable a todo lo que se separa.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Los residuos biosanitarios especiales no se reciclan ni se recuperan.",
+     "correcta": true,
+     "pista": "¿Quién manipularía una aguja usada para reciclarla?",
+     "tras": "Su destino es un tratamiento que elimina el riesgo, no la recuperación.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué sí se puede reciclar en un hospital?",
+     "opciones": [
+      "Papel, cartón o envases sin riesgo, como en un domicilio",
+      "Las agujas, si se esterilizan",
+      "Los restos de citostáticos"
+     ],
+     "correcta": 0,
+     "pista": "Busca los residuos que se parecen a los de casa.",
+     "tras": "Lo asimilable a urbano sigue los circuitos de reciclaje de cualquier residuo urbano.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El reciclaje se aplica a los residuos asimilables a urbanos (papel, cartón, envases sin riesgo). Los biosanitarios especiales y los citotóxicos se tratan para destruir su riesgo (autoclave o incineración en el primer caso, solo incineración en el segundo).",
+    "truco": "Se recicla lo de casa; lo de riesgo, se destruye.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-almacenar-sin-limite",
+   "subdestreza": "t13-gestion",
+   "creencia": "Los residuos se pueden guardar en el almacén el tiempo que haga falta hasta que pase la empresa.",
+   "por_que_tienta": "Si están bien cerrados, parece que da igual cuánto tiempo pasen almacenados.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El almacenamiento de residuos sanitarios peligrosos tiene un tiempo máximo y un local con condiciones propias.",
+     "correcta": true,
+     "pista": "¿Qué pasa con un residuo biológico que se queda semanas en un cuarto?",
+     "tras": "La norma limita el tiempo y fija condiciones del almacén (ventilado, señalizado, de acceso restringido).",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Quién recoge los residuos peligrosos para su tratamiento?",
+     "opciones": [
+      "Un gestor autorizado",
+      "El servicio municipal de basuras",
+      "El propio servicio, cuando el almacén se llena"
+     ],
+     "correcta": 0,
+     "pista": "¿Puede cualquiera transportar residuos de riesgo?",
+     "tras": "Solo un gestor autorizado puede transportarlos y tratarlos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los residuos peligrosos se guardan en un almacén final del centro, señalizado, ventilado y de acceso restringido, durante un tiempo máximo que fija la norma. Los recoge un gestor autorizado, no el servicio municipal. Comprueba los plazos exactos en el Decreto 68/2010.",
+    "truco": "Almacén con condiciones, tiempo con límite, gestor autorizado.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-segregar-despues",
+   "subdestreza": "t13-gestion",
+   "creencia": "Los residuos se pueden separar después, en el almacén central.",
+   "por_que_tienta": "Separar en la planta lleva tiempo y parece más eficiente hacerlo al final.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Dónde se separan los residuos sanitarios?",
+     "opciones": [
+      "En el mismo lugar donde se generan",
+      "En el almacén final",
+      "En la planta de tratamiento"
+     ],
+     "correcta": 0,
+     "pista": "¿Quién sabe mejor qué ha tirado: quien lo tira o quien lo recibe en una bolsa cerrada?",
+     "tras": "La segregación es en origen: quien genera el residuo lo pone ya en su envase.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Abrir bolsas en el almacén para separar su contenido expone a quien lo hace.",
+     "correcta": true,
+     "pista": "¿Qué puede haber dentro de una bolsa mal separada?",
+     "tras": "Por eso no se reabren envases: se separa al generar el residuo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los residuos se separan en origen, en el punto donde se generan, cada uno en su envase. Los envases ya cerrados no se abren ni se trasvasan.",
+    "truco": "Se separa donde se tira.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-transporte-cualquiera",
+   "subdestreza": "t13-gestion",
+   "creencia": "Para llevar los residuos al almacén vale cualquier carro y cualquier ruta.",
+   "por_que_tienta": "Es solo trasladar bolsas cerradas de un sitio a otro.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El transporte interno de residuos se hace en carros específicos, por circuitos y horarios que eviten cruzarse con pacientes y comida.",
+     "correcta": true,
+     "pista": "¿Pondrías un carro de residuos en el ascensor de las bandejas de comida?",
+     "tras": "Circuitos y carros propios para separar lo sucio de lo limpio.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    },
+    {
+     "tipo": "ordenar",
+     "pregunta": "Ordena el circuito de un residuo biosanitario especial:",
+     "elementos": [
+      "Separación en origen en su envase",
+      "Cierre del envase",
+      "Transporte interno en carro",
+      "Almacén final del centro",
+      "Recogida por gestor autorizado y tratamiento"
+     ],
+     "pista": "Empieza en la habitación del paciente y termina fuera del hospital.",
+     "tras": "Origen, cierre, transporte interno, almacén y gestor externo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El circuito es: separación en origen, cierre del envase, transporte interno en carros de uso exclusivo y por circuitos que separan lo sucio de lo limpio, almacenamiento final en un local preparado y retirada por un gestor autorizado para su tratamiento.",
+    "truco": "Origen, carro, almacén, gestor.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-comprimidos-sin-riesgo",
+   "subdestreza": "t13-citostaticos",
+   "creencia": "Si los comprimidos de citostáticos no tienen riesgo especial, no hay que tener ningún cuidado con ellos.",
+   "por_que_tienta": "La pregunta del SCS dice que en comprimidos no presentan riesgo especial, y se lee como «riesgo cero».",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Un comprimido entero de citostático expone mucho menos que una preparación inyectable.",
+     "correcta": true,
+     "pista": "¿Qué genera aerosoles o salpicaduras: un vial que se reconstituye o un comprimido entero?",
+     "tras": "La forma oral entera no genera aerosoles ni salpicaduras, por eso su riesgo es menor.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Triturar o partir un comprimido de citostático aumenta la exposición de quien lo hace.",
+     "correcta": true,
+     "pista": "¿Qué sale al triturar algo?",
+     "tras": "Partir o triturar libera polvo: se evita o se hace con protección.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (manipulación de citostáticos: tema de citostáticos de la bibliografía oficial y NTP 740 del INSST)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los citostáticos orales enteros no presentan un riesgo especial comparados con los inyectables, porque no generan aerosoles ni salpicaduras. Aun así, se manipulan con guantes, no se trituran ni se parten sin protección y sus restos van a su contenedor.",
+    "truco": "Entero, poco riesgo; triturado, riesgo.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     },
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (manipulación de citostáticos: tema de citostáticos de la bibliografía oficial y NTP 740 del INSST)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-cabina-cualquiera",
+   "subdestreza": "t13-citostaticos",
+   "creencia": "Los citostáticos se pueden preparar en cualquier zona limpia de la planta si se usan guantes.",
+   "por_que_tienta": "Los guantes parecen suficiente protección para casi todo.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Dónde se preparan los citostáticos?",
+     "opciones": [
+      "En una cabina de seguridad biológica, en una zona centralizada (normalmente farmacia)",
+      "En el control de enfermería",
+      "En la habitación del paciente"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué protege de los aerosoles que se forman al reconstituir un vial?",
+     "tras": "La cabina de seguridad biológica (de flujo laminar vertical) recoge los aerosoles y protege a quien prepara.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Centralizar la preparación reduce el número de personas expuestas.",
+     "correcta": true,
+     "pista": "Si cada planta preparase sus citostáticos, ¿cuántas personas se expondrían?",
+     "tras": "Por eso la preparación se centraliza, normalmente en el servicio de farmacia.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los citostáticos se preparan de forma centralizada (normalmente en el servicio de farmacia), en una cabina de seguridad biológica de flujo laminar vertical, por personal formado y con equipos de protección. Los guantes solos no bastan.",
+    "truco": "Cabina, zona centralizada y personal formado.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-guante-unico",
+   "subdestreza": "t13-citostaticos",
+   "creencia": "Para manipular citostáticos basta un par de guantes normales de látex con polvo.",
+   "por_que_tienta": "Son los guantes que se usan para casi todo en planta.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué guantes se recomiendan para preparar citostáticos?",
+     "opciones": [
+      "Doble guante, sin polvo, de material resistente a citostáticos, cambiados con frecuencia",
+      "Un guante de látex con polvo",
+      "Guantes de tela"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué hace el polvo del guante con las partículas del fármaco?",
+     "tras": "El polvo puede absorber el fármaco y dispersarlo; por eso sin polvo, y doble para más barrera.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué bata se usa?",
+     "opciones": [
+      "Desechable, impermeable por delante, cerrada por detrás y con puños ajustados",
+      "La bata de tela habitual",
+      "Ninguna si hay cabina"
+     ],
+     "correcta": 0,
+     "pista": "¿Por dónde podría mojarse quien prepara si hay una salpicadura?",
+     "tras": "Impermeable por delante y con puños ajustados: las salpicaduras no llegan a la piel.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Equipo para preparar citostáticos: doble guante sin polvo y resistente, cambiado cada cierto tiempo o si se rompe o contamina; bata desechable impermeable por delante, cerrada por detrás y de puños ajustados; y, fuera de cabina o ante derrames, mascarilla de protección respiratoria y gafas.",
+    "truco": "Doble guante, sin polvo; bata cerrada por detrás.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-embarazada-puede",
+   "subdestreza": "t13-citostaticos",
+   "creencia": "Una trabajadora embarazada puede manipular citostáticos si usa doble guante.",
+   "por_que_tienta": "Si las medidas protegen a todos, parece que también la protegen a ella.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Las trabajadoras embarazadas o en lactancia no deben manipular citostáticos.",
+     "correcta": true,
+     "pista": "¿Qué efecto pueden tener sobre el feto?",
+     "tras": "Muchos citostáticos son teratógenos: se aparta de esa tarea a embarazadas y lactantes.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué efectos pueden tener los citostáticos sobre quien se expone de forma repetida?",
+     "opciones": [
+      "Mutágenos, cancerígenos y teratógenos",
+      "Solo irritación de la piel",
+      "Ninguno si la dosis es pequeña"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en lo que hacen a las células del paciente.",
+     "tras": "Actúan sobre la división celular; de ahí su riesgo para quien se expone.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los citostáticos pueden ser mutágenos, cancerígenos y teratógenos. Por eso no deben manipularlos las trabajadoras embarazadas o en periodo de lactancia, ni quien tenga antecedentes de exposición importante o esté en tratamiento que lo desaconseje, según valore el servicio de prevención.",
+    "truco": "Embarazo o lactancia: fuera de los citostáticos.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-derrame-agua",
+   "subdestreza": "t13-citostaticos",
+   "creencia": "Un derrame de citostático se limpia como cualquier otro líquido, con una fregona.",
+   "por_que_tienta": "Un derrame parece solo un problema de suciedad.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué se usa ante un derrame de citostático?",
+     "opciones": [
+      "El equipo de derrames específico, con protección completa",
+      "Una fregona y lejía",
+      "Papel y se tira a la bolsa negra"
+     ],
+     "correcta": 0,
+     "pista": "Si te mojas los zapatos y luego caminas por la planta, ¿qué pasa?",
+     "tras": "Hay un kit de derrames con protección y material absorbente; todo lo usado es residuo citotóxico.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    },
+    {
+     "tipo": "ordenar",
+     "pregunta": "Ordena la actuación ante un derrame de citostático:",
+     "elementos": [
+      "Aislar la zona y avisar",
+      "Ponerse el equipo de protección del kit",
+      "Absorber desde fuera hacia dentro",
+      "Limpiar la zona",
+      "Desechar todo como residuo citotóxico"
+     ],
+     "pista": "Antes de tocar nada, ¿qué hay que hacer con la zona y con uno mismo?",
+     "tras": "Aislar, protegerse, absorber de fuera adentro, limpiar y eliminar como citotóxico.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (manipulación de citostáticos: tema de citostáticos de la bibliografía oficial y NTP 740 del INSST)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Ante un derrame de citostático se aísla la zona, se usa el equipo de derrames (bata, doble guante, mascarilla, gafas, material absorbente), se recoge de la periferia hacia el centro, se limpia la superficie y todo el material va al contenedor de citotóxicos.",
+    "truco": "Aísla, protégete, de fuera adentro, a citotóxicos.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     },
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (manipulación de citostáticos: tema de citostáticos de la bibliografía oficial y NTP 740 del INSST)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-excretas-sin-riesgo",
+   "subdestreza": "t13-citostaticos",
+   "creencia": "Una vez administrado el citostático, el paciente ya no supone ningún riesgo para quien lo cuida.",
+   "por_que_tienta": "El fármaco está dentro del paciente y parece que ya no puede salir.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Orina, heces, vómitos y sudor del paciente pueden contener citostático durante los días siguientes al tratamiento.",
+     "correcta": true,
+     "pista": "¿Por dónde elimina el cuerpo un fármaco?",
+     "tras": "Se excreta por orina, heces y otros fluidos durante un tiempo después de la administración.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué protección se usa al manipular excretas de un paciente en tratamiento con citostáticos?",
+     "opciones": [
+      "Guantes y bata, y cuidado con las salpicaduras",
+      "Ninguna especial",
+      "Solo mascarilla"
+     ],
+     "correcta": 0,
+     "pista": "Si el fármaco está en la orina, ¿qué contacto quieres evitar?",
+     "tras": "Guantes y bata al manejar excretas y ropa manchada en los días siguientes.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (manipulación de citostáticos: tema de citostáticos de la bibliografía oficial y NTP 740 del INSST)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los pacientes tratados con citostáticos eliminan parte del fármaco por orina, heces, vómitos y sudor durante los días siguientes (suele hablarse de al menos 48 horas, más en algunos fármacos). Al manipular excretas y ropa manchada se usan guantes y bata y se evitan salpicaduras.",
+    "truco": "El fármaco sale del paciente: protégete de sus excretas.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     },
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (manipulación de citostáticos: tema de citostáticos de la bibliografía oficial y NTP 740 del INSST)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-citostaticos-autoclave",
+   "subdestreza": "t13-residuos-citostaticos",
+   "creencia": "Los residuos de citostáticos se pueden esterilizar en autoclave, como los biosanitarios.",
+   "por_que_tienta": "El autoclave sirve para muchos residuos del hospital, y parece el tratamiento estándar.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué tratamiento final reciben los residuos de citostáticos?",
+     "opciones": [
+      "Incineración",
+      "Autoclave y vertedero",
+      "Vertido al desagüe diluido"
+     ],
+     "correcta": 0,
+     "pista": "¿Destruye el calor húmedo de un autoclave una molécula química?",
+     "tras": "El autoclave mata microorganismos, pero no destruye el fármaco: hace falta incinerar.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Esterilizar un residuo citotóxico no elimina su riesgo químico.",
+     "correcta": true,
+     "pista": "¿El riesgo del citostático es un microbio o una sustancia?",
+     "tras": "Es una sustancia: solo la incineración a alta temperatura la destruye.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los residuos de citostáticos solo se eliminan por incineración a alta temperatura. El autoclave elimina microorganismos, pero no destruye el fármaco.",
+    "truco": "Microbio, autoclave; citostático, incineración.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     },
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-restos-citostatico-desague",
+   "subdestreza": "t13-residuos-citostaticos",
+   "creencia": "Los restos líquidos de una bolsa de citostático se pueden tirar por el fregadero muy diluidos.",
+   "por_que_tienta": "En casa muchos líquidos se tiran por el desagüe con mucha agua.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Ningún resto de citostático se vierte al desagüe.",
+     "correcta": true,
+     "pista": "¿Dónde acabaría el fármaco si lo tiras por el fregadero?",
+     "tras": "Contaminaría el agua: los restos van, sin vaciar, al contenedor de citotóxicos.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué se hace con una bolsa de infusión de citostático terminada, con su sistema?",
+     "opciones": [
+      "Se tira entera, sin desconectar, al contenedor de citotóxicos",
+      "Se vacía en el fregadero y la bolsa va a la negra",
+      "Se separa el sistema para reciclar la bolsa"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué riesgo hay al desconectar el sistema?",
+     "tras": "Se desecha todo junto y sin desconectar, para no salpicar.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (manipulación de citostáticos: tema de citostáticos de la bibliografía oficial y NTP 740 del INSST)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Todo lo que ha estado en contacto con citostáticos (viales, bolsas, sistemas, jeringas, guantes, batas, material de derrames) va, sin vaciar ni desconectar, al contenedor de citotóxicos, y de ahí a incineración. Nada se vierte al desagüe.",
+    "truco": "Todo junto, sin vaciar, al contenedor de citotóxicos.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-epi-citostatico-bolsa-normal",
+   "subdestreza": "t13-residuos-citostaticos",
+   "creencia": "Los guantes y la bata usados al preparar citostáticos van a la basura normal porque no son el fármaco.",
+   "por_que_tienta": "El residuo parece ser solo el fármaco sobrante, no la ropa protectora.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Dónde van los guantes y la bata usados al manipular citostáticos?",
+     "opciones": [
+      "Al contenedor de citotóxicos",
+      "A la bolsa negra",
+      "A la bolsa roja de riesgo biológico"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué puede llevar pegado ese guante?",
+     "tras": "Lo que ha tocado el fármaco está contaminado con él.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Se considera residuo citotóxico todo material que ha estado en contacto con citostáticos.",
+     "correcta": true,
+     "pista": "¿El riesgo depende de la cantidad o de que haya contacto?",
+     "tras": "Basta el contacto: se trata como citotóxico.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Es residuo citotóxico todo material que ha estado en contacto con citostáticos durante su preparación, administración o un derrame: restos de fármaco, envases, sistemas, agujas y también los equipos de protección usados.",
+    "truco": "Si lo ha tocado, es citotóxico.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+      "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+      "fecha": "2006",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-stock-minimo-pedido",
+   "subdestreza": "t13-almacen",
+   "creencia": "El pedido se hace cuando se llega al stock mínimo.",
+   "por_que_tienta": "Mínimo suena a «el momento de reponer».",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué nivel de existencias indica que hay que hacer el pedido?",
+     "opciones": [
+      "El punto de pedido",
+      "El stock mínimo",
+      "El stock máximo"
+     ],
+     "correcta": 0,
+     "pista": "Si esperas a tener el mínimo, ¿qué pasa durante los días que tarda en llegar el pedido?",
+     "tras": "El punto de pedido es el nivel al que se pide, para que el material llegue antes de bajar del mínimo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (almacén y control de existencias: tema de almacén de la bibliografía oficial (gestión de existencias y stocks))"
+     }
+    },
+    {
+     "tipo": "ordenar",
+     "pregunta": "Ordena de menor a mayor cantidad de existencias:",
+     "elementos": [
+      "Stock de seguridad",
+      "Stock mínimo",
+      "Punto de pedido",
+      "Stock máximo"
+     ],
+     "pista": "El máximo es lo que cabe; el de seguridad, la reserva de emergencia.",
+     "tras": "Con el pedido a tiempo, las existencias se mueven entre el mínimo y el máximo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (almacén y control de existencias: tema de almacén de la bibliografía oficial (gestión de existencias y stocks))"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El punto de pedido es el nivel de existencias al que se hace el pedido, calculado para que el material llegue antes de bajar del stock mínimo. Por debajo queda el stock de seguridad, la reserva para imprevistos. El stock máximo es lo más que conviene tener.",
+    "truco": "Se pide en el punto de pedido, no en el mínimo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (almacén y control de existencias: tema de almacén de la bibliografía oficial (gestión de existencias y stocks))"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-stock-maximo-mejor",
+   "subdestreza": "t13-almacen",
+   "creencia": "Cuanto más material haya en el almacén, mejor funciona el servicio.",
+   "por_que_tienta": "Tener mucho da sensación de seguridad.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Un exceso de existencias aumenta el riesgo de caducidades y ocupa espacio y dinero.",
+     "correcta": true,
+     "pista": "¿Qué pasa con los productos que no se usan a tiempo?",
+     "tras": "Por eso hay un stock máximo: más no es mejor.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (almacén y control de existencias: tema de almacén de la bibliografía oficial (gestión de existencias y stocks))"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "El stock {} es la cantidad más alta de un producto que conviene tener almacenada.",
+     "opciones": [
+      "máximo",
+      "mínimo",
+      "de seguridad"
+     ],
+     "correcta": 0,
+     "pista": "Busca el límite superior.",
+     "tras": "El máximo fija el techo para no inmovilizar recursos ni dejar que caduquen.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (almacén y control de existencias: tema de almacén de la bibliografía oficial (gestión de existencias y stocks))"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Un almacén eficiente evita tanto la rotura de existencias como el exceso. El stock máximo limita lo que se acumula, para no inmovilizar dinero ni espacio y no tener caducidades.",
+    "truco": "Ni que falte ni que sobre.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (almacén y control de existencias: tema de almacén de la bibliografía oficial (gestión de existencias y stocks))"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-inventario-pedido",
+   "subdestreza": "t13-almacen",
+   "creencia": "Inventario y pedido son lo mismo: contar lo que falta.",
+   "por_que_tienta": "Las dos tareas tienen que ver con contar el material.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué es el inventario?",
+     "opciones": [
+      "El recuento ordenado de las existencias que hay en un momento dado",
+      "La solicitud de material al proveedor",
+      "La lista de productos caducados"
+     ],
+     "correcta": 0,
+     "pista": "¿Inventario mira lo que hay o lo que se pide?",
+     "tras": "El inventario cuenta lo que hay; el pedido solicita lo que hace falta.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (almacén y control de existencias: tema de almacén de la bibliografía oficial (gestión de existencias y stocks))"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "El inventario sirve para comprobar que las existencias reales coinciden con las registradas.",
+     "correcta": true,
+     "pista": "¿Para qué contarías lo que hay si ya está apuntado?",
+     "tras": "Contrastar lo real con lo registrado detecta pérdidas, errores y caducidades.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (almacén y control de existencias: tema de almacén de la bibliografía oficial (gestión de existencias y stocks))"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El inventario es el recuento ordenado y valorado de las existencias en un momento dado; sirve para comparar lo real con lo registrado. El pedido es la solicitud de reposición.",
+    "truco": "Inventario cuenta; pedido pide.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (almacén y control de existencias: tema de almacén de la bibliografía oficial (gestión de existencias y stocks))"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-ultimo-delante",
+   "subdestreza": "t13-conservacion",
+   "creencia": "Al reponer, lo que llega nuevo se pone delante, porque es lo más cómodo.",
+   "por_que_tienta": "Colocar lo nuevo delante es más rápido.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Dónde se coloca el material que acaba de llegar?",
+     "opciones": [
+      "Detrás del que ya había, para que se use primero lo que caduca antes",
+      "Delante, para tenerlo a mano",
+      "Donde haya hueco"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué se usaría primero si lo nuevo está delante?",
+     "tras": "Lo que caduca antes debe salir antes: lo nuevo, detrás.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "La regla de rotación dice: primero en caducar, primero en {}.",
+     "opciones": [
+      "salir",
+      "pedirse",
+      "contarse"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en el orden de uso.",
+     "tras": "Se usa primero lo que caduca antes; así no se tira material caducado.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Al reponer, el material nuevo se coloca detrás o debajo del que ya había, para que salga primero lo que caduca antes (rotación por caducidad). Así se evitan caducidades.",
+    "truco": "Lo nuevo, detrás.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-frigorifico-cualquier-temperatura",
+   "subdestreza": "t13-conservacion",
+   "creencia": "Cualquier producto que «va en nevera» aguanta bien aunque la temperatura varíe un poco.",
+   "por_que_tienta": "En casa la nevera se abre y se cierra sin pensar en la temperatura exacta.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Entre qué temperaturas se conservan las vacunas y los medicamentos de nevera?",
+     "opciones": [
+      "Entre 2 y 8 °C",
+      "Entre 0 y 4 °C",
+      "Por debajo de 0 °C"
+     ],
+     "correcta": 0,
+     "pista": "Ni tan frío que se congele ni tan templado como el ambiente.",
+     "tras": "La cadena de frío se mantiene entre 2 y 8 °C; congelar también estropea.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Si se rompe la cadena de frío, el producto puede perder eficacia aunque parezca intacto.",
+     "correcta": true,
+     "pista": "¿Se nota a simple vista que una vacuna ha perdido potencia?",
+     "tras": "Por eso se registra la temperatura y se avisa si sale de rango.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los productos termolábiles (vacunas, insulinas, algunos medicamentos) se conservan entre 2 y 8 °C, sin congelar, con registro de temperatura. Si se rompe la cadena de frío, se avisa y se consulta antes de usarlos.",
+    "truco": "Nevera: de 2 a 8, ni congelar ni calentar.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-envase-abierto-igual",
+   "subdestreza": "t13-conservacion",
+   "creencia": "Un producto abierto dura lo mismo que dice la fecha de caducidad del envase.",
+   "por_que_tienta": "La caducidad impresa parece valer siempre.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Muchos productos (antisépticos, colirios, viales multidosis) tienen un plazo de uso tras abrirlos más corto que su caducidad.",
+     "correcta": true,
+     "pista": "¿Qué cambia cuando abres un envase?",
+     "tras": "Al abrirlo entra aire y pueden entrar microorganismos: el plazo tras apertura es más corto.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué conviene anotar al abrir un envase multidosis?",
+     "opciones": [
+      "La fecha de apertura",
+      "Nada, basta la caducidad",
+      "El nombre del proveedor"
+     ],
+     "correcta": 0,
+     "pista": "¿Cómo sabrá el siguiente compañero cuánto tiempo lleva abierto?",
+     "tras": "La fecha de apertura permite saber cuándo deja de poder usarse.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La caducidad impresa vale para el envase cerrado. Una vez abierto, muchos productos tienen un plazo más corto; por eso se anota la fecha de apertura y se respeta lo que diga el fabricante.",
+    "truco": "Abierto: fecha de apertura y su propio plazo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13-luz-humedad-indiferente",
+   "subdestreza": "t13-conservacion",
+   "creencia": "Mientras esté dentro de fecha, da igual dónde se guarde el material.",
+   "por_que_tienta": "La fecha de caducidad parece la única condición.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cómo debe ser un almacén de material sanitario?",
+     "opciones": [
+      "Limpio, seco, ventilado, protegido de la luz directa y a temperatura adecuada",
+      "Cualquier espacio libre",
+      "Húmedo y fresco"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué le hace la humedad a una caja de gasas estériles?",
+     "tras": "Humedad, luz y calor estropean el material aunque esté en fecha.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Un envase estéril mojado o roto se considera no estéril aunque esté dentro de fecha.",
+     "correcta": true,
+     "pista": "¿Sigue siendo barrera un envoltorio mojado?",
+     "tras": "La esterilidad depende de la integridad del envase, no solo de la fecha.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El material se guarda en un lugar limpio, seco, ventilado, protegido de la luz directa y a la temperatura que indique el fabricante, separado del suelo y de las paredes. La fecha no basta: un envase estéril húmedo o roto ya no es estéril.",
+    "truco": "Seco, limpio, a la sombra y separado del suelo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+     }
+    ]
+   }
+  }
+ ],
+ "recuerdo": [
+  {
+   "id": "t13-r01",
+   "subdestreza": "t13-concepto",
+   "pregunta": "¿Qué es un residuo, según la ley de residuos?",
+   "respuesta": "Cualquier sustancia u objeto que su poseedor deseche o tenga la intención o la obligación de desechar.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LRSC",
+    "articulo": "2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809#a2",
+    "cita": "cualquier sustancia u objeto que su poseedor deseche o tenga la intención o la obligación de desechar"
+   }
+  },
+  {
+   "id": "t13-r02",
+   "subdestreza": "t13-concepto",
+   "pregunta": "¿Qué decide el grupo de un residuo sanitario?",
+   "respuesta": "Su naturaleza y el riesgo que supone (biológico, químico, citotóxico, radiactivo), no el servicio donde se genera.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria: comprobar en el BOC los grupos de residuos y su gestión; y tema de residuos sanitarios de la bibliografía oficial)"
+   }
+  },
+  {
+   "id": "t13-r03",
+   "subdestreza": "t13-envases",
+   "pregunta": "¿Qué tres características deben tener los envases de residuos de riesgo?",
+   "respuesta": "Un solo uso, cierre hermético (fácil y definitivo) y resistencia; si son para cortantes, rígidos e imperforables.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (características de envases y contenedores de residuos sanitarios: tema de residuos sanitarios de la bibliografía oficial y Decreto 68/2010 de Cantabria)"
+   }
+  },
+  {
+   "id": "t13-r04",
+   "subdestreza": "t13-envases",
+   "pregunta": "Según las preguntas del SCS, ¿de qué color son los envases de residuos con riesgo de contaminación y los de citostáticos?",
+   "respuesta": "Rojos los de riesgo biológico y azules los de citostáticos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+   }
+  },
+  {
+   "id": "t13-r05",
+   "subdestreza": "t13-gestion",
+   "pregunta": "¿Qué tratamiento final pueden recibir los cortantes y punzantes?",
+   "respuesta": "Incineración o esterilización en autoclave; después, vertedero como residuo no peligroso.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+   }
+  },
+  {
+   "id": "t13-r06",
+   "subdestreza": "t13-gestion",
+   "pregunta": "Di el circuito de un residuo de riesgo, de principio a fin.",
+   "respuesta": "Separación en origen, cierre del envase, transporte interno en carro exclusivo, almacén final y retirada por gestor autorizado para su tratamiento.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Decreto 68/2010 de Cantabria, de residuos sanitarios y asimilados: comprobar el artículo en el BOC y el tema de residuos sanitarios de la bibliografía oficial)"
+   }
+  },
+  {
+   "id": "t13-r07",
+   "subdestreza": "t13-citostaticos",
+   "pregunta": "¿Dónde se preparan los citostáticos inyectables?",
+   "respuesta": "En una cabina de seguridad biológica de flujo laminar vertical, en una unidad centralizada (normalmente farmacia).",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2006",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   }
+  },
+  {
+   "id": "t13-r08",
+   "subdestreza": "t13-citostaticos",
+   "pregunta": "¿Quién no debe manipular citostáticos?",
+   "respuesta": "Las trabajadoras embarazadas o en periodo de lactancia (y quien indique el servicio de prevención).",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2006",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   }
+  },
+  {
+   "id": "t13-r09",
+   "subdestreza": "t13-residuos-citostaticos",
+   "pregunta": "¿Cuál es el único tratamiento final de los residuos de citostáticos?",
+   "respuesta": "La incineración.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2006",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   }
+  },
+  {
+   "id": "t13-r10",
+   "subdestreza": "t13-almacen",
+   "pregunta": "¿Qué diferencia hay entre stock mínimo y punto de pedido?",
+   "respuesta": "El punto de pedido es el nivel al que se pide, por encima del mínimo, para que el material llegue antes de bajar de él.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (almacén y control de existencias: tema de almacén de la bibliografía oficial (gestión de existencias y stocks))"
+   }
+  },
+  {
+   "id": "t13-r11",
+   "subdestreza": "t13-conservacion",
+   "pregunta": "¿Entre qué temperaturas se mantiene la cadena de frío?",
+   "respuesta": "Entre 2 y 8 °C, sin congelar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (conservación de productos y materiales: tema de almacén de la bibliografía oficial y ficha técnica de cada producto)"
+   }
+  }
+ ],
+ "objeciones": [
+  {
+   "id": "t13-o01",
+   "subdestreza": "t13-residuos-citostaticos",
+   "tras_pregunta": "t13-p018",
+   "planteamiento": "Pero el autoclave llega a temperaturas muy altas. ¿No basta para destruir un fármaco?",
+   "paso": {
+    "tipo": "vf",
+    "afirmacion": "El autoclave elimina microorganismos con vapor a unos 121-134 °C, pero no destruye las moléculas de los citostáticos.",
+    "correcta": true,
+    "pista": "¿A qué temperatura trabaja un autoclave y a cuál un horno incinerador?",
+    "tras": "La incineración trabaja a temperaturas mucho más altas, que sí destruyen el fármaco.",
+    "fuente": {
+     "tipo": "guia",
+     "titulo": "NTP 740: Exposición laboral a citostáticos en el ámbito sanitario",
+     "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+     "fecha": "2006",
+     "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+    }
+   },
+   "cierre": "El autoclave sirve contra microbios. Contra un fármaco citotóxico, solo la incineración."
+  },
+  {
+   "id": "t13-o02",
+   "subdestreza": "t13-envases",
+   "tras_pregunta": "t13-p008",
+   "planteamiento": "En otro hospital vi bolsas amarillas para lo contaminado. ¿Entonces el rojo está mal?",
+   "paso": {
+    "tipo": "vf",
+    "afirmacion": "Los colores los fija cada comunidad o centro en su protocolo; en el examen del SCS se pregunta por el criterio del SCS.",
+    "correcta": true,
+    "pista": "¿Hay una ley estatal que diga el color de cada bolsa?",
+    "tras": "No hay color único en España; para el examen, el del SCS.",
+    "fuente": {
+     "tipo": "propio",
+     "referencia": "Contenido propio, pendiente de comprobar con libro (colores de bolsas y contenedores del SCS: comprobar con el protocolo de residuos del hospital y con el tema de residuos de la bibliografía oficial; los colores no los fija una norma estatal)"
+    }
+   },
+   "cierre": "No está mal: es otro protocolo. Para el examen, estudia el del Servicio Cántabro de Salud."
+  },
+  {
+   "id": "t13-o03",
+   "subdestreza": "t13-almacen",
+   "tras_pregunta": "t13-p021",
+   "planteamiento": "¿No sería más seguro pedir siempre cuando se llega al mínimo, que es lo que el nombre indica?",
+   "paso": {
+    "tipo": "vf",
+    "afirmacion": "Si se pide al llegar al mínimo, durante el tiempo que tarda el pedido las existencias bajan por debajo del mínimo.",
+    "correcta": true,
+    "pista": "¿Cuántos días tarda un pedido en llegar, y qué se consume mientras?",
+    "tras": "El punto de pedido tiene en cuenta ese plazo de entrega.",
+    "fuente": {
+     "tipo": "propio",
+     "referencia": "Contenido propio, pendiente de comprobar con libro (almacén y control de existencias: tema de almacén de la bibliografía oficial (gestión de existencias y stocks))"
+    }
+   },
+   "cierre": "El mínimo es el suelo que no se quiere cruzar; el punto de pedido, el aviso que llega antes."
+  }
+ ]
+}

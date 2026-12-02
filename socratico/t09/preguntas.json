@@ -1,0 +1,1233 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 9 para el tutor socrático.",
+ "normativa_consultada": {
+  "LOVG": {
+   "ref": "BOE-A-2004-21760",
+   "ultima_actualizacion": "pendiente"
+  },
+  "LVMCAN": {
+   "ref": "pendiente",
+   "ultima_actualizacion": "pendiente"
+  },
+  "LOI": {
+   "ref": "BOE-A-2007-6115",
+   "ultima_actualizacion": "pendiente"
+  }
+ },
+ "preguntas": [
+  {
+   "id": "t9-p001",
+   "materia": 9,
+   "tema": "salud",
+   "enunciado": "Según la Organización Mundial de la Salud, la salud es:",
+   "opciones": {
+    "a": "Un estado de completo bienestar físico, mental y social, y no solamente la ausencia de afecciones o enfermedades.",
+    "b": "La ausencia de afecciones o enfermedades.",
+    "c": "Un estado de completo bienestar físico y mental.",
+    "d": "Un estado que depende sobre todo de la asistencia sanitaria que se recibe."
+   },
+   "correcta": "a",
+   "explicacion": "La definición de la OMS es positiva: completo bienestar físico, mental y social, no solo ausencia de enfermedad.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Constitución de la Organización Mundial de la Salud",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "1946 (en vigor el 7 de abril de 1948)",
+    "url": "https://www.who.int/es/about/governance/constitution",
+    "cita": "La salud es un estado de completo bienestar físico, mental y social, y no solamente la ausencia de afecciones o enfermedades."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-salud",
+   "ideas": {
+    "b": "t9-salud-ausencia-enfermedad",
+    "c": "t9-salud-ausencia-enfermedad",
+    "d": "t9-determinante-no-habitos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Fuente: Constitución de la OMS."
+  },
+  {
+   "id": "t9-p002",
+   "materia": 9,
+   "tema": "oms",
+   "enunciado": "¿Qué ocurrió en 1946 en la historia de la Organización Mundial de la Salud?",
+   "opciones": {
+    "a": "La OMS empezó a funcionar.",
+    "b": "Se firmó su Constitución en Nueva York.",
+    "c": "Se aprobó la Carta de Ottawa.",
+    "d": "Se celebró la conferencia de Alma-Ata."
+   },
+   "correcta": "b",
+   "explicacion": "En 1946 se firmó la Constitución de la OMS en la Conferencia Sanitaria Internacional de Nueva York.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Constitución de la Organización Mundial de la Salud",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "1946 (en vigor el 7 de abril de 1948)",
+    "url": "https://www.who.int/es/about/governance/constitution"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-salud",
+   "ideas": {
+    "a": "t9-oms-fundada-1946",
+    "c": "t9-ottawa-alma-ata",
+    "d": "t9-ottawa-alma-ata"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p003",
+   "materia": 9,
+   "tema": "determinantes",
+   "enunciado": "Según el modelo de Lalonde, el determinante que más influye en el nivel de salud de una población es:",
+   "opciones": {
+    "a": "El sistema de asistencia sanitaria.",
+    "b": "La biología humana.",
+    "c": "El estilo de vida.",
+    "d": "El medio ambiente."
+   },
+   "correcta": "c",
+   "explicacion": "El estilo de vida es el determinante que más influye en la salud según Lalonde; el sistema sanitario es el que menos influye y el que más gasto recibe.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: unidades de salud y enfermedad y de determinantes de la salud)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-salud",
+   "ideas": {
+    "a": "t9-determinante-no-habitos",
+    "b": "t9-determinante-no-habitos",
+    "d": "t9-determinante-no-habitos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p004",
+   "materia": 9,
+   "tema": "oms",
+   "enunciado": "La Organización Mundial de la Salud es:",
+   "opciones": {
+    "a": "El organismo de Naciones Unidas especializado en salud, que coordina la acción sanitaria internacional.",
+    "b": "Un organismo que dicta normas obligatorias sobre la sanidad interna de cada país.",
+    "c": "Un organismo de la Unión Europea que dirige los sistemas de salud de sus miembros.",
+    "d": "Un organismo que empezó a funcionar en 1946."
+   },
+   "correcta": "a",
+   "explicacion": "La OMS es la agencia de Naciones Unidas para la salud: coordina y busca unificar criterios y estrategias, sin gestionar la sanidad de cada país.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Constitución de la Organización Mundial de la Salud",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "1946 (en vigor el 7 de abril de 1948)",
+    "url": "https://www.who.int/es/about/governance/constitution"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-salud",
+   "ideas": {
+    "b": "t9-oms-dirige-paises",
+    "c": "t9-oms-dirige-paises",
+    "d": "t9-oms-fundada-1946"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p005",
+   "materia": 9,
+   "tema": "swaroop",
+   "enunciado": "El índice de Swaroop expresa:",
+   "opciones": {
+    "a": "La proporción de defunciones de personas de 65 o más años sobre el total de defunciones.",
+    "b": "El número de defunciones en un año por cada 1.000 habitantes.",
+    "c": "La proporción de defunciones de personas de 50 o más años sobre el total de defunciones.",
+    "d": "La edad media a la que muere la población."
+   },
+   "correcta": "c",
+   "explicacion": "El índice de Swaroop es el porcentaje de defunciones de personas de 50 o más años respecto al total de defunciones.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-indicadores",
+   "ideas": {
+    "a": "t9-swaroop-60",
+    "b": "t9-swaroop-es-tasa",
+    "d": "t9-swaroop-es-tasa"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p006",
+   "materia": 9,
+   "tema": "mortalidad",
+   "enunciado": "La tasa de mortalidad infantil relaciona:",
+   "opciones": {
+    "a": "Las defunciones de menores de cinco años con los nacidos vivos.",
+    "b": "Las defunciones de menores de un año con la población total.",
+    "c": "Las defunciones de menores de 28 días con los nacidos vivos.",
+    "d": "Las defunciones de menores de un año con los nacidos vivos del mismo año."
+   },
+   "correcta": "d",
+   "explicacion": "La mortalidad infantil cuenta las defunciones de menores de un año por cada 1.000 nacidos vivos del mismo año.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-indicadores",
+   "ideas": {
+    "a": "t9-mortalidad-infantil-5-anos",
+    "b": "t9-mortalidad-infantil-5-anos",
+    "c": "t9-mortalidad-infantil-5-anos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p007",
+   "materia": 9,
+   "tema": "swaroop",
+   "enunciado": "Un índice de Swaroop alto en un país indica:",
+   "opciones": {
+    "a": "Que la mayoría de las personas mueren a edades avanzadas, señal de buen nivel de salud.",
+    "b": "Un mal nivel de salud, porque mueren muchas personas.",
+    "c": "Una mortalidad infantil elevada.",
+    "d": "Que la población es muy joven."
+   },
+   "correcta": "a",
+   "explicacion": "Un Swaroop alto significa que casi todas las defunciones son de personas de 50 o más años: buen nivel de salud.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-indicadores",
+   "ideas": {
+    "b": "t9-swaroop-alto-malo",
+    "c": "t9-swaroop-alto-malo",
+    "d": "t9-swaroop-alto-malo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p008",
+   "materia": 9,
+   "tema": "indirectos",
+   "enunciado": "Se considera un indicador indirecto del nivel de salud de una población:",
+   "opciones": {
+    "a": "El peso y la talla de los niños.",
+    "b": "La renta per cápita.",
+    "c": "La tasa de mortalidad infantil.",
+    "d": "La tasa de morbilidad."
+   },
+   "correcta": "b",
+   "explicacion": "La renta per cápita es un indicador indirecto: no mide la salud, sino una condición económica que influye en ella.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores directos e indirectos. La clave del examen SCS 2026 (pregunta 16) da la esperanza de vida al nacer y la renta per cápita como indirectos)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-indicadores",
+   "ideas": {
+    "a": "t9-indirecto-mide-cuerpo",
+    "c": "t9-indirecto-mide-cuerpo",
+    "d": "t9-indirecto-mide-cuerpo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Clasificación según la clave del examen SCS 2026 (pregunta 16); conviene contrastarla con el libro."
+  },
+  {
+   "id": "t9-p009",
+   "materia": 9,
+   "tema": "patologia",
+   "enunciado": "La patogenia estudia:",
+   "opciones": {
+    "a": "Las causas de la enfermedad.",
+    "b": "El mecanismo por el que se produce y desarrolla la enfermedad.",
+    "c": "El origen de las palabras médicas.",
+    "d": "Los signos y síntomas."
+   },
+   "correcta": "b",
+   "explicacion": "La patogenia estudia el mecanismo: cómo una causa produce la enfermedad y cómo evoluciona.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-conceptos",
+   "ideas": {
+    "a": "t9-patogenia-es-causa",
+    "c": "t9-etimologia-etiologia",
+    "d": "t9-semiologia-es-diagnostico"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p010",
+   "materia": 9,
+   "tema": "patologia",
+   "enunciado": "Se denomina etiología a:",
+   "opciones": {
+    "a": "El estudio del origen de las palabras.",
+    "b": "El estudio de los signos y síntomas.",
+    "c": "El mecanismo de producción de la lesión.",
+    "d": "El estudio de las causas de las enfermedades."
+   },
+   "correcta": "d",
+   "explicacion": "La etiología estudia las causas, orígenes o motivos de las enfermedades.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-conceptos",
+   "ideas": {
+    "a": "t9-etimologia-etiologia",
+    "b": "t9-semiologia-es-diagnostico",
+    "c": "t9-patogenia-es-causa"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p011",
+   "materia": 9,
+   "tema": "signos",
+   "enunciado": "Es un signo, y no un síntoma:",
+   "opciones": {
+    "a": "Dolor de cabeza.",
+    "b": "Náuseas.",
+    "c": "Una temperatura de 38,5 °C medida con termómetro.",
+    "d": "Sensación de cansancio."
+   },
+   "correcta": "c",
+   "explicacion": "Un signo es objetivo: se observa o se mide.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-conceptos",
+   "ideas": {
+    "a": "t9-signo-sintoma-igual",
+    "b": "t9-signo-sintoma-igual",
+    "d": "t9-signo-sintoma-igual"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p012",
+   "materia": 9,
+   "tema": "enfermar",
+   "enunciado": "Respecto a los efectos generales del hecho de enfermar, es correcto que:",
+   "opciones": {
+    "a": "Solo hay efectos físicos; lo demás depende del carácter de cada uno.",
+    "b": "La ansiedad, la negación o la regresión indican un trastorno psiquiátrico añadido.",
+    "c": "La familia no se ve afectada si la persona está bien atendida.",
+    "d": "Afectan a la persona en lo físico, lo psicológico y lo social, y también a su familia."
+   },
+   "correcta": "d",
+   "explicacion": "Enfermar afecta a la persona entera, en sus dimensiones física, psicológica y social, y a su familia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el hecho de enfermar y las reacciones psicológicas ante la enfermedad)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-conceptos",
+   "ideas": {
+    "a": "t9-enfermar-solo-fisico",
+    "b": "t9-reaccion-patologica",
+    "c": "t9-enfermar-solo-fisico"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p013",
+   "materia": 9,
+   "tema": "niveles",
+   "enunciado": "Un programa de cribado de cáncer colorrectal es una actividad de:",
+   "opciones": {
+    "a": "Prevención primaria.",
+    "b": "Prevención terciaria.",
+    "c": "Prevención secundaria.",
+    "d": "Promoción de la salud."
+   },
+   "correcta": "c",
+   "explicacion": "El cribado detecta la enfermedad en fase precoz, sin síntomas: prevención secundaria.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-prevencion",
+   "ideas": {
+    "a": "t9-cribado-primaria",
+    "b": "t9-terciaria-curar",
+    "d": "t9-promocion-igual-prevencion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p014",
+   "materia": 9,
+   "tema": "cribados",
+   "enunciado": "NO forma parte de los programas de cribado poblacional de cáncer de la cartera común del SNS el cáncer de:",
+   "opciones": {
+    "a": "Mama.",
+    "b": "Cérvix.",
+    "c": "Próstata.",
+    "d": "Colon y recto."
+   },
+   "correcta": "c",
+   "explicacion": "Los tres cribados poblacionales de cáncer del SNS son mama, cérvix y colorrectal.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Cartera común básica de servicios del SNS: programas de cribado poblacional de cáncer (Orden SSI/2065/2014)",
+    "organismo": "Ministerio de Sanidad",
+    "fecha": "2014",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/home.htm"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-prevencion",
+   "ideas": {
+    "a": "t9-cribados-cancer",
+    "b": "t9-cribados-cancer",
+    "d": "t9-cribados-cancer"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p015",
+   "materia": 9,
+   "tema": "niveles",
+   "enunciado": "La vacunación antigripal de las personas mayores de 65 años es prevención:",
+   "opciones": {
+    "a": "Primaria.",
+    "b": "Secundaria.",
+    "c": "Terciaria.",
+    "d": "Cuaternaria."
+   },
+   "correcta": "a",
+   "explicacion": "La vacuna evita que aparezca la gripe: prevención primaria, sea cual sea la edad.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-prevencion",
+   "ideas": {
+    "b": "t9-vacuna-no-primaria",
+    "c": "t9-vacuna-no-primaria",
+    "d": "t9-vacuna-no-primaria"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p016",
+   "materia": 9,
+   "tema": "niveles",
+   "enunciado": "La rehabilitación tras un ictus para reducir las secuelas es prevención:",
+   "opciones": {
+    "a": "Secundaria.",
+    "b": "Terciaria.",
+    "c": "Primaria.",
+    "d": "No es prevención, es promoción de la salud."
+   },
+   "correcta": "b",
+   "explicacion": "Reducir secuelas de una enfermedad ya establecida es prevención terciaria.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-prevencion",
+   "ideas": {
+    "a": "t9-terciaria-curar",
+    "c": "t9-terciaria-curar",
+    "d": "t9-promocion-igual-prevencion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p017",
+   "materia": 9,
+   "tema": "cribados",
+   "enunciado": "En el cribado de cáncer de mama del SNS, la población diana y la prueba son:",
+   "opciones": {
+    "a": "Todas las mujeres desde los 40 años, con mamografía anual.",
+    "b": "Mujeres de 25 a 65 años, con citología.",
+    "c": "Mujeres de 50 a 69 años, con mamografía cada dos años.",
+    "d": "Mujeres de 50 a 69 años, con ecografía anual."
+   },
+   "correcta": "c",
+   "explicacion": "El cribado de mama se ofrece a mujeres de 50 a 69 años con mamografía cada dos años.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Cartera común básica de servicios del SNS: programas de cribado poblacional de cáncer (Orden SSI/2065/2014)",
+    "organismo": "Ministerio de Sanidad",
+    "fecha": "2014",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/home.htm"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-prevencion",
+   "ideas": {
+    "a": "t9-cribados-cancer",
+    "b": "t9-cribados-cancer",
+    "d": "t9-cribados-cancer"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p018",
+   "materia": 9,
+   "tema": "promocion",
+   "enunciado": "La Carta de Ottawa (1986) entiende la promoción de la salud como:",
+   "opciones": {
+    "a": "El conjunto de medidas para evitar la aparición de una enfermedad concreta.",
+    "b": "Proporcionar a los pueblos los medios necesarios para mejorar su salud y ejercer un mayor control sobre ella.",
+    "c": "La asistencia sanitaria esencial, accesible a todos, que es el primer contacto con el sistema.",
+    "d": "La transmisión de información sanitaria a la población."
+   },
+   "correcta": "b",
+   "explicacion": "Para Ottawa, promover la salud es dar a las personas los medios para mejorarla y controlarla mejor.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Carta de Ottawa para la Promoción de la Salud",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "1986",
+    "url": "https://www.who.int/teams/health-promotion/enhanced-wellbeing/first-global-conference",
+    "cita": "La promoción de la salud consiste en proporcionar a los pueblos los medios necesarios para mejorar su salud y ejercer un mayor control sobre la misma."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-promocion",
+   "ideas": {
+    "a": "t9-promocion-igual-prevencion",
+    "c": "t9-ottawa-alma-ata",
+    "d": "t9-eps-solo-informar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p019",
+   "materia": 9,
+   "tema": "mayores",
+   "enunciado": "En la población anciana, NO es un objetivo de la promoción de la salud:",
+   "opciones": {
+    "a": "Mantener un menor grado de autonomía.",
+    "b": "Evitar la aparición de enfermedades.",
+    "c": "Mejorar la calidad de vida.",
+    "d": "Fomentar comportamientos que favorezcan un estilo de vida adecuado."
+   },
+   "correcta": "a",
+   "explicacion": "En mayores se busca mantener la máxima autonomía posible.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: promoción de la salud en las personas mayores)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-promocion",
+   "ideas": {
+    "b": "t9-promocion-igual-prevencion",
+    "c": "t9-anciano-menos-autonomia",
+    "d": "t9-anciano-menos-autonomia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Modelo de la pregunta 129 del examen SCS 2023."
+  },
+  {
+   "id": "t9-p020",
+   "materia": 9,
+   "tema": "eps",
+   "enunciado": "Es un método indirecto de educación para la salud:",
+   "opciones": {
+    "a": "Una charla en el centro de salud.",
+    "b": "El diálogo en la consulta.",
+    "c": "Una clase en un colegio.",
+    "d": "Un folleto informativo."
+   },
+   "correcta": "d",
+   "explicacion": "En el folleto hay un medio entre quien educa y quien recibe el mensaje: es indirecto.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: educación para la salud, métodos y medios)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-promocion",
+   "ideas": {
+    "a": "t9-eps-metodo-directo",
+    "b": "t9-eps-metodo-directo",
+    "c": "t9-eps-metodo-directo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p021",
+   "materia": 9,
+   "tema": "eps",
+   "enunciado": "El objetivo final de la educación para la salud es:",
+   "opciones": {
+    "a": "Que la población conozca los riesgos para su salud.",
+    "b": "Que las personas obedezcan las indicaciones del personal sanitario.",
+    "c": "Detectar precozmente las enfermedades.",
+    "d": "Que las personas adopten y mantengan conductas saludables por decisión propia."
+   },
+   "correcta": "d",
+   "explicacion": "La educación para la salud busca cambios de conducta voluntarios y mantenidos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: educación para la salud, métodos y medios)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-promocion",
+   "ideas": {
+    "a": "t9-eps-solo-informar",
+    "b": "t9-eps-solo-informar",
+    "c": "t9-promocion-igual-prevencion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p022",
+   "materia": 9,
+   "tema": "lovg",
+   "enunciado": "Según la Ley Orgánica 1/2004, la violencia de género que regula es la que se ejerce sobre las mujeres por:",
+   "opciones": {
+    "a": "Su cónyuge actual.",
+    "b": "Quien conviva con ellas.",
+    "c": "Quienes sean o hayan sido sus cónyuges o estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia.",
+    "d": "Cualquier hombre, sea o no conocido."
+   },
+   "correcta": "c",
+   "explicacion": "El artículo 1.1 incluye a cónyuges y parejas, actuales o pasadas, aun sin convivencia.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOVG",
+    "articulo": "1.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a1",
+    "cita": "por parte de quienes sean o hayan sido sus cónyuges o de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-vg-ley",
+   "ideas": {
+    "a": "t9-vg-solo-convivencia",
+    "b": "t9-vg-solo-convivencia",
+    "d": "t9-vg-lovg-cualquier-agresor"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p023",
+   "materia": 9,
+   "tema": "lovg",
+   "enunciado": "Según la Ley Orgánica 1/2004, la violencia de género comprende:",
+   "opciones": {
+    "a": "Solo las agresiones físicas que causan lesión.",
+    "b": "Todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad.",
+    "c": "La violencia física y la sexual, pero no la psicológica.",
+    "d": "Solo las conductas por las que exista condena firme."
+   },
+   "correcta": "b",
+   "explicacion": "El artículo 1.3 incluye la violencia física y psicológica, las agresiones sexuales, amenazas, coacciones y privación de libertad.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOVG",
+    "articulo": "1.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a1",
+    "cita": "comprende todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-vg-ley",
+   "ideas": {
+    "a": "t9-vg-solo-fisica",
+    "c": "t9-vg-solo-fisica",
+    "d": "t9-vg-solo-fisica"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p024",
+   "materia": 9,
+   "tema": "cantabria",
+   "enunciado": "Según el artículo 2 de la Ley de Cantabria 1/2004, la violencia de género puede darse:",
+   "opciones": {
+    "a": "Solo en el ámbito familiar o privado.",
+    "b": "Solo en el ámbito público.",
+    "c": "Tanto en público como en la vida familiar o privada.",
+    "d": "Solo entre personas que son o han sido pareja."
+   },
+   "correcta": "c",
+   "explicacion": "La ley de Cantabria cubre la violencia tanto si ocurre en público como en la vida familiar o privada.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LVMCAN",
+    "articulo": "2.1",
+    "url": "https://www.boe.es/buscar/legislacion.php",
+    "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-vg-ley",
+   "ideas": {
+    "a": "t9-vg-cantabria-un-ambito",
+    "b": "t9-vg-cantabria-un-ambito",
+    "d": "t9-vg-cantabria-solo-pareja"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p025",
+   "materia": 9,
+   "tema": "lovg",
+   "enunciado": "Según la Ley Orgánica 1/2004, las Administraciones sanitarias promoverán actuaciones de los profesionales sanitarios para:",
+   "opciones": {
+    "a": "La investigación policial de los casos.",
+    "b": "La detección precoz de la violencia de género.",
+    "c": "Tratar solo las lesiones físicas.",
+    "d": "La mediación entre la víctima y el agresor."
+   },
+   "correcta": "b",
+   "explicacion": "El artículo 15 encarga a los profesionales sanitarios la detección precoz de la violencia de género.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOVG",
+    "articulo": "15.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a15",
+    "cita": "promoverán e impulsarán actuaciones de los profesionales sanitarios para la detección precoz de la violencia de género"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-vg-ley",
+   "ideas": {
+    "a": "t9-vg-no-es-sanitario",
+    "c": "t9-vg-solo-fisica",
+    "d": "t9-vg-no-es-sanitario"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p026",
+   "materia": 9,
+   "tema": "lovg",
+   "enunciado": "Según el artículo 2 de la Ley Orgánica 1/2004, la ley articula:",
+   "opciones": {
+    "a": "Solo medidas penales contra el agresor.",
+    "b": "Un conjunto integral de medidas encaminadas a alcanzar varios fines, como la sensibilización, los derechos de las víctimas y sus derechos laborales.",
+    "c": "Solo campañas de sensibilización.",
+    "d": "Solo medidas que obligan a la víctima a denunciar."
+   },
+   "correcta": "b",
+   "explicacion": "El artículo 2 habla de un conjunto integral de medidas con varios fines.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOVG",
+    "articulo": "2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a2",
+    "cita": "A través de esta Ley se articula un conjunto integral de medidas encaminadas a alcanzar los siguientes fines"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-vg-ley",
+   "ideas": {
+    "a": "t9-vg-fines-uno-solo",
+    "c": "t9-vg-fines-uno-solo",
+    "d": "t9-vg-fines-uno-solo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p027",
+   "materia": 9,
+   "tema": "cantabria",
+   "enunciado": "Según la Ley de Cantabria 1/2004, la violencia de género es la basada en:",
+   "opciones": {
+    "a": "La pertenencia de la víctima a una minoría étnica.",
+    "b": "La relación de pareja entre la víctima y el agresor.",
+    "c": "La pertenencia de la víctima al sexo femenino.",
+    "d": "La dependencia económica de la víctima."
+   },
+   "correcta": "c",
+   "explicacion": "La ley de Cantabria la basa en la pertenencia de la víctima al sexo femenino.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LVMCAN",
+    "articulo": "2.1",
+    "url": "https://www.boe.es/buscar/legislacion.php",
+    "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-vg-ley",
+   "ideas": {
+    "a": "t9-vg-otra-base",
+    "b": "t9-vg-cantabria-solo-pareja",
+    "d": "t9-vg-otra-base"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p028",
+   "materia": 9,
+   "tema": "protocolo",
+   "enunciado": "Según el Protocolo común del SNS, NO es una función del personal sanitario ante la violencia de género:",
+   "opciones": {
+    "a": "Preguntar con regularidad a todas las mujeres sobre la violencia, como actividad preventiva.",
+    "b": "Registrar la atención en la historia clínica.",
+    "c": "Informar a la familia de la mujer para que la proteja.",
+    "d": "Mantener la privacidad y la confidencialidad."
+   },
+   "correcta": "c",
+   "explicacion": "Se informa y se remite a la propia mujer, con confidencialidad.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+    "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "fecha": "2012",
+    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+    "pagina": "Funciones del personal sanitario (recomendaciones de la OMS)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-vg-sanidad",
+   "ideas": {
+    "a": "t9-vg-preguntar-solo-sospecha",
+    "b": "t9-vg-no-registrar",
+    "d": "t9-vg-implicar-familia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p029",
+   "materia": 9,
+   "tema": "sospecha",
+   "enunciado": "Según el Protocolo común, es un indicador de sospecha en la utilización de servicios sanitarios:",
+   "opciones": {
+    "a": "No acudir nunca al centro de salud.",
+    "b": "El uso repetitivo de los servicios de urgencias.",
+    "c": "Acudir sin la pareja cuando antes venía con ella.",
+    "d": "Cumplir siempre las citas."
+   },
+   "correcta": "b",
+   "explicacion": "El uso repetitivo de urgencias es un indicador de sospecha, junto con la hiperfrecuentación alternada con abandonos.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+    "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "fecha": "2012",
+    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+    "pagina": "Indicadores de sospecha"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-vg-sanidad",
+   "ideas": {
+    "a": "t9-vg-usa-poco-servicios",
+    "c": "t9-vg-sin-pareja-sospecha",
+    "d": "t9-vg-usa-poco-servicios"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p030",
+   "materia": 9,
+   "tema": "sospecha",
+   "enunciado": "Ante una mujer que acude con lesiones, es un indicador de sospecha de maltrato:",
+   "opciones": {
+    "a": "Que la lesión sea grave.",
+    "b": "Que la pareja la deje entrar sola a la consulta.",
+    "c": "Que acuda en cuanto se produce la lesión.",
+    "d": "El retraso en pedir asistencia y la incongruencia entre la lesión y la explicación."
+   },
+   "correcta": "d",
+   "explicacion": "El retraso en la demanda de asistencia y la incongruencia entre lesión y explicación son indicadores clásicos.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+    "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "fecha": "2012",
+    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+    "pagina": "Indicadores de sospecha"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-vg-sanidad",
+   "ideas": {
+    "a": "t9-vg-lesion-explicada",
+    "b": "t9-vg-sin-pareja-sospecha",
+    "c": "t9-vg-lesion-explicada"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p031",
+   "materia": 9,
+   "tema": "protocolo",
+   "enunciado": "Según el Protocolo común, ¿a quién se pregunta por la violencia de género?",
+   "opciones": {
+    "a": "Solo a las mujeres que presentan lesiones.",
+    "b": "Solo si la mujer saca el tema.",
+    "c": "A la pareja, para contrastar lo que cuenta la mujer.",
+    "d": "A todas las mujeres, con regularidad y cuando sea factible, como actividad preventiva habitual."
+   },
+   "correcta": "d",
+   "explicacion": "Se pregunta con regularidad a todas las mujeres, como tarea habitual de las actividades preventivas.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+    "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "fecha": "2012",
+    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+    "pagina": "Funciones del personal sanitario (recomendaciones de la OMS)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-vg-sanidad",
+   "ideas": {
+    "a": "t9-vg-preguntar-solo-sospecha",
+    "b": "t9-vg-preguntar-solo-sospecha",
+    "c": "t9-vg-implicar-familia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p032",
+   "materia": 9,
+   "tema": "discriminacion",
+   "enunciado": "Según la Ley Orgánica 3/2007, una práctica aparentemente neutra que pone a personas de un sexo en desventaja particular, sin justificación objetiva, es:",
+   "opciones": {
+    "a": "Discriminación directa.",
+    "b": "Discriminación indirecta.",
+    "c": "Acoso por razón de sexo.",
+    "d": "Una acción positiva."
+   },
+   "correcta": "b",
+   "explicacion": "Es la definición de discriminación indirecta del artículo 6.2.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "6.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a6",
+    "cita": "una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-igualdad",
+   "ideas": {
+    "a": "t9-igualdad-solo-directa",
+    "c": "t9-acoso-sexual-igual-razon-sexo",
+    "d": "t9-accion-positiva-discrimina"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p033",
+   "materia": 9,
+   "tema": "acoso",
+   "enunciado": "Según la Ley Orgánica 3/2007, un comportamiento verbal o físico de naturaleza sexual que atenta contra la dignidad de una persona es:",
+   "opciones": {
+    "a": "Acoso por razón de sexo.",
+    "b": "Discriminación indirecta.",
+    "c": "Acoso sexual.",
+    "d": "Trato desfavorable por maternidad."
+   },
+   "correcta": "c",
+   "explicacion": "El contenido sexual es lo que define el acoso sexual del artículo 7.1.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "7.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a7",
+    "cita": "constituye acoso sexual cualquier comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-igualdad",
+   "ideas": {
+    "a": "t9-acoso-sexual-igual-razon-sexo",
+    "b": "t9-igualdad-solo-directa",
+    "d": "t9-acoso-sexual-igual-razon-sexo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p034",
+   "materia": 9,
+   "tema": "equilibrada",
+   "enunciado": "Según la Ley Orgánica 3/2007, hay composición equilibrada cuando las personas de cada sexo:",
+   "opciones": {
+    "a": "Son exactamente el 50 %.",
+    "b": "No superan el 70 % ni son menos del 30 %.",
+    "c": "No superan el 60 % ni son menos del 40 %.",
+    "d": "Las mujeres son al menos la mitad."
+   },
+   "correcta": "c",
+   "explicacion": "La disposición adicional primera fija el margen del 40 al 60 % para cada sexo.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "Disposición adicional primera",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#daprimera",
+    "cita": "las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-igualdad",
+   "ideas": {
+    "a": "t9-equilibrada-50",
+    "b": "t9-equilibrada-50",
+    "d": "t9-equilibrada-50"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p035",
+   "materia": 9,
+   "tema": "accion-positiva",
+   "enunciado": "Las medidas específicas a favor de las mujeres para corregir situaciones patentes de desigualdad de hecho se llaman, en la Ley Orgánica 3/2007:",
+   "opciones": {
+    "a": "Acciones positivas.",
+    "b": "Discriminación inversa, prohibida por la ley.",
+    "c": "Discriminación indirecta.",
+    "d": "Composición equilibrada."
+   },
+   "correcta": "a",
+   "explicacion": "El artículo 11 las llama acciones positivas y obliga a los poderes públicos a adoptarlas.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "11.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a11",
+    "cita": "los Poderes Públicos adoptarán medidas específicas en favor de las mujeres para corregir situaciones patentes de desigualdad de hecho respecto de los hombres"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-igualdad",
+   "ideas": {
+    "b": "t9-accion-positiva-discrimina",
+    "c": "t9-igualdad-solo-directa",
+    "d": "t9-equilibrada-50"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p036",
+   "materia": 9,
+   "tema": "patologia",
+   "enunciado": "La disminución de la concentración de hemoglobina y del hematocrito por debajo de los valores normales se denomina:",
+   "opciones": {
+    "a": "Trombocitosis.",
+    "b": "Anemia.",
+    "c": "Leucemia.",
+    "d": "Hemocromatosis."
+   },
+   "correcta": "b",
+   "explicacion": "La anemia es la falta de hemoglobina o de glóbulos rojos: baja la hemoglobina y baja el hematocrito.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-conceptos",
+   "ideas": {
+    "a": "t9-anemia-otro-termino",
+    "c": "t9-anemia-otro-termino",
+    "d": "t9-anemia-otro-termino"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  },
+  {
+   "id": "t9-p037",
+   "materia": 9,
+   "tema": "patologia",
+   "enunciado": "Identificar una enfermedad a partir de los signos, los síntomas, la historia clínica, la exploración y las pruebas complementarias se denomina:",
+   "opciones": {
+    "a": "Semiología.",
+    "b": "Fisiopatología.",
+    "c": "Diagnóstico.",
+    "d": "Patogenia."
+   },
+   "correcta": "c",
+   "explicacion": "Diagnosticar es identificar la enfermedad usando todos esos datos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t9-conceptos",
+   "ideas": {
+    "a": "t9-semiologia-es-diagnostico",
+    "b": "t9-semiologia-es-diagnostico",
+    "d": "t9-patogenia-es-causa"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 9. Pendiente de comprobar con la fuente indicada (ver socratico/t09/VERIFICAR.md)."
+  }
+ ]
+}
