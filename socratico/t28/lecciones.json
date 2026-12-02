@@ -1,0 +1,290 @@
+{
+ "lecciones": [
+  {
+   "id": "t28-p001",
+   "huella": null,
+   "porque": "Cantabria tiene cuatro áreas sanitarias: I Santander, II Laredo, III Reinosa y IV Torrelavega. Por eso el Plan de Salud Mental habla de «Áreas IV-III Torrelavega-Reinosa».",
+   "descartes": {
+    "b": "Torrelavega es la segunda ciudad, pero es el Área IV, no la II.",
+    "c": "Reinosa es la III y Laredo la II.",
+    "d": "Santander es siempre el Área I."
+   },
+   "truco": "San-La-Rei-To, del I al IV."
+  },
+  {
+   "id": "t28-p002",
+   "huella": null,
+   "porque": "El Plan sitúa en el Área I, Santander, los tres recursos especializados para el trastorno mental grave: Valdecilla, Liencres y Padre Menni.",
+   "descartes": {
+    "b": "Laredo aparece en la lista como área, sin esos centros.",
+    "c": "Torrelavega-Reinosa aparece también sin esos centros.",
+    "d": "No están repartidos: los dos están en el Área I."
+   },
+   "truco": "Los tres nombres propios, en Santander."
+  },
+  {
+   "id": "t28-p003",
+   "huella": null,
+   "porque": "La Atención Temprana es un programa específico infanto-juvenil del Plan dirigido a la población de 0 a 6 años, para prevenir y detectar de forma precoz alteraciones del desarrollo.",
+   "descartes": {
+    "b": "La conducta suicida tiene su propio programa (CARS); Atención Temprana es de 0 a 6 años.",
+    "c": "«Temprana» se refiere a la edad, no a un primer episodio en adultos.",
+    "d": "Los trastornos de la personalidad no son el objeto de la Atención Temprana."
+   },
+   "truco": "Temprana = 0 a 6 años."
+  },
+  {
+   "id": "t28-p004",
+   "huella": null,
+   "porque": "En Torrelavega y Reinosa la atención ambulatoria de los TCA la hace un equipo específico con formación en TCA y con diferenciación por grupos de edad.",
+   "descartes": {
+    "b": "Sí hay diferenciación por grupos de edad.",
+    "c": "Estas áreas tienen su propio equipo específico.",
+    "d": "No es un equipo general: tiene formación específica en TCA."
+   },
+   "truco": "Torrelavega-Reinosa: específico y por edades."
+  },
+  {
+   "id": "t28-p005",
+   "huella": null,
+   "porque": "La Estrategia de Salud Mental del SNS 2022-2026 sigue el modelo comunitario: atención cercana, centrada en la persona y sus derechos y orientada a la recuperación.",
+   "descartes": {
+    "b": "La hospitalización es un recurso más, cuando hace falta, no el eje.",
+    "c": "La atención primaria es la puerta de entrada y forma parte de la red.",
+    "d": "Recuperación es más que quitar síntomas: autonomía, vida social y proyecto propio."
+   },
+   "truco": "Estrategia actual: comunidad y recuperación."
+  },
+  {
+   "id": "t28-p006",
+   "huella": null,
+   "porque": "La claustrofobia es el miedo a los espacios cerrados (ascensores, habitaciones pequeñas, túneles).",
+   "descartes": {
+    "b": "Eso es la agorafobia.",
+    "c": "Eso es la acrofobia.",
+    "d": "Eso es la dismorfofobia, que no es miedo a un lugar."
+   },
+   "truco": "Ágora, plaza abierta. Claustro, cerrado. Acro, alto."
+  },
+  {
+   "id": "t28-p007",
+   "huella": null,
+   "porque": "La compulsión es lo que se hace (lavarse, comprobar, contar) para neutralizar la ansiedad de la obsesión.",
+   "descartes": {
+    "b": "Eso es la obsesión: pensamiento, no acto.",
+    "c": "Eso es un delirio, propio de la psicosis. En el TOC la persona suele reconocer que sus obsesiones son excesivas.",
+    "d": "Es un ejemplo de obsesión. La compulsión sería volver a comprobarlo una y otra vez."
+   },
+   "truco": "Obsesión, pienso. Compulsión, hago."
+  },
+  {
+   "id": "t28-p008",
+   "huella": null,
+   "porque": "La distimia es una depresión crónica y más leve: ánimo bajo casi todos los días durante al menos dos años en adultos.",
+   "descartes": {
+    "b": "Es al revés: es menos intensa y mucho más duradera.",
+    "c": "Las fases de euforia son del trastorno bipolar.",
+    "d": "Perder el contacto con la realidad es propio de la psicosis, no de la distimia."
+   },
+   "truco": "Distimia: poca tristeza, mucho tiempo."
+  },
+  {
+   "id": "t28-p009",
+   "huella": null,
+   "porque": "La bulimia nerviosa se define por atracones con pérdida de control seguidos de conductas compensatorias (vómitos, laxantes, ayuno, ejercicio). El peso suele estar cerca de lo normal.",
+   "descartes": {
+    "b": "Peso muy bajo, restricción y amenorrea describen la anorexia nerviosa.",
+    "c": "Eso es la ortorexia.",
+    "d": "Eso es la vigorexia."
+   },
+   "truco": "Anorexia restringe; bulimia atraca y compensa."
+  },
+  {
+   "id": "t28-p010",
+   "huella": null,
+   "porque": "La anorexia nerviosa cursa con restricción, miedo intenso a ganar peso y una imagen corporal distorsionada. En mujeres, habitualmente amenorrea.",
+   "descartes": {
+    "b": "Los atracones con peso normal describen la bulimia.",
+    "c": "No falta el hambre: hay miedo a engordar y la persona suele negar su delgadez.",
+    "d": "Eso describe la ortorexia, sin el miedo a engordar de la anorexia."
+   },
+   "truco": "No es que no quiera comer: es que teme engordar."
+  },
+  {
+   "id": "t28-p011",
+   "huella": null,
+   "porque": "Percibir algo que no existe es una alucinación. Las auditivas son las más típicas de la esquizofrenia.",
+   "descartes": {
+    "b": "En la ilusión hay un estímulo real que se percibe deformado.",
+    "c": "El delirio es una creencia falsa, del pensamiento, no de la percepción.",
+    "d": "La obsesión es un pensamiento propio que la persona reconoce como suyo; no oye voces."
+   },
+   "truco": "Alucinación, sin nada. Ilusión, algo real deformado."
+  },
+  {
+   "id": "t28-p012",
+   "huella": null,
+   "porque": "Los síntomas negativos son los que restan: aplanamiento afectivo, abulia, alogia, anhedonia, aislamiento.",
+   "descartes": {
+    "b": "Son síntomas positivos: se añaden a la experiencia normal.",
+    "c": "También son positivos.",
+    "d": "«Negativo» no significa emoción negativa: significa falta de una función normal."
+   },
+   "truco": "Positivo suma, negativo resta."
+  },
+  {
+   "id": "t28-p013",
+   "huella": null,
+   "porque": "La salud mental depende de factores biológicos, psicológicos y sociales que actúan juntos.",
+   "descartes": {
+    "b": "El paro, la pobreza y el aislamiento son factores sociales de riesgo.",
+    "c": "La patología somática, sobre todo crónica, se relaciona con más trastornos mentales.",
+    "d": "La depresión y la ansiedad son más frecuentes en mujeres."
+   },
+   "truco": "Bio, psico y social."
+  },
+  {
+   "id": "t28-p014",
+   "huella": null,
+   "porque": "El género es un factor relacionado con los trastornos mentales: la depresión y la ansiedad se diagnostican con más frecuencia en mujeres.",
+   "descartes": {
+    "b": "Sí guarda relación: cambia la frecuencia y el tipo de trastorno.",
+    "c": "Es al revés.",
+    "d": "Influye en los TCA, pero también en la depresión, la ansiedad y las adicciones."
+   },
+   "truco": "El género toca lo biológico y lo social."
+  },
+  {
+   "id": "t28-p015",
+   "huella": null,
+   "porque": "La peligrosidad es el estigma más extendido. La mayoría no son violentas y sufren más violencia de la que ejercen.",
+   "descartes": {
+    "b": "Es el estigma de la peligrosidad, que no se corresponde con la realidad.",
+    "c": "El modelo actual es comunitario: la persona vive en su entorno con apoyos.",
+    "d": "Influyen la salud física y el entorno: modelo biopsicosocial."
+   },
+   "truco": "Más víctimas que agresores."
+  },
+  {
+   "id": "t28-p016",
+   "huella": null,
+   "porque": "El hospital de día es hospitalización parcial: tratamiento intensivo de día y el paciente duerme en su casa.",
+   "descartes": {
+    "b": "El ingreso día y noche es la unidad de hospitalización de agudos.",
+    "c": "No es residencial: el paciente vive en su casa.",
+    "d": "Las urgencias 24 horas se atienden en urgencias del hospital, no en el hospital de día."
+   },
+   "truco": "Hospital de día: de noche, en casa."
+  },
+  {
+   "id": "t28-p017",
+   "huella": null,
+   "porque": "La comunidad terapéutica ofrece un tratamiento intensivo de estancia más larga (meses), en el que convivir, compartir normas y participar es parte de la terapia.",
+   "descartes": {
+    "b": "Eso es la unidad de hospitalización de agudos.",
+    "c": "Las urgencias se atienden en el hospital.",
+    "d": "No es para vivir de forma indefinida: el modelo actual evita la institucionalización."
+   },
+   "truco": "Agudos, días. Comunidad, meses y convivencia."
+  },
+  {
+   "id": "t28-p018",
+   "huella": null,
+   "porque": "La rehabilitación psicosocial busca la autonomía y la integración en la comunidad de personas con TMG ya estabilizadas.",
+   "descartes": {
+    "b": "La crisis aguda se trata en otros dispositivos, como la unidad de agudos.",
+    "c": "No sustituye la medicación: la complementa.",
+    "d": "Busca lo contrario: vivir en la comunidad, no ingresado."
+   },
+   "truco": "Rehabilitar es volver a vivir en la comunidad."
+  },
+  {
+   "id": "t28-p019",
+   "huella": null,
+   "porque": "La visita domiciliaria forma parte de la atención comunitaria: se valora al paciente en su entorno, se apoya a la familia y se mantiene el seguimiento.",
+   "descartes": {
+    "b": "No es solo para urgencias: forma parte del seguimiento programado.",
+    "c": "El TCAE no ajusta la medicación: observa y comunica.",
+    "d": "Forma parte del plan de cuidados del equipo."
+   },
+   "truco": "A casa se va a seguir y a apoyar."
+  },
+  {
+   "id": "t28-p020",
+   "huella": null,
+   "porque": "Ante un delirio se escucha, se acoge la emoción sin confirmar ni discutir el contenido y se comunica a enfermería.",
+   "descartes": {
+    "b": "Darle la razón refuerza el delirio.",
+    "c": "El delirio no cede a los argumentos y discutir puede agitarle.",
+    "d": "El TCAE no cambia la dieta por su cuenta: lo comunica."
+   },
+   "truco": "Al delirio no se le da la razón ni se le discute."
+  },
+  {
+   "id": "t28-p021",
+   "huella": null,
+   "porque": "Cualquier comentario sobre la muerte o el suicidio se toma en serio: se acompaña al paciente y se comunica enseguida a enfermería.",
+   "descartes": {
+    "b": "Hablar del suicidio con respeto no lo induce; callar deja el riesgo sin valorar.",
+    "c": "Las frases de ánimo quitan importancia a lo que siente y no protegen.",
+    "d": "Es un mito: muchas personas que se suicidan lo habían comunicado antes."
+   },
+   "truco": "Se pregunta, se acompaña y se avisa."
+  },
+  {
+   "id": "t28-p022",
+   "huella": null,
+   "porque": "Se empieza por lo menos invasivo: contención verbal y ambiental. La farmacológica y la mecánica vienen después y la mecánica es el último recurso.",
+   "descartes": {
+    "b": "La contención mecánica es el último recurso, por indicación facultativa.",
+    "c": "Levantar la voz aumenta la tensión.",
+    "d": "El TCAE no administra tranquilizantes por su cuenta: la medicación es prescrita."
+   },
+   "truco": "Palabra, fármaco y, al final, sujeción."
+  },
+  {
+   "id": "t28-p023",
+   "huella": null,
+   "porque": "Con un paciente deprimido se proponen actividades sencillas sin forzar, se le escucha y se cuidan comida, higiene y sueño, comunicando cualquier comentario sobre la muerte.",
+   "descartes": {
+    "b": "La depresión no se vence con voluntad; esas frases aumentan la culpa.",
+    "c": "Preguntar cómo se siente no empeora la tristeza y ayuda a detectar el riesgo.",
+    "d": "Los reproches aumentan la culpa y el aislamiento."
+   },
+   "truco": "Menos «anímate» y más acompañar."
+  },
+  {
+   "id": "t28-p024",
+   "huella": null,
+   "porque": "El TCAE apoya la valoración: observa, registra según el protocolo y comunica a enfermería.",
+   "descartes": {
+    "b": "La dieta no la cambia el TCAE por su cuenta.",
+    "c": "Los cambios en sueño y apetito pueden avisar de un empeoramiento.",
+    "d": "Lo que observa el TCAE es información para la valoración de enfermería."
+   },
+   "truco": "Observo, anoto y aviso."
+  },
+  {
+   "id": "t28-p025",
+   "huella": null,
+   "porque": "Se enseña a reconocer las señales de alarma (insomnio, aislamiento, abandono del tratamiento, irritabilidad) para consultar antes de la crisis.",
+   "descartes": {
+    "b": "Abandonar la medicación es una causa principal de recaída.",
+    "c": "La sobreprotección se asocia a más recaídas y resta autonomía.",
+    "d": "La mayoría de las recaídas van precedidas de señales."
+   },
+   "truco": "La recaída avisa: sueño, aislamiento, pastillas."
+  },
+  {
+   "id": "t28-p026",
+   "huella": null,
+   "porque": "El TCAE refuerza la adherencia y comunica a enfermería; la retirada de un tratamiento la decide el médico.",
+   "descartes": {
+    "b": "Estar bien suele ser efecto del tratamiento; dejarlo de golpe favorece la recaída.",
+    "c": "El TCAE no retira medicación por su cuenta.",
+    "d": "Lo que dice el paciente es información que el equipo necesita."
+   },
+   "truco": "Estar bien no es estar curado."
+  }
+ ]
+}

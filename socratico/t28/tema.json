@@ -1,0 +1,1915 @@
+{
+ "version": 1,
+ "tema": 28,
+ "titulo": "Atención al paciente de salud mental",
+ "temario": "Tema 28. Atención y cuidados al paciente de salud mental en los diferentes dispositivos de atención: hospitalización en unidades de agudos, comunidad terapéutica y hospital de día. En el ámbito de atención primaria, rehabilitación psicosocial, atención comunitaria, y visita domiciliaria. Actividades de apoyo a la valoración y educación para la salud del paciente y su familia.",
+ "normas": {},
+ "comprobado_el": "2026-12-02",
+ "tono": "Socrático y pedagógico: tú, frases cortas, sin elogios de relleno. Cada paso pregunta en vez de afirmar; si se falla, da una pista que es otra pregunta y deja intentarlo otra vez; al cerrar, explica el porqué. Reconoce que el error es razonable antes de corregirlo.",
+ "subdestrezas": [
+  {
+   "id": "t28-plan-cantabria",
+   "nombre": "Plan de Salud Mental de Cantabria y estrategias",
+   "objetivo": "Situar los recursos para el trastorno mental grave por áreas sanitarias, la atención a los TCA y los programas infanto-juveniles del Plan de Salud Mental de Cantabria 2022-2026, y el enfoque comunitario de la Estrategia del SNS.",
+   "articulos": [
+    "Plan de Salud Mental de Cantabria 2022-2026",
+    "Estrategia de Salud Mental del SNS 2022-2026"
+   ]
+  },
+  {
+   "id": "t28-ansiedad-animo",
+   "nombre": "Trastornos de ansiedad y del estado de ánimo",
+   "objetivo": "Reconocer las fobias por su nombre, distinguir obsesión de compulsión, neurosis de psicosis y la distimia de la depresión mayor y del trastorno bipolar.",
+   "articulos": [
+    "Fobias",
+    "TOC",
+    "Distimia",
+    "Trastorno bipolar"
+   ]
+  },
+  {
+   "id": "t28-psicosis-tca",
+   "nombre": "Psicosis y trastornos de la conducta alimentaria",
+   "objetivo": "Distinguir anorexia de bulimia, reconocer alucinación, ilusión y delirio, y separar síntomas positivos y negativos de la esquizofrenia.",
+   "articulos": [
+    "Anorexia y bulimia nerviosas",
+    "Esquizofrenia"
+   ]
+  },
+  {
+   "id": "t28-factores",
+   "nombre": "Factores relacionados con los trastornos mentales",
+   "objetivo": "Decir qué factores biológicos, psicológicos y sociales se relacionan con la aparición de trastornos mentales y desmontar el estigma de la peligrosidad.",
+   "articulos": [
+    "Modelo biopsicosocial",
+    "Estigma"
+   ]
+  },
+  {
+   "id": "t28-dispositivos",
+   "nombre": "Dispositivos de atención",
+   "objetivo": "Saber para qué sirve cada dispositivo: unidad de agudos, hospital de día, comunidad terapéutica, atención primaria, rehabilitación psicosocial y visita domiciliaria.",
+   "articulos": [
+    "Ley General de Sanidad, art. 20",
+    "Red de salud mental"
+   ]
+  },
+  {
+   "id": "t28-cuidados-agudos",
+   "nombre": "Cuidados en la unidad de agudos",
+   "objetivo": "Actuar como TCAE ante un delirio, un comentario suicida, una agitación o un paciente deprimido, siempre en colaboración con enfermería.",
+   "articulos": [
+    "Comunicación",
+    "Conducta suicida",
+    "Agitación"
+   ]
+  },
+  {
+   "id": "t28-valoracion-eps",
+   "nombre": "Apoyo a la valoración y educación para la salud",
+   "objetivo": "Observar, registrar y comunicar lo que ve el TCAE, y saber qué se enseña al paciente y a la familia: adherencia, señales de recaída y clima familiar.",
+   "articulos": [
+    "Observación y registro",
+    "Psicoeducación familiar"
+   ]
+  }
+ ],
+ "diagnostico": [
+  "t28-p002",
+  "t28-p006",
+  "t28-p010",
+  "t28-p013",
+  "t28-p016",
+  "t28-p021",
+  "t28-p025"
+ ],
+ "ideas": [
+  {
+   "id": "t28-recursos-tmg-repartidos",
+   "subdestreza": "t28-plan-cantabria",
+   "creencia": "Cada área sanitaria tiene uno de los centros especializados para el trastorno mental grave: Valdecilla, Liencres y Padre Menni están repartidos por Cantabria.",
+   "por_que_tienta": "Parece lógico repartir los recursos por el territorio, y Liencres y Padre Menni suenan a sitios distintos de Santander.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿En qué municipio está el Hospital de Liencres?",
+     "opciones": [
+      "Piélagos, junto a Santander",
+      "Laredo",
+      "Reinosa"
+     ],
+     "correcta": 0,
+     "pista": "¿Está más cerca de la bahía de Santander o de la costa oriental?",
+     "tras": "Liencres está en Piélagos, al lado de Santander: es del Área I.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), recursos asistenciales para el trastorno mental grave. Coincide con la plantilla oficial de scs-2026-136"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Según el Plan de Salud Mental de Cantabria 2022-2026, Valdecilla, el Hospital de Liencres y el Centro Hospitalario Padre Menni son recursos para el trastorno mental grave del Área I, Santander.",
+     "correcta": true,
+     "pista": "Si Liencres es del Área I, ¿dónde queda Padre Menni, que está en Santander?",
+     "tras": "Los tres están en el Área I. Laredo y Torrelavega-Reinosa aparecen en la lista como áreas, sin esos centros.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), recursos asistenciales para el trastorno mental grave. Coincide con la plantilla oficial de scs-2026-136"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El Plan de Salud Mental de Cantabria 2022-2026 sitúa en el Área I, Santander, los tres recursos especializados para el trastorno mental grave: Hospital Universitario Marqués de Valdecilla, Hospital de Liencres y Centro Hospitalario Padre Menni. Las áreas II (Laredo) y III-IV (Torrelavega-Reinosa) figuran sin esos centros.",
+    "truco": "Los tres nombres propios, en Santander.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), recursos asistenciales para el trastorno mental grave. Coincide con la plantilla oficial de scs-2026-136"
+     },
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Ley de Cantabria 7/2002, de Ordenación Sanitaria, y mapa sanitario de Cantabria (Área I Santander, II Laredo, III Reinosa, IV Torrelavega)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-areas-numeracion",
+   "subdestreza": "t28-plan-cantabria",
+   "creencia": "Las áreas sanitarias de Cantabria se numeran por tamaño: Santander la I, Torrelavega la II, y después Laredo y Reinosa.",
+   "por_que_tienta": "Torrelavega es la segunda ciudad de Cantabria, así que parece que le toca el número II.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué número tiene el área de Laredo?",
+     "opciones": [
+      "II",
+      "III",
+      "IV"
+     ],
+     "correcta": 0,
+     "pista": "Las preguntas del Plan hablan de «Áreas IV-III Torrelavega-Reinosa». ¿Qué número queda libre?",
+     "tras": "Laredo es el Área II. Torrelavega y Reinosa son la IV y la III.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Ley de Cantabria 7/2002, de Ordenación Sanitaria, y mapa sanitario de Cantabria (Área I Santander, II Laredo, III Reinosa, IV Torrelavega)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "El Área III es Reinosa y el Área IV es {}.",
+     "opciones": [
+      "Torrelavega",
+      "Laredo",
+      "Santander"
+     ],
+     "correcta": 0,
+     "pista": "Si la I es Santander y la II Laredo, ¿qué ciudad grande falta?",
+     "tras": "Torrelavega es el Área IV, aunque sea la segunda ciudad por población.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Ley de Cantabria 7/2002, de Ordenación Sanitaria, y mapa sanitario de Cantabria (Área I Santander, II Laredo, III Reinosa, IV Torrelavega)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Cantabria tiene cuatro áreas sanitarias: I Santander, II Laredo, III Reinosa y IV Torrelavega. No van por tamaño. El Plan de Salud Mental agrupa a menudo Torrelavega y Reinosa («Áreas IV-III»).",
+    "truco": "Santander, Laredo, Reinosa, Torrelavega: «San-La-Rei-To», del I al IV.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Ley de Cantabria 7/2002, de Ordenación Sanitaria, y mapa sanitario de Cantabria (Área I Santander, II Laredo, III Reinosa, IV Torrelavega)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-tca-sin-edad",
+   "subdestreza": "t28-plan-cantabria",
+   "creencia": "En Torrelavega y Reinosa la atención ambulatoria a los TCA no diferencia por edades: el mismo equipo atiende igual a todos.",
+   "por_que_tienta": "Un equipo pequeño en un área pequeña parece que no podría separar por edades.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Según el Plan de Salud Mental de Cantabria, en Torrelavega y Reinosa los TCA los atiende de forma ambulatoria un equipo específico con formación en TCA.",
+     "correcta": true,
+     "pista": "¿Dice la plantilla «equipo específico» o «equipo general»?",
+     "tras": "Es un equipo específico, con formación en TCA.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), atención a los trastornos de la conducta alimentaria por áreas. Coincide con la plantilla oficial de scs-2026-137"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Y ese equipo distingue por grupos de edad?",
+     "opciones": [
+      "Sí, con diferenciación por grupos de edad",
+      "No, sin diferenciación por edad"
+     ],
+     "correcta": 0,
+     "pista": "Un TCA en una niña de 12 años y en una mujer de 30, ¿se abordan igual?",
+     "tras": "Sí: con diferenciación por grupos de edad. Es lo que da por bueno la plantilla de 2026.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), atención a los trastornos de la conducta alimentaria por áreas. Coincide con la plantilla oficial de scs-2026-137"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Según el Plan de Salud Mental de Cantabria 2022-2026, en las áreas de Torrelavega y Reinosa la atención ambulatoria de los TCA la hace un equipo específico de profesionales con formación en TCA, con diferenciación por grupos de edad.",
+    "truco": "Torrelavega-Reinosa: equipo específico y por edades.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), atención a los trastornos de la conducta alimentaria por áreas. Coincide con la plantilla oficial de scs-2026-137"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-tca-areas",
+   "subdestreza": "t28-plan-cantabria",
+   "creencia": "La atención específica a los TCA es cosa de Santander y Laredo; en Torrelavega y Reinosa la hace cualquier equipo general.",
+   "por_que_tienta": "Se suele pensar que lo especializado está en las áreas más grandes o en la capital.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿En qué áreas sitúa la plantilla oficial de 2026 el equipo ambulatorio específico de TCA con diferenciación por edades?",
+     "opciones": [
+      "Torrelavega y Reinosa",
+      "Santander y Laredo",
+      "Santander y Reinosa"
+     ],
+     "correcta": 0,
+     "pista": "Son las dos áreas que el Plan agrupa como «IV-III».",
+     "tras": "Torrelavega y Reinosa: las áreas que el Plan suele nombrar juntas.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), atención a los trastornos de la conducta alimentaria por áreas. Coincide con la plantilla oficial de scs-2026-137"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Que un área sea más pequeña significa que allí no hay un equipo específico de TCA.",
+     "correcta": false,
+     "pista": "¿Qué dice el Plan del equipo de Torrelavega-Reinosa: general o específico?",
+     "tras": "Falso: Torrelavega y Reinosa tienen equipo específico con formación en TCA.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), atención a los trastornos de la conducta alimentaria por áreas. Coincide con la plantilla oficial de scs-2026-137"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La pregunta de 2026 sobre TCA se centra en Torrelavega y Reinosa: allí la atención ambulatoria la hace un equipo específico con formación en TCA y por grupos de edad. No es un recurso solo de Santander ni de Laredo.",
+    "truco": "TCA: busca «Torrelavega y Reinosa» y «por edades».",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), atención a los trastornos de la conducta alimentaria por áreas. Coincide con la plantilla oficial de scs-2026-137"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-atencion-temprana-edad",
+   "subdestreza": "t28-plan-cantabria",
+   "creencia": "La Atención Temprana del Plan es la intervención precoz en adolescentes o en primeros episodios psicóticos.",
+   "por_que_tienta": "En salud mental se habla mucho de «intervención temprana» en la psicosis, y «temprana» suena a «cuanto antes», no a una edad.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿A qué población se dirige la Atención Temprana del Plan de Salud Mental de Cantabria?",
+     "opciones": [
+      "Población infantil de 0 a 6 años",
+      "Adolescentes de 12 a 18 años",
+      "Adultos con un primer episodio psicótico"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué se vigila en la Atención Temprana: el desarrollo del niño o los síntomas de un adulto?",
+     "tras": "De 0 a 6 años: es un programa infanto-juvenil.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), programas de salud mental infanto-juvenil. Coincide con la plantilla oficial de scs-2026-138"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Su finalidad es prevenir y detectar de forma precoz cualquier alteración en el {}.",
+     "opciones": [
+      "desarrollo",
+      "estado de ánimo",
+      "consumo de sustancias"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué cambia más deprisa entre los 0 y los 6 años?",
+     "tras": "El desarrollo: por eso la Atención Temprana trabaja con niños pequeños.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), programas de salud mental infanto-juvenil. Coincide con la plantilla oficial de scs-2026-138"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Según el Plan de Salud Mental de Cantabria 2022-2026, la Atención Temprana es un programa específico de salud mental infanto-juvenil para la población de 0 a 6 años. Su finalidad es prevenir y detectar de forma precoz cualquier alteración en el desarrollo.",
+    "truco": "Temprana = de 0 a 6 años, desarrollo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), programas de salud mental infanto-juvenil. Coincide con la plantilla oficial de scs-2026-138"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-programa-adultos-infantil",
+   "subdestreza": "t28-plan-cantabria",
+   "creencia": "Cualquier programa intensivo del Plan (trastornos de la personalidad, psicoterapia intensiva, conducta suicida) es también un programa específico infanto-juvenil.",
+   "por_que_tienta": "Los menores también tienen conducta suicida o problemas de personalidad, así que parece que esos programas son para ellos.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Un programa de trastornos de la personalidad para niños de 0 a 6 años tiene sentido clínico.",
+     "correcta": false,
+     "pista": "¿Se puede hablar de personalidad ya formada en un niño de 3 años?",
+     "tras": "Falso: la personalidad no está formada a esa edad. Esa opción mezcla un programa con una edad que no le corresponde.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), programas de salud mental infanto-juvenil. Coincide con la plantilla oficial de scs-2026-138"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "De los programas que mezcla la pregunta oficial de 2026, ¿cuál es el específico infanto-juvenil según la plantilla?",
+     "opciones": [
+      "Atención Temprana",
+      "Programa de alta resolución para la conducta suicida (CARS)",
+      "Psicoterapia ambulatoria intensiva"
+     ],
+     "correcta": 0,
+     "pista": "¿Cuál de los tres nombra una edad infantil en su definición?",
+     "tras": "Atención Temprana, de 0 a 6 años. Los otros no son los específicos infanto-juveniles en la plantilla.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), programas de salud mental infanto-juvenil. Coincide con la plantilla oficial de scs-2026-138"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "En la pregunta oficial de 2026 sobre salud mental infanto-juvenil, la respuesta es la Atención Temprana (0 a 6 años). Las otras opciones toman programas o descripciones que no son los específicos infanto-juveniles: el CARS es para la conducta suicida y la psicoterapia intensiva o el de trastornos de la personalidad se describen con edades u objetivos que no encajan.",
+    "truco": "Infanto-juvenil en el Plan: la que dice 0-6 años y desarrollo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), programas de salud mental infanto-juvenil. Coincide con la plantilla oficial de scs-2026-138"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-nombres-fobias",
+   "subdestreza": "t28-ansiedad-animo",
+   "creencia": "Agorafobia, claustrofobia, acrofobia y dismorfofobia son miedos a lugares, y la agorafobia es el miedo a los sitios cerrados.",
+   "por_que_tienta": "Todas acaban en «-fobia» y se estudian juntas; además, el agobio de un ascensor se asocia a la agorafobia por el sonido.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "En griego, «ágora» era…",
+     "opciones": [
+      "La plaza pública, un espacio abierto",
+      "Una habitación cerrada",
+      "Un lugar alto"
+     ],
+     "correcta": 0,
+     "pista": "¿Dónde se reunían los ciudadanos en la antigua Grecia?",
+     "tras": "El ágora era la plaza: agorafobia es el miedo a los espacios abiertos o de los que es difícil salir.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué fobia es el miedo a los espacios cerrados?",
+     "opciones": [
+      "Claustrofobia",
+      "Agorafobia",
+      "Acrofobia"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en «claustro», un recinto cerrado.",
+     "tras": "Claustrofobia, cerrados. Acrofobia, alturas.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La dismorfofobia es el miedo a un lugar o situación concreta.",
+     "correcta": false,
+     "pista": "«Dismorfo» viene de forma alterada. ¿Forma de qué?",
+     "tras": "Falso: es la preocupación excesiva por un defecto, imaginado o mínimo, del propio aspecto físico.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Agorafobia: miedo a espacios abiertos o a lugares de los que es difícil escapar o pedir ayuda (plazas, multitudes, transporte). Claustrofobia: espacios cerrados. Acrofobia: alturas. La dismorfofobia no es miedo a un sitio: es la preocupación excesiva por un defecto del propio cuerpo, imaginado o mínimo.",
+    "truco": "Ágora, plaza abierta. Claustro, cerrado. Acro, alto. Dismorfo, mi propio cuerpo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-neurosis-psicosis",
+   "subdestreza": "t28-ansiedad-animo",
+   "creencia": "Neurosis y psicosis son nombres de trastornos concretos, como la distimia o las obsesiones, y se distinguen solo por la gravedad.",
+   "por_que_tienta": "Son palabras que se oyen mucho y suenan a diagnóstico, igual que «depresión».",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué pierde la persona en la psicosis y conserva en la neurosis?",
+     "opciones": [
+      "El juicio de la realidad",
+      "La memoria",
+      "La capacidad de sentir tristeza"
+     ],
+     "correcta": 0,
+     "pista": "Delirios y alucinaciones, ¿qué alteran: la memoria o la percepción de lo que es real?",
+     "tras": "En la psicosis se pierde el contacto con la realidad; en la neurosis se conserva y la persona sabe que algo le pasa.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Neurosis y psicosis son grandes grupos clásicos de trastornos, no el nombre de un trastorno concreto como la distimia.",
+     "correcta": true,
+     "pista": "¿Una palabra que agrupa a muchos trastornos puede ser el otro nombre de uno solo?",
+     "tras": "Verdadero: son categorías amplias. La distimia, por ejemplo, tiene su propio nombre: trastorno depresivo persistente.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Neurosis y psicosis son dos grandes grupos clásicos. En la neurosis (ansiedad, fobias, obsesiones) la persona conserva el juicio de la realidad y suele tener conciencia de que algo le pasa. En la psicosis (esquizofrenia, por ejemplo) pierde el contacto con la realidad: delirios y alucinaciones. Ninguna de las dos es el otro nombre de un trastorno concreto.",
+    "truco": "Neurosis: sufro y lo sé. Psicosis: lo que vivo no es real y no lo sé.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-distimia-que-es",
+   "subdestreza": "t28-ansiedad-animo",
+   "creencia": "La distimia es un trastorno con fases de euforia, o una depresión muy intensa y corta.",
+   "por_que_tienta": "«Dis-timia» suena a alteración del ánimo en cualquier sentido, y se estudia junto al trastorno bipolar.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué otro nombre recibe la distimia?",
+     "opciones": [
+      "Trastorno depresivo persistente",
+      "Trastorno bipolar",
+      "Episodio maníaco"
+     ],
+     "correcta": 0,
+     "pista": "¿Es un trastorno que dura poco o que persiste?",
+     "tras": "Trastorno depresivo persistente: la palabra clave es «persistente».",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Comparada con un episodio depresivo mayor, la distimia es…",
+     "opciones": [
+      "Más leve, pero crónica: al menos dos años",
+      "Más grave y más corta",
+      "Igual, pero con fases de euforia"
+     ],
+     "correcta": 0,
+     "pista": "Si dura años, ¿puede ser a la vez tan intensa que impida todo?",
+     "tras": "Más leve y crónica: ánimo bajo casi todos los días durante al menos dos años en adultos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La alternancia de fases maníacas y depresivas es propia del trastorno bipolar, no de la distimia.",
+     "correcta": true,
+     "pista": "¿En qué trastorno hay dos polos?",
+     "tras": "Verdadero: bipolar, dos polos. La distimia solo tiene el polo depresivo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La distimia es el trastorno depresivo persistente: ánimo deprimido la mayor parte del día, la mayoría de los días, durante al menos dos años en adultos, con síntomas menos intensos que un episodio depresivo mayor. No tiene fases de euforia: eso es el trastorno bipolar.",
+    "truco": "Distimia: poca tristeza, mucho tiempo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-obsesion-compulsion",
+   "subdestreza": "t28-ansiedad-animo",
+   "creencia": "Obsesión y compulsión son lo mismo: las dos son pensamientos que no se pueden quitar de la cabeza.",
+   "por_que_tienta": "En el habla de la calle «estar obsesionado» y «ser compulsivo» se usan casi igual.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "En el TOC, ¿qué es la obsesión?",
+     "opciones": [
+      "Un pensamiento, imagen o impulso intrusivo que causa ansiedad",
+      "Un acto que se repite",
+      "Una creencia falsa que no se reconoce como absurda"
+     ],
+     "correcta": 0,
+     "pista": "¿Pasa dentro de la cabeza o se ve desde fuera?",
+     "tras": "La obsesión es mental: la persona la vive como intrusa y le angustia.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Y la compulsión?",
+     "opciones": [
+      "Un acto o ritual repetitivo para calmar esa ansiedad",
+      "Otro pensamiento intrusivo",
+      "Evitar el lugar que da miedo"
+     ],
+     "correcta": 0,
+     "pista": "Lavarse las manos veinte veces, ¿es un pensamiento o una conducta?",
+     "tras": "La compulsión es la conducta (o el acto mental) que se hace para neutralizar la obsesión.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "En el trastorno obsesivo-compulsivo, la obsesión es un pensamiento, imagen o impulso intrusivo y repetitivo que provoca ansiedad (por ejemplo, la duda de haberse dejado la puerta abierta). La compulsión es el acto repetitivo que se hace para calmarla (comprobar la puerta una y otra vez). La persona suele reconocer que son excesivos.",
+    "truco": "Obsesión, pienso. Compulsión, hago.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-ortorexia-vigorexia",
+   "subdestreza": "t28-psicosis-tca",
+   "creencia": "La ortorexia (o la vigorexia) es el trastorno que cursa con distorsión de la imagen corporal y amenorrea.",
+   "por_que_tienta": "Son palabras modernas que también hablan de comida, cuerpo e imagen, y suenan a diagnóstico.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué describe la palabra «ortorexia»?",
+     "opciones": [
+      "La obsesión por comer solo lo que se considera sano",
+      "La restricción extrema por miedo a engordar",
+      "Los atracones con vómitos"
+     ],
+     "correcta": 0,
+     "pista": "«Orto» significa recto, correcto. ¿Qué sería comer «correcto»?",
+     "tras": "Ortorexia: obsesión por la comida sana. No es la anorexia.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos de la conducta alimentaria"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué trastorno cursa con miedo intenso a engordar, alteración de la imagen corporal y, en mujeres, habitualmente amenorrea?",
+     "opciones": [
+      "Anorexia nerviosa",
+      "Ortorexia",
+      "Vigorexia"
+     ],
+     "correcta": 0,
+     "pista": "¿En cuál el peso baja tanto que se retira la regla?",
+     "tras": "Anorexia nerviosa: el bajo peso explica la amenorrea.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos de la conducta alimentaria"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La anorexia nerviosa es el trastorno de la conducta alimentaria con restricción, miedo intenso a ganar peso, alteración de la percepción de la propia imagen y, en mujeres, habitualmente amenorrea. Ortorexia (obsesión por la comida sana) y vigorexia (obsesión por la musculatura) son términos más recientes que no describen ese cuadro.",
+    "truco": "Imagen distorsionada + amenorrea = anorexia nerviosa.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos de la conducta alimentaria"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-bulimia-anorexia",
+   "subdestreza": "t28-psicosis-tca",
+   "creencia": "La bulimia es la de la delgadez extrema; la anorexia es la de los atracones.",
+   "por_que_tienta": "Las dos tienen miedo a engordar y se estudian juntas, así que se cruzan sus rasgos.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué conducta define la bulimia nerviosa?",
+     "opciones": [
+      "Atracones seguidos de conductas compensatorias, como el vómito",
+      "Restricción continuada de la comida",
+      "Comer solo alimentos sanos"
+     ],
+     "correcta": 0,
+     "pista": "«Bulimia» viene de «hambre de buey». ¿Come poco o mucho de golpe?",
+     "tras": "Atracones y después compensar: vómitos, laxantes, ayuno o ejercicio.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos de la conducta alimentaria"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "En la bulimia el peso suele estar dentro de la normalidad o cerca, mientras que en la anorexia el peso es bajo.",
+     "correcta": true,
+     "pista": "Si come mucho y luego compensa, ¿el peso baja tanto como si casi no comiera?",
+     "tras": "Verdadero: por eso la bulimia pasa más desapercibida.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos de la conducta alimentaria"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Anorexia nerviosa: restricción, peso bajo, miedo a engordar, imagen distorsionada. Bulimia nerviosa: atracones con pérdida de control seguidos de conductas compensatorias (vómito provocado, laxantes, diuréticos, ayuno, ejercicio excesivo), con peso a menudo normal.",
+    "truco": "Anorexia restringe; bulimia atraca y compensa.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos de la conducta alimentaria"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-anorexia-conciencia",
+   "subdestreza": "t28-psicosis-tca",
+   "creencia": "Quien tiene anorexia nerviosa simplemente no tiene hambre y sabe que está demasiado delgada.",
+   "por_que_tienta": "«Anorexia» significa literalmente falta de apetito, y fuera de la psiquiatría se usa así.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "En la anorexia nerviosa la persona se ve gorda o con partes del cuerpo grandes aunque esté muy delgada.",
+     "correcta": true,
+     "pista": "¿Qué dice la pregunta oficial de 2023 sobre la imagen corporal?",
+     "tras": "Verdadero: hay alteración de la percepción de la propia imagen.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos de la conducta alimentaria"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Lo que mueve la restricción en la anorexia nerviosa es sobre todo…",
+     "opciones": [
+      "El miedo intenso a ganar peso",
+      "La falta de apetito",
+      "Una enfermedad del tiroides"
+     ],
+     "correcta": 0,
+     "pista": "Si no fuera miedo, ¿por qué escondería comida o haría ejercicio a escondidas?",
+     "tras": "El miedo a engordar: el hambre suele estar, pero se controla.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos de la conducta alimentaria"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "En la anorexia nerviosa no falta el apetito: hay miedo intenso a ganar peso y una imagen corporal distorsionada, por eso la persona suele negar su delgadez y tener poca conciencia de enfermedad. Hay que vigilar que no esconda comida ni vomite.",
+    "truco": "No es que no quiera comer: es que teme engordar.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos de la conducta alimentaria"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-alucinacion-ilusion",
+   "subdestreza": "t28-psicosis-tca",
+   "creencia": "Alucinación, ilusión y delirio son lo mismo: ver u oír cosas raras.",
+   "por_que_tienta": "Las tres son alteraciones de la mente de las que se habla en la psicosis y se confunden en el lenguaje de la calle.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "Oír voces sin que nadie hable es…",
+     "opciones": [
+      "Una alucinación: percepción sin objeto",
+      "Una ilusión: percepción deformada de algo real",
+      "Un delirio: una creencia falsa"
+     ],
+     "correcta": 0,
+     "pista": "¿Hay algún sonido real que se esté deformando?",
+     "tras": "Sin estímulo real es alucinación.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de esquizofrenia y trastornos psicóticos"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Ver una cara en el dibujo de una cortina es…",
+     "opciones": [
+      "Una ilusión",
+      "Una alucinación",
+      "Un delirio"
+     ],
+     "correcta": 0,
+     "pista": "Aquí la cortina sí existe. ¿Qué tipo de percepción deforma algo real?",
+     "tras": "Ilusión: hay objeto, pero se percibe deformado.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de esquizofrenia y trastornos psicóticos"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Un delirio es una alteración de la percepción.",
+     "correcta": false,
+     "pista": "Estar convencido de que te espían, ¿es algo que ves o algo que crees?",
+     "tras": "Falso: el delirio es del pensamiento, una creencia falsa e irreductible a la lógica.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de esquizofrenia y trastornos psicóticos"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Alucinación: percepción sin objeto (oír voces que no existen; las auditivas son las más típicas de la esquizofrenia). Ilusión: percepción deformada de un objeto real. Delirio: alteración del pensamiento, una creencia falsa que no se corrige con argumentos.",
+    "truco": "Alucinación, sin nada. Ilusión, algo real deformado. Delirio, una idea.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de esquizofrenia y trastornos psicóticos"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-positivos-negativos",
+   "subdestreza": "t28-psicosis-tca",
+   "creencia": "Los síntomas negativos de la esquizofrenia son los «malos», como las alucinaciones o la agresividad, o las emociones negativas como la tristeza.",
+   "por_que_tienta": "«Negativo» se asocia a malo o triste en el lenguaje de todos los días.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "En la esquizofrenia, «positivo» significa que el síntoma…",
+     "opciones": [
+      "Añade algo que no debería estar, como un delirio",
+      "Es leve o bueno",
+      "Mejora con el tiempo"
+     ],
+     "correcta": 0,
+     "pista": "Una alucinación, ¿suma algo a la experiencia normal o le quita algo?",
+     "tras": "Positivo es lo que se añade: delirios, alucinaciones, conducta desorganizada.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de esquizofrenia y trastornos psicóticos"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Los síntomas negativos son los que {} algo de lo normal: aplanamiento afectivo, abulia, pobreza del lenguaje, aislamiento.",
+     "opciones": [
+      "quitan",
+      "añaden",
+      "exageran"
+     ],
+     "correcta": 0,
+     "pista": "Si los positivos suman, ¿qué hacen los negativos?",
+     "tras": "Restan: falta expresión emocional, voluntad, lenguaje o vida social.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de esquizofrenia y trastornos psicóticos"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "En la esquizofrenia, los síntomas positivos son los que se añaden a la experiencia normal: delirios, alucinaciones, lenguaje y conducta desorganizados, agitación. Los negativos son los que faltan: aplanamiento afectivo, abulia (falta de voluntad), alogia (pobreza del lenguaje), anhedonia y aislamiento social.",
+    "truco": "Positivo suma, negativo resta. No es bueno o malo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de esquizofrenia y trastornos psicóticos"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-genero-no-influye",
+   "subdestreza": "t28-factores",
+   "creencia": "El sexo o el género de la persona no tiene nada que ver con que aparezca un trastorno mental.",
+   "por_que_tienta": "Parece que la mente enferma igual en todos, y suena a prejuicio decir que un sexo enferma más.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "La depresión y los trastornos de ansiedad se diagnostican con más frecuencia en mujeres que en hombres.",
+     "correcta": true,
+     "pista": "En una consulta de atención primaria, ¿a quién se le diagnostica más depresión?",
+     "tras": "Verdadero: es uno de los datos epidemiológicos más repetidos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de factores que influyen en la salud mental"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Entonces el género es…",
+     "opciones": [
+      "Uno de los factores relacionados con la aparición de trastornos mentales",
+      "Un factor que no influye nunca",
+      "Un factor que solo cuenta en los TCA"
+     ],
+     "correcta": 0,
+     "pista": "Si la frecuencia cambia según el sexo, ¿puede ser un factor sin relación?",
+     "tras": "El género se relaciona con la aparición y el tipo de trastorno.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de factores que influyen en la salud mental"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El género es uno de los factores relacionados con los trastornos mentales: la depresión y la ansiedad son más frecuentes en mujeres; otros trastornos, como las adicciones, son más frecuentes en hombres. Intervienen factores biológicos y sociales (roles, carga de cuidados, violencia).",
+    "truco": "Biológico, psicológico y social: el género toca los tres.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de factores que influyen en la salud mental"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-somatico-separado",
+   "subdestreza": "t28-factores",
+   "creencia": "Las enfermedades del cuerpo y las de la mente van por separado: una enfermedad física no tiene que ver con la salud mental.",
+   "por_que_tienta": "Se tratan en servicios distintos y con profesionales distintos, así que parecen mundos aparte.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Una enfermedad física crónica e incapacitante aumenta el riesgo de depresión.",
+     "correcta": true,
+     "pista": "¿Cómo se siente alguien que pierde su autonomía por una enfermedad que no se cura?",
+     "tras": "Verdadero: la patología somática es un factor relacionado con los trastornos mentales.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de factores que influyen en la salud mental"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Por qué la osteoporosis no se cita como factor de trastorno mental y la «patología somática» en general sí?",
+     "opciones": [
+      "Porque el factor es tener una enfermedad física importante, no una enfermedad concreta sin relación descrita",
+      "Porque las enfermedades de los huesos protegen",
+      "Porque ninguna enfermedad física influye"
+     ],
+     "correcta": 0,
+     "pista": "¿La pregunta oficial pide un grupo amplio o un diagnóstico concreto?",
+     "tras": "Lo que se relaciona es la patología somática como factor general, sobre todo crónica o grave.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de factores que influyen en la salud mental"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El modelo biopsicosocial une cuerpo y mente: la patología somática, sobre todo si es crónica, dolorosa o incapacitante, se relaciona con más trastornos mentales, y al revés. En la oficial de 2023, «presencia de patología somática» es un factor; «osteoporosis» es la que no se incluye.",
+    "truco": "Cuerpo y mente, un solo paciente.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de factores que influyen en la salud mental"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-economia-no-influye",
+   "subdestreza": "t28-factores",
+   "creencia": "La situación económica o social no influye en la salud mental: el trastorno depende solo de la persona.",
+   "por_que_tienta": "Se ve el trastorno como algo interior, y hay personas con dinero que también enferman.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El desempleo, la pobreza y el aislamiento social se asocian a más trastornos mentales.",
+     "correcta": true,
+     "pista": "¿Qué pasa con el estrés de alguien que no puede pagar la casa?",
+     "tras": "Verdadero: son factores sociales de riesgo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de factores que influyen en la salud mental"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Los factores relacionados con los trastornos mentales son…",
+     "opciones": [
+      "Biológicos, psicológicos y sociales",
+      "Solo biológicos",
+      "Solo psicológicos"
+     ],
+     "correcta": 0,
+     "pista": "Si el paro cuenta, ¿qué tipo de factor es?",
+     "tras": "El modelo biopsicosocial: los tres a la vez.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de factores que influyen en la salud mental"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La salud mental depende de factores biológicos (genética, enfermedades físicas), psicológicos (personalidad, acontecimientos vitales) y sociales (situación económica, empleo, apoyo, clima familiar). Que alguien con dinero también enferme no quita que la pobreza aumente el riesgo.",
+    "truco": "Bio, psico y social. Si falta uno, la respuesta cojea.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de factores que influyen en la salud mental"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-estigma-peligrosidad",
+   "subdestreza": "t28-factores",
+   "creencia": "Las personas con trastorno mental grave son, en general, peligrosas y violentas.",
+   "por_que_tienta": "Las noticias de sucesos destacan el diagnóstico psiquiátrico cuando hay violencia, y eso deja huella.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "La mayoría de las personas con trastorno mental grave no son violentas.",
+     "correcta": true,
+     "pista": "¿Cuántas personas con esquizofrenia conoces por las noticias y cuántas hay en la población?",
+     "tras": "Verdadero: la violencia es la excepción, no la regla.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de factores que influyen en la salud mental"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Las personas con trastorno mental grave tienen más probabilidad de ser…",
+     "opciones": [
+      "Víctimas de violencia que agresores",
+      "Agresores que víctimas",
+      "Ni víctimas ni agresores"
+     ],
+     "correcta": 0,
+     "pista": "¿Quién es más vulnerable al abuso: quien está aislado y estigmatizado o el resto?",
+     "tras": "Víctimas: el estigma y el aislamiento los hacen vulnerables.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de factores que influyen en la salud mental"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El estigma de la peligrosidad es la idea errónea más extendida sobre el trastorno mental. La mayoría de las personas con trastorno mental grave no son violentas y sufren más violencia de la que ejercen. Luchar contra el estigma es una línea de las estrategias de salud mental.",
+    "truco": "Más víctimas que agresores.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de factores que influyen en la salud mental"
+     },
+     {
+      "tipo": "guia",
+      "titulo": "Estrategia de Salud Mental del Sistema Nacional de Salud. Período 2022-2026",
+      "organismo": "Ministerio de Sanidad",
+      "fecha": "2022",
+      "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/saludMental/home.htm"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-hospital-dia-duerme",
+   "subdestreza": "t28-dispositivos",
+   "creencia": "En el hospital de día el paciente está ingresado día y noche durante la crisis.",
+   "por_que_tienta": "Tiene la palabra «hospital», y hospital se asocia a cama y a ingreso.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Dónde duerme el paciente de un hospital de día?",
+     "opciones": [
+      "En su casa",
+      "En el hospital",
+      "En una residencia del hospital"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué indica la palabra «día» en el nombre?",
+     "tras": "En su casa: el hospital de día es hospitalización parcial, solo de día.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de dispositivos de la red de salud mental"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "El hospital de día permite tratamiento intensivo sin separar al paciente de su entorno.",
+     "correcta": true,
+     "pista": "Si duerme en casa, ¿pierde el contacto con su familia?",
+     "tras": "Verdadero: es una alternativa a la hospitalización completa.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de dispositivos de la red de salud mental"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El hospital de día es un dispositivo de hospitalización parcial: el paciente recibe tratamiento intensivo durante el día (terapias, actividades, seguimiento) y vuelve a dormir a su domicilio. Evita o acorta el ingreso completo y mantiene su vínculo con el entorno.",
+    "truco": "Hospital de día: de día en el hospital, de noche en casa.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de dispositivos de la red de salud mental"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-ct-es-agudos",
+   "subdestreza": "t28-dispositivos",
+   "creencia": "La comunidad terapéutica es un dispositivo de ingresos cortos para crisis agudas, como una urgencia.",
+   "por_que_tienta": "«Terapéutica» suena a tratamiento intensivo, y lo intensivo se asocia a lo urgente.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Dónde se atienden las crisis agudas que necesitan ingreso breve?",
+     "opciones": [
+      "En la unidad de hospitalización de agudos del hospital general",
+      "En la comunidad terapéutica",
+      "En el hospital de día"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué dispositivo lleva la palabra «agudos» en el nombre?",
+     "tras": "La unidad de agudos: ingresos cortos, de días o semanas.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de dispositivos de la red de salud mental"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué caracteriza a la comunidad terapéutica?",
+     "opciones": [
+      "Estancias de meses en las que la convivencia en grupo forma parte del tratamiento",
+      "Ingresos de pocos días para contener una crisis",
+      "Consultas sueltas con cita mensual"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué palabra del nombre habla de vivir con otros?",
+     "tras": "La «comunidad»: convivir y participar es parte de la terapia.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de dispositivos de la red de salud mental"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La unidad de hospitalización de agudos, en el hospital general, atiende crisis con ingresos breves. La comunidad terapéutica es un dispositivo de estancia más larga (meses), en el que la convivencia, las normas compartidas y la vida en grupo son instrumentos terapéuticos.",
+    "truco": "Agudos, días. Comunidad, meses y convivencia.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de dispositivos de la red de salud mental"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-modelo-hospitalario",
+   "subdestreza": "t28-dispositivos",
+   "creencia": "La salud mental se atiende sobre todo en hospitales psiquiátricos y por especialistas: ingresar es lo principal y lo comunitario, un complemento.",
+   "por_que_tienta": "Es la imagen histórica del manicomio y la que sale en películas.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Según la Ley General de Sanidad, la hospitalización psiquiátrica se hace en unidades psiquiátricas de hospitales generales.",
+     "correcta": true,
+     "pista": "¿La ley de 1986 integró la salud mental en el sistema general o la dejó aparte?",
+     "tras": "Verdadero: la reforma psiquiátrica integró la salud mental en el sistema sanitario general.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Ley 14/1986, General de Sanidad, artículo 20 (BOE-A-1986-10499), integración de la salud mental en el sistema sanitario general"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué ámbito pone la ley en primer lugar para atender los problemas de salud mental?",
+     "opciones": [
+      "El comunitario: ambulatorio, hospitalización parcial y atención a domicilio",
+      "El hospital psiquiátrico de larga estancia",
+      "Las urgencias hospitalarias"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué intenta reducir al máximo la ley: los ingresos o las consultas?",
+     "tras": "El comunitario: se busca reducir al máximo la necesidad de hospitalización.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Ley 14/1986, General de Sanidad, artículo 20 (BOE-A-1986-10499), integración de la salud mental en el sistema sanitario general"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Desde la reforma psiquiátrica (Ley General de Sanidad, art. 20) la salud mental se integra en el sistema sanitario general. La atención se hace en el ámbito comunitario (atención primaria, unidades de salud mental, hospitalización parcial, domicilio) y la hospitalización, cuando hace falta, en unidades psiquiátricas de hospitales generales. La Estrategia del SNS 2022-2026 mantiene ese modelo comunitario y orientado a la recuperación.",
+    "truco": "Primero la comunidad; el hospital, cuando haga falta y en el hospital general.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Ley 14/1986, General de Sanidad, artículo 20 (BOE-A-1986-10499), integración de la salud mental en el sistema sanitario general"
+     },
+     {
+      "tipo": "guia",
+      "titulo": "Estrategia de Salud Mental del Sistema Nacional de Salud. Período 2022-2026",
+      "organismo": "Ministerio de Sanidad",
+      "fecha": "2022",
+      "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/saludMental/home.htm"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-rehabilitacion-curar",
+   "subdestreza": "t28-dispositivos",
+   "creencia": "La rehabilitación psicosocial sirve para tratar la crisis y eliminar los síntomas con medicación.",
+   "por_que_tienta": "En el resto de la sanidad «rehabilitar» se asocia a curar, y el tratamiento de la crisis es lo más visible.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué busca la rehabilitación psicosocial?",
+     "opciones": [
+      "Que la persona recupere o aprenda habilidades para vivir con la mayor autonomía posible en su comunidad",
+      "Quitar los síntomas agudos",
+      "Sustituir a la medicación"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué palabra del nombre habla de la vida con los demás?",
+     "tras": "Lo «psicosocial»: autonomía, habilidades sociales, vivienda, empleo, ocio.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de dispositivos de la red de salud mental"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La rehabilitación psicosocial se dirige sobre todo a personas con trastorno mental grave ya estabilizadas.",
+     "correcta": true,
+     "pista": "¿Se puede entrenar habilidades en plena crisis?",
+     "tras": "Verdadero: se trabaja con la persona estabilizada, en paralelo a su tratamiento.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de dispositivos de la red de salud mental"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La rehabilitación psicosocial se dirige a personas con trastorno mental grave estabilizadas. Su objetivo es que recuperen o adquieran habilidades (autocuidado, manejo del dinero, relaciones, empleo) para vivir con la mayor autonomía posible e integradas en su comunidad. No sustituye al tratamiento farmacológico ni atiende la crisis aguda.",
+    "truco": "Rehabilitar en salud mental es volver a vivir en la comunidad, no curar la crisis.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de dispositivos de la red de salud mental"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-domicilio-solo-crisis",
+   "subdestreza": "t28-dispositivos",
+   "creencia": "La visita domiciliaria en salud mental es algo excepcional, solo para urgencias.",
+   "por_que_tienta": "Lo normal es que el paciente vaya a la consulta, así que ir a casa parece una medida extraordinaria.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué permite ver la visita a domicilio que no se ve en la consulta?",
+     "opciones": [
+      "El entorno real del paciente y cómo se maneja en él",
+      "Solo si está en crisis",
+      "Nada que no se vea en la consulta"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué se ve al entrar en una casa: la nevera, el orden, la familia?",
+     "tras": "El entorno: higiene, alimentación, convivencia, medicación.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de dispositivos de la red de salud mental"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La visita domiciliaria forma parte del seguimiento programado, sobre todo de quien no acude a consulta.",
+     "correcta": true,
+     "pista": "Si un paciente con trastorno mental grave deja de ir a sus citas, ¿cómo se le sigue?",
+     "tras": "Verdadero: es parte de la atención comunitaria, no solo de las urgencias.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de dispositivos de la red de salud mental"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La visita domiciliaria es una herramienta de la atención comunitaria: permite valorar al paciente en su entorno, comprobar cómo sigue el tratamiento, apoyar y formar a la familia y mantener el contacto con quien no acude a la consulta. El TCAE participa según el plan del equipo.",
+    "truco": "A casa no se va solo por urgencias: se va a seguir y a apoyar.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de dispositivos de la red de salud mental"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-seguir-delirio",
+   "subdestreza": "t28-cuidados-agudos",
+   "creencia": "Si un paciente tiene un delirio, lo mejor es darle la razón para que se tranquilice.",
+   "por_que_tienta": "Darle la razón calma en el momento y evita el conflicto.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Darle la razón a un delirio refuerza la idea delirante.",
+     "correcta": true,
+     "pista": "Si un profesional confirma lo que el paciente cree, ¿le resulta más o menos real?",
+     "tras": "Verdadero: confirmar el delirio lo refuerza.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de comunicación con el paciente con trastorno mental"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué respuesta respeta su vivencia sin confirmarla?",
+     "opciones": [
+      "«Entiendo que eso te asusta; yo no lo veo así, pero estoy aquí»",
+      "«Tienes razón, aquí te quieren envenenar»",
+      "«Eso es una tontería»"
+     ],
+     "correcta": 0,
+     "pista": "¿Cuál reconoce lo que siente sin decir que lo que cree es verdad?",
+     "tras": "Se acoge la emoción (el miedo) y no se confirma el contenido.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de comunicación con el paciente con trastorno mental"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Ante un delirio, el TCAE escucha con calma, sin darle la razón y sin discutirlo. Reconoce la emoción (miedo, angustia), orienta a la realidad con frases sencillas y comunica a enfermería lo que el paciente dice.",
+    "truco": "Ni dar la razón ni discutir: escuchar, acoger la emoción y comunicar.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de comunicación con el paciente con trastorno mental"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-discutir-delirio",
+   "subdestreza": "t28-cuidados-agudos",
+   "creencia": "Hay que convencer al paciente con argumentos de que su delirio es falso.",
+   "por_que_tienta": "Si la idea es falsa, parece que lo lógico es demostrarlo.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Un delirio es una creencia que no se modifica con argumentos lógicos.",
+     "correcta": true,
+     "pista": "Recuerda la definición de delirio: ¿se corrige razonando?",
+     "tras": "Verdadero: por eso discutirlo no sirve.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de esquizofrenia y trastornos psicóticos"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué suele pasar si se discute un delirio?",
+     "opciones": [
+      "El paciente se siente atacado y aumenta la desconfianza o la agitación",
+      "El paciente cambia de idea",
+      "No pasa nada"
+     ],
+     "correcta": 0,
+     "pista": "Si alguien niega lo que tú vives como cierto, ¿cómo reaccionas?",
+     "tras": "La discusión rompe la relación y puede agitar al paciente.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de comunicación con el paciente con trastorno mental"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El delirio es irreductible a la lógica: discutirlo no lo cambia y puede aumentar la desconfianza o la agitación. Lo útil es no entrar en el contenido, acoger la emoción, orientar a la realidad sin confrontar y comunicar a enfermería.",
+    "truco": "Al delirio no se le gana discutiendo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de comunicación con el paciente con trastorno mental"
+     },
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de esquizofrenia y trastornos psicóticos"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-suicidio-mitos",
+   "subdestreza": "t28-cuidados-agudos",
+   "creencia": "Si un paciente habla de quitarse la vida, mejor no preguntar ni darle importancia: quien lo dice no lo hace, y preguntar le da ideas.",
+   "por_que_tienta": "Son mitos muy extendidos; hablar del suicidio da miedo y parece que puede empujar a hacerlo.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Preguntar a alguien abiertamente si piensa en quitarse la vida aumenta el riesgo de que lo haga.",
+     "correcta": false,
+     "pista": "¿Hablar de algo que la persona ya piensa le da una idea nueva o le alivia?",
+     "tras": "Falso: preguntar con respeto no induce el suicidio y suele aliviar.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de conducta suicida (mitos y actuación)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Muchas personas que se suicidan lo habían comunicado antes de alguna forma.",
+     "correcta": true,
+     "pista": "Si «quien lo dice no lo hace», ¿para qué se vigilan los comentarios sobre la muerte?",
+     "tras": "Verdadero: cualquier comentario se toma en serio.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de conducta suicida (mitos y actuación)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué hace el TCAE si un paciente dice que no merece la pena seguir?",
+     "opciones": [
+      "No dejarle solo y comunicarlo enseguida a enfermería",
+      "Cambiar de tema",
+      "Esperar a ver si lo repite"
+     ],
+     "correcta": 0,
+     "pista": "¿Quién debe valorar ese riesgo y cuándo?",
+     "tras": "Se toma en serio, se acompaña y se comunica sin esperar.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de conducta suicida (mitos y actuación)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Dos mitos: «quien lo dice no lo hace» y «preguntar le da ideas». Los dos son falsos. Cualquier comentario sobre la muerte o el suicidio se toma en serio: el TCAE escucha, no deja solo al paciente, retira objetos peligrosos si así lo indica el protocolo y lo comunica de inmediato a enfermería.",
+    "truco": "Se pregunta, se acompaña y se avisa. Nunca se espera.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de conducta suicida (mitos y actuación)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-animar-deprimido",
+   "subdestreza": "t28-cuidados-agudos",
+   "creencia": "A un paciente deprimido hay que decirle que se anime y que ponga de su parte; un poco de presión le motiva.",
+   "por_que_tienta": "Es lo que se hace con un amigo triste, y parece que la depresión es tristeza que se vence con voluntad.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "La depresión es una enfermedad, no falta de voluntad.",
+     "correcta": true,
+     "pista": "Si fuera falta de voluntad, ¿haría falta tratamiento?",
+     "tras": "Verdadero: por eso frases como «anímate» suelen hacer sentir más culpa.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de atención al paciente con trastorno mental en la unidad de hospitalización"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué ayuda más a un paciente deprimido en la unidad?",
+     "opciones": [
+      "Animarle a actividades sencillas sin forzarle y escucharle",
+      "Repetirle que se anime",
+      "Reprocharle que no colabore"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué le pesa más a quien no tiene fuerzas: una tarea pequeña o un reproche?",
+     "tras": "Pasos pequeños, escucha y vigilancia de comida, higiene, sueño y comentarios sobre la muerte.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de atención al paciente con trastorno mental en la unidad de hospitalización"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La depresión no se cura con fuerza de voluntad. Frases como «anímate» o los reproches aumentan la culpa. El TCAE le anima a actividades sencillas sin forzarle, cuida su alimentación, higiene y descanso, le escucha y comunica a enfermería cualquier comentario sobre la muerte.",
+    "truco": "Menos «anímate» y más acompañar.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de atención al paciente con trastorno mental en la unidad de hospitalización"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-contencion-primero",
+   "subdestreza": "t28-cuidados-agudos",
+   "creencia": "Ante un paciente agitado hay que imponerse cuanto antes: con autoridad, levantando la voz o sujetándolo.",
+   "por_que_tienta": "La agitación asusta y parece que actuar rápido y con fuerza es lo más seguro.",
+   "escalera": [
+    {
+     "tipo": "ordenar",
+     "pregunta": "Ordena las medidas ante la agitación, de la primera a la última.",
+     "elementos": [
+      "Contención verbal y ambiental",
+      "Contención farmacológica",
+      "Contención mecánica"
+     ],
+     "pista": "¿Cuál es la menos invasiva y cuál la más?",
+     "tras": "De menos a más invasiva. La mecánica es el último recurso.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de atención al paciente con trastorno mental en la unidad de hospitalización"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cómo se hace la contención verbal?",
+     "opciones": [
+      "Hablando con calma y en tono bajo, sin enfrentarse y guardando distancia de seguridad",
+      "Levantando la voz para imponerse",
+      "Dejándole solo y cerrando la puerta"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué baja la tensión: un tono tranquilo o uno fuerte?",
+     "tras": "Calma, tono bajo, pocas palabras, sin acorralar ni enfrentarse.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de atención al paciente con trastorno mental en la unidad de hospitalización"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Ante la agitación se empieza por la contención verbal y ambiental (calma, tono bajo, reducir estímulos, distancia de seguridad, no enfrentarse). Si no basta, contención farmacológica prescrita. La contención mecánica es el último recurso, por indicación facultativa y según el protocolo; el TCAE colabora en ella y en la vigilancia posterior.",
+    "truco": "Palabra, fármaco y, solo al final, sujeción.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de atención al paciente con trastorno mental en la unidad de hospitalización"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-tcae-decide",
+   "subdestreza": "t28-valoracion-eps",
+   "creencia": "Si el TCAE ve algo raro en un paciente, lo resuelve él: le cambia la dieta, le quita la medicación o le pone normas.",
+   "por_que_tienta": "El TCAE es quien más tiempo pasa con el paciente y quiere ayudar enseguida.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El TCAE puede cambiar por su cuenta la dieta o la medicación de un paciente.",
+     "correcta": false,
+     "pista": "¿Quién prescribe la dieta y la medicación?",
+     "tras": "Falso: el TCAE colabora con enfermería y sigue el plan de cuidados.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de atención al paciente con trastorno mental en la unidad de hospitalización"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué hace el TCAE con lo que observa?",
+     "opciones": [
+      "Lo registra según el protocolo y lo comunica a enfermería",
+      "Decide él la actuación",
+      "No hace nada"
+     ],
+     "correcta": 0,
+     "pista": "¿Quién tiene que saberlo para valorar y decidir?",
+     "tras": "Observar, registrar y comunicar: ese es su papel en la valoración.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de atención al paciente con trastorno mental en la unidad de hospitalización"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El TCAE colabora con enfermería: observa al paciente (sueño, ingesta, higiene, conducta, relación con otros, comentarios), lo registra según el protocolo de la unidad y lo comunica. No cambia por su cuenta dieta, medicación ni normas.",
+    "truco": "Observo, anoto y aviso.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de atención al paciente con trastorno mental en la unidad de hospitalización"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-tcae-no-valora",
+   "subdestreza": "t28-valoracion-eps",
+   "creencia": "La valoración del paciente es cosa del médico y de enfermería; el TCAE no tiene que fijarse en nada ni anotar nada.",
+   "por_que_tienta": "«Valorar» suena a diagnosticar, y eso no es función del TCAE.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Lo que el TCAE observa en el día a día (sueño, comida, higiene, conducta) es información útil para la valoración.",
+     "correcta": true,
+     "pista": "¿Quién ve al paciente comer, asearse y dormir?",
+     "tras": "Verdadero: el TCAE apoya la valoración con su observación.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de atención al paciente con trastorno mental en la unidad de hospitalización"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Un paciente casi no come desde hace dos días. El TCAE…",
+     "opciones": [
+      "Lo registra y lo comunica a enfermería",
+      "No lo anota: no es su función",
+      "Espera a que el paciente se lo diga al médico"
+     ],
+     "correcta": 0,
+     "pista": "¿Cuándo se entera antes el equipo?",
+     "tras": "Registrar y comunicar es apoyar la valoración, sin diagnosticar.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de atención al paciente con trastorno mental en la unidad de hospitalización"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Apoyar la valoración no es diagnosticar. El TCAE observa y registra lo que ve en las actividades de la vida diaria y en la conducta, y lo comunica a enfermería. Esa información ayuda a detectar cambios y recaídas.",
+    "truco": "No diagnostico, pero lo que veo cuenta.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de atención al paciente con trastorno mental en la unidad de hospitalización"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-familia-sobreproteger",
+   "subdestreza": "t28-valoracion-eps",
+   "creencia": "La familia debe hacerlo todo por la persona con trastorno mental grave para evitarle cualquier estrés.",
+   "por_que_tienta": "Proteger a quien está enfermo parece lo más cariñoso.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "La sobreprotección forma parte de la llamada «emoción expresada» alta, que se asocia a más recaídas.",
+     "correcta": true,
+     "pista": "¿Qué otros rasgos del clima familiar se agrupan con las críticas y la hostilidad?",
+     "tras": "Verdadero: críticas, hostilidad y sobreimplicación se asocian a más recaídas.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de educación para la salud del paciente y la familia"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué se enseña a la familia?",
+     "opciones": [
+      "A apoyar su autonomía, con expectativas realistas y sin críticas constantes",
+      "A hacerlo todo por él",
+      "A no intervenir en nada"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué busca la rehabilitación: dependencia o autonomía?",
+     "tras": "Apoyo sin sobreprotección ni crítica: favorecer la autonomía.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de educación para la salud del paciente y la familia"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "En la educación para la salud de la familia se trabaja el clima familiar: las críticas frecuentes, la hostilidad y la sobreprotección (emoción expresada alta) se asocian a más recaídas. Se enseña a apoyar la autonomía con expectativas realistas, a comunicarse con calma y a reconocer las señales de alarma.",
+    "truco": "Ni criticar ni hacerlo todo por él.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de educación para la salud del paciente y la familia"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-medicacion-dejar",
+   "subdestreza": "t28-valoracion-eps",
+   "creencia": "Cuando el paciente ya está bien puede dejar la medicación por su cuenta.",
+   "por_que_tienta": "Si los síntomas han desaparecido, parece que el tratamiento ya ha cumplido.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Abandonar la medicación es una de las causas más frecuentes de recaída en el trastorno mental grave.",
+     "correcta": true,
+     "pista": "Si se encuentra bien gracias a la medicación, ¿qué pasa al quitarla?",
+     "tras": "Verdadero: estar bien suele ser efecto del tratamiento.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de educación para la salud del paciente y la familia"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Un paciente dice que está bien y que va a dejar las pastillas. El TCAE…",
+     "opciones": [
+      "Le escucha, le recuerda que no las deje por su cuenta y lo comunica a enfermería",
+      "Le dice que si está bien puede dejarlas",
+      "Se las retira sin decir nada"
+     ],
+     "correcta": 0,
+     "pista": "¿Quién decide si se retira un tratamiento?",
+     "tras": "La retirada la decide el médico. El TCAE escucha, refuerza la adherencia y comunica.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de educación para la salud del paciente y la familia"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La falta de adherencia es una causa principal de recaída. En la educación para la salud se explica que la medicación no se deja por cuenta propia aunque la persona esté bien, y que los efectos secundarios se consultan. El TCAE refuerza el mensaje y comunica a enfermería las dudas o rechazos.",
+    "truco": "Estar bien no es estar curado: la pastilla no se deja sin el médico.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de educación para la salud del paciente y la familia"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t28-recaida-sin-aviso",
+   "subdestreza": "t28-valoracion-eps",
+   "creencia": "Las recaídas llegan de golpe, sin señales previas, así que no se pueden prever.",
+   "por_que_tienta": "Desde fuera, la crisis parece aparecer de repente.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuál suele ser una señal de alarma de recaída?",
+     "opciones": [
+      "Dormir mal, aislarse y dejar la medicación",
+      "Ir a sus citas",
+      "Mantener sus rutinas"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué cambios en la vida diaria preceden a una crisis?",
+     "tras": "Insomnio, aislamiento, irritabilidad, abandono del tratamiento o ideas raras.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de educación para la salud del paciente y la familia"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Enseñar a la familia a reconocer esas señales permite actuar antes de la crisis.",
+     "correcta": true,
+     "pista": "Si la familia las conoce, ¿cuándo puede avisar?",
+     "tras": "Verdadero: detectar pronto permite consultar antes.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de educación para la salud del paciente y la familia"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La mayoría de las recaídas van precedidas de señales: alteraciones del sueño, aislamiento, irritabilidad, descuido de la higiene, abandono de la medicación o reaparición de ideas extrañas. Enseñar al paciente y a la familia a reconocerlas es parte de la educación para la salud.",
+    "truco": "La recaída avisa: sueño, aislamiento, pastillas.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de educación para la salud del paciente y la familia"
+     }
+    ]
+   }
+  }
+ ],
+ "recuerdo": [
+  {
+   "id": "t28-r01",
+   "subdestreza": "t28-plan-cantabria",
+   "pregunta": "¿Qué tres centros sitúa el Plan de Salud Mental de Cantabria 2022-2026 en el Área I para el trastorno mental grave?",
+   "respuesta": "Hospital Universitario Marqués de Valdecilla, Hospital de Liencres y Centro Hospitalario Padre Menni.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), recursos asistenciales para el trastorno mental grave. Coincide con la plantilla oficial de scs-2026-136"
+   }
+  },
+  {
+   "id": "t28-r02",
+   "subdestreza": "t28-plan-cantabria",
+   "pregunta": "Di las cuatro áreas sanitarias de Cantabria con su número.",
+   "respuesta": "I Santander, II Laredo, III Reinosa, IV Torrelavega.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Ley de Cantabria 7/2002, de Ordenación Sanitaria, y mapa sanitario de Cantabria (Área I Santander, II Laredo, III Reinosa, IV Torrelavega)"
+   }
+  },
+  {
+   "id": "t28-r03",
+   "subdestreza": "t28-plan-cantabria",
+   "pregunta": "¿A qué edades y con qué fin se dirige la Atención Temprana del Plan?",
+   "respuesta": "De 0 a 6 años, para prevenir y detectar de forma precoz alteraciones del desarrollo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), programas de salud mental infanto-juvenil. Coincide con la plantilla oficial de scs-2026-138"
+   }
+  },
+  {
+   "id": "t28-r04",
+   "subdestreza": "t28-plan-cantabria",
+   "pregunta": "¿Cómo se atienden los TCA de forma ambulatoria en Torrelavega y Reinosa?",
+   "respuesta": "Con un equipo específico de profesionales con formación en TCA, con diferenciación por grupos de edad.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Plan de Salud Mental de Cantabria 2022-2026 (Gobierno de Cantabria), atención a los trastornos de la conducta alimentaria por áreas. Coincide con la plantilla oficial de scs-2026-137"
+   }
+  },
+  {
+   "id": "t28-r05",
+   "subdestreza": "t28-ansiedad-animo",
+   "pregunta": "Agorafobia, claustrofobia y acrofobia: ¿a qué es cada miedo?",
+   "respuesta": "Agorafobia, espacios abiertos o de los que es difícil salir; claustrofobia, espacios cerrados; acrofobia, alturas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+   }
+  },
+  {
+   "id": "t28-r06",
+   "subdestreza": "t28-ansiedad-animo",
+   "pregunta": "¿Qué otro nombre tiene la distimia y cuánto dura como mínimo en adultos?",
+   "respuesta": "Trastorno depresivo persistente; al menos dos años.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de trastornos mentales (clasificación y síntomas)"
+   }
+  },
+  {
+   "id": "t28-r07",
+   "subdestreza": "t28-psicosis-tca",
+   "pregunta": "¿Qué diferencia una alucinación de una ilusión?",
+   "respuesta": "La alucinación es una percepción sin objeto; la ilusión, la percepción deformada de un objeto real.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de esquizofrenia y trastornos psicóticos"
+   }
+  },
+  {
+   "id": "t28-r08",
+   "subdestreza": "t28-psicosis-tca",
+   "pregunta": "Di tres síntomas negativos de la esquizofrenia.",
+   "respuesta": "Aplanamiento afectivo, abulia, alogia, anhedonia o aislamiento social (tres de ellos).",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de esquizofrenia y trastornos psicóticos"
+   }
+  },
+  {
+   "id": "t28-r09",
+   "subdestreza": "t28-factores",
+   "pregunta": "¿Qué tres tipos de factores se relacionan con los trastornos mentales? Pon un ejemplo de cada uno.",
+   "respuesta": "Biológicos (genética, enfermedad física), psicológicos (acontecimientos vitales) y sociales (paro, pobreza, aislamiento).",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de factores que influyen en la salud mental"
+   }
+  },
+  {
+   "id": "t28-r10",
+   "subdestreza": "t28-dispositivos",
+   "pregunta": "¿En qué se diferencian la unidad de agudos, el hospital de día y la comunidad terapéutica?",
+   "respuesta": "Agudos: ingreso breve día y noche en el hospital general. Hospital de día: tratamiento de día y duerme en casa. Comunidad terapéutica: estancia de meses con la convivencia como tratamiento.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de dispositivos de la red de salud mental"
+   }
+  },
+  {
+   "id": "t28-r11",
+   "subdestreza": "t28-cuidados-agudos",
+   "pregunta": "¿En qué orden se aplican las medidas de contención ante la agitación?",
+   "respuesta": "Verbal y ambiental, farmacológica y, como último recurso, mecánica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de atención al paciente con trastorno mental en la unidad de hospitalización"
+   }
+  },
+  {
+   "id": "t28-r12",
+   "subdestreza": "t28-valoracion-eps",
+   "pregunta": "Di tres señales de alarma de recaída que se enseñan a la familia.",
+   "respuesta": "Insomnio, aislamiento, abandono de la medicación, irritabilidad o ideas extrañas (tres de ellas).",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de educación para la salud del paciente y la familia"
+   }
+  }
+ ],
+ "objeciones": [
+  {
+   "id": "t28-o01",
+   "subdestreza": "t28-cuidados-agudos",
+   "tras_pregunta": "t28-p021",
+   "planteamiento": "Pero si le pregunto directamente si piensa en suicidarse, ¿no le estaré metiendo la idea en la cabeza?",
+   "paso": {
+    "tipo": "vf",
+    "afirmacion": "Preguntar con respeto por las ideas de suicidio no aumenta el riesgo y ayuda a detectarlo.",
+    "correcta": true,
+    "pista": "Si la idea ya está, ¿qué cambia que alguien la nombre: el riesgo o la posibilidad de pedir ayuda?",
+    "tras": "Verdadero: es un mito. Hablarlo alivia y permite avisar a tiempo.",
+    "fuente": {
+     "tipo": "propio",
+     "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de conducta suicida (mitos y actuación)"
+    }
+   },
+   "cierre": "Callar no protege. Preguntar, acompañar y avisar, sí."
+  },
+  {
+   "id": "t28-o02",
+   "subdestreza": "t28-cuidados-agudos",
+   "tras_pregunta": "t28-p020",
+   "planteamiento": "Si le doy la razón un momento se calma. ¿No es mejor eso que verlo angustiado?",
+   "paso": {
+    "tipo": "elegir",
+    "pregunta": "¿Qué pasa con el delirio si un profesional lo confirma?",
+    "opciones": [
+     "Se refuerza",
+     "Desaparece",
+     "No cambia nada"
+    ],
+    "correcta": 0,
+    "pista": "Si alguien de bata te dice que tienes razón, ¿te lo crees más o menos?",
+    "tras": "Se refuerza. Se puede calmar la angustia sin confirmar la idea.",
+    "fuente": {
+     "tipo": "propio",
+     "referencia": "Propio, comprobar con: Promoción de salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), apartado de comunicación con el paciente con trastorno mental"
+    }
+   },
+   "cierre": "Acoge el miedo, no la idea."
+  },
+  {
+   "id": "t28-o03",
+   "subdestreza": "t28-dispositivos",
+   "tras_pregunta": "t28-p016",
+   "planteamiento": "Si el paciente está tan mal como para ir cada día al hospital, ¿no sería más seguro que se quedara a dormir?",
+   "paso": {
+    "tipo": "vf",
+    "afirmacion": "El hospital de día es una alternativa a la hospitalización completa para quien no necesita estar ingresado día y noche.",
+    "correcta": true,
+    "pista": "¿Quién decide el dispositivo: la gravedad de la crisis o la costumbre?",
+    "tras": "Verdadero: si necesita ingreso completo, va a la unidad de agudos; si no, el hospital de día mantiene su vida en casa.",
+    "fuente": {
+     "tipo": "propio",
+     "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de dispositivos de la red de salud mental"
+    }
+   },
+   "cierre": "Cada dispositivo tiene su paciente. Dormir en casa también es terapéutico."
+  }
+ ]
+}
