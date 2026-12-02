@@ -74,6 +74,10 @@
   }
   const PREGUNTAS = (BANCO.preguntas || []).filter(valida);
   const POR_ID = new Map(PREGUNTAS.map(p => [p.id, p]));
+  // Preguntas de examen oficial que ya no valen (cambió la norma o el criterio). No están en PREGUNTAS, así que no
+  // salen en práctica, simulacros ni recuentos: solo las enseña el modo «examen oficial», sin puntuar.
+  const DESACTUALIZADAS = (BANCO.desactualizadas || []).filter(p => valida(p) && p.oficial).map(p => Object.assign({}, p, { desactualizada: true, vigencia: p.vigencia || {} }));
+  const POR_ID_DESACTUALIZADA = new Map(DESACTUALIZADAS.map(p => [p.id, p]));
 
   // ---------- Progreso (modelo en progreso.js) ----------
   const P = window.Progreso;
@@ -553,6 +557,8 @@
     for (const p of ex.lista) {
       const r = ex.resp[p.id], ok = r === p.correcta;
       // Una pregunta en blanco no es una respuesta, pero entra en el repaso: no se sabía.
+      // Una desactualizada no deja rastro en el progreso: lo que hoy vale es otra cosa.
+      if (p.desactualizada) continue;
       if (r) registrar(p, ok); else P.registrarBlanco(datos, p.id);
       if (!puntua(p)) continue;
       if (ok) aciertos++; else if (r) fallos++; else blancos++;
@@ -571,13 +577,16 @@
     const pintarLista = filtro => {
       const items = ex.lista.map((p, j) => ({ p, j })).filter(({ p }) => !filtro || estadoDe(p) === filtro);
       lista.replaceChildren(...(items.length ? items.map(({ p, j }) => h("section", { class: "revision" },
-        h("p", { class: "etiqueta" }, `Pregunta ${j + 1} · ${materia(p.materia)[1]}${puntua(p) ? "" : " · reserva, no puntúa"}`), pregunta(p, ex.resp[p.id], true, null, false, ordenDe(p))))
+        h("p", { class: "etiqueta" }, `Pregunta ${j + 1} · ${materia(p.materia)[1]}${puntua(p) ? "" : p.desactualizada ? " · desactualizada, no puntúa" : " · reserva, no puntúa"}`),
+        p.desactualizada ? h("div", { class: "aviso" }, ico("aviso"), h("span", {}, h("strong", {}, "Hoy no se preguntaría así. "), p.vigencia.motivo || "La norma o el criterio han cambiado desde el examen.")) : null,
+        pregunta(p, ex.resp[p.id], true, null, false, ordenDe(p))))
         : [h("p", { class: "nota-pie", style: "text-align:center" }, filtro === "blanco" ? "No has dejado ninguna en blanco." : "No has fallado ninguna pregunta.")]));
     };
     pintarLista(null);
     const plaza = nota >= EXAMEN.plaza, falta = Math.round((EXAMEN.plaza - nota) * 100) / 100;
     const bruta = Math.round((aciertos * EXAMEN.acierto - fallos * EXAMEN.fallo) * 100) / 100;
-    const sinNota = ex.lista.length - total, enRepaso = ex.lista.filter(p => estadoDe(p) !== "acierto").length;
+    const viejas = ex.lista.filter(p => p.desactualizada).length, sinNota = ex.lista.length - total - viejas;
+    const enRepaso = ex.lista.filter(p => !p.desactualizada && estadoDe(p) !== "acierto").length;
     pantalla({ titulo: "Resultado", atras: { texto: "Inicio", href: "#/" } },
       h("div", { class: "resultado " + (apto ? "apto" : "noapto") },
         h("div", { class: "simbolo" }, ico(apto ? "check" : "x")),
@@ -591,7 +600,8 @@
         [[String(aciertos), "Aciertos"], [String(fallos), "Fallos"], [String(blancos), "En blanco"], [mmss(segundos), "Tiempo"]].map(([v, t]) => h("div", { class: "cifra" }, h("b", {}, v), h("span", {}, t)))),
       h("p", { class: "nota-pie" }, `${aciertos} × ${fmtNota(EXAMEN.acierto)} − ${fallos} × ${fmtNota(EXAMEN.fallo)} = ${fmtNota(bruta)} puntos`,
         total !== EXAMEN.preguntas ? `, que en la escala del examen de ${EXAMEN.preguntas} preguntas son ${fmtNota(nota)}.` : ".",
-        sinNota ? ` ${sinNota === 1 ? "Hay 1 pregunta de reserva que no ha hecho falta y no entra" : `Hay ${sinNota} preguntas de reserva que no han hecho falta y no entran`} en la nota.` : ""),
+        sinNota ? ` ${sinNota === 1 ? "Hay 1 pregunta de reserva que no ha hecho falta y no entra" : `Hay ${sinNota} preguntas de reserva que no han hecho falta y no entran`} en la nota.` : "",
+        viejas ? ` ${viejas === 1 ? "Tampoco entra 1 pregunta desactualizada: lo que preguntaba" : `Tampoco entran ${viejas} preguntas desactualizadas: lo que preguntaban`} ya no vale hoy.` : ""),
       extra,
       tarjetaRacha("racha-resultado"),
       h("div", { class: "pila" },
@@ -1033,7 +1043,7 @@
   }
   // Preguntas del banco o, si una extensión las conoce (App.items), ejercicios del camino.
   const ITEMS = [];
-  const itemPorId = id => POR_ID.get(id) || ITEMS.reduce((x, fn) => x || fn(id), null);
+  const itemPorId = id => POR_ID.get(id) || POR_ID_DESACTUALIZADA.get(id) || ITEMS.reduce((x, fn) => x || fn(id), null);
   function testEnCurso() {
     const e = datos.enCurso;
     if (!e || e.fin) return null;
@@ -1134,7 +1144,7 @@
   window.App = {
     h, ico, ICONOS, fila, grupo, cabecera, cifras, segmentos, pantalla, hoja, vacio, avance, pregunta, barajar, priorizar, plural, fechaES, fechaCorta, mmss,
     materia, nombreTema, textoFuente, tarjetaRacha, tarjetaContinuar, extrasInicio, fallosDeHoy, sonar, seccionNube, textoNube, repintarSiSeguro, practicar, empezarExamen, pararReloj, repintar: () => ruta(),
-    MATERIAS, TEMAS_GENERALES, LETRAS, EXAMENES, PREGUNTAS, POR_ID, POR_MATERIA, TODAS, EXAMEN, EXAMEN_PREGUNTAS, fmtNota, minutosExamen, componerSimulacro, cuentasExamen,
+    MATERIAS, TEMAS_GENERALES, LETRAS, EXAMENES, PREGUNTAS, DESACTUALIZADAS, POR_ID, POR_MATERIA, TODAS, EXAMEN, EXAMEN_PREGUNTAS, fmtNota, minutosExamen, componerSimulacro, cuentasExamen,
     get datos() { return datos; }, guardar,
     get sesion() { return sesion; },
     // Test a medias: fn(ctx) devuelve { alTerminar, repetir } para retomar un test del modo dado

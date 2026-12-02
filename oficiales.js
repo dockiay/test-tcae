@@ -11,18 +11,19 @@
   // Un examen: las preguntas del cuadernillo que hay en el banco, en su orden, y detrás las de reserva.
   // Las anuladas no están (el banco no las publica). Por cada pregunta del cuadernillo que falta puntúa
   // una reserva, por su orden, que es lo que hace el tribunal; las demás reservas se responden pero no
-  // entran en la nota.
+  // entran en la nota. Las desactualizadas (lo que preguntaban ya no vale hoy) salen en su sitio, para
+  // que el examen sea el que fue, pero no puntúan ni hacen entrar una reserva.
   function examen(clave) {
     const def = A.EXAMENES[clave];
     if (!def) return null;
-    const suyas = A.PREGUNTAS.filter(p => p.oficial && p.oficial.examen === clave);
-    if (!suyas.length) return null;
+    const suyas = [...A.PREGUNTAS, ...(A.DESACTUALIZADAS || [])].filter(p => p.oficial && p.oficial.examen === clave);
+    if (!suyas.some(p => !p.desactualizada)) return null;
     const porNumero = (a, b) => a.oficial.numero - b.oficial.numero;
     const cuerpo = suyas.filter(p => !p.oficial.reserva).sort(porNumero), reservas = suyas.filter(p => p.oficial.reserva).sort(porNumero);
-    const faltan = Math.max(0, def.preguntas - cuerpo.length), entran = reservas.slice(0, faltan);
-    const lista = [...cuerpo, ...reservas];
-    return { clave, def, lista, cuerpo, reservas, faltan, puntuan: cuerpo.length + entran.length,
-      noPuntuan: new Set(reservas.slice(faltan).map(p => p.id)),
+    const faltan = Math.max(0, def.preguntas - cuerpo.length), entran = new Set(reservas.slice(0, faltan));
+    const lista = [...cuerpo, ...reservas], viejas = lista.filter(p => p.desactualizada);
+    const noPuntuan = new Set(lista.filter(p => p.desactualizada || (p.oficial.reserva && !entran.has(p))).map(p => p.id));
+    return { clave, def, lista, cuerpo, reservas, faltan, viejas, puntuan: lista.length - noPuntuan.size, noPuntuan,
       // El tiempo real si se conoce; si no, al ritmo del examen (185 minutos para 150 preguntas).
       segundos: def.minutos ? def.minutos * 60 : P.segundosExamen(def.preguntas) };
   }
@@ -42,10 +43,13 @@
       grupo("", fila({ titulo: "Preguntas", valor: x.reservas.length ? `${x.cuerpo.length} y ${x.reservas.length} de reserva` : String(x.cuerpo.length) }),
         fila({ titulo: "Tiempo", valor: `${minutos} minutos` }),
         fila({ titulo: "Para aprobar", valor: `${A.EXAMEN.notaMin} de ${A.EXAMEN.notaMax}` }),
-        x.faltan ? fila({ titulo: x.faltan === 1 ? "Pregunta anulada" : "Preguntas anuladas", valor: String(x.faltan) }) : null),
+        x.faltan ? fila({ titulo: x.faltan === 1 ? "Pregunta anulada" : "Preguntas anuladas", valor: String(x.faltan) }) : null,
+        x.viejas.length ? fila({ titulo: x.viejas.length === 1 ? "Pregunta desactualizada" : "Preguntas desactualizadas", valor: String(x.viejas.length) }) : null),
       h("p", { class: "nota-pie" }, "Las preguntas salen en el orden del cuadernillo y las opciones con su letra original. Las de reserva van al final",
         !x.faltan ? " y no entran en la nota: solo se usan si el tribunal anula alguna pregunta."
           : x.faltan === 1 ? " y solo puntúa la primera, que sustituye a la anulada." : ` y solo puntúan las ${Math.min(x.faltan, x.reservas.length)} primeras, que sustituyen a las anuladas.`),
+      x.viejas.length ? h("p", { class: "nota-pie" }, x.viejas.length === 1 ? "Hay 1 pregunta que hoy no se preguntaría así, porque la norma o el temario han cambiado. Sale en su sitio, pero no puntúa ni entra en tu repaso."
+        : `Hay ${x.viejas.length} preguntas que hoy no se preguntarían así, porque la norma o el temario han cambiado. Salen en su sitio, pero no puntúan ni entran en tu repaso.`) : null,
       h("p", { class: "nota-pie" }, `Cada acierto suma ${fmtNota(A.EXAMEN.acierto)} y cada fallo resta ${fmtNota(A.EXAMEN.fallo)}; en blanco ni suma ni resta.`,
         x.puntuan !== A.EXAMEN.preguntas ? ` Como puntúan ${x.puntuan} preguntas, la nota se lleva a la escala de ${A.EXAMEN.notaMax} puntos del examen de ${A.EXAMEN.preguntas}.` : "",
         x.def.minutos ? "" : ` El tiempo está calculado al ritmo del examen actual (${A.EXAMEN.minutos} minutos para ${A.EXAMEN.preguntas} preguntas).`),
