@@ -2993,6 +2993,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 113,
     "reserva": false
+   },
+   "subdestreza": "t26-traumatismos",
+   "ideas": {
+    "a": "t26-tijeras-lister",
+    "b": "t26-tijeras-lister",
+    "c": "t26-tijeras-lister"
    }
   },
   {
@@ -3019,7 +3025,8 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 114,
     "reserva": false
-   }
+   },
+   "subdestreza": "t26-heridas"
   },
   {
    "id": "scs-2023-115",
@@ -3045,6 +3052,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 115,
     "reserva": false
+   },
+   "subdestreza": "t26-pas",
+   "ideas": {
+    "a": "t26-objetivo-unico",
+    "b": "t26-objetivo-unico",
+    "c": "t26-objetivo-unico"
    }
   },
   {
@@ -3071,6 +3084,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 116,
     "reserva": false
+   },
+   "subdestreza": "t26-pas",
+   "ideas": {
+    "b": "t26-pas-a-de-actuar",
+    "c": "t26-pas-a-de-actuar",
+    "d": "t26-socorrer-primero"
    }
   },
   {
@@ -3097,7 +3116,8 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 117,
     "reserva": false
-   }
+   },
+   "subdestreza": "t26-urgencia"
   },
   {
    "id": "scs-2023-118",
@@ -3123,6 +3143,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 118,
     "reserva": false
+   },
+   "subdestreza": "t26-via-aerea",
+   "ideas": {
+    "a": "t26-asfixia-causa",
+    "c": "t26-asfixia-causa",
+    "d": "t26-sincope-confusiones"
    }
   },
   {
@@ -3149,6 +3175,11 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 119,
     "reserva": false
+   },
+   "subdestreza": "t26-rcp",
+   "ideas": {
+    "a": "t26-rcp-lugar",
+    "b": "t26-rcp-lugar"
    }
   },
   {
@@ -3175,6 +3206,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 120,
     "reserva": false
+   },
+   "subdestreza": "t26-shock",
+   "ideas": {
+    "a": "t26-shock-tipos",
+    "c": "t26-shock-tipos",
+    "d": "t26-shock-tipos"
    }
   },
   {
@@ -3201,6 +3238,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 121,
     "reserva": false
+   },
+   "subdestreza": "t26-heridas",
+   "ideas": {
+    "b": "t26-incisa-contusa",
+    "c": "t26-abrasion-avulsion",
+    "d": "t26-punzante-longitud"
    }
   },
   {
@@ -3227,6 +3270,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 122,
     "reserva": false
+   },
+   "subdestreza": "t26-heridas",
+   "ideas": {
+    "a": "t26-profundidad-capas",
+    "b": "t26-profundidad-capas",
+    "d": "t26-profundidad-capas"
    }
   },
   {
@@ -3253,6 +3302,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 123,
     "reserva": false
+   },
+   "subdestreza": "t26-hemorragias",
+   "ideas": {
+    "a": "t26-nombres-hemorragias",
+    "b": "t26-nombres-hemorragias",
+    "c": "t26-nombres-hemorragias"
    }
   },
   {
@@ -3279,6 +3334,11 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 124,
     "reserva": false
+   },
+   "subdestreza": "t26-quemaduras",
+   "ideas": {
+    "b": "t26-grados-quemadura",
+    "c": "t26-grados-quemadura"
    }
   },
   {
@@ -4085,6 +4145,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 7,
     "reserva": true
+   },
+   "subdestreza": "t26-shock",
+   "ideas": {
+    "b": "t26-sincope-confusiones",
+    "c": "t26-sincope-confusiones",
+    "d": "t26-sincope-confusiones"
    }
   },
   {
@@ -5551,6 +5617,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 48,
     "reserva": false
+   },
+   "subdestreza": "t26-pas",
+   "ideas": {
+    "a": "t26-pas-a-de-actuar",
+    "b": "t26-pas-a-de-actuar",
+    "c": "t26-pas-a-de-actuar"
    }
   },
   {
@@ -6253,7 +6325,8 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 75,
     "reserva": false
-   }
+   },
+   "subdestreza": "t26-carro"
   },
   {
    "id": "scs-2024-076",
@@ -6279,6 +6352,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 76,
     "reserva": false
+   },
+   "subdestreza": "t26-via-aerea",
+   "ideas": {
+    "a": "t26-ovace-rcp-ya",
+    "b": "t26-ovace-rcp-ya",
+    "d": "t26-hablar-da-igual"
    },
    "vigencia": {
     "estado": "vigente_con_nota",
@@ -6310,6 +6389,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 77,
     "reserva": false
+   },
+   "subdestreza": "t26-hemorragias",
+   "ideas": {
+    "a": "t26-clasif-criterios",
+    "b": "t26-clasif-criterios",
+    "c": "t26-clasif-criterios"
    }
   },
   {
@@ -6336,6 +6421,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 78,
     "reserva": false
+   },
+   "subdestreza": "t26-rcp",
+   "ideas": {
+    "a": "t26-rcpb-siglas",
+    "b": "t26-rcpb-siglas",
+    "c": "t26-rcpb-siglas"
    }
   },
   {
@@ -6362,6 +6453,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 79,
     "reserva": false
+   },
+   "subdestreza": "t26-via-aerea",
+   "ideas": {
+    "a": "t26-ovace-rcp-ya",
+    "c": "t26-ovace-rcp-ya",
+    "d": "t26-ovace-remedios"
    }
   },
   {
@@ -6388,7 +6485,8 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 80,
     "reserva": false
-   }
+   },
+   "subdestreza": "t26-carro"
   },
   {
    "id": "scs-2024-081",
@@ -7116,7 +7214,8 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 8,
     "reserva": true
-   }
+   },
+   "subdestreza": "t26-rcp"
   },
   {
    "id": "scs-2024-r09",
@@ -9021,6 +9120,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 69,
     "reserva": false
+   },
+   "subdestreza": "t26-heridas",
+   "ideas": {
+    "a": "t26-cicatrizacion-cierre",
+    "c": "t26-cicatrizacion-cierre"
    }
   },
   {
@@ -10321,6 +10425,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 119,
     "reserva": false
+   },
+   "subdestreza": "t26-traumatismos",
+   "ideas": {
+    "a": "t26-lesiones-definiciones",
+    "c": "t26-lesiones-definiciones",
+    "d": "t26-lesiones-definiciones"
    }
   },
   {
@@ -10347,6 +10457,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 120,
     "reserva": false
+   },
+   "subdestreza": "t26-heridas",
+   "ideas": {
+    "b": "t26-incisa-contusa",
+    "c": "t26-punzante-longitud"
    }
   },
   {
@@ -10373,6 +10488,10 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 121,
     "reserva": false
+   },
+   "subdestreza": "t26-heridas",
+   "ideas": {
+    "a": "t26-abrasion-avulsion"
    }
   },
   {
@@ -10399,6 +10518,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 122,
     "reserva": false
+   },
+   "subdestreza": "t26-heridas",
+   "ideas": {
+    "a": "t26-profundidad-capas",
+    "c": "t26-penetrante-perforante",
+    "d": "t26-penetrante-perforante"
    }
   },
   {
@@ -10425,6 +10550,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 123,
     "reserva": false
+   },
+   "subdestreza": "t26-hemorragias",
+   "ideas": {
+    "b": "t26-arterial-venosa",
+    "c": "t26-arterial-venosa",
+    "d": "t26-clasif-criterios"
    }
   },
   {
@@ -10451,6 +10582,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 124,
     "reserva": false
+   },
+   "subdestreza": "t26-quemaduras",
+   "ideas": {
+    "a": "t26-regla-nueve",
+    "c": "t26-regla-nueve",
+    "d": "t26-regla-nueve"
    }
   },
   {
@@ -10477,6 +10614,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 125,
     "reserva": false
+   },
+   "subdestreza": "t26-traumatismos",
+   "ideas": {
+    "a": "t26-lesiones-definiciones",
+    "b": "t26-lesiones-definiciones",
+    "d": "t26-lesiones-definiciones"
    }
   },
   {
@@ -10503,6 +10646,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 126,
     "reserva": false
+   },
+   "subdestreza": "t26-traumatismos",
+   "ideas": {
+    "a": "t26-vendaje-tipos",
+    "c": "t26-vendaje-tipos",
+    "d": "t26-vendaje-tipos"
    }
   },
   {
@@ -10529,6 +10678,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 127,
     "reserva": false
+   },
+   "subdestreza": "t26-urgencia",
+   "ideas": {
+    "b": "t26-gravedad-aparente",
+    "d": "t26-gravedad-aparente"
    }
   },
   {
@@ -10555,6 +10709,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 128,
     "reserva": false
+   },
+   "subdestreza": "t26-carro",
+   "ideas": {
+    "a": "t26-desfibrilador-cajon",
+    "b": "t26-desfibrilador-cajon",
+    "d": "t26-desfibrilador-cajon"
    }
   },
   {
@@ -10581,6 +10741,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 129,
     "reserva": false
+   },
+   "subdestreza": "t26-carro",
+   "ideas": {
+    "a": "t26-carro-con-llave",
+    "c": "t26-carro-orden-libre",
+    "d": "t26-carro-uso-diario"
    }
   },
   {
@@ -11402,6 +11568,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 10,
     "reserva": true
+   },
+   "subdestreza": "t26-urgencia",
+   "ideas": {
+    "a": "t26-fractura-emergencia",
+    "d": "t26-fractura-emergencia"
    }
   },
   {
@@ -12647,6 +12818,1302 @@ window.BANCO = {
      "d": "El artículo 6 reconoce su origen cántabro, pero en ningún caso derechos políticos."
     },
     "truco": "Español + empadronado en Cantabria."
+   }
+  },
+  {
+   "id": "t26-p001",
+   "tema": "urgencia",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "¿Qué diferencia una emergencia de una urgencia?",
+   "opciones": {
+    "a": "En la emergencia existe un riesgo vital inminente que exige atención inmediata.",
+    "b": "En la emergencia el paciente llega en ambulancia.",
+    "c": "En la emergencia el paciente refiere un dolor muy intenso.",
+    "d": "Ninguna: son términos sinónimos."
+   },
+   "correcta": "a",
+   "explicacion": "La emergencia es la urgencia con riesgo vital inminente.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), concepto de urgencia y emergencia; prioridad y triaje"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-urgencia",
+   "ideas": {
+    "b": "t26-gravedad-aparente",
+    "c": "t26-gravedad-aparente",
+    "d": "t26-urgencia-es-emergencia"
+   },
+   "leccion": {
+    "porque": "Urgencia es lo que requiere atención pronto. Emergencia es la urgencia en la que además hay riesgo inminente para la vida, y por eso exige atención inmediata.",
+    "descartes": {
+     "b": "El medio de transporte no define la gravedad: hay traslados en ambulancia de pacientes estables.",
+     "c": "El dolor no mide el riesgo vital: puede haber mucho dolor sin peligro para la vida.",
+     "d": "No son sinónimos: toda emergencia es urgencia, pero no toda urgencia es emergencia."
+    },
+    "truco": "Emergencia es urgencia con la vida en juego."
+   }
+  },
+  {
+   "id": "t26-p002",
+   "tema": "urgencia",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "En un servicio de urgencias, el triaje consiste en:",
+   "opciones": {
+    "a": "Clasificar a los pacientes según su gravedad para establecer la prioridad de atención.",
+    "b": "Atender a los pacientes por riguroso orden de llegada.",
+    "c": "Atender en primer lugar a los pacientes que más se quejan.",
+    "d": "Registrar los datos administrativos del paciente a su llegada."
+   },
+   "correcta": "a",
+   "explicacion": "Triaje es clasificar por gravedad para decidir quién va antes.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), concepto de urgencia y emergencia; prioridad y triaje"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-urgencia",
+   "ideas": {
+    "b": "t26-triaje-registro",
+    "c": "t26-gravedad-aparente",
+    "d": "t26-triaje-registro"
+   },
+   "leccion": {
+    "porque": "El triaje clasifica a los pacientes según su gravedad para decidir el orden de atención. El más grave pasa antes, aunque haya llegado el último.",
+    "descartes": {
+     "b": "En urgencias no manda el orden de llegada: para eso existe el triaje.",
+     "c": "Quejarse más no significa estar más grave; quien no responde puede estar peor.",
+     "d": "El registro de datos es admisión. El triaje es una valoración de la gravedad."
+    },
+    "truco": "Triaje: primero el más grave."
+   }
+  },
+  {
+   "id": "t26-p003",
+   "tema": "urgencia",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Un paciente acude por un esguince de tobillo tras una caída. Está consciente, estable y refiere bastante dolor. Esta situación se clasifica como:",
+   "opciones": {
+    "a": "Urgencia, porque necesita atención pero no hay riesgo vital inminente.",
+    "b": "Emergencia, porque el dolor es intenso.",
+    "c": "Emergencia, porque toda lesión de hueso o articulación lo es.",
+    "d": "Urgencia y emergencia a la vez, porque son lo mismo."
+   },
+   "correcta": "a",
+   "explicacion": "Requiere atención, pero sin riesgo vital inminente: urgencia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), concepto de urgencia y emergencia; prioridad y triaje"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-urgencia",
+   "ideas": {
+    "b": "t26-gravedad-aparente",
+    "c": "t26-fractura-emergencia",
+    "d": "t26-urgencia-es-emergencia"
+   },
+   "leccion": {
+    "porque": "El esguince necesita atención, pero no pone en peligro la vida de forma inmediata. Eso es una urgencia, no una emergencia.",
+    "descartes": {
+     "b": "El dolor intenso no convierte una situación en emergencia si no hay riesgo vital.",
+     "c": "Una lesión de hueso o articulación sin complicaciones graves es urgencia, no emergencia.",
+     "d": "No son lo mismo: la emergencia exige riesgo vital inminente."
+    },
+    "truco": "Duele mucho no es lo mismo que peligra la vida."
+   }
+  },
+  {
+   "id": "t26-p004",
+   "tema": "pas",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "En la conducta PAS, el paso de «proteger» consiste en:",
+   "opciones": {
+    "a": "Asegurar la zona para evitar nuevos accidentes, protegiéndose uno mismo, a la víctima y a los demás.",
+    "b": "Socorrer a la víctima en cuanto se llega, y asegurar la zona después.",
+    "c": "Sacar a la víctima del vehículo lo antes posible.",
+    "d": "Proteger solo a la víctima: la seguridad del socorrista es secundaria."
+   },
+   "correcta": "a",
+   "explicacion": "Proteger es asegurar la zona para todos, también para el socorrista.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), primeros auxilios: objetivos y conducta PAS"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-pas",
+   "ideas": {
+    "b": "t26-socorrer-primero",
+    "c": "t26-mover-herido",
+    "d": "t26-socorrer-primero"
+   },
+   "leccion": {
+    "porque": "Proteger es lo primero: asegurar el lugar (señalizar, apagar el motor, alejarse del peligro) para que no haya nuevas víctimas, empezando por el socorrista.",
+    "descartes": {
+     "b": "Socorrer sin asegurar la zona puede crear más víctimas: proteger va antes.",
+     "c": "Al herido no se le mueve salvo peligro inmediato; sacarle puede agravar lesiones.",
+     "d": "El socorrista también se protege: si queda herido, nadie ayuda a la víctima."
+    },
+    "truco": "Sin proteger no se socorre."
+   }
+  },
+  {
+   "id": "t26-p005",
+   "tema": "pas",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Ante un accidente de tráfico con heridos, el orden correcto de actuación es:",
+   "opciones": {
+    "a": "Proteger, avisar y socorrer.",
+    "b": "Proteger, actuar y socorrer.",
+    "c": "Socorrer, avisar y proteger.",
+    "d": "Sacar a las víctimas a un lugar cómodo, avisar y socorrer."
+   },
+   "correcta": "a",
+   "explicacion": "PAS: proteger, avisar (112) y socorrer, en ese orden.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), primeros auxilios: objetivos y conducta PAS"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-pas",
+   "ideas": {
+    "b": "t26-pas-a-de-actuar",
+    "c": "t26-socorrer-primero",
+    "d": "t26-mover-herido"
+   },
+   "leccion": {
+    "porque": "La conducta PAS se aplica en su orden: proteger la zona, avisar al 112 y socorrer a las víctimas.",
+    "descartes": {
+     "b": "La A de PAS es avisar, no actuar: sin aviso no llega la ayuda profesional.",
+     "c": "Socorrer sin proteger puede crear nuevas víctimas.",
+     "d": "No se mueve al herido salvo peligro inmediato."
+    },
+    "truco": "PAS: proteger, avisar (112), socorrer."
+   }
+  },
+  {
+   "id": "t26-p006",
+   "tema": "pas",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Son objetivos básicos de los primeros auxilios:",
+   "opciones": {
+    "a": "Mantener con vida a la víctima, evitar nuevas lesiones o complicaciones y garantizar un traslado en condiciones adecuadas.",
+    "b": "Solo mantener con vida a la víctima; lo demás corresponde al hospital.",
+    "c": "Trasladar a la víctima cuanto antes, aunque sea en un vehículo particular.",
+    "d": "Solo aliviar el dolor de la víctima hasta que llegue la ayuda."
+   },
+   "correcta": "a",
+   "explicacion": "Vida, evitar complicaciones y traslado adecuado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), primeros auxilios: objetivos y conducta PAS"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-pas",
+   "ideas": {
+    "b": "t26-objetivo-unico",
+    "c": "t26-mover-herido",
+    "d": "t26-objetivo-unico"
+   },
+   "leccion": {
+    "porque": "Los primeros auxilios buscan tres cosas a la vez: mantener con vida, evitar nuevas lesiones o complicaciones y asegurar que el traslado sea en condiciones adecuadas.",
+    "descartes": {
+     "b": "Mantener con vida es uno de los objetivos, pero no el único: evitar complicaciones también lo es.",
+     "c": "Un traslado rápido pero inadecuado puede agravar las lesiones; se avisa al 112.",
+     "d": "Calmar el dolor ayuda, pero no es el objetivo básico."
+    },
+    "truco": "Vida, no empeorar, traslado."
+   }
+  },
+  {
+   "id": "t26-p007",
+   "tema": "rcp",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Según las recomendaciones actuales del Consejo Europeo de Resucitación, en un adulto se inician las maniobras de RCP cuando:",
+   "opciones": {
+    "a": "No responde y no respira con normalidad.",
+    "b": "Se ha comprobado la ausencia de pulso carotídeo durante al menos un minuto.",
+    "c": "No hay ningún movimiento respiratorio; las bocanadas aisladas se consideran respiración.",
+    "d": "Se ha trasladado a la víctima a un lugar donde pueda monitorizarse."
+   },
+   "correcta": "a",
+   "explicacion": "No responde y no respira con normalidad: llamar y empezar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-rcp",
+   "ideas": {
+    "b": "t26-comprobar-pulso",
+    "c": "t26-gasping-respira",
+    "d": "t26-rcp-lugar"
+   },
+   "leccion": {
+    "porque": "Las recomendaciones ERC piden empezar la RCP si la víctima no responde y no respira con normalidad, tras comprobarlo en no más de 10 segundos.",
+    "descartes": {
+     "b": "No se exige buscar el pulso, y menos durante un minuto: es difícil y retrasa las compresiones.",
+     "c": "Las bocanadas agónicas no son respiración normal: son signo de parada.",
+     "d": "La RCP se empieza donde está la víctima; el traslado sin compresiones deja el cerebro sin sangre."
+    },
+    "truco": "No responde, no respira normal: comprime."
+   }
+  },
+  {
+   "id": "t26-p008",
+   "tema": "rcp",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "En la RCP básica del adulto, las compresiones torácicas se realizan:",
+   "opciones": {
+    "a": "A un ritmo de 100 a 120 por minuto y con una profundidad de 5 a 6 cm.",
+    "b": "A un ritmo de 60 a 80 por minuto, como el pulso en reposo, y con una profundidad de 5 a 6 cm.",
+    "c": "A un ritmo de 100 a 120 por minuto y con una profundidad de 2 a 3 cm, para no lesionar las costillas.",
+    "d": "A un ritmo de unas 60 por minuto y con una profundidad de 2 a 3 cm."
+   },
+   "correcta": "a",
+   "explicacion": "100-120 por minuto, 5-6 cm.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-rcp",
+   "ideas": {
+    "b": "t26-compresiones-suaves",
+    "c": "t26-compresiones-suaves",
+    "d": "t26-compresiones-suaves"
+   },
+   "leccion": {
+    "porque": "Las compresiones se hacen en el centro del pecho, a 100-120 por minuto y a 5-6 cm de profundidad, dejando que el tórax se reexpanda del todo.",
+    "descartes": {
+     "b": "60-80 por minuto es el pulso en reposo; para mover la sangre en una parada hace falta más ritmo.",
+     "c": "2-3 cm no comprimen el corazón lo suficiente.",
+     "d": "Es demasiado lento y demasiado superficial: la sangre apenas se mueve."
+    },
+    "truco": "Cien a ciento veinte, cinco a seis."
+   }
+  },
+  {
+   "id": "t26-p009",
+   "tema": "rcp",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "En la RCP básica del adulto, la relación entre compresiones torácicas y ventilaciones es:",
+   "opciones": {
+    "a": "30:2",
+    "b": "15:2",
+    "c": "5:1",
+    "d": "15:1"
+   },
+   "correcta": "a",
+   "explicacion": "30 compresiones y 2 ventilaciones.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-rcp",
+   "ideas": {
+    "b": "t26-relacion-15-2",
+    "c": "t26-relacion-15-2",
+    "d": "t26-relacion-15-2"
+   },
+   "leccion": {
+    "porque": "En el adulto se alternan 30 compresiones y 2 ventilaciones, con uno o con dos reanimadores.",
+    "descartes": {
+     "b": "15:2 no es la relación del adulto; se mezcla con otras situaciones.",
+     "c": "5:1 es una relación antigua que ya no se usa.",
+     "d": "15:1 no es ninguna relación de las recomendaciones."
+    },
+    "truco": "Adulto: treinta y dos."
+   }
+  },
+  {
+   "id": "t26-p010",
+   "tema": "rcp",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Respecto a la RCP básica (RCPB) en el adulto, es correcto:",
+   "opciones": {
+    "a": "Se realiza en el lugar donde se encuentra la víctima, salvo peligro, en decúbito supino sobre una superficie firme.",
+    "b": "Antes de empezar se coloca a la víctima en posición de Trendelenburg.",
+    "c": "RCPB son las siglas de reanimación cardiaca básica.",
+    "d": "Antes de empezar hay que comprobar el pulso durante un minuto."
+   },
+   "correcta": "a",
+   "explicacion": "Donde está la víctima, boca arriba y sobre superficie dura.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-rcp",
+   "ideas": {
+    "b": "t26-rcp-lugar",
+    "c": "t26-rcpb-siglas",
+    "d": "t26-comprobar-pulso"
+   },
+   "leccion": {
+    "porque": "La RCP se hace donde está la víctima, salvo que haya peligro, en decúbito supino sobre una superficie firme, para que las compresiones sean eficaces.",
+    "descartes": {
+     "b": "El Trendelenburg no tiene papel en la RCP: se hace boca arriba y en plano.",
+     "c": "RCPB es reanimación cardiopulmonar básica: incluye ventilaciones.",
+     "d": "No se exige comprobar el pulso; basta con que no responda y no respire con normalidad."
+    },
+    "truco": "Boca arriba, en duro y donde cae."
+   }
+  },
+  {
+   "id": "t26-p011",
+   "tema": "via_aerea",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Un adulto se atraganta mientras come. Tose con fuerza y puede hablar. ¿Qué debes hacer?",
+   "opciones": {
+    "a": "Animarle a seguir tosiendo y vigilarle.",
+    "b": "Hacerle compresiones abdominales de inmediato.",
+    "c": "Tumbarle en el suelo e iniciar la RCP.",
+    "d": "Darle agua o pan para que arrastre el objeto."
+   },
+   "correcta": "a",
+   "explicacion": "Tos eficaz: animar a toser y vigilar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), obstrucción de la vía aérea por cuerpo extraño; y Recomendaciones ERC 2025 (CERCP), atragantamiento (OVACE) en el adulto"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-via-aerea",
+   "ideas": {
+    "b": "t26-hablar-da-igual",
+    "c": "t26-ovace-rcp-ya",
+    "d": "t26-ovace-remedios"
+   },
+   "leccion": {
+    "porque": "Si tose con fuerza y puede hablar, la obstrucción es leve: la tos es lo más eficaz. Se le anima a toser y se le vigila por si empeora.",
+    "descartes": {
+     "b": "Las compresiones abdominales se reservan para cuando la tos deja de ser eficaz.",
+     "c": "Está consciente y el corazón late: la RCP es para cuando pierde la conciencia.",
+     "d": "Dar de comer o beber puede empeorar la obstrucción."
+    },
+    "truco": "Si tose, que tosa."
+   }
+  },
+  {
+   "id": "t26-p012",
+   "tema": "via_aerea",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Un adulto consciente con obstrucción grave de la vía aérea por un cuerpo extraño (no puede toser, hablar ni respirar). Según las recomendaciones del ERC, debes:",
+   "opciones": {
+    "a": "Dar hasta 5 golpes en la espalda y, si no se resuelve, hasta 5 compresiones abdominales, alternándolos.",
+    "b": "Tumbarle en decúbito supino e iniciar 30 compresiones torácicas.",
+    "c": "Pedirle que haga la maniobra de Valsalva.",
+    "d": "Hacer un barrido con los dedos a ciegas para extraer el objeto."
+   },
+   "correcta": "a",
+   "explicacion": "Cinco golpes en la espalda y cinco compresiones abdominales, alternando.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), obstrucción de la vía aérea por cuerpo extraño; y Recomendaciones ERC 2025 (CERCP), atragantamiento (OVACE) en el adulto"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-via-aerea",
+   "ideas": {
+    "b": "t26-ovace-rcp-ya",
+    "c": "t26-ovace-remedios",
+    "d": "t26-ovace-remedios"
+   },
+   "leccion": {
+    "porque": "Si la tos no es eficaz y está consciente, se dan hasta 5 golpes entre los omóplatos y, si no sale el objeto, hasta 5 compresiones abdominales (Heimlich), alternando.",
+    "descartes": {
+     "b": "Mientras está consciente no se tumba ni se empieza la RCP.",
+     "c": "La Valsalva no es una maniobra de desobstrucción.",
+     "d": "El barrido a ciegas puede empujar el objeto más adentro."
+    },
+    "truco": "Cinco golpes, cinco compresiones, y vuelta a empezar."
+   }
+  },
+  {
+   "id": "t26-p013",
+   "tema": "via_aerea",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "La dificultad para respirar debida a la falta o disminución de oxígeno en el aire respirado, con menor aporte de oxígeno a los tejidos, se denomina:",
+   "opciones": {
+    "a": "Asfixia.",
+    "b": "Atragantamiento.",
+    "c": "Síncope.",
+    "d": "Parada cardiorrespiratoria."
+   },
+   "correcta": "a",
+   "explicacion": "Asfixia: falta de oxígeno.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), asfixia y alteraciones de la respiración"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-via-aerea",
+   "ideas": {
+    "b": "t26-asfixia-causa",
+    "c": "t26-sincope-confusiones",
+    "d": "t26-asfixia-causa"
+   },
+   "leccion": {
+    "porque": "La asfixia es la dificultad o imposibilidad de respirar por falta de oxígeno, que deja a los tejidos sin el que necesitan.",
+    "descartes": {
+     "b": "El atragantamiento es una de las causas de asfixia, no la asfixia en sí.",
+     "c": "El síncope es una pérdida de conciencia por falta de riego cerebral.",
+     "d": "La parada puede ser la consecuencia de una asfixia, no su definición."
+    },
+    "truco": "Asfixia: falta oxígeno. Atragantamiento: una causa."
+   }
+  },
+  {
+   "id": "t26-p014",
+   "tema": "carro",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Respecto al carro de parada, es correcto:",
+   "opciones": {
+    "a": "Debe estar en un lugar fijo y accesible de la unidad, precintado y con su contenido revisado.",
+    "b": "Debe guardarse cerrado con llave, fuera de la unidad, para evitar su uso indebido.",
+    "c": "Su material puede usarse en las curas diarias, siempre que se reponga después.",
+    "d": "Cada turno puede reordenar los cajones según su forma de trabajar."
+   },
+   "correcta": "a",
+   "explicacion": "Accesible, precintado y revisado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), carro de parada: ubicación, contenido, reposición y revisión"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-carro",
+   "ideas": {
+    "b": "t26-carro-con-llave",
+    "c": "t26-carro-uso-diario",
+    "d": "t26-carro-orden-libre"
+   },
+   "leccion": {
+    "porque": "El carro tiene que llegar y abrirse en segundos: está en un sitio fijo y accesible, precintado (no con llave), completo y revisado.",
+    "descartes": {
+     "b": "Una llave o un carro lejos hacen perder tiempo en la parada.",
+     "c": "El material del carro es solo para las urgencias vitales; si se usa para otra cosa, puede faltar.",
+     "d": "El orden es fijo para todos, para encontrar cada cosa sin buscar."
+    },
+    "truco": "Precinto sí, llave no."
+   }
+  },
+  {
+   "id": "t26-p015",
+   "tema": "carro",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "La revisión y reposición del carro de parada se realiza:",
+   "opciones": {
+    "a": "Después de cada uso y, además, de forma periódica según el protocolo de la unidad.",
+    "b": "Solo cuando se detecta que falta algún material.",
+    "c": "Una vez al año, coincidiendo con el inventario de la unidad.",
+    "d": "Solo después de una parada; si no se ha usado, no hace falta."
+   },
+   "correcta": "a",
+   "explicacion": "Tras cada uso y de forma periódica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), carro de parada: ubicación, contenido, reposición y revisión"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-carro",
+   "ideas": {
+    "b": "t26-carro-revision-ocasional",
+    "c": "t26-carro-revision-ocasional",
+    "d": "t26-carro-revision-ocasional"
+   },
+   "leccion": {
+    "porque": "Tras cada uso se repone enseguida, y además se revisa periódicamente: aunque nadie lo toque, caducan fármacos y material y se descargan baterías.",
+    "descartes": {
+     "b": "Si se espera a notar que falta algo, puede descubrirse en plena parada.",
+     "c": "Una vez al año es muy poco: en ese tiempo caducan fármacos y fallan baterías.",
+     "d": "Aunque no se use, el contenido caduca y el desfibrilador necesita comprobación."
+    },
+    "truco": "Tras cada uso y cada cierto tiempo: las dos cosas."
+   }
+  },
+  {
+   "id": "t26-p016",
+   "tema": "carro",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "¿Dónde se coloca el monitor-desfibrilador en el carro de parada?",
+   "opciones": {
+    "a": "En la superficie superior del carro, libre de cierres y a la vista, con sus palas o parches.",
+    "b": "En el cajón inferior, para protegerlo de golpes.",
+    "c": "En un armario aparte, cerrado con llave.",
+    "d": "Donde quede sitio; el orden del carro no es importante."
+   },
+   "correcta": "a",
+   "explicacion": "Arriba, libre y a la vista.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), carro de parada: ubicación, contenido, reposición y revisión"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-carro",
+   "ideas": {
+    "b": "t26-desfibrilador-cajon",
+    "c": "t26-carro-con-llave",
+    "d": "t26-carro-orden-libre"
+   },
+   "leccion": {
+    "porque": "La desfibrilación precoz es clave en la parada: el desfibrilador va encima, sin cierres ni cajones, para usarlo al momento.",
+    "descartes": {
+     "b": "En un cajón se pierde tiempo en sacarlo.",
+     "c": "Una llave retrasa la desfibrilación.",
+     "d": "El orden del carro es fijo para encontrar todo sin buscar."
+    },
+    "truco": "Lo que más corre, arriba."
+   }
+  },
+  {
+   "id": "t26-p017",
+   "tema": "carro",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Respecto al balón de reanimación tipo ambú, es correcto:",
+   "opciones": {
+    "a": "Es una bolsa autoinflable para ventilar manualmente, que puede conectarse a una fuente de oxígeno.",
+    "b": "Solo funciona si está conectado a una toma de oxígeno.",
+    "c": "Se utiliza para aspirar secreciones de la vía aérea.",
+    "d": "Tras usarlo en una parada se deja en el carro tal cual, para tenerlo a mano en la siguiente."
+   },
+   "correcta": "a",
+   "explicacion": "Autoinflable, para ventilar a mano, con o sin oxígeno.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Manual cuidados auxiliares de enfermería en el área hospitalaria: quirófano y urgencias (ICB, 2012), carro de parada: material de vía aérea y ventilación (balón de reanimación autoinflable)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-carro",
+   "ideas": {
+    "b": "t26-ambu-oxigeno",
+    "c": "t26-ambu-oxigeno",
+    "d": "t26-carro-revision-ocasional"
+   },
+   "leccion": {
+    "porque": "El ambú es una bolsa autoinflable con mascarilla: se vuelve a llenar sola de aire y permite ventilar a mano. Conectado a oxígeno, con reservorio, aporta más oxígeno.",
+    "descartes": {
+     "b": "Es autoinflable: funciona con aire ambiente aunque no haya oxígeno.",
+     "c": "Para aspirar está el aspirador; el ambú ventila.",
+     "d": "Tras cada uso, el material se limpia o se cambia y el carro se repone."
+    },
+    "truco": "Autoinflable: funciona solo; con oxígeno, mejor."
+   }
+  },
+  {
+   "id": "t26-p018",
+   "tema": "shock",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Un paciente con quemaduras extensas pierde gran cantidad de líquido y entra en shock. Este shock es de tipo:",
+   "opciones": {
+    "a": "Hipovolémico.",
+    "b": "Cardiogénico.",
+    "c": "Anafiláctico.",
+    "d": "Séptico."
+   },
+   "correcta": "a",
+   "explicacion": "Pérdida de volumen: hipovolémico.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, shock: concepto y tipos"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-shock",
+   "ideas": {
+    "b": "t26-shock-tipos",
+    "c": "t26-shock-tipos",
+    "d": "t26-shock-tipos"
+   },
+   "leccion": {
+    "porque": "El shock hipovolémico se debe a la pérdida de volumen circulante. No solo lo produce una hemorragia: también las quemaduras extensas o la deshidratación grave.",
+    "descartes": {
+     "b": "El cardiogénico se debe a un fallo del corazón como bomba.",
+     "c": "El anafiláctico se debe a una reacción alérgica grave.",
+     "d": "El séptico se debe a una infección grave."
+    },
+    "truco": "El nombre del shock es su causa."
+   }
+  },
+  {
+   "id": "t26-p019",
+   "tema": "shock",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "El síncope se define como:",
+   "opciones": {
+    "a": "Una pérdida brusca y transitoria de la conciencia por disminución brusca del riego sanguíneo cerebral.",
+    "b": "La falta de oxígeno en el aire respirado.",
+    "c": "Una bajada de tensión arterial sin pérdida de conciencia.",
+    "d": "Una parada cardiorrespiratoria que se resuelve espontáneamente."
+   },
+   "correcta": "a",
+   "explicacion": "Pérdida brusca y breve de conciencia por falta de riego cerebral.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, alteraciones de la conciencia: síncope y lipotimia"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-shock",
+   "ideas": {
+    "b": "t26-sincope-confusiones",
+    "c": "t26-sincope-confusiones",
+    "d": "t26-sincope-confusiones"
+   },
+   "leccion": {
+    "porque": "El síncope es una pérdida de conciencia brusca y breve, que se recupera sola, porque baja de golpe el aporte de sangre al cerebro.",
+    "descartes": {
+     "b": "La falta de oxígeno en el aire respirado es la asfixia.",
+     "c": "Sin pérdida de conciencia no hay síncope; la sensación de desmayo sin llegar a perderla es la lipotimia.",
+     "d": "Una parada no se resuelve sola: necesita RCP."
+    },
+    "truco": "Síncope: el cerebro se queda sin riego un momento."
+   }
+  },
+  {
+   "id": "t26-p020",
+   "tema": "shock",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Ante una persona que acaba de ingerir lejía, es correcto:",
+   "opciones": {
+    "a": "No provocar el vómito, avisar a los servicios sanitarios y conservar el envase del producto.",
+    "b": "Provocar el vómito cuanto antes para expulsar el tóxico.",
+    "c": "Darle vinagre para neutralizar el producto.",
+    "d": "Darle abundante leche y provocarle después el vómito."
+   },
+   "correcta": "a",
+   "explicacion": "Cáustico: no provocar el vómito, avisar y guardar el envase.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), intoxicaciones por ingestión: cáusticos"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-shock",
+   "ideas": {
+    "b": "t26-intox-vomito",
+    "c": "t26-intox-vomito",
+    "d": "t26-intox-vomito"
+   },
+   "leccion": {
+    "porque": "La lejía es un cáustico: si se vomita, vuelve a quemar al subir y puede pasar a la vía aérea. Se avisa, se guarda el envase para identificar el producto y se vigila.",
+    "descartes": {
+     "b": "Provocar el vómito con un cáustico vuelve a quemar el esófago y la boca.",
+     "c": "Neutralizar por cuenta propia puede producir reacciones que añaden lesión.",
+     "d": "Los remedios caseros y el vómito están contraindicados con cáusticos."
+    },
+    "truco": "Cáustico: ni vómito, ni remedios; el envase, contigo."
+   }
+  },
+  {
+   "id": "t26-p021",
+   "tema": "heridas",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "La herida producida por un objeto romo, con bordes irregulares y magullados, se denomina:",
+   "opciones": {
+    "a": "Contusa.",
+    "b": "Incisa.",
+    "c": "Punzante.",
+    "d": "Abrasión."
+   },
+   "correcta": "a",
+   "explicacion": "Objeto romo, bordes irregulares: contusa.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, heridas: clasificación"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-heridas",
+   "ideas": {
+    "b": "t26-incisa-contusa",
+    "c": "t26-punzante-longitud",
+    "d": "t26-abrasion-avulsion"
+   },
+   "leccion": {
+    "porque": "La herida contusa la produce un golpe con un objeto romo: machaca el tejido y deja bordes irregulares y magullados.",
+    "descartes": {
+     "b": "La incisa la hace un filo y tiene bordes limpios y regulares.",
+     "c": "La punzante la hace un objeto puntiagudo y predomina la profundidad.",
+     "d": "La abrasión es una raspadura por roce, superficial."
+    },
+    "truco": "Filo, incisa y limpia; golpe, contusa e irregular."
+   }
+  },
+  {
+   "id": "t26-p022",
+   "tema": "heridas",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "La herida producida por un objeto alargado y puntiagudo, como un clavo, en la que predomina la profundidad sobre la longitud, es:",
+   "opciones": {
+    "a": "Punzante.",
+    "b": "Incisa o cortante.",
+    "c": "Contusa.",
+    "d": "Avulsión."
+   },
+   "correcta": "a",
+   "explicacion": "Objeto puntiagudo, más honda que larga: punzante.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, heridas: clasificación"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-heridas",
+   "ideas": {
+    "b": "t26-punzante-longitud",
+    "c": "t26-incisa-contusa",
+    "d": "t26-abrasion-avulsion"
+   },
+   "leccion": {
+    "porque": "La herida punzante la hace una punta: por fuera es pequeña pero llega hondo, y tiene riesgo alto de infección y tétanos.",
+    "descartes": {
+     "b": "En la incisa predomina la longitud sobre la profundidad, y la hace un filo.",
+     "c": "La contusa la hace un objeto romo y tiene bordes irregulares.",
+     "d": "La avulsión es el arrancamiento de tejido."
+    },
+    "truco": "Incisa, larga; punzante, honda."
+   }
+  },
+  {
+   "id": "t26-p023",
+   "tema": "heridas",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Según su profundidad, la herida que alcanza una cavidad corporal, como el abdomen, sin lesionar las vísceras, se denomina:",
+   "opciones": {
+    "a": "Penetrante.",
+    "b": "Perforante.",
+    "c": "Profunda, sin más.",
+    "d": "Superficial."
+   },
+   "correcta": "a",
+   "explicacion": "Llega a la cavidad: penetrante.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, heridas: clasificación"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-heridas",
+   "ideas": {
+    "b": "t26-penetrante-perforante",
+    "c": "t26-profundidad-capas",
+    "d": "t26-profundidad-capas"
+   },
+   "leccion": {
+    "porque": "La herida penetrante entra en una cavidad del cuerpo. Si además lesiona una víscera de esa cavidad, es perforante.",
+    "descartes": {
+     "b": "Perforante es cuando además lesiona una víscera, y el enunciado dice que no la lesiona.",
+     "c": "Llegar a una cavidad tiene nombre propio dentro de las profundas: penetrante.",
+     "d": "La superficial solo afecta a las capas externas de la piel."
+    },
+    "truco": "Penetra en la cavidad; perfora la víscera."
+   }
+  },
+  {
+   "id": "t26-p024",
+   "tema": "heridas",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Una herida reciente, producida con un objeto sucio y sin signos de infección, se clasifica como:",
+   "opciones": {
+    "a": "Contaminada.",
+    "b": "Limpia, porque es reciente.",
+    "c": "Infectada, porque el objeto estaba sucio.",
+    "d": "Superficial."
+   },
+   "correcta": "a",
+   "explicacion": "Hay gérmenes pero aún no hay infección: contaminada.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), heridas: limpieza, cura y prevención de la infección"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-heridas",
+   "ideas": {
+    "b": "t26-riesgo-infeccion",
+    "c": "t26-riesgo-infeccion",
+    "d": "t26-profundidad-capas"
+   },
+   "leccion": {
+    "porque": "Según el tiempo y el riesgo de infección, las heridas son limpias, contaminadas e infectadas. Con gérmenes o suciedad, pero sin signos de infección todavía, es contaminada.",
+    "descartes": {
+     "b": "Que sea reciente no la hace limpia si el objeto estaba sucio.",
+     "c": "Para que esté infectada tiene que haber signos de infección, y aún no los hay.",
+     "d": "Superficial habla de profundidad, no del riesgo de infección."
+    },
+    "truco": "Limpia, contaminada, infectada: tres escalones, no dos."
+   }
+  },
+  {
+   "id": "t26-p025",
+   "tema": "heridas",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "¿Cómo se llama el proceso de la cicatrización en el que el tejido epitelial cubre la herida y la cierra?",
+   "opciones": {
+    "a": "Epitelización.",
+    "b": "Desbridamiento.",
+    "c": "Proceso autolítico.",
+    "d": "Granulación."
+   },
+   "correcta": "a",
+   "explicacion": "El epitelio cubre la herida: epitelización.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), heridas: proceso de cicatrización"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-heridas",
+   "ideas": {
+    "b": "t26-cicatrizacion-cierre",
+    "c": "t26-cicatrizacion-cierre",
+    "d": "t26-cicatrizacion-cierre"
+   },
+   "leccion": {
+    "porque": "La herida se cierra cuando el tejido epitelial crece desde los bordes y la cubre: es la epitelización.",
+    "descartes": {
+     "b": "El desbridamiento retira tejido muerto: es limpieza, no cierre.",
+     "c": "La autólisis es el desbridamiento que hace el propio organismo.",
+     "d": "La granulación rellena la herida; después la cubre el epitelio."
+    },
+    "truco": "Limpiar, rellenar, cubrir: desbridar, granular, epitelizar."
+   }
+  },
+  {
+   "id": "t26-p026",
+   "tema": "hemorragias",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "La hemorragia en la que la sangre es de color rojo oscuro y sale de forma continua, sin impulsos, es:",
+   "opciones": {
+    "a": "Venosa.",
+    "b": "Arterial.",
+    "c": "Capilar.",
+    "d": "Interna."
+   },
+   "correcta": "a",
+   "explicacion": "Oscura y continua: venosa.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), hemorragias: clasificación y control"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-hemorragias",
+   "ideas": {
+    "b": "t26-arterial-venosa",
+    "c": "t26-arterial-venosa",
+    "d": "t26-clasif-criterios"
+   },
+   "leccion": {
+    "porque": "La sangre venosa lleva menos oxígeno (rojo oscuro) y, sin el empuje del latido, sale de forma continua.",
+    "descartes": {
+     "b": "La arterial es rojo brillante y sale a impulsos, con el latido.",
+     "c": "La capilar sale en sábana o en puntos, en poca cantidad.",
+     "d": "Interna habla de dónde va la sangre, no del vaso; si se ve salir, no es interna."
+    },
+    "truco": "Arteria: brillante y a latidos. Vena: oscura y continua."
+   }
+  },
+  {
+   "id": "t26-p027",
+   "tema": "hemorragias",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "La expulsión por la boca, con el vómito, de sangre procedente del tubo digestivo se denomina:",
+   "opciones": {
+    "a": "Hematemesis.",
+    "b": "Hemoptisis.",
+    "c": "Epistaxis.",
+    "d": "Otorragia."
+   },
+   "correcta": "a",
+   "explicacion": "Sangre con el vómito: hematemesis.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), hemorragias: clasificación y control"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-hemorragias",
+   "ideas": {
+    "b": "t26-nombres-hemorragias",
+    "c": "t26-nombres-hemorragias",
+    "d": "t26-nombres-hemorragias"
+   },
+   "leccion": {
+    "porque": "Emesis es vómito: la hematemesis es sangre del tubo digestivo expulsada con el vómito.",
+    "descartes": {
+     "b": "La hemoptisis es sangre de la vía respiratoria, expulsada con la tos.",
+     "c": "La epistaxis es la hemorragia por la nariz.",
+     "d": "La otorragia es la hemorragia por el oído."
+    },
+    "truco": "Ptisis, tos; emesis, vómito; oto, oído."
+   }
+  },
+  {
+   "id": "t26-p028",
+   "tema": "hemorragias",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "La primera medida para controlar una hemorragia externa en un brazo es:",
+   "opciones": {
+    "a": "Hacer presión directa sobre la herida con un apósito.",
+    "b": "Colocar un torniquete de inmediato.",
+    "c": "Retirar el apósito cuando se empape y poner otro limpio.",
+    "d": "Colocar un torniquete y aflojarlo cada pocos minutos."
+   },
+   "correcta": "a",
+   "explicacion": "Presión directa con un apósito.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), hemorragias: clasificación y control"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-hemorragias",
+   "ideas": {
+    "b": "t26-presion-insuficiente",
+    "c": "t26-presion-insuficiente",
+    "d": "t26-presion-insuficiente"
+   },
+   "leccion": {
+    "porque": "La presión directa con un apósito controla la mayoría de las hemorragias externas. Si se empapa, se añade otro encima.",
+    "descartes": {
+     "b": "El torniquete se reserva para hemorragias graves que no se controlan con presión directa.",
+     "c": "Retirar el apósito arranca el coágulo; se pone otro encima.",
+     "d": "El torniquete no es la primera medida, y aflojarlo a ratos hace que vuelva a sangrar."
+    },
+    "truco": "Aprieta y añade; no quites."
+   }
+  },
+  {
+   "id": "t26-p029",
+   "tema": "quemaduras",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Una quemadura que presenta ampollas (flictenas) y dolor intenso es de:",
+   "opciones": {
+    "a": "Segundo grado.",
+    "b": "Primer grado.",
+    "c": "Tercer grado, porque es la que más duele.",
+    "d": "Primer grado, porque la piel sigue entera."
+   },
+   "correcta": "a",
+   "explicacion": "Ampollas y dolor intenso: segundo grado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), quemaduras: profundidad, extensión (regla de los 9 de Wallace) y primeros auxilios"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-quemaduras",
+   "ideas": {
+    "b": "t26-grados-quemadura",
+    "c": "t26-tercer-grado-duele",
+    "d": "t26-grados-quemadura"
+   },
+   "leccion": {
+    "porque": "La quemadura de segundo grado llega a la dermis: aparecen ampollas y duele mucho, porque las terminaciones nerviosas están irritadas pero no destruidas.",
+    "descartes": {
+     "b": "La de primer grado da eritema y dolor, pero no ampollas.",
+     "c": "La de tercer grado destruye las terminaciones nerviosas y puede no doler en su centro.",
+     "d": "Que la piel siga entera no la hace de primer grado: las ampollas indican segundo grado."
+    },
+    "truco": "Rojo, primero; ampolla, segundo; escara, tercero."
+   }
+  },
+  {
+   "id": "t26-p030",
+   "tema": "quemaduras",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Según la regla de los 9 de Wallace, ¿qué porcentaje de superficie corporal se asigna a una extremidad inferior completa en el adulto?",
+   "opciones": {
+    "a": "18 %",
+    "b": "9 %",
+    "c": "36 %",
+    "d": "1 %"
+   },
+   "correcta": "a",
+   "explicacion": "Cada pierna, 18 %.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), quemaduras: profundidad, extensión (regla de los 9 de Wallace) y primeros auxilios"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-quemaduras",
+   "ideas": {
+    "b": "t26-regla-nueve",
+    "c": "t26-regla-nueve",
+    "d": "t26-regla-nueve"
+   },
+   "leccion": {
+    "porque": "En la regla de los 9 cada extremidad inferior vale 18 %: 9 % su cara anterior y 9 % la posterior.",
+    "descartes": {
+     "b": "9 % es una extremidad superior, o la cabeza y el cuello.",
+     "c": "36 % serían las dos piernas juntas.",
+     "d": "1 % son los genitales o el periné."
+    },
+    "truco": "Brazo 9, pierna 18, periné 1."
+   }
+  },
+  {
+   "id": "t26-p031",
+   "tema": "quemaduras",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "En los primeros auxilios de una quemadura térmica es correcto:",
+   "opciones": {
+    "a": "Enfriar la zona con agua fresca, no helada, y cubrirla con un apósito limpio.",
+    "b": "Aplicar hielo directamente sobre la quemadura.",
+    "c": "Pinchar las ampollas para que drenen.",
+    "d": "Arrancar la ropa que haya quedado pegada a la piel."
+   },
+   "correcta": "a",
+   "explicacion": "Agua fresca y apósito limpio.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), quemaduras: profundidad, extensión (regla de los 9 de Wallace) y primeros auxilios"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-quemaduras",
+   "ideas": {
+    "b": "t26-quemadura-remedios",
+    "c": "t26-quemadura-remedios",
+    "d": "t26-quemadura-remedios"
+   },
+   "leccion": {
+    "porque": "El agua fresca detiene la quemadura y calma el dolor; el apósito limpio protege de la infección.",
+    "descartes": {
+     "b": "El hielo añade una lesión por frío.",
+     "c": "La ampolla protege la piel de debajo; pincharla favorece la infección.",
+     "d": "Al arrancar la ropa pegada se arranca también la piel."
+    },
+    "truco": "Agua fresca sí; hielo, aguja y tirones no."
+   }
+  },
+  {
+   "id": "t26-p032",
+   "tema": "traumatismos",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "La lesión en la que un hueso se desplaza fuera de su articulación y las superficies articulares pierden el contacto se denomina:",
+   "opciones": {
+    "a": "Luxación.",
+    "b": "Esguince.",
+    "c": "Fractura.",
+    "d": "Calambre."
+   },
+   "correcta": "a",
+   "explicacion": "Hueso fuera de la articulación: luxación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), traumatismos: contusiones, esguinces, luxaciones, fracturas y lesiones musculares"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-traumatismos",
+   "ideas": {
+    "b": "t26-lesiones-definiciones",
+    "c": "t26-lesiones-definiciones",
+    "d": "t26-lesiones-definiciones"
+   },
+   "leccion": {
+    "porque": "En la luxación el hueso sale de su articulación y las superficies articulares dejan de estar en contacto.",
+    "descartes": {
+     "b": "En el esguince se distienden o rompen los ligamentos, pero el hueso no sale de su sitio.",
+     "c": "La fractura es la pérdida de continuidad del hueso.",
+     "d": "El calambre es una contracción involuntaria y dolorosa de un músculo."
+    },
+    "truco": "Ligamento, esguince; articulación, luxación; hueso, fractura."
+   }
+  },
+  {
+   "id": "t26-p033",
+   "tema": "traumatismos",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Ante la sospecha de una fractura de antebrazo, en primeros auxilios se debe:",
+   "opciones": {
+    "a": "Inmovilizar incluyendo las articulaciones de encima y de debajo de la lesión, sin intentar reducirla.",
+    "b": "Colocar el hueso en su posición antes de inmovilizar.",
+    "c": "Inmovilizar solo la zona del hueso afectada, dejando libres el codo y la muñeca.",
+    "d": "Mover el brazo para comprobar si está roto."
+   },
+   "correcta": "a",
+   "explicacion": "Inmovilizar tal como está, con codo y muñeca incluidos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), traumatismos: contusiones, esguinces, luxaciones, fracturas y lesiones musculares"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-traumatismos",
+   "ideas": {
+    "b": "t26-reducir-fractura",
+    "c": "t26-inmovilizar-solo-foco",
+    "d": "t26-reducir-fractura"
+   },
+   "leccion": {
+    "porque": "Se inmoviliza la fractura tal como está, incluyendo la articulación de encima y la de debajo, para que el hueso entero quede quieto.",
+    "descartes": {
+     "b": "Intentar reducirla puede dañar vasos y nervios; eso lo hace el médico.",
+     "c": "Si el codo o la muñeca se mueven, se mueve el hueso roto.",
+     "d": "Ante la duda se trata como fractura; moverlo puede agravarla."
+    },
+    "truco": "Una articulación arriba y otra abajo; no se recoloca."
+   }
+  },
+  {
+   "id": "t26-p034",
+   "tema": "traumatismos",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Ante un politraumatizado en un accidente de tráfico, con sospecha de lesión de columna, es correcto:",
+   "opciones": {
+    "a": "No moverlo salvo peligro inmediato y, si hay que hacerlo, en bloque, manteniendo alineado el eje cabeza-cuello-tronco.",
+    "b": "Sentarlo para que respire mejor.",
+    "c": "Sacarlo del vehículo enseguida tirando de los brazos.",
+    "d": "Colocarle una almohada bajo la cabeza para que esté cómodo."
+   },
+   "correcta": "a",
+   "explicacion": "Quieto; si hay que moverlo, en bloque.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), atención inicial al politraumatizado y movilización en bloque"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-traumatismos",
+   "ideas": {
+    "b": "t26-politrauma-mover",
+    "c": "t26-politrauma-mover",
+    "d": "t26-politrauma-mover"
+   },
+   "leccion": {
+    "porque": "Con sospecha de lesión de columna, cualquier movimiento puede dañar la médula. Solo se le mueve si hay peligro, y en bloque, alineado.",
+    "descartes": {
+     "b": "Sentarlo dobla la columna.",
+     "c": "Tirar de los brazos gira y dobla la columna.",
+     "d": "La almohada flexiona el cuello: se mantiene alineado."
+    },
+    "truco": "Quieto; y si se mueve, en bloque."
+   }
+  },
+  {
+   "id": "t26-p035",
+   "tema": "traumatismos",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Al aplicar un vendaje en una extremidad, es correcto:",
+   "opciones": {
+    "a": "Empezar por la parte distal y avanzar hacia la proximal, dejando los dedos a la vista.",
+    "b": "Empezar por la parte proximal y avanzar hacia la distal.",
+    "c": "Cubrir también los dedos para que no se enfríen.",
+    "d": "Dar siempre vueltas circulares a lo largo de toda la extremidad, porque son las que mejor sujetan."
+   },
+   "correcta": "a",
+   "explicacion": "De distal a proximal, con los dedos fuera.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), vendajes: tipos de vuelta, normas de aplicación y material"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-traumatismos",
+   "ideas": {
+    "b": "t26-vendaje-direccion",
+    "c": "t26-vendaje-direccion",
+    "d": "t26-vendaje-tipos"
+   },
+   "leccion": {
+    "porque": "Se venda de distal a proximal, favoreciendo el retorno venoso, y con los dedos visibles para vigilar color, temperatura y sensibilidad.",
+    "descartes": {
+     "b": "Vendar hacia la punta dificulta el retorno de la sangre.",
+     "c": "Si se tapan los dedos no se puede ver si el vendaje comprime demasiado.",
+     "d": "La circular ancla el vendaje; para avanzar por un miembro se usan espirales, y en las articulaciones, vueltas en ocho."
+    },
+    "truco": "De la punta al tronco, con los dedos fuera."
+   }
+  },
+  {
+   "id": "t26-p036",
+   "tema": "traumatismos",
+   "subtema": "",
+   "materia": 26,
+   "enunciado": "Las tijeras anguladas, con una rama de punta roma, que se utilizan para cortar vendajes son las de:",
+   "opciones": {
+    "a": "Lister.",
+    "b": "Mayo.",
+    "c": "Metzenbaum.",
+    "d": "Iris."
+   },
+   "correcta": "a",
+   "explicacion": "Tijeras de vendajes: Lister.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), vendajes: tipos de vuelta, normas de aplicación y material"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t26-traumatismos",
+   "ideas": {
+    "b": "t26-tijeras-lister",
+    "c": "t26-tijeras-lister",
+    "d": "t26-tijeras-lister"
+   },
+   "leccion": {
+    "porque": "Las tijeras de Lister están anguladas y tienen una rama de punta roma que se desliza bajo el vendaje sin dañar la piel.",
+    "descartes": {
+     "b": "Las de Mayo son tijeras quirúrgicas, para tejidos fuertes y suturas.",
+     "c": "Las de Metzenbaum son tijeras quirúrgicas finas, para disección.",
+     "d": "Las de Iris son tijeras pequeñas y finas de cirugía delicada."
+    },
+    "truco": "Lister, para la venda; Mayo, para el quirófano."
    }
   }
  ],

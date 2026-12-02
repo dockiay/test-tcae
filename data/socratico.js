@@ -53,5 +53,71 @@ window.SOCRATICO = Object.assign(window.SOCRATICO || {}, { temas: {
     "preguntas": 4
    }
   ]
+ },
+ "26": {
+  "titulo": "Urgencias, RCP básica, carro de parada y primeros auxilios",
+  "fichero": "data/socratico/t26.js",
+  "subdestrezas": [
+   {
+    "id": "t26-heridas",
+    "nombre": "Heridas: tipos, profundidad, infección y cicatrización",
+    "objetivo": "Reconocer cada tipo de herida por el objeto y sus bordes, clasificarla por profundidad y por riesgo de infección, y saber cómo se cierra.",
+    "preguntas": 12
+   },
+   {
+    "id": "t26-carro",
+    "nombre": "Carro de parada: material, reposición y mantenimiento",
+    "objetivo": "Saber dónde va el desfibrilador, para qué sirve el ambú y cuándo y cómo se revisa y repone el carro.",
+    "preguntas": 8
+   },
+   {
+    "id": "t26-traumatismos",
+    "nombre": "Traumatismos, politraumatizado y vendajes",
+    "objetivo": "Distinguir esguince, luxación, fractura y calambre, inmovilizar sin reducir, mover en bloque al politraumatizado y aplicar un vendaje.",
+    "preguntas": 9
+   },
+   {
+    "id": "t26-rcp",
+    "nombre": "RCP básica y soporte vital básico del adulto",
+    "objetivo": "Saber cuándo se empieza la RCP, con qué ritmo, profundidad y relación, en qué posición y dónde, y qué significan sus siglas.",
+    "preguntas": 7
+   },
+   {
+    "id": "t26-via-aerea",
+    "nombre": "Asfixia y obstrucción de la vía aérea (OVACE)",
+    "objetivo": "Definir la asfixia y actuar ante un atragantamiento según la víctima tosa, no pueda toser o pierda la conciencia.",
+    "preguntas": 6
+   },
+   {
+    "id": "t26-urgencia",
+    "nombre": "Urgencia, emergencia y prioridad",
+    "objetivo": "Distinguir urgencia de emergencia por el riesgo vital y entender que el triaje ordena por gravedad, no por llegada ni por apariencia.",
+    "preguntas": 6
+   },
+   {
+    "id": "t26-pas",
+    "nombre": "Primeros auxilios y conducta PAS",
+    "objetivo": "Decir los objetivos de los primeros auxilios y aplicar la conducta PAS en su orden: proteger, avisar, socorrer.",
+    "preguntas": 6
+   },
+   {
+    "id": "t26-hemorragias",
+    "nombre": "Hemorragias",
+    "objetivo": "Clasificar las hemorragias por el vaso y por su localización, nombrar las exteriorizadas y controlar una hemorragia externa.",
+    "preguntas": 6
+   },
+   {
+    "id": "t26-shock",
+    "nombre": "Shock, síncope, intoxicaciones y urgencias cardiacas",
+    "objetivo": "Nombrar el tipo de shock por su causa, definir el síncope y saber qué no hacer ante una intoxicación por cáusticos.",
+    "preguntas": 5
+   },
+   {
+    "id": "t26-quemaduras",
+    "nombre": "Quemaduras",
+    "objetivo": "Clasificar una quemadura por su profundidad, calcular su extensión con la regla de los 9 y dar los primeros auxilios.",
+    "preguntas": 5
+   }
+  ]
  }
 } });
