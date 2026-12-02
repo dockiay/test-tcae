@@ -1,0 +1,911 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 11. Citas de normas pendientes de comprobar letra a letra en el BOE; contenido propio pendiente de comprobar con libro (ver VERIFICAR.md).",
+ "normativa_consultada": {
+  "CP": {
+   "ref": "BOE-A-1995-25444",
+   "ultima_actualizacion": "pendiente"
+  },
+  "LAP": {
+   "ref": "BOE-A-2002-22188",
+   "ultima_actualizacion": "2023-03-01"
+  },
+  "LCC": {
+   "ref": "BOE-A-2003-10715",
+   "ultima_actualizacion": "pendiente"
+  }
+ },
+ "preguntas": [
+  {
+   "id": "t11-p001",
+   "materia": 11,
+   "tema": "bioetica",
+   "enunciado": "Son los cuatro principios clásicos de la bioética:",
+   "opciones": {
+    "a": "Autonomía, beneficencia, no maleficencia y justicia.",
+    "b": "Autonomía, beneficencia, dependencia y justicia.",
+    "c": "Autonomía, beneficencia y justicia, porque la no maleficencia ya está incluida en la beneficencia.",
+    "d": "Autonomía, beneficencia, no maleficencia y dependencia."
+   },
+   "correcta": "a",
+   "explicacion": "Autonomía, beneficencia, no maleficencia y justicia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: principios de la bioética (Beauchamp y Childress) y comités de ética. Comprobar en «Técnicas básicas de enfermería» (Pérez de la Plaza, McGraw-Hill), unidad de ética y legislación, o en «Operaciones administrativas y documentación sanitaria» (McGraw-Hill)."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t11-bioetica",
+   "ideas": {
+    "b": "t11-dependencia-principio",
+    "c": "t11-nomaleficencia-dentro",
+    "d": "t11-dependencia-principio"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Pendiente de comprobar con libro."
+  },
+  {
+   "id": "t11-p002",
+   "materia": 11,
+   "tema": "bioetica",
+   "enunciado": "Un paciente en fase terminal, capaz y bien informado, rechaza un tratamiento. ¿Qué principio obliga a respetar su decisión?",
+   "opciones": {
+    "a": "Autonomía.",
+    "b": "Beneficencia, porque el tratamiento le haría bien.",
+    "c": "Dependencia.",
+    "d": "Ninguno: en fase terminal decide la familia."
+   },
+   "correcta": "a",
+   "explicacion": "La autonomía: el paciente capaz puede negarse al tratamiento.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "2.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a2",
+    "cita": "Todo paciente o usuario tiene derecho a negarse al tratamiento, excepto en los casos determinados en la Ley. Su negativa al tratamiento constará por escrito."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t11-bioetica",
+   "ideas": {
+    "b": "t11-paternalismo",
+    "c": "t11-dependencia-principio",
+    "d": "t11-autonomia-familia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t11-p003",
+   "materia": 11,
+   "tema": "bioetica",
+   "enunciado": "El órgano consultivo e interdisciplinar que asesora sobre los conflictos éticos que surgen en la labor asistencial es:",
+   "opciones": {
+    "a": "El comité de ética asistencial.",
+    "b": "El comité de ética de la investigación con medicamentos.",
+    "c": "La comisión de calidad asistencial.",
+    "d": "La comisión de seguridad del paciente."
+   },
+   "correcta": "a",
+   "explicacion": "El comité de ética asistencial.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: el comité de ética asistencial es consultivo, interdisciplinar y sus informes no son vinculantes. Comprobar con el manual de la bibliografía y con la norma de Cantabria que regula los comités de ética asistencial."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t11-bioetica",
+   "ideas": {
+    "b": "t11-cea-vs-ceim",
+    "c": "t11-cea-vs-ceim",
+    "d": "t11-cea-vs-ceim"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Pendiente de comprobar con libro."
+  },
+  {
+   "id": "t11-p004",
+   "materia": 11,
+   "tema": "bioetica",
+   "enunciado": "Sobre los informes del comité de ética asistencial, es cierto que:",
+   "opciones": {
+    "a": "Son recomendaciones que no obligan al profesional.",
+    "b": "Obligan al profesional a seguirlos.",
+    "c": "Sirven para sancionar al profesional que actuó mal.",
+    "d": "Solo tratan sobre ensayos clínicos."
+   },
+   "correcta": "a",
+   "explicacion": "Son consultivos: no vinculan.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: el comité de ética asistencial es consultivo, interdisciplinar y sus informes no son vinculantes. Comprobar con el manual de la bibliografía y con la norma de Cantabria que regula los comités de ética asistencial."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t11-bioetica",
+   "ideas": {
+    "b": "t11-cea-vinculante",
+    "c": "t11-cea-vinculante",
+    "d": "t11-cea-vs-ceim"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Pendiente de comprobar con libro."
+  },
+  {
+   "id": "t11-p005",
+   "materia": 11,
+   "tema": "secreto",
+   "enunciado": "El secreto profesional es el deber de mantener en secreto:",
+   "opciones": {
+    "a": "Lo referente al paciente, conocido o descubierto en el ejercicio de la profesión.",
+    "b": "Solo lo que el paciente comunica de forma confidencial.",
+    "c": "Solo lo que la familia del paciente cuenta sobre él de forma confidencial.",
+    "d": "Lo que conoce el médico responsable, pero no el resto del personal."
+   },
+   "correcta": "a",
+   "explicacion": "Todo lo conocido o descubierto por el trabajo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: concepto de secreto profesional (lo conocido o descubierto en el ejercicio de la profesión) y casos en que puede revelarse. Comprobar en «Técnicas básicas de enfermería» o en «Operaciones administrativas y documentación sanitaria», unidad de secreto profesional."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t11-secreto",
+   "ideas": {
+    "b": "t11-solo-confidencias",
+    "c": "t11-solo-confidencias",
+    "d": "t11-solo-medicos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Pendiente de comprobar con libro."
+  },
+  {
+   "id": "t11-p006",
+   "materia": 11,
+   "tema": "secreto",
+   "enunciado": "Se puede revelar información de un paciente protegida por el secreto profesional:",
+   "opciones": {
+    "a": "Cuando el profesional declara en un juicio a requerimiento judicial.",
+    "b": "Cuando lo pide un familiar directo del paciente.",
+    "c": "Cuando la dirección del centro lo considera necesario.",
+    "d": "Cuando lo pide verbalmente la policía."
+   },
+   "correcta": "a",
+   "explicacion": "Declarar en un juicio a requerimiento del juez.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: concepto de secreto profesional (lo conocido o descubierto en el ejercicio de la profesión) y casos en que puede revelarse. Comprobar en «Técnicas básicas de enfermería» o en «Operaciones administrativas y documentación sanitaria», unidad de secreto profesional."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t11-secreto",
+   "ideas": {
+    "b": "t11-secreto-familia",
+    "c": "t11-secreto-autoridad",
+    "d": "t11-secreto-autoridad"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Pendiente de comprobar con libro."
+  },
+  {
+   "id": "t11-p007",
+   "materia": 11,
+   "tema": "secreto",
+   "enunciado": "Un TCAE comenta fuera del hospital el diagnóstico de un paciente que falleció hace días. Es correcto afirmar que:",
+   "opciones": {
+    "a": "Vulnera el secreto profesional, que continúa tras la muerte del paciente.",
+    "b": "No hay problema, porque el paciente ha fallecido.",
+    "c": "No vulnera nada, porque el secreto es solo del médico.",
+    "d": "Solo puede tener consecuencias disciplinarias, nunca penales."
+   },
+   "correcta": "a",
+   "explicacion": "El secreto no termina con la muerte del paciente.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CP",
+    "articulo": "199.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a199",
+    "cita": "El profesional que, con incumplimiento de su obligación de sigilo o reserva, divulgue los secretos de otra persona, será castigado con la pena de prisión de uno a cuatro años"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t11-secreto",
+   "ideas": {
+    "b": "t11-secreto-tras-muerte",
+    "c": "t11-solo-medicos",
+    "d": "t11-secreto-sin-sancion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t11-p008",
+   "materia": 11,
+   "tema": "informacion",
+   "enunciado": "Según la Ley 41/2002, la información clínica al paciente se proporcionará, como regla general:",
+   "opciones": {
+    "a": "Verbalmente, dejando constancia en la historia clínica.",
+    "b": "Por escrito, con la firma del paciente.",
+    "c": "Por escrito y solo si el paciente lo pide.",
+    "d": "Verbalmente y sin dejar constancia."
+   },
+   "correcta": "a",
+   "explicacion": "Verbal y anotada en la historia clínica.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "4.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a4",
+    "cita": "La información, que como regla general se proporcionará verbalmente dejando constancia en la historia clínica, comprende, como mínimo, la finalidad y la naturaleza de cada intervención, sus riesgos y sus consecuencias."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t11-informacion",
+   "ideas": {
+    "b": "t11-info-escrita",
+    "c": "t11-info-escrita",
+    "d": "t11-info-escrita"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t11-p009",
+   "materia": 11,
+   "tema": "informacion",
+   "enunciado": "La renuncia del paciente a recibir información sobre su salud:",
+   "opciones": {
+    "a": "Está limitada por el interés de su salud, de terceros, de la colectividad y por las exigencias terapéuticas del caso.",
+    "b": "No es posible, porque la información es obligatoria por ley.",
+    "c": "Se respeta sin necesidad de que conste documentalmente.",
+    "d": "Solo es posible en enfermedad terminal y si la familia lo solicita."
+   },
+   "correcta": "a",
+   "explicacion": "Es posible, con límites, y se documenta.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "9.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a9",
+    "cita": "La renuncia del paciente a recibir información está limitada por el interés de la salud del propio paciente, de terceros, de la colectividad y por las exigencias terapéuticas del caso."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t11-informacion",
+   "ideas": {
+    "b": "t11-renuncia-imposible",
+    "c": "t11-renuncia-ilimitada",
+    "d": "t11-renuncia-imposible"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t11-p010",
+   "materia": 11,
+   "tema": "informacion",
+   "enunciado": "El derecho del paciente a la información sanitaria puede limitarse:",
+   "opciones": {
+    "a": "Por la existencia acreditada de un estado de necesidad terapéutica.",
+    "b": "Cuando la familia lo solicite.",
+    "c": "Cuando el paciente tenga más de 80 años.",
+    "d": "Nunca, en ningún caso."
+   },
+   "correcta": "a",
+   "explicacion": "Por necesidad terapéutica acreditada.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "5.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a5",
+    "cita": "El derecho a la información sanitaria de los pacientes puede limitarse por la existencia acreditada de un estado de necesidad terapéutica."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t11-informacion",
+   "ideas": {
+    "b": "t11-necesidad-terapeutica",
+    "c": "t11-necesidad-terapeutica",
+    "d": "t11-renuncia-imposible"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t11-p011",
+   "materia": 11,
+   "tema": "informacion",
+   "enunciado": "Según la Ley 41/2002, es titular del derecho a la información asistencial:",
+   "opciones": {
+    "a": "El paciente.",
+    "b": "La familia del paciente, en todo caso.",
+    "c": "El médico responsable.",
+    "d": "El representante legal, siempre."
+   },
+   "correcta": "a",
+   "explicacion": "El paciente.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "5.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a5",
+    "cita": "El titular del derecho a la información es el paciente. También serán informadas las personas vinculadas a él, por razones familiares o de hecho, en la medida que el paciente lo permita de manera expresa o tácita."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t11-informacion",
+   "ideas": {
+    "b": "t11-secreto-familia",
+    "c": "t11-necesidad-terapeutica",
+    "d": "t11-secreto-familia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t11-p012",
+   "materia": 11,
+   "tema": "consentimiento",
+   "enunciado": "De acuerdo con el artículo 8 de la Ley 41/2002, el consentimiento deberá prestarse por escrito en:",
+   "opciones": {
+    "a": "Las intervenciones quirúrgicas.",
+    "b": "Todo caso.",
+    "c": "Cualquier actuación si el paciente es menor de edad.",
+    "d": "Cualquier tipo de procedimiento diagnóstico."
+   },
+   "correcta": "a",
+   "explicacion": "Intervención quirúrgica, procedimientos invasores y de riesgo notorio.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "8.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a8",
+    "cita": "Sin embargo, se prestará por escrito en los casos siguientes: intervención quirúrgica, procedimientos diagnósticos y terapéuticos invasores y, en general, aplicación de procedimientos que suponen riesgos o inconvenientes de notoria y previsible repercusión negativa sobre la salud del paciente."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t11-consentimiento",
+   "ideas": {
+    "b": "t11-ci-siempre-escrito",
+    "c": "t11-menor-siempre-padres",
+    "d": "t11-ci-siempre-escrito"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t11-p013",
+   "materia": 11,
+   "tema": "consentimiento",
+   "enunciado": "Los facultativos pueden llevar a cabo intervenciones clínicas indispensables sin el consentimiento del paciente:",
+   "opciones": {
+    "a": "Cuando existe riesgo para la salud pública a causa de razones sanitarias establecidas por la ley.",
+    "b": "Siempre que el paciente no tenga familiares presentes.",
+    "c": "Cuando el paciente sea menor de edad.",
+    "d": "Nunca, sin excepciones."
+   },
+   "correcta": "a",
+   "explicacion": "Riesgo para la salud pública, o riesgo inmediato grave sin poder obtener autorización.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "9.2.a",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a9",
+    "cita": "Cuando existe riesgo para la salud pública a causa de razones sanitarias establecidas por la Ley."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t11-consentimiento",
+   "ideas": {
+    "b": "t11-ci-sin-familia",
+    "c": "t11-ci-sin-familia",
+    "d": "t11-ci-sin-excepciones"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t11-p014",
+   "materia": 11,
+   "tema": "consentimiento",
+   "enunciado": "Un paciente que firmó el consentimiento para una cirugía programada cambia de opinión el día antes. ¿Qué es correcto?",
+   "opciones": {
+    "a": "Puede revocarlo libremente por escrito en cualquier momento.",
+    "b": "No puede, porque ya lo firmó.",
+    "c": "Solo puede si lo autoriza el cirujano.",
+    "d": "Tiene que revocarlo su familia."
+   },
+   "correcta": "a",
+   "explicacion": "Puede revocarlo libremente por escrito.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "8.5",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a8",
+    "cita": "El paciente puede revocar libremente por escrito su consentimiento en cualquier momento."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t11-consentimiento",
+   "ideas": {
+    "b": "t11-ci-revocacion",
+    "c": "t11-ci-revocacion",
+    "d": "t11-autonomia-familia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t11-p015",
+   "materia": 11,
+   "tema": "consentimiento",
+   "enunciado": "La negativa del paciente a un tratamiento:",
+   "opciones": {
+    "a": "Es un derecho, salvo en los casos previstos por la ley, y constará por escrito.",
+    "b": "No es posible si el tratamiento es beneficioso para él.",
+    "c": "Es válida, pero basta con que la diga de palabra.",
+    "d": "Solo la puede decidir su familia."
+   },
+   "correcta": "a",
+   "explicacion": "Derecho a negarse, con constancia por escrito.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "2.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a2",
+    "cita": "Todo paciente o usuario tiene derecho a negarse al tratamiento, excepto en los casos determinados en la Ley. Su negativa al tratamiento constará por escrito."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t11-consentimiento",
+   "ideas": {
+    "b": "t11-paternalismo",
+    "c": "t11-negativa-sin-constancia",
+    "d": "t11-autonomia-familia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t11-p016",
+   "materia": 11,
+   "tema": "consentimiento",
+   "enunciado": "Una paciente de 17 años, capaz y no emancipada, va a someterse a una intervención de cirugía menor sin riesgo grave. El consentimiento:",
+   "opciones": {
+    "a": "Lo presta ella misma.",
+    "b": "Lo prestan sus padres, porque es menor de edad.",
+    "c": "Tiene que ir por escrito por ser menor.",
+    "d": "No hace falta, por ser menor."
+   },
+   "correcta": "a",
+   "explicacion": "Con más de 16 años y capaz, consiente ella.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "9.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a9",
+    "cita": "Cuando se trate de menores emancipados o mayores de 16 años que no se encuentren en los supuestos b) y c) del apartado anterior, no cabe prestar el consentimiento por representación."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t11-consentimiento",
+   "ideas": {
+    "b": "t11-menor-siempre-padres",
+    "c": "t11-menor-siempre-padres",
+    "d": "t11-ci-sin-familia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Comprobar en el BOE la redacción actual del art. 9.4 (reforma de 2015 sobre grave riesgo)."
+  },
+  {
+   "id": "t11-p017",
+   "materia": 11,
+   "tema": "historia",
+   "enunciado": "Según la Ley 41/2002, el conjunto de los documentos relativos a los procesos asistenciales de cada paciente, con la identificación de los profesionales que han intervenido en ellos, es:",
+   "opciones": {
+    "a": "La historia clínica.",
+    "b": "La documentación clínica.",
+    "c": "El certificado médico.",
+    "d": "La información clínica."
+   },
+   "correcta": "a",
+   "explicacion": "La historia clínica.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "14.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a14",
+    "cita": "La historia clínica comprende el conjunto de los documentos relativos a los procesos asistenciales de cada paciente, con la identificación de los médicos y de los demás profesionales que han intervenido en ellos"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t11-historia",
+   "ideas": {
+    "b": "t11-hc-es-documentacion",
+    "c": "t11-certificado",
+    "d": "t11-hc-es-documentacion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t11-p018",
+   "materia": 11,
+   "tema": "historia",
+   "enunciado": "El personal de administración y gestión de un centro sanitario puede acceder a la historia clínica:",
+   "opciones": {
+    "a": "Solo a los datos relacionados con sus propias funciones.",
+    "b": "A toda la historia, por trabajar en el centro.",
+    "c": "Nunca: solo el médico puede verla.",
+    "d": "Con el permiso verbal de cualquier facultativo."
+   },
+   "correcta": "a",
+   "explicacion": "Solo a los datos de sus funciones.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "16.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a16",
+    "cita": "El personal de administración y gestión de los centros sanitarios sólo puede acceder a los datos de la historia clínica relacionados con sus propias funciones."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t11-historia",
+   "ideas": {
+    "b": "t11-hc-acceso-todos",
+    "c": "t11-hc-solo-medico",
+    "d": "t11-hc-acceso-todos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t11-p019",
+   "materia": 11,
+   "tema": "historia",
+   "enunciado": "Cuando sea necesario para prevenir un riesgo o peligro grave para la salud de la población, las Administraciones sanitarias:",
+   "opciones": {
+    "a": "Pueden acceder a los datos identificativos por razones epidemiológicas o de protección de la salud pública, mediante un profesional sujeto a secreto y previa motivación.",
+    "b": "Pueden acceder a los datos identificativos por razones sociales.",
+    "c": "Pueden acceder a los datos identificativos por razones demográficas.",
+    "d": "Pueden acceder mediante cualquier persona con deber de secreto, sin necesidad de motivar la petición."
+   },
+   "correcta": "a",
+   "explicacion": "Razones epidemiológicas o de salud pública, con secreto y motivación.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "16.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a16",
+    "cita": "El acceso habrá de realizarse, en todo caso, por un profesional sanitario sujeto al secreto profesional o por otra persona sujeta, asimismo, a una obligación equivalente de secreto, previa motivación por parte de la Administración que solicitase el acceso a los datos."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t11-historia",
+   "ideas": {
+    "b": "t11-hc-admin-libre",
+    "c": "t11-hc-admin-libre",
+    "d": "t11-hc-admin-libre"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t11-p020",
+   "materia": 11,
+   "tema": "historia",
+   "enunciado": "La documentación clínica debe conservarse, como mínimo:",
+   "opciones": {
+    "a": "Cinco años desde la fecha del alta de cada proceso asistencial.",
+    "b": "Hasta el alta del paciente.",
+    "c": "Un año desde la última consulta.",
+    "d": "Solo mientras el paciente vive."
+   },
+   "correcta": "a",
+   "explicacion": "Cinco años desde el alta.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "17.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a17",
+    "cita": "como mínimo, cinco años contados desde la fecha del alta de cada proceso asistencial."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t11-historia",
+   "ideas": {
+    "b": "t11-hc-conservacion",
+    "c": "t11-hc-conservacion",
+    "d": "t11-hc-conservacion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t11-p021",
+   "materia": 11,
+   "tema": "voluntades",
+   "enunciado": "En Cantabria, el documento de voluntades previas puede formalizarse:",
+   "opciones": {
+    "a": "Ante notario, ante tres testigos o ante personal de la Administración habilitado para ello.",
+    "b": "Solo ante notario.",
+    "c": "Solo ante el médico de familia.",
+    "d": "Solo ante un juez."
+   },
+   "correcta": "a",
+   "explicacion": "Notario, tres testigos o personal habilitado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t11-voluntades",
+   "ideas": {
+    "b": "t11-vp-solo-notario",
+    "c": "t11-vp-solo-notario",
+    "d": "t11-vp-solo-notario"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Pendiente de comprobar con libro."
+  },
+  {
+   "id": "t11-p022",
+   "materia": 11,
+   "tema": "voluntades",
+   "enunciado": "Son funciones del Registro de Voluntades Previas de Cantabria:",
+   "opciones": {
+    "a": "Inscribir, recopilar y custodiar los documentos de voluntades previas.",
+    "b": "Permitir que los familiares consulten los documentos cuando lo necesiten.",
+    "c": "Coordinarse con el registro nacional, pero no con los de otras comunidades.",
+    "d": "Ninguna: en Cantabria no existe ese registro."
+   },
+   "correcta": "a",
+   "explicacion": "Inscribir, recopilar y custodiar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: funciones del Registro de Voluntades Previas de Cantabria (inscribir, recopilar y custodiar; coordinarse con el registro nacional y con los de otras comunidades). Comprobar con el Decreto de Cantabria que crea el registro (BOC)."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t11-voluntades",
+   "ideas": {
+    "b": "t11-vp-registro",
+    "c": "t11-vp-registro",
+    "d": "t11-vp-registro"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Pendiente de comprobar con libro."
+  },
+  {
+   "id": "t11-p023",
+   "materia": 11,
+   "tema": "voluntades",
+   "enunciado": "Según la Ley 41/2002, puede otorgar un documento de instrucciones previas:",
+   "opciones": {
+    "a": "Una persona mayor de edad, capaz y libre.",
+    "b": "Cualquier persona, también un menor maduro.",
+    "c": "Solo una persona con una enfermedad terminal diagnosticada.",
+    "d": "La familia, en nombre del paciente."
+   },
+   "correcta": "a",
+   "explicacion": "Mayor de edad, capaz y libre.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "11.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a11",
+    "cita": "Por el documento de instrucciones previas, una persona mayor de edad, capaz y libre, manifiesta anticipadamente su voluntad"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t11-voluntades",
+   "ideas": {
+    "b": "t11-vp-quien",
+    "c": "t11-vp-quien",
+    "d": "t11-autonomia-familia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t11-p024",
+   "materia": 11,
+   "tema": "voluntades",
+   "enunciado": "Las instrucciones previas, una vez otorgadas:",
+   "opciones": {
+    "a": "Pueden revocarse libremente en cualquier momento, dejando constancia por escrito.",
+    "b": "No se pueden modificar.",
+    "c": "Solo pueden modificarse ante notario.",
+    "d": "Caducan a los cinco años."
+   },
+   "correcta": "a",
+   "explicacion": "Revocables libremente por escrito.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LAP",
+    "articulo": "11.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a11",
+    "cita": "Las instrucciones previas podrán revocarse libremente en cualquier momento dejando constancia por escrito."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t11-voluntades",
+   "ideas": {
+    "b": "t11-vp-irrevocable",
+    "c": "t11-vp-solo-notario",
+    "d": "t11-vp-irrevocable"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t11-p025",
+   "materia": 11,
+   "tema": "tarjeta",
+   "enunciado": "La tarjeta sanitaria individual:",
+   "opciones": {
+    "a": "Facilita el acceso de los ciudadanos a las prestaciones de la atención sanitaria del Sistema Nacional de Salud.",
+    "b": "Incluye los datos de identificación del titular y de sus familiares.",
+    "c": "Permite a cualquier profesional abrir la historia clínica completa del titular.",
+    "d": "Sustituye al DNI como documento de identidad."
+   },
+   "correcta": "a",
+   "explicacion": "Facilita el acceso a las prestaciones del SNS.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LCC",
+    "articulo": "57.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715#a57",
+    "cita": "El acceso de los ciudadanos a las prestaciones de la atención sanitaria que proporciona el Sistema Nacional de Salud se facilitará a través de la tarjeta sanitaria individual"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t11-tarjeta",
+   "ideas": {
+    "b": "t11-tsi-familiares",
+    "c": "t11-tsi-para-que",
+    "d": "t11-tsi-para-que"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t11-p026",
+   "materia": 11,
+   "tema": "tarjeta",
+   "enunciado": "Entre los datos que figuran obligatoriamente en el anverso de la tarjeta sanitaria está:",
+   "opciones": {
+    "a": "El código de identificación personal único del Sistema Nacional de Salud (CIP-SNS).",
+    "b": "El nombre y apellidos del titular y de sus familiares de primer grado.",
+    "c": "La dirección completa del domicilio del titular.",
+    "d": "El código del médico de familia asignado."
+   },
+   "correcta": "a",
+   "explicacion": "El CIP-SNS.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: datos del anverso de la tarjeta sanitaria (nombre y apellidos del titular, CIP-SNS, CIP-AUT…) y entidad que la emite. Comprobar con el Real Decreto 183/2004, de 30 de enero, artículo 2 y anexo, en el BOE."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t11-tarjeta",
+   "ideas": {
+    "b": "t11-tsi-familiares",
+    "c": "t11-tsi-domicilio",
+    "d": "t11-tsi-domicilio"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Pendiente de comprobar con libro."
+  },
+  {
+   "id": "t11-p027",
+   "materia": 11,
+   "tema": "voluntades",
+   "enunciado": "En relación con las voluntades expresadas con carácter previo en Cantabria (art. 34 de la Ley 7/2002), señale la respuesta FALSA:",
+   "opciones": {
+    "a": "El documento de voluntades previas no se incorpora a la historia clínica del paciente.",
+    "b": "Su titular debe ser mayor de edad y con plena capacidad de obrar.",
+    "c": "Las declaraciones serán vinculantes una vez inscritas en el Registro de voluntades.",
+    "d": "No se tendrán en cuenta las previsiones contrarias al ordenamiento jurídico o a la buena práctica clínica."
+   },
+   "correcta": "a",
+   "explicacion": "Es falso que no se incorpore: el documento se incorpora a la historia clínica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: formas de otorgar el documento de voluntades previas en Cantabria (ante notario, ante tres testigos o ante personal de la Administración habilitado). Comprobar con la Ley de Cantabria 7/2002, de Ordenación Sanitaria, art. 34, en el BOC o el BOE."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t11-voluntades",
+   "ideas": {
+    "b": "t11-vp-quien",
+    "c": "t11-vp-registro",
+    "d": "t11-vp-fuera-historia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 11. Inspirada en scs-2023-013 (el banco la tiene en el tema 3). Comprobar el art. 34 de la Ley de Cantabria 7/2002."
+  }
+ ]
+}

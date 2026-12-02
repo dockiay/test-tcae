@@ -1,0 +1,1645 @@
+{
+ "version": 1,
+ "tema": 12,
+ "titulo": "Trabajo en equipo, comunicación y necesidades básicas",
+ "temario": "Tema 12. Trabajo en equipo: Concepto de equipo, equipo multidisciplinar, el proceso de integración, consenso, motivación-incentivación y aprendizaje. Comunicación/Humanización: El proceso de comunicación y estilos de comunicación y relación. Habilidades sociales para la comunicación. La empatía y la escucha activa. Control del estrés. Actividades del Auxiliar de Enfermería en Atención Primaria y Atención Especializada. Coordinación entre niveles asistenciales. Valoración de las necesidades básicas. Concepto de cuidados básicos y auto-cuidados. El hospital y los problemas psico-sociales y de adaptación del paciente hospitalizado.",
+ "normas": {},
+ "comprobado_el": null,
+ "tono": "Socrático y pedagógico: tú, frases cortas, sin elogios de relleno. Cada paso pregunta en vez de afirmar; si se falla, da una pista que es otra pregunta y deja intentarlo otra vez; al cerrar, explica el porqué. Reconoce que el error es razonable antes de corregirlo.",
+ "subdestrezas": [
+  {
+   "id": "t12-modelos",
+   "nombre": "Modelos de enfermería",
+   "objetivo": "Asociar cada autora con su idea central: Henderson (necesidades e independencia), Gordon (11 patrones), Orem (autocuidado), Roy (adaptación), Nightingale (entorno) y Peplau (relación).",
+   "articulos": [
+    "Henderson",
+    "Gordon",
+    "Orem",
+    "Roy",
+    "Nightingale",
+    "Peplau"
+   ]
+  },
+  {
+   "id": "t12-necesidades",
+   "nombre": "Necesidades básicas y cuidados",
+   "objetivo": "Ordenar la pirámide de Maslow, saber que Henderson describe 14 necesidades (entre ellas la higiene) y distinguir cuidados básicos y autocuidados.",
+   "articulos": [
+    "Pirámide de Maslow",
+    "14 necesidades de Henderson",
+    "Cuidados básicos y autocuidados"
+   ]
+  },
+  {
+   "id": "t12-pae",
+   "nombre": "Proceso de atención de enfermería",
+   "objetivo": "Ordenar las cinco etapas del PAE y decir en cuáles colabora el TCAE.",
+   "articulos": [
+    "Valoración, diagnóstico, planificación, ejecución y evaluación"
+   ]
+  },
+  {
+   "id": "t12-equipo",
+   "nombre": "Trabajo en equipo",
+   "objetivo": "Diferenciar grupo y equipo, multidisciplinar e interdisciplinar, consenso y mayoría, motivación e incentivación, y entender que el conflicto forma parte de la integración.",
+   "articulos": [
+    "Equipo multidisciplinar",
+    "Consenso",
+    "Motivación-incentivación"
+   ]
+  },
+  {
+   "id": "t12-comunicacion",
+   "nombre": "Comunicación y relación de ayuda",
+   "objetivo": "Reconocer los elementos de la comunicación, el peso de lo no verbal, los estilos pasivo, agresivo y asertivo, la empatía, la escucha activa y las cualidades de la relación de ayuda.",
+   "articulos": [
+    "Proceso de comunicación",
+    "Estilos de comunicación",
+    "Empatía y escucha activa",
+    "Relación de ayuda"
+   ]
+  },
+  {
+   "id": "t12-niveles",
+   "nombre": "Atención primaria, especializada y coordinación",
+   "objetivo": "Situar la atención primaria y la especializada, las actividades del TCAE en cada una y las herramientas de la continuidad asistencial.",
+   "articulos": [
+    "Atención primaria",
+    "Atención especializada",
+    "Continuidad asistencial"
+   ]
+  },
+  {
+   "id": "t12-hospitalizado",
+   "nombre": "El paciente hospitalizado y el estrés",
+   "objetivo": "Reconocer los problemas psicosociales del ingreso, cómo favorecer la adaptación y cómo se entiende y controla el estrés.",
+   "articulos": [
+    "Problemas psicosociales del ingreso",
+    "Control del estrés"
+   ]
+  }
+ ],
+ "diagnostico": [
+  "t12-p001",
+  "t12-p005",
+  "t12-p009",
+  "t12-p014",
+  "t12-p017",
+  "t12-p023",
+  "t12-p027"
+ ],
+ "ideas": [
+  {
+   "id": "t12-henderson-otra-autora",
+   "subdestreza": "t12-modelos",
+   "creencia": "Ayudar a recuperar la independencia lo antes posible es la idea de Orem o de Roy, no de Henderson.",
+   "por_que_tienta": "Orem habla de autocuidado, que suena a independencia, y todos los modelos quieren que el paciente mejore.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué autora definió la función de la enfermería como ayudar a la persona en las actividades que realizaría por sí misma si tuviera la fuerza, la voluntad o el conocimiento necesarios?",
+     "opciones": [
+      "Virginia Henderson",
+      "Callista Roy",
+      "Florence Nightingale"
+     ],
+     "correcta": 0,
+     "pista": "Es la autora de las 14 necesidades básicas. ¿Quién era?",
+     "tras": "Es Henderson: suplir lo que falta de fuerza, voluntad o conocimiento.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Para Henderson, el objetivo es que la persona recupere su {} lo más rápido posible.",
+     "opciones": [
+      "independencia",
+      "adaptación",
+      "entorno"
+     ],
+     "correcta": 0,
+     "pista": "Si la enfermera suple lo que falta, ¿qué quiere devolver a la persona cuanto antes?",
+     "tras": "Independencia: cuando la persona puede satisfacer sus necesidades por sí misma, la ayuda se retira.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Y el concepto central de Orem?",
+     "opciones": [
+      "El autocuidado",
+      "La independencia en 14 necesidades",
+      "La adaptación"
+     ],
+     "correcta": 0,
+     "pista": "Su teoría lleva el nombre de lo que la persona hace por sí misma para cuidarse.",
+     "tras": "Orem: autocuidado. Roy: adaptación. Henderson: necesidades e independencia.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Virginia Henderson describe 14 necesidades básicas y entiende que la enfermera ayuda a la persona a satisfacerlas cuando le falta fuerza, voluntad o conocimiento, con el objetivo de que recupere su independencia lo más rápido posible. Orem se centra en el autocuidado y Roy en la adaptación.",
+    "truco": "Henderson: 14 necesidades, independencia cuanto antes.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-gordon-henderson",
+   "subdestreza": "t12-modelos",
+   "creencia": "Los 11 patrones funcionales son de Virginia Henderson.",
+   "por_que_tienta": "Henderson es la autora más estudiada y los patrones también sirven para valorar.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuántas necesidades básicas describe Henderson?",
+     "opciones": [
+      "14",
+      "11",
+      "5"
+     ],
+     "correcta": 0,
+     "pista": "Si Henderson tuviera 11, ¿de quién serían las 14?",
+     "tras": "Henderson describe 14 necesidades, no 11 patrones.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Los 11 patrones funcionales de salud son de Marjory {}.",
+     "opciones": [
+      "Gordon",
+      "Henderson",
+      "Orem"
+     ],
+     "correcta": 0,
+     "pista": "Es una autora norteamericana, Marjory…",
+     "tras": "Marjory Gordon: 11 patrones funcionales para la valoración.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Marjory Gordon propuso 11 patrones funcionales de salud para la valoración (percepción y manejo de la salud, nutricional-metabólico, eliminación, actividad-ejercicio, sueño-descanso, cognitivo-perceptivo, autopercepción-autoconcepto, rol-relaciones, sexualidad-reproducción, adaptación-tolerancia al estrés y valores-creencias). Henderson describe 14 necesidades básicas.",
+    "truco": "Gordon, 11 patrones; Henderson, 14 necesidades.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-modelos-mezcla",
+   "subdestreza": "t12-modelos",
+   "creencia": "Todos los modelos dicen lo mismo: Nightingale, Roy, Orem, Peplau o Maslow hablan de necesidades e independencia.",
+   "por_que_tienta": "Todos son autores que se estudian en el mismo tema y todos buscan el bienestar del paciente.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué autora puso el acento en el entorno: aire puro, luz, limpieza y silencio?",
+     "opciones": [
+      "Florence Nightingale",
+      "Hildegard Peplau",
+      "Callista Roy"
+     ],
+     "correcta": 0,
+     "pista": "Es la pionera de la enfermería moderna, en la guerra de Crimea.",
+     "tras": "Nightingale: el entorno como clave de la recuperación.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué idea central asocias a Callista Roy?",
+     "opciones": [
+      "La adaptación",
+      "El autocuidado",
+      "La relación interpersonal"
+     ],
+     "correcta": 0,
+     "pista": "Su modelo describe cómo la persona responde a los cambios del medio.",
+     "tras": "Roy: modelo de adaptación.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Y a Hildegard Peplau?",
+     "opciones": [
+      "La relación enfermera-paciente",
+      "El entorno",
+      "Las 14 necesidades"
+     ],
+     "correcta": 0,
+     "pista": "Su modelo se llama «de relaciones interpersonales».",
+     "tras": "Peplau: la relación interpersonal como herramienta terapéutica.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Cada modelo tiene una idea central: Nightingale, el entorno; Henderson, 14 necesidades e independencia; Orem, el autocuidado; Roy, la adaptación; Peplau, la relación interpersonal; Gordon, 11 patrones funcionales. Maslow no es enfermera: es el psicólogo de la pirámide de necesidades.",
+    "truco": "Nightingale entorno, Henderson necesidades, Orem autocuidado, Roy adaptación, Peplau relación.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-maslow-orden",
+   "subdestreza": "t12-necesidades",
+   "creencia": "En la pirámide de Maslow el reconocimiento va antes que la seguridad o que la afiliación.",
+   "por_que_tienta": "El reconocimiento parece una necesidad muy básica en la vida social.",
+   "escalera": [
+    {
+     "tipo": "ordenar",
+     "pregunta": "Ordena la pirámide de Maslow de la base a la cima.",
+     "elementos": [
+      "Fisiológicas",
+      "Seguridad",
+      "Afiliación (amor y pertenencia)",
+      "Reconocimiento (estima)",
+      "Autorrealización"
+     ],
+     "pista": "Primero sobrevivir, luego sentirse a salvo, luego pertenecer a un grupo; el reconocimiento viene de los demás una vez que formas parte de ellos.",
+     "tras": "De abajo arriba: fisiológicas, seguridad, afiliación, reconocimiento y autorrealización.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué necesidad va justo encima de la seguridad?",
+     "opciones": [
+      "Afiliación",
+      "Reconocimiento",
+      "Autorrealización"
+     ],
+     "correcta": 0,
+     "pista": "Antes de que te reconozcan, ¿qué necesitas?",
+     "tras": "Después de sentirte seguro necesitas pertenecer; el reconocimiento viene después.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La pirámide de Maslow, de la base a la cima: necesidades fisiológicas, de seguridad, de afiliación (amor y pertenencia), de reconocimiento (estima) y de autorrealización. Las de abajo tienen que estar razonablemente cubiertas para que se atiendan las de arriba.",
+    "truco": "«Fi-Se-A-Re-Au»: fisiológicas, seguridad, afiliación, reconocimiento, autorrealización.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-henderson-higiene-no-basica",
+   "subdestreza": "t12-necesidades",
+   "creencia": "La higiene no es una necesidad básica; básicas son solo respirar, comer, beber o dormir.",
+   "por_que_tienta": "La higiene parece algo de comodidad, no de supervivencia.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Entre las 14 necesidades de Henderson está mantener la higiene corporal y la integridad de la piel.",
+     "correcta": true,
+     "pista": "Piensa en el tema 17 del temario: ¿por qué un tema entero de higiene si no fuera necesidad?",
+     "tras": "Sí: es la necesidad número 8 de Henderson.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuál de estas NO es una de las 14 necesidades de Henderson?",
+     "opciones": [
+      "Tener una vivienda en propiedad",
+      "Mantener la higiene y la integridad de la piel",
+      "Vestirse y desvestirse"
+     ],
+     "correcta": 0,
+     "pista": "Las necesidades de Henderson son actividades de la vida diaria de la persona.",
+     "tras": "Higiene y vestirse son necesidades de Henderson; la vivienda en propiedad no.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Las 14 necesidades de Henderson son: respirar, comer y beber, eliminar, moverse y mantener la postura, dormir y descansar, vestirse y desvestirse, mantener la temperatura, mantener la higiene y la integridad de la piel, evitar peligros, comunicarse, vivir según creencias y valores, trabajar y sentirse realizado, participar en actividades recreativas y aprender. La higiene es una necesidad básica según Henderson, como recogió el examen del SCS de 2026.",
+    "truco": "Henderson: la higiene es necesidad básica (la 8).",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-henderson-numero",
+   "subdestreza": "t12-necesidades",
+   "creencia": "Henderson describe 11 necesidades, o 5 como Maslow.",
+   "por_que_tienta": "Las cifras de Gordon (11) y Maslow (5) se cruzan con las de Henderson.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué cifra corresponde a cada autor?",
+     "opciones": [
+      "Maslow 5 niveles, Gordon 11 patrones, Henderson 14 necesidades",
+      "Maslow 14, Gordon 5, Henderson 11",
+      "Maslow 11, Gordon 14, Henderson 5"
+     ],
+     "correcta": 0,
+     "pista": "La pirámide tiene pocos niveles; Henderson es la lista más larga.",
+     "tras": "5, 11 y 14: Maslow, Gordon y Henderson.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Virginia Henderson describe {} necesidades básicas.",
+     "opciones": [
+      "14",
+      "11",
+      "5"
+     ],
+     "correcta": 0,
+     "pista": "Es la lista más larga de las tres.",
+     "tras": "Catorce necesidades básicas.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Henderson describe 14 necesidades básicas. Maslow ordena las necesidades en 5 niveles y Gordon propone 11 patrones funcionales.",
+    "truco": "5-11-14: Maslow, Gordon, Henderson.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-cuidado-basico-autocuidado",
+   "subdestreza": "t12-necesidades",
+   "creencia": "Autocuidados y cuidados básicos son lo mismo: lo que el personal hace por el paciente.",
+   "por_que_tienta": "Las dos expresiones hablan de cuidados de la vida diaria.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Quién realiza un autocuidado?",
+     "opciones": [
+      "La propia persona",
+      "El TCAE",
+      "La familia"
+     ],
+     "correcta": 0,
+     "pista": "Fíjate en el prefijo «auto-».",
+     "tras": "El autocuidado lo hace la persona por sí misma.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Los cuidados básicos son los que el personal presta para cubrir las necesidades básicas cuando la persona no puede hacerlo sola.",
+     "correcta": true,
+     "pista": "Si la persona no puede lavarse sola, ¿quién cubre esa necesidad?",
+     "tras": "Cuando falta el autocuidado, entran los cuidados básicos del personal.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los autocuidados son las actividades que la persona realiza por sí misma para mantener su vida, salud y bienestar (concepto central de Orem). Los cuidados básicos son la ayuda que presta el personal para cubrir las necesidades básicas cuando la persona no puede hacerlo sola, con el objetivo de devolverle el autocuidado.",
+    "truco": "Auto = yo; básico = te ayudo cuando no puedes.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-pae-orden",
+   "subdestreza": "t12-pae",
+   "creencia": "El PAE empieza por el diagnóstico, o la planificación va antes que el diagnóstico.",
+   "por_que_tienta": "En medicina se habla primero del diagnóstico, y planificar parece lo primero que se hace.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué hace falta antes de poder diagnosticar un problema?",
+     "opciones": [
+      "Recoger datos del paciente",
+      "Planificar los cuidados",
+      "Evaluar resultados"
+     ],
+     "correcta": 0,
+     "pista": "¿Puedes decir qué le pasa a alguien sin observarle ni preguntarle?",
+     "tras": "Sin datos no hay diagnóstico: la valoración va primero.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el proceso de atención de enfermería)"
+     }
+    },
+    {
+     "tipo": "ordenar",
+     "pregunta": "Ordena las cinco etapas del PAE.",
+     "elementos": [
+      "Valoración",
+      "Diagnóstico",
+      "Planificación",
+      "Ejecución",
+      "Evaluación"
+     ],
+     "pista": "Recoger datos, decidir qué problema hay, planear qué hacer, hacerlo y comprobar si ha funcionado.",
+     "tras": "Valoración, diagnóstico, planificación, ejecución y evaluación.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el proceso de atención de enfermería)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El proceso de atención de enfermería tiene cinco etapas sucesivas: valoración (recogida de datos), diagnóstico (identificar problemas), planificación (objetivos e intervenciones), ejecución (llevarlas a cabo) y evaluación (comprobar si se han logrado los objetivos). Es cíclico: la evaluación lleva a una nueva valoración.",
+    "truco": "«VaDiPlaEjEv»: valorar, diagnosticar, planificar, ejecutar, evaluar.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el proceso de atención de enfermería)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-pae-etapa-inventada",
+   "subdestreza": "t12-pae",
+   "creencia": "Prevención, análisis o calificación son etapas del PAE.",
+   "por_que_tienta": "Son palabras del lenguaje sanitario y suenan a pasos de un proceso.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "El PAE tiene {} etapas.",
+     "opciones": [
+      "cinco",
+      "cuatro",
+      "seis"
+     ],
+     "correcta": 0,
+     "pista": "Cuenta: valorar, diagnosticar, planificar, ejecutar, evaluar.",
+     "tras": "Cinco etapas, ni más ni menos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el proceso de atención de enfermería)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La prevención es una de las etapas del PAE.",
+     "correcta": false,
+     "pista": "¿Está «prevención» entre valorar, diagnosticar, planificar, ejecutar y evaluar?",
+     "tras": "La prevención puede ser un objetivo de los cuidados, pero no es una etapa.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el proceso de atención de enfermería)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Las etapas del PAE son exactamente cinco: valoración, diagnóstico, planificación, ejecución y evaluación. Ni la prevención, ni el análisis ni la calificación son etapas.",
+    "truco": "Cinco y solo cinco.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el proceso de atención de enfermería)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-pae-tcae-diagnostica",
+   "subdestreza": "t12-pae",
+   "creencia": "El TCAE formula los diagnósticos de enfermería y diseña el plan de cuidados.",
+   "por_que_tienta": "El TCAE está todo el día con el paciente y conoce sus problemas.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Quién formula los diagnósticos de enfermería?",
+     "opciones": [
+      "La enfermera",
+      "El TCAE",
+      "El médico"
+     ],
+     "correcta": 0,
+     "pista": "El nombre lo dice: diagnósticos «de enfermería».",
+     "tras": "El diagnóstico de enfermería lo formula la enfermera.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el proceso de atención de enfermería)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿En qué etapas colabora sobre todo el TCAE?",
+     "opciones": [
+      "Valoración (recogida de datos) y ejecución",
+      "Diagnóstico y planificación",
+      "Solo evaluación"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué hace el TCAE en el día a día: observar y cuidar, o diagnosticar y planificar?",
+     "tras": "Recoge datos y observaciones y ejecuta los cuidados que le corresponden.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el proceso de atención de enfermería)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El TCAE colabora en el PAE sobre todo en la valoración (observa y recoge datos que comunica a enfermería) y en la ejecución (presta los cuidados básicos planificados). El diagnóstico y la planificación corresponden a la enfermera.",
+    "truco": "TCAE: observa y ejecuta; la enfermera diagnostica y planifica.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el proceso de atención de enfermería)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-grupo-es-equipo",
+   "subdestreza": "t12-equipo",
+   "creencia": "Cualquier grupo de personas que trabaja en el mismo sitio ya es un equipo.",
+   "por_que_tienta": "Compartir planta y turno da sensación de equipo.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué tiene un equipo que no tiene un simple grupo?",
+     "opciones": [
+      "Un objetivo común y coordinación entre sus miembros",
+      "Un lugar de trabajo común",
+      "Un jefe"
+     ],
+     "correcta": 0,
+     "pista": "Cinco personas en una sala de espera, ¿son un equipo?",
+     "tras": "El equipo comparte objetivo y coordina el trabajo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "En un equipo, las tareas de cada miembro se complementan.",
+     "correcta": true,
+     "pista": "¿Para qué juntar a profesionales distintos si hacen todos lo mismo?",
+     "tras": "Complementariedad: cada uno aporta lo suyo al objetivo común.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Un equipo es un grupo de personas con un objetivo común, que coordinan sus tareas, se complementan y se comprometen con el resultado. Compartir espacio o jefe no basta.",
+    "truco": "Equipo = objetivo común + coordinación + complementariedad + compromiso.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-multi-inter-igual",
+   "subdestreza": "t12-equipo",
+   "creencia": "Multidisciplinar e interdisciplinar son lo mismo: profesionales distintos trabajando cada uno por su cuenta.",
+   "por_que_tienta": "Las dos palabras hablan de varias disciplinas.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "Médico, enfermera, TCAE y fisioterapeuta que atienden al mismo paciente forman un equipo…",
+     "opciones": [
+      "Multidisciplinar: varias disciplinas",
+      "Unidisciplinar",
+      "Solo un grupo"
+     ],
+     "correcta": 0,
+     "pista": "«Multi-» significa varias. ¿Cuántas profesiones hay?",
+     "tras": "Varias disciplinas: multidisciplinar.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué añade el trabajo interdisciplinar?",
+     "opciones": [
+      "Integrar conocimientos y fijar objetivos comunes",
+      "Que cada uno trabaje por separado",
+      "Que haya una sola profesión"
+     ],
+     "correcta": 0,
+     "pista": "«Inter-» significa entre. ¿Qué pasa entre las disciplinas?",
+     "tras": "Interdisciplinar: las disciplinas se integran, no solo coinciden.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Un equipo multidisciplinar reúne profesionales de distintas disciplinas. Cuando además integran sus conocimientos, deciden juntos y comparten objetivos, se habla de trabajo interdisciplinar. El temario pide el concepto de equipo multidisciplinar.",
+    "truco": "Multi = varios juntos; inter = varios integrados.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-consenso-mayoria",
+   "subdestreza": "t12-equipo",
+   "creencia": "Consenso es votar y que gane la mayoría, o que decida el jefe.",
+   "por_que_tienta": "En la vida diaria «estar de acuerdo» se resuelve muchas veces votando.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "Tras una votación 6 a 4, ¿qué sienten los cuatro que perdieron?",
+     "opciones": [
+      "Que la decisión no es suya",
+      "Que la comparten del todo",
+      "Que ellos decidieron"
+     ],
+     "correcta": 0,
+     "pista": "¿Se sienten dueños de una decisión contra la que votaron?",
+     "tras": "La mayoría decide, pero no todos la asumen como propia.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "El consenso es un acuerdo que todos {} tras dialogar, aunque no fuera su primera opción.",
+     "opciones": [
+      "aceptan como propio",
+      "votan por mayoría",
+      "reciben del jefe"
+     ],
+     "correcta": 0,
+     "pista": "La diferencia con la votación está en cómo se siente cada miembro después.",
+     "tras": "Consenso: todos aceptan y apoyan la decisión.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El consenso es un acuerdo alcanzado por diálogo que todos los miembros aceptan y apoyan, aunque no fuera la primera opción de cada uno. No es votar por mayoría ni acatar al jefe.",
+    "truco": "Consenso: todos lo hacen suyo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-motivacion-incentivo",
+   "subdestreza": "t12-equipo",
+   "creencia": "Motivar es dar incentivos, sobre todo económicos; motivación e incentivación son lo mismo.",
+   "por_que_tienta": "Los incentivos son lo más visible para que alguien trabaje más.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿De dónde nace la motivación?",
+     "opciones": [
+      "De dentro de la persona: sus intereses y necesidades",
+      "Solo del sueldo",
+      "Solo de las órdenes"
+     ],
+     "correcta": 0,
+     "pista": "¿Hay gente que hace bien su trabajo aunque no cobre más por ello?",
+     "tras": "La motivación es interna; los estímulos externos son incentivos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La incentivación son estímulos externos (reconocimiento, formación, dinero) que pueden reforzar la motivación.",
+     "correcta": true,
+     "pista": "Si la motivación es interna, ¿qué es lo que viene de fuera?",
+     "tras": "La incentivación viene de fuera y apoya la motivación, pero no la sustituye.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La motivación es el impulso interno que mueve a una persona a actuar. La incentivación son estímulos externos (económicos o no, como el reconocimiento o la formación) que la refuerzan. Un equipo motivado rinde más y aprende mejor.",
+    "truco": "Motivación, de dentro; incentivo, de fuera.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-equipo-sin-conflicto",
+   "subdestreza": "t12-equipo",
+   "creencia": "En un buen equipo no hay conflictos, y la integración es inmediata.",
+   "por_que_tienta": "El conflicto parece señal de que algo va mal.",
+   "escalera": [
+    {
+     "tipo": "ordenar",
+     "pregunta": "Ordena las fases típicas de integración de un equipo.",
+     "elementos": [
+      "Formación",
+      "Conflicto",
+      "Normalización",
+      "Rendimiento"
+     ],
+     "pista": "Primero se conocen, luego chocan, luego fijan normas y al final rinden.",
+     "tras": "Formación, conflicto, normalización y rendimiento: el conflicto es una fase normal.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Un conflicto bien gestionado puede mejorar el funcionamiento del equipo.",
+     "correcta": true,
+     "pista": "¿Qué pasa con un problema que nadie se atreve a plantear?",
+     "tras": "El conflicto bien llevado aclara funciones y normas.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La integración de un equipo lleva tiempo y suele pasar por fases: formación, conflicto, normalización (normas y funciones claras) y rendimiento. El conflicto es normal; lo importante es gestionarlo con comunicación y consenso.",
+    "truco": "Sin conflicto gestionado, no hay equipo maduro.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-asertivo-agresivo",
+   "subdestreza": "t12-comunicacion",
+   "creencia": "Ser asertivo es imponer tu opinión con firmeza.",
+   "por_que_tienta": "La asertividad se asocia a seguridad y firmeza, que se confunde con imponerse.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué respeta el estilo agresivo?",
+     "opciones": [
+      "Solo los derechos propios",
+      "Los derechos de todos",
+      "Solo los de los demás"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en alguien que grita para salirse con la suya.",
+     "tras": "El agresivo defiende lo suyo pisando lo ajeno.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "El estilo asertivo defiende los derechos propios {} los de los demás.",
+     "opciones": [
+      "respetando",
+      "por encima de",
+      "renunciando a"
+     ],
+     "correcta": 0,
+     "pista": "Está entre el pasivo y el agresivo. ¿Qué tiene de cada uno?",
+     "tras": "Asertivo: digo lo que pienso y respeto lo que piensas.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Hay tres estilos básicos: pasivo (no defiende sus derechos y cede), agresivo (impone los suyos sin respetar los ajenos) y asertivo (expresa opiniones y defiende sus derechos respetando los de los demás). El asertivo es el adecuado en el trabajo sanitario.",
+    "truco": "Pasivo cede, agresivo pisa, asertivo dice y respeta.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-pasivo-respetuoso",
+   "subdestreza": "t12-comunicacion",
+   "creencia": "El estilo pasivo, el que cede siempre y no lleva la contraria, es el más respetuoso y el más adecuado.",
+   "por_que_tienta": "Evitar el conflicto parece educado.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Quien nunca expresa su desacuerdo acaba acumulando malestar.",
+     "correcta": true,
+     "pista": "¿Qué pasa con lo que no se dice nunca?",
+     "tras": "La pasividad no resuelve: acumula tensión y frustración.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué estilo respeta a los demás y a uno mismo?",
+     "opciones": [
+      "Asertivo",
+      "Pasivo",
+      "Agresivo"
+     ],
+     "correcta": 0,
+     "pista": "El pasivo respeta a los demás, pero ¿y a sí mismo?",
+     "tras": "Solo el asertivo respeta a ambos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El estilo pasivo respeta a los demás pero no a uno mismo: no expresa necesidades ni desacuerdos. A la larga genera malestar. El asertivo es el único que respeta a ambos.",
+    "truco": "Pasivo: respeta a todos menos a sí mismo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-empatia-simpatia",
+   "subdestreza": "t12-comunicacion",
+   "creencia": "Empatía es sentir lo mismo que el paciente, compadecerse o darle la razón.",
+   "por_que_tienta": "Ponerse en el lugar del otro suena a sentir lo mismo.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "Si la enfermera se angustia tanto como el paciente, ¿puede ayudarle mejor?",
+     "opciones": [
+      "No, pierde la perspectiva para ayudar",
+      "Sí, cuanto más sufra mejor",
+      "Da igual"
+     ],
+     "correcta": 0,
+     "pista": "¿Quién conduce mejor en una tormenta: alguien asustado o alguien que entiende el miedo pero mantiene la calma?",
+     "tras": "Hay que comprender sin quedar atrapado en la emoción.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "La empatía es comprender lo que siente y piensa la otra persona y {}.",
+     "opciones": [
+      "transmitirle esa comprensión",
+      "darle siempre la razón",
+      "sentir lo mismo"
+     ],
+     "correcta": 0,
+     "pista": "No basta con entender por dentro: ¿qué tiene que notar el paciente?",
+     "tras": "La empatía se demuestra: el paciente tiene que sentirse comprendido.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La empatía es la capacidad de comprender lo que siente y piensa otra persona y de transmitirle esa comprensión, sin perder la propia perspectiva. No es compadecerse (simpatía o lástima) ni dar la razón.",
+    "truco": "Empatía: entiendo cómo te sientes y te lo hago saber.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-escucha-es-oir",
+   "subdestreza": "t12-comunicacion",
+   "creencia": "Escuchar activamente es callarse y oír sin intervenir, o pensar ya la respuesta.",
+   "por_que_tienta": "Escuchar parece lo contrario de hablar.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué demuestra al paciente que le estás escuchando?",
+     "opciones": [
+      "Mirarle, asentir y resumir lo que ha dicho",
+      "No moverte ni decir nada",
+      "Contestar enseguida"
+     ],
+     "correcta": 0,
+     "pista": "¿Cómo sabes tú que alguien te está escuchando de verdad?",
+     "tras": "La escucha activa se nota: mirada, gestos y respuesta.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Parafrasear («Entonces, lo que más le preocupa es…») es una técnica de escucha activa.",
+     "correcta": true,
+     "pista": "¿Para qué sirve repetir con tus palabras lo que ha dicho?",
+     "tras": "Parafrasear comprueba que has entendido y hace sentir escuchado.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La escucha activa es escuchar con atención y demostrarlo: contacto visual, gestos de asentimiento, preguntas abiertas, parafrasear, resumir y no interrumpir. No es estar callado sin más ni preparar la respuesta mientras el otro habla.",
+    "truco": "Escucha activa: se escucha y se nota.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-relacion-ayuda-una-cualidad",
+   "subdestreza": "t12-comunicacion",
+   "creencia": "La relación de ayuda se basa en una sola cualidad: la comunicación, o la empatía.",
+   "por_que_tienta": "Cada opción de la lista parece suficiente por sí sola.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Empatía, respeto, calidez, autenticidad y confianza son cualidades de la relación de ayuda.",
+     "correcta": true,
+     "pista": "¿Te bastaría un profesional empático pero que no te respeta, o respetuoso pero frío?",
+     "tras": "La relación de ayuda pide un conjunto de cualidades.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Si en una pregunta varias opciones nombran cualidades de la relación de ayuda, ¿qué suele ser lo correcto?",
+     "opciones": [
+      "Que todas lo son",
+      "Solo la primera",
+      "Ninguna"
+     ],
+     "correcta": 0,
+     "pista": "¿Hay alguna de esas cualidades que sobre en el trato con el paciente?",
+     "tras": "En el examen del SCS de 2023 la respuesta fue «todas las respuestas son correctas».",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La relación de ayuda (relación cuidar-sanar) necesita varias cualidades a la vez: empatía, respeto, calidez, cortesía, autenticidad, credibilidad, honradez y confianza, además de una buena comunicación.",
+    "truco": "Relación de ayuda: todas las cualidades suman.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-solo-verbal",
+   "subdestreza": "t12-comunicacion",
+   "creencia": "Comunicar es hablar; los gestos y el tono son secundarios.",
+   "por_que_tienta": "El mensaje parece estar en las palabras.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Decir «tranquilo, no pasa nada» con cara de alarma transmite tranquilidad.",
+     "correcta": false,
+     "pista": "Si palabras y cara dicen cosas distintas, ¿a qué crees más?",
+     "tras": "Cuando lo verbal y lo no verbal chocan, se cree a lo no verbal.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué forma parte de la comunicación no verbal?",
+     "opciones": [
+      "Mirada, gestos, postura, tono y distancia",
+      "Solo las palabras escritas",
+      "Solo el tono"
+     ],
+     "correcta": 0,
+     "pista": "Todo lo que comunica sin ser la palabra en sí.",
+     "tras": "Mirada, gestos, postura, tono, silencios y distancia comunican.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La comunicación tiene una parte verbal (las palabras) y otra no verbal (mirada, gestos, postura, expresión, tono, distancia, contacto). La no verbal transmite emociones y actitudes, y pesa mucho en cómo se recibe el mensaje.",
+    "truco": "Se comunica con todo el cuerpo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-sin-retroalimentacion",
+   "subdestreza": "t12-comunicacion",
+   "creencia": "La comunicación va en una sola dirección: el emisor manda el mensaje y ya está.",
+   "por_que_tienta": "Así funcionan un cartel o un aviso por megafonía.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cómo sabe el emisor si el mensaje ha llegado bien?",
+     "opciones": [
+      "Por la respuesta del receptor",
+      "Porque lo ha dicho alto",
+      "Por el canal"
+     ],
+     "correcta": 0,
+     "pista": "Cuando explicas algo a un paciente, ¿cómo compruebas que lo ha entendido?",
+     "tras": "La respuesta del receptor es la retroalimentación.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "La respuesta del receptor que cierra el circuito de la comunicación se llama {}.",
+     "opciones": [
+      "retroalimentación",
+      "código",
+      "canal"
+     ],
+     "correcta": 0,
+     "pista": "En inglés se dice «feedback».",
+     "tras": "Retroalimentación o feedback: convierte el mensaje en comunicación de ida y vuelta.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los elementos de la comunicación son emisor, receptor, mensaje, canal, código, contexto y retroalimentación. La retroalimentación es la respuesta del receptor, que permite comprobar si el mensaje ha llegado y se ha entendido.",
+    "truco": "Sin vuelta (feedback), no hay comunicación completa.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-ap-en-hospital",
+   "subdestreza": "t12-niveles",
+   "creencia": "La atención primaria se presta en el hospital o en los centros de especialidades.",
+   "por_que_tienta": "«Primaria» suena a primera atención, y la urgencia del hospital es lo primero que viene a la cabeza.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Dónde trabaja el médico de familia?",
+     "opciones": [
+      "En el centro de salud",
+      "En el hospital",
+      "En el centro de especialidades"
+     ],
+     "correcta": 0,
+     "pista": "¿Adónde vas cuando pides cita con tu médico de cabecera?",
+     "tras": "La atención primaria se presta en centros de salud y consultorios.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "La atención primaria es la puerta de {} al sistema sanitario.",
+     "opciones": [
+      "entrada",
+      "salida",
+      "urgencias"
+     ],
+     "correcta": 0,
+     "pista": "Para ver al especialista, ¿por dónde pasas normalmente antes?",
+     "tras": "Es el primer contacto: desde ahí se deriva a especializada.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La atención primaria se presta en centros de salud y consultorios, es la puerta de entrada al sistema y atiende de forma continuada en el entorno de la persona, también a domicilio. La especializada se presta en hospitales y centros de especialidades.",
+    "truco": "Primaria: centro de salud. Especializada: hospital y especialidades.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-niveles-sin-coordinacion",
+   "subdestreza": "t12-niveles",
+   "creencia": "Cada nivel trabaja por su cuenta: cuando el paciente recibe el alta del hospital, termina la atención.",
+   "por_que_tienta": "Son servicios distintos, con edificios y profesionales distintos.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El informe de alta sirve para que atención primaria continúe los cuidados.",
+     "correcta": true,
+     "pista": "¿Quién atiende al paciente cuando vuelve a casa?",
+     "tras": "El informe de alta conecta especializada con primaria.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué busca la coordinación entre niveles?",
+     "opciones": [
+      "La continuidad asistencial",
+      "Que cada nivel repita las pruebas",
+      "Que el paciente cuente su historia en cada sitio"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué pierde el paciente si cada nivel empieza de cero?",
+     "tras": "Coordinar evita repeticiones y vacíos: continuidad asistencial.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La continuidad asistencial necesita coordinación entre atención primaria y especializada: derivación e interconsulta, informe de alta, historia clínica compartida y enfermería de enlace o continuidad. El alta no cierra la atención: la traslada.",
+    "truco": "El alta no cierra: pasa el testigo a primaria.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-tcae-sin-funciones-ap",
+   "subdestreza": "t12-niveles",
+   "creencia": "En atención primaria el TCAE no tiene funciones propias, o hace las de la enfermera (diagnosticar, prescribir).",
+   "por_que_tienta": "El TCAE se asocia al hospital, y en el centro de salud se ve sobre todo a médicos y enfermeras.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuál de estas tareas puede hacer el TCAE en un centro de salud?",
+     "opciones": [
+      "Preparar la consulta y el material",
+      "Diagnosticar",
+      "Prescribir medicación"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué tareas de apoyo hacen falta para que funcione una consulta?",
+     "tras": "Preparar consultas y material es una tarea propia del TCAE en primaria.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "En atención primaria el TCAE puede colaborar en la limpieza, desinfección y esterilización del material y en actividades de educación para la salud.",
+     "correcta": true,
+     "pista": "El material de curas del centro de salud, ¿quién lo deja listo?",
+     "tras": "Sí: material, esterilización, apoyo en EpS y en la atención al usuario.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "En atención primaria el TCAE prepara consultas y material, colabora en la limpieza, desinfección y esterilización, en la recepción y orientación de usuarios y en actividades de educación para la salud. En especializada presta cuidados básicos al paciente ingresado. No diagnostica ni prescribe.",
+    "truco": "TCAE en primaria: consulta lista, material listo y apoyo a la EpS.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-ingreso-solo-fisico",
+   "subdestreza": "t12-hospitalizado",
+   "creencia": "Al paciente ingresado solo le preocupa su enfermedad; lo demás no le afecta.",
+   "por_que_tienta": "Se ingresa por un problema físico y el hospital está organizado para tratarlo.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué pierde una persona al ingresar, además de salud?",
+     "opciones": [
+      "Intimidad, rutinas y contacto con su entorno",
+      "Nada más",
+      "Solo tiempo"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en compartir habitación, el camisón y que entren sin llamar.",
+     "tras": "El ingreso quita intimidad, autonomía y contacto con su vida normal.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el paciente hospitalizado y el estrés)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La incertidumbre sobre el diagnóstico y la separación de la familia generan ansiedad en el paciente ingresado.",
+     "correcta": true,
+     "pista": "¿Cómo estarías tú esperando un resultado lejos de casa?",
+     "tras": "Son problemas psicosociales frecuentes del ingreso.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el paciente hospitalizado y el estrés)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La hospitalización trae problemas psicosociales: pérdida de intimidad y de autonomía, despersonalización, separación de la familia, cambio de rutinas, incertidumbre, miedo y ansiedad. Influyen en cómo se adapta el paciente y en su recuperación.",
+    "truco": "Ingresa una persona, no solo un diagnóstico.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el paciente hospitalizado y el estrés)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-despersonalizacion-normal",
+   "subdestreza": "t12-hospitalizado",
+   "creencia": "Llamar al paciente por su número de cama y no explicarle nada es normal en un hospital y le evita preocupaciones.",
+   "por_que_tienta": "Con mucho trabajo, el número de cama es práctico y explicar parece que asusta.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cómo se siente alguien a quien llaman «el de la 214»?",
+     "opciones": [
+      "Como un número, no como una persona",
+      "Mejor atendido",
+      "Igual"
+     ],
+     "correcta": 0,
+     "pista": "¿Te gustaría que te llamasen por un número?",
+     "tras": "Llamarle por un número despersonaliza.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el paciente hospitalizado y el estrés)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué ayuda a la adaptación del paciente al ingresar?",
+     "opciones": [
+      "Presentarse, llamarle por su nombre y explicarle normas y rutinas",
+      "No darle información",
+      "Limitar sus preguntas"
+     ],
+     "correcta": 0,
+     "pista": "La incertidumbre genera ansiedad. ¿Qué la reduce?",
+     "tras": "Una buena acogida e información reducen la ansiedad y favorecen la adaptación.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el paciente hospitalizado y el estrés)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Para favorecer la adaptación: acogida al ingreso, presentarse, llamar al paciente por su nombre, explicar normas, rutinas y horarios, respetar su intimidad y sus objetos personales, y facilitar el contacto con la familia.",
+    "truco": "Nombre, presentación y explicación: la mejor acogida.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el paciente hospitalizado y el estrés)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-estres-siempre-malo",
+   "subdestreza": "t12-hospitalizado",
+   "creencia": "El estrés siempre es malo y se controla evitando las tareas que lo producen.",
+   "por_que_tienta": "La palabra «estrés» se usa casi siempre en sentido negativo.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Un nivel moderado de estrés puede ayudar a rendir mejor ante una situación difícil.",
+     "correcta": true,
+     "pista": "Antes de un examen, ¿un poco de tensión te ayuda a concentrarte?",
+     "tras": "El estrés es una respuesta de adaptación; en dosis moderadas es útil.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el paciente hospitalizado y el estrés)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué ayuda a controlar el estrés en el trabajo?",
+     "opciones": [
+      "Organizar el trabajo, técnicas de respiración y relajación y apoyo del equipo",
+      "Evitar cualquier tarea",
+      "Trabajar sin descansos para acabar antes"
+     ],
+     "correcta": 0,
+     "pista": "Busca lo que reduce la tensión sin dejar de hacer el trabajo.",
+     "tras": "Organización, relajación, respiración, descansos y apoyo del equipo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el paciente hospitalizado y el estrés)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El estrés es una respuesta de adaptación a las demandas del entorno. En dosis moderadas ayuda; si es intenso o se mantiene, perjudica la salud y el trabajo. Se controla organizando las tareas, con técnicas de respiración y relajación, descansos, apoyo del equipo y hábitos saludables.",
+    "truco": "Estrés: un poco empuja, mucho y mantenido rompe.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el paciente hospitalizado y el estrés)"
+     }
+    ]
+   }
+  }
+ ],
+ "recuerdo": [
+  {
+   "id": "t12-r01",
+   "subdestreza": "t12-modelos",
+   "pregunta": "¿Qué autora busca que la persona recupere su independencia lo más rápido posible y cuántas necesidades describe?",
+   "respuesta": "Virginia Henderson, con 14 necesidades básicas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   }
+  },
+  {
+   "id": "t12-r02",
+   "subdestreza": "t12-modelos",
+   "pregunta": "¿Quién es la autora de los 11 patrones funcionales de salud?",
+   "respuesta": "Marjory Gordon.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   }
+  },
+  {
+   "id": "t12-r03",
+   "subdestreza": "t12-modelos",
+   "pregunta": "Asocia una idea central a Orem, Roy, Nightingale y Peplau.",
+   "respuesta": "Orem, autocuidado; Roy, adaptación; Nightingale, entorno; Peplau, relación interpersonal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   }
+  },
+  {
+   "id": "t12-r04",
+   "subdestreza": "t12-necesidades",
+   "pregunta": "Di la pirámide de Maslow de la base a la cima.",
+   "respuesta": "Fisiológicas, seguridad, afiliación, reconocimiento y autorrealización.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   }
+  },
+  {
+   "id": "t12-r05",
+   "subdestreza": "t12-necesidades",
+   "pregunta": "Según Henderson, ¿la higiene es una necesidad básica?",
+   "respuesta": "Sí: mantener la higiene corporal y la integridad de la piel es una de sus 14 necesidades.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   }
+  },
+  {
+   "id": "t12-r06",
+   "subdestreza": "t12-pae",
+   "pregunta": "Di las cinco etapas del PAE en orden.",
+   "respuesta": "Valoración, diagnóstico, planificación, ejecución y evaluación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el proceso de atención de enfermería)"
+   }
+  },
+  {
+   "id": "t12-r07",
+   "subdestreza": "t12-pae",
+   "pregunta": "¿En qué etapas del PAE colabora sobre todo el TCAE?",
+   "respuesta": "En la valoración (recogida de datos) y en la ejecución de los cuidados.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el proceso de atención de enfermería)"
+   }
+  },
+  {
+   "id": "t12-r08",
+   "subdestreza": "t12-equipo",
+   "pregunta": "¿Qué es el consenso?",
+   "respuesta": "Un acuerdo alcanzado por diálogo que todos los miembros aceptan y apoyan.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+   }
+  },
+  {
+   "id": "t12-r09",
+   "subdestreza": "t12-comunicacion",
+   "pregunta": "Di cuatro cualidades necesarias en la relación de ayuda.",
+   "respuesta": "Empatía, respeto, calidez, confianza (también autenticidad, cortesía, credibilidad y honradez).",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+   }
+  },
+  {
+   "id": "t12-r10",
+   "subdestreza": "t12-comunicacion",
+   "pregunta": "Define el estilo asertivo.",
+   "respuesta": "Expresar opiniones y defender los derechos propios respetando los de los demás.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+   }
+  },
+  {
+   "id": "t12-r11",
+   "subdestreza": "t12-comunicacion",
+   "pregunta": "Define la empatía.",
+   "respuesta": "Comprender lo que siente y piensa la otra persona y transmitirle esa comprensión, sin perder la propia perspectiva.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+   }
+  },
+  {
+   "id": "t12-r12",
+   "subdestreza": "t12-niveles",
+   "pregunta": "¿Dónde se presta la atención primaria y dónde la especializada?",
+   "respuesta": "Primaria: centros de salud y consultorios. Especializada: hospitales y centros de especialidades.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+   }
+  }
+ ],
+ "objeciones": [
+  {
+   "id": "t12-o01",
+   "subdestreza": "t12-necesidades",
+   "tras_pregunta": "t12-p007",
+   "planteamiento": "Pero los patrones de valoración que se usan en la planta son 11. ¿No serán 11 las necesidades de Henderson?",
+   "paso": {
+    "tipo": "elegir",
+    "pregunta": "¿De quién son los 11 patrones funcionales?",
+    "opciones": [
+     "De Marjory Gordon",
+     "De Virginia Henderson",
+     "De Abraham Maslow"
+    ],
+    "correcta": 0,
+    "pista": "Recuerda la serie 5-11-14 y a quién corresponde cada número.",
+    "tras": "Los 11 patrones son de Gordon. Henderson tiene 14 necesidades, aunque las dos sirvan para valorar.",
+    "fuente": {
+     "tipo": "propio",
+     "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+    }
+   },
+   "cierre": "Dos herramientas de valoración, dos autoras y dos números distintos."
+  },
+  {
+   "id": "t12-o02",
+   "subdestreza": "t12-comunicacion",
+   "tras_pregunta": "t12-p017",
+   "planteamiento": "Si soy asertivo y digo lo que pienso, ¿no estaré siendo agresivo con el paciente?",
+   "paso": {
+    "tipo": "vf",
+    "afirmacion": "Se puede decir «no» a un paciente explicando el motivo y con respeto, sin dejar de ser asertivo.",
+    "correcta": true,
+    "pista": "¿Qué diferencia hay entre decir algo con respeto y decirlo sin tener en cuenta al otro?",
+    "tras": "La diferencia está en el respeto: el asertivo dice lo que piensa sin pisar al otro.",
+    "fuente": {
+     "tipo": "propio",
+     "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+    }
+   },
+   "cierre": "Asertivo no es duro: es claro y respetuoso a la vez."
+  },
+  {
+   "id": "t12-o03",
+   "subdestreza": "t12-pae",
+   "tras_pregunta": "t12-p009",
+   "planteamiento": "¿No sería más rápido planificar los cuidados primero y valorar después?",
+   "paso": {
+    "tipo": "elegir",
+    "pregunta": "Si planificas sin valorar, ¿sobre qué problema planificas?",
+    "opciones": [
+     "Sobre ninguno comprobado",
+     "Sobre el diagnóstico",
+     "Sobre la evaluación"
+    ],
+    "correcta": 0,
+    "pista": "El plan responde a un problema. ¿De dónde sale el problema?",
+    "tras": "Sin valoración no hay diagnóstico, y sin diagnóstico el plan no tiene a qué responder.",
+    "fuente": {
+     "tipo": "propio",
+     "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el proceso de atención de enfermería)"
+    }
+   },
+   "cierre": "Cada etapa usa lo que da la anterior: por eso el orden es fijo."
+  }
+ ]
+}

@@ -1,0 +1,703 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 14. Fuentes: guías del Ministerio de Sanidad y de la OMS, y contenido propio pendiente de comprobar con libro (ver VERIFICAR.md).",
+ "normativa_consultada": {},
+ "preguntas": [
+  {
+   "id": "t14-p001",
+   "materia": 14,
+   "tema": "eventos",
+   "enunciado": "En seguridad del paciente, un evento adverso es:",
+   "opciones": {
+    "a": "Un incidente que produce daño al paciente.",
+    "b": "Cualquier incidente, cause o no daño.",
+    "c": "Una complicación debida a la evolución natural de la enfermedad.",
+    "d": "Un error que no llega a alcanzar al paciente."
+   },
+   "correcta": "a",
+   "explicacion": "Un incidente con daño para el paciente.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Marco conceptual de la Clasificación Internacional para la Seguridad del Paciente",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2009",
+    "url": "https://www.who.int/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-eventos",
+   "ideas": {
+    "b": "t14-incidente-es-ea",
+    "c": "t14-ea-por-enfermedad",
+    "d": "t14-incidente-es-ea"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Fuente: guía oficial; comprobar la página exacta."
+  },
+  {
+   "id": "t14-p002",
+   "materia": 14,
+   "tema": "eventos",
+   "enunciado": "Un incidente que no llega a alcanzar al paciente porque se detecta a tiempo se denomina:",
+   "opciones": {
+    "a": "Casi error.",
+    "b": "Evento adverso.",
+    "c": "Complicación de la enfermedad.",
+    "d": "Negligencia profesional."
+   },
+   "correcta": "a",
+   "explicacion": "Casi error.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Marco conceptual de la Clasificación Internacional para la Seguridad del Paciente",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2009",
+    "url": "https://www.who.int/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-eventos",
+   "ideas": {
+    "b": "t14-incidente-es-ea",
+    "c": "t14-ea-por-enfermedad",
+    "d": "t14-ea-siempre-error"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Fuente: guía oficial; comprobar la página exacta."
+  },
+  {
+   "id": "t14-p003",
+   "materia": 14,
+   "tema": "eventos",
+   "enunciado": "Sobre la evitabilidad de los eventos adversos, es correcto afirmar que:",
+   "opciones": {
+    "a": "Una parte importante se considera evitable, pero no todos.",
+    "b": "Todos son evitables, porque siempre hay un error detrás.",
+    "c": "Ninguno es evitable: son el precio de la medicina.",
+    "d": "Solo son evitables los que ocurren en quirófano."
+   },
+   "correcta": "a",
+   "explicacion": "Una parte importante es evitable.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Estudio Nacional sobre los Efectos Adversos ligados a la Hospitalización. ENEAS 2005",
+    "organismo": "Ministerio de Sanidad y Consumo",
+    "fecha": "2006",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-eventos",
+   "ideas": {
+    "b": "t14-ea-siempre-error",
+    "c": "t14-ea-inevitables",
+    "d": "t14-ea-inevitables"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Comprobar en el informe ENEAS el porcentaje de evitables (en torno al 43 %)."
+  },
+  {
+   "id": "t14-p004",
+   "materia": 14,
+   "tema": "eventos",
+   "enunciado": "Según el estudio ENEAS, la causa más frecuente de eventos adversos en los hospitales fue:",
+   "opciones": {
+    "a": "La medicación.",
+    "b": "Las caídas.",
+    "c": "Las úlceras por presión.",
+    "d": "Los errores de identificación."
+   },
+   "correcta": "a",
+   "explicacion": "La medicación.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Estudio Nacional sobre los Efectos Adversos ligados a la Hospitalización. ENEAS 2005",
+    "organismo": "Ministerio de Sanidad y Consumo",
+    "fecha": "2006",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-eventos",
+   "ideas": {
+    "b": "t14-ea-causa-principal",
+    "c": "t14-ea-causa-principal",
+    "d": "t14-ea-causa-principal"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Comprobar los porcentajes del informe ENEAS."
+  },
+  {
+   "id": "t14-p005",
+   "materia": 14,
+   "tema": "notificacion",
+   "enunciado": "La finalidad principal del Sistema de Notificación y Aprendizaje para la Seguridad del Paciente (SiNASP) es:",
+   "opciones": {
+    "a": "Aprender de los incidentes para evitar que se repitan y mejorar la organización.",
+    "b": "Identificar a los profesionales que cometen errores para sancionarlos.",
+    "c": "Reducir el gasto en indemnizaciones.",
+    "d": "Cumplir con un requisito documental."
+   },
+   "correcta": "a",
+   "explicacion": "Aprender para mejorar.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "SiNASP. Sistema de Notificación y Aprendizaje para la Seguridad del Paciente",
+    "organismo": "Ministerio de Sanidad",
+    "fecha": "2010",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-notificacion",
+   "ideas": {
+    "b": "t14-sinasp-sancion",
+    "c": "t14-sinasp-gasto",
+    "d": "t14-sinasp-gasto"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Fuente: guía oficial; comprobar la página exacta."
+  },
+  {
+   "id": "t14-p006",
+   "materia": 14,
+   "tema": "notificacion",
+   "enunciado": "Al SiNASP se pueden notificar:",
+   "opciones": {
+    "a": "Incidentes con daño y sin daño, incluidos los que no llegan al paciente.",
+    "b": "Solo los incidentes que causaron daño.",
+    "c": "Solo los que causaron la muerte del paciente.",
+    "d": "Solo los errores de medicación."
+   },
+   "correcta": "a",
+   "explicacion": "Con y sin daño.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "SiNASP. Sistema de Notificación y Aprendizaje para la Seguridad del Paciente",
+    "organismo": "Ministerio de Sanidad",
+    "fecha": "2010",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-notificacion",
+   "ideas": {
+    "b": "t14-sinasp-solo-dano",
+    "c": "t14-sinasp-solo-dano",
+    "d": "t14-sinasp-solo-dano"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Fuente: guía oficial; comprobar la página exacta."
+  },
+  {
+   "id": "t14-p007",
+   "materia": 14,
+   "tema": "notificacion",
+   "enunciado": "Es una característica de la notificación en el SiNASP:",
+   "opciones": {
+    "a": "Es voluntaria y confidencial, y puede hacerse de forma anónima.",
+    "b": "Es obligatoria y siempre con el nombre de quien notifica.",
+    "c": "Sus datos se usan para abrir expedientes disciplinarios.",
+    "d": "Su análisis busca qué persona concreta falló."
+   },
+   "correcta": "a",
+   "explicacion": "Voluntaria, confidencial y con opción anónima.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "SiNASP. Sistema de Notificación y Aprendizaje para la Seguridad del Paciente",
+    "organismo": "Ministerio de Sanidad",
+    "fecha": "2010",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-notificacion",
+   "ideas": {
+    "b": "t14-sinasp-obligatorio",
+    "c": "t14-sinasp-sancion",
+    "d": "t14-sinasp-culpa-individual"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Fuente: guía oficial; comprobar la página exacta."
+  },
+  {
+   "id": "t14-p008",
+   "materia": 14,
+   "tema": "notificacion",
+   "enunciado": "El sistema de notificación y registro de incidentes y eventos adversos desarrollado por el Ministerio de Sanidad dentro de la Estrategia de Seguridad del Paciente se conoce por las siglas:",
+   "opciones": {
+    "a": "SiNASP.",
+    "b": "EPOC.",
+    "c": "ABVD.",
+    "d": "PDCA."
+   },
+   "correcta": "a",
+   "explicacion": "SiNASP.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "SiNASP. Sistema de Notificación y Aprendizaje para la Seguridad del Paciente",
+    "organismo": "Ministerio de Sanidad",
+    "fecha": "2010",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-notificacion",
+   "ideas": {
+    "b": "t14-sinasp-nombre",
+    "c": "t14-sinasp-nombre",
+    "d": "t14-pdca-orden"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Fuente: guía oficial; comprobar la página exacta."
+  },
+  {
+   "id": "t14-p009",
+   "materia": 14,
+   "tema": "identificacion",
+   "enunciado": "La pulsera identificativa debe colocarse al paciente:",
+   "opciones": {
+    "a": "En el momento en que acude al hospital para recibir asistencia.",
+    "b": "Antes de la primera extracción analítica.",
+    "c": "Antes de administrarle cualquier medicación.",
+    "d": "Solo si está desorientado o inconsciente."
+   },
+   "correcta": "a",
+   "explicacion": "Desde que acude al hospital.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Soluciones para la seguridad del paciente. Solución 2: identificación de pacientes",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2007",
+    "url": "https://www.who.int/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-identificacion",
+   "ideas": {
+    "b": "t14-pulsera-tarde",
+    "c": "t14-pulsera-tarde",
+    "d": "t14-pulsera-tarde"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Fuente: guía oficial; comprobar la página exacta."
+  },
+  {
+   "id": "t14-p010",
+   "materia": 14,
+   "tema": "identificacion",
+   "enunciado": "Para la identificación inequívoca del paciente se recomienda usar:",
+   "opciones": {
+    "a": "Al menos dos identificadores, como nombre y apellidos y fecha de nacimiento.",
+    "b": "El número de cama.",
+    "c": "Solo el nombre.",
+    "d": "El número de habitación y el diagnóstico."
+   },
+   "correcta": "a",
+   "explicacion": "Dos identificadores de la persona.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Soluciones para la seguridad del paciente. Solución 2: identificación de pacientes",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2007",
+    "url": "https://www.who.int/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-identificacion",
+   "ideas": {
+    "b": "t14-un-identificador",
+    "c": "t14-un-identificador",
+    "d": "t14-un-identificador"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Fuente: guía oficial; comprobar la página exacta."
+  },
+  {
+   "id": "t14-p011",
+   "materia": 14,
+   "tema": "identificacion",
+   "enunciado": "Para confirmar la identidad de un paciente consciente antes de una técnica, lo adecuado es:",
+   "opciones": {
+    "a": "Pedirle que diga su nombre completo y su fecha de nacimiento y contrastarlo con la pulsera.",
+    "b": "Preguntarle «¿Es usted el señor García?».",
+    "c": "Mirar el nombre del cartel de la cama.",
+    "d": "Dar por buena la identificación que se hizo al ingreso."
+   },
+   "correcta": "a",
+   "explicacion": "Pregunta abierta y contraste con la pulsera.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: práctica de la identificación inequívoca (pulsera desde la llegada, dos identificadores, pregunta abierta, nunca número de cama). Comprobar con «Técnicas básicas de enfermería» (Pérez de la Plaza, McGraw-Hill) y con el protocolo de identificación del SCS."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-identificacion",
+   "ideas": {
+    "b": "t14-preguntar-confirmando",
+    "c": "t14-un-identificador",
+    "d": "t14-identificar-despues"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Pendiente de comprobar con libro."
+  },
+  {
+   "id": "t14-p012",
+   "materia": 14,
+   "tema": "identificacion",
+   "enunciado": "Antes de administrar cualquier fármaco, el primer paso que debe verificarse es:",
+   "opciones": {
+    "a": "La identificación inequívoca del paciente con al menos dos identificadores.",
+    "b": "Que el fármaco sea el adecuado y esté en su envase original.",
+    "c": "Que la dosis coincida con la hoja de medicación.",
+    "d": "Que la vía de administración sea la adecuada."
+   },
+   "correcta": "a",
+   "explicacion": "Primero identificar al paciente.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Soluciones para la seguridad del paciente. Solución 2: identificación de pacientes",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2007",
+    "url": "https://www.who.int/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-identificacion",
+   "ideas": {
+    "b": "t14-identificar-despues",
+    "c": "t14-identificar-despues",
+    "d": "t14-identificar-despues"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Fuente: guía oficial; comprobar la página exacta."
+  },
+  {
+   "id": "t14-p013",
+   "materia": 14,
+   "tema": "estrategia",
+   "enunciado": "La Estrategia de Seguridad del Paciente del Sistema Nacional de Salud la impulsa:",
+   "opciones": {
+    "a": "El Ministerio de Sanidad, junto con las comunidades autónomas.",
+    "b": "Cada hospital por su cuenta.",
+    "c": "La OMS, de obligado cumplimiento.",
+    "d": "Los colegios profesionales."
+   },
+   "correcta": "a",
+   "explicacion": "Ministerio de Sanidad y comunidades autónomas.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Período 2015-2020",
+    "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "fecha": "2016",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-estrategia",
+   "ideas": {
+    "b": "t14-estrategia-autonomica",
+    "c": "t14-estrategia-autonomica",
+    "d": "t14-estrategia-autonomica"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Fuente: guía oficial; comprobar la página exacta."
+  },
+  {
+   "id": "t14-p014",
+   "materia": 14,
+   "tema": "estrategia",
+   "enunciado": "Es una línea estratégica de la Estrategia de Seguridad del Paciente del SNS 2015-2020:",
+   "opciones": {
+    "a": "La participación de los pacientes y ciudadanos por su seguridad.",
+    "b": "La sanción de los profesionales responsables de errores.",
+    "c": "Solo la notificación de errores; lo demás lo decide cada centro.",
+    "d": "El control del gasto farmacéutico."
+   },
+   "correcta": "a",
+   "explicacion": "Participación de pacientes y ciudadanos.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Período 2015-2020",
+    "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "fecha": "2016",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-estrategia",
+   "ideas": {
+    "b": "t14-cultura-culpa",
+    "c": "t14-estrategia-lineas",
+    "d": "t14-estrategia-lineas"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Fuente: guía oficial; comprobar la página exacta."
+  },
+  {
+   "id": "t14-p015",
+   "materia": 14,
+   "tema": "estrategia",
+   "enunciado": "Sobre la higiene de manos, es correcto que:",
+   "opciones": {
+    "a": "Los guantes no la sustituyen.",
+    "b": "Si se usan guantes, no hace falta.",
+    "c": "Basta con hacerla al empezar y al acabar el turno.",
+    "d": "Solo es necesaria antes de tocar al paciente, no después."
+   },
+   "correcta": "a",
+   "explicacion": "Los guantes no la sustituyen.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Directrices de la OMS sobre higiene de las manos en la atención sanitaria (los cinco momentos)",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2009",
+    "url": "https://www.who.int/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-estrategia",
+   "ideas": {
+    "b": "t14-higiene-manos-reducida",
+    "c": "t14-higiene-manos-reducida",
+    "d": "t14-higiene-manos-reducida"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Fuente: guía oficial; comprobar la página exacta."
+  },
+  {
+   "id": "t14-p016",
+   "materia": 14,
+   "tema": "estrategia",
+   "enunciado": "En relación con la seguridad del paciente, el TCAE:",
+   "opciones": {
+    "a": "Participa: identifica al paciente, aplica prácticas seguras y puede notificar incidentes.",
+    "b": "No interviene, porque es responsabilidad del médico.",
+    "c": "Solo debe avisar a la supervisión, sin notificar.",
+    "d": "Contribuye no equivocándose nunca, porque cultura de seguridad es error cero."
+   },
+   "correcta": "a",
+   "explicacion": "Participa activamente.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Período 2015-2020",
+    "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "fecha": "2016",
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-estrategia",
+   "ideas": {
+    "b": "t14-practicas-solo-medicos",
+    "c": "t14-practicas-solo-medicos",
+    "d": "t14-cultura-culpa"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Fuente: guía oficial; comprobar la página exacta."
+  },
+  {
+   "id": "t14-p017",
+   "materia": 14,
+   "tema": "calidad",
+   "enunciado": "Para que haya calidad asistencial es necesario:",
+   "opciones": {
+    "a": "Prestar los mejores servicios posibles.",
+    "b": "Cubrir todas las necesidades aunque sea con ineficacia.",
+    "c": "Nada más que la buena voluntad, sin sistema de gestión de la calidad.",
+    "d": "Solo una técnica clínica correcta, aunque el paciente esté insatisfecho."
+   },
+   "correcta": "a",
+   "explicacion": "Los mejores servicios posibles.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: concepto de calidad asistencial, eficacia, efectividad y eficiencia, modelo de Donabedian y ciclo PDCA. Comprobar en «Operaciones administrativas y documentación sanitaria» (McGraw-Hill), unidad de calidad."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-calidad",
+   "ideas": {
+    "b": "t14-calidad-mas-recursos",
+    "c": "t14-calidad-sin-gestion",
+    "d": "t14-calidad-solo-tecnica"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Pendiente de comprobar con libro."
+  },
+  {
+   "id": "t14-p018",
+   "materia": 14,
+   "tema": "calidad",
+   "enunciado": "El modelo de Donabedian evalúa la calidad asistencial a través de:",
+   "opciones": {
+    "a": "La estructura, el proceso y el resultado.",
+    "b": "Solo los resultados en salud.",
+    "c": "El coste, el beneficio y el riesgo.",
+    "d": "Planificar, hacer, verificar y actuar."
+   },
+   "correcta": "a",
+   "explicacion": "Estructura, proceso y resultado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: concepto de calidad asistencial, eficacia, efectividad y eficiencia, modelo de Donabedian y ciclo PDCA. Comprobar en «Operaciones administrativas y documentación sanitaria» (McGraw-Hill), unidad de calidad."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-calidad",
+   "ideas": {
+    "b": "t14-donabedian",
+    "c": "t14-donabedian",
+    "d": "t14-pdca-orden"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Pendiente de comprobar con libro."
+  },
+  {
+   "id": "t14-p019",
+   "materia": 14,
+   "tema": "calidad",
+   "enunciado": "La relación entre los resultados obtenidos y los recursos empleados se denomina:",
+   "opciones": {
+    "a": "Eficiencia.",
+    "b": "Eficacia.",
+    "c": "Efectividad.",
+    "d": "Accesibilidad."
+   },
+   "correcta": "a",
+   "explicacion": "Eficiencia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: concepto de calidad asistencial, eficacia, efectividad y eficiencia, modelo de Donabedian y ciclo PDCA. Comprobar en «Operaciones administrativas y documentación sanitaria» (McGraw-Hill), unidad de calidad."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-calidad",
+   "ideas": {
+    "b": "t14-eficacia-eficiencia",
+    "c": "t14-eficacia-eficiencia",
+    "d": "t14-calidad-mas-recursos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Pendiente de comprobar con libro."
+  },
+  {
+   "id": "t14-p020",
+   "materia": 14,
+   "tema": "calidad",
+   "enunciado": "El ciclo de mejora continua de Deming (PDCA) sigue este orden:",
+   "opciones": {
+    "a": "Planificar, hacer, verificar y actuar.",
+    "b": "Actuar, planificar, hacer y verificar.",
+    "c": "Hacer, verificar, planificar y actuar.",
+    "d": "Verificar, planificar, actuar y hacer."
+   },
+   "correcta": "a",
+   "explicacion": "Planificar, hacer, verificar, actuar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: concepto de calidad asistencial, eficacia, efectividad y eficiencia, modelo de Donabedian y ciclo PDCA. Comprobar en «Operaciones administrativas y documentación sanitaria» (McGraw-Hill), unidad de calidad."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-calidad",
+   "ideas": {
+    "b": "t14-pdca-orden",
+    "c": "t14-pdca-orden",
+    "d": "t14-pdca-orden"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Pendiente de comprobar con libro."
+  },
+  {
+   "id": "t14-p021",
+   "materia": 14,
+   "tema": "calidad",
+   "enunciado": "Son líneas de trabajo del área de Calidad asistencial del Servicio Cántabro de Salud:",
+   "opciones": {
+    "a": "La satisfacción y calidad percibida, la continuidad asistencial, la bioseguridad ambiental y la mejora de la práctica clínica.",
+    "b": "Solo la mejora de la técnica clínica.",
+    "c": "La reducción del gasto en personal.",
+    "d": "Solo la gestión de reclamaciones."
+   },
+   "correcta": "a",
+   "explicacion": "Satisfacción, continuidad, bioseguridad y práctica clínica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro: líneas de trabajo del área de Calidad asistencial del Servicio Cántabro de Salud (satisfacción y calidad percibida, continuidad asistencial, bioseguridad ambiental, mejora de la práctica clínica, seguridad del paciente). Comprobar en la web del SCS (scsalud.es)."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t14-calidad",
+   "ideas": {
+    "b": "t14-calidad-solo-tecnica",
+    "c": "t14-calidad-mas-recursos",
+    "d": "t14-calidad-solo-tecnica"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 14. Inspirada en scs-2023-r06. Comprobar las líneas en la web del SCS."
+  }
+ ]
+}

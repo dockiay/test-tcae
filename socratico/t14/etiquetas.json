@@ -1,0 +1,12 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 14 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita.",
+ "etiquetas": {
+  "scs-2023-045": {"subdestreza": "t14-identificacion", "ideas": {"a": "t14-pulsera-tarde", "c": "t14-pulsera-tarde", "d": "t14-pulsera-tarde"}},
+  "scs-2023-046": {"subdestreza": "t14-notificacion", "ideas": {"a": "t14-sinasp-nombre", "b": "t14-sinasp-nombre", "d": "t14-sinasp-nombre"}},
+  "scs-2023-r06": {"subdestreza": "t14-calidad"},
+  "scs-2026-028": {"subdestreza": "t14-calidad", "ideas": {"b": "t14-calidad-mas-recursos", "c": "t14-calidad-sin-gestion"}},
+  "scs-2026-035": {"subdestreza": "t14-notificacion", "ideas": {"a": "t14-sinasp-sancion", "c": "t14-sinasp-gasto", "d": "t14-sinasp-gasto"}},
+  "scs-2026-103": {"subdestreza": "t14-identificacion", "ideas": {"a": "t14-identificar-despues", "b": "t14-identificar-despues", "c": "t14-identificar-despues"}}
+ }
+}

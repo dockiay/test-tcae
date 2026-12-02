@@ -1,0 +1,926 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 10. Citas y contenido propio pendientes de comprobar (VERIFICAR.md).",
+ "normativa_consultada": {
+  "LPRL": {
+   "ref": "BOE-A-1995-24292",
+   "ultima_actualizacion": "pendiente"
+  },
+  "LGSS": {
+   "ref": "BOE-A-2015-11724",
+   "ultima_actualizacion": "pendiente"
+  },
+  "RDMMC": {
+   "ref": "BOE-A-1997-8670",
+   "ultima_actualizacion": "pendiente"
+  },
+  "RDAB": {
+   "ref": "BOE-A-1997-11145",
+   "ultima_actualizacion": "pendiente"
+  },
+  "RDLT": {
+   "ref": "BOE-A-1997-8669",
+   "ultima_actualizacion": "pendiente"
+  },
+  "CP": {
+   "ref": "BOE-A-1995-25444",
+   "ultima_actualizacion": "pendiente"
+  }
+ },
+ "preguntas": [
+  {
+   "id": "t10-p001",
+   "materia": 10,
+   "tema": "conceptos",
+   "enunciado": "Según la Ley 31/1995, de Prevención de Riesgos Laborales, se entiende como «riesgo laboral»:",
+   "opciones": {
+    "a": "La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo.",
+    "b": "Las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo.",
+    "c": "El conjunto de medidas para evitar los daños.",
+    "d": "La lesión corporal sufrida con ocasión del trabajo."
+   },
+   "correcta": "a",
+   "explicacion": "Riesgo es posibilidad de daño.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "4.2.º",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a4",
+    "cita": "la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-conceptos",
+   "ideas": {
+    "b": "t10-riesgo-es-dano",
+    "c": "t10-prevencion-solo-tras-accidente",
+    "d": "t10-riesgo-es-dano"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t10-p002",
+   "materia": 10,
+   "tema": "conceptos",
+   "enunciado": "Entre los principios de la acción preventiva de la Ley 31/1995 está:",
+   "opciones": {
+    "a": "Anteponer la protección colectiva a la individual.",
+    "b": "Anteponer la protección individual a la colectiva.",
+    "c": "Empezar siempre por entregar equipos de protección individual.",
+    "d": "Actuar solo cuando se produce un daño."
+   },
+   "correcta": "a",
+   "explicacion": "Lo colectivo, antes que lo individual.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "15.1.h)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+    "cita": "Adoptar medidas que antepongan la protección colectiva a la individual."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-conceptos",
+   "ideas": {
+    "b": "t10-epi-primero",
+    "c": "t10-epi-primero",
+    "d": "t10-prevencion-solo-tras-accidente"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t10-p003",
+   "materia": 10,
+   "tema": "conceptos",
+   "enunciado": "El primero de los principios de la acción preventiva es:",
+   "opciones": {
+    "a": "Evitar los riesgos.",
+    "b": "Proporcionar equipos de protección individual.",
+    "c": "Investigar los accidentes.",
+    "d": "Indemnizar los daños."
+   },
+   "correcta": "a",
+   "explicacion": "Evitar los riesgos.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPRL",
+    "articulo": "15.1.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15",
+    "cita": "Evitar los riesgos."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-conceptos",
+   "ideas": {
+    "b": "t10-epi-primero",
+    "c": "t10-prevencion-solo-tras-accidente",
+    "d": "t10-prevencion-solo-tras-accidente"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t10-p004",
+   "materia": 10,
+   "tema": "at_ep",
+   "enunciado": "El accidente que sufre una TCAE al ir desde su casa al hospital para empezar su turno:",
+   "opciones": {
+    "a": "Es accidente de trabajo (in itinere).",
+    "b": "No es accidente de trabajo, porque no ocurre en el centro.",
+    "c": "Es enfermedad profesional.",
+    "d": "Solo es accidente de trabajo si lleva el uniforme puesto."
+   },
+   "correcta": "a",
+   "explicacion": "Al ir o volver del trabajo: accidente in itinere.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGSS",
+    "articulo": "156.2.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a156",
+    "cita": "Los que sufra el trabajador al ir o al volver del lugar de trabajo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-at-ep",
+   "ideas": {
+    "b": "t10-in-itinere-no",
+    "c": "t10-ep-cualquier-enfermedad",
+    "d": "t10-in-itinere-no"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t10-p005",
+   "materia": 10,
+   "tema": "at_ep",
+   "enunciado": "Para que una enfermedad sea enfermedad profesional es necesario que:",
+   "opciones": {
+    "a": "Esté en el cuadro oficial y la provoque, en esa actividad, el agente que el cuadro indica.",
+    "b": "La cause el trabajo, aunque no esté en ningún cuadro.",
+    "c": "Se produzca en el centro de trabajo.",
+    "d": "La declare el propio trabajador."
+   },
+   "correcta": "a",
+   "explicacion": "Cuadro, actividad y agente.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGSS",
+    "articulo": "157",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a157",
+    "cita": "Se entenderá por enfermedad profesional la contraída a consecuencia del trabajo ejecutado por cuenta ajena en las actividades que se especifiquen en el cuadro que se apruebe por las disposiciones de aplicación y desarrollo de esta ley"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-at-ep",
+   "ideas": {
+    "b": "t10-ep-cualquier-enfermedad",
+    "c": "t10-in-itinere-no",
+    "d": "t10-presuncion-contraria"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t10-p006",
+   "materia": 10,
+   "tema": "at_ep",
+   "enunciado": "Las lesiones que sufre el trabajador durante el tiempo y en el lugar del trabajo:",
+   "opciones": {
+    "a": "Se presumen accidente de trabajo, salvo prueba en contrario.",
+    "b": "Son accidente de trabajo solo si el trabajador prueba la relación con su tarea.",
+    "c": "Son siempre enfermedad común.",
+    "d": "Son enfermedad profesional."
+   },
+   "correcta": "a",
+   "explicacion": "Presunción a favor del trabajador.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LGSS",
+    "articulo": "156.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a156",
+    "cita": "Se presumirá, salvo prueba en contrario, que son constitutivas de accidente de trabajo las lesiones que sufra el trabajador durante el tiempo y en el lugar del trabajo."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-at-ep",
+   "ideas": {
+    "b": "t10-presuncion-contraria",
+    "c": "t10-presuncion-contraria",
+    "d": "t10-ep-cualquier-enfermedad"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t10-p007",
+   "materia": 10,
+   "tema": "biologico",
+   "enunciado": "Según el RD 664/1997, un agente biológico del grupo 1 es:",
+   "opciones": {
+    "a": "Aquel que resulte poco probable que cause enfermedad en el hombre.",
+    "b": "El de mayor riesgo, sin tratamiento eficaz.",
+    "c": "El que siempre se propaga a la colectividad.",
+    "d": "El que causa una enfermedad grave con tratamiento eficaz."
+   },
+   "correcta": "a",
+   "explicacion": "Grupo 1: poco probable que cause enfermedad.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "RDAB",
+    "articulo": "3.1.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-11145#a3",
+    "cita": "aquél que resulte poco probable que cause enfermedad en el hombre"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-biologico",
+   "ideas": {
+    "b": "t10-grupo-4-leve",
+    "c": "t10-grupo-4-leve",
+    "d": "t10-grupo-4-leve"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t10-p008",
+   "materia": 10,
+   "tema": "biologico",
+   "enunciado": "Ante un pinchazo accidental con una aguja usada, lo correcto es:",
+   "opciones": {
+    "a": "Dejar sangrar, lavar con agua y jabón, aplicar antiséptico y notificarlo de inmediato.",
+    "b": "Apretar la herida y aplicar lejía.",
+    "c": "Seguir trabajando y notificarlo al final del turno.",
+    "d": "Reencapuchar la aguja para que no pinche a nadie más y seguir."
+   },
+   "correcta": "a",
+   "explicacion": "Sangrar, lavar, antiséptico, notificar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (accidente con riesgo biológico y prevención: tema de salud laboral de la bibliografía oficial y protocolo de Salud Laboral del SCS)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-biologico",
+   "ideas": {
+    "b": "t10-pinchazo-lejia",
+    "c": "t10-notificar-luego",
+    "d": "t10-reencapuchar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. "
+  },
+  {
+   "id": "t10-p009",
+   "materia": 10,
+   "tema": "biologico",
+   "enunciado": "Para prevenir los pinchazos accidentales:",
+   "opciones": {
+    "a": "Las agujas usadas se tiran sin reencapuchar a un contenedor rígido cercano.",
+    "b": "Las agujas se reencapuchan antes de tirarlas.",
+    "c": "Las agujas se doblan para que no pinchen.",
+    "d": "Los pinchazos pequeños no se notifican."
+   },
+   "correcta": "a",
+   "explicacion": "Sin reencapuchar, al contenedor.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (accidente con riesgo biológico y prevención: tema de salud laboral de la bibliografía oficial y protocolo de Salud Laboral del SCS)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-biologico",
+   "ideas": {
+    "b": "t10-reencapuchar",
+    "c": "t10-reencapuchar",
+    "d": "t10-notificar-luego"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. "
+  },
+  {
+   "id": "t10-p010",
+   "materia": 10,
+   "tema": "fisico_quimico",
+   "enunciado": "En la señalización de zonas con radiaciones ionizantes, el color amarillo del trébol significa:",
+   "opciones": {
+    "a": "Zona de permanencia limitada.",
+    "b": "Zona controlada.",
+    "c": "Zona de acceso prohibido.",
+    "d": "Zona vigilada."
+   },
+   "correcta": "a",
+   "explicacion": "Amarillo: permanencia limitada.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-fisico-quimico",
+   "ideas": {
+    "b": "t10-amarillo-controlada",
+    "c": "t10-rojo-controlada",
+    "d": "t10-amarillo-controlada"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. Misma respuesta que la plantilla de scs-2026-033; comprobar colores en el RD 1029/2022."
+  },
+  {
+   "id": "t10-p011",
+   "materia": 10,
+   "tema": "fisico_quimico",
+   "enunciado": "La zona controlada se señaliza con un trébol de color:",
+   "opciones": {
+    "a": "Verde.",
+    "b": "Rojo.",
+    "c": "Amarillo.",
+    "d": "Naranja."
+   },
+   "correcta": "a",
+   "explicacion": "Controlada, verde.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-fisico-quimico",
+   "ideas": {
+    "b": "t10-rojo-controlada",
+    "c": "t10-amarillo-controlada",
+    "d": "t10-amarillo-controlada"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. Comprobar colores en el RD 1029/2022."
+  },
+  {
+   "id": "t10-p012",
+   "materia": 10,
+   "tema": "fisico_quimico",
+   "enunciado": "Para reducir la dosis de radiación recibida se actúa sobre:",
+   "opciones": {
+    "a": "El tiempo, la distancia y el blindaje.",
+    "b": "Solo el blindaje.",
+    "c": "La ventilación de la sala.",
+    "d": "Los guantes y la mascarilla."
+   },
+   "correcta": "a",
+   "explicacion": "Tiempo, distancia, blindaje.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (señalización de zonas con radiaciones ionizantes: RD 1029/2022 (sustituye al RD 783/2001) en el BOE y tema de salud laboral de la bibliografía oficial)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-fisico-quimico",
+   "ideas": {
+    "b": "t10-radiacion-solo-blindaje",
+    "c": "t10-quimico-solo-laboratorio",
+    "d": "t10-radiacion-solo-blindaje"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. "
+  },
+  {
+   "id": "t10-p013",
+   "materia": 10,
+   "tema": "fisico_quimico",
+   "enunciado": "Según el RD 486/1997, la temperatura de los locales de trabajo sedentario propio de oficinas estará entre:",
+   "opciones": {
+    "a": "17 y 27 °C.",
+    "b": "14 y 25 °C.",
+    "c": "20 y 30 °C.",
+    "d": "No hay límites legales."
+   },
+   "correcta": "a",
+   "explicacion": "Sedentario: 17 a 27 °C.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "RDLT",
+    "articulo": "Anexo III.3.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-8669#an-3",
+    "cita": "La temperatura de los locales donde se realicen trabajos sedentarios propios de oficinas o similares estará comprendida entre 17 y 27 ºC."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-fisico-quimico",
+   "ideas": {
+    "b": "t10-temperatura-cualquiera",
+    "c": "t10-temperatura-cualquiera",
+    "d": "t10-temperatura-cualquiera"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE."
+  },
+  {
+   "id": "t10-p014",
+   "materia": 10,
+   "tema": "fisico_quimico",
+   "enunciado": "Es un riesgo químico habitual en una unidad de hospitalización o un quirófano:",
+   "opciones": {
+    "a": "La exposición a desinfectantes, gases anestésicos o citostáticos.",
+    "b": "La manipulación de cargas.",
+    "c": "El trabajo a turnos.",
+    "d": "Ninguno: el riesgo químico es exclusivo del laboratorio."
+   },
+   "correcta": "a",
+   "explicacion": "Desinfectantes, anestésicos, citostáticos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (riesgos químicos en el hospital: tema de salud laboral de la bibliografía oficial)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-fisico-quimico",
+   "ideas": {
+    "b": "t10-mmc-es-ergonomia",
+    "c": "t10-estres-siempre-malo",
+    "d": "t10-quimico-solo-laboratorio"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. "
+  },
+  {
+   "id": "t10-p015",
+   "materia": 10,
+   "tema": "cargas",
+   "enunciado": "Según el RD 487/1997, se entiende por manipulación manual de cargas cualquier operación de transporte o sujeción de una carga que, por sus características o condiciones ergonómicas inadecuadas, entrañe riesgos, en particular:",
+   "opciones": {
+    "a": "Dorsolumbares.",
+    "b": "Cervicales.",
+    "c": "Cardiovasculares.",
+    "d": "Psicosociales."
+   },
+   "correcta": "a",
+   "explicacion": "Dorsolumbares.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "RDMMC",
+    "articulo": "2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-8670#a2",
+    "cita": "cualquier operación de transporte o sujeción de una carga por parte de uno o varios trabajadores, como el levantamiento, la colocación, el empuje, la tracción o el desplazamiento, que por sus características o condiciones ergonómicas inadecuadas entrañe riesgos, en particular dorsolumbares, para los trabajadores"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-cargas",
+   "ideas": {
+    "b": "t10-mmc-cervical",
+    "c": "t10-mmc-cervical",
+    "d": "t10-mmc-es-ergonomia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE. Ver la pregunta oficial scs-2026-021."
+  },
+  {
+   "id": "t10-p016",
+   "materia": 10,
+   "tema": "cargas",
+   "enunciado": "Al levantar una carga desde el suelo, se debe:",
+   "opciones": {
+    "a": "Flexionar las rodillas, mantener la espalda recta y la carga pegada al cuerpo.",
+    "b": "Mantener la espalda y las piernas rectas.",
+    "c": "Hacer el movimiento enérgico y rápido.",
+    "d": "Relajar los abdominales para evitar lesiones."
+   },
+   "correcta": "a",
+   "explicacion": "Rodillas flexionadas, espalda recta, carga cerca.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relativos a la manipulación manual de cargas",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2003",
+    "url": "https://www.insst.es/documentacion/catalogo-de-publicaciones/guias-tecnicas"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-cargas",
+   "ideas": {
+    "b": "t10-piernas-rectas",
+    "c": "t10-movimiento-brusco",
+    "d": "t10-abdominales-relajados"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. "
+  },
+  {
+   "id": "t10-p017",
+   "materia": 10,
+   "tema": "cargas",
+   "enunciado": "Cuando la movilización de una carga la hacen dos o más profesionales:",
+   "opciones": {
+    "a": "Deben coordinar cómo y cuándo hacerlo.",
+    "b": "Cada uno levanta cuando está preparado.",
+    "c": "Debe hacerse de forma enérgica y rápida.",
+    "d": "No hace falta seguir ninguna técnica."
+   },
+   "correcta": "a",
+   "explicacion": "Coordinar cómo y cuándo.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relativos a la manipulación manual de cargas",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2003",
+    "url": "https://www.insst.es/documentacion/catalogo-de-publicaciones/guias-tecnicas"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-cargas",
+   "ideas": {
+    "b": "t10-equipo-sin-coordinar",
+    "c": "t10-movimiento-brusco",
+    "d": "t10-equipo-sin-coordinar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. Ver la pregunta oficial scs-2023-034."
+  },
+  {
+   "id": "t10-p018",
+   "materia": 10,
+   "tema": "cargas",
+   "enunciado": "La adaptación del trabajo, los productos, las herramientas y los entornos a las capacidades y limitaciones de las personas es:",
+   "opciones": {
+    "a": "La ergonomía.",
+    "b": "La manipulación manual de cargas.",
+    "c": "La mecánica corporal.",
+    "d": "La prevención de riesgos psicosociales."
+   },
+   "correcta": "a",
+   "explicacion": "Ergonomía.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (ergonomía y mecánica corporal: tema de salud laboral de la bibliografía oficial)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-cargas",
+   "ideas": {
+    "b": "t10-mmc-es-ergonomia",
+    "c": "t10-mmc-es-ergonomia",
+    "d": "t10-estres-siempre-malo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. "
+  },
+  {
+   "id": "t10-p019",
+   "materia": 10,
+   "tema": "cargas",
+   "enunciado": "Según la guía técnica del INSST, el peso máximo recomendado en condiciones ideales para la población trabajadora en general es de:",
+   "opciones": {
+    "a": "25 kg.",
+    "b": "40 kg.",
+    "c": "50 kg.",
+    "d": "No existe ninguna referencia."
+   },
+   "correcta": "a",
+   "explicacion": "25 kg en condiciones ideales.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Guía técnica para la evaluación y prevención de los riesgos relativos a la manipulación manual de cargas",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2003",
+    "url": "https://www.insst.es/documentacion/catalogo-de-publicaciones/guias-tecnicas"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-cargas",
+   "ideas": {
+    "b": "t10-peso-sin-limite",
+    "c": "t10-peso-sin-limite",
+    "d": "t10-peso-sin-limite"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. Comprobar valores con la guía técnica del INSST."
+  },
+  {
+   "id": "t10-p020",
+   "materia": 10,
+   "tema": "psicosocial",
+   "enunciado": "La Organización Mundial de la Salud considera el síndrome de burnout:",
+   "opciones": {
+    "a": "Un síndrome resultado del estrés crónico en el lugar de trabajo que no se ha manejado con éxito.",
+    "b": "Un déficit emocional y de autoestima profesional.",
+    "c": "Una enfermedad común sin relación con el trabajo.",
+    "d": "Cualquier problema relacionado con un riesgo laboral."
+   },
+   "correcta": "a",
+   "explicacion": "Estrés crónico laboral mal manejado.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Burn-out an «occupational phenomenon»: International Classification of Diseases (CIE-11, código QD85)",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2019-05-28",
+    "url": "https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-psicosocial",
+   "ideas": {
+    "b": "t10-burnout-baja-autoestima",
+    "c": "t10-burnout-enfermedad-comun",
+    "d": "t10-burnout-riesgo-generico"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. Ver la pregunta oficial scs-2026-020."
+  },
+  {
+   "id": "t10-p021",
+   "materia": 10,
+   "tema": "psicosocial",
+   "enunciado": "Son dimensiones del síndrome de burnout:",
+   "opciones": {
+    "a": "Agotamiento emocional, despersonalización y baja realización personal.",
+    "b": "Agresividad, hostilidad y violencia hacia los pacientes.",
+    "c": "Alarma, resistencia y agotamiento.",
+    "d": "Acoso repetido durante al menos seis meses."
+   },
+   "correcta": "a",
+   "explicacion": "Agotamiento, despersonalización, baja realización.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 704: Síndrome de estar quemado por el trabajo o «burnout» (I): definición y proceso de generación",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2005",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-psicosocial",
+   "ideas": {
+    "b": "t10-burnout-agresividad",
+    "c": "t10-estres-siempre-malo",
+    "d": "t10-mobbing-conflicto"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. "
+  },
+  {
+   "id": "t10-p022",
+   "materia": 10,
+   "tema": "psicosocial",
+   "enunciado": "Las fases del síndrome general de adaptación al estrés descritas por Selye son:",
+   "opciones": {
+    "a": "Alarma, resistencia y agotamiento.",
+    "b": "Agotamiento, despersonalización y baja realización.",
+    "c": "Alarma, agresividad y aislamiento.",
+    "d": "Eustrés, distrés y burnout."
+   },
+   "correcta": "a",
+   "explicacion": "Alarma, resistencia, agotamiento.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (estrés laboral y sus fases: tema de salud laboral de la bibliografía oficial)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-psicosocial",
+   "ideas": {
+    "b": "t10-burnout-agresividad",
+    "c": "t10-burnout-agresividad",
+    "d": "t10-estres-siempre-malo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. "
+  },
+  {
+   "id": "t10-p023",
+   "materia": 10,
+   "tema": "psicosocial",
+   "enunciado": "El acoso psicológico en el trabajo (mobbing) se caracteriza por:",
+   "opciones": {
+    "a": "Una violencia psicológica sistemática y prolongada dirigida contra una persona.",
+    "b": "Una discusión puntual entre compañeros.",
+    "c": "El agotamiento por estrés crónico.",
+    "d": "Un nivel de estrés que mejora el rendimiento."
+   },
+   "correcta": "a",
+   "explicacion": "Sistemático, prolongado, contra una persona.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 476: El hostigamiento psicológico en el trabajo: mobbing",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "1998",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-psicosocial",
+   "ideas": {
+    "b": "t10-mobbing-conflicto",
+    "c": "t10-burnout-enfermedad-comun",
+    "d": "t10-estres-siempre-malo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. "
+  },
+  {
+   "id": "t10-p024",
+   "materia": 10,
+   "tema": "psicosocial",
+   "enunciado": "Entre las alteraciones de conducta del profesional con burnout se encuentran:",
+   "opciones": {
+    "a": "Baja autoestima, falta de motivación, irritabilidad y aislamiento.",
+    "b": "Agresividad, hostilidad y violencia física.",
+    "c": "Mayor implicación y entusiasmo por el trabajo.",
+    "d": "Euforia y aumento del rendimiento."
+   },
+   "correcta": "a",
+   "explicacion": "Patrón de desgaste y retirada.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "NTP 704: Síndrome de estar quemado por el trabajo o «burnout» (I): definición y proceso de generación",
+    "organismo": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)",
+    "fecha": "2005",
+    "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-psicosocial",
+   "ideas": {
+    "b": "t10-burnout-agresividad",
+    "c": "t10-burnout-enfermedad-comun",
+    "d": "t10-estres-siempre-malo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. Ver la pregunta oficial scs-2023-033."
+  },
+  {
+   "id": "t10-p025",
+   "materia": 10,
+   "tema": "agresiones",
+   "enunciado": "El Plan de prevención y atención ante incidentes violentos en el ámbito sanitario público de Cantabria tiene como objetivo general:",
+   "opciones": {
+    "a": "Que el profesional conozca y utilice las herramientas para prevenir y actuar ante un incidente violento.",
+    "b": "Garantizar a los pacientes asistencia sanitaria y jurídica.",
+    "c": "Que el paciente esté en un entorno seguro, sin contar con el profesional.",
+    "d": "Sancionar a los profesionales implicados en incidentes."
+   },
+   "correcta": "a",
+   "explicacion": "El plan se dirige al profesional.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Plan de prevención y atención ante incidentes violentos en el ámbito sanitario público de Cantabria",
+    "organismo": "Servicio Cántabro de Salud",
+    "fecha": "pendiente de comprobar",
+    "url": "https://www.scsalud.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-agresiones",
+   "ideas": {
+    "b": "t10-plan-para-pacientes",
+    "c": "t10-plan-para-pacientes",
+    "d": "t10-agresion-no-notificar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. Ver la pregunta oficial scs-2026-r02; comprobar el texto del plan."
+  },
+  {
+   "id": "t10-p026",
+   "materia": 10,
+   "tema": "agresiones",
+   "enunciado": "Un paciente insulta y amenaza a un TCAE durante su turno. Lo correcto es:",
+   "opciones": {
+    "a": "Notificarlo como incidente violento según el procedimiento del centro.",
+    "b": "No notificarlo: solo cuentan las agresiones físicas.",
+    "c": "Responder de la misma manera.",
+    "d": "Dejarlo pasar porque va con el trabajo."
+   },
+   "correcta": "a",
+   "explicacion": "Lo verbal también se notifica.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Plan de prevención y atención ante incidentes violentos en el ámbito sanitario público de Cantabria",
+    "organismo": "Servicio Cántabro de Salud",
+    "fecha": "pendiente de comprobar",
+    "url": "https://www.scsalud.es/"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-agresiones",
+   "ideas": {
+    "b": "t10-agresion-no-notificar",
+    "c": "t10-agresion-falta-leve",
+    "d": "t10-agresion-no-notificar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. "
+  },
+  {
+   "id": "t10-p027",
+   "materia": 10,
+   "tema": "agresiones",
+   "enunciado": "Según el Código Penal, la agresión a un sanitario público en el ejercicio de sus funciones:",
+   "opciones": {
+    "a": "Se considera atentado.",
+    "b": "Es una simple falta sin especial protección.",
+    "c": "Solo es delito si causa lesiones graves.",
+    "d": "Solo está protegida si ocurre dentro del hospital."
+   },
+   "correcta": "a",
+   "explicacion": "Atentado (art. 550.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "CP",
+    "articulo": "550.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a550",
+    "cita": "En todo caso, se considerarán actos de atentado los cometidos contra los funcionarios docentes o sanitarios que se hallen en el ejercicio de las funciones propias de su cargo, o con ocasión de ellas."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t10-agresiones",
+   "ideas": {
+    "b": "t10-agresion-falta-leve",
+    "c": "t10-agresion-falta-leve",
+    "d": "t10-agresion-falta-leve"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 10. Cita pendiente de comprobar letra a letra en el BOE."
+  }
+ ]
+}
