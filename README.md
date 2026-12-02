@@ -16,14 +16,15 @@ El plan completo está en el documento «Plan de port: de test-dgt a TCAE (prime
 - **Hecho (fase 2):** el examen con el formato del SCS: 150 preguntas en 185 minutos, +0,40 por acierto y −0,10 por fallo, preguntas en blanco, nota sobre 60 comparada con las notas de 2026, simulacros cortos de 50 y 25 preguntas y modo «examen oficial».
 - **Hecho (fase 4, primera parte):** el tutor socrático sin IA tras un fallo en práctica (`socratico.js`): preguntas guía de la idea equivocada (con pista y segundo intento si se falla una, y el porqué con su cita al cerrar cada paso), la pregunta otra vez con las opciones en otro orden, lección de la idea y una pregunta de refuerzo. El contenido sale de `socratico/` (piloto: tema 1).
 - **Hecho (fase 4, segunda parte):** en los temas con tutor se pregunta la seguridad antes de corregir (Segura, Dudo, Ni idea), el abogado del diablo pone una objeción tras un acierto seguro, y el mapa de comprensión (`mapa.js`, `#/mapa`) lleva cada subdestreza del nivel 0 al 5: hasta el 3 con tipo test y el 4 y el 5 con preguntas de recuerdo sin opciones. Incluye el diagnóstico del tema y la calibración (cuánto se acierta con cada seguridad).
-- **Siguiente:** camino por subdestrezas y criterios de preparación por nivel; más temas del tutor.
+- **Hecho (fase 3):** el camino se construye de los datos: en un tema con ficha del tutor, cada subdestreza es una unidad (con su nivel de comprensión a la vista) y el resto de sus preguntas va en una última unidad; un tema sin ficha sigue siendo una unidad. El test de paso se ajusta al tamaño de la unidad. «Preparado» pide dominar el 85 % y «Estudiar hoy» da prioridad, a igual flojera, a los temas que más caen en los exámenes oficiales.
+- **Siguiente:** más temas del tutor (contenido) y los momentos de diálogo que faltan: repaso guiado de los fallos de un simulacro y repaso sin avisar en «Estudiar hoy».
 
 ## Modos
 
 - **Simulacro de examen** y **simulacro semanal**: contra reloj, con la puntuación del examen (+0,40 por acierto, −0,10 por fallo, en blanco no puntúa) y la nota sobre 60. El completo tiene 150 preguntas en 185 minutos; los cortos, 50 y 25, con la nota llevada a la misma escala. La parte general no pasa del 20 %.
 - **Exámenes oficiales**: los del SCS que haya en el banco, con las preguntas en el orden del cuadernillo y las opciones sin barajar. Las reservas solo puntúan si sustituyen a una pregunta anulada.
 - **Examen por temario**: práctica por cada uno de los 30 temas del Anexo I de la Orden SAL/55/2023, con explicación tras cada respuesta.
-- **Camino del temario y logros**: cada tema es una etapa. Se supera al dominar el 60 % de sus preguntas y se corona con el 80 %. Es una guía: cualquier tema se puede practicar siempre.
+- **Camino del temario y logros**: cada tema es una etapa y, si tiene ficha del tutor, cada subdestreza una unidad. Un tema se supera al dominar el 60 % de sus preguntas y se corona con el 80 %. Es una guía: cualquier tema se puede practicar siempre.
 - **Estudiar hoy**: una sesión que se prepara sola con lo que toca repasar, los temas flojos y preguntas nuevas.
 - **Racha con protector**, **Mis fallos** (repaso espaciado) y **Preguntas dudosas**.
 - **Guardado en la nube** y **compañero de estudio** (ver [FIREBASE.md](FIREBASE.md)). Sin sesión o sin conexión, todo sigue funcionando en local.

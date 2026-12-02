@@ -296,7 +296,7 @@
     const [y, m, d] = fecha.split("-").map(Number), obj = new Date(y, m - 1, d), hoy = new Date(); hoy.setHours(0, 0, 0, 0);
     return Math.round((obj - hoy) / DIA);
   }
-  const TEXTO_CRITERIO = { examenes: `Aprobar ${P.CRITERIOS.examenes} exámenes finales seguidos`, dominio: `Dominar el ${Math.round(P.CRITERIOS.dominioGlobal * 100)} % de las preguntas`,
+  const TEXTO_CRITERIO = { examenes: `Pasar de ${String(P.EXAMEN.plaza.toFixed(2)).replace(".", ",")} puntos en ${P.CRITERIOS.examenes} simulacros seguidos`, dominio: `Dominar el ${Math.round(P.CRITERIOS.dominioGlobal * 100)} % de las preguntas`,
     materias: `Ningún tema por debajo del ${Math.round(P.CRITERIOS.dominioMateria * 100)} %`, repaso: "Tener al día el repaso de fallos" };
 
   function tarjetaAnimo(a) {

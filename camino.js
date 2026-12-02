@@ -1,7 +1,8 @@
 /* Camino del temario, logros y celebraciones de coronas.
-   - Camino: los temas del temario, cada uno con sus unidades. Cada unidad tiene de 2 a 5 niveles de 10
-     preguntas (7 de la unidad y 3 de repaso escondido de unidades anteriores), un cofre a mitad y un test de
-     paso final (20 preguntas, máximo 3 fallos). Aprobar el test de una unidad más adelante («saltar aquí»)
+   - Camino: los temas del temario, cada uno con sus unidades: una por subdestreza si el tema tiene ficha del
+     tutor (data/socratico.js) y, si no, una sola con todas sus preguntas. Cada unidad tiene de 1 a 5 niveles
+     de hasta 10 preguntas (7 de la unidad y 3 de repaso escondido de unidades anteriores), un cofre a mitad y
+     un test de paso final (hasta 20 preguntas, con 3 fallos como máximo por cada 20). Aprobar el test de una unidad más adelante («saltar aquí»)
      da por hechas las anteriores de la misma materia. Con la unidad superada, el reto legendario (20 sin
      ningún fallo) la pone en oro. Lo hecho va en datos.camino. Quien ya dominaba el 60 % de una materia o
      unidad (regla anterior) la conserva superada. Una materia se «corona» al dominar el 80 %. Todo es una
@@ -16,7 +17,7 @@
   const P = window.Progreso;
   if (!P) return;
 
-  const SUPERADA = 0.6, CORONADA = 0.8; // mismo listón que «lista para el examen» (60 % por materia, 80 % global)
+  const SUPERADA = 0.6, CORONADA = 0.8; // un tema se supera con el 60 % dominado (el mínimo por tema de «preparado») y se corona con el 80 %
   const EXAMEN_MIN = 50;                 // para los logros solo cuentan simulacros de 50 preguntas o más
 
   // ---------- Datos: datos.logros ----------
@@ -40,12 +41,42 @@
   // termina con un test de paso (20 preguntas, máximo 3 fallos). Lo hecho se guarda en datos.camino
   // ({clave: ms}): "nv-m1u3-2" (nivel 2 de la unidad 3 de la materia 1) y "paso-m1u3". Un nivel o test de paso
   // terminado sin ningún fallo se apunta además como "pf-" + su clave (p. ej. "pf-nv-m1u3-2") y se pinta en oro.
+  // Las unidades de un tema con ficha llevan el id de su subdestreza ("t1-derechos"), así que su avance no se
+  // mueve aunque la ficha cambie de orden o gane subdestrezas; el resto del tema sigue en "m1u1".
   const NIVEL_N = 10, PASO_N = 20, PASO_FALLOS = 3;
-  if (typeof P.extender === "function") P.extender("camino", { vacio: () => ({}), normalizar: normalizarLogros, combinar: combinarLogros });
+  // Fallos que admite un test de paso de n preguntas: 3 con 20, y en proporción si la unidad tiene menos.
+  const fallosPaso = n => Math.floor(Math.min(n, PASO_N) * PASO_FALLOS / PASO_N);
+  function normalizarCamino(v) {
+    const n = {};
+    for (const [id, ms] of Object.entries(v && typeof v === "object" ? v : {})) if (/^[a-z0-9-]{1,80}$/.test(id) && +ms > 0) n[id] = +ms;
+    return n;
+  }
+  function combinarCamino(a, b) {
+    a = normalizarCamino(a); b = normalizarCamino(b);
+    const n = Object.assign({}, b, a);
+    for (const id of Object.keys(b)) if (a[id]) n[id] = Math.min(a[id], b[id]);
+    return n;
+  }
+  if (typeof P.extender === "function") P.extender("camino", { vacio: () => ({}), normalizar: normalizarCamino, combinar: combinarCamino });
   const caminoDe = d => (d.camino && typeof d.camino === "object") ? d.camino : (d.camino = {});
 
-  // De momento cada tema es una sola unidad con todas sus preguntas. Cuando los temas tengan ficha con
-  // subdestrezas, cada subdestreza será una unidad.
+  // Un tema con ficha del tutor: cada subdestreza con preguntas es una unidad, en el orden de la ficha, y las
+  // preguntas del tema que aún no tienen subdestreza van a una última unidad. Un tema sin ficha: una sola unidad.
+  function gruposDe(n, nombreM, ps) {
+    const ficha = window.SOCRATICO && window.SOCRATICO.temas && window.SOCRATICO.temas[n];
+    const subs = (ficha && ficha.subdestrezas) || [];
+    if (!subs.length) return [{ id: `m${n}u1`, titulo: nombreM, lista: ps }];
+    const grupos = [], puestas = new Set();
+    for (const x of subs) {
+      const lista = ps.filter(p => p.subdestreza === x.id);
+      if (!lista.length) continue;
+      lista.forEach(p => puestas.add(p.id));
+      grupos.push({ id: x.id, titulo: x.nombre, lista, sub: x.id });
+    }
+    const resto = ps.filter(p => !puestas.has(p.id));
+    if (resto.length) grupos.push({ id: `m${n}u1`, titulo: grupos.length ? "Más preguntas del tema" : nombreM, lista: resto });
+    return grupos;
+  }
   let UNIDADES = null, NODOS = null;
   // Se construyen una vez, a partir del banco: UNIDADES en orden y NODOS (niveles y tests) en el orden del camino.
   function construir() {
@@ -56,10 +87,12 @@
     for (const [n, nombreM] of A.MATERIAS) {
       const ps = A.PREGUNTAS.filter(p => p.materia === n);
       if (!ps.length) continue;
-      const grupos = [[nombreM, ps]];
-      grupos.forEach(([titulo, lista], i) => {
-        const u = { id: `m${n}u${i + 1}`, materia: n, k: i + 1, de: grupos.length, titulo, ids: lista.map(p => p.id), nodos: [] };
-        u.niveles = Math.max(2, Math.min(5, Math.ceil(u.ids.length / 20)));
+      const grupos = gruposDe(n, nombreM, ps);
+      grupos.forEach(({ id, titulo, lista, sub }, i) => {
+        const u = { id, materia: n, k: i + 1, de: grupos.length, titulo, sub: sub || null, ids: lista.map(p => p.id), nodos: [] };
+        // Una unidad pequeña (menos de un nivel de preguntas) tiene un solo nivel antes del test.
+        u.niveles = Math.max(u.ids.length < NIVEL_N ? 1 : 2, Math.min(5, Math.ceil(u.ids.length / 20)));
+        u.paso = Math.min(PASO_N, u.ids.length); u.fallos = fallosPaso(u.paso);
         const cofre = Math.ceil(u.niveles / 2); // cofre de recompensa a mitad de unidad
         for (let j = 1; j <= u.niveles; j++) {
           u.nodos.push({ tipo: "nivel", clave: `nv-${u.id}-${j}`, unidad: u, i: j });
@@ -323,8 +356,8 @@
   function finPaso(x, s) {
     const u = x.unidad, hechas = Object.keys(s.resp).length, fallos = hechas - s.aciertos;
     if (hechas < s.lista.length) return tarjeta("neutro", "lista", "Test de paso sin terminar", `Para aprobarlo hay que responder las ${s.lista.length} preguntas.`);
-    if (fallos > PASO_FALLOS) return tarjeta("ko", "repetir", `Esta vez no: ${plural(fallos, "fallo", "fallos")}`,
-      `Para pasar se admiten ${PASO_FALLOS} como máximo, como en el examen. Tus fallos ya están en «Mis fallos»: repásalos y vuelve a intentarlo.`,
+    if (fallos > fallosPaso(s.lista.length)) return tarjeta("ko", "repetir", `Esta vez no: ${plural(fallos, "fallo", "fallos")}`,
+      `Para pasar ${fallosPaso(s.lista.length) ? `se admiten ${fallosPaso(s.lista.length)} como máximo` : "no se admite ninguno"}. Tus fallos ya están en «Mis fallos»: repásalos y vuelve a intentarlo.`,
       h("button", { class: "boton ancho", onclick: () => empezarNodo(x) }, "Intentarlo otra vez"));
     const ya = hechoN(A.datos, x), pf = marcarPerfecto(x, fallos);
     // Aprobar el test de una unidad da por hechas sus etapas y las de las unidades anteriores de la misma materia («saltar aquí»).
@@ -384,11 +417,11 @@
     }
     if (x.tipo === "paso" && hecho) return A.hoja({ titulo: legendaria(A.datos, u) ? "Unidad legendaria" : "Unidad superada",
       mensaje: legendaria(A.datos, u) ? `Ya tienes el oro en «${u.titulo}». Puedes repetir el reto cuando quieras para repasar.`
-        : `¿Vas a por el oro? El reto legendario son ${PASO_N} preguntas de «${u.titulo}» sin ningún fallo.`,
+        : `¿Vas a por el oro? El reto legendario son ${plural(u.paso, "pregunta", "preguntas")} de «${u.titulo}» sin ningún fallo.`,
       acciones: [{ texto: "Reto legendario", clase: "ambar", accion: () => empezarLegendario(u) }, { texto: "Repetir el test de paso", clase: "gris", accion: () => empezarNodo(x) }] });
     if (hecho || !act || act.orden >= x.orden) return empezarNodo(x);
     if (x.tipo === "paso") return A.hoja({ titulo: "¿Saltar aquí?",
-      mensaje: `Si ya sabes esta parte, haz el test de paso de «${u.titulo}»: ${PASO_N} preguntas y ${PASO_FALLOS} fallos como máximo. Si lo apruebas, se dan por hechas esta unidad y las anteriores del tema ${u.materia}.`,
+      mensaje: `Si ya sabes esta parte, haz el test de paso de «${u.titulo}»: ${plural(u.paso, "pregunta", "preguntas")} y ${u.fallos ? plural(u.fallos, "fallo", "fallos") + " como máximo" : "ningún fallo"}. Si lo apruebas, se dan por hechas esta unidad y las anteriores del tema ${u.materia}.`,
       acciones: [{ texto: "Hacer el test de paso", accion: () => empezarNodo(x) }] });
     return A.hoja({ titulo: "Este nivel va más adelante", mensaje: "Te recomendamos seguir el camino en orden, pero puedes hacerlo ya si quieres.",
       acciones: [{ texto: "Empezar igualmente", accion: () => empezarNodo(x) }] });
@@ -429,8 +462,8 @@
   // Rótulo junto a cada paso: qué es y qué le espera.
   function rotulo(x, estado, oro, pf) {
     if (x.tipo === "cofre") return ["Cofre", estado === "hecho" ? "Abierto" : estado === "actual" ? "Tócalo para abrirlo" : "A mitad de la unidad"];
-    if (x.tipo === "paso") return ["Test de paso", oro ? "Legendaria: sin fallos" : estado === "hecho" ? (pf ? "Sin fallos · ve a por el oro" : "Aprobado · ve a por el oro") : `${PASO_N} preguntas · máx. ${PASO_FALLOS} fallos`];
-    return [`Nivel ${x.i}`, estado === "hecho" ? (pf ? "Perfecto: sin fallos" : "Completado") : `${NIVEL_N} preguntas`];
+    if (x.tipo === "paso") return ["Test de paso", oro ? "Legendaria: sin fallos" : estado === "hecho" ? (pf ? "Sin fallos · ve a por el oro" : "Aprobado · ve a por el oro") : `${plural(x.unidad.paso, "pregunta", "preguntas")} · ${x.unidad.fallos ? `máx. ${plural(x.unidad.fallos, "fallo", "fallos")}` : "sin fallos"}`];
+    return [`Nivel ${x.i}`, estado === "hecho" ? (pf ? "Perfecto: sin fallos" : "Completado") : x.unidad.ids.length < NIVEL_N ? "Nivel corto" : `${NIVEL_N} preguntas`];
   }
   function tramo(xs, ys, i) { const ym = (ys[i - 1] + ys[i]) / 2; return [[xs[i - 1], ys[i - 1]], [xs[i - 1], ym], [xs[i], ym], [xs[i], ys[i]]]; }
   function bloqueUnidad(u, act, animar) {
@@ -480,6 +513,7 @@
         h("span", { class: "unidad-banner-texto" },
           h("small", {}, u.de > 1 ? `Unidad ${u.k} de ${u.de}` : "Unidad única"),
           h("strong", {}, u.titulo),
+          u.sub && window.Socratico ? h("span", { class: "unidad-comprension" }, `Comprensión: nivel ${Socratico.nivel(u.sub).total} de 5`) : null,
           h("span", {}, oro ? "Legendaria: sin fallos" : superada ? "Superada · ve a por el oro en el test" : `${hechosN} de ${n} pasos · ${plural(u.ids.length, "pregunta", "preguntas")}`),
           h("span", { class: "unidad-pasos", "aria-hidden": "true" }, hechos.map((ok, i) => h("i", { class: (ok ? "ok" : "") + (perfectos[i] ? " pf" : "") + (u.nodos[i].tipo === "paso" ? " fin" : "") })))),
         enCurso && !superada ? h("span", { class: "unidad-banner-aqui" }, "Aquí") : null),
@@ -636,7 +670,7 @@
     };
     pantalla({ titulo: "Temario", atras: { texto: "Inicio", href: "#/" } },
       h("h1", { class: "titulo-grande" }, "Temario"),
-      h("p", { class: "subtitulo" }, `Tu camino por el temario, en ${UNIDADES.length} unidades. Cada nivel son ${NIVEL_N} preguntas, entre ellas unas pocas de repaso de lo que ya has visto, elegidas por riesgo de olvido, y cada unidad termina con un test de paso: ${PASO_N} preguntas, ${PASO_FALLOS} fallos como máximo. Si ya dominas una parte, puedes saltar a su test de paso. Es una guía: puedes practicar cualquier tema cuando quieras.`),
+      h("p", { class: "subtitulo" }, `Tu camino por el temario, en ${UNIDADES.length} unidades. Cada nivel son hasta ${NIVEL_N} preguntas, entre ellas unas pocas de repaso de lo que ya has visto, elegidas por riesgo de olvido, y cada unidad termina con un test de paso de hasta ${PASO_N} preguntas, con ${PASO_FALLOS} fallos como máximo (menos si la unidad es corta). Si ya dominas una parte, puedes saltar a su test de paso. Es una guía: puedes practicar cualquier tema cuando quieras.`),
       cifras([`${pasos}/${NODOS.length}`, "Pasos"], [`${unidadesOk}/${UNIDADES.length}`, "Unidades"], [`${coronas}/${A.MATERIAS.length}`, "Coronas"]),
       A.segmentos([["camino", "Camino"], ["lista", "Lista"]], vista, v => { vista = v; animar = null; pintar(); }),
       cuerpo,
@@ -660,7 +694,7 @@
     const sig = NODOS.find(x => x.unidad.materia === n && !hechoN(A.datos, x) && x.tipo !== "cofre");
     const texto = e.coronada ? (e.bajo ? `Dominas el ${pct(e.dominio)}. Repásala para volver al 80 %.` : `Dominas el ${pct(e.dominio)} de sus preguntas.`)
       : e.nivel === 2 ? `Todas sus unidades superadas. Dominas el ${pct(e.dominio)}; corónala con el 80 %.`
-      : `${e.superadas} de ${plural(e.unidades, "unidad superada", "unidades superadas")}. ${sig ? `Siguiente: ${sig.tipo === "paso" ? "test de paso" : `nivel ${sig.i}`} de «${sig.unidad.titulo}», ${sig.tipo === "paso" ? `${PASO_N} preguntas` : `${NIVEL_N} preguntas`}.` : ""}`;
+      : `${e.superadas} de ${plural(e.unidades, "unidad superada", "unidades superadas")}. ${sig ? `Siguiente: ${sig.tipo === "paso" ? "test de paso" : `nivel ${sig.i}`} de «${sig.unidad.titulo}», ${sig.tipo === "paso" ? plural(sig.unidad.paso, "pregunta", "preguntas") : `hasta ${NIVEL_N} preguntas`}.` : ""}`;
     sub.after(h("div", { class: "guia-etapa " + claseEtapa(e) },
       h("span", { class: "etapa-disco mini" }, e.coronada ? ico("corona") : h("b", {}, n)),
       h("span", {}, h("strong", {}, e.coronada ? (e.bajo ? "Coronada, pero ha bajado" : "Tema coronado") : e.nivel === 2 ? "Tema superado" : "Tu camino en este tema"),
@@ -727,5 +761,5 @@
   reanudableCamino();
   A.lateralExtra({ id: "logros", href: "#/logros", icono: "medalla", color: "verde", texto: "Logros" });
 
-  window.Camino = { SUPERADA, CORONADA, LOGROS, etapas, construir, get UNIDADES() { construir(); return UNIDADES; }, get NODOS() { construir(); return NODOS; }, nodoActual, hecho: hechoN, legendaria, empezarNodo, NIVEL_N, PASO_N, PASO_FALLOS, animarAvance, estadoLogros, revisar, normalizarLogros, combinarLogros, contexto, POR_ID_LOGRO };
+  window.Camino = { SUPERADA, CORONADA, LOGROS, etapas, construir, get UNIDADES() { construir(); return UNIDADES; }, get NODOS() { construir(); return NODOS; }, nodoActual, hecho: hechoN, legendaria, empezarNodo, NIVEL_N, PASO_N, PASO_FALLOS, fallosPaso, animarAvance, estadoLogros, revisar, normalizarLogros, combinarLogros, contexto, POR_ID_LOGRO };
 })();
