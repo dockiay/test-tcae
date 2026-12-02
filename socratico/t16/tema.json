@@ -588,7 +588,7 @@
     }
    ],
    "leccion": {
-    "texto": "Infección nosocomial es la que el paciente adquiere en el hospital o durante la asistencia, y que no estaba presente ni incubándose al ingreso. Se acepta como tal la que aparece pasadas 48-72 horas del ingreso, y también la que aparece tras el alta si se relaciona con la asistencia.",
+    "texto": "Infección nosocomial es la que el paciente adquiere en el hospital o durante la asistencia, y que no estaba presente ni incubándose al ingreso. Se acepta como tal la que aparece pasadas 48-72 horas del ingreso (48 horas es el criterio más usado en vigilancia), y también la que aparece tras el alta si se relaciona con la asistencia.",
     "truco": "No estaba ni se incubaba al entrar.",
     "fuentes": [
      {
@@ -630,7 +630,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     }
    ],
@@ -1040,7 +1040,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     },
     {
@@ -1060,7 +1060,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     }
    ],
@@ -1073,7 +1073,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     ]
    }
@@ -1095,7 +1095,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     },
     {
@@ -1113,7 +1113,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     }
    ],
@@ -1126,7 +1126,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     ]
    }
@@ -1152,7 +1152,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     },
     {
@@ -1166,7 +1166,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     }
    ],
@@ -1179,7 +1179,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     ]
    }
@@ -1258,7 +1258,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     },
     {
@@ -1277,7 +1277,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     }
    ],
@@ -1290,7 +1290,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     ]
    }
@@ -1436,7 +1436,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     },
     {
@@ -1450,7 +1450,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     }
    ],
@@ -1463,7 +1463,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     ]
    }
@@ -1485,7 +1485,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     },
     {
@@ -1500,13 +1500,16 @@
      "pista": "¿Qué aislamiento suma las barreras de varias vías?",
      "tras": "El estricto reúne habitación individual con puerta cerrada, mascarilla, bata y guantes.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de las medidas de aislamiento (clasificación clásica de los aislamientos)."
+      "tipo": "guia",
+      "titulo": "Guideline for Isolation Precautions, Appendix A: Type and Duration of Precautions Recommended for Selected Infections and Conditions",
+      "organismo": "Centers for Disease Control and Prevention (CDC)",
+      "fecha": "2007, con actualizaciones; consultado el 2 de diciembre de 2026",
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     }
    ],
    "leccion": {
-    "texto": "La varicela y el herpes zóster se transmiten por aire y por contacto con las lesiones: en la clasificación clásica que sigue el examen, los dos van en aislamiento estricto (habitación individual con puerta cerrada, mascarilla, bata y guantes).",
+    "texto": "La varicela y el herpes zóster se transmiten por aire y por contacto con las lesiones: en la clasificación clásica que sigue el examen, los dos van en aislamiento estricto (habitación individual con puerta cerrada, mascarilla, bata y guantes). Con las precauciones actuales de los CDC, eso equivale a transmisión aérea más contacto, y se aplica a la varicela y al zóster diseminado o en inmunodeprimidos; el zóster localizado en una persona con defensas normales y lesiones cubiertas solo lleva precauciones estándar.",
     "truco": "Varicela: aire + contacto = estricto.",
     "fuentes": [
      {
@@ -1514,11 +1517,14 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      },
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de las medidas de aislamiento (clasificación clásica de los aislamientos)."
+      "tipo": "guia",
+      "titulo": "Guideline for Isolation Precautions, Appendix A: Type and Duration of Precautions Recommended for Selected Infections and Conditions",
+      "organismo": "Centers for Disease Control and Prevention (CDC)",
+      "fecha": "2007, con actualizaciones; consultado el 2 de diciembre de 2026",
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     ]
    }
@@ -1541,8 +1547,11 @@
      "pista": "¿Con qué se relacionan los brotes de hepatitis A: con transfusiones o con agua y alimentos?",
      "tras": "La hepatitis A (como la E) es de transmisión fecal-oral; la B y la C, sanguínea.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de la infección hospitalaria: conceptos de epidemiología y enfermedad transmisible."
+      "tipo": "guia",
+      "titulo": "Guideline for Isolation Precautions, Appendix A: Type and Duration of Precautions Recommended for Selected Infections and Conditions",
+      "organismo": "Centers for Disease Control and Prevention (CDC)",
+      "fecha": "2007, con actualizaciones; consultado el 2 de diciembre de 2026",
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     },
     {
@@ -1557,8 +1566,11 @@
      "pista": "¿Qué aislamiento corta la vía fecal-oral?",
      "tras": "Entérico; hoy, precauciones de contacto si el paciente es incontinente o lleva pañal.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de las medidas de aislamiento (clasificación clásica de los aislamientos)."
+      "tipo": "guia",
+      "titulo": "Guideline for Isolation Precautions, Appendix A: Type and Duration of Precautions Recommended for Selected Infections and Conditions",
+      "organismo": "Centers for Disease Control and Prevention (CDC)",
+      "fecha": "2007, con actualizaciones; consultado el 2 de diciembre de 2026",
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     }
    ],
@@ -1567,8 +1579,11 @@
     "truco": "A de «alimentos»: fecal-oral.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de la infección hospitalaria: conceptos de epidemiología y enfermedad transmisible."
+      "tipo": "guia",
+      "titulo": "Guideline for Isolation Precautions, Appendix A: Type and Duration of Precautions Recommended for Selected Infections and Conditions",
+      "organismo": "Centers for Disease Control and Prevention (CDC)",
+      "fecha": "2007, con actualizaciones; consultado el 2 de diciembre de 2026",
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     ]
    }
@@ -1594,7 +1609,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     },
     {
@@ -1612,7 +1627,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     }
    ],
@@ -1625,7 +1640,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     ]
    }
@@ -1670,7 +1685,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     }
    ],
@@ -1690,7 +1705,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     ]
    }
@@ -1716,7 +1731,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     },
     {
@@ -1740,7 +1755,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      },
      {
       "tipo": "propio",
@@ -1770,7 +1785,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     },
     {
@@ -1789,7 +1804,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     }
    ],
@@ -1802,7 +1817,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     ]
    }
@@ -1824,7 +1839,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     },
     {
@@ -1842,7 +1857,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     }
    ],
@@ -1855,7 +1870,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     ]
    }
@@ -1877,7 +1892,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     },
     {
@@ -1896,7 +1911,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     }
    ],
@@ -1909,7 +1924,7 @@
       "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
       "organismo": "CDC (HICPAC)",
       "fecha": "2007",
-      "url": "https://www.cdc.gov/"
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
      }
     ]
    }
@@ -2387,7 +2402,7 @@
     }
    ],
    "leccion": {
-    "texto": "Los residuos sanitarios se separan en origen según su riesgo: asimilables a urbanos, sanitarios no específicos (material de curas sin riesgo), biosanitarios especiales o de riesgo (infecciosos, cortopunzantes, sangre), citotóxicos y químicos. Solo una parte requiere gestión especial. Los grupos y su numeración dependen de la norma autonómica.",
+    "texto": "Los residuos sanitarios se separan en origen según su riesgo: asimilables a urbanos, sanitarios no específicos (material de curas sin riesgo), biosanitarios especiales o de riesgo (infecciosos, cortopunzantes, sangre), citotóxicos y químicos. Solo una parte requiere gestión especial. En Cantabria, el Decreto 68/2010 los reúne en dos grupos: Grupo I, residuos específicos sin riesgo (bolsa amarilla), y Grupo II, residuos específicos de riesgo (infecciosos y cortopunzantes, en bolsa roja o envase rígido; citotóxicos; químicos peligrosos; con mercurio).",
     "truco": "Separa por riesgo, no por procedencia.",
     "fuentes": [
      {
@@ -2526,7 +2541,7 @@
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    }
   },
   {
@@ -2559,7 +2574,7 @@
     "titulo": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
     "organismo": "CDC (HICPAC)",
     "fecha": "2007",
-    "url": "https://www.cdc.gov/"
+    "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
    }
   },
   {
@@ -2646,8 +2661,11 @@
     "pista": "¿Quién tiene el agente?",
     "tras": "El aislamiento se elige por la vía del agente que tiene el paciente: aquí, la aérea.",
     "fuente": {
-     "tipo": "propio",
-     "referencia": "Propio, comprobar con Guillamas et al., Higiene del medio hospitalario y limpieza de material (Editex, 2017), tema de las medidas de aislamiento (clasificación clásica de los aislamientos)."
+     "tipo": "guia",
+     "titulo": "Guideline for Isolation Precautions, Appendix A: Type and Duration of Precautions Recommended for Selected Infections and Conditions",
+     "organismo": "Centers for Disease Control and Prevention (CDC)",
+     "fecha": "2007, con actualizaciones; consultado el 2 de diciembre de 2026",
+     "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
     }
    },
    "cierre": "El aislamiento responde a la vía de transmisión, no a lo delicado que esté el paciente."

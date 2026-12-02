@@ -2296,8 +2296,11 @@
      "pista": "¿Se puede lavar al bebé por zonas, sin meter el ombligo en agua?",
      "tras": "Se lava por zonas con esponja, sin sumergir el muñón umbilical.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: higiene y cuidados básicos (ojos, cordón umbilical, baño, sueño)"
+      "tipo": "guia",
+      "titulo": "Cuidado del cordón umbilical en recién nacidos (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/article/001926.htm"
      }
     },
     {
@@ -2312,18 +2315,24 @@
      "pista": "¿Qué ayuda a que se seque y se caiga antes: la humedad o la sequedad?",
      "tras": "Limpio y seco: así se cae antes y se evita la infección.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: higiene y cuidados básicos (ojos, cordón umbilical, baño, sueño)"
+      "tipo": "guia",
+      "titulo": "Cuidado del cordón umbilical en recién nacidos (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/article/001926.htm"
      }
     }
    ],
    "leccion": {
-    "texto": "Al recién nacido se le lava desde el principio. Mientras conserva el cordón, la respuesta que dio la plantilla del SCS (2026) es el baño de esponja, evitando la inmersión del muñón umbilical. Al terminar se seca bien todo el cuerpo, también el cordón.",
+    "texto": "Al recién nacido se le lava desde el principio. Mientras conserva el cordón, la respuesta que dio la plantilla del SCS (2026) es el baño de esponja, evitando la inmersión del muñón umbilical. Al terminar se seca bien todo el cuerpo, también el cordón. MedlinePlus (NIH) recomienda lo mismo: baño de esponja hasta que el muñón caiga, entre los 5 y los 15 días.",
     "truco": "Se lava al bebé; el muñón no se sumerge y se deja seco.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: higiene y cuidados básicos (ojos, cordón umbilical, baño, sueño)"
+      "tipo": "guia",
+      "titulo": "Cuidado del cordón umbilical en recién nacidos (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/article/001926.htm"
      }
     ]
    }
@@ -2346,8 +2355,11 @@
      "pista": "El muñón tiene que secarse para caerse: ¿qué lo favorece?",
      "tras": "La cura seca: limpio y seco. Si se ensucia, agua y jabón y secar bien.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: higiene y cuidados básicos (ojos, cordón umbilical, baño, sueño)"
+      "tipo": "guia",
+      "titulo": "Cuidado del cordón umbilical en recién nacidos (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/article/001926.htm"
      }
     },
     {
@@ -2362,8 +2374,11 @@
      "pista": "Si no quieres que el pañal, húmedo, toque el cordón, ¿dónde lo colocas?",
      "tras": "Doblado por debajo: el muñón queda al aire y no se moja con orina ni heces.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: higiene y cuidados básicos (ojos, cordón umbilical, baño, sueño)"
+      "tipo": "guia",
+      "titulo": "Cuidado del cordón umbilical en recién nacidos (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/article/001926.htm"
      }
     },
     {
@@ -2373,8 +2388,11 @@
      "pista": "¿Son señales de algo normal o de infección?",
      "tras": "Son signos de infección del ombligo (onfalitis).",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: higiene y cuidados básicos (ojos, cordón umbilical, baño, sueño)"
+      "tipo": "guia",
+      "titulo": "Cuidado del cordón umbilical en recién nacidos (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/article/001926.htm"
      }
     }
    ],
@@ -2383,8 +2401,11 @@
     "truco": "Cordón: limpio, seco y al aire.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: higiene y cuidados básicos (ojos, cordón umbilical, baño, sueño)"
+      "tipo": "guia",
+      "titulo": "Cuidado del cordón umbilical en recién nacidos (MedlinePlus, enciclopedia médica)",
+      "organismo": "Biblioteca Nacional de Medicina de EE. UU. (NIH)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://medlineplus.gov/spanish/ency/article/001926.htm"
      }
     ]
    }

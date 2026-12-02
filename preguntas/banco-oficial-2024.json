@@ -2338,7 +2338,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 79 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 79 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "Las guías ERC 2025 de primeros auxilios empiezan por animar a toser y, si la tos no es eficaz, por hasta 5 golpes en la espalda; las compresiones abdominales (Heimlich) van después, alternando 5 y 5."
+   }
   },
   {
    "id": "scs-2024-080",
@@ -3150,7 +3155,12 @@
    "imagen": null,
    "estado": "verificada",
    "verificado_el": "2026-12-02",
-   "notas_revision": "Pregunta 108 del cuadernillo (reserva 8). Texto extraído del PDF oficial; tema asignado a mano."
+   "notas_revision": "Pregunta 108 del cuadernillo (reserva 8). Texto extraído del PDF oficial; tema asignado a mano.",
+   "vigencia": {
+    "estado": "vigente_con_nota",
+    "revisado_el": "2026-12-02",
+    "motivo": "La opción que habla de «ausencia de respiración y pulso» está desfasada: las guías ERC 2025 piden empezar la RCP si la persona no responde y no respira con normalidad, sin buscar el pulso. La respuesta marcada como incorrecta por la plantilla sigue siendo la misma."
+   }
   },
   {
    "id": "scs-2024-r09",

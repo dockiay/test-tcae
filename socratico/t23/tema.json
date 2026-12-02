@@ -11,14 +11,10 @@
  "por_verificar": [
   "Progresión de la dieta tras la absoluta: líquida, semilíquida o semiblanda, blanda y basal (nombres exactos del libro).",
   "Definición de dieta blanda (fácil digestión) frente a astringente (pobre en fibra y residuos) y túrmix (triturada).",
-  "Enfermedad de Crohn: la plantilla SCS 2024 da «menos hidratos y más proteínas». La ficha enseña dieta pobre en residuos e hiperproteica en el brote; comprobar qué dice el libro.",
   "Valores energéticos: hidratos 4, proteínas 4, grasas 9 y alcohol 7 kcal por gramo.",
   "Si el libro incluye fibra y agua entre los nutrientes reguladores (la oficial 2026-r03 dice «vitaminas, minerales y fibra»).",
   "Sondas: Levin (una luz, la más usada según la plantilla 2026), Salem (doble luz), Foley (vesical con balón), Nelaton o Robinson (vesical intermitente).",
   "Medida de la sonda nasogástrica: nariz, lóbulo de la oreja y apéndice xifoides.",
-  "Comprobación de la sonda: la plantilla 2026 da «aspirar el residuo» antes de cada toma. Revisar si el libro sigue enseñando insuflar aire y auscultar; las guías actuales prefieren aspirado (pH) o radiografía.",
-  "Qué volumen de residuo gástrico se considera alto y si el residuo se reintroduce: la ficha dice solo «abundante, según protocolo».",
-  "Inclinación y tiempo tras la toma de enteral (ficha: 30-45° y 30-60 minutos) y volumen de agua de lavado.",
   "Parenteral central por subclavia o yugular; parenteral periférica solo para preparados menos concentrados y poco tiempo.",
   "Disfagia: texturas néctar, miel y pudin; postura con barbilla hacia el pecho; sin pajitas."
  ],
@@ -579,8 +575,11 @@
      "pista": "Recuerda qué hace la fibra con el tránsito. ¿Es lo que quieres con diarrea?",
      "tras": "La fibra acelera el tránsito y aumenta los residuos: en un brote con diarrea suele empeorar los síntomas.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
+      "tipo": "guia",
+      "titulo": "Enfermedad de Crohn. Dieta recomendada",
+      "organismo": "Hospital Universitario Vall d'Hebron",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://hospital.vallhebron.com/es/asistencia/salud-y-bienestar/enfermedad-de-crohn-dieta-recomendada"
      }
     },
     {
@@ -595,22 +594,24 @@
      "pista": "¿Qué nutriente repara tejidos y evita perder masa muscular?",
      "tras": "Las proteínas reparan tejidos y frenan la desnutrición, muy frecuente en la enfermedad de Crohn.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: nutrientes, sus funciones y su aporte energético. Página por anotar al comprobar."
+      "tipo": "guia",
+      "titulo": "Enfermedad de Crohn. Dieta recomendada",
+      "organismo": "Hospital Universitario Vall d'Hebron",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://hospital.vallhebron.com/es/asistencia/salud-y-bienestar/enfermedad-de-crohn-dieta-recomendada"
      }
     }
    ],
    "leccion": {
-    "texto": "En la enfermedad de Crohn, sobre todo en los brotes, se suele pautar una dieta pobre en residuos, que no empeore la diarrea, y rica en proteínas para frenar la desnutrición. Las plantillas del SCS dan como correcto menos hidratos de carbono y más proteínas. Fuera de los brotes la dieta se individualiza.",
+    "texto": "En la enfermedad de Crohn, sobre todo en los brotes, se suele pautar una dieta pobre en residuos, que no empeore la diarrea, y rica en proteínas para frenar la desnutrición. Las plantillas del SCS dan como correcto menos hidratos de carbono y más proteínas. Los hospitales recomiendan dieta baja en residuos mientras dura el brote y dieta mediterránea en remisión. Fuera de los brotes la dieta se individualiza.",
     "truco": "Brote de Crohn: pocos residuos, muchas proteínas.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: dietas terapéuticas y progresión de la dieta. Página por anotar al comprobar."
-     },
-     {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: nutrientes, sus funciones y su aporte energético. Página por anotar al comprobar."
+      "tipo": "guia",
+      "titulo": "Enfermedad de Crohn. Dieta recomendada",
+      "organismo": "Hospital Universitario Vall d'Hebron",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://hospital.vallhebron.com/es/asistencia/salud-y-bienestar/enfermedad-de-crohn-dieta-recomendada"
      }
     ]
    }
@@ -894,8 +895,11 @@
      "pista": "Prueba a tragar saliva tumbado y luego sentado. ¿Cuándo cuesta menos?",
      "tras": "Sentado se traga mejor y la gravedad ayuda a que la sonda baje hacia el estómago.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: sondaje nasogástrico (material, posición y técnica). Página por anotar al comprobar."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: inserción, cuidados, mantenimiento y retirada de sonda nasogástrica",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/insercion-cuidados-y-mantenimiento-de-dispositivos/insercion-cuidados-mantenimiento-y-retirada-de-sonda-nasogastrica/"
      }
     },
     {
@@ -909,8 +913,11 @@
      "pista": "¿Hacia dónde cae el vómito si estás boca arriba?",
      "tras": "Incorporado, el contenido no va hacia la vía aérea. Por eso se coloca en Fowler alto.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: sondaje nasogástrico (material, posición y técnica). Página por anotar al comprobar."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: inserción, cuidados, mantenimiento y retirada de sonda nasogástrica",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/insercion-cuidados-y-mantenimiento-de-dispositivos/insercion-cuidados-mantenimiento-y-retirada-de-sonda-nasogastrica/"
      }
     }
    ],
@@ -919,8 +926,11 @@
     "truco": "Sonda por la nariz: paciente sentado.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: sondaje nasogástrico (material, posición y técnica). Página por anotar al comprobar."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: inserción, cuidados, mantenimiento y retirada de sonda nasogástrica",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/insercion-cuidados-y-mantenimiento-de-dispositivos/insercion-cuidados-mantenimiento-y-retirada-de-sonda-nasogastrica/"
      }
     ]
    }
@@ -1250,8 +1260,11 @@
      "pista": "Si el estómago no ha vaciado la toma anterior y le añades otra, ¿qué puede pasar?",
      "tras": "Necesitas saber si el estómago vacía: si sigue lleno, la siguiente toma puede provocar vómito y aspiración.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: alimentación por sonda nasogástrica",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/alimentacion-por-sonda-nasogastrica/"
      }
     },
     {
@@ -1266,8 +1279,11 @@
      "pista": "La jeringa puede empujar o tirar. ¿Qué movimiento te enseña lo que hay dentro?",
      "tras": "Se aspira: lo que sale es el residuo gástrico. La radiografía se usa para confirmar la colocación, no antes de cada toma.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: alimentación por sonda nasogástrica",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/alimentacion-por-sonda-nasogastrica/"
      }
     }
    ],
@@ -1276,8 +1292,11 @@
     "truco": "Antes de dar, aspira.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: alimentación por sonda nasogástrica",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/alimentacion-por-sonda-nasogastrica/"
      }
     ]
    }
@@ -1349,8 +1368,11 @@
      "pista": "¿La sonda cierra el paso entre estómago y esófago, o lo mantiene abierto?",
      "tras": "La sonda atraviesa el cardias y facilita el reflujo. Tumbado, el contenido puede llegar al pulmón.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: alimentación por sonda nasogástrica",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/alimentacion-por-sonda-nasogastrica/"
      }
     },
     {
@@ -1365,8 +1387,11 @@
      "pista": "Es la inclinación de un Fowler o semi-Fowler.",
      "tras": "Incorporado 30-45° durante la toma y después: así se previene la aspiración.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: alimentación por sonda nasogástrica",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/alimentacion-por-sonda-nasogastrica/"
      }
     }
    ],
@@ -1375,8 +1400,11 @@
     "truco": "Sonda con comida: cabecera arriba.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: alimentación por sonda nasogástrica",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/alimentacion-por-sonda-nasogastrica/"
      }
     ]
    }
@@ -1444,8 +1472,11 @@
      "pista": "Si hay mucho de la toma anterior, ¿el estómago ha hecho su trabajo?",
      "tras": "Un residuo alto indica mal vaciamiento gástrico: el riesgo de vómito y aspiración sube.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: alimentación por sonda nasogástrica",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/alimentacion-por-sonda-nasogastrica/"
      }
     },
     {
@@ -1460,18 +1491,24 @@
      "pista": "¿Quién decide cambiar una pauta de nutrición?",
      "tras": "No se da y se comunica a enfermería, que valorará con el médico.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: alimentación por sonda nasogástrica",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/alimentacion-por-sonda-nasogastrica/"
      }
     }
    ],
    "leccion": {
-    "texto": "El residuo gástrico se comprueba antes de cada toma. Si es abundante (el límite lo fija el protocolo de la unidad), no se administra la toma y se avisa a enfermería. No se tira el residuo por norma ni se fuerza la toma.",
+    "texto": "El residuo gástrico se comprueba antes de cada toma. Si es abundante (el límite lo fija el protocolo de la unidad; el manual del H. U. Virgen del Rocío usa 150 ml en el adulto y reintroduce lo aspirado si es menos), no se administra la toma y se avisa a enfermería. No se tira el residuo por norma ni se fuerza la toma.",
     "truco": "Mucho residuo: no se da, se avisa.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: alimentación por sonda nasogástrica",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/alimentacion-por-sonda-nasogastrica/"
      }
     ]
    }
@@ -2202,8 +2239,11 @@
    "pregunta": "¿Qué compruebas antes de cada toma por jeringa y qué haces si es abundante?",
    "respuesta": "El residuo gástrico, aspirando. Si es abundante, no se da la toma y se avisa a enfermería.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+    "tipo": "guia",
+    "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: alimentación por sonda nasogástrica",
+    "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/alimentacion-por-sonda-nasogastrica/"
    }
   },
   {
@@ -2212,8 +2252,11 @@
    "pregunta": "¿A qué temperatura y en qué posición se da la nutrición enteral?",
    "respuesta": "A temperatura ambiente o tibia, con el paciente incorporado al menos 30-45°, también un rato después.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de alimentación y nutrición: administración de nutrición enteral por sonda. Página por anotar al comprobar."
+    "tipo": "guia",
+    "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: alimentación por sonda nasogástrica",
+    "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/cuidados-basicos/alimentacion-por-sonda-nasogastrica/"
    }
   },
   {
@@ -2375,5 +2418,6 @@
    },
    "cierre": "Conservar no es esterilizar, pero conservar ya protege."
   }
- ]
+ ],
+ "verificado": "Ver socratico/VERIFICACION.md (comprobación con fuentes públicas del 2026-12-02)."
 }

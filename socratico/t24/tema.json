@@ -7,8 +7,6 @@
  "comprobado_el": "2026-12-02",
  "tono": "Socrático y pedagógico: tú, frases cortas, sin elogios de relleno. Cada paso pregunta en vez de afirmar; si se falla, da una pista que es otra pregunta y deja intentarlo otra vez; al cerrar, explica el porqué. Reconoce que el error es razonable antes de corregirlo.",
  "por_verificar": [
-  "Ángulos de inyección: intradérmica 10-15°, subcutánea 45° (90° con agujas cortas), intramuscular 90° (idea t24-angulos-vias, pregunta t24-p010).",
-  "Funciones del TCAE en la administración: oral y rectal por indicación de enfermería, excluida la parenteral; comprobar la redacción del libro y su base (Orden de 26 de abril de 1973, art. 75; Circular 5/1990 del INSALUD) (t24-tcae-parenteral, t24-p013, objeción t24-o03).",
   "Plantillas que no coinciden: la oficial 2023-102 da cinco correctos (fármaco, dosis, hora, vía y paciente) y la 2024-064 da seis (añade la preparación). La ficha enseña los cinco y avisa de que el sexto es la preparación, para que lleve a la respuesta de las dos; comprobar cómo lo cuenta el libro.",
   "Termolábiles entre 2 y 8 °C y que la congelación también los estropea (insulinas, vacunas).",
   "Ejemplos de medicamentos de alto riesgo (insulinas, anticoagulantes, opioides, potasio IV concentrado, citostáticos) frente a la lista del Ministerio/ISMP 2023.",
@@ -872,8 +870,11 @@
      "pista": "¿Qué hay justo bajo la piel, qué hay debajo de la grasa?",
      "tras": "Piel (intradérmica), tejido graso (subcutánea) y músculo (intramuscular): cada una más profunda.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de vías de administración"
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: preparación y administración de fármacos por vía subcutánea, intramuscular e intradérmica",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/preparacion-y-administracion-de-tratamiento/preparacion-y-administracion-de-farmacos-via-subcutanea/"
      }
     },
     {
@@ -888,8 +889,11 @@
      "pista": "Si quieres llegar lo más hondo posible con la misma aguja, ¿cómo la inclinas?",
      "tras": "Más profundo, más vertical: intramuscular a 90°, subcutánea a 45° y intradérmica casi paralela, a 10-15°.",
      "fuente": {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de vías de administración"
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: preparación y administración de fármacos por vía subcutánea, intramuscular e intradérmica",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/preparacion-y-administracion-de-tratamiento/preparacion-y-administracion-de-farmacos-via-subcutanea/"
      }
     }
    ],
@@ -898,8 +902,11 @@
     "truco": "Más hondo, más vertical.",
     "fuentes": [
      {
-      "tipo": "propio",
-      "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de vías de administración"
+      "tipo": "guia",
+      "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: preparación y administración de fármacos por vía subcutánea, intramuscular e intradérmica",
+      "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+      "fecha": "consultado el 2 de diciembre de 2026",
+      "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/preparacion-y-administracion-de-tratamiento/preparacion-y-administracion-de-farmacos-via-subcutanea/"
      }
     ]
    }
@@ -1875,8 +1882,11 @@
    "pregunta": "¿Qué ángulos llevan la intradérmica, la subcutánea y la intramuscular?",
    "respuesta": "Intradérmica 10-15°, subcutánea 45° e intramuscular 90°.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Por comprobar con Técnicas básicas de enfermería (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill), unidad de administración de medicamentos, apartado de vías de administración"
+    "tipo": "guia",
+    "titulo": "Manual Clínico de Procedimientos Generales de Enfermería: preparación y administración de fármacos por vía subcutánea, intramuscular e intradérmica",
+    "organismo": "Hospital Universitario Virgen del Rocío (Servicio Andaluz de Salud)",
+    "fecha": "consultado el 2 de diciembre de 2026",
+    "url": "https://manualclinico.hospitaluvrocio.es/procedimientos-generales-de-enfermeria/preparacion-y-administracion-de-tratamiento/preparacion-y-administracion-de-farmacos-via-subcutanea/"
    }
   },
   {
@@ -2044,5 +2054,6 @@
    },
    "cierre": "La indicación de enfermería cubre la vía oral y rectal, no la parenteral."
   }
- ]
+ ],
+ "verificado": "Ver socratico/VERIFICACION.md (comprobación con fuentes públicas del 2026-12-02)."
 }

@@ -202,8 +202,11 @@
    "correcta": "a",
    "explicacion": "No responde y no respira con normalidad: llamar y empezar.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+    "tipo": "guia",
+    "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+    "organismo": "European Resuscitation Council (revista Resuscitation)",
+    "fecha": "2025",
+    "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
    },
    "origen": {
     "tipo": "propia"
@@ -233,8 +236,11 @@
    "correcta": "a",
    "explicacion": "100-120 por minuto, 5-6 cm.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+    "tipo": "guia",
+    "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+    "organismo": "European Resuscitation Council (revista Resuscitation)",
+    "fecha": "2025",
+    "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
    },
    "origen": {
     "tipo": "propia"
@@ -295,8 +301,11 @@
    "correcta": "a",
    "explicacion": "Donde está la víctima, boca arriba y sobre superficie dura.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de urgencias y primeros auxilios, reanimación cardiopulmonar básica; y Recomendaciones ERC 2025 (CERCP), soporte vital básico del adulto"
+    "tipo": "guia",
+    "titulo": "European Resuscitation Council Guidelines 2025: Adult Basic Life Support",
+    "organismo": "European Resuscitation Council (revista Resuscitation)",
+    "fecha": "2025",
+    "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00283-7/fulltext"
    },
    "origen": {
     "tipo": "propia"
@@ -357,8 +366,11 @@
    "correcta": "a",
    "explicacion": "Cinco golpes en la espalda y cinco compresiones abdominales, alternando.",
    "fuente": {
-    "tipo": "propio",
-    "referencia": "Propio, comprobar con: Atención sanitaria inicial en situaciones de emergencia, García Pérez (Paraninfo, 2017), obstrucción de la vía aérea por cuerpo extraño; y Recomendaciones ERC 2025 (CERCP), atragantamiento (OVACE) en el adulto"
+    "tipo": "guia",
+    "titulo": "European Resuscitation Council Guidelines 2025: First Aid",
+    "organismo": "European Resuscitation Council (revista Resuscitation)",
+    "fecha": "2025",
+    "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00264-3/fulltext"
    },
    "origen": {
     "tipo": "propia"
