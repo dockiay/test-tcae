@@ -1,0 +1,301 @@
+{
+ "lecciones": [
+  {
+   "id": "t10-p001",
+   "huella": null,
+   "porque": "La ley define el riesgo laboral como la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo.",
+   "descartes": {
+    "b": "Eso son los daños derivados del trabajo.",
+    "c": "Eso es la prevención.",
+    "d": "Eso se parece a la definición de accidente de trabajo de la LGSS."
+   },
+   "truco": "Riesgo, lo que puede pasar."
+  },
+  {
+   "id": "t10-p002",
+   "huella": null,
+   "porque": "El art. 15 pide evitar los riesgos, combatirlos en su origen y anteponer la protección colectiva a la individual.",
+   "descartes": {
+    "b": "Es al revés.",
+    "c": "El EPI es el último recurso.",
+    "d": "Prevenir es actuar antes del daño."
+   },
+   "truco": "Colectivo antes que individual."
+  },
+  {
+   "id": "t10-p003",
+   "huella": null,
+   "porque": "La acción preventiva empieza por evitar los riesgos; los que no se puedan evitar se evalúan y se combaten en su origen.",
+   "descartes": {
+    "b": "Es la última barrera, no la primera.",
+    "c": "Investigar llega después del accidente.",
+    "d": "Indemnizar no previene."
+   },
+   "truco": "Primero, evitar."
+  },
+  {
+   "id": "t10-p004",
+   "huella": null,
+   "porque": "La LGSS incluye expresamente como accidente de trabajo el que se sufre al ir o al volver del lugar de trabajo.",
+   "descartes": {
+    "b": "La ley no exige estar en el centro.",
+    "c": "Una lesión por accidente no es enfermedad profesional.",
+    "d": "El uniforme no tiene nada que ver."
+   },
+   "truco": "De camino también cuenta."
+  },
+  {
+   "id": "t10-p005",
+   "huella": null,
+   "porque": "La LGSS exige que la enfermedad se contraiga en las actividades del cuadro y la provoquen los elementos o sustancias que el cuadro indica.",
+   "descartes": {
+    "b": "Las que no están en el cuadro se protegen como accidente de trabajo.",
+    "c": "No depende del lugar, sino del cuadro.",
+    "d": "No basta con declararlo."
+   },
+   "truco": "Profesional = está en el cuadro."
+  },
+  {
+   "id": "t10-p006",
+   "huella": null,
+   "porque": "La LGSS presume, salvo prueba en contrario, que son accidente de trabajo las lesiones sufridas en tiempo y lugar de trabajo.",
+   "descartes": {
+    "b": "La presunción libera al trabajador de esa prueba.",
+    "c": "Se presume lo contrario.",
+    "d": "Una lesión no es enfermedad profesional."
+   },
+   "truco": "Tiempo y lugar de trabajo: se presume."
+  },
+  {
+   "id": "t10-p007",
+   "huella": null,
+   "porque": "Los grupos van del 1 al 4 con riesgo creciente; el 1 es el de menor riesgo.",
+   "descartes": {
+    "b": "Eso describe al grupo 4.",
+    "c": "La propagación a la colectividad es propia de los grupos 3 y 4.",
+    "d": "Eso se acerca al grupo 3."
+   },
+   "truco": "Más número, más peligro."
+  },
+  {
+   "id": "t10-p008",
+   "huella": null,
+   "porque": "Se deja sangrar sin exprimir, se lava, se aplica un antiséptico y se notifica enseguida para valorar el riesgo y la profilaxis.",
+   "descartes": {
+    "b": "La lejía daña la piel; no se exprime.",
+    "c": "La profilaxis es más eficaz cuanto antes.",
+    "d": "Reencapuchar provoca más pinchazos."
+   },
+   "truco": "Sangra, lava, antiséptico, avisa."
+  },
+  {
+   "id": "t10-p009",
+   "huella": null,
+   "porque": "No reencapuchar, doblar ni romper: directas al contenedor rígido, que debe estar al alcance.",
+   "descartes": {
+    "b": "Reencapuchar es causa frecuente de pinchazos.",
+    "c": "Doblarlas también expone.",
+    "d": "Todo accidente biológico se notifica."
+   },
+   "truco": "Aguja usada, al contenedor sin tapar."
+  },
+  {
+   "id": "t10-p010",
+   "huella": null,
+   "porque": "Gris azulado, vigilada; verde, controlada; amarillo, permanencia limitada; naranja, permanencia reglamentada; rojo, acceso prohibido.",
+   "descartes": {
+    "b": "La controlada es verde.",
+    "c": "El acceso prohibido es rojo.",
+    "d": "La vigilada es gris azulado."
+   },
+   "truco": "Limitada, amarilla."
+  },
+  {
+   "id": "t10-p011",
+   "huella": null,
+   "porque": "La zona controlada lleva trébol verde; dentro se trabaja con control dosimétrico.",
+   "descartes": {
+    "b": "El rojo es el acceso prohibido.",
+    "c": "El amarillo es la permanencia limitada.",
+    "d": "El naranja es la permanencia reglamentada."
+   },
+   "truco": "Controlada, verde."
+  },
+  {
+   "id": "t10-p012",
+   "huella": null,
+   "porque": "Menos tiempo, más distancia y blindajes reducen la dosis.",
+   "descartes": {
+    "b": "El blindaje es uno de tres factores.",
+    "c": "La ventilación protege de agentes químicos, no de la radiación.",
+    "d": "Guantes y mascarilla no frenan la radiación."
+   },
+   "truco": "Tiempo, distancia, blindaje."
+  },
+  {
+   "id": "t10-p013",
+   "huella": null,
+   "porque": "El anexo III del RD 486/1997 fija 17 a 27 °C para trabajos sedentarios y 14 a 25 °C para trabajos ligeros.",
+   "descartes": {
+    "b": "Ese es el rango del trabajo ligero.",
+    "c": "No es el rango de la norma.",
+    "d": "Sí los hay: anexo III del RD 486/1997."
+   },
+   "truco": "Sedentario 17-27."
+  },
+  {
+   "id": "t10-p014",
+   "huella": null,
+   "porque": "En todo el hospital hay agentes químicos: desinfectantes y esterilizantes, gases anestésicos, citostáticos y sensibilizantes como el látex.",
+   "descartes": {
+    "b": "Es un riesgo ergonómico.",
+    "c": "Es un riesgo psicosocial.",
+    "d": "Hay riesgo químico en plantas y quirófanos."
+   },
+   "truco": "Química hay en toda la planta."
+  },
+  {
+   "id": "t10-p015",
+   "huella": null,
+   "porque": "El RD 487/1997 nombra en particular los riesgos dorsolumbares.",
+   "descartes": {
+    "b": "La definición dice dorsolumbares, no cervicales.",
+    "c": "No es el riesgo que nombra el real decreto.",
+    "d": "Los psicosociales son otra familia de riesgos."
+   },
+   "truco": "Cargas: dorsolumbar."
+  },
+  {
+   "id": "t10-p016",
+   "huella": null,
+   "porque": "La fuerza la hacen las piernas; la espalda se mantiene recta y la carga, pegada al cuerpo.",
+   "descartes": {
+    "b": "Con las piernas rectas, la espalda acaba doblándose.",
+    "c": "Los tirones sobrecargan la columna.",
+    "d": "Los abdominales contraídos estabilizan la columna."
+   },
+   "truco": "Espalda recta, rodillas dobladas."
+  },
+  {
+   "id": "t10-p017",
+   "huella": null,
+   "porque": "Una persona dirige y da la señal para que todos actúen a la vez y el peso se reparta.",
+   "descartes": {
+    "b": "Si cada uno va a su ritmo, alguien carga de golpe con todo.",
+    "c": "Los movimientos deben ser suaves.",
+    "d": "La técnica es la misma; además hay que coordinarse."
+   },
+   "truco": "En equipo: uno cuenta, todos a la vez."
+  },
+  {
+   "id": "t10-p018",
+   "huella": null,
+   "porque": "La ergonomía adapta el trabajo a la persona. La manipulación de cargas y la mecánica corporal son aspectos concretos.",
+   "descartes": {
+    "b": "Es una tarea concreta de transporte o sujeción de cargas.",
+    "c": "Es el uso correcto del cuerpo al moverse y cargar.",
+    "d": "Se ocupa de estrés, burnout o acoso."
+   },
+   "truco": "Ergonomía, adaptar el trabajo."
+  },
+  {
+   "id": "t10-p019",
+   "huella": null,
+   "porque": "La guía toma 25 kg como referencia en condiciones ideales y 15 kg si se quiere proteger a la mayoría de la población.",
+   "descartes": {
+    "b": "40 kg se admite solo de forma excepcional, con trabajadores entrenados.",
+    "c": "Es un valor muy por encima de la referencia.",
+    "d": "Sí existe: la de la guía técnica del INSST."
+   },
+   "truco": "25 kg es el techo ideal."
+  },
+  {
+   "id": "t10-p020",
+   "huella": null,
+   "porque": "La CIE-11 define el burnout como un síndrome resultado del estrés crónico en el trabajo que no se ha manejado con éxito.",
+   "descartes": {
+    "b": "La baja autoestima es una manifestación, no la definición.",
+    "c": "La OMS lo refiere solo al ámbito laboral.",
+    "d": "Es un problema laboral concreto, nacido del estrés crónico."
+   },
+   "truco": "Burnout: estrés crónico del trabajo mal manejado."
+  },
+  {
+   "id": "t10-p021",
+   "huella": null,
+   "porque": "El burnout tiene tres dimensiones: agotamiento emocional, despersonalización (distancia o cinismo) y baja realización o eficacia profesional.",
+   "descartes": {
+    "b": "La conducta típica es de retirada e irritabilidad más que de agresión.",
+    "c": "Son las fases del estrés según Selye.",
+    "d": "Eso describe el mobbing."
+   },
+   "truco": "Agotado, distante y sin sentirse eficaz."
+  },
+  {
+   "id": "t10-p022",
+   "huella": null,
+   "porque": "El organismo se activa (alarma), intenta adaptarse (resistencia) y, si el estrés persiste, se agota.",
+   "descartes": {
+    "b": "Son las dimensiones del burnout.",
+    "c": "No son las fases de Selye.",
+    "d": "Eustrés y distrés son tipos de estrés; el burnout es un síndrome."
+   },
+   "truco": "Alarma, resistencia, agotamiento."
+  },
+  {
+   "id": "t10-p023",
+   "huella": null,
+   "porque": "El mobbing es repetido y prolongado (en la definición clásica, al menos semanal durante seis meses) y se dirige contra una persona.",
+   "descartes": {
+    "b": "Un conflicto puntual no es acoso.",
+    "c": "Eso es el burnout.",
+    "d": "Eso es el eustrés."
+   },
+   "truco": "Mobbing: contra alguien, a menudo y durante meses."
+  },
+  {
+   "id": "t10-p024",
+   "huella": null,
+   "porque": "El profesional quemado se desgasta y se retira: baja autoestima, desmotivación, irritabilidad y aislamiento.",
+   "descartes": {
+    "b": "La conducta típica es de retirada, no de violencia.",
+    "c": "Es lo contrario del burnout.",
+    "d": "El burnout reduce la eficacia, no la aumenta."
+   },
+   "truco": "Quemado: se apaga y se aísla."
+  },
+  {
+   "id": "t10-p025",
+   "huella": null,
+   "porque": "El plan busca que los profesionales sepan prevenir y actuar ante incidentes violentos, y apoyarlos cuando los sufren.",
+   "descartes": {
+    "b": "El plan protege a los profesionales, no a los pacientes.",
+    "c": "Su foco son los profesionales.",
+    "d": "No es un plan sancionador: protege a quien sufre la agresión."
+   },
+   "truco": "El plan es para el profesional."
+  },
+  {
+   "id": "t10-p026",
+   "huella": null,
+   "porque": "Insultos y amenazas son incidentes violentos: se notifican para recibir apoyo y que el servicio pueda prevenir.",
+   "descartes": {
+    "b": "La violencia verbal también es un incidente violento.",
+    "c": "Responder con violencia agrava el incidente.",
+    "d": "La violencia no forma parte del trabajo."
+   },
+   "truco": "Lo verbal también se notifica."
+  },
+  {
+   "id": "t10-p027",
+   "huella": null,
+   "porque": "El art. 550.1 considera atentado la agresión a funcionarios docentes o sanitarios en el ejercicio de sus funciones o con ocasión de ellas.",
+   "descartes": {
+    "b": "Tiene protección reforzada como atentado.",
+    "c": "No exige lesiones graves.",
+    "d": "Basta el ejercicio de las funciones o la ocasión de ellas."
+   },
+   "truco": "Agredir a un sanitario público es atentado."
+  }
+ ]
+}

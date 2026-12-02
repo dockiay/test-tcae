@@ -1,0 +1,52 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 10 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita.",
+ "etiquetas": {
+  "scs-2023-033": {
+   "subdestreza": "t10-psicosocial",
+   "ideas": {
+    "a": "t10-burnout-agresividad",
+    "b": "t10-burnout-agresividad",
+    "c": "t10-burnout-agresividad"
+   }
+  },
+  "scs-2023-034": {
+   "subdestreza": "t10-cargas",
+   "ideas": {
+    "a": "t10-piernas-rectas",
+    "b": "t10-movimiento-brusco",
+    "d": "t10-abdominales-relajados"
+   }
+  },
+  "scs-2026-020": {
+   "subdestreza": "t10-psicosocial",
+   "ideas": {
+    "a": "t10-burnout-baja-autoestima",
+    "c": "t10-burnout-riesgo-generico",
+    "d": "t10-burnout-enfermedad-comun"
+   }
+  },
+  "scs-2026-021": {
+   "subdestreza": "t10-cargas",
+   "ideas": {
+    "b": "t10-mmc-es-ergonomia",
+    "c": "t10-mmc-cervical",
+    "d": "t10-mmc-es-ergonomia"
+   }
+  },
+  "scs-2026-033": {
+   "subdestreza": "t10-fisico-quimico",
+   "ideas": {
+    "a": "t10-amarillo-controlada",
+    "d": "t10-amarillo-controlada"
+   }
+  },
+  "scs-2026-r02": {
+   "subdestreza": "t10-agresiones",
+   "ideas": {
+    "a": "t10-plan-para-pacientes",
+    "c": "t10-plan-para-pacientes"
+   }
+  }
+ }
+}

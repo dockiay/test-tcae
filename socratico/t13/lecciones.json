@@ -1,0 +1,301 @@
+{
+ "lecciones": [
+  {
+   "id": "t13-p001",
+   "huella": null,
+   "porque": "La ley define residuo por lo que hace su poseedor: desecharlo, o tener la intención o la obligación de hacerlo. No importa si es sólido, líquido o gaseoso.",
+   "descartes": {
+    "b": "También son residuos los líquidos y los gases que se desechan.",
+    "c": "Hay residuos sin riesgo; y la definición no depende del lugar.",
+    "d": "Si se sigue usando, no se desecha: no es residuo."
+   },
+   "truco": "Residuo = lo que se desecha."
+  },
+  {
+   "id": "t13-p002",
+   "huella": null,
+   "porque": "Lo que no tiene riesgo biológico, químico ni citotóxico se asimila a un residuo urbano, aunque se genere en un hospital.",
+   "descartes": {
+    "b": "No pueden transmitir una infección.",
+    "c": "No han estado en contacto con citostáticos.",
+    "d": "No son sustancias químicas peligrosas; salir de un hospital no las hace peligrosas."
+   },
+   "truco": "Lo que tirarías en casa, asimilable a urbano."
+  },
+  {
+   "id": "t13-p003",
+   "huella": null,
+   "porque": "La clasificación atiende a la naturaleza del residuo y a su riesgo (biológico, químico, citotóxico, radiactivo), no al servicio ni al tamaño.",
+   "descartes": {
+    "b": "En cualquier servicio hay residuos de varios grupos.",
+    "c": "En un hospital la mayoría de residuos no son peligrosos.",
+    "d": "Una aguja pesa poco y es de riesgo; el tamaño no clasifica."
+   },
+   "truco": "Mira el residuo, no el servicio."
+  },
+  {
+   "id": "t13-p004",
+   "huella": null,
+   "porque": "Los citostáticos tienen un grupo propio de residuos, los citotóxicos, con contenedor y etiqueta propios, porque son cancerígenos, mutágenos o teratógenos.",
+   "descartes": {
+    "b": "No se etiquetan como químicos genéricos: el gestor necesita saber que son citotóxicos.",
+    "c": "Caducados siguen siendo citostáticos y siguen siendo peligrosos.",
+    "d": "No emiten radiaciones; los radiactivos son otro circuito."
+   },
+   "truco": "Citostático: grupo citotóxico."
+  },
+  {
+   "id": "t13-p005",
+   "huella": null,
+   "porque": "Lo que puede transmitir una infección es residuo biosanitario especial. Empapada de sangre de un paciente infeccioso, la gasa cumple los dos criterios.",
+   "descartes": {
+    "b": "Tiene riesgo biológico real.",
+    "c": "No contiene citostáticos.",
+    "d": "Que sea una gasa no decide el grupo: decide el riesgo. Empapada y de un paciente infeccioso, es de riesgo."
+   },
+   "truco": "¿Puede contagiar? Entonces es de riesgo."
+  },
+  {
+   "id": "t13-p006",
+   "huella": null,
+   "porque": "Los envases de riesgo se usan una vez y se cierran de forma hermética, fácil y definitiva, para que nadie se exponga en el transporte.",
+   "descartes": {
+    "b": "No se vacían ni se reutilizan.",
+    "c": "Debe ser fácil de cerrar; lo imposible es abrirlo después.",
+    "d": "El cierre hermético es imprescindible; opaco y no biodegradable no sustituyen eso."
+   },
+   "truco": "Un solo uso, cierre fácil, hermético y para siempre."
+  },
+  {
+   "id": "t13-p007",
+   "huella": null,
+   "porque": "Lo que corta o pincha va directo, sin reencapuchar, a un contenedor rígido e imperforable, que se llena solo hasta su línea.",
+   "descartes": {
+    "b": "Reencapuchar provoca pinchazos y una bolsa no resiste una aguja.",
+    "c": "El capuchón no quita el riesgo: va al contenedor rígido.",
+    "d": "Apretar el contenido provoca pinchazos; se respeta la línea de llenado."
+   },
+   "truco": "Lo que pincha, a lo rígido y sin capuchón."
+  },
+  {
+   "id": "t13-p008",
+   "huella": null,
+   "porque": "En las preguntas del SCS, el rojo identifica los residuos con riesgo de contaminación biológica; el azul queda para citostáticos y el negro para lo asimilable a urbano.",
+   "descartes": {
+    "b": "La negra es para lo que no tiene riesgo.",
+    "c": "El azul suele reservarse para los citostáticos.",
+    "d": "Cada grupo tiene su envase identificado; no vale cualquiera."
+   },
+   "truco": "Rojo, riesgo biológico."
+  },
+  {
+   "id": "t13-p009",
+   "huella": null,
+   "porque": "En el SCS los contenedores de citostáticos suelen ser azules. Lo que no cambia en ningún sitio: rígidos, de un solo uso y con la señal de citotóxico.",
+   "descartes": {
+    "b": "El amarillo se usa en otros sitios; en el SCS los de citostáticos suelen ser azules.",
+    "c": "La negra es para residuos sin riesgo.",
+    "d": "Son de un solo uso."
+   },
+   "truco": "Citostático, azul."
+  },
+  {
+   "id": "t13-p010",
+   "huella": null,
+   "porque": "Los cortantes y punzantes son residuos de riesgo biológico: se tratan con incineración o esterilización (autoclave) antes de ir a un destino final.",
+   "descartes": {
+    "b": "Primero hay que eliminar el riesgo.",
+    "c": "Los residuos de riesgo no se reciclan.",
+    "d": "El almacenamiento tiene un tiempo máximo."
+   },
+   "truco": "Primero se quita el riesgo, después se tira."
+  },
+  {
+   "id": "t13-p011",
+   "huella": null,
+   "porque": "Cada residuo se coloca en su envase en el momento y lugar en que se genera; después los envases no se abren.",
+   "descartes": {
+    "b": "En el almacén los envases ya van cerrados.",
+    "c": "El gestor recibe los residuos ya separados.",
+    "d": "Revisar un contenedor lleno expone a quien lo hace."
+   },
+   "truco": "Se separa donde se tira."
+  },
+  {
+   "id": "t13-p012",
+   "huella": null,
+   "porque": "El transporte interno usa carros solo para residuos y rutas y horarios que no se cruzan con pacientes, comida ni material limpio.",
+   "descartes": {
+    "b": "Lo sucio y lo limpio no comparten carro.",
+    "c": "Dentro lo hace el personal del centro; fuera, un gestor autorizado, no el municipal.",
+    "d": "Los envases cerrados no se abren."
+   },
+   "truco": "Origen, carro, almacén, gestor."
+  },
+  {
+   "id": "t13-p013",
+   "huella": null,
+   "porque": "Solo un gestor autorizado puede transportar y tratar residuos peligrosos.",
+   "descartes": {
+    "b": "El servicio municipal recoge solo lo asimilable a urbano.",
+    "c": "Hace falta autorización para residuos peligrosos.",
+    "d": "Los peligrosos no van al vertedero sin tratar."
+   },
+   "truco": "Peligroso sale con gestor autorizado."
+  },
+  {
+   "id": "t13-p014",
+   "huella": null,
+   "porque": "La forma oral entera expone mucho menos que la inyectable, porque no genera aerosoles ni salpicaduras. Las demás afirmaciones contradicen las medidas de prevención.",
+   "descartes": {
+    "b": "Se preparan en cabina de seguridad biológica, de forma centralizada.",
+    "c": "Embarazadas y lactantes no deben manipularlos.",
+    "d": "Se usa el equipo de derrames y todo va a citotóxicos."
+   },
+   "truco": "Entero, poco riesgo; triturado, riesgo."
+  },
+  {
+   "id": "t13-p015",
+   "huella": null,
+   "porque": "La cabina de seguridad biológica de flujo laminar vertical recoge los aerosoles y protege a quien prepara y al producto. Centralizar limita las personas expuestas.",
+   "descartes": {
+    "b": "Sin cabina, los aerosoles llegan a quien prepara.",
+    "c": "No hay protección en la habitación.",
+    "d": "No es la cabina indicada para preparar medicamentos estériles."
+   },
+   "truco": "Cabina, centralizada, personal formado."
+  },
+  {
+   "id": "t13-p016",
+   "huella": null,
+   "porque": "El doble guante sin polvo da más barrera y no dispersa el fármaco. La bata impermeable por delante, cerrada por detrás y de puños ajustados evita el contacto con la piel.",
+   "descartes": {
+    "b": "Un guante es poca barrera y el polvo dispersa el fármaco.",
+    "c": "La bata debe ser impermeable por delante y cerrada por detrás.",
+    "d": "La cabina no sustituye al equipo de protección."
+   },
+   "truco": "Doble guante, sin polvo; bata cerrada por detrás."
+  },
+  {
+   "id": "t13-p017",
+   "huella": null,
+   "porque": "El paciente elimina parte del citostático por orina, heces, vómitos y sudor durante días. Se manejan con guantes y bata y evitando salpicaduras.",
+   "descartes": {
+    "b": "El fármaco sale del paciente por sus excretas.",
+    "c": "Hay que evitar las salpicaduras al manipularla.",
+    "d": "La protección es para todo el personal; la embarazada, además, evita la exposición."
+   },
+   "truco": "El fármaco sale del paciente: protégete de sus excretas."
+  },
+  {
+   "id": "t13-p018",
+   "huella": null,
+   "porque": "El riesgo de un citostático es químico: solo la incineración a alta temperatura lo destruye.",
+   "descartes": {
+    "b": "El autoclave mata microorganismos, pero no destruye el fármaco.",
+    "c": "Nada de citostático va al desagüe.",
+    "d": "Sus envases son residuo citotóxico y no se reciclan."
+   },
+   "truco": "Microbio, autoclave; citostático, incineración."
+  },
+  {
+   "id": "t13-p019",
+   "huella": null,
+   "porque": "Es residuo citotóxico todo material en contacto con el citostático, también los equipos de protección.",
+   "descartes": {
+    "b": "Lleva restos del fármaco: no es asimilable a urbano.",
+    "c": "Su riesgo no es biológico, sino citotóxico.",
+    "d": "No es papel limpio: está contaminado."
+   },
+   "truco": "Si lo ha tocado, es citotóxico."
+  },
+  {
+   "id": "t13-p020",
+   "huella": null,
+   "porque": "Desconectar o vaciar provoca salpicaduras. Todo el conjunto va al contenedor de citotóxicos para incinerarlo.",
+   "descartes": {
+    "b": "Nada de citostático va al desagüe ni a reciclar.",
+    "c": "El sistema ha tocado el fármaco: es citotóxico.",
+    "d": "Esterilizar no destruye el fármaco."
+   },
+   "truco": "Todo junto, sin vaciar, a citotóxicos."
+  },
+  {
+   "id": "t13-p021",
+   "huella": null,
+   "porque": "El punto de pedido se calcula para que lo pedido llegue antes de bajar del stock mínimo, teniendo en cuenta el consumo y lo que tarda el proveedor.",
+   "descartes": {
+    "b": "Si se pide en el mínimo, se bajará de él mientras llega el pedido.",
+    "c": "El máximo es el techo, no el aviso para pedir.",
+    "d": "El inventario es el recuento de lo que hay."
+   },
+   "truco": "Se pide en el punto de pedido."
+  },
+  {
+   "id": "t13-p022",
+   "huella": null,
+   "porque": "Acumular inmoviliza dinero y espacio y hace que el material caduque. Por eso existe un stock máximo.",
+   "descartes": {
+    "b": "Lo que sobra caduca y ocupa.",
+    "c": "El de seguridad es la reserva más baja, para imprevistos; el máximo es el techo.",
+    "d": "El inventario cuenta; el pedido solicita."
+   },
+   "truco": "Ni que falte ni que sobre."
+  },
+  {
+   "id": "t13-p023",
+   "huella": null,
+   "porque": "El inventario cuenta lo que hay para compararlo con lo registrado y detectar diferencias, pérdidas o caducidades.",
+   "descartes": {
+    "b": "Eso es el pedido.",
+    "c": "Eso es el stock mínimo.",
+    "d": "El consumo se analiza aparte; el inventario cuenta todo."
+   },
+   "truco": "Inventario cuenta; pedido pide."
+  },
+  {
+   "id": "t13-p024",
+   "huella": null,
+   "porque": "La rotación por caducidad pide usar primero lo que caduca antes; por eso lo nuevo se pone detrás o debajo.",
+   "descartes": {
+    "b": "Así se usaría primero lo nuevo y caducaría lo antiguo.",
+    "c": "Sin orden se pierde el control de las fechas.",
+    "d": "Mezclar no iguala fechas: impide ver cuál sale primero."
+   },
+   "truco": "Lo nuevo, detrás."
+  },
+  {
+   "id": "t13-p025",
+   "huella": null,
+   "porque": "Los termolábiles pierden eficacia con el calor y también al congelarse. Se mantienen entre 2 y 8 °C con registro de temperatura.",
+   "descartes": {
+    "b": "Congelar también los estropea.",
+    "c": "La fecha no basta si no se respeta la temperatura.",
+    "d": "Hay que registrar la temperatura y avisar si sale de rango."
+   },
+   "truco": "Nevera: de 2 a 8."
+  },
+  {
+   "id": "t13-p026",
+   "huella": null,
+   "porque": "La esterilidad depende de la integridad del envoltorio. Mojado o roto deja de ser barrera, aunque esté en fecha.",
+   "descartes": {
+    "b": "La fecha vale solo si el envase está íntegro.",
+    "c": "Secarlo no devuelve la esterilidad.",
+    "d": "No se puede saber: un envoltorio mojado deja pasar microorganismos."
+   },
+   "truco": "Mojado o roto: no estéril."
+  },
+  {
+   "id": "t13-p027",
+   "huella": null,
+   "porque": "Entero, el comprimido no genera aerosoles, así que expone menos que un inyectable. Pero sigue siendo un citostático: se toca con guantes, no se tritura sin protección y sus restos son citotóxicos.",
+   "descartes": {
+    "b": "Menos riesgo no es riesgo cero.",
+    "c": "Sus restos son residuo citotóxico.",
+    "d": "Triturar libera polvo del fármaco."
+   },
+   "truco": "Entero, poco riesgo; triturado, riesgo."
+  }
+ ]
+}

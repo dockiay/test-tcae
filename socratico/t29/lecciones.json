@@ -1,0 +1,290 @@
+{
+ "lecciones": [
+  {
+   "id": "t29-p001",
+   "huella": null,
+   "porque": "La enfermedad terminal es avanzada, progresiva e incurable, sin respuesta razonable al tratamiento específico, con síntomas intensos y cambiantes, gran impacto emocional y un pronóstico de vida inferior a seis meses.",
+   "descartes": {
+    "b": "El plazo del criterio es más corto: menos de seis meses.",
+    "c": "Eso es la agonía, el tramo final de la situación terminal.",
+    "d": "Puede ser oncológica o no: insuficiencias de órgano, demencias, ELA…"
+   },
+   "truco": "Terminal: menos de medio año."
+  },
+  {
+   "id": "t29-p002",
+   "huella": null,
+   "porque": "Los cuidados paliativos buscan la mejor calidad de vida posible del paciente y de su familia, con alivio del dolor y de otros síntomas y atención psicológica, social y espiritual.",
+   "descartes": {
+    "b": "No buscan curar: la enfermedad es incurable.",
+    "c": "La atención es integral: también psicológica, social y espiritual.",
+    "d": "Paciente y familia forman la unidad a tratar."
+   },
+   "truco": "Paliar es aliviar, no curar."
+  },
+  {
+   "id": "t29-p003",
+   "huella": null,
+   "porque": "Se indican por la situación (enfermedad avanzada, progresiva e incurable), no por el diagnóstico.",
+   "descartes": {
+    "b": "También en enfermedades no oncológicas.",
+    "c": "Precisamente se dirigen a enfermedades que ya no se pueden curar.",
+    "d": "Abarcan toda la situación terminal, no solo la agonía."
+   },
+   "truco": "Paliativos: por la situación, no por el diagnóstico."
+  },
+  {
+   "id": "t29-p004",
+   "huella": null,
+   "porque": "En el dolor crónico la analgesia se pauta a horas fijas, para que el dolor no llegue a aparecer, por boca si se puede y siguiendo la escalera de la OMS.",
+   "descartes": {
+    "b": "A demanda, el paciente pasa dolor hasta que la dosis hace efecto.",
+    "c": "Se sigue la escalera: la morfina está en el tercer escalón.",
+    "d": "La de elección es la oral; si no se puede, la subcutánea. La intramuscular duele y se evita."
+   },
+   "truco": "Por reloj, no por queja."
+  },
+  {
+   "id": "t29-p005",
+   "huella": null,
+   "porque": "Primer escalón: no opioides (paracetamol, AINE). Segundo: opioides débiles (codeína, tramadol). Tercero: opioides potentes (morfina).",
+   "descartes": {
+    "b": "Los no opioides son el primer escalón.",
+    "c": "Los opioides débiles son el segundo.",
+    "d": "La morfina no se reserva para la agonía: se usa cuando el dolor lo requiere, en el tercer escalón."
+   },
+   "truco": "Paracetamol, codeína, morfina: de menos a más."
+  },
+  {
+   "id": "t29-p006",
+   "huella": null,
+   "porque": "La anorexia es frecuente en la fase avanzada. La comida se adapta a sus gustos, en pequeñas cantidades y sin forzar: busca su bienestar.",
+   "descartes": {
+    "b": "Forzarle aumenta el malestar y no cambia la evolución.",
+    "c": "Se come despacio y a su ritmo.",
+    "d": "Comer poco es esperable; no se ponen sondas por rutina: el objetivo es el confort."
+   },
+   "truco": "Poco, a menudo, lo que le apetece y sin forzar."
+  },
+  {
+   "id": "t29-p007",
+   "huella": null,
+   "porque": "El apoyo psicológico combina la comunicación verbal, la no verbal y la empatía, con escucha activa.",
+   "descartes": {
+    "b": "La comunicación no verbal pesa tanto como la palabra.",
+    "c": "El diagnóstico y el pronóstico los informa el médico responsable.",
+    "d": "No se dan falsas esperanzas: rompen la confianza."
+   },
+   "truco": "Palabra, gesto y empatía."
+  },
+  {
+   "id": "t29-p008",
+   "huella": null,
+   "porque": "El TCAE escucha y no miente, pero la información sobre el pronóstico la da el médico responsable; por eso traslada la pregunta al equipo.",
+   "descartes": {
+    "b": "No le corresponde informar del pronóstico.",
+    "c": "Dar falsas esperanzas rompe la confianza.",
+    "d": "Evitar el tema le deja solo con su miedo; se le escucha."
+   },
+   "truco": "Escucho y paso el recado; el diagnóstico lo da el médico."
+  },
+  {
+   "id": "t29-p009",
+   "huella": null,
+   "porque": "Influyen a la vez la personalidad, los valores y las creencias, la edad, el apoyo familiar y social y los cuidados integrales.",
+   "descartes": {
+    "b": "La personalidad influye, pero no es lo único.",
+    "c": "La enfermedad influye, pero junto a otros factores.",
+    "d": "La información es solo uno de los factores."
+   },
+   "truco": "Muchos factores, nunca uno solo."
+  },
+  {
+   "id": "t29-p010",
+   "huella": null,
+   "porque": "La negación abre el proceso: el paciente no se cree la noticia y le sirve de amortiguador.",
+   "descartes": {
+    "b": "La aceptación es la última fase.",
+    "c": "La ira es la segunda, cuando ya no puede negar.",
+    "d": "El pacto es la tercera."
+   },
+   "truco": "Empieza con un no y termina con un sí."
+  },
+  {
+   "id": "t29-p011",
+   "huella": null,
+   "porque": "En el pacto el paciente admite la muerte pero intenta aplazarla con condiciones y promesas, a menudo en secreto.",
+   "descartes": {
+    "b": "En la ira hay enfado: «¿por qué a mí?».",
+    "c": "En la aceptación ya no negocia: hay calma.",
+    "d": "En la negación ni siquiera se cree el diagnóstico."
+   },
+   "truco": "Si hay un «si…», es pacto."
+  },
+  {
+   "id": "t29-p012",
+   "huella": null,
+   "porque": "Las fases describen lo frecuente, no una regla: pueden saltarse, solaparse o repetirse, y no todos llegan a la aceptación.",
+   "descartes": {
+    "b": "El orden no es rígido y se puede retroceder.",
+    "c": "La depresión es la cuarta; la última es la aceptación.",
+    "d": "La negación es la primera."
+   },
+   "truco": "Un mapa, no un camino obligatorio."
+  },
+  {
+   "id": "t29-p013",
+   "huella": null,
+   "porque": "Pone una condición («si llego a…») para ganar tiempo: está negociando.",
+   "descartes": {
+    "b": "En la aceptación no hay condiciones.",
+    "c": "No niega la muerte: habla de ella.",
+    "d": "En la depresión predomina la tristeza, no la negociación."
+   },
+   "truco": "Si hay un «si…», es pacto."
+  },
+  {
+   "id": "t29-p014",
+   "huella": null,
+   "porque": "Es la incapacidad de la familia para seguir respondiendo a las necesidades del paciente, casi siempre por sobrecarga y agotamiento.",
+   "descartes": {
+    "b": "No es desinterés: es agotamiento.",
+    "c": "No tiene que ver con rechazar los paliativos.",
+    "d": "Aceptar la muerte que se acerca forma parte del duelo anticipado, no es claudicar."
+   },
+   "truco": "Claudicar es agotarse, no abandonar."
+  },
+  {
+   "id": "t29-p015",
+   "huella": null,
+   "porque": "Paciente y familia son la unidad a tratar. Apoyar al cuidador principal previene la sobrecarga y la claudicación.",
+   "descartes": {
+    "b": "La familia sí es objeto de los cuidados paliativos.",
+    "c": "Sin descanso llega el agotamiento y la claudicación.",
+    "d": "El apoyo empieza durante la enfermedad: hay duelo anticipado."
+   },
+   "truco": "Cuidar al cuidador también es cuidar al paciente."
+  },
+  {
+   "id": "t29-p016",
+   "huella": null,
+   "porque": "El duelo es la reacción natural ante una pérdida y se manifiesta en el cuerpo, las emociones, los pensamientos y la conducta.",
+   "descartes": {
+    "b": "El duelo normal se acompaña; solo el complicado necesita tratamiento.",
+    "c": "También hay manifestaciones físicas, cognitivas y de conducta.",
+    "d": "Puede empezar antes: duelo anticipado."
+   },
+   "truco": "Cuerpo, emoción, pensamiento y conducta."
+  },
+  {
+   "id": "t29-p017",
+   "huella": null,
+   "porque": "Alteraciones del sueño, molestias físicas y sensación de presencia del fallecido son manifestaciones frecuentes del duelo normal en las primeras semanas.",
+   "descartes": {
+    "b": "Lo patológico es la intensidad o la duración excesivas, no estas manifestaciones.",
+    "c": "El duelo tiene también manifestaciones físicas y cognitivas.",
+    "d": "Por sí solas son esperables; se deriva si el duelo se complica."
+   },
+   "truco": "Pocas semanas y estos signos: duelo normal."
+  },
+  {
+   "id": "t29-p018",
+   "huella": null,
+   "porque": "La agonía es el estado que precede a la muerte en las enfermedades en que la vida se extingue gradualmente; dura horas o días.",
+   "descartes": {
+    "b": "En la agonía el paciente aún vive.",
+    "c": "La confusión puede ser un signo de la agonía, pero no es la agonía.",
+    "d": "La situación terminal dura meses; la agonía es solo su tramo final."
+   },
+   "truco": "Agonía: aún vive; horas o días."
+  },
+  {
+   "id": "t29-p019",
+   "huella": null,
+   "porque": "En la agonía hay deterioro físico intenso: respiración irregular con estertores, extremidades frías y amoratadas, pulso débil y disminución de la conciencia.",
+   "descartes": {
+    "b": "Son signos tardíos de muerte, que aparecen tras el fallecimiento.",
+    "c": "Son signos de muerte: el paciente ya ha fallecido.",
+    "d": "La agonía no es un síntoma aislado: hay un deterioro físico general."
+   },
+   "truco": "Agonía: respira mal, se enfría por fuera, se apaga."
+  },
+  {
+   "id": "t29-p020",
+   "huella": null,
+   "porque": "En las últimas horas se busca el confort: boca y labios húmedos, postura cómoda, ambiente tranquilo, intimidad y familia cerca.",
+   "descartes": {
+    "b": "Se dejan las medidas que molestan sin aportar bienestar.",
+    "c": "El oído se considera el último sentido que se pierde: puede oír.",
+    "d": "Sigue vivo; el amortajamiento empieza tras la certificación de la muerte."
+   },
+   "truco": "En la agonía, solo lo que da confort."
+  },
+  {
+   "id": "t29-p021",
+   "huella": null,
+   "porque": "La muerte se diagnostica por el cese irreversible de las funciones circulatoria y respiratoria o de las encefálicas.",
+   "descartes": {
+    "b": "También cuentan el cese respiratorio y el encefálico.",
+    "c": "Son signos de agonía: el paciente aún vive.",
+    "d": "Éxitus significa muerte, no urgencia."
+   },
+   "truco": "Corazón y pulmón, o encéfalo."
+  },
+  {
+   "id": "t29-p022",
+   "huella": null,
+   "porque": "Los signos tardíos o cadavéricos (enfriamiento, livideces, rigidez, putrefacción) aparecen con las horas.",
+   "descartes": {
+    "b": "Son signos inmediatos.",
+    "c": "Es un signo inmediato: falta la actividad eléctrica del corazón.",
+    "d": "Son de la agonía, no de la muerte."
+   },
+   "truco": "Primero se para todo; después el cuerpo cambia."
+  },
+  {
+   "id": "t29-p023",
+   "huella": null,
+   "porque": "Primero el médico certifica la muerte; después, cuanto antes, se hacen los cuidados post mortem.",
+   "descartes": {
+    "b": "La muerte la diagnostica y la certifica el médico.",
+    "c": "Se hacen antes de la rigidez, para colocar bien el cuerpo.",
+    "d": "Se hacen en la unidad, antes del traslado."
+   },
+   "truco": "Primero firma el médico; después se amortaja."
+  },
+  {
+   "id": "t29-p024",
+   "huella": null,
+   "porque": "Se retiran los dispositivos salvo en caso judicial, se asea el cuerpo, se alinea en decúbito supino, se cierran ojos y boca, se identifica y se cubre con la mortaja.",
+   "descartes": {
+    "b": "En las muertes judiciales los dispositivos se dejan colocados.",
+    "c": "Se hace antes de la rigidez.",
+    "d": "Se identifica en la unidad, antes del traslado."
+   },
+   "truco": "Retirar, asear, alinear, identificar, amortajar."
+  },
+  {
+   "id": "t29-p025",
+   "huella": null,
+   "porque": "Se hace un inventario y se entregan a la familia, que firma la recepción: queda constancia de la entrega.",
+   "descartes": {
+    "b": "Sin inventario no queda constancia y pueden perderse.",
+    "c": "Sin anotarlos, nadie puede demostrar a quién se entregaron.",
+    "d": "La habitación se prepara para otro paciente; los objetos se entregan con inventario."
+   },
+   "truco": "Inventario y firma."
+  },
+  {
+   "id": "t29-p026",
+   "huella": null,
+   "porque": "En los casos judiciales los dispositivos forman parte de las pruebas y no se retiran.",
+   "descartes": {
+    "b": "Retirarlos podría destruir pruebas.",
+    "c": "La muerte la certifica siempre el médico.",
+    "d": "El cadáver se identifica siempre en la unidad."
+   },
+   "truco": "Caso judicial: no se retira nada."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 11 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita.",
+ "etiquetas": {
+  "scs-2023-038": {"subdestreza": "t11-historia", "ideas": {"a": "t11-certificado", "b": "t11-hc-es-documentacion", "d": "t11-hc-es-documentacion"}},
+  "scs-2023-039": {"subdestreza": "t11-secreto", "ideas": {"a": "t11-solo-confidencias", "b": "t11-solo-confidencias", "d": "t11-solo-confidencias"}},
+  "scs-2023-040": {"subdestreza": "t11-secreto", "ideas": {"a": "t11-secreto-familia", "c": "t11-secreto-autoridad", "d": "t11-secreto-autoridad"}},
+  "scs-2023-134": {"subdestreza": "t11-bioetica", "ideas": {"c": "t11-dependencia-principio"}},
+  "scs-2023-r02": {"subdestreza": "t11-voluntades", "ideas": {"a": "t11-vp-solo-notario", "b": "t11-vp-solo-notario", "c": "t11-vp-solo-notario"}},
+  "scs-2024-006": {"subdestreza": "t11-consentimiento", "ideas": {"a": "t11-ci-siempre-escrito", "c": "t11-menor-siempre-padres", "d": "t11-ci-siempre-escrito"}},
+  "scs-2024-097": {"subdestreza": "t11-bioetica", "ideas": {"b": "t11-cea-vs-ceim", "c": "t11-cea-vs-ceim", "d": "t11-cea-vs-ceim"}},
+  "scs-2024-098": {"subdestreza": "t11-bioetica", "ideas": {"b": "t11-dependencia-principio"}},
+  "scs-2026-022": {"subdestreza": "t11-tarjeta", "ideas": {"a": "t11-tsi-familiares", "b": "t11-tsi-domicilio", "d": "t11-tsi-domicilio"}},
+  "scs-2026-023": {"subdestreza": "t11-voluntades", "ideas": {"a": "t11-vp-registro", "b": "t11-vp-registro", "d": "t11-vp-registro"}},
+  "scs-2026-024": {"subdestreza": "t11-tarjeta", "ideas": {"a": "t11-tsi-familiares", "b": "t11-tsi-para-que", "d": "t11-tsi-familiares"}},
+  "scs-2026-025": {"subdestreza": "t11-informacion", "ideas": {"a": "t11-renuncia-imposible", "c": "t11-renuncia-ilimitada", "d": "t11-renuncia-imposible"}},
+  "scs-2026-026": {"subdestreza": "t11-historia", "ideas": {"a": "t11-hc-admin-libre", "c": "t11-hc-admin-libre", "d": "t11-hc-admin-libre"}},
+  "scs-2026-027": {"subdestreza": "t11-consentimiento", "ideas": {"a": "t11-ci-sin-familia", "c": "t11-ci-sin-familia", "d": "t11-ci-sin-excepciones"}},
+  "scs-2026-139": {"subdestreza": "t11-bioetica", "ideas": {"b": "t11-cea-vs-ceim", "c": "t11-cea-vs-ceim", "d": "t11-cea-vs-ceim"}}
+ }
+}

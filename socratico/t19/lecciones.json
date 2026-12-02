@@ -1,0 +1,312 @@
+{
+ "lecciones": [
+  {
+   "id": "t19-p001",
+   "huella": null,
+   "porque": "La presión mantenida cierra los capilares y deja el tejido sin riego (isquemia). Sin oxígeno, las células mueren (necrosis) y el tejido se rompe: aparece la úlcera.",
+   "descartes": {
+    "b": "La necrosis es consecuencia de la isquemia: primero falta la sangre y después muere el tejido.",
+    "c": "La isquemia la produce la presión, así que la presión va antes; y la necrosis precede a la úlcera.",
+    "d": "La úlcera es el final del proceso, no un paso intermedio."
+   },
+   "truco": "Aprieta, falta sangre, muere, se abre."
+  },
+  {
+   "id": "t19-p002",
+   "huella": null,
+   "porque": "La lesión depende de la intensidad de la presión y de su duración. Basta una presión algo mayor que la de los capilares, mantenida, para producir isquemia.",
+   "descartes": {
+    "a": "Una presión intensa lesiona antes, pero no es la única: la baja y prolongada también.",
+    "c": "El tiempo es tan importante como la intensidad: por eso se programan los cambios posturales.",
+    "d": "El daño puede empezar en los tejidos profundos con la piel aún íntegra."
+   },
+   "truco": "Poca presión + mucho tiempo = úlcera."
+  },
+  {
+   "id": "t19-p003",
+   "huella": null,
+   "porque": "La presión aplasta los tejidos entre el hueso y la superficie de apoyo. Donde el hueso está más cerca de la piel y carga peso, el riesgo es mayor.",
+   "descartes": {
+    "a": "La grasa amortigua la presión; las prominencias de riesgo son las que tienen poca.",
+    "b": "Las muñecas y los dedos no cargan peso en la cama ni sentado.",
+    "d": "La humedad aumenta el riesgo, pero sin presión no hay lesión por presión: es una lesión por humedad."
+   },
+   "truco": "Hueso que apoya + poca almohadilla = riesgo."
+  },
+  {
+   "id": "t19-p004",
+   "huella": null,
+   "porque": "Boca arriba, el peso carga sobre el occipital, las escápulas, los codos, el sacro y los talones. El sacro es, con los talones, la localización más frecuente.",
+   "descartes": {
+    "a": "El trocánter carga en decúbito lateral.",
+    "b": "La muñeca no soporta peso en la cama.",
+    "c": "La cara anterior de las rodillas apoya en decúbito prono."
+   },
+   "truco": "Supino: todo lo que toca la cama por detrás."
+  },
+  {
+   "id": "t19-p005",
+   "huella": null,
+   "porque": "En decúbito lateral el peso va a la cara lateral del cuerpo: pabellón auricular, acromion, costillas, trocánter, cóndilos de la rodilla y maléolos.",
+   "descartes": {
+    "a": "Sacro, occipital y talones son zonas del decúbito supino.",
+    "c": "Muñecas y manos no cargan peso en ninguna postura habitual.",
+    "d": "Frente, pómulos y mamas apoyan en decúbito prono."
+   },
+   "truco": "Lateral: oreja, hombro, cadera, rodilla, tobillo."
+  },
+  {
+   "id": "t19-p006",
+   "huella": null,
+   "porque": "La escara es tejido muerto, negro o marrón, seco y adherido. Se forma por la necrosis que produce la presión mantenida.",
+   "descartes": {
+    "a": "La escara no es una costra protectora: favorece la infección y frena la cicatrización, y en general se retira.",
+    "b": "El eritema es enrojecimiento con tejido vivo, no una placa negra.",
+    "d": "El edema es acumulación de líquido, no tejido muerto."
+   },
+   "truco": "Negro, seco y duro: escara, tejido muerto."
+  },
+  {
+   "id": "t19-p007",
+   "huella": null,
+   "porque": "La escala de Norton valora el riesgo de UPP con cinco apartados, de 1 a 4 puntos cada uno: estado físico general, estado mental, actividad, movilidad e incontinencia.",
+   "descartes": {
+    "b": "Esos seis apartados son los de la escala de Braden.",
+    "c": "Son los apartados de la escala de Glasgow, que valora el nivel de conciencia.",
+    "d": "Son los apartados de la escala de Downton, que valora el riesgo de caídas."
+   },
+   "truco": "Norton: físico, mental, actividad, movilidad e incontinencia."
+  },
+  {
+   "id": "t19-p008",
+   "huella": null,
+   "porque": "La Braden va de 6 a 23 puntos y, como la Norton, puntúa más cuanto mejor está el paciente. Con 10 puntos el riesgo de UPP es alto.",
+   "descartes": {
+    "a": "En la Braden la puntuación baja indica más riesgo, no menos.",
+    "b": "Con 10 puntos se está en la franja más baja de la escala, que es la de más riesgo.",
+    "c": "La Braden valora el riesgo de UPP; el de caídas se valora con otras escalas, como la de Downton."
+   },
+   "truco": "Braden baja, riesgo alto."
+  },
+  {
+   "id": "t19-p009",
+   "huella": null,
+   "porque": "El riesgo cambia durante el ingreso (cirugía, sedación, fiebre, incontinencia). Por eso la valoración se repite de forma periódica y ante cualquier cambio.",
+   "descartes": {
+    "a": "Una valoración única no detecta los cambios del paciente durante el ingreso.",
+    "b": "La escala sirve para prevenir: si se espera a la lesión, llega tarde.",
+    "d": "Valorar solo al alta no permite prevenir nada durante el ingreso."
+   },
+   "truco": "Al ingreso, periódica y ante cambios."
+  },
+  {
+   "id": "t19-p010",
+   "huella": null,
+   "porque": "Las dos escalas comparten actividad y movilidad. La Braden añade percepción sensorial, humedad, nutrición, y roce y peligro de lesiones; la Norton tiene estado físico, estado mental e incontinencia.",
+   "descartes": {
+    "b": "La movilidad está en las dos escalas.",
+    "c": "La actividad está en las dos escalas.",
+    "d": "El estado mental es un apartado de la Norton, no de la Braden."
+   },
+   "truco": "Nutrición: solo Braden."
+  },
+  {
+   "id": "t19-p011",
+   "huella": null,
+   "porque": "La Norton suma cinco apartados de 1 a 4 puntos (de 5 a 20). Cuanto menor la suma, mayor el riesgo; se considera paciente de riesgo con 14 puntos o menos.",
+   "descartes": {
+    "a": "Por encima de 14 el riesgo es mínimo: más puntos, menos riesgo.",
+    "c": "Las puntuaciones altas indican buen estado, no riesgo.",
+    "d": "20 es la puntuación máxima: el paciente sin riesgo."
+   },
+   "truco": "Norton: 14 o menos, riesgo."
+  },
+  {
+   "id": "t19-p012",
+   "huella": null,
+   "porque": "Los factores extrínsecos vienen de fuera del paciente: presión, fricción, cizalla y humedad. La humedad por incontinencia macera la piel desde fuera.",
+   "descartes": {
+    "a": "La desnutrición es un estado del propio paciente: factor intrínseco.",
+    "b": "La edad es una característica del paciente: factor intrínseco.",
+    "c": "La sensibilidad alterada es del propio paciente: factor intrínseco."
+   },
+   "truco": "Extrínseco: de fuera hacia la piel."
+  },
+  {
+   "id": "t19-p013",
+   "huella": null,
+   "porque": "La fricción es el roce de la piel contra una superficie y daña sobre todo la capa externa. En la cizalla la piel queda sujeta y los tejidos profundos se deslizan, lo que estira y rompe los vasos.",
+   "descartes": {
+    "a": "Son dos fuerzas distintas, aunque a menudo actúan juntas.",
+    "c": "La cizalla aparece sobre todo con el cabecero elevado, cuando el cuerpo resbala hacia los pies.",
+    "d": "Es al revés: la fricción actúa en la superficie y la cizalla en profundidad."
+   },
+   "truco": "Fricción, la piel se mueve. Cizalla, la piel se queda."
+  },
+  {
+   "id": "t19-p014",
+   "huella": null,
+   "porque": "Sentado, el peso carga sobre los isquiones y el sacro. Además, sondas, mascarillas, gafas nasales o férulas pueden producir lesiones por presión en nariz, orejas o labios.",
+   "descartes": {
+    "a": "En sedestación y bajo los dispositivos clínicos también hay presión mantenida.",
+    "b": "Una úlcera previa aumenta el riesgo, pero no es necesaria.",
+    "c": "La obesidad no es condición necesaria; lo que hace falta es presión mantenida."
+   },
+   "truco": "Cama, sillón o dispositivo: donde apriete."
+  },
+  {
+   "id": "t19-p015",
+   "huella": null,
+   "porque": "La epidermis es un epitelio sin vasos que se nutre desde la dermis. Por debajo están la dermis, con vasos y nervios, y la hipodermis o tejido celular subcutáneo.",
+   "descartes": {
+    "b": "La dermis es la capa intermedia, con vasos y nervios.",
+    "c": "La hipodermis es la capa más profunda.",
+    "d": "El tejido celular subcutáneo es la hipodermis, la capa más profunda."
+   },
+   "truco": "Epi = encima."
+  },
+  {
+   "id": "t19-p016",
+   "huella": null,
+   "porque": "La hipodermis es la capa más profunda de la piel, formada sobre todo por tejido adiposo. También se llama tejido celular subcutáneo.",
+   "descartes": {
+    "a": "La dermis es la capa intermedia, de tejido conjuntivo con vasos y nervios.",
+    "b": "La epidermis es la capa externa, sin grasa ni vasos.",
+    "d": "Es tejido adiposo, no muscular, y en los manuales de TCAE se cuenta como la tercera capa de la piel."
+   },
+   "truco": "Hipo = debajo = grasa."
+  },
+  {
+   "id": "t19-p017",
+   "huella": null,
+   "porque": "La vesícula es una elevación pequeña con líquido claro en su interior. Si supera el medio centímetro, se habla de ampolla.",
+   "descartes": {
+    "a": "La pápula es una elevación sólida, sin líquido.",
+    "b": "El habón es edema de la dermis: firme, con picor y pasajero, sin una bolsa de líquido.",
+    "c": "El nódulo es sólido, más profundo y más grande."
+   },
+   "truco": "Vesícula = vejiguita de líquido."
+  },
+  {
+   "id": "t19-p018",
+   "huella": null,
+   "porque": "En el desbridamiento autolítico las enzimas del propio paciente digieren el tejido muerto. Se favorece con apósitos de cura húmeda (hidrogeles, hidrocoloides). Es lento y muy selectivo.",
+   "descartes": {
+    "b": "Eso es el desbridamiento enzimático: las enzimas se aplican desde fuera.",
+    "c": "Eso es el desbridamiento quirúrgico o cortante.",
+    "d": "La costra no desbrida: el autolítico necesita humedad."
+   },
+   "truco": "Auto = lo hace el cuerpo."
+  },
+  {
+   "id": "t19-p019",
+   "huella": null,
+   "porque": "El lecho se limpia con suero fisiológico, con presión suficiente para arrastrar los restos sin dañar el tejido. Los antisépticos son citotóxicos y no se usan de forma rutinaria.",
+   "descartes": {
+    "a": "La povidona yodada daña el tejido nuevo; solo se usa si hay indicación concreta.",
+    "c": "El agua oxigenada también es citotóxica y no se usa de rutina.",
+    "d": "El alcohol daña el lecho y es muy doloroso."
+   },
+   "truco": "Suero, sí; antisépticos, de rutina, no."
+  },
+  {
+   "id": "t19-p020",
+   "huella": null,
+   "porque": "En un ambiente húmedo controlado las células que cierran la herida migran mejor y el desbridamiento autolítico funciona. La piel de alrededor se mantiene seca para que no se macere.",
+   "descartes": {
+    "a": "La costra frena la migración de las células que cierran la herida.",
+    "b": "La escara, en general, hay que retirarla: favorece la infección y frena la cicatrización.",
+    "d": "Al arrancar la gasa pegada se lleva el tejido nuevo."
+   },
+   "truco": "Lecho húmedo, bordes secos."
+  },
+  {
+   "id": "t19-p021",
+   "huella": null,
+   "porque": "En la categoría I la piel está íntegra, pero el eritema no palidece al presionar: la microcirculación ya está dañada.",
+   "descartes": {
+    "b": "El eritema que blanquea es reactivo y reversible: avisa, pero aún no es categoría I.",
+    "c": "La ampolla con suero es una categoría II.",
+    "d": "La pérdida de la epidermis con úlcera superficial es una categoría II."
+   },
+   "truco": "No blanquea + piel íntegra = I."
+  },
+  {
+   "id": "t19-p022",
+   "huella": null,
+   "porque": "La categoría IV es la más profunda: se pierde todo el espesor de los tejidos y quedan a la vista músculo, tendón o hueso.",
+   "descartes": {
+    "a": "Solo la epidermis se afecta en las lesiones más superficiales, no en la IV.",
+    "b": "Epidermis y dermis son la categoría II.",
+    "c": "Llegar hasta el tejido subcutáneo, con la grasa visible, es la categoría III."
+   },
+   "truco": "IV = hueso."
+  },
+  {
+   "id": "t19-p023",
+   "huella": null,
+   "porque": "La categoría depende de la profundidad. Si una escara o esfacelos tapan el lecho, la profundidad no se conoce y la lesión se registra como no estadiable hasta que se retiren.",
+   "descartes": {
+    "a": "Puede ser III o IV, pero no se sabe hasta ver el lecho.",
+    "b": "La escara es tejido necrótico: la lesión es como mínimo de espesor total, no un eritema.",
+    "d": "La categoría II es una pérdida parcial de la dermis, con el lecho visible."
+   },
+   "truco": "Sin ver el fondo, sin categoría."
+  },
+  {
+   "id": "t19-p024",
+   "huella": null,
+   "porque": "El masaje sobre una zona enrojecida añade fricción y presión a tejidos que ya sufren. Lo correcto es aliviar la presión e hidratar la piel con productos adecuados.",
+   "descartes": {
+    "a": "El masaje puede romper los tejidos dañados: está desaconsejado.",
+    "c": "El alcohol reseca la piel y la hace más frágil; además se friccionaría la zona.",
+    "d": "Los roscos concentran la presión en un anillo y producen isquemia."
+   },
+   "truco": "Zona roja: se descarga, no se masajea."
+  },
+  {
+   "id": "t19-p025",
+   "huella": null,
+   "porque": "Las superficies especiales reducen y reparten la presión, pero no la eliminan. Se indican según el riesgo y siempre junto a los cambios posturales.",
+   "descartes": {
+    "a": "Reducir la presión no la elimina: los cambios posturales siguen siendo necesarios.",
+    "b": "Se indican para prevenir en pacientes de riesgo, no solo para tratar.",
+    "c": "Los flotadores están desaconsejados: producen isquemia alrededor del anillo."
+   },
+   "truco": "El colchón ayuda; mover al paciente no se negocia."
+  },
+  {
+   "id": "t19-p026",
+   "huella": null,
+   "porque": "La frecuencia se individualiza según el riesgo y la superficie. Como pauta general en encamados se cambia la postura cada 2-3 horas, siguiendo una rotación programada.",
+   "descartes": {
+    "b": "Un turno dura 7 u 8 horas: demasiado tiempo sobre las mismas prominencias.",
+    "c": "Un día entero sobre la misma zona produce lesiones.",
+    "d": "Los pacientes de riesgo muchas veces no notan la presión o no pueden pedirlo: se programa."
+   },
+   "truco": "En la cama, cada 2-3 horas."
+  },
+  {
+   "id": "t19-p027",
+   "huella": null,
+   "porque": "A 30º, con almohadas en la espalda y entre las piernas, el peso no cae ni sobre el sacro ni sobre el trocánter.",
+   "descartes": {
+    "a": "A 90º todo el peso de la cadera cae sobre el trocánter.",
+    "b": "Con el cabecero alto el paciente resbala y aumenta la cizalla; no debe pasar de 30º salvo indicación.",
+    "d": "Los talones deben quedar libres de presión, con la almohada bajo la pantorrilla."
+   },
+   "truco": "Lateral a 30º, no a 90º."
+  },
+  {
+   "id": "t19-p028",
+   "huella": null,
+   "porque": "Al levantar al paciente con una entremetida o sábana travesera se evitan la fricción y la cizalla que produce arrastrarlo.",
+   "descartes": {
+    "a": "Arrastrarlo produce fricción y cizalla; tirar de las axilas además puede lesionar los hombros.",
+    "c": "Con el cabecero más alto resbalará más: aumenta la cizalla.",
+    "d": "Mientras está mal colocado sigue soportando cizalla: se recoloca en el momento."
+   },
+   "truco": "Levantar, nunca arrastrar."
+  }
+ ]
+}

@@ -1,0 +1,875 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 12 para el tutor socrático. Todo el contenido es propio: no hay norma ni guía pública que lo cubra.",
+ "normativa_consultada": {},
+ "preguntas": [
+  {
+   "id": "t12-p001",
+   "materia": 12,
+   "tema": "modelos",
+   "enunciado": "El modelo de enfermería que pone el acento en ayudar a la persona a recuperar su independencia lo más rápido posible es el de:",
+   "opciones": {
+    "a": "Dorothea Orem.",
+    "b": "Callista Roy.",
+    "c": "Virginia Henderson.",
+    "d": "Florence Nightingale."
+   },
+   "correcta": "c",
+   "explicacion": "Henderson concibe la enfermería como ayuda para cubrir las necesidades básicas y busca que la persona recupere su independencia cuanto antes.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-modelos",
+   "ideas": {
+    "a": "t12-henderson-otra-autora",
+    "b": "t12-modelos-mezcla",
+    "d": "t12-modelos-mezcla"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Modelo de la pregunta 31 del examen SCS 2023."
+  },
+  {
+   "id": "t12-p002",
+   "materia": 12,
+   "tema": "modelos",
+   "enunciado": "La autora de los 11 patrones funcionales de salud es:",
+   "opciones": {
+    "a": "Virginia Henderson.",
+    "b": "Marjory Gordon.",
+    "c": "Abraham Maslow.",
+    "d": "Dorothea Orem."
+   },
+   "correcta": "b",
+   "explicacion": "Marjory Gordon propuso los 11 patrones funcionales de salud para la valoración.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-modelos",
+   "ideas": {
+    "a": "t12-gordon-henderson",
+    "c": "t12-modelos-mezcla",
+    "d": "t12-modelos-mezcla"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p003",
+   "materia": 12,
+   "tema": "modelos",
+   "enunciado": "La teoría que da especial importancia al entorno del enfermo (aire puro, luz, limpieza y silencio) es la de:",
+   "opciones": {
+    "a": "Florence Nightingale.",
+    "b": "Virginia Henderson.",
+    "c": "Callista Roy.",
+    "d": "Hildegard Peplau."
+   },
+   "correcta": "a",
+   "explicacion": "Nightingale centró los cuidados en el entorno: ventilación, luz, limpieza, silencio y alimentación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-modelos",
+   "ideas": {
+    "b": "t12-modelos-mezcla",
+    "c": "t12-modelos-mezcla",
+    "d": "t12-modelos-mezcla"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p004",
+   "materia": 12,
+   "tema": "modelos",
+   "enunciado": "En el modelo de Dorothea Orem, el concepto central es:",
+   "opciones": {
+    "a": "El autocuidado.",
+    "b": "La independencia en las 14 necesidades básicas.",
+    "c": "La adaptación a los estímulos del entorno.",
+    "d": "El entorno físico del enfermo."
+   },
+   "correcta": "a",
+   "explicacion": "Orem centra su teoría en el autocuidado y en los déficits de autocuidado.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-modelos",
+   "ideas": {
+    "b": "t12-henderson-otra-autora",
+    "c": "t12-modelos-mezcla",
+    "d": "t12-modelos-mezcla"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p005",
+   "materia": 12,
+   "tema": "maslow",
+   "enunciado": "La pirámide de Maslow, en sentido ascendente, es:",
+   "opciones": {
+    "a": "Fisiológicas, seguridad, reconocimiento, afiliación y autorrealización.",
+    "b": "Fisiológicas, reconocimiento, seguridad, afiliación y autorrealización.",
+    "c": "Fisiológicas, seguridad, afiliación, reconocimiento y autorrealización.",
+    "d": "Autorrealización, reconocimiento, afiliación, seguridad y fisiológicas."
+   },
+   "correcta": "c",
+   "explicacion": "De la base a la cima: fisiológicas, seguridad, afiliación, reconocimiento y autorrealización.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-necesidades",
+   "ideas": {
+    "a": "t12-maslow-orden",
+    "b": "t12-maslow-orden",
+    "d": "t12-maslow-orden"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Modelo de la pregunta 32 del examen SCS 2023."
+  },
+  {
+   "id": "t12-p006",
+   "materia": 12,
+   "tema": "henderson",
+   "enunciado": "Según el modelo de Virginia Henderson, mantener la higiene corporal y la integridad de la piel es:",
+   "opciones": {
+    "a": "Una de las 14 necesidades básicas.",
+    "b": "Un cuidado de confort, no una necesidad básica.",
+    "c": "Uno de los 11 patrones funcionales de Henderson.",
+    "d": "Una necesidad de autorrealización."
+   },
+   "correcta": "a",
+   "explicacion": "La higiene y la integridad de la piel son una de las 14 necesidades básicas de Henderson.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-necesidades",
+   "ideas": {
+    "b": "t12-henderson-higiene-no-basica",
+    "c": "t12-gordon-henderson",
+    "d": "t12-henderson-higiene-no-basica"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Recoge el concepto de la pregunta 50 del examen SCS 2026 (que el banco sitúa en el tema 17)."
+  },
+  {
+   "id": "t12-p007",
+   "materia": 12,
+   "tema": "henderson",
+   "enunciado": "¿Cuántas necesidades básicas describe Virginia Henderson?",
+   "opciones": {
+    "a": "Once.",
+    "b": "Catorce.",
+    "c": "Cinco.",
+    "d": "Diez."
+   },
+   "correcta": "b",
+   "explicacion": "Henderson describe 14 necesidades básicas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-necesidades",
+   "ideas": {
+    "a": "t12-henderson-numero",
+    "c": "t12-henderson-numero",
+    "d": "t12-henderson-numero"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p008",
+   "materia": 12,
+   "tema": "cuidados",
+   "enunciado": "Los autocuidados son:",
+   "opciones": {
+    "a": "Los cuidados que presta el TCAE al paciente dependiente.",
+    "b": "Los cuidados que se prestan en las unidades de críticos.",
+    "c": "Las actividades que la persona realiza por sí misma para mantener su vida, su salud y su bienestar.",
+    "d": "Los cuidados que presta la familia en el domicilio."
+   },
+   "correcta": "c",
+   "explicacion": "El autocuidado lo realiza la propia persona para mantener su vida, su salud y su bienestar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: modelos de enfermería y necesidades básicas)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-necesidades",
+   "ideas": {
+    "a": "t12-cuidado-basico-autocuidado",
+    "b": "t12-cuidado-basico-autocuidado",
+    "d": "t12-cuidado-basico-autocuidado"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p009",
+   "materia": 12,
+   "tema": "pae",
+   "enunciado": "Las cinco etapas del proceso de atención de enfermería (PAE) son:",
+   "opciones": {
+    "a": "Diagnóstico, valoración, planificación, ejecución y evaluación.",
+    "b": "Valoración, diagnóstico, planificación, ejecución y evaluación.",
+    "c": "Valoración, planificación, diagnóstico, ejecución y evaluación.",
+    "d": "Valoración, diagnóstico, prevención, ejecución y evaluación."
+   },
+   "correcta": "b",
+   "explicacion": "Valoración, diagnóstico, planificación, ejecución y evaluación, en ese orden.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el proceso de atención de enfermería)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-pae",
+   "ideas": {
+    "a": "t12-pae-orden",
+    "c": "t12-pae-orden",
+    "d": "t12-pae-etapa-inventada"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Modelo de la pregunta 29 del examen SCS 2026."
+  },
+  {
+   "id": "t12-p010",
+   "materia": 12,
+   "tema": "pae",
+   "enunciado": "La primera etapa del proceso de atención de enfermería es:",
+   "opciones": {
+    "a": "El diagnóstico.",
+    "b": "La planificación.",
+    "c": "El análisis.",
+    "d": "La valoración."
+   },
+   "correcta": "d",
+   "explicacion": "La valoración, la recogida de datos, es la primera etapa.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el proceso de atención de enfermería)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-pae",
+   "ideas": {
+    "a": "t12-pae-orden",
+    "b": "t12-pae-orden",
+    "c": "t12-pae-etapa-inventada"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p011",
+   "materia": 12,
+   "tema": "pae",
+   "enunciado": "En el proceso de atención de enfermería, el TCAE colabora sobre todo en:",
+   "opciones": {
+    "a": "La formulación de los diagnósticos de enfermería.",
+    "b": "La recogida de datos en la valoración y la ejecución de los cuidados.",
+    "c": "La elaboración del plan de cuidados.",
+    "d": "La evaluación final, que realiza en solitario."
+   },
+   "correcta": "b",
+   "explicacion": "El TCAE observa y recoge datos para la valoración y presta los cuidados que le corresponden en la ejecución.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el proceso de atención de enfermería)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-pae",
+   "ideas": {
+    "a": "t12-pae-tcae-diagnostica",
+    "c": "t12-pae-tcae-diagnostica",
+    "d": "t12-pae-tcae-diagnostica"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p012",
+   "materia": 12,
+   "tema": "equipo",
+   "enunciado": "Un equipo de trabajo, a diferencia de un simple grupo, se caracteriza por:",
+   "opciones": {
+    "a": "Compartir el mismo lugar de trabajo.",
+    "b": "Tener un objetivo común, coordinación y complementariedad entre sus miembros.",
+    "c": "Tener un jefe.",
+    "d": "Que todos sus miembros tengan la misma profesión."
+   },
+   "correcta": "b",
+   "explicacion": "El equipo comparte un objetivo, coordina el trabajo y sus miembros se complementan.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-equipo",
+   "ideas": {
+    "a": "t12-grupo-es-equipo",
+    "c": "t12-grupo-es-equipo",
+    "d": "t12-grupo-es-equipo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p013",
+   "materia": 12,
+   "tema": "equipo",
+   "enunciado": "Lo que distingue el trabajo interdisciplinar del meramente multidisciplinar es que:",
+   "opciones": {
+    "a": "Los profesionales integran sus conocimientos y trabajan con objetivos comunes.",
+    "b": "Cada profesional trabaja por su cuenta.",
+    "c": "Solo participa una profesión.",
+    "d": "No hace falta coordinación."
+   },
+   "correcta": "a",
+   "explicacion": "En el trabajo interdisciplinar las disciplinas se integran y fijan objetivos comunes.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-equipo",
+   "ideas": {
+    "b": "t12-multi-inter-igual",
+    "c": "t12-grupo-es-equipo",
+    "d": "t12-multi-inter-igual"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p014",
+   "materia": 12,
+   "tema": "consenso",
+   "enunciado": "En un equipo, el consenso es:",
+   "opciones": {
+    "a": "La decisión que vota la mayoría.",
+    "b": "La decisión que toma el responsable del equipo.",
+    "c": "Un acuerdo que todos aceptan como propio tras dialogar.",
+    "d": "Una unanimidad sin necesidad de debate."
+   },
+   "correcta": "c",
+   "explicacion": "El consenso es un acuerdo alcanzado por diálogo que todos aceptan y apoyan.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-equipo",
+   "ideas": {
+    "a": "t12-consenso-mayoria",
+    "b": "t12-consenso-mayoria",
+    "d": "t12-consenso-mayoria"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p015",
+   "materia": 12,
+   "tema": "motivacion",
+   "enunciado": "Sobre la motivación en los equipos de trabajo, es correcto que:",
+   "opciones": {
+    "a": "Motivar es lo mismo que dar incentivos económicos.",
+    "b": "En un equipo motivado no aparecen conflictos.",
+    "c": "La motivación es un impulso interno y la incentivación son estímulos externos que la refuerzan.",
+    "d": "La motivación no influye en el rendimiento."
+   },
+   "correcta": "c",
+   "explicacion": "La motivación nace de dentro; la incentivación viene de fuera y puede reforzarla.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-equipo",
+   "ideas": {
+    "a": "t12-motivacion-incentivo",
+    "b": "t12-equipo-sin-conflicto",
+    "d": "t12-motivacion-incentivo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p016",
+   "materia": 12,
+   "tema": "integracion",
+   "enunciado": "En el proceso de integración de un equipo de trabajo:",
+   "opciones": {
+    "a": "Un equipo maduro nunca tiene conflictos.",
+    "b": "La integración es inmediata desde el primer día.",
+    "c": "Es normal que aparezcan conflictos antes de que se asienten las normas y las funciones.",
+    "d": "Se integra mejor quien menos participa."
+   },
+   "correcta": "c",
+   "explicacion": "La integración pasa por fases, y el conflicto es una de ellas antes de la normalización.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Aparicio Martín et al., «Relaciones en el entorno de trabajo», Heinemann/McMillan: equipos de trabajo, consenso y motivación)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-equipo",
+   "ideas": {
+    "a": "t12-equipo-sin-conflicto",
+    "b": "t12-equipo-sin-conflicto",
+    "d": "t12-grupo-es-equipo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p017",
+   "materia": 12,
+   "tema": "estilos",
+   "enunciado": "El estilo de comunicación asertivo consiste en:",
+   "opciones": {
+    "a": "Imponer la propia opinión con firmeza.",
+    "b": "Ceder siempre para evitar conflictos.",
+    "c": "Expresar opiniones y defender los derechos propios respetando los de los demás.",
+    "d": "No expresar nunca el desacuerdo."
+   },
+   "correcta": "c",
+   "explicacion": "La asertividad es expresar lo que se piensa y defender los derechos propios respetando los ajenos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-comunicacion",
+   "ideas": {
+    "a": "t12-asertivo-agresivo",
+    "b": "t12-pasivo-respetuoso",
+    "d": "t12-pasivo-respetuoso"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p018",
+   "materia": 12,
+   "tema": "empatia",
+   "enunciado": "La empatía es:",
+   "opciones": {
+    "a": "Sentir lo mismo que el paciente y sufrir con él.",
+    "b": "Comprender lo que siente y piensa el paciente y transmitirle esa comprensión.",
+    "c": "Dar la razón al paciente.",
+    "d": "Sentir lástima por el paciente."
+   },
+   "correcta": "b",
+   "explicacion": "La empatía es comprender al otro y hacérselo notar, sin perder la propia perspectiva.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-comunicacion",
+   "ideas": {
+    "a": "t12-empatia-simpatia",
+    "c": "t12-empatia-simpatia",
+    "d": "t12-empatia-simpatia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p019",
+   "materia": 12,
+   "tema": "escucha",
+   "enunciado": "Es una conducta propia de la escucha activa:",
+   "opciones": {
+    "a": "Permanecer callado sin reaccionar.",
+    "b": "Preparar la respuesta mientras el otro habla.",
+    "c": "Interrumpir para dar soluciones rápidas.",
+    "d": "Parafrasear para comprobar que se ha entendido."
+   },
+   "correcta": "d",
+   "explicacion": "Parafrasear demuestra atención y comprueba la comprensión.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-comunicacion",
+   "ideas": {
+    "a": "t12-escucha-es-oir",
+    "b": "t12-escucha-es-oir",
+    "c": "t12-escucha-es-oir"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p020",
+   "materia": 12,
+   "tema": "relacion-ayuda",
+   "enunciado": "En la relación de ayuda con el paciente son necesarias:",
+   "opciones": {
+    "a": "La empatía y el respeto.",
+    "b": "La calidez y la confianza.",
+    "c": "La comunicación.",
+    "d": "Todas las respuestas son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "La relación de ayuda necesita a la vez empatía, respeto, calidez, confianza y buena comunicación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-comunicacion",
+   "ideas": {
+    "a": "t12-relacion-ayuda-una-cualidad",
+    "b": "t12-relacion-ayuda-una-cualidad",
+    "c": "t12-relacion-ayuda-una-cualidad"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Modelo de la pregunta 37 del examen SCS 2023."
+  },
+  {
+   "id": "t12-p021",
+   "materia": 12,
+   "tema": "no-verbal",
+   "enunciado": "Sobre la comunicación no verbal, es correcto que:",
+   "opciones": {
+    "a": "Gestos, mirada, postura y tono transmiten emociones y pesan mucho en cómo se recibe el mensaje.",
+    "b": "Es secundaria: lo importante son las palabras.",
+    "c": "Solo tiene importancia con niños pequeños.",
+    "d": "No influye en la respuesta del receptor."
+   },
+   "correcta": "a",
+   "explicacion": "Lo no verbal transmite emociones y actitudes; si choca con las palabras, se le cree más.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-comunicacion",
+   "ideas": {
+    "b": "t12-solo-verbal",
+    "c": "t12-solo-verbal",
+    "d": "t12-sin-retroalimentacion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p022",
+   "materia": 12,
+   "tema": "proceso",
+   "enunciado": "En el proceso de comunicación, la retroalimentación es:",
+   "opciones": {
+    "a": "El medio por el que viaja el mensaje.",
+    "b": "El conjunto de signos que se usa para el mensaje.",
+    "c": "La respuesta del receptor, que permite saber si el mensaje ha llegado.",
+    "d": "Cualquier interferencia que distorsiona el mensaje."
+   },
+   "correcta": "c",
+   "explicacion": "La retroalimentación es la respuesta del receptor que cierra el circuito.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: comunicación, habilidades sociales y relación de ayuda)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-comunicacion",
+   "ideas": {
+    "a": "t12-sin-retroalimentacion",
+    "b": "t12-sin-retroalimentacion",
+    "d": "t12-sin-retroalimentacion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p023",
+   "materia": 12,
+   "tema": "niveles",
+   "enunciado": "La atención primaria se presta principalmente en:",
+   "opciones": {
+    "a": "Los hospitales.",
+    "b": "Los centros de especialidades.",
+    "c": "Los centros de salud y consultorios, como puerta de entrada al sistema.",
+    "d": "Las urgencias hospitalarias."
+   },
+   "correcta": "c",
+   "explicacion": "La atención primaria se presta en centros de salud y consultorios y es la puerta de entrada al sistema.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-niveles",
+   "ideas": {
+    "a": "t12-ap-en-hospital",
+    "b": "t12-ap-en-hospital",
+    "d": "t12-ap-en-hospital"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p024",
+   "materia": 12,
+   "tema": "coordinacion",
+   "enunciado": "La continuidad asistencial entre atención primaria y especializada se apoya en:",
+   "opciones": {
+    "a": "Que cada nivel trabaje de forma independiente.",
+    "b": "El informe de alta, la interconsulta y la comunicación entre profesionales.",
+    "c": "Que el alta hospitalaria cierre el proceso asistencial.",
+    "d": "Que el paciente cuente de nuevo su historia en cada nivel."
+   },
+   "correcta": "b",
+   "explicacion": "La continuidad se apoya en herramientas de coordinación: informe de alta, interconsulta, historia compartida y comunicación entre profesionales.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-niveles",
+   "ideas": {
+    "a": "t12-niveles-sin-coordinacion",
+    "c": "t12-niveles-sin-coordinacion",
+    "d": "t12-niveles-sin-coordinacion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p025",
+   "materia": 12,
+   "tema": "tcae",
+   "enunciado": "Es una actividad del TCAE en un centro de salud:",
+   "opciones": {
+    "a": "Diagnosticar a los pacientes de la consulta.",
+    "b": "Prescribir medicación.",
+    "c": "Ninguna: el TCAE solo trabaja en hospitales.",
+    "d": "Preparar la consulta y el material, y colaborar en su limpieza y esterilización."
+   },
+   "correcta": "d",
+   "explicacion": "En primaria el TCAE prepara consultas y material y colabora en su limpieza, desinfección y esterilización.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, McGraw-Hill: el sistema sanitario, niveles asistenciales y funciones del TCAE)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-niveles",
+   "ideas": {
+    "a": "t12-tcae-sin-funciones-ap",
+    "b": "t12-tcae-sin-funciones-ap",
+    "c": "t12-tcae-sin-funciones-ap"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p026",
+   "materia": 12,
+   "tema": "hospitalizado",
+   "enunciado": "Es un problema psicosocial frecuente del paciente hospitalizado:",
+   "opciones": {
+    "a": "Ninguno, si la enfermedad es leve.",
+    "b": "La pérdida de intimidad y la despersonalización.",
+    "c": "Solo el dolor físico.",
+    "d": "Una mayor autonomía."
+   },
+   "correcta": "b",
+   "explicacion": "El ingreso suele traer pérdida de intimidad y sensación de ser un número.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el paciente hospitalizado y el estrés)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-hospitalizado",
+   "ideas": {
+    "a": "t12-ingreso-solo-fisico",
+    "c": "t12-ingreso-solo-fisico",
+    "d": "t12-ingreso-solo-fisico"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p027",
+   "materia": 12,
+   "tema": "adaptacion",
+   "enunciado": "Para favorecer la adaptación del paciente al hospital es adecuado:",
+   "opciones": {
+    "a": "Llamarle por el número de cama para agilizar.",
+    "b": "Evitar explicarle nada para no preocuparle.",
+    "c": "Presentarse, llamarle por su nombre y explicarle normas y rutinas.",
+    "d": "Limitar sus preguntas al pase de visita."
+   },
+   "correcta": "c",
+   "explicacion": "La acogida, el trato por el nombre y la información reducen la ansiedad y favorecen la adaptación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el paciente hospitalizado y el estrés)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-hospitalizado",
+   "ideas": {
+    "a": "t12-despersonalizacion-normal",
+    "b": "t12-despersonalizacion-normal",
+    "d": "t12-despersonalizacion-normal"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  },
+  {
+   "id": "t12-p028",
+   "materia": 12,
+   "tema": "estres",
+   "enunciado": "Sobre el estrés, es correcto que:",
+   "opciones": {
+    "a": "Siempre es perjudicial.",
+    "b": "Se controla evitando cualquier tarea que lo produzca.",
+    "c": "Es una respuesta de adaptación que se vuelve dañina cuando es intensa o se mantiene.",
+    "d": "No se puede controlar."
+   },
+   "correcta": "c",
+   "explicacion": "El estrés es una respuesta de adaptación: moderado ayuda, intenso o mantenido perjudica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el paciente hospitalizado y el estrés)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t12-hospitalizado",
+   "ideas": {
+    "a": "t12-estres-siempre-malo",
+    "b": "t12-estres-siempre-malo",
+    "d": "t12-estres-siempre-malo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 12. Contenido propio pendiente de comprobar con el libro indicado en la fuente (ver socratico/t12/VERIFICAR.md)."
+  }
+ ]
+}

@@ -1,0 +1,400 @@
+{
+ "lecciones": [
+  {
+   "id": "t30-p001",
+   "huella": null,
+   "porque": "Los caracteres sexuales primarios son las gónadas, ovarios y testículos, que producen gametos y hormonas sexuales.",
+   "descartes": {
+    "a": "Son glándula y conducto accesorios: acompañan a la gónada, no son el carácter primario.",
+    "b": "Son caracteres secundarios: aparecen en la pubertad por las hormonas sexuales.",
+    "c": "Es un carácter secundario, efecto de los estrógenos en la pubertad."
+   },
+   "truco": "Primario = gónada."
+  },
+  {
+   "id": "t30-p002",
+   "huella": null,
+   "porque": "El útero tiene forma de pera invertida, con el fondo arriba y el cuello abajo. Los ovarios tienen forma de almendra; la vagina es interna y la vulva, externa.",
+   "descartes": {
+    "a": "La forma de pera es la del útero; los ovarios tienen forma de almendra.",
+    "b": "La vulva es el conjunto de genitales externos.",
+    "d": "La vagina es interna; lo externo es la vulva."
+   },
+   "truco": "Pera, útero; almendra, ovario; vulva, a la vista."
+  },
+  {
+   "id": "t30-p003",
+   "huella": null,
+   "porque": "El óvulo, recogido por la trompa, se une al espermatozoide en su tercio externo (ampolla). Después el cigoto baja al útero y se implanta en el endometrio.",
+   "descartes": {
+    "a": "Al útero llega el embrión ya formado, para implantarse.",
+    "c": "En el endometrio se implanta el embrión, días después de la fecundación.",
+    "d": "El cuello es el paso de los espermatozoides; el encuentro con el óvulo es en la trompa."
+   },
+   "truco": "Trompa para encontrarse; útero para quedarse."
+  },
+  {
+   "id": "t30-p004",
+   "huella": null,
+   "porque": "La criptorquidia es un testículo que no ha bajado al escroto: «cripto» es oculto y «orqui», testículo.",
+   "descartes": {
+    "b": "Eso es la hipertrofia prostática.",
+    "c": "Eso es la orquitis.",
+    "d": "Eso es la epididimitis."
+   },
+   "truco": "Cripto = escondido; orqui = testículo."
+  },
+  {
+   "id": "t30-p005",
+   "huella": null,
+   "porque": "El parto es a término entre las semanas 37 y 42. Antes de la 37 es pretérmino y desde la 42, postérmino.",
+   "descartes": {
+    "a": "Antes de la 37 el parto es pretérmino.",
+    "b": "La semana 36 es pretérmino y el término llega hasta la 42.",
+    "c": "Antes de la 37 es pretérmino, y el término no acaba en la 40."
+   },
+   "truco": "La 37 abre la puerta y la 42 la cierra."
+  },
+  {
+   "id": "t30-p006",
+   "huella": null,
+   "porque": "El test de O'Sullivan da a la gestante 50 g de glucosa y mide su glucemia a la hora: es el cribado de diabetes gestacional, entre las semanas 24 y 28.",
+   "descartes": {
+    "a": "No es una prueba de imagen: se mide la glucemia de la madre.",
+    "b": "No se analiza sangre del feto, sino la glucemia materna.",
+    "d": "El líquido amniótico se valora por ecografía; el O'Sullivan es una prueba de azúcar."
+   },
+   "truco": "O'Sullivan: azúcar de la madre."
+  },
+  {
+   "id": "t30-p007",
+   "huella": null,
+   "porque": "La gestante debe comer mejor, no más: dieta variada y equilibrada, repartida en varias tomas, que además alivia náuseas y ardor.",
+   "descartes": {
+    "a": "Las necesidades aumentan de forma moderada, no al doble.",
+    "c": "No hay cantidad segura de alcohol en el embarazo: alcohol cero.",
+    "d": "Boca arriba el útero comprime la vena cava; se aconseja el decúbito lateral izquierdo."
+   },
+   "truco": "No por dos: para dos, y mejor."
+  },
+  {
+   "id": "t30-p008",
+   "huella": null,
+   "porque": "El puerperio va desde la salida de la placenta hasta que el aparato genital vuelve a su estado previo: de 6 a 8 semanas, la cuarentena.",
+   "descartes": {
+    "b": "Se queda corto: la cuarentena ya son unas 6 semanas.",
+    "c": "Los loquios rojos duran pocos días, pero el útero tarda semanas en recuperarse.",
+    "d": "La lactancia puede durar años; el puerperio acaba cuando el útero vuelve a su estado previo."
+   },
+   "truco": "Cuarentena: 40 días, 6 semanas, hasta 8."
+  },
+  {
+   "id": "t30-p009",
+   "huella": null,
+   "porque": "El parto tiene tres fases: dilatación, expulsivo y alumbramiento. En el alumbramiento salen la placenta y las membranas.",
+   "descartes": {
+    "a": "Eso es el expulsivo.",
+    "b": "Eso es la dilatación, la primera fase.",
+    "c": "No es un momento del bebé, sino la tercera fase del parto."
+   },
+   "truco": "Abrir, salir, despegar."
+  },
+  {
+   "id": "t30-p010",
+   "huella": null,
+   "porque": "Los loquios salen de la zona donde estaba la placenta mientras cicatriza: primero rojos, luego serosos y al final blancos.",
+   "descartes": {
+    "a": "Son normales; lo anormal es que huelan mal o vuelvan a ser rojos y abundantes.",
+    "b": "Es al revés: de rojos a blancos según cicatriza el útero.",
+    "d": "Duran buena parte del puerperio, varias semanas."
+   },
+   "truco": "Rojo, rosa, blanco."
+  },
+  {
+   "id": "t30-p011",
+   "huella": null,
+   "porque": "El preservativo es un método de barrera: evita el embarazo y el contacto con secreciones y mucosas, así que protege también de las ITS.",
+   "descartes": {
+    "a": "Es un método hormonal: no hace de barrera.",
+    "c": "Actúa dentro del útero y no impide el contacto de las mucosas.",
+    "d": "Puede frenar la ovulación en unas condiciones concretas, pero no protege de las ITS."
+   },
+   "truco": "Contra las ITS, solo barrera."
+  },
+  {
+   "id": "t30-p012",
+   "huella": null,
+   "porque": "La lactancia solo sirve como método con tres condiciones: exclusiva o casi, sin regla y antes de los 6 meses.",
+   "descartes": {
+    "b": "Solo frena la ovulación si se cumplen las tres condiciones.",
+    "c": "Se ovula antes de la primera regla, y con pocas tomas la ovulación vuelve.",
+    "d": "Ningún método que no sea de barrera protege de las ITS."
+   },
+   "truco": "Exclusiva, sin regla, menos de 6 meses."
+  },
+  {
+   "id": "t30-p013",
+   "huella": null,
+   "porque": "La anticoncepción de urgencia es para un fallo puntual y pierde eficacia con las horas: hay que tomarla cuanto antes.",
+   "descartes": {
+    "a": "Es para situaciones puntuales y es menos eficaz que un método regular.",
+    "b": "No protege de las ITS.",
+    "c": "Su eficacia baja con las horas."
+   },
+   "truco": "Urgencia es excepción, no costumbre."
+  },
+  {
+   "id": "t30-p014",
+   "huella": null,
+   "porque": "El periodo neonatal son los primeros 28 días de vida; su primera semana es el neonatal precoz.",
+   "descartes": {
+    "a": "Esa es solo la primera semana, el periodo neonatal precoz.",
+    "b": "Se queda corto: son cuatro semanas.",
+    "d": "La cuarentena es el puerperio de la madre."
+   },
+   "truco": "Neonato: cuatro semanas."
+  },
+  {
+   "id": "t30-p015",
+   "huella": null,
+   "porque": "El Apgar valora al minuto y a los cinco minutos la adaptación del recién nacido: frecuencia cardíaca, respiración, tono, reflejos y color, de 0 a 2 puntos cada uno.",
+   "descartes": {
+    "a": "Eso es la antropometría.",
+    "c": "Son análisis de sangre; el Apgar es una valoración clínica.",
+    "d": "La audición tiene su propio cribado, más tarde."
+   },
+   "truco": "Corazón, respiración, tono, reflejos y color."
+  },
+  {
+   "id": "t30-p016",
+   "huella": null,
+   "porque": "Al nacer, los pulmones, los riñones y el hígado asumen lo que hacía la placenta, y la circulación fetal pasa a pulmonar.",
+   "descartes": {
+    "b": "La circulación también cambia: se cierran el foramen oval y el conducto arterioso.",
+    "c": "Al pinzar el cordón, la placenta deja de funcionar para el bebé.",
+    "d": "Al revés: se cierra."
+   },
+   "truco": "El bebé hace solo lo que hacía la placenta."
+  },
+  {
+   "id": "t30-p017",
+   "huella": null,
+   "porque": "El piel con piel mantiene la temperatura, favorece la primera toma y el vínculo; lo demás se hace después, salvo identificar al bebé.",
+   "descartes": {
+    "a": "Pesar y medir pueden esperar; primero, piel con piel.",
+    "b": "No hace falta bañarlo ni quitar la vérnix, que protege la piel.",
+    "c": "El piel con piel mantiene la temperatura del bebé sano; la incubadora tiene otras indicaciones."
+   },
+   "truco": "Primero piel con piel; lo demás, después."
+  },
+  {
+   "id": "t30-p018",
+   "huella": null,
+   "porque": "El recién nacido tiene una frecuencia cardíaca alta. Las plantillas del SCS dieron «100/160» en 2024 y «120/160» en 2026; las dos acaban en 160 y dejan fuera los rangos del adulto.",
+   "descartes": {
+    "a": "Es una frecuencia muy baja: en el recién nacido sería bradicardia.",
+    "b": "Es el rango del adulto.",
+    "d": "Se queda corto: el techo es de unos 160."
+   },
+   "truco": "Techo, 160; por debajo de 100, bradicardia."
+  },
+  {
+   "id": "t30-p019",
+   "huella": null,
+   "porque": "En el recién nacido, una frecuencia por debajo de 100 es bradicardia: el TCAE la comunica enseguida.",
+   "descartes": {
+    "a": "Lo normal del adulto es bajo para un recién nacido.",
+    "c": "Es al revés: para un recién nacido es baja.",
+    "d": "Cuanto más pequeño, más rápida es la frecuencia cardíaca."
+   },
+   "truco": "Recién nacido por debajo de 100: aviso."
+  },
+  {
+   "id": "t30-p020",
+   "huella": null,
+   "porque": "Se ausculta el latido en la punta del corazón durante un minuto completo, porque el pulso periférico es difícil de palpar y el ritmo es muy rápido.",
+   "descartes": {
+    "b": "El pulso radial casi no se palpa y multiplicar aumenta el error.",
+    "c": "En el recién nacido se ausculta el latido apical.",
+    "d": "Con un ritmo tan rápido se cuenta el minuto entero."
+   },
+   "truco": "Fonendo en el pecho y un minuto entero."
+  },
+  {
+   "id": "t30-p021",
+   "huella": null,
+   "porque": "La antropometría mide el tamaño del cuerpo: peso, longitud y perímetro craneal (y a veces el torácico).",
+   "descartes": {
+    "a": "La frecuencia cardíaca es una constante vital y la coloración, un dato de la exploración.",
+    "b": "La oxigenación no se mide con báscula ni cinta.",
+    "c": "La temperatura es una constante y el Apgar valora la adaptación."
+   },
+   "truco": "Antropometría: báscula y cinta."
+  },
+  {
+   "id": "t30-p022",
+   "huella": null,
+   "porque": "El percentil sitúa una medida dentro de la población de la misma edad y sexo: en el 25, una cuarta parte pesa menos y tres cuartas partes, más.",
+   "descartes": {
+    "a": "El percentil es un puesto, no un porcentaje del peso ideal.",
+    "b": "No mide cuánto le falta: dice cuántos quedan por debajo.",
+    "d": "Los percentiles son estadística descriptiva y se usan en las curvas de crecimiento tras nacer."
+   },
+   "truco": "Percentil 25: tiene 25 por detrás en una fila de 100."
+  },
+  {
+   "id": "t30-p023",
+   "huella": null,
+   "porque": "El primer peso y la talla se toman tras el nacimiento, en la sala de partos; después se pesa una vez al día, a la misma hora, desnudo y en la misma báscula.",
+   "descartes": {
+    "a": "Se pesa a diario mientras está ingresado.",
+    "c": "Es un control protocolizado: a diario y en las mismas condiciones.",
+    "d": "Una pérdida de hasta un 10 % es fisiológica y no obliga a suplementar."
+   },
+   "truco": "Peso diario y siempre igual."
+  },
+  {
+   "id": "t30-p024",
+   "huella": null,
+   "porque": "La vérnix caseosa es una capa blanquecina de grasa y células de descamación que protege la piel del recién nacido.",
+   "descartes": {
+    "b": "El lanugo es vello fino.",
+    "c": "Son quistes blancos del paladar.",
+    "d": "Son puntitos blancos de la nariz y la barbilla."
+   },
+   "truco": "Vérnix, queso; lanugo, lana."
+  },
+  {
+   "id": "t30-p025",
+   "huella": null,
+   "porque": "El meconio se forma en el intestino fetal con líquido amniótico, células, moco y bilis: por eso es verde oscuro y pegajoso.",
+   "descartes": {
+    "a": "Las amarillas llegan después, con la leche.",
+    "b": "El meconio se forma en el útero, antes de cualquier toma.",
+    "c": "Las de transición van después del meconio."
+   },
+   "truco": "Meconio: negro, pegajoso y el primero."
+  },
+  {
+   "id": "t30-p026",
+   "huella": null,
+   "porque": "Las fontanelas son espacios no óseos, de tejido fibroso y elástico, que permiten moldear la cabeza en el parto y el crecimiento del cerebro.",
+   "descartes": {
+    "a": "Están cubiertas por una membrana resistente: se lavan con suavidad.",
+    "b": "Son normales y tienen una función: moldear la cabeza y dejar crecer al cerebro.",
+    "d": "No son hueso: son tejido fibroso entre los huesos."
+   },
+   "truco": "Fontanela: hueco blando, no frágil."
+  },
+  {
+   "id": "t30-p027",
+   "huella": null,
+   "porque": "El cordón umbilical une feto y placenta, mide unos 50 cm y tiene dos arterias y una vena envueltas en gelatina de Wharton.",
+   "descartes": {
+    "a": "Es al revés: una sola vena.",
+    "c": "Son tres vasos: dos arterias y una vena.",
+    "d": "Hay una sola vena umbilical."
+   },
+   "truco": "Una vena trae; dos arterias llevan."
+  },
+  {
+   "id": "t30-p028",
+   "huella": null,
+   "porque": "La ictericia fisiológica aparece a partir del segundo o tercer día; si aparece en las primeras 24 horas, se considera patológica y se comunica.",
+   "descartes": {
+    "b": "La fisiológica aparece a partir del segundo o tercer día.",
+    "c": "La acrocianosis de las primeras horas es normal; la alarma es la cianosis central.",
+    "d": "Si aparece en las primeras 24 horas, se considera patológica."
+   },
+   "truco": "Amarillo el primer día no es normal."
+  },
+  {
+   "id": "t30-p029",
+   "huella": null,
+   "porque": "Se limpia del ángulo interno al externo para alejar la suciedad del lagrimal, con una gasa estéril distinta para cada ojo.",
+   "descartes": {
+    "a": "Así se lleva la suciedad al lagrimal.",
+    "b": "Dirección equivocada, y una gasa para los dos puede pasar una infección.",
+    "c": "La limpieza de los ojos es diaria."
+   },
+   "truco": "De la nariz a la oreja, y gasa nueva en cada ojo."
+  },
+  {
+   "id": "t30-p030",
+   "huella": null,
+   "porque": "Mientras conserva el cordón, se lava al recién nacido con esponja, sin sumergir el muñón, y se seca bien al terminar.",
+   "descartes": {
+    "a": "Se le puede lavar desde el principio, con esponja.",
+    "b": "El cordón se mantiene limpio y seco; el agua oxigenada no es la cura de rutina.",
+    "d": "La humedad retrasa la caída del cordón: tiene que quedar seco y al aire."
+   },
+   "truco": "Se lava al bebé; el muñón, sin sumergir y seco."
+  },
+  {
+   "id": "t30-p031",
+   "huella": null,
+   "porque": "El cordón se seca y se cae antes si está limpio, seco y al aire. Enrojecimiento, mal olor o supuración son signos de infección.",
+   "descartes": {
+    "a": "La cura de rutina es seca; si se ensucia, agua y jabón.",
+    "c": "El pañal se dobla por debajo para que el cordón no se moje.",
+    "d": "Se puede limpiar con agua y jabón si se ensucia, secándolo bien."
+   },
+   "truco": "Cordón: limpio, seco y al aire."
+  },
+  {
+   "id": "t30-p032",
+   "huella": null,
+   "porque": "La postura boca arriba, en colchón firme y sin objetos sueltos, reduce el riesgo de muerte súbita del lactante.",
+   "descartes": {
+    "b": "Boca abajo aumenta el riesgo de muerte súbita, y boca arriba no se atraganta.",
+    "c": "De lado puede girarse boca abajo, y los cojines son un riesgo.",
+    "d": "Doble riesgo: postura y colchón blando."
+   },
+   "truco": "A dormir, boca arriba."
+  },
+  {
+   "id": "t30-p033",
+   "huella": null,
+   "porque": "La prolactina estimula la producción de leche y sube con la succión; la oxitocina contrae los alveolos y hace salir la leche.",
+   "descartes": {
+    "a": "Es al revés.",
+    "b": "La producción depende de la prolactina.",
+    "c": "La vasopresina regula el agua del cuerpo; la leche la produce la prolactina."
+   },
+   "truco": "Pro-lact-ina produce; oxitocina expulsa."
+  },
+  {
+   "id": "t30-p034",
+   "huella": null,
+   "porque": "El calostro se secreta al final del embarazo y los primeros días tras el parto: poca cantidad, rico en inmunoglobulinas y proteínas.",
+   "descartes": {
+    "a": "Es lo que necesita el recién nacido; sin indicación no se suplementa.",
+    "b": "Al contrario: es muy rico en inmunoglobulinas.",
+    "d": "La leche de transición va después del calostro."
+   },
+   "truco": "Calostro, transición, madura."
+  },
+  {
+   "id": "t30-p035",
+   "huella": null,
+   "porque": "La OMS recomienda lactancia materna exclusiva durante los 6 primeros meses, sin agua ni otros alimentos, y complementada después hasta los 2 años o más.",
+   "descartes": {
+    "a": "Exclusiva quiere decir sin agua: la leche cubre la sed.",
+    "c": "La OMS recomienda 6 meses de lactancia exclusiva.",
+    "d": "Se da a demanda, sin horarios."
+   },
+   "truco": "Seis meses: solo pecho, ni agua."
+  },
+  {
+   "id": "t30-p036",
+   "huella": null,
+   "porque": "La proporción la marca el fabricante: primero el agua medida y luego los cacitos rasos, sin apretar.",
+   "descartes": {
+    "b": "Así no se respeta la proporción: el agua se mide primero.",
+    "c": "Un biberón concentrado sobrecarga los riñones.",
+    "d": "El cacito va raso y sin apretar."
+   },
+   "truco": "Agua primero; cacito raso."
+  }
+ ]
+}

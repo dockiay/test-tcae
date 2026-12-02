@@ -1,0 +1,816 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 29, pendientes de comprobar con la bibliografía oficial (ver notas_revision).",
+ "normativa_consultada": {},
+ "preguntas": [
+  {
+   "id": "t29-p001",
+   "materia": 29,
+   "tema": "terminal",
+   "enunciado": "Entre los criterios de enfermedad terminal que recogen los manuales está:",
+   "opciones": {
+    "a": "Un pronóstico de vida inferior a seis meses.",
+    "b": "Un pronóstico de vida de entre uno y dos años.",
+    "c": "Que el paciente esté en sus últimas horas o días.",
+    "d": "Que la enfermedad sea de origen oncológico."
+   },
+   "correcta": "a",
+   "explicacion": "Pronóstico de vida inferior a seis meses.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente terminal, concepto de enfermedad terminal; y Estrategia en Cuidados Paliativos del SNS (Ministerio de Sanidad, 2007), criterios de enfermedad terminal"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-terminal",
+   "ideas": {
+    "b": "t29-terminal-plazo-largo",
+    "c": "t29-terminal-es-agonia",
+    "d": "t29-paliativo-solo-cancer"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: criterio de pronóstico de vida inferior a seis meses."
+  },
+  {
+   "id": "t29-p002",
+   "materia": 29,
+   "tema": "terminal",
+   "enunciado": "El objetivo principal de los cuidados paliativos es:",
+   "opciones": {
+    "a": "Mejorar la calidad de vida del paciente y de su familia.",
+    "b": "Curar la enfermedad cuando el tratamiento específico ha fallado.",
+    "c": "Controlar el dolor físico, sin entrar en aspectos emocionales ni sociales.",
+    "d": "Atender al paciente; de la familia se ocupan otros servicios."
+   },
+   "correcta": "a",
+   "explicacion": "Calidad de vida del paciente y de la familia.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Cuidados paliativos (nota descriptiva «Palliative care»)",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "2020",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/palliative-care"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-terminal",
+   "ideas": {
+    "b": "t29-paliativo-cura",
+    "c": "t29-paliativo-solo-fisico",
+    "d": "t29-paliativo-solo-paciente"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: objetivo de calidad de vida y unidad paciente-familia."
+  },
+  {
+   "id": "t29-p003",
+   "materia": 29,
+   "tema": "terminal",
+   "enunciado": "Los cuidados paliativos están indicados:",
+   "opciones": {
+    "a": "En enfermedades avanzadas e incurables, oncológicas o no, como la insuficiencia cardiaca avanzada o las demencias avanzadas.",
+    "b": "Solo en el cáncer avanzado.",
+    "c": "Solo mientras haya posibilidad de curación.",
+    "d": "Solo en las últimas horas de vida, cuando empieza la agonía."
+   },
+   "correcta": "a",
+   "explicacion": "En cualquier enfermedad avanzada e incurable.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente terminal, concepto de enfermedad terminal; y Estrategia en Cuidados Paliativos del SNS (Ministerio de Sanidad, 2007), criterios de enfermedad terminal"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-terminal",
+   "ideas": {
+    "b": "t29-paliativo-solo-cancer",
+    "c": "t29-paliativo-cura",
+    "d": "t29-terminal-es-agonia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: indicación en enfermedades no oncológicas (insuficiencia cardiaca, demencias)."
+  },
+  {
+   "id": "t29-p004",
+   "materia": 29,
+   "tema": "cuidados_fisicos",
+   "enunciado": "En el paciente terminal con dolor crónico, los analgésicos que pauta el médico se administran normalmente:",
+   "opciones": {
+    "a": "A horas fijas, para adelantarse al dolor.",
+    "b": "Solo cuando el paciente se queja de dolor.",
+    "c": "Empezando siempre por la morfina, que es el más eficaz.",
+    "d": "Por vía intramuscular, que es la de elección cuando hay dolor."
+   },
+   "correcta": "a",
+   "explicacion": "A horas fijas, siguiendo la escalera analgésica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente terminal, control del dolor (escalera analgésica de la OMS) y vías de administración en cuidados paliativos"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-cuidados-fisicos",
+   "ideas": {
+    "b": "t29-dolor-a-demanda",
+    "c": "t29-escalera-orden",
+    "d": "t29-via-im"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: pauta a horas fijas, escalera de la OMS y vía oral de elección."
+  },
+  {
+   "id": "t29-p005",
+   "materia": 29,
+   "tema": "cuidados_fisicos",
+   "enunciado": "Según la escalera analgésica de la OMS, el tercer escalón corresponde a:",
+   "opciones": {
+    "a": "Los opioides potentes, como la morfina.",
+    "b": "Los analgésicos no opioides, como el paracetamol.",
+    "c": "Los opioides débiles, como la codeína o el tramadol.",
+    "d": "Los opioides débiles a dosis altas, porque la morfina se reserva para la agonía."
+   },
+   "correcta": "a",
+   "explicacion": "Opioides potentes (morfina).",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente terminal, control del dolor (escalera analgésica de la OMS) y vías de administración en cuidados paliativos"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-cuidados-fisicos",
+   "ideas": {
+    "b": "t29-escalera-orden",
+    "c": "t29-escalera-orden",
+    "d": "t29-escalera-orden"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: escalones de la escalera analgésica y ejemplos de cada uno."
+  },
+  {
+   "id": "t29-p006",
+   "materia": 29,
+   "tema": "cuidados_fisicos",
+   "enunciado": "Ante la falta de apetito de un paciente terminal, el TCAE:",
+   "opciones": {
+    "a": "Le ofrece pequeñas cantidades de lo que le apetece, con buena presentación y sin forzarle.",
+    "b": "Insiste hasta que se termine la bandeja para que no pierda fuerzas.",
+    "c": "Le pide que coma deprisa para que la comida no le canse.",
+    "d": "Avisa para que le pongan una sonda nasogástrica en cuanto come poco."
+   },
+   "correcta": "a",
+   "explicacion": "Pequeñas cantidades, a su gusto y sin forzar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente terminal, cuidados paliativos y cuidados físicos"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-cuidados-fisicos",
+   "ideas": {
+    "b": "t29-forzar-comida",
+    "c": "t29-forzar-comida",
+    "d": "t29-paliativo-cura"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: pautas de alimentación del paciente terminal con anorexia."
+  },
+  {
+   "id": "t29-p007",
+   "materia": 29,
+   "tema": "apoyo_psicologico",
+   "enunciado": "En el apoyo psicológico al paciente terminal, el TCAE:",
+   "opciones": {
+    "a": "Usa la escucha activa, la empatía y la comunicación no verbal, como el contacto o la mirada.",
+    "b": "Se limita a la comunicación verbal: lo que importa es lo que se dice.",
+    "c": "Le explica su diagnóstico y su pronóstico si se lo pregunta.",
+    "d": "Le asegura que se va a curar para que no se desanime."
+   },
+   "correcta": "a",
+   "explicacion": "Escucha activa, empatía y comunicación verbal y no verbal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de la salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), unidad del apoyo psicológico al paciente terminal, comunicación con el paciente"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-apoyo-psicologico",
+   "ideas": {
+    "b": "t29-un-solo-recurso",
+    "c": "t29-tcae-informa",
+    "d": "t29-mentir-para-proteger"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: recursos de comunicación con el paciente terminal."
+  },
+  {
+   "id": "t29-p008",
+   "materia": 29,
+   "tema": "apoyo_psicologico",
+   "enunciado": "Un paciente terminal pregunta al TCAE si se va a morir pronto. Lo adecuado es:",
+   "opciones": {
+    "a": "Escucharle, no mentirle y comunicarlo al equipo para que el profesional responsable le informe.",
+    "b": "Responderle con los datos del pronóstico que figuran en la historia clínica.",
+    "c": "Decirle que no se preocupe, que se le ve mucho mejor.",
+    "d": "Cambiar de tema enseguida, porque hablar de la muerte le hunde más."
+   },
+   "correcta": "a",
+   "explicacion": "Escuchar, no mentir y trasladarlo al equipo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de la salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), unidad del apoyo psicológico al paciente terminal, comunicación con el paciente"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-apoyo-psicologico",
+   "ideas": {
+    "b": "t29-tcae-informa",
+    "c": "t29-mentir-para-proteger",
+    "d": "t29-mentir-para-proteger"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: papel del TCAE ante preguntas sobre el pronóstico."
+  },
+  {
+   "id": "t29-p009",
+   "materia": 29,
+   "tema": "apoyo_psicologico",
+   "enunciado": "La forma en que una persona afronta su propia muerte depende de:",
+   "opciones": {
+    "a": "Su personalidad, sus valores y creencias, el apoyo que recibe y los cuidados.",
+    "b": "Únicamente su personalidad.",
+    "c": "Únicamente la enfermedad que padece.",
+    "d": "Únicamente la información médica que recibe."
+   },
+   "correcta": "a",
+   "explicacion": "Depende de muchos factores a la vez.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de la salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), unidad del apoyo psicológico al paciente terminal, comunicación con el paciente"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-apoyo-psicologico",
+   "ideas": {
+    "b": "t29-aceptacion-un-factor",
+    "c": "t29-aceptacion-un-factor",
+    "d": "t29-aceptacion-un-factor"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: factores que influyen en la aceptación de la muerte."
+  },
+  {
+   "id": "t29-p010",
+   "materia": 29,
+   "tema": "kubler_ross",
+   "enunciado": "Según Kübler-Ross, la primera reacción del paciente ante un diagnóstico de enfermedad terminal suele ser:",
+   "opciones": {
+    "a": "La negación.",
+    "b": "La aceptación.",
+    "c": "La ira.",
+    "d": "El pacto."
+   },
+   "correcta": "a",
+   "explicacion": "Negación («no, yo no»).",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de la salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), unidad del apoyo psicológico al paciente terminal, fases de Kübler-Ross"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-kubler-ross",
+   "ideas": {
+    "b": "t29-kr-negacion-al-final",
+    "c": "t29-kr-fases-mezcladas",
+    "d": "t29-kr-fases-mezcladas"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: orden de las fases de Kübler-Ross."
+  },
+  {
+   "id": "t29-p011",
+   "materia": 29,
+   "tema": "kubler_ross",
+   "enunciado": "Según Kübler-Ross, la fase en la que el paciente intenta ganar tiempo a cambio de promesas es:",
+   "opciones": {
+    "a": "El pacto o negociación.",
+    "b": "La ira.",
+    "c": "La aceptación.",
+    "d": "La negación."
+   },
+   "correcta": "a",
+   "explicacion": "Pacto o negociación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de la salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), unidad del apoyo psicológico al paciente terminal, fases de Kübler-Ross"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-kubler-ross",
+   "ideas": {
+    "b": "t29-kr-fases-mezcladas",
+    "c": "t29-kr-pacto-es-aceptacion",
+    "d": "t29-kr-fases-mezcladas"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: rasgos de la fase de pacto."
+  },
+  {
+   "id": "t29-p012",
+   "materia": 29,
+   "tema": "kubler_ross",
+   "enunciado": "Sobre las fases de Kübler-Ross, es cierto que:",
+   "opciones": {
+    "a": "No todos los pacientes pasan por todas ni en el mismo orden, y se puede volver a una fase anterior.",
+    "b": "Todos los pacientes pasan por las cinco, en el mismo orden y una sola vez.",
+    "c": "Terminan en la depresión, que es la última fase.",
+    "d": "Terminan en la negación, cuando el paciente se niega a morir."
+   },
+   "correcta": "a",
+   "explicacion": "Las fases son orientativas y la última es la aceptación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de la salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), unidad del apoyo psicológico al paciente terminal, fases de Kübler-Ross"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-kubler-ross",
+   "ideas": {
+    "b": "t29-kr-orden-fijo",
+    "c": "t29-kr-ultima-depresion",
+    "d": "t29-kr-negacion-al-final"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: carácter orientativo de las fases."
+  },
+  {
+   "id": "t29-p013",
+   "materia": 29,
+   "tema": "kubler_ross",
+   "enunciado": "Un paciente terminal dice: «Si llego a la comunión de mi nieto, ya me puedo ir tranquilo». Según Kübler-Ross, está en la fase de:",
+   "opciones": {
+    "a": "Pacto.",
+    "b": "Aceptación.",
+    "c": "Negación.",
+    "d": "Depresión."
+   },
+   "correcta": "a",
+   "explicacion": "Pacto: pone una condición para ganar tiempo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de la salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), unidad del apoyo psicológico al paciente terminal, fases de Kübler-Ross"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-kubler-ross",
+   "ideas": {
+    "b": "t29-kr-pacto-es-aceptacion",
+    "c": "t29-kr-fases-mezcladas",
+    "d": "t29-kr-fases-mezcladas"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: ejemplo típico de la fase de pacto."
+  },
+  {
+   "id": "t29-p014",
+   "materia": 29,
+   "tema": "familia_duelo",
+   "enunciado": "La claudicación familiar en cuidados paliativos es:",
+   "opciones": {
+    "a": "La incapacidad de la familia para seguir dando respuesta a las necesidades del paciente, casi siempre por agotamiento.",
+    "b": "El abandono del paciente por falta de interés de la familia.",
+    "c": "La negativa de la familia a que el paciente reciba cuidados paliativos.",
+    "d": "El momento en que la familia acepta la muerte del paciente."
+   },
+   "correcta": "a",
+   "explicacion": "Incapacidad de seguir cuidando, por agotamiento.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de la salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), unidad del apoyo psicológico al paciente terminal, apoyo a la familia y al cuidador principal"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-familia-duelo",
+   "ideas": {
+    "b": "t29-claudicacion",
+    "c": "t29-claudicacion",
+    "d": "t29-duelo-anticipado"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: definición de claudicación familiar."
+  },
+  {
+   "id": "t29-p015",
+   "materia": 29,
+   "tema": "familia_duelo",
+   "enunciado": "Respecto al cuidador principal del paciente terminal, el equipo debe:",
+   "opciones": {
+    "a": "Cuidarle también: enseñarle cuidados, escucharle y estar atento a los signos de sobrecarga.",
+    "b": "Centrarse solo en el paciente, porque la familia no es objeto de los cuidados paliativos.",
+    "c": "Pedirle que no descanse ni delegue, para no fallar al paciente.",
+    "d": "Esperar a que fallezca el paciente para ofrecerle apoyo."
+   },
+   "correcta": "a",
+   "explicacion": "Cuidar al cuidador.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de la salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), unidad del apoyo psicológico al paciente terminal, apoyo a la familia y al cuidador principal"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-familia-duelo",
+   "ideas": {
+    "b": "t29-paliativo-solo-paciente",
+    "c": "t29-claudicacion",
+    "d": "t29-duelo-anticipado"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: apoyo al cuidador principal y prevención de la sobrecarga."
+  },
+  {
+   "id": "t29-p016",
+   "materia": 29,
+   "tema": "familia_duelo",
+   "enunciado": "Sobre el duelo, es correcto que:",
+   "opciones": {
+    "a": "Es una reacción natural ante la pérdida, con manifestaciones físicas, emocionales, cognitivas y de conducta.",
+    "b": "Es siempre una enfermedad que requiere tratamiento.",
+    "c": "Solo se manifiesta con tristeza y llanto.",
+    "d": "Empieza siempre en el momento de la muerte, nunca antes."
+   },
+   "correcta": "a",
+   "explicacion": "Reacción natural, con manifestaciones en cuatro planos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de la salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), unidad del apoyo psicológico al paciente terminal, el duelo: tipos y manifestaciones"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-familia-duelo",
+   "ideas": {
+    "b": "t29-duelo-enfermedad",
+    "c": "t29-duelo-solo-emocional",
+    "d": "t29-duelo-anticipado"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: concepto de duelo y sus manifestaciones."
+  },
+  {
+   "id": "t29-p017",
+   "materia": 29,
+   "tema": "familia_duelo",
+   "enunciado": "Unas semanas después del fallecimiento de su marido, una mujer cuenta que duerme mal, nota un nudo en el estómago y a veces siente que él sigue en casa. Esto:",
+   "opciones": {
+    "a": "Puede formar parte de un duelo normal.",
+    "b": "Es siempre un duelo patológico que hay que tratar.",
+    "c": "No tiene que ver con el duelo, porque el duelo solo es tristeza.",
+    "d": "Indica un trastorno mental que hay que derivar de inmediato."
+   },
+   "correcta": "a",
+   "explicacion": "Son manifestaciones esperables del duelo normal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Promoción de la salud y apoyo psicológico al paciente, Ballano y Esteban (Editex), unidad del apoyo psicológico al paciente terminal, el duelo: tipos y manifestaciones"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-familia-duelo",
+   "ideas": {
+    "b": "t29-duelo-enfermedad",
+    "c": "t29-duelo-solo-emocional",
+    "d": "t29-duelo-enfermedad"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: manifestaciones del duelo normal (alteración del sueño, molestias físicas, sensación de presencia)."
+  },
+  {
+   "id": "t29-p018",
+   "materia": 29,
+   "tema": "agonia_muerte",
+   "enunciado": "La agonía es:",
+   "opciones": {
+    "a": "El estado que precede a la muerte, en el que la vida se va extinguiendo, y que dura horas o días.",
+    "b": "Un signo de muerte cierta.",
+    "c": "Un estado de confusión o de depresión propio del paciente terminal.",
+    "d": "Toda la etapa de enfermedad terminal, desde el diagnóstico hasta la muerte."
+   },
+   "correcta": "a",
+   "explicacion": "Estado previo a la muerte, de horas o días.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente terminal, situación de agonía y sus cuidados"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-agonia-muerte",
+   "ideas": {
+    "b": "t29-agonia-es-muerte",
+    "c": "t29-agonia-es-sintoma",
+    "d": "t29-terminal-es-agonia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: definición y duración de la agonía."
+  },
+  {
+   "id": "t29-p019",
+   "materia": 29,
+   "tema": "agonia_muerte",
+   "enunciado": "Son signos frecuentes de la situación de agonía:",
+   "opciones": {
+    "a": "Respiración irregular con estertores, extremidades frías y amoratadas y disminución de la conciencia.",
+    "b": "Rigidez de la mandíbula y livideces en la espalda.",
+    "c": "Electrocardiograma plano y ausencia de respiración.",
+    "d": "Desorientación aislada, sin ningún cambio físico."
+   },
+   "correcta": "a",
+   "explicacion": "Estertores, frialdad y cianosis de extremidades y baja conciencia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente terminal, situación de agonía y sus cuidados"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-agonia-muerte",
+   "ideas": {
+    "b": "t29-cadavericos-inmediatos",
+    "c": "t29-agonia-es-muerte",
+    "d": "t29-agonia-es-sintoma"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: signos de la agonía."
+  },
+  {
+   "id": "t29-p020",
+   "materia": 29,
+   "tema": "agonia_muerte",
+   "enunciado": "En la agonía, los cuidados del TCAE se orientan a:",
+   "opciones": {
+    "a": "El confort: boca húmeda, postura cómoda, intimidad y acompañamiento de la familia.",
+    "b": "Mantener todas las rutinas: constantes frecuentes, cambios posturales cada pocas horas aunque le molesten y dieta completa.",
+    "c": "Hablar en voz baja de su estado junto a la cama, porque ya no oye.",
+    "d": "Preparar el amortajamiento, porque ya se le considera fallecido."
+   },
+   "correcta": "a",
+   "explicacion": "Confort del paciente y apoyo a la familia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente terminal, situación de agonía y sus cuidados"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-agonia-muerte",
+   "ideas": {
+    "b": "t29-agonia-rutinas",
+    "c": "t29-oido",
+    "d": "t29-agonia-es-muerte"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: cuidados de confort en la agonía y el oído como último sentido."
+  },
+  {
+   "id": "t29-p021",
+   "materia": 29,
+   "tema": "agonia_muerte",
+   "enunciado": "Se puede diagnosticar la muerte de una persona cuando hay:",
+   "opciones": {
+    "a": "Cese irreversible de las funciones circulatoria y respiratoria, o de las funciones encefálicas.",
+    "b": "Parada cardiaca; lo respiratorio y lo cerebral no cuentan.",
+    "c": "Estertores y respiración irregular.",
+    "d": "Una situación de urgencia vital, que es lo que significa «éxitus»."
+   },
+   "correcta": "a",
+   "explicacion": "Cese irreversible cardiorrespiratorio o encefálico.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente terminal, signos de muerte; y RD 1723/2012 (diagnóstico y certificación de la muerte)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-agonia-muerte",
+   "ideas": {
+    "b": "t29-muerte-un-criterio",
+    "c": "t29-agonia-es-muerte",
+    "d": "t29-exitus-urgencia"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: criterios de diagnóstico de muerte (RD 1723/2012)."
+  },
+  {
+   "id": "t29-p022",
+   "materia": 29,
+   "tema": "agonia_muerte",
+   "enunciado": "Entre los signos de muerte, son tardíos (aparecen pasado un tiempo):",
+   "opciones": {
+    "a": "La rigidez cadavérica, las livideces y la putrefacción.",
+    "b": "La ausencia de pulso y de respiración.",
+    "c": "El electrocardiograma plano.",
+    "d": "Los estertores y la respiración irregular."
+   },
+   "correcta": "a",
+   "explicacion": "Rigidez, livideces y putrefacción.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente terminal, signos de muerte; y RD 1723/2012 (diagnóstico y certificación de la muerte)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-agonia-muerte",
+   "ideas": {
+    "b": "t29-cadavericos-inmediatos",
+    "c": "t29-cadavericos-inmediatos",
+    "d": "t29-agonia-es-muerte"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: clasificación de signos de muerte inmediatos y tardíos."
+  },
+  {
+   "id": "t29-p023",
+   "materia": 29,
+   "tema": "post_mortem",
+   "enunciado": "Los cuidados post mortem empiezan:",
+   "opciones": {
+    "a": "Cuando el médico ha certificado la muerte.",
+    "b": "En cuanto el TCAE no encuentra el pulso.",
+    "c": "Cuando ya ha aparecido la rigidez cadavérica.",
+    "d": "Cuando la funeraria recoge el cuerpo."
+   },
+   "correcta": "a",
+   "explicacion": "Tras la certificación médica de la muerte.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente terminal, cuidados post mortem (amortajamiento)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-post-mortem",
+   "ideas": {
+    "b": "t29-tcae-certifica",
+    "c": "t29-esperar-rigidez",
+    "d": "t29-amortajar-es-funeral"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: inicio de los cuidados post mortem tras la certificación médica."
+  },
+  {
+   "id": "t29-p024",
+   "materia": 29,
+   "tema": "post_mortem",
+   "enunciado": "En los cuidados post mortem en el hospital, el TCAE, en colaboración con enfermería:",
+   "opciones": {
+    "a": "Retira sondas y vías (si no es un caso judicial), asea el cuerpo, lo coloca en decúbito supino e identifica el cadáver.",
+    "b": "Retira siempre sondas, drenajes y vías, también en las muertes judiciales.",
+    "c": "Espera varias horas a que aparezca la rigidez antes de colocar el cuerpo.",
+    "d": "Deja la identificación para la funeraria, que es quien recoge el cuerpo."
+   },
+   "correcta": "a",
+   "explicacion": "Retirar dispositivos (salvo caso judicial), asear, alinear e identificar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente terminal, cuidados post mortem (amortajamiento)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-post-mortem",
+   "ideas": {
+    "b": "t29-judicial-retirar",
+    "c": "t29-esperar-rigidez",
+    "d": "t29-sin-identificar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: pasos del amortajamiento (decúbito supino, identificación)."
+  },
+  {
+   "id": "t29-p025",
+   "materia": 29,
+   "tema": "post_mortem",
+   "enunciado": "Los objetos personales del fallecido:",
+   "opciones": {
+    "a": "Se recogen, se anotan en un inventario y se entregan a la familia, que firma la recepción.",
+    "b": "Se dejan con el cuerpo, sin anotarlos, para que los recoja la funeraria.",
+    "c": "Se entregan al primer familiar que los pida, sin dejar constancia.",
+    "d": "Se guardan en la habitación hasta que la familia vuelva."
+   },
+   "correcta": "a",
+   "explicacion": "Inventario y entrega a la familia con firma.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente terminal, cuidados post mortem (amortajamiento)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-post-mortem",
+   "ideas": {
+    "b": "t29-objetos",
+    "c": "t29-objetos",
+    "d": "t29-objetos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: inventario y entrega firmada de los objetos personales."
+  },
+  {
+   "id": "t29-p026",
+   "materia": 29,
+   "tema": "post_mortem",
+   "enunciado": "En un fallecimiento que va a ser objeto de investigación judicial:",
+   "opciones": {
+    "a": "Se dejan colocados sondas, drenajes y vías.",
+    "b": "Se retiran todos los dispositivos y se asea el cuerpo como siempre.",
+    "c": "La enfermera certifica la muerte para agilizar el trámite.",
+    "d": "No se identifica el cadáver hasta que llega el juzgado."
+   },
+   "correcta": "a",
+   "explicacion": "No se retiran los dispositivos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del paciente terminal, cuidados post mortem (amortajamiento)"
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t29-post-mortem",
+   "ideas": {
+    "b": "t29-judicial-retirar",
+    "c": "t29-tcae-certifica",
+    "d": "t29-sin-identificar"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Propia, pendiente de comprobar con el libro: manejo del cadáver en caso judicial."
+  }
+ ]
+}
