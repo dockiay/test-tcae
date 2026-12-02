@@ -1,0 +1,4487 @@
+{
+ "version": 2,
+ "nota": "Examen oficial TCAE del Servicio Cántabro de Salud (2026). Cuadernillo: https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146082-examen%20A.pdf. Respuestas de la plantilla oficial con las correcciones del tribunal.",
+ "normativa_consultada": {},
+ "preguntas": [
+  {
+   "id": "scs-2026-001",
+   "materia": 1,
+   "enunciado": "Según el artículo 16 de la Ley Orgánica 8/1981, de 30 de diciembre, del Estatuto de Autonomía para Cantabria, la aprobación de la ley que regula la organización y funcionamiento del Defensor del Pueblo cántabro y su elección requerirá:",
+   "opciones": {
+    "a": "Mayoría de tres quintos de la Cámara.",
+    "b": "Mayoría absoluta de la Cámara.",
+    "c": "Mayoría de dos quintos de la Cámara.",
+    "d": "Mayoría simple de la Cámara."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 1,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 1 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-002",
+   "materia": 1,
+   "enunciado": "De acuerdo con la Ley Orgánica 8/1981, de 30 de diciembre, del Estatuto de Autonomía para Cantabria, en materia de organización, régimen y funcionamiento de sus instituciones de autogobierno, Cantabria:",
+   "opciones": {
+    "a": "Tiene competencia exclusiva.",
+    "b": "No tiene autonomía.",
+    "c": "Depende del Estado.",
+    "d": "Ejecuta leyes estatales."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 2,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 2 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-003",
+   "materia": 1,
+   "enunciado": "Según su Estatuto de Autonomía, el Parlamento de Cantabria:",
+   "opciones": {
+    "a": "Es bicameral.",
+    "b": "Representa al pueblo cántabro.",
+    "c": "Depende del Congreso.",
+    "d": "Tiene carácter ejecutivo."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 3,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 3 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-004",
+   "materia": 1,
+   "enunciado": "¿Cuál es un principio rector de la política social y económica reconocido en la Constitución Española de 1978?",
+   "opciones": {
+    "a": "Derecho a la vida.",
+    "b": "Derecho al honor.",
+    "c": "Derecho a la protección de la salud.",
+    "d": "Libertad ideológica."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 4,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 4 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-005",
+   "materia": 1,
+   "enunciado": "¿Qué artículo de la Constitución Española de 1978 reconoce y garantiza el derecho a la autonomía de las nacionalidades y regiones que la integran?",
+   "opciones": {
+    "a": "Artículo 1.",
+    "b": "Artículo 2.",
+    "c": "Artículo 3.",
+    "d": "Artículo 143."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 5,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 5 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-006",
+   "materia": 2,
+   "enunciado": "Según el artículo 3 de la Ley 14/1986, de 25 de abril, General de Sanidad, ¿a qué objetivo estarán orientados prioritariamente los medios y actuaciones del sistema sanitario?",
+   "opciones": {
+    "a": "A la curación de enfermedades y recuperación funcional de los pacientes.",
+    "b": "A la promoción de la salud y a la prevención de las enfermedades.",
+    "c": "A la asistencia sanitaria reguladora del regimen de hospitalización e internamiento.",
+    "d": "Al desarrollo de la investigación biomédica que permita un desarrollo de conocimientos y habilidades para curar enfermedades y rehabilitación de los pacientes."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 6,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 6 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-007",
+   "materia": 2,
+   "enunciado": "La Ley 14/1986, de 25 de abril, General de Sanidad tiene por objeto la regulación general de todas las acciones que permitan hacer efectivo el derecho a la protección de la salud reconocido:",
+   "opciones": {
+    "a": "En el artículo 42 y concordantes de la Constitución.",
+    "b": "En el artículo 45 y concordantes de la Constitución.",
+    "c": "En el artículo 44 y concordantes de la Constitución.",
+    "d": "En el artículo 43 y concordantes de la Constitución."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 7,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 7 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-008",
+   "materia": 3,
+   "enunciado": "Según el artículo 9 de la Ley 7/2002, de 10 de diciembre, de Ordenación Sanitaria de Cantabria, señala la respuesta INCORRECTA:",
+   "opciones": {
+    "a": "El Sistema Sanitario Público de Cantabria se organiza en demarcaciones territoriales denominadas Áreas de Salud, que constituyen el marco de planificación y desarrollo de las actuaciones sanitarias.",
+    "b": "La delimitación territorial de las diferentes Áreas de Salud se establecerá a través del correspondiente Mapa Sanitario Autonómico, que se aprobará mediante decreto por el Gobierno de Cantabria.",
+    "c": "Con el fin de permitir la movilidad de los usuarios y de los profesionales en el Sistema Sanitario Público, el conjunto del territorio de la Comunidad Autónoma de Cantabria podrá ser considerada un Área Única para la prestación de asistencia sanitaria en puestos de difícil cobertura y en puestos declarados estratégicos.",
+    "d": "El conjunto del territorio de la Comunidad Autónoma de Cantabria no podrá ser considerada un Área Única para la prestación de asistencia sanitaria en ningún caso."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 8,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 8 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-009",
+   "materia": 3,
+   "enunciado": "Para la efectividad del derecho del usuario de los servicios sanitarios a ser atendido en un medio que garantice su intimidad, dignidad, autonomía y seguridad, el artículo 36 de la Ley 7/2002, de 10 de diciembre, de Ordenación Sanitaria de Cantabria, incluye, entre otros:",
+   "opciones": {
+    "a": "Conocer la identidad y la misión de los profesionales que intervienen en su atención sanitaria.",
+    "b": "Solicitar la presencia de familiares o personas vinculadas a él, restringida a la intervención quirúrgica.",
+    "c": "Limitar, según deseo de los profesionales que le atienden, la presencia de investigadores, estudiantes u otros profesionales que no tengan una responsabilidad directa en la atención.",
+    "d": "Limitar, según su deseo, la presencia de investigadores, estudiantes u otros profesionales que tengan una responsabilidad directa en la atención."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 9,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 9 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-010",
+   "materia": 5,
+   "enunciado": "Un personal de TCAE estatutario fijo obtiene una plaza en otra categoría dentro del mismo servicio de salud tras superar un proceso selectivo. Tomando como referencia la Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud, ¿en qué situación administrativa queda respecto a su plaza anterior?",
+   "opciones": {
+    "a": "Excedencia voluntaria por interés particular.",
+    "b": "Servicios especiales.",
+    "c": "Excedencia por prestar servicios en el sector público.",
+    "d": "Suspensión firme de funciones."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 10,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 10 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-011",
+   "materia": 6,
+   "enunciado": "El trato desfavorable a las mujeres relacionado con el embarazo o la maternidad, según la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, constituye:",
+   "opciones": {
+    "a": "Acoso por violencia sexual.",
+    "b": "Discriminación directa por razón de sexo.",
+    "c": "Discriminación indirecta por razón de sexo.",
+    "d": "Acoso por razón de sexo."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 11,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 11 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-012",
+   "materia": 7,
+   "enunciado": "Según el Decreto 27/2011, de 31 de marzo, por el que se establece el Mapa Sanitario Autonómico de Cantabria, la Zona de Salud Castro Urdiales Norte comprende los municipios de:",
+   "opciones": {
+    "a": "Castro Urdiales, Guriezo y Valle de Villaverde.",
+    "b": "Castro Urdiales y Laredo.",
+    "c": "Castro Urdiales y Liendo.",
+    "d": "Castro Urdiales, Ampuero y Guriezo."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 12,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 12 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-013",
+   "materia": 7,
+   "enunciado": "Según el Decreto 27/2011, de 31 de marzo, por el que se establece el Mapa Sanitario Autonómico de Cantabria, el Centro de Salud de la Zona de Salud Cudeyo es:",
+   "opciones": {
+    "a": "Medio Cudeyo.",
+    "b": "Cudeyo.",
+    "c": "Marina de Cudeyo.",
+    "d": "Ribamontán al Monte."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 13,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 13 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-014",
+   "materia": 7,
+   "enunciado": "Respecto del personal del Servicio Cántabro de Salud, según su Estatuto, en materia de vacaciones, licencias y permisos será competente:",
+   "opciones": {
+    "a": "El Director Gerente.",
+    "b": "El Consejero de Salud.",
+    "c": "El Subdirector Gerente.",
+    "d": "El Subdirector de recursos humanos."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 14,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 14 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-015",
+   "materia": 8,
+   "enunciado": "Según el artículo 15 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, entre los principios de la acción preventiva, se encuentra:",
+   "opciones": {
+    "a": "Evaluar los riesgos que se puedan evitar.",
+    "b": "Evitar los riesgos.",
+    "c": "Sustituir lo peligroso por lo que entrañe poco o ningún peligro.",
+    "d": "B y C son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 15,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 15 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-016",
+   "materia": 9,
+   "enunciado": "Entre los indicadores indirectos de salud, según la Organización Mundial de la Salud, se encuentran:",
+   "opciones": {
+    "a": "Esperanza de vida al nacer.",
+    "b": "Renta per cápita.",
+    "c": "Índices antropométricos.",
+    "d": "A y B son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 16,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 16 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-017",
+   "materia": 9,
+   "enunciado": "La rama de la medicina y la ciencia que estudia las causas, orígenes o motivos de las enfermedades y transtornos, se denomina:",
+   "opciones": {
+    "a": "Etiología.",
+    "b": "Etimología.",
+    "c": "Semiología.",
+    "d": "Patogenia."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 17,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 17 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-018",
+   "materia": 9,
+   "enunciado": "Ante la violencia de género, entre las funciones mínimas a desarrollar desde el sistema sanitario, de acuerdo con las recomendaciones de la Organización Mundial de la Salud recogidas en el Protocolo común para la actuación sanitaria ante la violencia de género del SNS, NO se encuentra:",
+   "opciones": {
+    "a": "Ofrecer atención sanitaria integral y registrarla en la historia de salud o historia clínica.",
+    "b": "Informar y remitir a los familiares de la paciente a los recursos disponibles de la comunidad.",
+    "c": "Preguntar con regularidad, cuando sea factible, a todas las mujeres sobre la existencia de violencia doméstica, como tarea habitual dentro de las actividades preventivas.",
+    "d": "Mantener la privacidad y la confidencialidad de la información obtenida."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 18,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 18 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-019",
+   "materia": 9,
+   "enunciado": "El proceso médico de identificar una dolencia, lesión o condición específica basándose en los signos, síntomas, historial médico, examen físico y pruebas complementarias del paciente, se denomina:",
+   "opciones": {
+    "a": "Sintomatología.",
+    "b": "Diagnóstico.",
+    "c": "Evolutivo.",
+    "d": "Fisiopatología."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 19,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 19 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-020",
+   "materia": 10,
+   "enunciado": "La Organización Mundial de la Salud considera el síndrome de burnout:",
+   "opciones": {
+    "a": "El desgaste profesional como resultado de un déficit emocional y la baja autoestima profesional.",
+    "b": "Síndrome de desgaste profesional como resultado del estrés crónico en el lugar de trabajo que no se ha manejado con éxito.",
+    "c": "Un fenómeno ocupacional relacionado con el riesgo laboral.",
+    "d": "Una patología común no relacionada con el entorno laboral."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 20,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 20 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-021",
+   "materia": 10,
+   "enunciado": "Según el Real Decreto 487/1997, de 14 de abril, sobre disposiciones mínimas de seguridad y salud relativas a la manipulación manual de cargas que entrañe riesgos, en particular dorso lumbares, para los trabajadores, se entiende por manipulación manual de cargas:",
+   "opciones": {
+    "a": "Cualquier operación de transporte o sujeción de una carga por parte de uno o varios trabajadores, que por sus características o condiciones ergonómicas inadecuadas entrañe riesgos, en particular dorsolumbares, para los trabajadores.",
+    "b": "La adaptación del trabajo, productos, herramientas y entornos a las capacidades y limitaciones físicas y mentales del ser humano.",
+    "c": "Cualquier operación de transporte o sujeción de una carga por parte de uno o varios trabajadores, que por sus características o condiciones ergonómicas inadecuadas entrañe riesgos, en particular cervicales, para los trabajadores.",
+    "d": "La adaptación del transporte o sujeción de una carga a las capacidades y limitaciones físicas y mentales del ser humano."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 21,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 21 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-022",
+   "materia": 11,
+   "enunciado": "Entre los datos básicos a incluir con carácter obligatorio en el anverso de la tarjeta sanitaria en soporte físico y en la imagen de la tarjeta sanitaria en soporte virtual se encuentra:",
+   "opciones": {
+    "a": "Nombre y apellidos del titular de la tarjeta y familiares de primer grado.",
+    "b": "El Código de identificación personal asignado por la administración sanitaria emisora de la tarjeta (CIP-AUT) y la dirección completa del domicilio habitual del paciente.",
+    "c": "El Código de identificación personal único del Sistema Nacional de Salud (CIP-SNS).",
+    "d": "El Código de identificación del médico/a de familia de atención primaria (CITE)."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 22,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 22 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-023",
+   "materia": 11,
+   "enunciado": "El Registro de Voluntades Previas de Cantabria tiene las siguientes funciones:",
+   "opciones": {
+    "a": "Posibilitar el acceso a los documentos de voluntades expresadas con carácter previo y su consulta, de manera ágil y rápida, por parte de los familiares que lo precisen.",
+    "b": "Asegurar la coordinación con el Registro Nacional de Instrucciones Previas, pero no con los registros que puedan existir en otras Comunidades Autónomas.",
+    "c": "Inscribir, recopilar y custodiar los documentos de voluntades expresadas con carácter previo.",
+    "d": "No existe el Registro de Voluntades Previas de Cantabria."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 23,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 23 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-024",
+   "materia": 11,
+   "enunciado": "La tarjeta sanitaria individual:",
+   "opciones": {
+    "a": "Incluirá, de manera normalizada, los datos básicos de identificación del titular de la tarjeta y de sus familiares, del derecho que les asiste en relación con la prestación farmacéutica y del servicio de salud o entidad responsable de la asistencia sanitaria.",
+    "b": "Deberá posibilitar el acceso a aquella de todos los profesionales sanitarios, con la finalidad de colaborar a la mejora de la calidad y continuidad asistenciales.",
+    "c": "Facilitará el acceso de los ciudadanos a las prestaciones de la atención sanitaria que proporciona el Sistema Nacional de Salud.",
+    "d": "Acreditará, como documento administrativo, determinados datos de su titular y familiares."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 24,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 24 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-025",
+   "materia": 11,
+   "enunciado": "La renuncia del paciente a recibir información sobre actuaciones en el ámbito de su salud:",
+   "opciones": {
+    "a": "No es posible su renuncia, siendo la información obligatoria por ley.",
+    "b": "Está limitada por el interés de la salud del propio paciente, de terceros, de la colectividad y por las exigencias terapéuticas del caso.",
+    "c": "Se respetará su voluntad no siendo necesario constar su renuncia documentalmente.",
+    "d": "Solo es posible si el paciente padece una enfermedad terminal y su familia o representantes así lo solicitan."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 25,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 25 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-026",
+   "materia": 11,
+   "enunciado": "Cuando sea necesario para la prevención de un riesgo o peligro grave para la salud de la población, en los términos previstos en la Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica:",
+   "opciones": {
+    "a": "Las Administraciones sanitarias podrán acceder a los datos identificativos de los pacientes por razones sociales.",
+    "b": "El acceso a los datos identificativos de los pacientes habrá de realizarse, en todo caso, por un profesional sanitario sujeto al secreto profesional.",
+    "c": "El acceso podrá realizarse por una persona sujeta a una obligación de secreto profesional, sin necesidad de motivación por parte de la Administración que solicite el acceso a los datos.",
+    "d": "Las Administraciones sanitarias podrán acceder a los datos identificativos de los pacientes por razones demográficas."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 26,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 26 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-027",
+   "materia": 11,
+   "enunciado": "Bajo el amparo de la Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica, los facultativos podrán llevar a cabo las intervenciones clínicas indispensables en favor de la salud del paciente, sin necesidad de contar con su consentimiento:",
+   "opciones": {
+    "a": "Siempre que el paciente no tenga familiares presentes o conocidos a los que solicitárselo.",
+    "b": "Cuando exista riesgo para la salud pública a causa de razones sanitarias establecidas por la Ley.",
+    "c": "Cuando el paciente a atender sea menor de edad.",
+    "d": "Nunca, el consentimiento es siempre obligatorio, sin excepciones."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 27,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 27 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-028",
+   "materia": 14,
+   "enunciado": "Para que haya una calidad asistencial es necesario:",
+   "opciones": {
+    "a": "Una prestación de los mejores servicios posibles.",
+    "b": "Cubrir todas las necesidades con ineficacia y efectividad.",
+    "c": "No se necesita un sistema de gestión de la calidad.",
+    "d": "La incompetencia para satisfacer las necesidades de los pacientes."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 28,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 28 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-029",
+   "materia": 12,
+   "enunciado": "El PAE (Proceso de Atención de Enfermería) tiene 5 etapas sucesivas, que son:",
+   "opciones": {
+    "a": "Diagnóstico, valoración, prevención, evaluación y ejecución.",
+    "b": "Valoración, diagnóstico, planificación, ejecución y evaluación.",
+    "c": "Planificación, valoración, diagnóstico, análisis y evaluación.",
+    "d": "Valoración, planificación, diagnóstico, calificación y ejecución."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 29,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 29 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-030",
+   "materia": 25,
+   "enunciado": "Para realizar la anámnesis del paciente hay que tener en cuenta que:",
+   "opciones": {
+    "a": "Está basada en el resultado final del estudio clínico.",
+    "b": "Debe hacerse al alta del paciente.",
+    "c": "Se considera más útil las preguntas abiertas que las cerradas.",
+    "d": "Es una tarea del personal de TCAE."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 30,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 30 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-031",
+   "materia": 12,
+   "enunciado": "¿Qué objetivos profesionales se cumplen cuando hay una buena comunicación con el paciente?",
+   "opciones": {
+    "a": "Incapacidad para detectar los problemas psicosociales del paciente.",
+    "b": "El cumplimiento del tratamiento.",
+    "c": "El pronóstico de la enfermedad.",
+    "d": "A y B son correctas."
+   },
+   "correcta": null,
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 31,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "anulada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 31 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Plantilla: anulada; la sustituye la reserva 1 (151)."
+  },
+  {
+   "id": "scs-2026-032",
+   "materia": 24,
+   "enunciado": "Los medicamentos caducados de los centros sanitarios:",
+   "opciones": {
+    "a": "Se llevan a los puntos SIGRE de las farmacias extrahospitalarias.",
+    "b": "Se tiran a la basura en bolsa roja.",
+    "c": "Se tiran en los contenedores amarillos de material punzante.",
+    "d": "Se llevan al contenedor habilitado para ello en el centro sanitario, con la previa retirada del cartonaje."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 32,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 32 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-033",
+   "materia": 10,
+   "enunciado": "El color amarillo en el símbolo de radiactividad, significa:",
+   "opciones": {
+    "a": "Zona controlada.",
+    "b": "Zona vigilada.",
+    "c": "Zona de permanencia limitada.",
+    "d": "Zona de acceso prohibido."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 33,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 33 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-034",
+   "materia": 13,
+   "enunciado": "En cuanto a los residuos sanitarios NO es cierto que:",
+   "opciones": {
+    "a": "Deben mantenerse en envases específicos para evitar posibles riesgos.",
+    "b": "Pueden poner en peligro el estado de salud de las personas que los manipulan.",
+    "c": "Son aquellos productos o materiales de tipo sólido, líquido o gaseoso que se generan en los centros hospitalarios.",
+    "d": "Son las basuras que se generan de una actividad sanitaria."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 34,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 34 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-035",
+   "materia": 14,
+   "enunciado": "La finalidad principal del Sistema de Notificación y Aprendizaje para la Seguridad del Paciente (SiNASP) es:",
+   "opciones": {
+    "a": "Identificar a los profesionales que cometen errores, para sancionarlos.",
+    "b": "Aprender de los errores para evitar que vuelvan a ocurrir, y mejorar la organización.",
+    "c": "Reducir el gasto sanitario en indemnizaciones.",
+    "d": "Cumplir con un requisito documental."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 35,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 35 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-036",
+   "materia": 9,
+   "enunciado": "Dentro de los programas preventivos de cribado poblacional orientados a la detección precoz de determinadas enfermedades, NO se encuentra:",
+   "opciones": {
+    "a": "Cérvix.",
+    "b": "Colon.",
+    "c": "Próstata.",
+    "d": "Mama."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 36,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 36 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-037",
+   "materia": 15,
+   "enunciado": "Entre las normas básicas de limpieza de los equipos asistencial, instrumental y otros elementos sanitarios se encuentran:",
+   "opciones": {
+    "a": "Limpiar siempre que esté sucio, de limpio a sucio, de arriba hacia abajo y de dentro hacia afuera.",
+    "b": "Usar bayetas secas para las superficies.",
+    "c": "Limpiar de limpio a sucio, de abajo hacia arriba y de afuera hacia dentro.",
+    "d": "Ninguna de las repuestas es correcta."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 37,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 37 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-038",
+   "materia": 15,
+   "enunciado": "Para que la limpieza del instrumental sanitario por ultrasonidos sea eficaz, ¿qué indicaciones se deben seguir?",
+   "opciones": {
+    "a": "No es necesario que el instrumental esté perfectamente sumergido.",
+    "b": "El instrumental articulado debe ser abierto en su totalidad.",
+    "c": "No es necesario enjuagar el instrumental después del ultrasonido.",
+    "d": "Se puede meter todo tipo de instrumental, incluso el elástico."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 38,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 38 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-039",
+   "materia": 15,
+   "enunciado": "De los siguientes productos NO es un antiséptico:",
+   "opciones": {
+    "a": "Alcohol.",
+    "b": "Hipoclorito sódico.",
+    "c": "Clorhexidina.",
+    "d": "Yodo."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 39,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 39 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-040",
+   "materia": 15,
+   "enunciado": "La finalidad de la esterilización es la:",
+   "opciones": {
+    "a": "Destrucción de los microorganismos patógenos, no patógenos y esporas.",
+    "b": "Reducción de los microoganismos no patógenos.",
+    "c": "Eliminación total de residuos.",
+    "d": "Reducción de carga patógena."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 40,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 40 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-041",
+   "materia": 15,
+   "enunciado": "El autoclave esteriliza mediante:",
+   "opciones": {
+    "a": "Calor húmedo.",
+    "b": "Calor seco.",
+    "c": "Radiaciones.",
+    "d": "Filtración."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 41,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 41 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-042",
+   "materia": 16,
+   "enunciado": "Según las precauciones universales de bioseguridad, ¿cuándo debe el personal de TCAE utilizar guantes de un solo uso?",
+   "opciones": {
+    "a": "Solamente cuando el paciente tenga un diagnóstico confirmado de enfermedad infecciosa.",
+    "b": "Siempre que exista riesgo de contacto con sangre, fluidos corporales, mucosas o piel no íntegra de cualquier paciente.",
+    "c": "Únicamente durante la realización de técnicas estériles y no estériles en el área quirúrgica.",
+    "d": "Solamente cuando el personal de TCAE presente heridas abiertas en sus propias manos para prevenir sobreinfecciones."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 42,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 42 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-043",
+   "materia": 16,
+   "enunciado": "¿Cuál es la vía de transmisión que se produce a través de objetos inanimados contaminados, como instrumental quirúrgico, sábanas o vajilla?",
+   "opciones": {
+    "a": "Transmisión directa.",
+    "b": "Transmisión por fómites.",
+    "c": "Transmisión por vectores.",
+    "d": "Transmisión por gotas de Pflugge."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 43,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 43 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-044",
+   "materia": 16,
+   "enunciado": "Un paciente con el sistema inmunológico debilitado que presenta un alto riesgo de contraer una infección se considera, dentro de la cadena epidemiológica, como:",
+   "opciones": {
+    "a": "Mecanismo de transmisión.",
+    "b": "Fuente de infección.",
+    "c": "Huésped susceptible.",
+    "d": "Todas las respuestas son correctas."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 44,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 44 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-045",
+   "materia": 16,
+   "enunciado": "¿Qué medida es específica y obligatoria en el aislamiento respiratorio?",
+   "opciones": {
+    "a": "El uso de guantes estériles para cualquier contacto.",
+    "b": "Restricción total de visitas.",
+    "c": "El uso de mascarilla quirúrgica por parte del personal que entre a formar parte de la atención al paciente.",
+    "d": "Uso de material desechable para la alimentación (platos, vasos y cubiertos)."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 45,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 45 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-046",
+   "materia": 13,
+   "enunciado": "Según el Decreto 68/2010, de 7 de octubre, por el que se regulan los residuos sanitarios y asimilados de la Comunidad Autónoma de Cantabria, ¿cuál es la gestión final de los residuos de objetos cortantes y punzantes?",
+   "opciones": {
+    "a": "El reciclaje o recuperación de dichos residuos.",
+    "b": "El envío directo al vertedero municipal, por la empresa encargada de recogida y transporte.",
+    "c": "Procedimientos como la incineración o el autoclave.",
+    "d": "El almacenamiento por tiempo indefinido hasta que la empresa de recogida de residuos municipal lo traslade al vertedero."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 46,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 46 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-047",
+   "materia": 16,
+   "enunciado": "En la cadena epidemiológica, ¿cómo se denomina el lugar o soporte donde el agente infeccioso vive y se reproduce?",
+   "opciones": {
+    "a": "Fuente de exposición.",
+    "b": "Reservorio.",
+    "c": "Huésped susceptible.",
+    "d": "Puerta de entrada."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 47,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 47 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-048",
+   "materia": 17,
+   "enunciado": "¿Qué se entiende por \"maceración\" de la piel en el contexto de la higiene?",
+   "opciones": {
+    "a": "Un aumento de la elasticidad de la dermis por el uso de cremas.",
+    "b": "El ablandamiento y fragilidad de la piel debido a la exposición prolongada a la humedad.",
+    "c": "La sequedad extrema de la piel por falta de hidratación.",
+    "d": "El endurecimiento de las capas profundas de la piel tras un masaje."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 48,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 48 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-049",
+   "materia": 27,
+   "enunciado": "¿Con qué nombre se conoce a la enfermedad degenerativa del cartílago articular que va acompañado de cambios reactivos en las articulaciones y en el hueso?",
+   "opciones": {
+    "a": "Osteonecrosis ósea.",
+    "b": "Artrosis.",
+    "c": "Artritis.",
+    "d": "Osteomilitis."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 49,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 49 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-050",
+   "materia": 17,
+   "enunciado": "La higiene del paciente se considera una necesidad básica según el modelo de enfermería de:",
+   "opciones": {
+    "a": "Phil Barker.",
+    "b": "Virginia Henderson.",
+    "c": "Hildegard Peplau.",
+    "d": "Jean Watson."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 50,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 50 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-051",
+   "materia": 17,
+   "enunciado": "En la higiene del paciente, al aplicar la técnica \"de limpio a sucio\", se consigue:",
+   "opciones": {
+    "a": "Evitar el transporte de microorganismos de una zona contaminada a una zona limpia.",
+    "b": "Ahorrar tiempo y material de aseo.",
+    "c": "Seguir el orden de las manecillas de reloj, siendo ésta una forma más efectiva de higiene.",
+    "d": "Asegurar que el agua de la palangana no se enfríe."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 51,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 51 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-052",
+   "materia": 17,
+   "enunciado": "Entre los objetivos de la higiene del paciente, NO se encuentra:",
+   "opciones": {
+    "a": "Eliminar secreciones, células muertas y residuos de sudor.",
+    "b": "Estimular la circulación sanguínea mediante el masaje en el aseo.",
+    "c": "Sustituir el uso de antisépticos por agua y jabón en heridas abiertas.",
+    "d": "Observar el estado de la piel para detectar precozmente posibles lesiones o úlceras."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 52,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 52 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-053",
+   "materia": 17,
+   "enunciado": "En el aseo de un paciente encamado e inconsciente, la higiene de la boca se realiza:",
+   "opciones": {
+    "a": "Colocando al paciente en decúbito supino y usando un cepillo de cerdas duras.",
+    "b": "Colocando al paciente en decúbito lateral y utilizando torundas humedecidas en antiséptico o solución bucal.",
+    "c": "Solo si el paciente recupera la conciencia.",
+    "d": "Introduciendo abundante agua con una jeringa para enjuagar."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 53,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 53 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-054",
+   "materia": 17,
+   "enunciado": "¿Qué precaución especial debe tener el personal de TCAE al lavar el cabello de un paciente encamado?",
+   "opciones": {
+    "a": "Usar agua a temperatura ambiente para evitar quemaduras.",
+    "b": "Colocar al paciente en posición de Roser si no hay contraindicaciones.",
+    "c": "No utilizar champú, solo agua destilada.",
+    "d": "Realizarlo siempre entre dos personas, independientemente del estado del paciente."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 54,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 54 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-055",
+   "materia": 17,
+   "enunciado": "Al realizar el aseo de un paciente encamado, ¿cuál es el orden correcto de limpieza para evitar contaminaciones?",
+   "opciones": {
+    "a": "Piernas y pies, abdomen y espalda, cara, cuello y orejas, y finalmente zona genital.",
+    "b": "Cara, cuello y orejas, brazos y manos, piernas y pies, espalda y glúteos, y finalmente zona genital.",
+    "c": "Zona genital primero, luego el resto del cuerpo para eliminar lo más sucio.",
+    "d": "Es indiferente siempre que se cambie el agua una vez finalizado."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 55,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 55 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-056",
+   "materia": 27,
+   "enunciado": "La ciencia que estudia el proceso de envejecimiento, con la participación de las ciencias biológicas, psicológicas y sociales, se denomina:",
+   "opciones": {
+    "a": "Geriatría.",
+    "b": "Gerontología.",
+    "c": "Envejecimiento.",
+    "d": "Ancianidad."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 56,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 56 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-057",
+   "materia": 17,
+   "enunciado": "¿Cuál es la actuación correcta del personal de TCAE para preservar la intimidad del paciente durante el aseo en una habitación compartida?",
+   "opciones": {
+    "a": "Realizar el aseo lo más rápido posible para que el otro paciente no vea nada.",
+    "b": "Pedir al acompañante del otro paciente que abandone la habitación, pero dejar la puerta abierta por seguridad.",
+    "c": "Utilizar biombos o cortinas, cerrar la puerta de la habitación y cubrir con una sábana o toalla las zonas del cuerpo que no se estén lavando en ese momento.",
+    "d": "No es necesario tomar medidas especiales, ya que los pacientes están acostumbrados al entorno hospitalario."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 57,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 57 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-058",
+   "materia": 18,
+   "enunciado": "El proceso mediante el cual el paciente ingresado se desplaza por si solo caminando según las indicaciones específicas para su dolencia, para cubrir su necesidad de movilización y con los medios de asistencia o apoyos que precise en cada caso, se denomina:",
+   "opciones": {
+    "a": "Movilidad asistencial",
+    "b": "Bipedestación estática",
+    "c": "Deambulación.",
+    "d": "Sedestación."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 58,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 58 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-059",
+   "materia": 18,
+   "enunciado": "¿Cómo se denomina la postura que adopta un paciente que se encuentra semisentado, con las rodillas ligeramente flexionadas con el respaldo de la cama formando un ángulo de 45 grados?",
+   "opciones": {
+    "a": "Semiprona.",
+    "b": "Decúbito lateral.",
+    "c": "Fowler.",
+    "d": "Decúbito supino o dorsal."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 59,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 59 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-060",
+   "materia": 18,
+   "enunciado": "¿Cómo describimos la posición de Morestin?",
+   "opciones": {
+    "a": "Paciente tumbado boca arriba, con los brazos colocados perpendicularmente al cuerpo.",
+    "b": "Paciente en decúbito supino, con la cabeza más elevada que los pies, generalmente en ángulo de 45 grados respecto al suelo.",
+    "c": "Paciente tumbado sobre la espalda con los pies más altos que la cabeza, generalmente en ángulo de 15 a 30 grados con respecto al suelo.",
+    "d": "Paciente tumbado sobre la espalda con las rodillas flexionadas formando un ángulo de 45 grados."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 60,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 60 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-061",
+   "materia": 18,
+   "enunciado": "¿Con qué nombre se conoce a las modificaciones realizadas por el personal de TCAE en la postura corporal del paciente encamado y que forma parte de la enfermería preventiva?",
+   "opciones": {
+    "a": "Movilizaciones contra resistencia (movimientos con máquinas, poleas, etc.…).",
+    "b": "Movilizaciones activas.",
+    "c": "Cambios posturales.",
+    "d": "Ninguna de las repuestas es correcta."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 61,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 61 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-062",
+   "materia": 18,
+   "enunciado": "Un paciente apoyado sobre las rodillas, sobre una cama o camilla, con el tronco inclinado hacia adelante y los brazos sirviendo como apoyo al resto del cuerpo, se encuentra en posición de:",
+   "opciones": {
+    "a": "Genupectoral, o mahometana.",
+    "b": "Ginecológica.",
+    "c": "Roser.",
+    "d": "Sims."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 62,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 62 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-063",
+   "materia": 19,
+   "enunciado": "El cizallamiento en la piel de un paciente encamado aumenta especialmente cuando:",
+   "opciones": {
+    "a": "El paciente está en decúbito prono.",
+    "b": "El paciente presenta la piel deshidratada.",
+    "c": "El paciente está en decúbito supino.",
+    "d": "El torso del paciente está elevado y el cuerpo se desliza hacia abajo."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 63,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 63 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-064",
+   "materia": 19,
+   "enunciado": "En un paciente encamado, la presencia de una zona violácea/marrón en un talón con piel íntegra, indica:",
+   "opciones": {
+    "a": "Eritema blanqueante (estadio I).",
+    "b": "Lesión por presión de tejido profundo.",
+    "c": "Quemadura por frío.",
+    "d": "Dermatitis por contacto."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 64,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 64 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-065",
+   "materia": 19,
+   "enunciado": "Los apósitos profilácticos (sacro/talón) en alto riesgo:",
+   "opciones": {
+    "a": "Sustituyen a los cambios posturales.",
+    "b": "Pueden reducir la fricción y humedad local como complemento al plan preventivo.",
+    "c": "No son útiles en sacro.",
+    "d": "Solo se utilizan para heridas abiertas."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 65,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 65 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-066",
+   "materia": 19,
+   "enunciado": "Las localizaciones más frecuentes de las UPP (úlceras por presión) son:",
+   "opciones": {
+    "a": "Tobillos o muñecas.",
+    "b": "Talones y muñecas.",
+    "c": "Escápulas y muñecas.",
+    "d": "Talones y escápulas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 66,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 66 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-067",
+   "materia": 19,
+   "enunciado": "¿Qué se entiende por isquemia de un tejido?",
+   "opciones": {
+    "a": "Necrosis celular.",
+    "b": "Úlcera por presión.",
+    "c": "Esfacelos.",
+    "d": "Detención o disminución de la circulación sanguínea en un tejido."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 67,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 67 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-068",
+   "materia": 19,
+   "enunciado": "Según la puntuación en la escala de Doreen Norton, ¿cuándo se considera que el paciente tiene más riesgo de padecer úlceras por presión?",
+   "opciones": {
+    "a": "Mayor puntuación, menor riesgo.",
+    "b": "Menor puntuación, mayor riesgo.",
+    "c": "Menor puntuación, menor riesgo.",
+    "d": "Mayor puntuación, mayor riesgo."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 68,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 68 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano. Plantilla: el tribunal cambió la respuesta de D a B."
+  },
+  {
+   "id": "scs-2026-069",
+   "materia": 26,
+   "enunciado": "El último proceso en la cicatrización de heridas en el que se regenera el tejido epitelial es conocido como:",
+   "opciones": {
+    "a": "Proceso autolítico.",
+    "b": "Proceso de epitelización.",
+    "c": "Proceso de desbridamiento epitelial.",
+    "d": "Proceso de valoración epitelial."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 69,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 69 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-070",
+   "materia": 20,
+   "enunciado": "¿Cuál de las siguientes aplicaciones se considera un medio semisólido en termoterapia superficial?",
+   "opciones": {
+    "a": "Aire caliente.",
+    "b": "Almohadilla eléctrica.",
+    "c": "Fangoterapia.",
+    "d": "Infrarrojos."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 70,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 70 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-071",
+   "materia": 20,
+   "enunciado": "¿Cuál es el principal efecto fisiológico inmediato de la crioterapia sobre los vasos sanguíneos?",
+   "opciones": {
+    "a": "Vasodilatación profunda.",
+    "b": "Vasoconstricción.",
+    "c": "Aumento del flujo sanguíneo local.",
+    "d": "No produce cambios vasculares."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 71,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 71 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-072",
+   "materia": 20,
+   "enunciado": "¿Cuál de las siguientes técnicas utiliza radiación electromagnética sin contacto directo para aplicar calor superficial?",
+   "opciones": {
+    "a": "Hidroterapia.",
+    "b": "Almohadilla eléctrica.",
+    "c": "Baño de parafina.",
+    "d": "Lámpara de infrarrojos."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 72,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 72 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-073",
+   "materia": 20,
+   "enunciado": "¿Cuál es uno de los beneficios terapéuticos de la vasodilatación producida por el calor?",
+   "opciones": {
+    "a": "Disminución del flujo sanguíneo.",
+    "b": "Aumento de la oxigenación de los tejidos.",
+    "c": "Reducción inmediata de hematomas agudos.",
+    "d": "Enfriamiento de la zona afectada."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 73,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 73 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-074",
+   "materia": 20,
+   "enunciado": "¿En qué consiste la técnica de \"criocinética\"?",
+   "opciones": {
+    "a": "Aplicar frío mientras el paciente duerme.",
+    "b": "Alternar frío con corrientes eléctricas.",
+    "c": "Combinar la aplicación de frío con ejercicios de movilidad activos.",
+    "d": "Usar agua a presión para masajear."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 74,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 74 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-075",
+   "materia": 20,
+   "enunciado": "¿En qué rango de profundidad actúa la termoterapia profunda?",
+   "opciones": {
+    "a": "Más de 10 cm.",
+    "b": "Entre 0,5 y 1 cm.",
+    "c": "Máximo 2 cm.",
+    "d": "Entre 3 y 5 cm."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 75,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 75 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-076",
+   "materia": 20,
+   "enunciado": "¿Para qué se utiliza la criocirugía en el ámbito médico/dermatológico?",
+   "opciones": {
+    "a": "Para relajar músculos contracturados.",
+    "b": "Para mejorar la flexibilidad de las articulaciones.",
+    "c": "Para destruir lesiones como verrugas mediante frío extremo.",
+    "d": "Para hidratar la piel seca."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 76,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 76 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-077",
+   "materia": 21,
+   "enunciado": "Entre los cuidados a tener en cuenta en un paciente portador de sonda vesical, se encuentran:",
+   "opciones": {
+    "a": "Vaciar la bolsa sólo cuando esté llena.",
+    "b": "Mantener elevada la bolsa por encima del nivel de la vejiga.",
+    "c": "Retirar la sonda vesical para la obtención de muestras de orina.",
+    "d": "Revisar periódicamente la sonda vesical y observar el aspecto de la orina."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 77,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 77 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-078",
+   "materia": 20,
+   "enunciado": "La hormona que controla la presión arterial a través del equilibrio de sodio y potasio, se denomina:",
+   "opciones": {
+    "a": "Cortisol.",
+    "b": "Progesterona.",
+    "c": "Aldosterona.",
+    "d": "Tiroidea."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 78,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 78 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-079",
+   "materia": 20,
+   "enunciado": "La deshidratación:",
+   "opciones": {
+    "a": "Es una alteración del equilibrio entre el potasio y el agua que produce un descenso en el volumen de líquido extracelular.",
+    "b": "Es una alteración del equilibrio entre el sodio y el agua que produce un descenso del volumen de líquido extracelular.",
+    "c": "Los síntomas más característicos son aumento de la presión arterial, debilidad muscular y apatía.",
+    "d": "Su clinica se manifiesta con aparición de sed, edemas y cefalea."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 79,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 79 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-080",
+   "materia": 21,
+   "enunciado": "Respecto a la administración de oxígeno, señala la respuesta INCORRECTA:",
+   "opciones": {
+    "a": "La mascarilla Venturi se utiliza para administrar concentraciones estables y precisas de oxígeno.",
+    "b": "La sonda nasal es válida para concentraciones de oxígeno menores del 40%.",
+    "c": "Las gafas nasales se utilizan cuando el paciente respira por la boca.",
+    "d": "Existen mascarillas adaptables al orificio de la traqueotomía que permiten graduar la concentración de oxígeno."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 80,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 80 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-081",
+   "materia": 21,
+   "enunciado": "Después de poner una mascarilla con nebulizadores a un paciente:",
+   "opciones": {
+    "a": "No es necesario comprobar si sale vapor de la cámara antes de retirarla.",
+    "b": "Se lavará con los productos adecuados y posteriormente se puede esterilizar para su uso por otro paciente.",
+    "c": "Se la dejaremos al propio paciente por si necesita volver a utilizarla bajo prescripción médica.",
+    "d": "Se la dejaremos al propio paciente porque la utiliza a demanda sin necesidad de prescripción médica."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 81,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 81 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-082",
+   "materia": 20,
+   "enunciado": "El pulsioxímetro es un aparato que:",
+   "opciones": {
+    "a": "Mide la saturación de oxígeno (SaO2) y la frecuencia cardiaca.",
+    "b": "Sustituye a la gasometría arterial.",
+    "c": "No sirve para detectar la falta de oxígeno.",
+    "d": "Realiza mediciones de saturación de oxígeno con valores que se encuentren entre 90% a 100%."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 82,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 82 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-083",
+   "materia": 22,
+   "enunciado": "Entre las complicaciones postoperatorias precoces de los estomas, NO se encuentra:",
+   "opciones": {
+    "a": "Edema.",
+    "b": "Trombosis venosa profunda.",
+    "c": "Hematoma.",
+    "d": "Necrosis."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 83,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 83 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-084",
+   "materia": 22,
+   "enunciado": "El enema opaco se utiliza con fines:",
+   "opciones": {
+    "a": "Diagnósticos.",
+    "b": "Terapéuticos.",
+    "c": "Higiénicos.",
+    "d": "Evacuatorios."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 84,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 84 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-085",
+   "materia": 23,
+   "enunciado": "El procedimiento en el que se implanta una sonda mediante incisión quirúrgica en la pared abdominal y va directamente al estómago, se denomina:",
+   "opciones": {
+    "a": "Gastrostomía.",
+    "b": "Gastrectomía.",
+    "c": "Diéresis.",
+    "d": "Cateterismo vesical."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 85,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 85 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-086",
+   "materia": 22,
+   "enunciado": "Respecto al cambio de bolsa de ostomía, señala la respuesta INCORRECTA:",
+   "opciones": {
+    "a": "Retirar la bolsa sucia siempre de arriba abajo.",
+    "b": "Secar bien la zona con movimientos de presión.",
+    "c": "Adaptar la bolsa limpia alrededor del estoma y dejar un margen de unos 4-5 cm.",
+    "d": "El estoma se limpiará con agua y jabón neutro, en forma circular."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 86,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 86 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-087",
+   "materia": 23,
+   "enunciado": "La posición correcta del paciente para la inserción de una sonda nasogástrica es:",
+   "opciones": {
+    "a": "Posición de Sims.",
+    "b": "Decúbito lateral.",
+    "c": "Fowler alto.",
+    "d": "Trendelenburg."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 87,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 87 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-088",
+   "materia": 23,
+   "enunciado": "La sonda nasogástrica más utilizada es:",
+   "opciones": {
+    "a": "Sonda de Levin.",
+    "b": "Sonda de Robinson.",
+    "c": "Sonda de Foley.",
+    "d": "Sonda de Salem."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 88,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 88 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-089",
+   "materia": 23,
+   "enunciado": "La inserción de una sonda nasogástrica es una técnica:",
+   "opciones": {
+    "a": "Estéril, en la que se utilizan guantes quirúrgicos.",
+    "b": "Limpia, en la que se utilizan guantes de un sólo uso.",
+    "c": "Combina las dos anteriores, pues se utiliza un paño de campo estéril.",
+    "d": "Ninguna de las respuestas es correcta."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 89,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 89 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-090",
+   "materia": 23,
+   "enunciado": "En una dieta de tipo absoluta, el paciente:",
+   "opciones": {
+    "a": "Solo puede tomar líquidos, quedando absolutamente prohibida la ingesta de sólidos.",
+    "b": "Podrá tomar cualquier alimento siempre y cuando mastique bien.",
+    "c": "No debe ingerir ningún tipo de alimento.",
+    "d": "Tendrá especialmente restringida la cantidad de azúcares de absorción rápida."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 90,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 90 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-091",
+   "materia": 23,
+   "enunciado": "¿Qué nutriente tiene como función principal la formación y reparación de los tejidos?",
+   "opciones": {
+    "a": "Hidratos de carbono.",
+    "b": "Lípidos o grasas.",
+    "c": "Vitaminas liposolubles.",
+    "d": "Proteínas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 91,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 91 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-092",
+   "materia": 23,
+   "enunciado": "¿Qué técnica es fundamental realizar antes de proceder a la administración de cada toma de nutrición enteral mediante jeringa?",
+   "opciones": {
+    "a": "Aspirar para comprobar el residuo gástrico.",
+    "b": "Purgar la sonda introduciendo 500 ml de agua.",
+    "c": "Realizar una radiografía de control.",
+    "d": "Introducir aire rápidamente para escuchar el burbujeo estomacal."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 92,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 92 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-093",
+   "materia": 23,
+   "enunciado": "¿Cuál es el principal objetivo de una dieta terapéutica hiposódica?",
+   "opciones": {
+    "a": "Aumentar el nivel de glucosa en sangre.",
+    "b": "Reducir la ingesta de potasio para proteger el riñón.",
+    "c": "Limitar la ingesta de cloruro de sodio en pacientes hipertensos o con edemas.",
+    "d": "Facilitar la digestión en procesos de gastroenteritis aguda."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 93,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 93 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-094",
+   "materia": 23,
+   "enunciado": "En la administración de nutrición enteral por sonda nasogástrica, ¿qué temperatura es la más adecuada para el preparado en cuestión?",
+   "opciones": {
+    "a": "Muy caliente, facilitando así la motilidad intestinal.",
+    "b": "Fría, preferiblemente de la nevera para evitar así la proliferación bacteriana.",
+    "c": "Temperatura ambiente o tibia.",
+    "d": "Exactamente a 45 ºC."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 94,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 94 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-095",
+   "materia": 23,
+   "enunciado": "La dieta de tipo \"túrmix\", se caracteriza principalmente por ser:",
+   "opciones": {
+    "a": "Una dieta rica en residuos y fibra.",
+    "b": "Una dieta de progresión hídrica.",
+    "c": "Una dieta de textura modificada muy usada en pacientes con disfagia.",
+    "d": "Una dieta de uso exclusivo para pacientes diabéticos."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 95,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 95 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-096",
+   "materia": 23,
+   "enunciado": "La nutrición que se administra directamente al torrente circulatorio cuando el aparato digestivo no resulta funcional, se denomina:",
+   "opciones": {
+    "a": "Nutrición enteral.",
+    "b": "Nutrición parenteral.",
+    "c": "Nutrición por PEG.",
+    "d": "Nutrición nasoduodenal."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 96,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 96 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-097",
+   "materia": 23,
+   "enunciado": "Un paciente que presenta dificultad para tragar sólidos y líquidos padece:",
+   "opciones": {
+    "a": "Dispepsia.",
+    "b": "Esofagitis por reflujo.",
+    "c": "Disfagia.",
+    "d": "Síndrome post-pandrial."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 97,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 97 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-098",
+   "materia": 23,
+   "enunciado": "¿Qué característica principal define a las proteínas de \"alto valor biológico\"?",
+   "opciones": {
+    "a": "Se encuentran exclusivamente en las legumbres y los frutos secos.",
+    "b": "Aportan cero calorías al cuerpo humano e innumerables cantidades de minerales y oligoelementos.",
+    "c": "Contienen aminoácidos esenciales.",
+    "d": "Su fuente es únicamente de origen animal y son fáciles de digerir."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 98,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 98 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-099",
+   "materia": 24,
+   "enunciado": "Dentro del Servicio Cántabro de Salud, ¿cuál es el órgano encargado de recoger, evaluar y registrar las sospechas de reacciones adversas (RAM) notificadas por los profesionales y ciudadanos de la región?",
+   "opciones": {
+    "a": "La Agencia Europea del Medicamento (EMA) mediante su oficina ubicada en Cantabria.",
+    "b": "La Dirección de Gestión Económica y Efectos Adversos del Hospital Universitario Marqués de Valdecilla.",
+    "c": "El centro de Farmacovigilancia de Cantabria, integrado en la Red Nacional.",
+    "d": "El Servicio de Urgencias de Atención Primaria (SUAP)."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 99,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 99 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-100",
+   "materia": 24,
+   "enunciado": "¿Por qué las insulinas son clasificadas como de \"alto riesgo\" por la Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)?",
+   "opciones": {
+    "a": "Porque su fabricación es muy costosa y difícil de replicar.",
+    "b": "Porque una vez abierto el vial, pierde toda su eficacia en menos de 24 horas si no se refrigeran.",
+    "c": "Porque un error en su administración puede causar graves daños al paciente.",
+    "d": "Porque deben ser preferiblemente administradas en el entorno hospitalario."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 100,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 100 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-101",
+   "materia": 24,
+   "enunciado": "Según los criterios de la Agencia Española de Medicamentos y Productos Sanitarios (AEMPS) y de farmacovigilancia, ¿qué medida de seguridad especial se aplica a los medicamentos de \"estrecho margen terapéutico\" en las oficinas de farmacia?",
+   "opciones": {
+    "a": "Solo pueden dispensarse si el paciente presenta un análisis favorable de sangre en las últimas 24 horas.",
+    "b": "Deben ser administrados obligatoriamente en una unidad de vigilancia y monitorización de constantes vitales.",
+    "c": "Está prohibida su sustitución por un genérico u otra marca sin la autorización expresa del médico prescriptor.",
+    "d": "Deben almacenarse obligatoriamente en la caja fuerte de la farmacia con las consideraciones de estupefacientes."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 101,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 101 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-102",
+   "materia": 24,
+   "enunciado": "En el marco de la farmacovigilancia, ¿cuál es la característica principal que diferencia a una alergia medicamentosa de otros efectos secundarios predecibles?",
+   "opciones": {
+    "a": "Que su aparición depende casi exclusivamente de la administración de dosis muy elevadas del fármaco.",
+    "b": "Que sólo suele ocurrir cuando se trata de fármacos experimentales.",
+    "c": "Que se trata de una respuesta impredecible mediada por el sistema inmunitario y es independiente de la dosis administrada.",
+    "d": "Que desaparece de forma automática e inmediata sin necesidad de retirar el medicamento."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 102,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 102 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-103",
+   "materia": 14,
+   "enunciado": "Según las recomendaciones del Ministerio de Sanidad sobre seguridad del paciente, ¿cuál es el primer paso crítico que el personal sanitario debe verificar obligatoriamente antes de proceder a la administración de cualquier fármaco?",
+   "opciones": {
+    "a": "Comprobar que el fármaco es el adecuado para el paciente y se encuentra en el envase original.",
+    "b": "Verificar que la dosis preparada coincida exactamente con la hoja de medicación.",
+    "c": "Asegurarse de que la vía de administración sea la más adecuada para la patología del paciente.",
+    "d": "Realizar la identificación inequívoca del paciente mediante al menos dos identificadores, como nombre y fecha de nacimiento."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 103,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 103 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-104",
+   "materia": 24,
+   "enunciado": "En farmacovigilancia, ¿cómo se define una \"interacción medicamentosa\" en el contexto de la seguridad del paciente?",
+   "opciones": {
+    "a": "Es la aparición de un efecto secundario esperado que no requiere la interrupción del tratamiento, solo la vigilancia del contexto.",
+    "b": "Es el proceso por el cual un medicamento caducado pierde su capacidad terapeútica.",
+    "c": "Es la modificación del efecto de un medicamento debido a la administración conjunta o sucesiva de otra sustancia (fármaco, alimento o planta).",
+    "d": "Es el nombre que recibe la administración accidental de un medicamento a un paciente distinto al que le fue prescrito."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 104,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 104 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-105",
+   "materia": 25,
+   "enunciado": "¿Cómo se llama la prueba de diagnóstico que mide la capacidad de ventilación pulmonar y por tanto la función respiratoria?",
+   "opciones": {
+    "a": "Gasometría arterial.",
+    "b": "Espirometría.",
+    "c": "Gammagrafía.",
+    "d": "Todas las respuestas son correctas."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 105,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 105 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-106",
+   "materia": 25,
+   "enunciado": "La prueba de diagnóstico que registra en una gráfica o muestra en pantalla la actividad eléctrica del corazón, se denomina:",
+   "opciones": {
+    "a": "Electrocardiograma.",
+    "b": "Gammagrafía.",
+    "c": "Teleradiografía.",
+    "d": "Tomografía axial."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 106,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 106 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-107",
+   "materia": 25,
+   "enunciado": "En el instrumental quirúrgico, ¿a qué fase de la intervención corresponde el concepto de \"diéresis\"?",
+   "opciones": {
+    "a": "A la fase de corte o apertura de los tejidos.",
+    "b": "A la fase de detención de una hemorragia (hemostasia).",
+    "c": "A la fase de separación y exposición del campo quirúrgico.",
+    "d": "A la fase de cierre o sutura de los planos anatómicos."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 107,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 107 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-108",
+   "materia": 15,
+   "enunciado": "Según la Clasificación de Spaulding, ¿cómo se clasifica un instrumental que entra en contacto con cavidades orgánicas estériles o con el sistema vascular?",
+   "opciones": {
+    "a": "Material crítico.",
+    "b": "Material semicrítico.",
+    "c": "Material no crítico.",
+    "d": "Material de alto riesgo superficial."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 108,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 108 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-109",
+   "materia": 25,
+   "enunciado": "¿Cuál NO es una prueba diagnóstica para la extracción de una muestra de células o tejido, para su examen en microscopio de laboratorio y fines diagnósticos, obtenida por punción?",
+   "opciones": {
+    "a": "Punción lumbar.",
+    "b": "Toracocentesis.",
+    "c": "Amniocentesis.",
+    "d": "Tumorectomía."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 109,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 109 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-110",
+   "materia": 25,
+   "enunciado": "La técnica radiológica que utiliza ondas electromagnéticas para obtener imágenes corporales por planos, se denomina:",
+   "opciones": {
+    "a": "Resonancia magnética.",
+    "b": "Gammagrafía.",
+    "c": "Electroencefalograma.",
+    "d": "Ninguna de las respuestas es correcta."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 110,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 110 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-111",
+   "materia": 25,
+   "enunciado": "Las radiografías con contraste se realizan administrando al paciente contrastes radiopacos, como bario o yodo, por vía:",
+   "opciones": {
+    "a": "Oral.",
+    "b": "Venosa.",
+    "c": "Tópica.",
+    "d": "A y B son correctas."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 111,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 111 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-112",
+   "materia": 25,
+   "enunciado": "¿Con qué nombre se conoce la técnica de punción abdominal que se realiza para evacuar líquido de la cavidad peritoneal?",
+   "opciones": {
+    "a": "Paracentesis.",
+    "b": "Punción-Aspiración con Aguja Fina (PAAF).",
+    "c": "Amniocentesis.",
+    "d": "Rectosigmoidoscopia."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 112,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 112 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-113",
+   "materia": 25,
+   "enunciado": "La posición quirúrgica en la que el paciente está en decúbito supino con la cabeza más baja que los pies, se denomina:",
+   "opciones": {
+    "a": "Anti-Trendelenburg.",
+    "b": "Trendelenburg.",
+    "c": "Morestin.",
+    "d": "Sims."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 113,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 113 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-114",
+   "materia": 25,
+   "enunciado": "¿Cómo se define técnicamente el drenaje tipo \"redón\"?",
+   "opciones": {
+    "a": "Drenaje pasivo por capilaridad de uso exclusivo en cirugía ginecológica.",
+    "b": "Drenaje activo por aspiración en sistema cerrado y aspiración contínua.",
+    "c": "Drenaje por gravedad en sistema abierto de uso exclusivo en cirugía abdominal.",
+    "d": "Es un drenaje biliar en forma de T."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 114,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 114 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-115",
+   "materia": 16,
+   "enunciado": "¿Cuál es el procedimiento correcto para el transporte de muestras biológicas desde el quirófano al laboratorio de anatomía patológica?",
+   "opciones": {
+    "a": "En un contenedor abierto para que el patólogo lo vea fácilmente.",
+    "b": "Envueltas en gasas estériles con suero fisiológico.",
+    "c": "En contenedores cerrados, debidamente etiquetados y acompañados de su volante de petición oficial.",
+    "d": "Si realiza la entrega personal de TCAE en mano no precisa registro previo, únicamente identificar los datos del paciente en el momento de la entrega."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 115,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 115 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-116",
+   "materia": 15,
+   "enunciado": "Ante un instrumental quirúrgico que ha sido utilizado en una intervención, la función del personal de TCAE es:",
+   "opciones": {
+    "a": "Proceder lo más rápido posible a su esterilización en el autoclave del propio quirófano.",
+    "b": "Transportarlo directamente a la lavandería para su lavado junto con el resto de material textil utilizado.",
+    "c": "Limpieza, desinfección y preparación para su posterior esterilización.",
+    "d": "Tirar el material fungible y desinfectar solo el material cortante."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 116,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 116 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-117",
+   "materia": 25,
+   "enunciado": "¿Cuál es el orden correcto de las zonas de acceso del quirófano de menor a mayor restricción?",
+   "opciones": {
+    "a": "Blanca, Gris, Negra.",
+    "b": "Negra, Gris, Blanca.",
+    "c": "Gris, Blanca, Negra.",
+    "d": "Negra, Blanca, Gris."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 117,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 117 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-118",
+   "materia": 25,
+   "enunciado": "¿A qué categoría de drenajes pertenece el modelo \"penrose\"?",
+   "opciones": {
+    "a": "Drenaje activo por aspiración.",
+    "b": "Drenaje pasivo por capilaridad.",
+    "c": "Drenaje aspirativo de baja presión de uso exclusivo en cirugía traumatológica.",
+    "d": "Drenaje biliar por gravedad."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 118,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 118 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-119",
+   "materia": 26,
+   "enunciado": "Dentro del grupo de los traumatismos, ¿qué es un calambre?",
+   "opciones": {
+    "a": "Es la rotura parcial de fibras musculares con hematoma.",
+    "b": "Es una contracción espástica, mantenida e incontrolada de un músculo o grupo de músculos, que provoca un dolor agudo y pérdida de la movilidad.",
+    "c": "Es el estiramiento excesivo de los ligamentos articulares.",
+    "d": "Es la separación permanente de las superficies de una articulación."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 119,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 119 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-120",
+   "materia": 26,
+   "enunciado": "¿Cómo se denomina la herida producida por un objeto con borde afilado, donde predominan la longitud sobre la profundidad y los bordes son limpios?",
+   "opciones": {
+    "a": "Herida incisa o cortante.",
+    "b": "Herida contusa.",
+    "c": "Herida punzante.",
+    "d": "Herida por desgarro."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 120,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 120 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-121",
+   "materia": 26,
+   "enunciado": "Las heridas denominadas \"avulsiones\" o por \"desgarro\" se caracterizan fundamentalmente por:",
+   "opciones": {
+    "a": "Ser producidas por el roce de la piel contra una superficie rugosa.",
+    "b": "Presentar una entrada y una salida definidas.",
+    "c": "El arrancamiento o separación de tejido del cuerpo de forma parcial o total.",
+    "d": "Tener bordes rectos y simétricos."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 121,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 121 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-122",
+   "materia": 26,
+   "enunciado": "Según la clasificación de las heridas por su profundidad, ¿cuáles afectan únicamente a la epidermis?",
+   "opciones": {
+    "a": "Heridas profundas.",
+    "b": "Heridas superficiales.",
+    "c": "Heridas penetrantes.",
+    "d": "Heridas perforantes."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 122,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 122 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-123",
+   "materia": 26,
+   "enunciado": "¿Qué tipo de hemorragia se caracteriza por una salida de sangre de color rojo brillante y de forma intermitente o a impulsos, coincidiendo con el latido cardíaco?",
+   "opciones": {
+    "a": "Hemorragia arterial.",
+    "b": "Hemorragia venosa.",
+    "c": "Hemorragia capilar.",
+    "d": "Hemorragia interna."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 123,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 123 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-124",
+   "materia": 26,
+   "enunciado": "Según la Regla de los 9 de Wallace, ¿qué porcentaje de superficie corporal se le asigna a una quemadura que afecta a toda la extremidad superior derecha?",
+   "opciones": {
+    "a": "18%.",
+    "b": "9%.",
+    "c": "45%.",
+    "d": "1%."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 124,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 124 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-125",
+   "materia": 26,
+   "enunciado": "Dentro del grupo de los traumatismos, ¿cuál es la definición técnica de fractura?",
+   "opciones": {
+    "a": "Es la separación temporal de las superficies articulares.",
+    "b": "Es la distensión o rotura de los ligamentos de una articulación.",
+    "c": "Es la pérdida de continuidad total o parcial de un hueso.",
+    "d": "Es el desplazamiento de un hueso fuera de su cavidad articular."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 125,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 125 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-126",
+   "materia": 26,
+   "enunciado": "En la práctica clínica de enfermería, ¿cuáles son los tipos de vueltas o técnicas fundamentales utilizados para la aplicación de vendajes según la zona y el objetivo terapéutico?",
+   "opciones": {
+    "a": "Circulares, helicoidales invertidas, transversales y de anclaje braquial.",
+    "b": "Circulares, espirales, en espiga, cruzados o en ocho y recurrentes.",
+    "c": "Concéntricos, de rotación pivotante, longitudinales y de compresión alterna.",
+    "d": "Circulares, espirales de gravedad, en ocho invertido y de sujeción orbital."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 126,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 126 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-127",
+   "materia": 26,
+   "enunciado": "¿Cuál es el factor determinante para clasificar una situación médica como una emergencia en lugar de una urgencia?",
+   "opciones": {
+    "a": "La necesidad de usar medicamentos de venta libre.",
+    "b": "El medio de transporte en el que llega el afectado.",
+    "c": "La existencia de un riesgo inminente e inmediato para la vida.",
+    "d": "El nivel de dolor que describe tener el paciente."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 127,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 127 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-128",
+   "materia": 26,
+   "enunciado": "Por motivos de seguridad y rapidez, ¿qué dispositivo del carro de paradas debe colocarse en la bandeja superior externa libre de cierres o cajones?",
+   "opciones": {
+    "a": "Los tubos endotraqueales y laringoscopios.",
+    "b": "Las ampollas de suero fisiológico y jeringas.",
+    "c": "El monitor-desfibrilador con sus palas o parches.",
+    "d": "Las agujas e hilos de sutura para heridas."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 128,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 128 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-129",
+   "materia": 26,
+   "enunciado": "¿Qué protocolo esencial debe cumplir el personal de enfermería respecto al carro de parada antes de que ocurra una emergencia?",
+   "opciones": {
+    "a": "Mantenerlo cerrado con llave guardada fuera de la unidad médica.",
+    "b": "Revisar periódicamente el estado de las baterías, alarmas y fechas de caducidad de los fármacos.",
+    "c": "Cambiar el orden de los cajones semanalmente para evitar la rutina.",
+    "d": "Utilizar sus gasas y jeringas de forma diaria para las curas rutinarias de la planta."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 129,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 129 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-130",
+   "materia": 27,
+   "enunciado": "Se denomina \"enfermedad silenciosa\" a:",
+   "opciones": {
+    "a": "Artrosis.",
+    "b": "Osteoporosis.",
+    "c": "Alzheimer.",
+    "d": "Artritis."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 130,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 130 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-131",
+   "materia": 27,
+   "enunciado": "De las siguientes patologías ostoarticulares que pueden aparecer en el anciano, corresponde a una degeneración de la articulación:",
+   "opciones": {
+    "a": "Osteoporosis.",
+    "b": "Artritis reumatoide.",
+    "c": "Artrosis.",
+    "d": "Gota."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 131,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 131 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-132",
+   "materia": 27,
+   "enunciado": "La inmovilidad en las personas mayores da lugar a una serie de efectos psicológicos, señala la respuesta INCORRECTA:",
+   "opciones": {
+    "a": "Depresión.",
+    "b": "Impacto fecal.",
+    "c": "Aislamiento.",
+    "d": "Soledad."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 132,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 132 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-133",
+   "materia": 27,
+   "enunciado": "La causa más común de demencias en personas mayores es por:",
+   "opciones": {
+    "a": "Alzheimer.",
+    "b": "Parkinson.",
+    "c": "Caídas repetitivas.",
+    "d": "Envejecimiento."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 133,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 133 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-134",
+   "materia": 27,
+   "enunciado": "No todos envejecemos de igual forma, ni en la morfología ni en la función, ¿qué edad está definida por el envejecimiento de los órganos?",
+   "opciones": {
+    "a": "Edad cronológica.",
+    "b": "Edad social.",
+    "c": "Edad fisiológica.",
+    "d": "Edad funcional."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 134,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 134 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-135",
+   "materia": 23,
+   "enunciado": "Respecto a la disfagia en personas mayores NO es cierto que:",
+   "opciones": {
+    "a": "Se deba utilizar espesante para la administración de líquidos.",
+    "b": "Orofaríngea y esofágica son dos tipos de disfagia.",
+    "c": "Hay que comer sentado con la espalda recta, evitando la hiperextensión del cuello.",
+    "d": "La utilización de pajitas es adecuada para la administración de líquidos."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 135,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 135 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-136",
+   "materia": 28,
+   "enunciado": "Conforme el Plan de Salud Mental de Cantabria 2022-2026, los recursos asistenciales especializados disponibles en Cantabria para la atención de pacientes con trastorno mental grave son los siguientes:",
+   "opciones": {
+    "a": "Área Sanitaria I Santander: Hospital Universitario Marqués de Valdecilla (HUMV), Hospital Liencres, Centro Hospitalario Padre Menni; Área Sanitaria II Laredo; Áreas Sanitarias IV-III Torrelavega-Reinosa.",
+    "b": "Área Sanitaria I Santander: Hospital Universitario Marqués de Valdecilla (HUMV), Hospital Liencres; Área Sanitaria II Laredo: Centro Hospitalario Padre Menni; Áreas Sanitarias IV-III Torrelavega-Reinosa.",
+    "c": "Área Sanitaria I Santander:Hospital Universitario Marqués de Valdecilla (HUMV), Centro Hospitalario Padre Menni; Área Sanitaria II Laredo; Áreas Sanitarias IV-III Torrelavega-Reinosa: Hospital Liencres.",
+    "d": "Área Sanitaria I Santander: Hospital Universitario Marqués de Valdecilla (HUMV); Área Sanitaria II Laredo: Hospital Liencres; Áreas Sanitarias IV-III Torrelavega-Reinosa: Centro Hospitalario Padre Menni."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 136,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 136 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-137",
+   "materia": 28,
+   "enunciado": "De acuerdo con en el Plan de Salud Mental de Cantabria 2022-2026, la atención a los Trastornos de la Conducta Alimentaria (TCA) está sectorizada por áreas sanitarias:",
+   "opciones": {
+    "a": "Para las áreas sanitarias de Santander y Reinosa existe una unidad específica sin diferenciación por grupos de edad.",
+    "b": "En las áreas sanitarias de Torrelavega y Reinosa la atención ambulatoria de los TCA se realiza por un equipo específico de profesionales con formación en TCA, con diferenciación por grupos de edad.",
+    "c": "Para las áreas sanitarias de Santander y Laredo existe una unidad específica con diferenciación por grupos de edad.",
+    "d": "En las áreas sanitarias de Torrelavega y Reinosa la atención ambulatoria de los TCA se realiza por un equipo específico de profesionales con formación en TCA, sin diferenciación por grupos de edad."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 137,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 137 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-138",
+   "materia": 28,
+   "enunciado": "Tal y como se recoge en el Plan de Salud Mental de Cantabria 2022-2026, los programas específicos para la atención a la Salud Mental Infanto-Juvenil son:",
+   "opciones": {
+    "a": "Atención Temprana dirigida a la población infantil de 0-6 años, con la finalidad de prevenir y detectar de forma precoz la aparición de cualquier alteración en el desarrollo.",
+    "b": "Programa de Gestión Emocional para dar cobertura integral e intensiva a pacientes con diagnóstico de trastornos de la personalidad cubriendo una franja de edad que comprende entre los 0 y los 6 años.",
+    "c": "Programas de psicoterapia ambulatoria intensiva para personas usuarias con un deterioro medio, que por poder mantener su actividad formativa u ocupacional no necesitan un centro de asistencia diaria, con el objetivo al recibir el alta de salir de la red de salud mental.",
+    "d": "El Programa de Alta Resolución para el Manejo de la Conducta Suicida y Prevención del Suicidio (CARS) para la prevención e intervención ante el riesgo suicida."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 138,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 138 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-139",
+   "materia": 11,
+   "enunciado": "El órgano consultivo e interdisciplinar, constituido para asesorar en los posibles conflictos que surgen como consecuencia de la labor asistencial, teniendo en cuenta la dimensión ética de los cuidados a los pacientes es:",
+   "opciones": {
+    "a": "Comité de ética asistencial.",
+    "b": "Comité de detección y control.",
+    "c": "Comité de calidad de la atención sanitaria.",
+    "d": "Comité de seguridad y atención sanitaria."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 139,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 139 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-140",
+   "materia": 29,
+   "enunciado": "Las atenciones o procedimientos que se prestan al fallecido desde que se produce la muerte hasta que su cadáver es trasladado, son parte del proceso de:",
+   "opciones": {
+    "a": "Amortajamiento.",
+    "b": "Enterramiento.",
+    "c": "Servicio del sepelio.",
+    "d": "Servicio de exequias."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 140,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 140 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-141",
+   "materia": 29,
+   "enunciado": "La fase del estado que precede a la muerte, que puede durar días u horas, cuando la vida se extingue gradualmente es:",
+   "opciones": {
+    "a": "Deterioro cognitivo severo.",
+    "b": "Confusión.",
+    "c": "Agonía.",
+    "d": "Depresión."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 141,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 141 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-142",
+   "materia": 29,
+   "enunciado": "La última etapa del duelo según Kubbler Ross es:",
+   "opciones": {
+    "a": "Depresión.",
+    "b": "Aceptación.",
+    "c": "Negociación o pacto.",
+    "d": "Negación."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 142,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 142 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-143",
+   "materia": 30,
+   "enunciado": "¿Qué evalúa el Test de Apgar al minuto y a los cinco minutos del nacimiento?",
+   "opciones": {
+    "a": "El peso, la talla y el perímetro cefálico.",
+    "b": "Esfuerzo respiratorio, frecuencia cardíaca, tono muscular, reflejos y color de la piel.",
+    "c": "La capacidad visual y auditiva del bebé.",
+    "d": "El nivel de glucosa en sangre y bilirrubina."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 143,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 143 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-144",
+   "materia": 30,
+   "enunciado": "La frecuencia cardíaca del recién nacido sano y en reposo oscila entre:",
+   "opciones": {
+    "a": "120/160 latidos por minuto.",
+    "b": "80/100 latidos por minuto.",
+    "c": "60/80 latidos por minuto.",
+    "d": "100/120 latidos por minuto."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 144,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 144 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-145",
+   "materia": 30,
+   "enunciado": "¿Cuál es el objetivo principal de la prueba de O'Sullivan que se realiza entre las semanas 24 y 28 de gestación?",
+   "opciones": {
+    "a": "Detectar posibles malformaciones cardíacas.",
+    "b": "Confirmar el grupo sanguíneo del bebé.",
+    "c": "Realizar un cribado de diabetes gestacional.",
+    "d": "Medir la cantidad de líquido amniótico."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 145,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 145 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-146",
+   "materia": 30,
+   "enunciado": "En la higiene del lactante, ¿cuál es la técnica correcta para la limpieza de los ojos?",
+   "opciones": {
+    "a": "Desde el ángulo externo al interno, utilizando una gasa estéril diferente para cada ojo.",
+    "b": "Desde el ángulo interno al externo, utilizando una gasa estéril diferente para cada ojo.",
+    "c": "De arriba hacia abajo con algodón seco.",
+    "d": "No se deben limpiar los ojos a menos que presenten secreciones."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 146,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 146 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-147",
+   "materia": 30,
+   "enunciado": "Según las normas de la Iniciativa para la Humanización de la Asistencia al Nacimiento y la Lactancia (IHAN), durante el baño de un recién nacido que aún conserva el cordón umbilical, se recomienda:",
+   "opciones": {
+    "a": "Sumergirlo completamente en agua con jabón neutro.",
+    "b": "Realizar un baño de esponja evitando la inmersión del muñón umbilical.",
+    "c": "No lavar al niño hasta que el cordón se caiga parcialmente.",
+    "d": "Lavar el cordón solo con agua oxigenada de 20 volúmenes."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 147,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 147 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-148",
+   "materia": 30,
+   "enunciado": "¿Qué nombre recibe el líquido secretado por las glándulas mamarias durante el tramo final del embarazo y los primeros días después del parto, compuesto por inmunoglobulinas, agua, proteínas, grasa y carbohidratos?",
+   "opciones": {
+    "a": "Leche de fórmula.",
+    "b": "Lactancia intermedia.",
+    "c": "Calostro.",
+    "d": "Lactancia mixta."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 148,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 148 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-149",
+   "materia": 30,
+   "enunciado": "En el recién nacido los espacios no óseos (de tejido fibroso y elástico) que facilitan la salida de la cabeza por el canal de parto, son conocidos con el nombre de:",
+   "opciones": {
+    "a": "Fontanelas",
+    "b": "Perímetro craneal.",
+    "c": "Hélix auricular.",
+    "d": "Presión craneal."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 149,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 149 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-150",
+   "materia": 30,
+   "enunciado": "Entre las características antropométricas del recién nacido están:",
+   "opciones": {
+    "a": "Longitud, peso, frecuencia cardíaca y coloración.",
+    "b": "Longitud, oxigenación, peso y coloración.",
+    "c": "Peso, frecuencia cardíaca y proceso de oxigenación.",
+    "d": "Peso, longitud y perímetro craneal."
+   },
+   "correcta": "d",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 150,
+    "reserva": false
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 150 del cuadernillo. Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-r01",
+   "materia": 9,
+   "enunciado": "Conforme al Protocolo común para la actuación sanitaria ante la Violencia de Género del SNS, entre los indicadores de sospecha de violencia de género en la utilización de servicios sanitarios, se encuentra:",
+   "opciones": {
+    "a": "Existencia de períodos de hiperfrecuentación y otros de abandono (largas ausencias).",
+    "b": "Uso poco frecuente de los servicios de urgencias.",
+    "c": "Acudir sin la pareja cuando antes lo hacía.",
+    "d": "Disminución de las hospitalizaciones."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 1,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 151 del cuadernillo (reserva 1). Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-r02",
+   "materia": 10,
+   "enunciado": "Son objetivos generales del Plan de prevención y atención ante incidentes violentos en el ámbito sanitario público de Cantabria:",
+   "opciones": {
+    "a": "Garantizar a los pacientes afectados la asistencia que precisen, tanto sanitaria como jurídica.",
+    "b": "Que el profesional conozca y utilice las herramientas para prevenir y actuar en caso de un incidente violento.",
+    "c": "Que los sistemas de prevención, protección y actuación disponibles funcionen adecuadamente, permitiendo al paciente estar en un entorno seguro.",
+    "d": "Ninguna de las respuestas es correcta."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 2,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 152 del cuadernillo (reserva 2). Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-r03",
+   "materia": 23,
+   "enunciado": "¿Cuál de los siguientes alimentos son conocidos como \"reguladores\", que, aunque no aportan mucha energía son indispensables para que el cuerpo funcione correctamente?",
+   "opciones": {
+    "a": "Proteínas de alto valor biológico.",
+    "b": "Ácidos grasos esenciales.",
+    "c": "Vitaminas, minerales y fibra.",
+    "d": "Glúcidos de absorción rápida."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 3,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 153 del cuadernillo (reserva 3). Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-r04",
+   "materia": 24,
+   "enunciado": "¿Cuál es la medida principal para garantizar la seguridad de un medicamento?",
+   "opciones": {
+    "a": "Retirar el fármaco de su blíster original para facilitar su recuento creando una identificación interna por grupos.",
+    "b": "Almacenar el medicamento siempre en cámaras de refrigeración a temperatura estable de - 4ºC.",
+    "c": "Mantener el fármaco en su envase original.",
+    "d": "Exponer el envase o blíster opacos a luz ultravioleta para comprobar su resistencia antes de la dispensación."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 4,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 154 del cuadernillo (reserva 4). Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-r05",
+   "materia": 25,
+   "enunciado": "¿Cómo se llama la prueba que mide la capacidad para escuchar los sonidos?",
+   "opciones": {
+    "a": "Agudeza auditiva.",
+    "b": "Audiometría.",
+    "c": "Timpanometría.",
+    "d": "Todas las respuestas son correctas."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 5,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 155 del cuadernillo (reserva 5). Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-r06",
+   "materia": 25,
+   "enunciado": "El conjunto de maniobras que el médico realiza de forma general, sistemática y minuciosa para estudiar los signos y valorar los síntomas que lo ayuden a orientar el diagnóstico es:",
+   "opciones": {
+    "a": "La exploración física.",
+    "b": "Anamnesis.",
+    "c": "El diagnóstico médico basado en determinaciones analíticas.",
+    "d": "El conjunto de imágenes radiodiagnósticas y de laboratorio."
+   },
+   "correcta": "a",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 6,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 156 del cuadernillo (reserva 6). Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-r07",
+   "materia": 25,
+   "enunciado": "¿Cómo llamamos al estudio que tiene el propósito de detectar anormalidades morfológicas de las células examinadas que provienen de la descamación de superficies epiteliales, de líquidos corporales o se obtienen por aspiración con aguja?",
+   "opciones": {
+    "a": "Tomografía Computarizada por Emisión de Fotón Único (SPECT).",
+    "b": "Pielografía.",
+    "c": "Citología.",
+    "d": "Tomografía de Emisión de Positrones (PET)."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 7,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 157 del cuadernillo (reserva 7). Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-r08",
+   "materia": 25,
+   "enunciado": "La técnica que consiste en realizar una punción para extraer líquido de la cavidad pleural, mediante la introducción de un catéter, se denomina:",
+   "opciones": {
+    "a": "Punción abdominal.",
+    "b": "Amniocentesis.",
+    "c": "Toracocentesis.",
+    "d": "Paracentesis."
+   },
+   "correcta": "c",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 8,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 158 del cuadernillo (reserva 8). Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-r09",
+   "materia": 25,
+   "enunciado": "¿Cuál es el objetivo principal de colocar un drenaje al finalizar una intervención quirúrgica?",
+   "opciones": {
+    "a": "Poder administrar medicación directamente en la herida durante la cirugía.",
+    "b": "Facilitar la salida de líquidos o gases acumulados en la zona intervenida.",
+    "c": "Ayudar a que la herida quirúrgica se cierre rápidamente con una cicatrización adecuada.",
+    "d": "Evitar que el paciente tenga dolor postoperatorio."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 9,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 159 del cuadernillo (reserva 9). Texto extraído del PDF oficial; tema asignado a mano."
+  },
+  {
+   "id": "scs-2026-r10",
+   "materia": 26,
+   "enunciado": "Un paciente presenta una fractura cerrada en el brazo tras una caída. No hay hemorragia severa ni pérdida de conocimiento, pero siente mucho dolor, ¿cómo se clasifica este caso?",
+   "opciones": {
+    "a": "Emergencia médica.",
+    "b": "Urgencia médica.",
+    "c": "Consulta médica general programada.",
+    "d": "Emergencia sanitaria."
+   },
+   "correcta": "b",
+   "explicacion": "",
+   "fuente": {
+    "tipo": "examen",
+    "url": "https://procesos-seleccion.scsalud.es/storage/ope/1193/1780146111-plantilla%20A.pdf"
+   },
+   "oficial": {
+    "examen": "scs-2026",
+    "numero": 10,
+    "reserva": true
+   },
+   "subdestreza": null,
+   "ideas": null,
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta 160 del cuadernillo (reserva 10). Texto extraído del PDF oficial; tema asignado a mano."
+  }
+ ]
+}
