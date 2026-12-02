@@ -4263,6 +4263,11 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 139,
     "reserva": false
+   },
+   "subdestreza": "t30-rn-nacimiento",
+   "ideas": {
+    "a": "t30-neonatal-cuarentena",
+    "b": "t30-neonatal-corto"
    }
   },
   {
@@ -4289,6 +4294,10 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 140,
     "reserva": false
+   },
+   "subdestreza": "t30-rn-somatometria",
+   "ideas": {
+    "c": "t30-peso-no-protocolo"
    }
   },
   {
@@ -4315,6 +4324,10 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 141,
     "reserva": false
+   },
+   "subdestreza": "t30-rn-aspecto",
+   "ideas": {
+    "a": "t30-vernix-lanugo"
    }
   },
   {
@@ -4341,7 +4354,8 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 142,
     "reserva": false
-   }
+   },
+   "subdestreza": "t30-rn-aspecto"
   },
   {
    "id": "scs-2023-144",
@@ -4367,6 +4381,10 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 144,
     "reserva": false
+   },
+   "subdestreza": "t30-reproduccion",
+   "ideas": {
+    "b": "t30-gonadas-secundarias"
    }
   },
   {
@@ -4393,6 +4411,10 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 145,
     "reserva": false
+   },
+   "subdestreza": "t30-reproduccion",
+   "ideas": {
+    "c": "t30-ovario-forma-pera"
    }
   },
   {
@@ -4419,6 +4441,12 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 146,
     "reserva": false
+   },
+   "subdestreza": "t30-reproduccion",
+   "ideas": {
+    "a": "t30-accesorios-primarios",
+    "b": "t30-accesorios-primarios",
+    "d": "t30-accesorios-primarios"
    }
   },
   {
@@ -4445,7 +4473,8 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 147,
     "reserva": false
-   }
+   },
+   "subdestreza": "t30-reproduccion"
   },
   {
    "id": "scs-2023-148",
@@ -4471,6 +4500,11 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 148,
     "reserva": false
+   },
+   "subdestreza": "t30-reproduccion",
+   "ideas": {
+    "a": "t30-prostata-criptorquidia",
+    "b": "t30-prostata-criptorquidia"
    }
   },
   {
@@ -4497,7 +4531,8 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 149,
     "reserva": false
-   }
+   },
+   "subdestreza": "t30-reproduccion"
   },
   {
    "id": "scs-2023-150",
@@ -4523,6 +4558,10 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 150,
     "reserva": false
+   },
+   "subdestreza": "t30-parto-puerperio",
+   "ideas": {
+    "a": "t30-puerperio-corto"
    }
   },
   {
@@ -4767,6 +4806,10 @@ window.BANCO = {
     "examen": "scs-2023",
     "numero": 8,
     "reserva": true
+   },
+   "subdestreza": "t30-rn-nacimiento",
+   "ideas": {
+    "a": "t30-transicion-solo-respirar"
    }
   },
   {
@@ -5882,6 +5925,10 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 33,
     "reserva": false
+   },
+   "subdestreza": "t30-rn-somatometria",
+   "ideas": {
+    "b": "t30-percentil-intrauterino"
    }
   },
   {
@@ -5908,6 +5955,11 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 34,
     "reserva": false
+   },
+   "subdestreza": "t30-rn-aspecto",
+   "ideas": {
+    "a": "t30-vernix-lanugo",
+    "c": "t30-perlas-epstein-piel"
    },
    "vigencia": {
     "estado": "vigente_con_nota",
@@ -5939,7 +5991,8 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 35,
     "reserva": false
-   }
+   },
+   "subdestreza": "t30-rn-aspecto"
   },
   {
    "id": "scs-2024-036",
@@ -5965,6 +6018,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 36,
     "reserva": false
+   },
+   "subdestreza": "t30-rn-constantes",
+   "ideas": {
+    "b": "t30-fc-como-adulto",
+    "c": "t30-fc-como-adulto",
+    "d": "t30-fc-100-120"
    },
    "vigencia": {
     "estado": "vigente_con_nota",
@@ -5996,6 +6055,12 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 37,
     "reserva": false
+   },
+   "subdestreza": "t30-rn-somatometria",
+   "ideas": {
+    "a": "t30-antropometria-constantes",
+    "b": "t30-antropometria-constantes",
+    "c": "t30-antropometria-constantes"
    }
   },
   {
@@ -6022,6 +6087,11 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 38,
     "reserva": false
+   },
+   "subdestreza": "t30-embarazo",
+   "ideas": {
+    "b": "t30-termino-desde-35",
+    "c": "t30-termino-desde-35"
    }
   },
   {
@@ -6767,6 +6837,10 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 62,
     "reserva": false
+   },
+   "subdestreza": "t30-lactancia",
+   "ideas": {
+    "a": "t30-oxitocina-produce"
    }
   },
   {
@@ -7993,6 +8067,10 @@ window.BANCO = {
     "examen": "scs-2024",
     "numero": 1,
     "reserva": true
+   },
+   "subdestreza": "t30-rn-nacimiento",
+   "ideas": {
+    "b": "t30-incubadora-solo-calor"
    }
   },
   {
@@ -12783,6 +12861,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 143,
     "reserva": false
+   },
+   "subdestreza": "t30-rn-nacimiento",
+   "ideas": {
+    "a": "t30-apgar-somatometria",
+    "c": "t30-apgar-cribado",
+    "d": "t30-apgar-cribado"
    }
   },
   {
@@ -12809,6 +12893,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 144,
     "reserva": false
+   },
+   "subdestreza": "t30-rn-constantes",
+   "ideas": {
+    "b": "t30-fc-como-adulto",
+    "c": "t30-fc-como-adulto",
+    "d": "t30-fc-100-120"
    }
   },
   {
@@ -12835,6 +12925,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 145,
     "reserva": false
+   },
+   "subdestreza": "t30-embarazo",
+   "ideas": {
+    "a": "t30-osullivan-al-bebe",
+    "b": "t30-osullivan-al-bebe",
+    "d": "t30-osullivan-al-bebe"
    }
   },
   {
@@ -12861,6 +12957,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 146,
     "reserva": false
+   },
+   "subdestreza": "t30-rn-cuidados",
+   "ideas": {
+    "a": "t30-ojos-externo-interno",
+    "d": "t30-ojos-solo-secrecion"
    }
   },
   {
@@ -12887,6 +12988,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 147,
     "reserva": false
+   },
+   "subdestreza": "t30-rn-cuidados",
+   "ideas": {
+    "c": "t30-no-lavar-hasta-caida",
+    "d": "t30-cordon-antiseptico"
    }
   },
   {
@@ -12913,6 +13019,11 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 148,
     "reserva": false
+   },
+   "subdestreza": "t30-lactancia",
+   "ideas": {
+    "b": "t30-calostro-otro-nombre",
+    "d": "t30-calostro-otro-nombre"
    }
   },
   {
@@ -12939,7 +13050,8 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 149,
     "reserva": false
-   }
+   },
+   "subdestreza": "t30-rn-aspecto"
   },
   {
    "id": "scs-2026-150",
@@ -12965,6 +13077,12 @@ window.BANCO = {
     "examen": "scs-2026",
     "numero": 150,
     "reserva": false
+   },
+   "subdestreza": "t30-rn-somatometria",
+   "ideas": {
+    "a": "t30-antropometria-constantes",
+    "b": "t30-antropometria-constantes",
+    "c": "t30-antropometria-constantes"
    }
   },
   {
@@ -36215,6 +36333,1305 @@ window.BANCO = {
      "d": "El cadáver se identifica siempre en la unidad."
     },
     "truco": "Caso judicial: no se retira nada."
+   }
+  },
+  {
+   "id": "t30-p001",
+   "tema": "reproduccion",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Son caracteres sexuales primarios:",
+   "opciones": {
+    "a": "La próstata y el epidídimo.",
+    "b": "El vello púbico y el cambio de voz.",
+    "c": "El desarrollo de las mamas.",
+    "d": "Los ovarios y los testículos."
+   },
+   "correcta": "d",
+   "explicacion": "Las gónadas son los caracteres sexuales primarios.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del aparato reproductor: anatomía, caracteres sexuales y fecundación"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-reproduccion",
+   "ideas": {
+    "a": "t30-accesorios-primarios",
+    "b": "t30-gonadas-secundarias",
+    "c": "t30-gonadas-secundarias"
+   },
+   "leccion": {
+    "porque": "Los caracteres sexuales primarios son las gónadas, ovarios y testículos, que producen gametos y hormonas sexuales.",
+    "descartes": {
+     "a": "Son glándula y conducto accesorios: acompañan a la gónada, no son el carácter primario.",
+     "b": "Son caracteres secundarios: aparecen en la pubertad por las hormonas sexuales.",
+     "c": "Es un carácter secundario, efecto de los estrógenos en la pubertad."
+    },
+    "truco": "Primario = gónada."
+   }
+  },
+  {
+   "id": "t30-p002",
+   "tema": "reproduccion",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Sobre los genitales femeninos, es correcto:",
+   "opciones": {
+    "a": "Los ovarios tienen forma de pera.",
+    "b": "La vulva forma parte de los genitales internos.",
+    "c": "El útero tiene forma de pera invertida.",
+    "d": "La vagina forma parte de los genitales externos."
+   },
+   "correcta": "c",
+   "explicacion": "El útero es piriforme; los ovarios, almendrados; la vulva, externa.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del aparato reproductor: anatomía, caracteres sexuales y fecundación"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-reproduccion",
+   "ideas": {
+    "a": "t30-ovario-forma-pera",
+    "b": "t30-vulva-interna",
+    "d": "t30-vulva-interna"
+   },
+   "leccion": {
+    "porque": "El útero tiene forma de pera invertida, con el fondo arriba y el cuello abajo. Los ovarios tienen forma de almendra; la vagina es interna y la vulva, externa.",
+    "descartes": {
+     "a": "La forma de pera es la del útero; los ovarios tienen forma de almendra.",
+     "b": "La vulva es el conjunto de genitales externos.",
+     "d": "La vagina es interna; lo externo es la vulva."
+    },
+    "truco": "Pera, útero; almendra, ovario; vulva, a la vista."
+   }
+  },
+  {
+   "id": "t30-p003",
+   "tema": "reproduccion",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "¿Dónde se produce normalmente la fecundación?",
+   "opciones": {
+    "a": "En la cavidad del útero.",
+    "b": "En el tercio externo de la trompa de Falopio.",
+    "c": "En el endometrio, al implantarse el óvulo.",
+    "d": "En el cuello del útero."
+   },
+   "correcta": "b",
+   "explicacion": "La fecundación ocurre en la trompa; la implantación, en el útero.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del aparato reproductor: anatomía, caracteres sexuales y fecundación"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-reproduccion",
+   "ideas": {
+    "a": "t30-fecundacion-en-utero",
+    "c": "t30-fecundacion-en-utero",
+    "d": "t30-fecundacion-en-utero"
+   },
+   "leccion": {
+    "porque": "El óvulo, recogido por la trompa, se une al espermatozoide en su tercio externo (ampolla). Después el cigoto baja al útero y se implanta en el endometrio.",
+    "descartes": {
+     "a": "Al útero llega el embrión ya formado, para implantarse.",
+     "c": "En el endometrio se implanta el embrión, días después de la fecundación.",
+     "d": "El cuello es el paso de los espermatozoides; el encuentro con el óvulo es en la trompa."
+    },
+    "truco": "Trompa para encontrarse; útero para quedarse."
+   }
+  },
+  {
+   "id": "t30-p004",
+   "tema": "reproduccion",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "La criptorquidia es:",
+   "opciones": {
+    "a": "La falta de descenso de un testículo a la bolsa escrotal.",
+    "b": "El aumento de tamaño de la próstata.",
+    "c": "La inflamación del testículo.",
+    "d": "La inflamación del epidídimo."
+   },
+   "correcta": "a",
+   "explicacion": "Cripto (oculto) más orquidia (testículo): testículo no descendido.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del aparato reproductor: alteraciones del aparato genital"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-reproduccion",
+   "ideas": {
+    "b": "t30-prostata-criptorquidia",
+    "c": "t30-prostata-criptorquidia",
+    "d": "t30-prostata-criptorquidia"
+   },
+   "leccion": {
+    "porque": "La criptorquidia es un testículo que no ha bajado al escroto: «cripto» es oculto y «orqui», testículo.",
+    "descartes": {
+     "b": "Eso es la hipertrofia prostática.",
+     "c": "Eso es la orquitis.",
+     "d": "Eso es la epididimitis."
+    },
+    "truco": "Cripto = escondido; orqui = testículo."
+   }
+  },
+  {
+   "id": "t30-p005",
+   "tema": "embarazo",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Se considera parto a término el que se produce:",
+   "opciones": {
+    "a": "Entre las semanas 35 y 42 de gestación.",
+    "b": "Entre las semanas 36 y 40 de gestación.",
+    "c": "Entre las semanas 34 y 40 de gestación.",
+    "d": "Entre las semanas 37 y 42 de gestación."
+   },
+   "correcta": "d",
+   "explicacion": "A término: de la semana 37 a la 42.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de atención a la mujer gestante: embarazo, controles y educación sanitaria"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-embarazo",
+   "ideas": {
+    "a": "t30-termino-desde-35",
+    "b": "t30-termino-desde-35",
+    "c": "t30-termino-desde-35"
+   },
+   "leccion": {
+    "porque": "El parto es a término entre las semanas 37 y 42. Antes de la 37 es pretérmino y desde la 42, postérmino.",
+    "descartes": {
+     "a": "Antes de la 37 el parto es pretérmino.",
+     "b": "La semana 36 es pretérmino y el término llega hasta la 42.",
+     "c": "Antes de la 37 es pretérmino, y el término no acaba en la 40."
+    },
+    "truco": "La 37 abre la puerta y la 42 la cierra."
+   }
+  },
+  {
+   "id": "t30-p006",
+   "tema": "embarazo",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "El test de O'Sullivan:",
+   "opciones": {
+    "a": "Es una ecografía para detectar malformaciones cardíacas.",
+    "b": "Sirve para conocer el grupo sanguíneo del feto.",
+    "c": "Es un cribado de diabetes gestacional con una sobrecarga de 50 g de glucosa.",
+    "d": "Mide la cantidad de líquido amniótico."
+   },
+   "correcta": "c",
+   "explicacion": "Cribado de diabetes gestacional, semanas 24 a 28.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de atención a la mujer gestante: embarazo, controles y educación sanitaria"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-embarazo",
+   "ideas": {
+    "a": "t30-osullivan-al-bebe",
+    "b": "t30-osullivan-al-bebe",
+    "d": "t30-osullivan-al-bebe"
+   },
+   "leccion": {
+    "porque": "El test de O'Sullivan da a la gestante 50 g de glucosa y mide su glucemia a la hora: es el cribado de diabetes gestacional, entre las semanas 24 y 28.",
+    "descartes": {
+     "a": "No es una prueba de imagen: se mide la glucemia de la madre.",
+     "b": "No se analiza sangre del feto, sino la glucemia materna.",
+     "d": "El líquido amniótico se valora por ecografía; el O'Sullivan es una prueba de azúcar."
+    },
+    "truco": "O'Sullivan: azúcar de la madre."
+   }
+  },
+  {
+   "id": "t30-p007",
+   "tema": "embarazo",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Entre los consejos de educación sanitaria para la gestante, es correcto:",
+   "opciones": {
+    "a": "Comer el doble para alimentar bien al feto.",
+    "b": "Hacer una dieta variada y equilibrada, repartida en varias tomas al día.",
+    "c": "Tomar como mucho una copa de vino al día, con la comida.",
+    "d": "En el tercer trimestre, descansar boca arriba."
+   },
+   "correcta": "b",
+   "explicacion": "Dieta variada en varias tomas, alcohol cero y reposo en decúbito lateral izquierdo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de atención a la mujer gestante: embarazo, controles y educación sanitaria"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-embarazo",
+   "ideas": {
+    "a": "t30-comer-por-dos",
+    "c": "t30-alcohol-poco",
+    "d": "t30-reposo-boca-arriba"
+   },
+   "leccion": {
+    "porque": "La gestante debe comer mejor, no más: dieta variada y equilibrada, repartida en varias tomas, que además alivia náuseas y ardor.",
+    "descartes": {
+     "a": "Las necesidades aumentan de forma moderada, no al doble.",
+     "c": "No hay cantidad segura de alcohol en el embarazo: alcohol cero.",
+     "d": "Boca arriba el útero comprime la vena cava; se aconseja el decúbito lateral izquierdo."
+    },
+    "truco": "No por dos: para dos, y mejor."
+   }
+  },
+  {
+   "id": "t30-p008",
+   "tema": "parto_puerperio",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "El puerperio dura aproximadamente:",
+   "opciones": {
+    "a": "De 6 a 8 semanas después del parto.",
+    "b": "De 2 a 4 semanas después del parto.",
+    "c": "Hasta que dejan de salir loquios rojos, unos 10 días.",
+    "d": "Todo el tiempo que dure la lactancia materna."
+   },
+   "correcta": "a",
+   "explicacion": "Puerperio: de 6 a 8 semanas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de atención a la mujer gestante: parto y puerperio"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-parto-puerperio",
+   "ideas": {
+    "b": "t30-puerperio-corto",
+    "c": "t30-puerperio-corto",
+    "d": "t30-puerperio-lactancia"
+   },
+   "leccion": {
+    "porque": "El puerperio va desde la salida de la placenta hasta que el aparato genital vuelve a su estado previo: de 6 a 8 semanas, la cuarentena.",
+    "descartes": {
+     "b": "Se queda corto: la cuarentena ya son unas 6 semanas.",
+     "c": "Los loquios rojos duran pocos días, pero el útero tarda semanas en recuperarse.",
+     "d": "La lactancia puede durar años; el puerperio acaba cuando el útero vuelve a su estado previo."
+    },
+    "truco": "Cuarentena: 40 días, 6 semanas, hasta 8."
+   }
+  },
+  {
+   "id": "t30-p009",
+   "tema": "parto_puerperio",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "El alumbramiento es:",
+   "opciones": {
+    "a": "La salida del bebé por el canal del parto.",
+    "b": "La fase en que se dilata el cuello del útero.",
+    "c": "El primer llanto del recién nacido.",
+    "d": "La expulsión de la placenta y las membranas."
+   },
+   "correcta": "d",
+   "explicacion": "Tercera fase del parto: salen placenta y membranas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de atención a la mujer gestante: parto y puerperio"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-parto-puerperio",
+   "ideas": {
+    "a": "t30-alumbramiento-bebe",
+    "b": "t30-alumbramiento-bebe",
+    "c": "t30-alumbramiento-bebe"
+   },
+   "leccion": {
+    "porque": "El parto tiene tres fases: dilatación, expulsivo y alumbramiento. En el alumbramiento salen la placenta y las membranas.",
+    "descartes": {
+     "a": "Eso es el expulsivo.",
+     "b": "Eso es la dilatación, la primera fase.",
+     "c": "No es un momento del bebé, sino la tercera fase del parto."
+    },
+    "truco": "Abrir, salir, despegar."
+   }
+  },
+  {
+   "id": "t30-p010",
+   "tema": "parto_puerperio",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Sobre los loquios, es correcto:",
+   "opciones": {
+    "a": "Son una hemorragia que indica siempre una complicación.",
+    "b": "Empiezan blancos y se vuelven rojos con los días.",
+    "c": "Son la secreción vaginal normal del puerperio y pasan de rojos a serosos y a blancos.",
+    "d": "Desaparecen en las primeras 24 horas tras el parto."
+   },
+   "correcta": "c",
+   "explicacion": "Loquios: rojos, serosos y blancos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de atención a la mujer gestante: parto y puerperio"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-parto-puerperio",
+   "ideas": {
+    "a": "t30-loquios-anormales",
+    "b": "t30-loquios-anormales",
+    "d": "t30-puerperio-corto"
+   },
+   "leccion": {
+    "porque": "Los loquios salen de la zona donde estaba la placenta mientras cicatriza: primero rojos, luego serosos y al final blancos.",
+    "descartes": {
+     "a": "Son normales; lo anormal es que huelan mal o vuelvan a ser rojos y abundantes.",
+     "b": "Es al revés: de rojos a blancos según cicatriza el útero.",
+     "d": "Duran buena parte del puerperio, varias semanas."
+    },
+    "truco": "Rojo, rosa, blanco."
+   }
+  },
+  {
+   "id": "t30-p011",
+   "tema": "planificacion",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "¿Qué método anticonceptivo protege además frente a las infecciones de transmisión sexual?",
+   "opciones": {
+    "a": "La píldora anticonceptiva.",
+    "b": "El preservativo.",
+    "c": "El dispositivo intrauterino (DIU).",
+    "d": "La lactancia materna exclusiva."
+   },
+   "correcta": "b",
+   "explicacion": "Solo los métodos de barrera protegen de las ITS.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de planificación familiar y métodos anticonceptivos"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-planificacion",
+   "ideas": {
+    "a": "t30-anticonceptivo-its",
+    "c": "t30-anticonceptivo-its",
+    "d": "t30-lactancia-anticonceptiva"
+   },
+   "leccion": {
+    "porque": "El preservativo es un método de barrera: evita el embarazo y el contacto con secreciones y mucosas, así que protege también de las ITS.",
+    "descartes": {
+     "a": "Es un método hormonal: no hace de barrera.",
+     "c": "Actúa dentro del útero y no impide el contacto de las mucosas.",
+     "d": "Puede frenar la ovulación en unas condiciones concretas, pero no protege de las ITS."
+    },
+    "truco": "Contra las ITS, solo barrera."
+   }
+  },
+  {
+   "id": "t30-p012",
+   "tema": "planificacion",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Sobre la lactancia como método anticonceptivo, es correcto:",
+   "opciones": {
+    "a": "Solo es fiable con lactancia exclusiva, sin regla y en los primeros 6 meses.",
+    "b": "Mientras la madre dé el pecho no puede quedarse embarazada.",
+    "c": "Protege hasta que vuelva la primera regla, se dé el pecho como se dé.",
+    "d": "Además de evitar el embarazo, protege de las ITS."
+   },
+   "correcta": "a",
+   "explicacion": "Exclusiva, sin regla y menos de 6 meses.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de planificación familiar y métodos anticonceptivos"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-planificacion",
+   "ideas": {
+    "b": "t30-lactancia-anticonceptiva",
+    "c": "t30-lactancia-anticonceptiva",
+    "d": "t30-anticonceptivo-its"
+   },
+   "leccion": {
+    "porque": "La lactancia solo sirve como método con tres condiciones: exclusiva o casi, sin regla y antes de los 6 meses.",
+    "descartes": {
+     "b": "Solo frena la ovulación si se cumplen las tres condiciones.",
+     "c": "Se ovula antes de la primera regla, y con pocas tomas la ovulación vuelve.",
+     "d": "Ningún método que no sea de barrera protege de las ITS."
+    },
+    "truco": "Exclusiva, sin regla, menos de 6 meses."
+   }
+  },
+  {
+   "id": "t30-p013",
+   "tema": "planificacion",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "La anticoncepción de urgencia (píldora del día después):",
+   "opciones": {
+    "a": "Puede usarse como método anticonceptivo habitual.",
+    "b": "Protege de las infecciones de transmisión sexual.",
+    "c": "Es igual de eficaz se tome cuando se tome.",
+    "d": "Es más eficaz cuanto antes se toma después de la relación de riesgo."
+   },
+   "correcta": "d",
+   "explicacion": "Cuanto antes, mejor; nunca como método habitual.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), apartado de planificación familiar y métodos anticonceptivos"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-planificacion",
+   "ideas": {
+    "a": "t30-urgencia-habitual",
+    "b": "t30-anticonceptivo-its",
+    "c": "t30-urgencia-habitual"
+   },
+   "leccion": {
+    "porque": "La anticoncepción de urgencia es para un fallo puntual y pierde eficacia con las horas: hay que tomarla cuanto antes.",
+    "descartes": {
+     "a": "Es para situaciones puntuales y es menos eficaz que un método regular.",
+     "b": "No protege de las ITS.",
+     "c": "Su eficacia baja con las horas."
+    },
+    "truco": "Urgencia es excepción, no costumbre."
+   }
+  },
+  {
+   "id": "t30-p014",
+   "tema": "rn_nacimiento",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "El periodo neonatal comprende:",
+   "opciones": {
+    "a": "Los primeros 7 días de vida.",
+    "b": "Los primeros 10 días de vida.",
+    "c": "Los primeros 28 días de vida.",
+    "d": "Los primeros 40 días, igual que la cuarentena."
+   },
+   "correcta": "c",
+   "explicacion": "Periodo neonatal: 28 días.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: atención inmediata, adaptación y test de Apgar"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-nacimiento",
+   "ideas": {
+    "a": "t30-neonatal-corto",
+    "b": "t30-neonatal-corto",
+    "d": "t30-neonatal-cuarentena"
+   },
+   "leccion": {
+    "porque": "El periodo neonatal son los primeros 28 días de vida; su primera semana es el neonatal precoz.",
+    "descartes": {
+     "a": "Esa es solo la primera semana, el periodo neonatal precoz.",
+     "b": "Se queda corto: son cuatro semanas.",
+     "d": "La cuarentena es el puerperio de la madre."
+    },
+    "truco": "Neonato: cuatro semanas."
+   }
+  },
+  {
+   "id": "t30-p015",
+   "tema": "rn_nacimiento",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "El test de Apgar valora:",
+   "opciones": {
+    "a": "Peso, longitud y perímetro craneal.",
+    "b": "Frecuencia cardíaca, esfuerzo respiratorio, tono muscular, irritabilidad refleja y color.",
+    "c": "Glucemia y bilirrubina.",
+    "d": "Audición y visión."
+   },
+   "correcta": "b",
+   "explicacion": "Cinco parámetros, al minuto y a los cinco minutos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: atención inmediata, adaptación y test de Apgar"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-nacimiento",
+   "ideas": {
+    "a": "t30-apgar-somatometria",
+    "c": "t30-apgar-cribado",
+    "d": "t30-apgar-cribado"
+   },
+   "leccion": {
+    "porque": "El Apgar valora al minuto y a los cinco minutos la adaptación del recién nacido: frecuencia cardíaca, respiración, tono, reflejos y color, de 0 a 2 puntos cada uno.",
+    "descartes": {
+     "a": "Eso es la antropometría.",
+     "c": "Son análisis de sangre; el Apgar es una valoración clínica.",
+     "d": "La audición tiene su propio cribado, más tarde."
+    },
+    "truco": "Corazón, respiración, tono, reflejos y color."
+   }
+  },
+  {
+   "id": "t30-p016",
+   "tema": "rn_nacimiento",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "En la transición del feto a recién nacido:",
+   "opciones": {
+    "a": "La oxigenación pasa de la placenta a los pulmones y la eliminación de residuos, a riñones e hígado.",
+    "b": "Solo cambia la respiración; la circulación sigue siendo la fetal.",
+    "c": "La placenta sigue eliminando residuos hasta que se cae el cordón.",
+    "d": "El foramen oval se abre al nacer."
+   },
+   "correcta": "a",
+   "explicacion": "Cambian a la vez oxigenación, circulación y eliminación.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: atención inmediata, adaptación y test de Apgar"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-nacimiento",
+   "ideas": {
+    "b": "t30-transicion-solo-respirar",
+    "c": "t30-transicion-solo-respirar",
+    "d": "t30-transicion-solo-respirar"
+   },
+   "leccion": {
+    "porque": "Al nacer, los pulmones, los riñones y el hígado asumen lo que hacía la placenta, y la circulación fetal pasa a pulmonar.",
+    "descartes": {
+     "b": "La circulación también cambia: se cierran el foramen oval y el conducto arterioso.",
+     "c": "Al pinzar el cordón, la placenta deja de funcionar para el bebé.",
+     "d": "Al revés: se cierra."
+    },
+    "truco": "El bebé hace solo lo que hacía la placenta."
+   }
+  },
+  {
+   "id": "t30-p017",
+   "tema": "rn_nacimiento",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Si madre y recién nacido están bien tras el parto, se recomienda:",
+   "opciones": {
+    "a": "Llevarlo a la cuna térmica para pesarlo y medirlo antes de nada.",
+    "b": "Bañarlo para quitarle la vérnix antes de dárselo a la madre.",
+    "c": "Meterlo en la incubadora para que no pierda calor.",
+    "d": "Secar al bebé y colocarlo piel con piel sobre la madre."
+   },
+   "correcta": "d",
+   "explicacion": "Piel con piel inmediato si todo va bien.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: atención inmediata, adaptación y test de Apgar"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-nacimiento",
+   "ideas": {
+    "a": "t30-separar-para-cuidados",
+    "b": "t30-separar-para-cuidados",
+    "c": "t30-incubadora-solo-calor"
+   },
+   "leccion": {
+    "porque": "El piel con piel mantiene la temperatura, favorece la primera toma y el vínculo; lo demás se hace después, salvo identificar al bebé.",
+    "descartes": {
+     "a": "Pesar y medir pueden esperar; primero, piel con piel.",
+     "b": "No hace falta bañarlo ni quitar la vérnix, que protege la piel.",
+     "c": "El piel con piel mantiene la temperatura del bebé sano; la incubadora tiene otras indicaciones."
+    },
+    "truco": "Primero piel con piel; lo demás, después."
+   }
+  },
+  {
+   "id": "t30-p018",
+   "tema": "rn_constantes",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "La frecuencia cardíaca del recién nacido sano en reposo está:",
+   "opciones": {
+    "a": "Entre 60 y 80 latidos por minuto.",
+    "b": "Entre 60 y 100 latidos por minuto.",
+    "c": "Por encima de 100 y hasta unos 160 latidos por minuto.",
+    "d": "Entre 100 y 120 latidos por minuto."
+   },
+   "correcta": "c",
+   "explicacion": "Por encima de 100 y hasta 160.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: constantes vitales (frecuencia cardíaca). Los manuales dan 100-160 o 120-160 lpm"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-constantes",
+   "ideas": {
+    "a": "t30-fc-como-adulto",
+    "b": "t30-fc-como-adulto",
+    "d": "t30-fc-100-120"
+   },
+   "leccion": {
+    "porque": "El recién nacido tiene una frecuencia cardíaca alta. Las plantillas del SCS dieron «100/160» en 2024 y «120/160» en 2026; las dos acaban en 160 y dejan fuera los rangos del adulto.",
+    "descartes": {
+     "a": "Es una frecuencia muy baja: en el recién nacido sería bradicardia.",
+     "b": "Es el rango del adulto.",
+     "d": "Se queda corto: el techo es de unos 160."
+    },
+    "truco": "Techo, 160; por debajo de 100, bradicardia."
+   }
+  },
+  {
+   "id": "t30-p019",
+   "tema": "rn_constantes",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Un recién nacido en reposo tiene 80 latidos por minuto. Esto:",
+   "opciones": {
+    "a": "Es normal, como en el adulto.",
+    "b": "Es bradicardia y se comunica a enfermería.",
+    "c": "Es algo alta para su edad.",
+    "d": "Es normal: el recién nacido tiene el pulso más lento que un niño mayor."
+   },
+   "correcta": "b",
+   "explicacion": "Por debajo de 100 es bradicardia en el recién nacido.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: constantes vitales (frecuencia cardíaca). Los manuales dan 100-160 o 120-160 lpm"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-constantes",
+   "ideas": {
+    "a": "t30-fc-como-adulto",
+    "c": "t30-fc-como-adulto",
+    "d": "t30-fc-como-adulto"
+   },
+   "leccion": {
+    "porque": "En el recién nacido, una frecuencia por debajo de 100 es bradicardia: el TCAE la comunica enseguida.",
+    "descartes": {
+     "a": "Lo normal del adulto es bajo para un recién nacido.",
+     "c": "Es al revés: para un recién nacido es baja.",
+     "d": "Cuanto más pequeño, más rápida es la frecuencia cardíaca."
+    },
+    "truco": "Recién nacido por debajo de 100: aviso."
+   }
+  },
+  {
+   "id": "t30-p020",
+   "tema": "rn_constantes",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "La frecuencia cardíaca del recién nacido se valora preferentemente:",
+   "opciones": {
+    "a": "Auscultando el latido apical durante un minuto completo.",
+    "b": "Palpando el pulso radial durante 15 segundos y multiplicando por 4.",
+    "c": "Palpando el pulso radial durante un minuto.",
+    "d": "Auscultando 15 segundos y multiplicando por 4."
+   },
+   "correcta": "a",
+   "explicacion": "Apical, un minuto completo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: constantes vitales (frecuencia cardíaca). Los manuales dan 100-160 o 120-160 lpm"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-constantes",
+   "ideas": {
+    "b": "t30-pulso-radial",
+    "c": "t30-pulso-radial",
+    "d": "t30-pulso-radial"
+   },
+   "leccion": {
+    "porque": "Se ausculta el latido en la punta del corazón durante un minuto completo, porque el pulso periférico es difícil de palpar y el ritmo es muy rápido.",
+    "descartes": {
+     "b": "El pulso radial casi no se palpa y multiplicar aumenta el error.",
+     "c": "En el recién nacido se ausculta el latido apical.",
+     "d": "Con un ritmo tan rápido se cuenta el minuto entero."
+    },
+    "truco": "Fonendo en el pecho y un minuto entero."
+   }
+  },
+  {
+   "id": "t30-p021",
+   "tema": "rn_somatometria",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Son medidas antropométricas del recién nacido:",
+   "opciones": {
+    "a": "Peso, longitud, frecuencia cardíaca y coloración.",
+    "b": "Longitud, oxigenación y peso.",
+    "c": "Peso, temperatura y test de Apgar.",
+    "d": "Peso, longitud y perímetro craneal."
+   },
+   "correcta": "d",
+   "explicacion": "Peso, longitud y perímetro craneal.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: somatometría, control de peso y percentiles"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-somatometria",
+   "ideas": {
+    "a": "t30-antropometria-constantes",
+    "b": "t30-antropometria-constantes",
+    "c": "t30-antropometria-constantes"
+   },
+   "leccion": {
+    "porque": "La antropometría mide el tamaño del cuerpo: peso, longitud y perímetro craneal (y a veces el torácico).",
+    "descartes": {
+     "a": "La frecuencia cardíaca es una constante vital y la coloración, un dato de la exploración.",
+     "b": "La oxigenación no se mide con báscula ni cinta.",
+     "c": "La temperatura es una constante y el Apgar valora la adaptación."
+    },
+    "truco": "Antropometría: báscula y cinta."
+   }
+  },
+  {
+   "id": "t30-p022",
+   "tema": "rn_somatometria",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Un recién nacido está en el percentil 25 de peso. Significa que:",
+   "opciones": {
+    "a": "Pesa un 25 % de lo que debería.",
+    "b": "Pesa un 25 % menos de lo normal.",
+    "c": "El 25 % de los recién nacidos de su edad y sexo pesan menos que él.",
+    "d": "Es una medida que se tomó en la ecografía, antes de nacer."
+   },
+   "correcta": "c",
+   "explicacion": "Percentil 25: un 25 % pesa menos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: somatometría, control de peso y percentiles"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-somatometria",
+   "ideas": {
+    "a": "t30-percentil-porcentaje",
+    "b": "t30-percentil-porcentaje",
+    "d": "t30-percentil-intrauterino"
+   },
+   "leccion": {
+    "porque": "El percentil sitúa una medida dentro de la población de la misma edad y sexo: en el 25, una cuarta parte pesa menos y tres cuartas partes, más.",
+    "descartes": {
+     "a": "El percentil es un puesto, no un porcentaje del peso ideal.",
+     "b": "No mide cuánto le falta: dice cuántos quedan por debajo.",
+     "d": "Los percentiles son estadística descriptiva y se usan en las curvas de crecimiento tras nacer."
+    },
+    "truco": "Percentil 25: tiene 25 por detrás en una fila de 100."
+   }
+  },
+  {
+   "id": "t30-p023",
+   "tema": "rn_somatometria",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "En el hospital, el control de peso del recién nacido sano:",
+   "opciones": {
+    "a": "Solo se hace al nacer y al alta.",
+    "b": "Se hace por primera vez en la sala de partos y después una vez al día.",
+    "c": "No se hace de forma protocolaria.",
+    "d": "Se suspende si pierde algo de peso, y se le da fórmula."
+   },
+   "correcta": "b",
+   "explicacion": "Primer peso en paritorio y después a diario.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: somatometría, control de peso y percentiles"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-somatometria",
+   "ideas": {
+    "a": "t30-peso-no-protocolo",
+    "c": "t30-peso-no-protocolo",
+    "d": "t30-perdida-peso-enfermedad"
+   },
+   "leccion": {
+    "porque": "El primer peso y la talla se toman tras el nacimiento, en la sala de partos; después se pesa una vez al día, a la misma hora, desnudo y en la misma báscula.",
+    "descartes": {
+     "a": "Se pesa a diario mientras está ingresado.",
+     "c": "Es un control protocolizado: a diario y en las mismas condiciones.",
+     "d": "Una pérdida de hasta un 10 % es fisiológica y no obliga a suplementar."
+    },
+    "truco": "Peso diario y siempre igual."
+   }
+  },
+  {
+   "id": "t30-p024",
+   "tema": "rn_aspecto",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "La sustancia blanquecina, de grasa y células descamadas, que recubre la piel del recién nacido es:",
+   "opciones": {
+    "a": "La vérnix caseosa.",
+    "b": "El lanugo.",
+    "c": "Las perlas de Epstein.",
+    "d": "El milium."
+   },
+   "correcta": "a",
+   "explicacion": "Vérnix caseosa.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: características físicas (piel, cráneo, cordón, deposiciones)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-aspecto",
+   "ideas": {
+    "b": "t30-vernix-lanugo",
+    "c": "t30-perlas-epstein-piel",
+    "d": "t30-perlas-epstein-piel"
+   },
+   "leccion": {
+    "porque": "La vérnix caseosa es una capa blanquecina de grasa y células de descamación que protege la piel del recién nacido.",
+    "descartes": {
+     "b": "El lanugo es vello fino.",
+     "c": "Son quistes blancos del paladar.",
+     "d": "Son puntitos blancos de la nariz y la barbilla."
+    },
+    "truco": "Vérnix, queso; lanugo, lana."
+   }
+  },
+  {
+   "id": "t30-p025",
+   "tema": "rn_aspecto",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Las primeras deposiciones del recién nacido:",
+   "opciones": {
+    "a": "Se llaman meconio y son amarillas y líquidas.",
+    "b": "Son amarillas porque proceden del calostro.",
+    "c": "Son heces de transición, de color marrón claro.",
+    "d": "Se llaman meconio y son verde oscuro, espesas y pegajosas."
+   },
+   "correcta": "d",
+   "explicacion": "Meconio: verde negruzco y pegajoso.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: características físicas (piel, cráneo, cordón, deposiciones)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-aspecto",
+   "ideas": {
+    "a": "t30-meconio-amarillo",
+    "b": "t30-meconio-amarillo",
+    "c": "t30-meconio-amarillo"
+   },
+   "leccion": {
+    "porque": "El meconio se forma en el intestino fetal con líquido amniótico, células, moco y bilis: por eso es verde oscuro y pegajoso.",
+    "descartes": {
+     "a": "Las amarillas llegan después, con la leche.",
+     "b": "El meconio se forma en el útero, antes de cualquier toma.",
+     "c": "Las de transición van después del meconio."
+    },
+    "truco": "Meconio: negro, pegajoso y el primero."
+   }
+  },
+  {
+   "id": "t30-p026",
+   "tema": "rn_aspecto",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Las fontanelas del recién nacido:",
+   "opciones": {
+    "a": "Son una zona frágil que no se debe tocar al lavar la cabeza.",
+    "b": "Son un defecto del cierre del cráneo.",
+    "c": "Son espacios no óseos de tejido fibroso que facilitan la salida de la cabeza por el canal del parto.",
+    "d": "Son huesos blandos que se rompen con facilidad."
+   },
+   "correcta": "c",
+   "explicacion": "Fontanelas: espacios fibrosos entre los huesos del cráneo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: características físicas (piel, cráneo, cordón, deposiciones)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-aspecto",
+   "ideas": {
+    "a": "t30-fontanela-defecto",
+    "b": "t30-fontanela-defecto",
+    "d": "t30-fontanela-defecto"
+   },
+   "leccion": {
+    "porque": "Las fontanelas son espacios no óseos, de tejido fibroso y elástico, que permiten moldear la cabeza en el parto y el crecimiento del cerebro.",
+    "descartes": {
+     "a": "Están cubiertas por una membrana resistente: se lavan con suavidad.",
+     "b": "Son normales y tienen una función: moldear la cabeza y dejar crecer al cerebro.",
+     "d": "No son hueso: son tejido fibroso entre los huesos."
+    },
+    "truco": "Fontanela: hueco blando, no frágil."
+   }
+  },
+  {
+   "id": "t30-p027",
+   "tema": "rn_aspecto",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "El cordón umbilical:",
+   "opciones": {
+    "a": "Tiene dos venas y una arteria.",
+    "b": "Tiene dos arterias y una vena.",
+    "c": "Tiene una arteria y una vena.",
+    "d": "Tiene dos arterias y dos venas."
+   },
+   "correcta": "b",
+   "explicacion": "Dos arterias y una vena.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: características físicas (piel, cráneo, cordón, deposiciones)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-aspecto",
+   "ideas": {
+    "a": "t30-cordon-dos-venas",
+    "c": "t30-cordon-dos-venas",
+    "d": "t30-cordon-dos-venas"
+   },
+   "leccion": {
+    "porque": "El cordón umbilical une feto y placenta, mide unos 50 cm y tiene dos arterias y una vena envueltas en gelatina de Wharton.",
+    "descartes": {
+     "a": "Es al revés: una sola vena.",
+     "c": "Son tres vasos: dos arterias y una vena.",
+     "d": "Hay una sola vena umbilical."
+    },
+    "truco": "Una vena trae; dos arterias llevan."
+   }
+  },
+  {
+   "id": "t30-p028",
+   "tema": "rn_aspecto",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Sobre la coloración del recién nacido, es correcto:",
+   "opciones": {
+    "a": "Una ictericia en las primeras 24 horas de vida se considera patológica.",
+    "b": "La ictericia fisiológica aparece en las primeras horas tras el parto.",
+    "c": "Unas manos y pies azulados en las primeras horas son siempre una urgencia.",
+    "d": "Cualquier ictericia del recién nacido es fisiológica."
+   },
+   "correcta": "a",
+   "explicacion": "Ictericia el primer día: patológica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: características físicas (piel, cráneo, cordón, deposiciones)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-aspecto",
+   "ideas": {
+    "b": "t30-ictericia-primer-dia",
+    "c": "t30-acrocianosis-urgencia",
+    "d": "t30-ictericia-primer-dia"
+   },
+   "leccion": {
+    "porque": "La ictericia fisiológica aparece a partir del segundo o tercer día; si aparece en las primeras 24 horas, se considera patológica y se comunica.",
+    "descartes": {
+     "b": "La fisiológica aparece a partir del segundo o tercer día.",
+     "c": "La acrocianosis de las primeras horas es normal; la alarma es la cianosis central.",
+     "d": "Si aparece en las primeras 24 horas, se considera patológica."
+    },
+    "truco": "Amarillo el primer día no es normal."
+   }
+  },
+  {
+   "id": "t30-p029",
+   "tema": "rn_cuidados",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "En la higiene de los ojos del recién nacido:",
+   "opciones": {
+    "a": "Se limpian del ángulo externo al interno, con una gasa distinta para cada ojo.",
+    "b": "Se limpian del ángulo externo al interno, con la misma gasa.",
+    "c": "Solo se limpian si tienen legañas.",
+    "d": "Se limpian del ángulo interno al externo, con una gasa distinta para cada ojo."
+   },
+   "correcta": "d",
+   "explicacion": "Interno a externo, una gasa por ojo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: higiene y cuidados básicos (ojos, cordón umbilical, baño, sueño)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-cuidados",
+   "ideas": {
+    "a": "t30-ojos-externo-interno",
+    "b": "t30-ojos-externo-interno",
+    "c": "t30-ojos-solo-secrecion"
+   },
+   "leccion": {
+    "porque": "Se limpia del ángulo interno al externo para alejar la suciedad del lagrimal, con una gasa estéril distinta para cada ojo.",
+    "descartes": {
+     "a": "Así se lleva la suciedad al lagrimal.",
+     "b": "Dirección equivocada, y una gasa para los dos puede pasar una infección.",
+     "c": "La limpieza de los ojos es diaria."
+    },
+    "truco": "De la nariz a la oreja, y gasa nueva en cada ojo."
+   }
+  },
+  {
+   "id": "t30-p030",
+   "tema": "rn_cuidados",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Mientras el recién nacido conserva el cordón umbilical, en el baño se recomienda:",
+   "opciones": {
+    "a": "No lavarlo hasta que se caiga el cordón.",
+    "b": "Lavar el cordón con agua oxigenada en cada baño.",
+    "c": "Un baño de esponja, sin sumergir el muñón, y secarlo bien al terminar.",
+    "d": "Dejar el cordón cubierto con una gasa húmeda tras el baño."
+   },
+   "correcta": "c",
+   "explicacion": "Baño de esponja sin sumergir el muñón.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: higiene y cuidados básicos (ojos, cordón umbilical, baño, sueño)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-cuidados",
+   "ideas": {
+    "a": "t30-no-lavar-hasta-caida",
+    "b": "t30-cordon-antiseptico",
+    "d": "t30-cordon-antiseptico"
+   },
+   "leccion": {
+    "porque": "Mientras conserva el cordón, se lava al recién nacido con esponja, sin sumergir el muñón, y se seca bien al terminar.",
+    "descartes": {
+     "a": "Se le puede lavar desde el principio, con esponja.",
+     "b": "El cordón se mantiene limpio y seco; el agua oxigenada no es la cura de rutina.",
+     "d": "La humedad retrasa la caída del cordón: tiene que quedar seco y al aire."
+    },
+    "truco": "Se lava al bebé; el muñón, sin sumergir y seco."
+   }
+  },
+  {
+   "id": "t30-p031",
+   "tema": "rn_cuidados",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Para la cura del cordón umbilical, en general se recomienda:",
+   "opciones": {
+    "a": "Lavarlo solo con agua oxigenada.",
+    "b": "Mantenerlo limpio, seco y al aire, y avisar si enrojece, huele mal o supura.",
+    "c": "Taparlo con el pañal para protegerlo.",
+    "d": "No mojarlo nunca hasta que se caiga."
+   },
+   "correcta": "b",
+   "explicacion": "Cura seca y vigilar signos de infección.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: higiene y cuidados básicos (ojos, cordón umbilical, baño, sueño)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-cuidados",
+   "ideas": {
+    "a": "t30-cordon-antiseptico",
+    "c": "t30-cordon-antiseptico",
+    "d": "t30-no-lavar-hasta-caida"
+   },
+   "leccion": {
+    "porque": "El cordón se seca y se cae antes si está limpio, seco y al aire. Enrojecimiento, mal olor o supuración son signos de infección.",
+    "descartes": {
+     "a": "La cura de rutina es seca; si se ensucia, agua y jabón.",
+     "c": "El pañal se dobla por debajo para que el cordón no se moje.",
+     "d": "Se puede limpiar con agua y jabón si se ensucia, secándolo bien."
+    },
+    "truco": "Cordón: limpio, seco y al aire."
+   }
+  },
+  {
+   "id": "t30-p032",
+   "tema": "rn_cuidados",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Para prevenir la muerte súbita del lactante, se recomienda acostarlo:",
+   "opciones": {
+    "a": "Boca arriba, en colchón firme y sin almohada.",
+    "b": "Boca abajo, para que no se atragante si vomita.",
+    "c": "De lado, sujeto con cojines.",
+    "d": "Boca abajo sobre un colchón blando."
+   },
+   "correcta": "a",
+   "explicacion": "Boca arriba, colchón firme, nada suelto.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad del recién nacido: higiene y cuidados básicos (ojos, cordón umbilical, baño, sueño)"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-rn-cuidados",
+   "ideas": {
+    "b": "t30-dormir-boca-abajo",
+    "c": "t30-dormir-boca-abajo",
+    "d": "t30-dormir-boca-abajo"
+   },
+   "leccion": {
+    "porque": "La postura boca arriba, en colchón firme y sin objetos sueltos, reduce el riesgo de muerte súbita del lactante.",
+    "descartes": {
+     "b": "Boca abajo aumenta el riesgo de muerte súbita, y boca arriba no se atraganta.",
+     "c": "De lado puede girarse boca abajo, y los cojines son un riesgo.",
+     "d": "Doble riesgo: postura y colchón blando."
+    },
+    "truco": "A dormir, boca arriba."
+   }
+  },
+  {
+   "id": "t30-p033",
+   "tema": "lactancia",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Sobre las hormonas de la lactancia, es correcto:",
+   "opciones": {
+    "a": "La oxitocina produce la leche y la prolactina la hace salir.",
+    "b": "La oxitocina produce la leche y también la hace salir.",
+    "c": "La vasopresina produce la leche y la oxitocina la hace salir.",
+    "d": "La prolactina estimula la producción de leche y la oxitocina, su salida."
+   },
+   "correcta": "d",
+   "explicacion": "Prolactina produce; oxitocina expulsa.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de alimentación del lactante: lactancia materna y artificial"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-lactancia",
+   "ideas": {
+    "a": "t30-oxitocina-produce",
+    "b": "t30-oxitocina-produce",
+    "c": "t30-oxitocina-produce"
+   },
+   "leccion": {
+    "porque": "La prolactina estimula la producción de leche y sube con la succión; la oxitocina contrae los alveolos y hace salir la leche.",
+    "descartes": {
+     "a": "Es al revés.",
+     "b": "La producción depende de la prolactina.",
+     "c": "La vasopresina regula el agua del cuerpo; la leche la produce la prolactina."
+    },
+    "truco": "Pro-lact-ina produce; oxitocina expulsa."
+   }
+  },
+  {
+   "id": "t30-p034",
+   "tema": "lactancia",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "El calostro:",
+   "opciones": {
+    "a": "Es poco nutritivo y conviene dar fórmula hasta que suba la leche.",
+    "b": "Es pobre en defensas.",
+    "c": "Es rico en inmunoglobulinas y proteínas y sale en poca cantidad los primeros días.",
+    "d": "Es la leche de transición, que aparece hacia las dos semanas."
+   },
+   "correcta": "c",
+   "explicacion": "Calostro: poco, rico en defensas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de alimentación del lactante: lactancia materna y artificial"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-lactancia",
+   "ideas": {
+    "a": "t30-calostro-insuficiente",
+    "b": "t30-calostro-insuficiente",
+    "d": "t30-calostro-otro-nombre"
+   },
+   "leccion": {
+    "porque": "El calostro se secreta al final del embarazo y los primeros días tras el parto: poca cantidad, rico en inmunoglobulinas y proteínas.",
+    "descartes": {
+     "a": "Es lo que necesita el recién nacido; sin indicación no se suplementa.",
+     "b": "Al contrario: es muy rico en inmunoglobulinas.",
+     "d": "La leche de transición va después del calostro."
+    },
+    "truco": "Calostro, transición, madura."
+   }
+  },
+  {
+   "id": "t30-p035",
+   "tema": "lactancia",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Según la OMS, la lactancia materna:",
+   "opciones": {
+    "a": "Debe ser exclusiva durante 6 meses, pero con agua los días de calor.",
+    "b": "Debe ser exclusiva durante los primeros 6 meses.",
+    "c": "Debe ser exclusiva solo hasta los 4 meses y después introducir papillas.",
+    "d": "Debe darse cada 3 horas, con horario fijo."
+   },
+   "correcta": "b",
+   "explicacion": "Exclusiva 6 meses, a demanda.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Lactancia materna (página temática)",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "página temática vigente, sin fecha de edición",
+    "url": "https://www.who.int/health-topics/breastfeeding"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-lactancia",
+   "ideas": {
+    "a": "t30-agua-suplementaria",
+    "c": "t30-agua-suplementaria",
+    "d": "t30-lactancia-horario"
+   },
+   "leccion": {
+    "porque": "La OMS recomienda lactancia materna exclusiva durante los 6 primeros meses, sin agua ni otros alimentos, y complementada después hasta los 2 años o más.",
+    "descartes": {
+     "a": "Exclusiva quiere decir sin agua: la leche cubre la sed.",
+     "c": "La OMS recomienda 6 meses de lactancia exclusiva.",
+     "d": "Se da a demanda, sin horarios."
+    },
+    "truco": "Seis meses: solo pecho, ni agua."
+   }
+  },
+  {
+   "id": "t30-p036",
+   "tema": "lactancia",
+   "subtema": "",
+   "materia": 30,
+   "enunciado": "Al preparar un biberón de leche de fórmula:",
+   "opciones": {
+    "a": "Se pone primero el agua y después los cacitos rasos que indica el fabricante.",
+    "b": "Se pone primero el polvo y se completa con agua.",
+    "c": "Conviene añadir un cacito de más para que se sacie.",
+    "d": "Se aprietan los cacitos para que quepa más polvo."
+   },
+   "correcta": "a",
+   "explicacion": "Agua primero, cacito raso.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con: Técnicas básicas de enfermería, Pérez de la Plaza y Fernández Espinosa (McGraw-Hill), unidad de alimentación del lactante: lactancia materna y artificial"
+   },
+   "imagen": null,
+   "verificado_el": "2026-12-02",
+   "subdestreza": "t30-lactancia",
+   "ideas": {
+    "b": "t30-biberon-mas-polvo",
+    "c": "t30-biberon-mas-polvo",
+    "d": "t30-biberon-mas-polvo"
+   },
+   "leccion": {
+    "porque": "La proporción la marca el fabricante: primero el agua medida y luego los cacitos rasos, sin apretar.",
+    "descartes": {
+     "b": "Así no se respeta la proporción: el agua se mide primero.",
+     "c": "Un biberón concentrado sobrecarga los riñones.",
+     "d": "El cacito va raso y sin apretar."
+    },
+    "truco": "Agua primero; cacito raso."
    }
   }
  ],

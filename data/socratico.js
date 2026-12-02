@@ -1157,5 +1157,71 @@ window.SOCRATICO = Object.assign(window.SOCRATICO || {}, { temas: {
     "preguntas": 6
    }
   ]
+ },
+ "30": {
+  "titulo": "Gestante, parto, puerperio y recién nacido sano",
+  "fichero": "data/socratico/t30.js",
+  "subdestrezas": [
+   {
+    "id": "t30-reproduccion",
+    "nombre": "Aparato reproductor y fecundación",
+    "objetivo": "Distinguir caracteres sexuales primarios y secundarios, separar genitales internos y externos, nombrar las alteraciones genitales más preguntadas y saber dónde ocurre la fecundación.",
+    "preguntas": 10
+   },
+   {
+    "id": "t30-embarazo",
+    "nombre": "Embarazo y educación sanitaria de la gestante",
+    "objetivo": "Saber cuándo un parto es a término, para qué sirve el test de O'Sullivan y qué aconsejar a la gestante sobre alimentación, hábitos y reposo.",
+    "preguntas": 5
+   },
+   {
+    "id": "t30-parto-puerperio",
+    "nombre": "Parto y puerperio",
+    "objetivo": "Ordenar las fases del parto, decir cuánto dura el puerperio y reconocer los loquios normales y los signos que hay que comunicar.",
+    "preguntas": 4
+   },
+   {
+    "id": "t30-planificacion",
+    "nombre": "Planificación familiar",
+    "objetivo": "Saber qué método protege también de las ITS, cuándo vale la lactancia como anticonceptivo y para qué es la anticoncepción de urgencia.",
+    "preguntas": 3
+   },
+   {
+    "id": "t30-rn-nacimiento",
+    "nombre": "Atención inmediata y adaptación del recién nacido",
+    "objetivo": "Definir el periodo neonatal, explicar los cambios de la transición a la vida extrauterina, conocer el test de Apgar, el piel con piel y la función de la incubadora.",
+    "preguntas": 8
+   },
+   {
+    "id": "t30-rn-constantes",
+    "nombre": "Frecuencia cardíaca del recién nacido",
+    "objetivo": "Dar el rango normal de frecuencia cardíaca del recién nacido en reposo, reconocer la bradicardia y saber cómo se valora.",
+    "preguntas": 5
+   },
+   {
+    "id": "t30-rn-somatometria",
+    "nombre": "Antropometría, control de peso y percentiles",
+    "objetivo": "Nombrar las medidas antropométricas, saber cuándo y cómo se pesa al recién nacido en el hospital e interpretar un percentil.",
+    "preguntas": 7
+   },
+   {
+    "id": "t30-rn-aspecto",
+    "nombre": "Características físicas del recién nacido",
+    "objetivo": "Reconocer vérnix caseosa, lanugo, meconio, fontanelas, cordón umbilical y los cambios de color normales y de alarma.",
+    "preguntas": 10
+   },
+   {
+    "id": "t30-rn-cuidados",
+    "nombre": "Higiene y cuidados básicos del recién nacido",
+    "objetivo": "Limpiar los ojos correctamente, bañar al recién nacido que conserva el cordón, cuidar el cordón umbilical y acostarlo de forma segura.",
+    "preguntas": 6
+   },
+   {
+    "id": "t30-lactancia",
+    "nombre": "Lactancia materna y artificial",
+    "objetivo": "Distinguir prolactina y oxitocina, conocer el calostro y las fases de la leche, la lactancia a demanda y exclusiva y la preparación del biberón.",
+    "preguntas": 6
+   }
+  ]
  }
 } });
