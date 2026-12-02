@@ -20,7 +20,7 @@
   }
  },
  "comprobado_el": "2026-12-02",
- "tono": "Frases cortas, tú, sin elogios de relleno. Las preguntas guía no dan la respuesta: la acercan.",
+ "tono": "Socrático y pedagógico: tú, frases cortas, sin elogios de relleno. Cada paso pregunta en vez de afirmar; si se falla, da una pista que es otra pregunta y deja intentarlo otra vez; al cerrar, explica el porqué. Reconoce que el error es razonable antes de corregirlo.",
  "subdestrezas": [
   {
    "id": "t1-estructura",
@@ -123,14 +123,15 @@
       "No lleva número"
      ],
      "correcta": 0,
+     "pista": "Piensa en la palabra «preliminar»: ¿va antes o forma parte de la lista numerada?",
+     "tras": "El Preliminar va antes del Título I y no lleva número. Los derechos abren la numeración.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "Título I",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#ti",
       "cita": "TÍTULO I De los derechos y deberes fundamentales"
-     },
-     "tras": "Entonces el Preliminar va antes del I, sin número."
+     }
     },
     {
      "tipo": "elegir",
@@ -141,14 +142,15 @@
       "Título XI"
      ],
      "correcta": 0,
+     "pista": "Cuenta desde los derechos (I), pasando por la Corona (II), hasta la reforma, que cierra la Constitución.",
+     "tras": "La reforma constitucional cierra la Constitución: es el Título X.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "Título X",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#tx",
       "cita": "TÍTULO X De la reforma constitucional"
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "completar",
@@ -166,7 +168,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#tx",
       "cita": "TÍTULO X De la reforma constitucional"
      },
-     "tras": null
+     "tras": "Del I al X hay diez títulos. El Preliminar va aparte, sin número: once bloques, diez numerados.",
+     "pista": "Si empiezas a contar en I y terminas en X, ¿cuántos números has dicho?"
     }
    ],
    "leccion": {
@@ -186,13 +189,6 @@
       "articulo": "Título I",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#ti",
       "cita": "TÍTULO I De los derechos y deberes fundamentales"
-     },
-     {
-      "tipo": "norma",
-      "norma": "CE",
-      "articulo": "Título X",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#tx",
-      "cita": "TÍTULO X De la reforma constitucional"
      }
     ]
    }
@@ -212,14 +208,15 @@
       "Las Cortes Generales"
      ],
      "correcta": 0,
+     "pista": "La Constitución empieza por lo que tienen las personas, antes que por los órganos del Estado. ¿Qué encaja con eso?",
+     "tras": "El Título I es de las personas: sus derechos y deberes fundamentales.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "Título I",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#ti",
       "cita": "TÍTULO I De los derechos y deberes fundamentales"
-     },
-     "tras": "La Constitución pone primero a las personas y sus derechos."
+     }
     },
     {
      "tipo": "elegir",
@@ -230,14 +227,15 @@
       "Título Preliminar"
      ],
      "correcta": 0,
+     "pista": "Si el I ya está ocupado por los derechos, ¿cuál es el primer título libre para una institución?",
+     "tras": "Después de los derechos vienen las instituciones, empezando por la Corona en el Título II.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "Título II",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#tii",
       "cita": "TÍTULO II De la Corona"
-     },
-     "tras": null
+     }
     }
    ],
    "leccion": {
@@ -276,14 +274,15 @@
       "De los principios rectores"
      ],
      "correcta": 0,
+     "pista": "Antes de hablar de derechos, la Constitución dice quién es titular de ellos. ¿Qué capítulo haría eso?",
+     "tras": "El capítulo primero dice quién es español y qué pasa con los extranjeros: los titulares, antes que los derechos.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "Título I, capítulo I",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#cprimero",
       "cita": "CAPÍTULO PRIMERO De los españoles y los extranjeros"
-     },
-     "tras": "Es el de nacionalidad, mayoría de edad y extranjeros."
+     }
     },
     {
      "tipo": "ordenar",
@@ -302,7 +301,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#ccuarto",
       "cita": "CAPÍTULO CUARTO De las garantías de las libertades y derechos fundamentales"
      },
-     "tras": null
+     "tras": "Quién, qué derechos, qué guía al poder público, cómo se protegen y cuándo se suspenden: ese es el orden.",
+     "pista": "Sigue la lógica: quién (1), qué derechos (2), qué debe hacer el poder público (3), cómo se protegen (4) y cuándo se suspenden (5)."
     }
    ],
    "leccion": {
@@ -322,13 +322,6 @@
       "articulo": "Título I, capítulo II, sección 1.ª",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#s1",
       "cita": "Sección 1.ª De los derechos fundamentales y de las libertades públicas"
-     },
-     {
-      "tipo": "norma",
-      "norma": "CE",
-      "articulo": "Título I, capítulo III",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#ctercero",
-      "cita": "CAPÍTULO TERCERO De los principios rectores de la política social y económica"
      }
     ]
    }
@@ -348,14 +341,15 @@
       "De los derechos y deberes de los ciudadanos"
      ],
      "correcta": 0,
+     "pista": "Busca el título más general, el que puede abarcar tanto derechos fundamentales como derechos y deberes de los ciudadanos.",
+     "tras": "«Derechos y libertades» es el paraguas que cubre las dos secciones.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "Título I, capítulo II",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#csegundo",
       "cita": "CAPÍTULO SEGUNDO Derechos y libertades"
-     },
-     "tras": "«Derechos y libertades» es el paraguas."
+     }
     },
     {
      "tipo": "vf",
@@ -368,7 +362,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#s2",
       "cita": "Sección 2.ª De los derechos y deberes de los ciudadanos"
      },
-     "tras": null
+     "tras": "Las dos secciones dividen el capítulo segundo. Por eso el Título I sigue teniendo cinco capítulos.",
+     "pista": "Si las secciones fueran capítulos, ¿cuántos capítulos tendría el Título I? Recuerda que tiene cinco."
     }
    ],
    "leccion": {
@@ -388,13 +383,6 @@
       "articulo": "Título I, capítulo II, sección 1.ª",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#s1",
       "cita": "Sección 1.ª De los derechos fundamentales y de las libertades públicas"
-     },
-     {
-      "tipo": "norma",
-      "norma": "CE",
-      "articulo": "Título I, capítulo II, sección 2.ª",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#s2",
-      "cita": "Sección 2.ª De los derechos y deberes de los ciudadanos"
      }
     ]
    }
@@ -414,14 +402,15 @@
       "10.1, junto a la dignidad"
      ],
      "correcta": 0,
+     "pista": "La seguridad jurídica aparece junto a otros conceptos técnicos: legalidad, jerarquía normativa, publicidad de las normas. ¿En qué lista encaja?",
+     "tras": "La seguridad jurídica está en el 9.3, en una lista de principios que la Constitución garantiza.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "9.3",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9",
       "cita": "La Constitución garantiza el principio de legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos."
-     },
-     "tras": "El 9.3 es una lista de principios que la Constitución garantiza."
+     }
     },
     {
      "tipo": "elegir",
@@ -432,14 +421,15 @@
       "Fundamento del orden político"
      ],
      "correcta": 0,
+     "pista": "Lee el comienzo del 1.1: «propugna como … superiores de su ordenamiento jurídico».",
+     "tras": "El 1.1 habla de «valores superiores». El 9.3 habla de principios que «garantiza». Son dos listas distintas.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "1.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1",
       "cita": "España se constituye en un Estado social y democrático de Derecho, que propugna como valores superiores de su ordenamiento jurídico la libertad, la justicia, la igualdad y el pluralismo político."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "completar",
@@ -457,7 +447,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1",
       "cita": "España se constituye en un Estado social y democrático de Derecho, que propugna como valores superiores de su ordenamiento jurídico la libertad, la justicia, la igualdad y el pluralismo político."
      },
-     "tras": null
+     "tras": "Libertad, justicia, igualdad y pluralismo político: los cuatro valores superiores.",
+     "pista": "Uno de estos está en el 9.3 y otro en el artículo 2. ¿Cuál queda?"
     }
    ],
    "leccion": {
@@ -496,14 +487,15 @@
       "9.3"
      ],
      "correcta": 0,
+     "pista": "La dignidad abre el Título I, el de los derechos. ¿Qué artículo es el primero de ese título?",
+     "tras": "La dignidad está en el 10.1, el artículo que abre el Título I.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "10.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a10",
       "cita": "La dignidad de la persona, los derechos inviolables que le son inherentes, el libre desarrollo de la personalidad, el respeto a la ley y a los derechos de los demás son fundamento del orden político y de la paz social."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "elegir",
@@ -514,14 +506,15 @@
       "Principio garantizado por la Constitución"
      ],
      "correcta": 0,
+     "pista": "La frase termina hablando «del orden político y de la paz social». ¿Qué palabra encaja delante?",
+     "tras": "La dignidad es «fundamento del orden político y de la paz social». Fundamento, no valor superior.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "10.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a10",
       "cita": "La dignidad de la persona, los derechos inviolables que le son inherentes, el libre desarrollo de la personalidad, el respeto a la ley y a los derechos de los demás son fundamento del orden político y de la paz social."
-     },
-     "tras": "Fundamento, no valor superior: son dos listas distintas."
+     }
     }
    ],
    "leccion": {
@@ -560,14 +553,15 @@
       "Entre los poderes del Estado"
      ],
      "correcta": 0,
+     "pista": "El artículo 2 trata de la unidad de la Nación y de la autonomía. ¿Entre quiénes tiene sentido pedir solidaridad ahí?",
+     "tras": "La solidaridad del artículo 2 es entre nacionalidades y regiones: un principio territorial.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "2",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2",
       "cita": "reconoce y garantiza el derecho a la autonomía de las nacionalidades y regiones que la integran y la solidaridad entre todas ellas."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "vf",
@@ -580,7 +574,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1",
       "cita": "España se constituye en un Estado social y democrático de Derecho, que propugna como valores superiores de su ordenamiento jurídico la libertad, la justicia, la igualdad y el pluralismo político."
      },
-     "tras": null
+     "tras": "Por eso no es un valor superior: pertenece a la organización territorial, que desarrolla el artículo 138.",
+     "pista": "¿El artículo 2 habla de valores del ordenamiento, o de cómo se relacionan los territorios?"
     }
    ],
    "leccion": {
@@ -619,14 +614,15 @@
       "De la Constitución"
      ],
      "correcta": 0,
+     "pista": "Lee el final de la frase del 1.2: «del que emanan los poderes del Estado». ¿A quién se refiere ese «del que»?",
+     "tras": "Los poderes del Estado emanan del pueblo. Quien da origen a los poderes es el titular de la soberanía.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "1.2",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1",
       "cita": "La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado."
-     },
-     "tras": "Si los poderes emanan de él, el titular es él."
+     }
     },
     {
      "tipo": "vf",
@@ -639,7 +635,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1",
       "cita": "La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado."
      },
-     "tras": null
+     "tras": "Cortes y Rey son poderes que emanan del pueblo; no pueden ser a la vez el origen de la soberanía.",
+     "pista": "Si las Cortes y el Rey son poderes del Estado, ¿de dónde salen según el 1.2?"
     }
    ],
    "leccion": {
@@ -671,14 +668,15 @@
       "En la voluntad de las Cortes"
      ],
      "correcta": 0,
+     "pista": "El artículo 2 habla de una Nación «indisoluble». ¿Qué palabra suele ir con «indisoluble»?",
+     "tras": "El artículo 2 dice que la Constitución se fundamenta en la unidad de la Nación. Fundamento, no titular de la soberanía.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "2",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2",
       "cita": "La Constitución se fundamenta en la indisoluble unidad de la Nación española, patria común e indivisible de todos los españoles"
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "completar",
@@ -696,7 +694,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1",
       "cita": "La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado."
      },
-     "tras": null
+     "tras": "La soberanía reside en el pueblo español. La Nación es el fundamento; el pueblo, el soberano.",
+     "pista": "El 1.2 dice que de ese titular «emanan los poderes del Estado». ¿Quién vota y elige a esos poderes?"
     }
    ],
    "leccion": {
@@ -735,14 +734,15 @@
       "Un Estado autonómico"
      ],
      "correcta": 0,
+     "pista": "El 1.1 describe qué clase de Estado es España: social, democrático… ¿Cuál de las opciones lo dice así?",
+     "tras": "El 1.1 dice que España se constituye en Estado social y democrático de Derecho. Eso es cómo se define el Estado, no su forma política.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "1.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1",
       "cita": "España se constituye en un Estado social y democrático de Derecho, que propugna como valores superiores de su ordenamiento jurídico la libertad, la justicia, la igualdad y el pluralismo político."
-     },
-     "tras": "Eso es cómo se constituye el Estado, no su forma política."
+     }
     },
     {
      "tipo": "elegir",
@@ -753,14 +753,15 @@
       "Estado social y democrático de Derecho"
      ],
      "correcta": 0,
+     "pista": "La forma política responde a «¿quién es el Jefe del Estado y ante quién responde el Gobierno?». ¿Qué palabra recoge el papel del Parlamento?",
+     "tras": "La forma política es la Monarquía parlamentaria: un Rey como Jefe del Estado y un Gobierno que responde ante el Parlamento.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "1.3",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1",
       "cita": "La forma política del Estado español es la Monarquía parlamentaria."
-     },
-     "tras": null
+     }
     }
    ],
    "leccion": {
@@ -806,7 +807,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9",
       "cita": "La Constitución garantiza el principio de legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos."
      },
-     "tras": null
+     "tras": "No pueden aplicarse hacia atrás las disposiciones sancionadoras no favorables: las que perjudican.",
+     "pista": "¿A quién quiere proteger esta garantía: a la persona que recibe la sanción o al Estado que la pone?"
     },
     {
      "tipo": "vf",
@@ -819,7 +821,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9",
       "cita": "La Constitución garantiza el principio de legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos."
      },
-     "tras": "La garantía protege a la persona frente a lo que le perjudica."
+     "tras": "Lo favorable puede aplicarse hacia atrás. La garantía solo protege a la persona frente a lo que le perjudica.",
+     "pista": "Si la regla solo prohíbe lo que perjudica, ¿qué pasa con lo que beneficia?"
     }
    ],
    "leccion": {
@@ -850,14 +853,15 @@
       "No, solo lo son las penas de los delitos"
      ],
      "correcta": 0,
+     "pista": "Una multa de tráfico o una sanción disciplinaria en el trabajo, ¿castigan o no castigan?",
+     "tras": "Sí. Sancionar no es solo condenar por un delito: una multa administrativa también es una sanción.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "25.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a25",
       "cita": "Nadie puede ser condenado o sancionado por acciones u omisiones que en el momento de producirse no constituyan delito, falta o infracción administrativa, según la legislación vigente en aquel momento."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "vf",
@@ -870,7 +874,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9",
       "cita": "La Constitución garantiza el principio de legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos."
      },
-     "tras": null
+     "tras": "El 9.3 también cubre las disposiciones restrictivas de derechos individuales, aunque no sean un castigo.",
+     "pista": "Lee el 9.3 completo: después de «sancionadoras no favorables» viene una «o». ¿Qué añade?"
     }
    ],
    "leccion": {
@@ -909,14 +914,15 @@
       "A los jueces"
      ],
      "correcta": 0,
+     "pista": "Piensa en quién podría salir perjudicado si una norma se aplica hacia atrás.",
+     "tras": "La garantía protege a la persona frente a lo que le perjudica.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "9.3",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9",
       "cita": "La Constitución garantiza el principio de legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "completar",
@@ -933,7 +939,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9",
       "cita": "La Constitución garantiza el principio de legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos."
      },
-     "tras": null
+     "tras": "No pueden ser retroactivas las disposiciones sancionadoras no favorables. Las favorables sí pueden.",
+     "pista": "Si protege frente a lo que perjudica, ¿qué tipo de sanción no puede ir hacia atrás?"
     }
    ],
    "leccion": {
@@ -965,14 +972,15 @@
       "Capítulo segundo, sección 2.ª"
      ],
      "correcta": 0,
+     "pista": "Los derechos fundamentales de la sección 1.ª van del 15 al 29, y los de la 2.ª del 30 al 38. ¿Dónde cae un 43?",
+     "tras": "El 43 cae en el capítulo III, los principios rectores, que van del 39 al 52.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "Título I, capítulo III",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#ctercero",
       "cita": "CAPÍTULO TERCERO De los principios rectores de la política social y económica"
-     },
-     "tras": "Los principios rectores van del 39 al 52."
+     }
     },
     {
      "tipo": "elegir",
@@ -983,14 +991,15 @@
       "En la sección 2.ª"
      ],
      "correcta": 0,
+     "pista": "El 47 queda entre el 39 y el 52. ¿Qué capítulo es ese tramo?",
+     "tras": "El 47 también es un principio rector, aunque diga «derecho a disfrutar de una vivienda».",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "47",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a47",
       "cita": "Todos los españoles tienen derecho a disfrutar de una vivienda digna y adecuada."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "vf",
@@ -1003,7 +1012,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#s1",
       "cita": "Sección 1.ª De los derechos fundamentales y de las libertades públicas"
      },
-     "tras": null
+     "tras": "Lo que decide es el sitio: capítulo II, sección 1.ª. La palabra «derecho» aparece en todo el Título I.",
+     "pista": "Si el 43 y el 47 dicen «derecho» pero no son fundamentales, ¿qué es lo que decide?"
     }
    ],
    "leccion": {
@@ -1023,13 +1033,6 @@
       "articulo": "Título I, capítulo III",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#ctercero",
       "cita": "CAPÍTULO TERCERO De los principios rectores de la política social y económica"
-     },
-     {
-      "tipo": "norma",
-      "norma": "CE",
-      "articulo": "Título I, capítulo II, sección 1.ª",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#s1",
-      "cita": "Sección 1.ª De los derechos fundamentales y de las libertades públicas"
      }
     ]
    }
@@ -1049,14 +1052,15 @@
       "Funciones de las Cortes"
      ],
      "correcta": 0,
+     "pista": "El Título VIII se llama «De la Organización Territorial del Estado». ¿Qué se organiza ahí: personas o territorios?",
+     "tras": "El Título VIII reparte competencias entre el Estado y las comunidades. Habla de quién hace qué.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "Título VIII",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#tviii",
       "cita": "TÍTULO VIII De la Organización Territorial del Estado"
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "vf",
@@ -1069,7 +1073,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a43",
       "cita": "Se reconoce el derecho a la protección de la salud."
      },
-     "tras": null
+     "tras": "El derecho de la persona está en el Título I (art. 43). La competencia de quién organiza la sanidad, en el VIII.",
+     "pista": "¿Qué título trata de lo que puede esperar cada persona: el de los derechos o el de los territorios?"
     }
    ],
    "leccion": {
@@ -1089,13 +1094,6 @@
       "articulo": "148.1.21.ª",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148",
       "cita": "21.ª Sanidad e higiene."
-     },
-     {
-      "tipo": "norma",
-      "norma": "CE",
-      "articulo": "149.1.16.ª",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
-      "cita": "16.ª Sanidad exterior. Bases y coordinación general de la sanidad. Legislación sobre productos farmacéuticos."
      }
     ]
    }
@@ -1115,14 +1113,15 @@
       "Del 39 al 52"
      ],
      "correcta": 0,
+     "pista": "La sección 1.ª termina en el 29 y los principios rectores empiezan en el 39. ¿Qué queda en medio?",
+     "tras": "La sección 2.ª va del 30 al 38: derechos y deberes de los ciudadanos.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "Título I, capítulo II, sección 2.ª",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#s2",
       "cita": "Sección 2.ª De los derechos y deberes de los ciudadanos"
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "elegir",
@@ -1132,14 +1131,15 @@
       "Sección 1.ª"
      ],
      "correcta": 0,
+     "pista": "El 35 está entre el 30 y el 38. Y empieza por «el deber de trabajar». ¿Qué sección tiene deberes en su nombre?",
+     "tras": "El trabajo está en la sección 2.ª, la de los derechos y deberes de los ciudadanos. No tiene amparo.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "35.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a35",
       "cita": "Todos los españoles tienen el deber de trabajar y el derecho al trabajo"
-     },
-     "tras": "Va junto al deber de trabajar: derechos y deberes de los ciudadanos."
+     }
     }
    ],
    "leccion": {
@@ -1178,14 +1178,15 @@
       "37, junto a los convenios"
      ],
      "correcta": 0,
+     "pista": "La huelga y la libertad sindical van juntas en el mismo artículo. ¿Cuál de estos artículos habla de sindicatos?",
+     "tras": "La huelga está en el 28.2, justo después de la libertad sindical del 28.1.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "28.2",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a28",
       "cita": "Se reconoce el derecho a la huelga de los trabajadores para la defensa de sus intereses."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "elegir",
@@ -1195,14 +1196,15 @@
       "En la sección 2.ª"
      ],
      "correcta": 0,
+     "pista": "¿El 28 es menor o mayor que 29?",
+     "tras": "El 28 cae dentro de la sección 1.ª (15 a 29). Por eso la huelga es un derecho fundamental con amparo.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "Título I, capítulo II, sección 1.ª",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#s1",
       "cita": "Sección 1.ª De los derechos fundamentales y de las libertades públicas"
-     },
-     "tras": null
+     }
     }
    ],
    "leccion": {
@@ -1222,13 +1224,6 @@
       "articulo": "Título I, capítulo II, sección 1.ª",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#s1",
       "cita": "Sección 1.ª De los derechos fundamentales y de las libertades públicas"
-     },
-     {
-      "tipo": "norma",
-      "norma": "CE",
-      "articulo": "35.1",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a35",
-      "cita": "Todos los españoles tienen el deber de trabajar y el derecho al trabajo"
      }
     ]
    }
@@ -1248,14 +1243,15 @@
       "47"
      ],
      "correcta": 0,
+     "pista": "La educación va muy cerca de la libertad de cátedra y de la libertad sindical. ¿Qué número está en ese entorno?",
+     "tras": "La educación es el artículo 27, entre las libertades del 20 y la sindical del 28.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "27.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27",
       "cita": "Todos tienen el derecho a la educación."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "elegir",
@@ -1265,14 +1261,15 @@
       "Capítulo III, principios rectores"
      ],
      "correcta": 0,
+     "pista": "La sección 1.ª va del 15 al 29. ¿Dónde cae el 27?",
+     "tras": "El 27 está en la sección 1.ª: la educación es derecho fundamental. La salud (43), en cambio, es principio rector.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "Título I, capítulo II, sección 1.ª",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#s1",
       "cita": "Sección 1.ª De los derechos fundamentales y de las libertades públicas"
-     },
-     "tras": null
+     }
     }
    ],
    "leccion": {
@@ -1292,20 +1289,6 @@
       "articulo": "43.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a43",
       "cita": "Se reconoce el derecho a la protección de la salud."
-     },
-     {
-      "tipo": "norma",
-      "norma": "CE",
-      "articulo": "Título I, capítulo II, sección 1.ª",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#s1",
-      "cita": "Sección 1.ª De los derechos fundamentales y de las libertades públicas"
-     },
-     {
-      "tipo": "norma",
-      "norma": "CE",
-      "articulo": "Título I, capítulo III",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#ctercero",
-      "cita": "CAPÍTULO TERCERO De los principios rectores de la política social y económica"
      }
     ]
    }
@@ -1325,14 +1308,15 @@
       "Las Comunidades Autónomas"
      ],
      "correcta": 0,
+     "pista": "El 43 no nombra a ningún ministerio ni a ninguna comunidad. ¿Qué expresión general usa la Constitución cuando no quiere elegir un nivel concreto?",
+     "tras": "El 43.2 dice «los poderes públicos»: no atribuye la salud pública a un solo nivel.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "43.2",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a43",
       "cita": "Compete a los poderes públicos organizar y tutelar la salud pública a través de medidas preventivas y de las prestaciones y servicios necesarios."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "vf",
@@ -1345,7 +1329,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137",
       "cita": "El Estado se organiza territorialmente en municipios, en provincias y en las Comunidades Autónomas que se constituyan. Todas estas entidades gozan de autonomía para la gestión de sus respectivos intereses."
      },
-     "tras": null
+     "tras": "Sí. «Poderes públicos» incluye Estado, comunidades y ayuntamientos; quién hace cada cosa lo reparten el Título VIII y el Estatuto.",
+     "pista": "¿El ayuntamiento que inspecciona un comedor escolar es un poder público?"
     }
    ],
    "leccion": {
@@ -1377,14 +1362,15 @@
       "49"
      ],
      "correcta": 0,
+     "pista": "El artículo de la Seguridad Social habla de «prestaciones sociales suficientes ante situaciones de necesidad, especialmente en caso de desempleo». ¿Es el de la salud?",
+     "tras": "El 41 es la Seguridad Social: prestaciones ante situaciones de necesidad, como el desempleo.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "41",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a41",
       "cita": "Los poderes públicos mantendrán un régimen público de Seguridad Social para todos los ciudadanos"
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "elegir",
@@ -1395,14 +1381,15 @@
       "15"
      ],
      "correcta": 0,
+     "pista": "Si el 41 es la Seguridad Social, ¿qué número tiene el de la salud, dos artículos después?",
+     "tras": "La protección de la salud es el 43. Son dos principios rectores distintos.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "43.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a43",
       "cita": "Se reconoce el derecho a la protección de la salud."
-     },
-     "tras": null
+     }
     }
    ],
    "leccion": {
@@ -1441,14 +1428,15 @@
       "Todo el capítulo segundo"
      ],
      "correcta": 0,
+     "pista": "El 53.2 nombra exactamente qué se puede llevar en amparo: un artículo, una sección y una excepción. ¿Qué opción tiene esas tres piezas?",
+     "tras": "El amparo cubre el artículo 14, la sección 1.ª y la objeción de conciencia del 30. No todo el Título I.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "53.2",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
       "cita": "Cualquier ciudadano podrá recabar la tutela de las libertades y derechos reconocidos en el artículo 14 y la Sección primera del Capítulo segundo ante los Tribunales ordinarios por un procedimiento basado en los principios de preferencia y sumariedad y, en su caso, a través del recurso de amparo ante el Tribunal Constitucional. Este último recurso será aplicable a la objeción de conciencia reconocida en el artículo 30."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "elegir",
@@ -1459,14 +1447,15 @@
       "No tienen ningún efecto"
      ],
      "correcta": 0,
+     "pista": "Si los principios rectores tuvieran amparo, ¿haría falta que una ley los desarrolle para alegarlos?",
+     "tras": "Los principios rectores solo se alegan ante la jurisdicción ordinaria según las leyes que los desarrollen. Sin amparo.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "53.3",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
       "cita": "El reconocimiento, el respeto y la protección de los principios reconocidos en el Capítulo tercero informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos. Sólo podrán ser alegados ante la Jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen."
-     },
-     "tras": null
+     }
     }
    ],
    "leccion": {
@@ -1507,7 +1496,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
       "cita": "Los derechos y libertades reconocidos en el Capítulo segundo del presente Título vinculan a todos los poderes públicos. Sólo por ley, que en todo caso deberá respetar su contenido esencial, podrá regularse el ejercicio de tales derechos y libertades"
      },
-     "tras": null
+     "tras": "Verdadero. El 53.1 vale para todo el capítulo II: vinculación y reserva de ley. Pero no habla de amparo.",
+     "pista": "El 53.1 habla de vincular a los poderes públicos y de regular por ley. ¿Habla de algún tribunal?"
     },
     {
      "tipo": "elegir",
@@ -1518,14 +1508,15 @@
       "Solo la segunda"
      ],
      "correcta": 0,
+     "pista": "Lee el 53.2: «la Sección primera del Capítulo segundo». ¿Nombra también la segunda?",
+     "tras": "El amparo solo nombra la sección 1.ª. La 2.ª queda fuera, salvo la objeción de conciencia.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "53.2",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
       "cita": "Cualquier ciudadano podrá recabar la tutela de las libertades y derechos reconocidos en el artículo 14 y la Sección primera del Capítulo segundo ante los Tribunales ordinarios por un procedimiento basado en los principios de preferencia y sumariedad y, en su caso, a través del recurso de amparo ante el Tribunal Constitucional. Este último recurso será aplicable a la objeción de conciencia reconocida en el artículo 30."
-     },
-     "tras": "La 2.ª queda fuera, salvo la objeción de conciencia."
+     }
     }
    ],
    "leccion": {
@@ -1564,14 +1555,15 @@
       "28"
      ],
      "correcta": 0,
+     "pista": "La objeción de conciencia estaba ligada al servicio militar y al deber de defender España. ¿Qué artículo trata de ese deber?",
+     "tras": "La objeción de conciencia está en el artículo 30, el primero de la sección 2.ª.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "30.2",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a30",
       "cita": "regulará, con las debidas garantías, la objeción de conciencia"
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "vf",
@@ -1584,7 +1576,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
       "cita": "Cualquier ciudadano podrá recabar la tutela de las libertades y derechos reconocidos en el artículo 14 y la Sección primera del Capítulo segundo ante los Tribunales ordinarios por un procedimiento basado en los principios de preferencia y sumariedad y, en su caso, a través del recurso de amparo ante el Tribunal Constitucional. Este último recurso será aplicable a la objeción de conciencia reconocida en el artículo 30."
      },
-     "tras": null
+     "tras": "El 53.2 extiende el amparo a la objeción de conciencia del artículo 30. Es la única excepción de la sección 2.ª.",
+     "pista": "Lee la última frase del 53.2: «Este último recurso será aplicable a…»."
     }
    ],
    "leccion": {
@@ -1623,7 +1616,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
       "cita": "El reconocimiento, el respeto y la protección de los principios reconocidos en el Capítulo tercero informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos. Sólo podrán ser alegados ante la Jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen."
      },
-     "tras": null
+     "tras": "Los principios rectores «informarán» la legislación, la práctica judicial y la actuación de los poderes públicos. Orientan.",
+     "pista": "Si los principios rectores no sirvieran para nada, ¿para qué los habría escrito la Constitución? ¿Qué verbo indica que orientan a los demás?"
     },
     {
      "tipo": "vf",
@@ -1636,7 +1630,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
       "cita": "El reconocimiento, el respeto y la protección de los principios reconocidos en el Capítulo tercero informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos. Sólo podrán ser alegados ante la Jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen."
      },
-     "tras": null
+     "tras": "Sí se pueden alegar ante los jueces ordinarios, en los términos de las leyes que los desarrollen. Efecto tienen; amparo, no.",
+     "pista": "Lee la segunda frase del 53.3: «Sólo podrán ser alegados ante la Jurisdicción ordinaria…»."
     }
    ],
    "leccion": {
@@ -1668,14 +1663,15 @@
       "Todos los del Título I"
      ],
      "correcta": 0,
+     "pista": "El 53.1 empieza diciendo «Los derechos y libertades reconocidos en el Capítulo…». ¿Qué capítulo se llama «Derechos y libertades»?",
+     "tras": "El 53.1 trata del capítulo segundo, «Derechos y libertades».",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "53.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
       "cita": "Los derechos y libertades reconocidos en el Capítulo segundo del presente Título vinculan a todos los poderes públicos. Sólo por ley, que en todo caso deberá respetar su contenido esencial, podrá regularse el ejercicio de tales derechos y libertades"
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "elegir",
@@ -1686,14 +1682,15 @@
       "El 53.2"
      ],
      "correcta": 0,
+     "pista": "Cada apartado del 53 baja un escalón de protección. Si el 53.1 es el capítulo II, ¿cuál cierra el artículo hablando de los principios?",
+     "tras": "El 53.3 es el de los principios rectores del capítulo III.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "53.3",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
       "cita": "El reconocimiento, el respeto y la protección de los principios reconocidos en el Capítulo tercero informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos. Sólo podrán ser alegados ante la Jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen."
-     },
-     "tras": null
+     }
     }
    ],
    "leccion": {
@@ -1713,13 +1710,6 @@
       "articulo": "53.2",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
       "cita": "Cualquier ciudadano podrá recabar la tutela de las libertades y derechos reconocidos en el artículo 14 y la Sección primera del Capítulo segundo ante los Tribunales ordinarios por un procedimiento basado en los principios de preferencia y sumariedad y, en su caso, a través del recurso de amparo ante el Tribunal Constitucional. Este último recurso será aplicable a la objeción de conciencia reconocida en el artículo 30."
-     },
-     {
-      "tipo": "norma",
-      "norma": "CE",
-      "articulo": "53.3",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
-      "cita": "El reconocimiento, el respeto y la protección de los principios reconocidos en el Capítulo tercero informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos. Sólo podrán ser alegados ante la Jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen."
      }
     ]
    }
@@ -1739,14 +1729,15 @@
       "El Tribunal Constitucional"
      ],
      "correcta": 0,
+     "pista": "Para defender a la gente frente a la Administración, ¿tiene sentido que lo nombre el propio Gobierno que la dirige?",
+     "tras": "Al Defensor del Pueblo lo designan las Cortes Generales, no el Gobierno al que supervisa.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "54",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54",
       "cita": "Una ley orgánica regulará la institución del Defensor del Pueblo, como alto comisionado de las Cortes Generales, designado por éstas para la defensa de los derechos comprendidos en este Título"
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "completar",
@@ -1764,7 +1755,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54",
       "cita": "Una ley orgánica regulará la institución del Defensor del Pueblo, como alto comisionado de las Cortes Generales, designado por éstas para la defensa de los derechos comprendidos en este Título"
      },
-     "tras": null
+     "tras": "Es alto comisionado de las Cortes Generales (art. 54).",
+     "pista": "Si lo designan las Cortes y les rinde cuentas a ellas, ¿de quién es comisionado?"
     }
    ],
    "leccion": {
@@ -1809,7 +1801,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137",
       "cita": "El Estado se organiza territorialmente en municipios, en provincias y en las Comunidades Autónomas que se constituyan. Todas estas entidades gozan de autonomía para la gestión de sus respectivos intereses."
      },
-     "tras": null
+     "tras": "Municipio, provincia y comunidad autónoma: las tres entidades del 137.",
+     "pista": "Un municipio está dentro de una provincia y una provincia dentro de una comunidad. Ordénalos así, de dentro hacia fuera."
     },
     {
      "tipo": "vf",
@@ -1822,7 +1815,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137",
       "cita": "El Estado se organiza territorialmente en municipios, en provincias y en las Comunidades Autónomas que se constituyan. Todas estas entidades gozan de autonomía para la gestión de sus respectivos intereses."
      },
-     "tras": null
+     "tras": "Las tres gozan de autonomía para la gestión de sus respectivos intereses.",
+     "pista": "El 137 termina con «Todas estas entidades…». ¿Excluye a alguna?"
     }
    ],
    "leccion": {
@@ -1853,14 +1847,15 @@
       "Sí, entre el municipio y la provincia"
      ],
      "correcta": 0,
+     "pista": "El 137 nombra exactamente tres entidades. Repásalas: ¿es una de ellas la comarca?",
+     "tras": "No. El 137 nombra municipios, provincias y comunidades autónomas. La comarca no está.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "137",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137",
       "cita": "El Estado se organiza territorialmente en municipios, en provincias y en las Comunidades Autónomas que se constituyan. Todas estas entidades gozan de autonomía para la gestión de sus respectivos intereses."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "vf",
@@ -1873,7 +1868,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a141",
       "cita": "Se podrán crear agrupaciones de municipios diferentes de la provincia."
      },
-     "tras": null
+     "tras": "El 141.3 permite crear agrupaciones de municipios diferentes de la provincia. Ahí caben las comarcas.",
+     "pista": "Si la Constitución no crea las comarcas, ¿qué figura permite para agrupar municipios?"
     }
    ],
    "leccion": {
@@ -1914,7 +1910,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a140",
       "cita": "La Constitución garantiza la autonomía de los municipios."
      },
-     "tras": null
+     "tras": "El 140 garantiza la autonomía de los municipios. No es exclusiva de las comunidades.",
+     "pista": "El artículo 140 trata de los municipios. ¿Qué palabra crees que garantiza para ellos, en un Estado de autonomías?"
     },
     {
      "tipo": "completar",
@@ -1932,7 +1929,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137",
       "cita": "El Estado se organiza territorialmente en municipios, en provincias y en las Comunidades Autónomas que se constituyan. Todas estas entidades gozan de autonomía para la gestión de sus respectivos intereses."
      },
-     "tras": null
+     "tras": "Todas: municipios, provincias y comunidades tienen autonomía, cada una para sus propios intereses.",
+     "pista": "Si los municipios tienen autonomía según el 140, ¿qué cuantificador encaja en el 137?"
     }
    ],
    "leccion": {
@@ -1964,14 +1962,15 @@
       "Que la regulan los Estatutos"
      ],
      "correcta": 0,
+     "pista": "Lee cómo empieza el 145.1: «En ningún caso…». ¿Deja alguna puerta abierta?",
+     "tras": "La federación de comunidades autónomas no se admite en ningún caso.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "145.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a145",
       "cita": "En ningún caso se admitirá la federación de Comunidades Autónomas."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "vf",
@@ -1984,7 +1983,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a145",
       "cita": "En los demás supuestos, los acuerdos de cooperación entre las Comunidades Autónomas necesitarán la autorización de las Cortes Generales."
      },
-     "tras": null
+     "tras": "Pueden hacer convenios y acuerdos de cooperación; estos últimos, con autorización de las Cortes Generales.",
+     "pista": "Si federarse está prohibido, ¿qué forma de colaborar entre comunidades sí prevé el 145.2?"
     }
    ],
    "leccion": {
@@ -2023,14 +2023,15 @@
       "Reglamento"
      ],
      "correcta": 0,
+     "pista": "El Estatuto organiza las instituciones de la comunidad. ¿Qué expresión del 147.1 habla de instituciones?",
+     "tras": "Los Estatutos son la «norma institucional básica» de cada comunidad.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "147.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a147",
       "cita": "Dentro de los términos de la presente Constitución, los Estatutos serán la norma institucional básica de cada Comunidad Autónoma"
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "elegir",
@@ -2041,14 +2042,15 @@
       "El Gobierno de la Nación"
      ],
      "correcta": 0,
+     "pista": "El Estatuto de Cantabria es la Ley Orgánica 8/1981. ¿Quién aprueba las leyes orgánicas?",
+     "tras": "La reforma de un Estatuto necesita en todo caso la aprobación de las Cortes Generales por ley orgánica.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "147.3",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a147",
       "cita": "La reforma de los Estatutos se ajustará al procedimiento establecido en los mismos y requerirá, en todo caso, la aprobación por las Cortes Generales, mediante ley orgánica."
-     },
-     "tras": "Por eso el de Cantabria es la Ley Orgánica 8/1981."
+     }
     }
    ],
    "leccion": {
@@ -2094,7 +2096,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a147",
       "cita": "Dentro de los términos de la presente Constitución, los Estatutos serán la norma institucional básica de cada Comunidad Autónoma"
      },
-     "tras": null
+     "tras": "Los Estatutos son norma institucional básica, pero siempre dentro de los términos de la Constitución.",
+     "pista": "Si un Estatuto pudiera ir contra la Constitución, ¿quién garantizaría los mismos derechos en toda España?"
     },
     {
      "tipo": "elegir",
@@ -2104,14 +2107,15 @@
       "Cada comunidad, por su cuenta"
      ],
      "correcta": 0,
+     "pista": "¿Del ordenamiento de quién forman parte los Estatutos?",
+     "tras": "El Estado los reconoce y ampara como parte de su ordenamiento. Por eso no pueden estar por encima de la Constitución.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "147.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a147",
       "cita": "el Estado los reconocerá y amparará como parte integrante de su ordenamiento jurídico."
-     },
-     "tras": null
+     }
     }
    ],
    "leccion": {
@@ -2142,14 +2146,15 @@
       "No"
      ],
      "correcta": 0,
+     "pista": "Repasa el final de la lista del 148.1, cerca de la asistencia social. ¿Hay algo sobre salud?",
+     "tras": "Sí: el 148.1.21.ª deja a las comunidades asumir «Sanidad e higiene».",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "148.1.21.ª",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148",
       "cita": "21.ª Sanidad e higiene."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "elegir",
@@ -2160,14 +2165,15 @@
       "Solo los hospitales"
      ],
      "correcta": 0,
+     "pista": "Si las comunidades llevan «sanidad e higiene», al Estado le quedan las piezas que afectan a toda España o a la frontera. ¿Cuáles?",
+     "tras": "El Estado se queda la sanidad exterior, las bases y la coordinación general de la sanidad y la legislación de productos farmacéuticos.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "149.1.16.ª",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
       "cita": "16.ª Sanidad exterior. Bases y coordinación general de la sanidad. Legislación sobre productos farmacéuticos."
-     },
-     "tras": null
+     }
     }
    ],
    "leccion": {
@@ -2187,13 +2193,6 @@
       "articulo": "148.1.21.ª",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148",
       "cita": "21.ª Sanidad e higiene."
-     },
-     {
-      "tipo": "norma",
-      "norma": "EAC",
-      "articulo": "25.3",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a25",
-      "cita": "3. Sanidad e higiene, promoción, prevención y restauración de la salud. Coordinación hospitalaria en general, incluida la de la Seguridad Social."
      }
     ]
    }
@@ -2212,14 +2211,15 @@
       "Las competencias exclusivas del Estado"
      ],
      "correcta": 0,
+     "pista": "El 148.1 empieza con «Las Comunidades Autónomas podrán asumir…». ¿De quién habla?",
+     "tras": "El 148.1 es la lista de lo que pueden asumir las comunidades autónomas.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "148.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148",
       "cita": "Las Comunidades Autónomas podrán asumir competencias en las siguientes materias:"
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "elegir",
@@ -2229,14 +2229,15 @@
       "En la del 149.1"
      ],
      "correcta": 0,
+     "pista": "«Sanidad e higiene» es lo que gestionan las comunidades. ¿En qué lista tiene sentido?",
+     "tras": "Está en el 148.1. El 149.1.16.ª, del Estado, tiene la sanidad exterior, las bases y la coordinación general.",
      "fuente": {
       "tipo": "norma",
       "norma": "CE",
       "articulo": "148.1.21.ª",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148",
       "cita": "21.ª Sanidad e higiene."
-     },
-     "tras": null
+     }
     }
    ],
    "leccion": {
@@ -2275,14 +2276,15 @@
       "El 24, competencia exclusiva"
      ],
      "correcta": 0,
+     "pista": "El artículo 26 del Estatuto enumera lo que Cantabria ejecuta. ¿Aparece la asistencia sanitaria de la Seguridad Social?",
+     "tras": "El 26.1 del Estatuto da a Cantabria la gestión de la asistencia sanitaria de la Seguridad Social.",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "26.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a26",
       "cita": "1. Gestión de la asistencia sanitaria de la Seguridad Social, de acuerdo con lo previsto en el número 17 del apartado 1 del artículo 149 de la Constitución, reservándose el Estado la alta inspección conducente al cumplimiento de la función a que se refiere este precepto."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "vf",
@@ -2295,7 +2297,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a26",
       "cita": "1. Gestión de la asistencia sanitaria de la Seguridad Social, de acuerdo con lo previsto en el número 17 del apartado 1 del artículo 149 de la Constitución, reservándose el Estado la alta inspección conducente al cumplimiento de la función a que se refiere este precepto."
      },
-     "tras": null
+     "tras": "El Estado se reserva la alta inspección. La gestión la hace Cantabria, a través del Servicio Cántabro de Salud.",
+     "pista": "Si gestionar es de Cantabria, ¿qué se queda el Estado para comprobar que se cumple?"
     }
    ],
    "leccion": {
@@ -2327,14 +2330,15 @@
       "Diputación Regional"
      ],
      "correcta": 0,
+     "pista": "Tras la reforma de 1998, Cantabria usa los mismos nombres que el Estado y las demás comunidades para su cámara. ¿Cuál suena actual?",
+     "tras": "Hoy es el Parlamento de Cantabria. «Asamblea Regional» era el nombre de 1981.",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "8.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a8",
       "cita": "El Parlamento de Cantabria representa al pueblo cántabro"
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "completar",
@@ -2352,7 +2356,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a7",
       "cita": "Los poderes de la Comunidad Autónoma de Cantabria se ejercerán a través de sus instituciones de autogobierno, que son el Parlamento, el Gobierno y el Presidente."
      },
-     "tras": null
+     "tras": "Parlamento, Gobierno y Presidente: las tres instituciones de autogobierno del 7.1.",
+     "pista": "Igual que en el Estado: Cortes, Gobierno y… En Cantabria: Parlamento, … y Presidente."
     }
    ],
    "leccion": {
@@ -2384,14 +2389,15 @@
       "Cinco"
      ],
      "correcta": 0,
+     "pista": "El 7.1 termina con «que son el Parlamento, el Gobierno y el Presidente». Cuéntalos.",
+     "tras": "El 7.1 nombra tres instituciones de autogobierno.",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "7.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a7",
       "cita": "Los poderes de la Comunidad Autónoma de Cantabria se ejercerán a través de sus instituciones de autogobierno, que son el Parlamento, el Gobierno y el Presidente."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "elegir",
@@ -2402,14 +2408,15 @@
       "Miembro del Gobierno"
      ],
      "correcta": 0,
+     "pista": "Si lo elige el Parlamento y le rinde cuentas, ¿qué relación tiene con él?",
+     "tras": "El Defensor del Pueblo Cántabro es comisionado del Parlamento, igual que el estatal lo es de las Cortes.",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "16.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a16",
       "cita": "El Defensor del Pueblo Cántabro es el Comisionado del Parlamento de Cantabria para la protección y defensa de los derechos fundamentales de las personas"
-     },
-     "tras": null
+     }
     }
    ],
    "leccion": {
@@ -2455,7 +2462,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a7",
       "cita": "Los poderes de la Comunidad Autónoma de Cantabria se ejercerán a través de sus instituciones de autogobierno, que son el Parlamento, el Gobierno y el Presidente."
      },
-     "tras": null
+     "tras": "Parlamento, Gobierno y Presidente. El Tribunal Superior de Justicia no está en la lista.",
+     "pista": "Las tres instituciones de autogobierno son las mismas piezas que en el Estado: legislativo, ejecutivo y quien lo preside. ¿Cuál falta?"
     },
     {
      "tipo": "vf",
@@ -2468,7 +2476,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a152",
       "cita": "Todo ello de conformidad con lo previsto en la ley orgánica del poder judicial y dentro de la unidad e independencia de éste."
      },
-     "tras": null
+     "tras": "El Poder Judicial es único. El Tribunal Superior de Justicia culmina la organización judicial en Cantabria, pero dentro de esa unidad.",
+     "pista": "¿Hay un Poder Judicial distinto en cada comunidad, o uno para toda España?"
     }
    ],
    "leccion": {
@@ -2500,14 +2509,15 @@
       "Al Gobierno"
      ],
      "correcta": 0,
+     "pista": "En las elecciones autonómicas votas una lista de un partido. ¿Esa lista es de diputados o de un único presidente?",
+     "tras": "Los ciudadanos eligen a los diputados y diputadas del Parlamento, por sufragio universal y sistema proporcional.",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "10.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a10",
       "cita": "El Parlamento estará constituido por Diputados y Diputadas elegidos por sufragio universal, igual, libre, directo y secreto, y de acuerdo con un sistema proporcional."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "elegir",
@@ -2518,14 +2528,15 @@
       "El Rey"
      ],
      "correcta": 0,
+     "pista": "Si los ciudadanos eligen al Parlamento, ¿quién vota después la investidura?",
+     "tras": "El Parlamento elige al Presidente de entre sus miembros, y el Rey lo nombra.",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "17.3",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a17",
       "cita": "El Presidente de la Comunidad Autónoma será elegido por el Parlamento de entre sus miembros y nombrado por el Rey."
-     },
-     "tras": null
+     }
     }
    ],
    "leccion": {
@@ -2564,14 +2575,15 @@
       "Nada"
      ],
      "correcta": 0,
+     "pista": "El Presidente del Parlamento consulta a los grupos y oye a la Mesa. ¿Para hacer qué?",
+     "tras": "El Presidente del Parlamento propone un candidato a la Presidencia de la Comunidad.",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "17.3",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a17",
       "cita": "el Presidente del Parlamento, previa consulta con las fuerzas políticas representadas en el mismo y oída la Mesa, propondrá un candidato o candidata a Presidente de la Comunidad Autónoma"
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "elegir",
@@ -2582,14 +2594,15 @@
       "El Gobierno de la Nación"
      ],
      "correcta": 0,
+     "pista": "En el Estado, al Presidente del Gobierno lo nombra el Rey tras la investidura. ¿Y en Cantabria?",
+     "tras": "También el Rey: el Parlamento elige y el Rey nombra.",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "17.3",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a17",
       "cita": "El Presidente de la Comunidad Autónoma será elegido por el Parlamento de entre sus miembros y nombrado por el Rey."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "vf",
@@ -2602,7 +2615,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a154",
       "cita": "Un Delegado nombrado por el Gobierno dirigirá la Administración del Estado en el territorio de la Comunidad Autónoma"
      },
-     "tras": null
+     "tras": "Verdadero. El Gobierno de la Nación nombra al Delegado del Gobierno (CE 154), no al Presidente de Cantabria.",
+     "pista": "El Gobierno de la Nación nombra a quien dirige la Administración del Estado en cada comunidad. ¿Es el Presidente de la comunidad?"
     }
    ],
    "leccion": {
@@ -2640,14 +2654,15 @@
       "Mayoría absoluta"
      ],
      "correcta": 0,
+     "pista": "Mantener al Presidente debería ser más fácil que derribarlo. ¿Cuál de las dos mayorías es la fácil?",
+     "tras": "La confianza se otorga por mayoría simple: más síes que noes.",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "22.2",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a22",
       "cita": "La confianza se entenderá otorgada cuando vote a favor de la misma la mayoría simple de los Diputados y Diputadas."
-     },
-     "tras": "Para mantener al Presidente basta con más síes que noes."
+     }
     },
     {
      "tipo": "elegir",
@@ -2657,14 +2672,15 @@
       "Mayoría simple"
      ],
      "correcta": 0,
+     "pista": "Si mantener es fácil, derribar debería ser…",
+     "tras": "La moción de censura exige mayoría absoluta: la mitad más uno de todos los diputados.",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "22.3",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a22",
       "cita": "El Parlamento puede exigir la responsabilidad política del Presidente o del Gobierno mediante la adopción por mayoría absoluta de la moción de censura. Ésta habrá de ser propuesta, al menos, por un 15 por 100 de los Diputados y Diputadas y habrá de incluir un candidato o candidata a la Presidencia de Cantabria."
-     },
-     "tras": null
+     }
     }
    ],
    "leccion": {
@@ -2705,7 +2721,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a22",
       "cita": "El Parlamento puede exigir la responsabilidad política del Presidente o del Gobierno mediante la adopción por mayoría absoluta de la moción de censura. Ésta habrá de ser propuesta, al menos, por un 15 por 100 de los Diputados y Diputadas y habrá de incluir un candidato o candidata a la Presidencia de Cantabria."
      },
-     "tras": null
+     "tras": "Verdadero. La moción de censura incluye un candidato a la Presidencia: es constructiva.",
+     "pista": "Si la moción se aprueba, alguien tiene que gobernar al día siguiente. ¿Quién?"
     },
     {
      "tipo": "elegir",
@@ -2716,14 +2733,15 @@
       "Lo elige el Gobierno"
      ],
      "correcta": 0,
+     "pista": "Si el candidato ya va en la moción, ¿hace falta otra votación de investidura?",
+     "tras": "No. El candidato queda investido de la confianza del Parlamento y el Rey lo nombra Presidente.",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "22.5",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a22",
       "cita": "el candidato o candidata incluido en aquélla se entenderá investido de la confianza del Parlamento. El Rey le nombrará Presidente de la Comunidad Autónoma."
-     },
-     "tras": null
+     }
     }
    ],
    "leccion": {
@@ -2755,14 +2773,15 @@
       "El Presidente del Parlamento"
      ],
      "correcta": 0,
+     "pista": "Las leyes del Estado las promulga el Rey. ¿Quién lo hace en su nombre en Cantabria?",
+     "tras": "Las leyes de Cantabria las promulga el Presidente de la Comunidad Autónoma en nombre del Rey.",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "15.2",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a15",
       "cita": "Las leyes de Cantabria serán promulgadas, en nombre del Rey, por el Presidente de la Comunidad Autónoma y publicadas en el «Boletín Oficial de Cantabria» y en el «Boletín Oficial del Estado». Entrarán en vigor a los veinte días de su publicación en el «Boletín Oficial de Cantabria», salvo que la propia ley establezca otro plazo."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "elegir",
@@ -2772,14 +2791,15 @@
       "La del Boletín Oficial del Estado"
      ],
      "correcta": 0,
+     "pista": "Las leyes se publican en dos boletines. ¿Cuál es el propio de Cantabria?",
+     "tras": "Los veinte días se cuentan desde la publicación en el Boletín Oficial de Cantabria, salvo que la ley diga otro plazo.",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "15.2",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a15",
       "cita": "Las leyes de Cantabria serán promulgadas, en nombre del Rey, por el Presidente de la Comunidad Autónoma y publicadas en el «Boletín Oficial de Cantabria» y en el «Boletín Oficial del Estado». Entrarán en vigor a los veinte días de su publicación en el «Boletín Oficial de Cantabria», salvo que la propia ley establezca otro plazo."
-     },
-     "tras": null
+     }
     }
    ],
    "leccion": {
@@ -2811,14 +2831,15 @@
       "26.1"
      ],
      "correcta": 0,
+     "pista": "El 24 son las competencias exclusivas, el 25 el desarrollo de bases y el 26 la ejecución. La sanidad tiene bases estatales. ¿Dónde encaja?",
+     "tras": "La sanidad e higiene está en el 25.3 del Estatuto, no en el 24.",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "25.3",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a25",
       "cita": "3. Sanidad e higiene, promoción, prevención y restauración de la salud. Coordinación hospitalaria en general, incluida la de la Seguridad Social."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "completar",
@@ -2836,7 +2857,8 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a25",
       "cita": "En el marco de la legislación básica del Estado y en los términos que la misma establezca, corresponde a la Comunidad Autónoma de Cantabria el desarrollo legislativo y la ejecución de las siguientes materias:"
      },
-     "tras": null
+     "tras": "Cantabria desarrolla y ejecuta la sanidad en el marco de la legislación básica del Estado.",
+     "pista": "Si el Estado fija las bases y la coordinación general de la sanidad, ¿dentro de qué se mueve Cantabria?"
     }
    ],
    "leccion": {
@@ -2856,13 +2878,6 @@
       "articulo": "25.3",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a25",
       "cita": "3. Sanidad e higiene, promoción, prevención y restauración de la salud. Coordinación hospitalaria en general, incluida la de la Seguridad Social."
-     },
-     {
-      "tipo": "norma",
-      "norma": "CE",
-      "articulo": "149.1.16.ª",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
-      "cita": "16.ª Sanidad exterior. Bases y coordinación general de la sanidad. Legislación sobre productos farmacéuticos."
      }
     ]
    }
@@ -2882,14 +2897,15 @@
       "Competencia exclusiva"
      ],
      "correcta": 0,
+     "pista": "El 26 empieza: «Corresponde a la Comunidad Autónoma … la función…». ¿Qué palabra viene después?",
+     "tras": "El 26 da solo la función ejecutiva: Cantabria gestiona, pero no legisla esas materias.",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "26",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a26",
       "cita": "Corresponde a la Comunidad Autónoma de Cantabria, en los términos que establezcan las leyes y las normas reglamentarias que en desarrollo de su legislación dicte el Estado, la función ejecutiva en las siguientes materias:"
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "elegir",
@@ -2900,14 +2916,15 @@
       "Ordenación farmacéutica"
      ],
      "correcta": 0,
+     "pista": "La Seguridad Social tiene legislación estatal (CE 149.1.17.ª). ¿Qué parte sanitaria de ella puede hacer Cantabria?",
+     "tras": "En el 26 está la gestión de la asistencia sanitaria de la Seguridad Social.",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "26.1",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a26",
       "cita": "1. Gestión de la asistencia sanitaria de la Seguridad Social, de acuerdo con lo previsto en el número 17 del apartado 1 del artículo 149 de la Constitución, reservándose el Estado la alta inspección conducente al cumplimiento de la función a que se refiere este precepto."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "elegir",
@@ -2917,14 +2934,15 @@
       "La gestión de la asistencia sanitaria de la Seguridad Social"
      ],
      "correcta": 0,
+     "pista": "¿Qué materia sanitaria permite a Cantabria hacer leyes propias, siempre dentro de las bases estatales?",
+     "tras": "El 25.3 es sanidad e higiene, promoción, prevención y restauración de la salud: desarrollo legislativo y ejecución.",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "25.3",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a25",
       "cita": "3. Sanidad e higiene, promoción, prevención y restauración de la salud. Coordinación hospitalaria en general, incluida la de la Seguridad Social."
-     },
-     "tras": null
+     }
     }
    ],
    "leccion": {
@@ -2962,14 +2980,15 @@
       "26.8, función ejecutiva"
      ],
      "correcta": 0,
+     "pista": "Ordenar las farmacias (dónde se abren, horarios, guardias) es cosa de cada comunidad. ¿Qué tipo de competencia es más amplio?",
+     "tras": "La ordenación farmacéutica está en el 25.4: desarrollo legislativo y ejecución.",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "25.4",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a25",
       "cita": "4. Ordenación farmacéutica."
-     },
-     "tras": null
+     }
     },
     {
      "tipo": "elegir",
@@ -2979,14 +2998,15 @@
       "25.4, desarrollo legislativo y ejecución"
      ],
      "correcta": 0,
+     "pista": "Los medicamentos tienen que ser iguales en toda España. ¿Quién legisla sobre ellos?",
+     "tras": "Los productos farmacéuticos están en el 26.8: solo ejecución, porque su legislación es del Estado (CE 149.1.16.ª).",
      "fuente": {
       "tipo": "norma",
       "norma": "EAC",
       "articulo": "26.8",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a26",
       "cita": "8. Productos farmacéuticos."
-     },
-     "tras": "La legislación sobre productos farmacéuticos es del Estado (CE 149.1.16.ª)."
+     }
     }
    ],
    "leccion": {
@@ -3006,13 +3026,6 @@
       "articulo": "26.8",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-635#a26",
       "cita": "8. Productos farmacéuticos."
-     },
-     {
-      "tipo": "norma",
-      "norma": "CE",
-      "articulo": "149.1.16.ª",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
-      "cita": "16.ª Sanidad exterior. Bases y coordinación general de la sanidad. Legislación sobre productos farmacéuticos."
      }
     ]
    }
@@ -3167,7 +3180,8 @@
      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
      "cita": "El reconocimiento, el respeto y la protección de los principios reconocidos en el Capítulo tercero informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos. Sólo podrán ser alegados ante la Jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen."
     },
-    "tras": null
+    "tras": "El 53.3 deja los principios rectores sin amparo. Importancia y protección son cosas distintas.",
+    "pista": "¿Qué artículo dice qué derechos tienen amparo, y nombra el capítulo III?"
    },
    "cierre": "Importante y fundamental no son lo mismo en la Constitución. Lo que manda es el sitio."
   },
@@ -3185,14 +3199,15 @@
      "No la menciona"
     ],
     "correcta": 0,
+    "pista": "Lee la última frase del 53.2.",
+    "tras": "El 53.2 extiende el amparo a la objeción de conciencia del artículo 30, aunque esté en la sección 2.ª.",
     "fuente": {
      "tipo": "norma",
      "norma": "CE",
      "articulo": "53.2",
      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
      "cita": "Cualquier ciudadano podrá recabar la tutela de las libertades y derechos reconocidos en el artículo 14 y la Sección primera del Capítulo segundo ante los Tribunales ordinarios por un procedimiento basado en los principios de preferencia y sumariedad y, en su caso, a través del recurso de amparo ante el Tribunal Constitucional. Este último recurso será aplicable a la objeción de conciencia reconocida en el artículo 30."
-    },
-    "tras": null
+    }
    },
    "cierre": "Es la excepción que confirma la regla: la 2.ª no tiene amparo, salvo el artículo 30."
   },
@@ -3209,14 +3224,15 @@
      "Nada"
     ],
     "correcta": 0,
+    "pista": "Recuerda el 149.1.16.ª: tres piezas de la sanidad quedan en el Estado.",
+    "tras": "El Estado conserva las bases, la coordinación general, la sanidad exterior y la legislación de fármacos.",
     "fuente": {
      "tipo": "norma",
      "norma": "CE",
      "articulo": "149.1.16.ª",
      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149",
      "cita": "16.ª Sanidad exterior. Bases y coordinación general de la sanidad. Legislación sobre productos farmacéuticos."
-    },
-    "tras": null
+    }
    },
    "cierre": "Cantabria desarrolla y ejecuta, pero dentro de las bases que fija el Estado."
   }
