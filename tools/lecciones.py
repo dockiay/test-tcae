@@ -36,9 +36,15 @@ def huella(p):
     return hashlib.sha1(base.encode("utf-8")).hexdigest()[:12]
 
 
+def bancos():
+    """Los bancos de preguntas: preguntas/banco-*.json y los de cada tema del tutor (socratico/tNN/preguntas.json)."""
+    return (sorted(glob.glob(os.path.join(WEB, "preguntas", "banco-*.json")))
+            + sorted(glob.glob(os.path.join(WEB, "socratico", "t[0-9]*", "preguntas.json"))))
+
+
 def preguntas():
     out = {}
-    for f in sorted(glob.glob(os.path.join(WEB, "preguntas", "banco-*.json"))):
+    for f in bancos():
         for p in json.load(open(f, encoding="utf-8"))["preguntas"]:
             out[p["id"]] = p
     return out
@@ -48,13 +54,27 @@ def ficheros():
     return sorted(glob.glob(os.path.join(WEB, "preguntas", "lecciones", "*.json")))
 
 
+def ficheros_tutor():
+    return sorted(glob.glob(os.path.join(WEB, "socratico", "t[0-9]*", "lecciones.json")))
+
+
 def cargar():
-    """{id: lección} de todos los ficheros. Si un id se repite, gana el último fichero (en orden)."""
+    """{id: lección} de todos los ficheros. Si un id se repite, gana el último fichero (en orden).
+    Las lecciones de socratico/tNN/ se escriben junto a su pregunta y las valida build_socratico.py:
+    van marcadas con «junto» y valen aunque no lleven huella."""
     out = {}
     for f in ficheros():
         for l in json.load(open(f, encoding="utf-8"))["lecciones"]:
             out[l["id"]] = l
+    for f in ficheros_tutor():
+        for l in json.load(open(f, encoding="utf-8"))["lecciones"]:
+            out[l["id"]] = dict(l, junto=True)
     return out
+
+
+def vigente(l, p):
+    """La lección corresponde a la pregunta tal como está ahora."""
+    return l.get("huella") == huella(p) or (l.get("junto") and not l.get("huella"))
 
 
 def para_web(l):
@@ -116,14 +136,15 @@ def main():
     fallos = desfasadas = total = 0
     vistos = {}
     solo = [os.path.abspath(a) for a in sys.argv[1:] if not a.startswith("--")]
-    for fich in ficheros():
+    tutor = set(ficheros_tutor())
+    for fich in ficheros() + ficheros_tutor():
         if solo and os.path.abspath(fich) not in solo:
             continue
         d = json.load(open(fich, encoding="utf-8"))
         cambiado = False
         for l in d["lecciones"]:
             total += 1
-            nombre = os.path.basename(fich)
+            nombre = os.path.relpath(fich, WEB) if fich in tutor else os.path.basename(fich)
             if l["id"] in vistos:
                 print(f"AVISO {nombre} {l['id']}: también está en {vistos[l['id']]}; gana el último")
             vistos[l["id"]] = nombre
@@ -134,6 +155,8 @@ def main():
             if p is None:
                 continue
             h = huella(p)
+            if fich in tutor and not l.get("huella"):
+                continue  # las del tutor van junto a su pregunta y no necesitan huella
             if sellar and (todo or not l.get("huella")):
                 if l.get("huella") != h:
                     l["huella"], cambiado = h, True

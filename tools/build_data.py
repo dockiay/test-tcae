@@ -2,8 +2,13 @@
 """Genera data/preguntas.js a partir de los bancos de preguntas verificadas.
 
 Uso:  python3 tools/build_data.py [carpeta_de_bancos]
-Por defecto lee preguntas/banco-*.json junto a la web (o ../preguntas/ si no existe).
-El formato completo está en preguntas/formato-preguntas.md.
+Por defecto lee preguntas/banco-*.json junto a la web (o ../preguntas/ si no existe) y las preguntas
+de cada tema del tutor socrático (socratico/tNN/preguntas.json). El formato completo está en
+preguntas/formato-preguntas.md y el del tutor en socratico/FORMATO.md.
+
+Del tutor genera además data/socratico.js (índice: temas y subdestrezas) y data/socratico/tNN.js
+(el contenido de cada tema, que la web carga cuando lo necesita). socratico/tNN/etiquetas.json pone
+subdestreza e ideas a preguntas de otros bancos (las oficiales) sin tocar esos bancos.
 
 Solo entra una pregunta si:
   - estado == "verificada" (las de estado "anulada" se aplazan sin dar error)
@@ -12,6 +17,7 @@ Solo entra una pregunta si:
   - su fuente está completa según su tipo (norma, examen, guia o propio)
   - si sale de un examen oficial, "oficial" dice de cuál y qué número de pregunta
   - su id no está repetido
+  - si su tema tiene ficha del tutor, su subdestreza y sus ideas existen en ella
 Las que no cumplen se listan y NO se publican. Si alguna falla, el script termina con código 1
 (salvo --permitir-descartes), para que nada dudoso llegue a la web sin que nadie lo vea.
 """
@@ -62,6 +68,21 @@ def main():
     ficheros = sorted(glob.glob(os.path.join(carpeta, "banco-*.json")))
     if not ficheros:
         sys.exit(f"No hay ficheros banco-*.json en {carpeta}")
+    # Tutor socrático: ficha de cada tema, sus preguntas y las etiquetas para preguntas de otros bancos.
+    temas_tutor, etiquetas, usadas = {}, {}, set()
+    if not args:
+        for carp in sorted(glob.glob(os.path.join(web, "socratico", "t[0-9]*"))):
+            ft = os.path.join(carp, "tema.json")
+            if not os.path.isfile(ft):
+                continue
+            t = json.load(open(ft, encoding="utf-8"))
+            temas_tutor[int(t["tema"])] = t
+            if os.path.isfile(os.path.join(carp, "preguntas.json")):
+                ficheros.append(os.path.join(carp, "preguntas.json"))
+            fe = os.path.join(carp, "etiquetas.json")
+            if os.path.isfile(fe):
+                for pid, e in json.load(open(fe, encoding="utf-8")).get("etiquetas", {}).items():
+                    etiquetas[pid] = dict(e, _fichero=os.path.relpath(fe, web))
 
     # Copia las imágenes preparadas (imagenes/ o ../imagenes/) a img/.
     origen_img = os.path.join(web, "imagenes")
@@ -79,7 +100,7 @@ def main():
     # cambiado desde que se escribieron (misma huella). Ver tools/lecciones.py.
     sys.path.insert(0, aqui)
     import lecciones as lec
-    lecs = lec.cargar() if os.path.isdir(os.path.join(carpeta, "lecciones")) else {}
+    lecs = lec.cargar() if not args or os.path.isdir(os.path.join(carpeta, "lecciones")) else {}
     desfasadas = []
 
     preguntas, normas, descartes, aplazadas, ids = [], {}, [], [], set()
@@ -96,7 +117,10 @@ def main():
             if p.get("estado") == "anulada":
                 aplazadas.append(f"{os.path.basename(f)} {pid}: anulada por el tribunal")
                 continue
-            fallo = validar(p, ids, web)
+            if pid in etiquetas:
+                usadas.add(pid)
+                p = dict(p, **{k: v for k, v in etiquetas[pid].items() if k in ("subdestreza", "ideas")})
+            fallo = validar(p, ids, web) or validar_tutor(p, temas_tutor)
             if fallo:
                 descartes.append(f"{os.path.basename(f)} {pid}: {fallo}")
                 continue
@@ -112,11 +136,13 @@ def main():
                 if p.get(k):
                     preguntas[-1][k] = p[k]
             l = lecs.get(pid)
-            if l and l.get("huella") == lec.huella(p) and not lec.problemas(l, p, comprobar_citas=False):
+            if l and lec.vigente(l, p) and not lec.problemas(l, p, comprobar_citas=False):
                 preguntas[-1]["leccion"] = lec.para_web(l)
             elif l:
                 desfasadas.append(pid)
 
+    for pid in sorted(set(etiquetas) - usadas):
+        descartes.append(f"{etiquetas[pid]['_fichero']} {pid}: etiqueta para una pregunta que no está en ningún banco")
     for x in aplazadas:
         print("APLAZADA", x)
     for x in descartes:
@@ -137,8 +163,53 @@ def main():
         json.dump(salida, o, ensure_ascii=False, indent=1)
         o.write(";\n")
     print(f"{len(preguntas)} preguntas publicadas en {destino}; {len(aplazadas)} aplazadas (imagen pendiente o anuladas); {len(descartes)} descartadas; {sum(1 for q in preguntas if "leccion" in q)} con lección.")
+    escribir_tutor(web, temas_tutor, preguntas)
     if descartes and not permitir:
         sys.exit(1)
+
+def validar_tutor(p, temas):
+    """Si el tema de la pregunta tiene ficha del tutor, su subdestreza y sus ideas tienen que estar en ella."""
+    t = temas.get(p.get("materia"))
+    if not t or not (p.get("subdestreza") or p.get("ideas")):
+        return None
+    if p.get("subdestreza") and p["subdestreza"] not in {s["id"] for s in t["subdestrezas"]}:
+        return f"subdestreza {p['subdestreza']} que no está en la ficha del tema {t['tema']}"
+    ideas = {i["id"] for i in t["ideas"]}
+    for letra, idea in (p.get("ideas") or {}).items():
+        if idea not in ideas:
+            return f"idea {idea} (opción {letra}) que no está en la ficha del tema {t['tema']}"
+    return None
+
+def escribir_tutor(web, temas, preguntas):
+    """data/socratico.js (índice) y data/socratico/tNN.js (contenido de cada tema, bajo demanda)."""
+    carpeta = os.path.join(web, "data", "socratico")
+    if os.path.isdir(carpeta):
+        shutil.rmtree(carpeta)
+    indice = {}
+    for n, t in sorted(temas.items()):
+        os.makedirs(carpeta, exist_ok=True)
+        suyas = [q for q in preguntas if q["materia"] == n and q.get("subdestreza")]
+        indice[str(n)] = {
+            "titulo": t["titulo"], "fichero": f"data/socratico/t{n:02d}.js",
+            "subdestrezas": [{"id": s["id"], "nombre": s["nombre"], "objetivo": s.get("objetivo", ""),
+                              "preguntas": sum(1 for q in suyas if q["subdestreza"] == s["id"])} for s in t["subdestrezas"]],
+        }
+        contenido = {
+            "ideas": {i["id"]: {k: i[k] for k in ("subdestreza", "creencia", "por_que_tienta", "escalera", "leccion") if k in i} for i in t["ideas"]},
+            "recuerdo": t.get("recuerdo", []), "objeciones": t.get("objeciones", []), "diagnostico": t.get("diagnostico", []),
+        }
+        with open(os.path.join(carpeta, f"t{n:02d}.js"), "w", encoding="utf-8") as o:
+            o.write("// Generado por tools/build_data.py a partir de socratico/. No editar a mano.\n")
+            o.write(f"(window.SOCRATICO = window.SOCRATICO || {{ temas: {{}} }}).contenido = Object.assign(window.SOCRATICO.contenido || {{}}, {{ {n}: ")
+            json.dump(contenido, o, ensure_ascii=False, separators=(",", ":"))
+            o.write(" });\n")
+    with open(os.path.join(web, "data", "socratico.js"), "w", encoding="utf-8") as o:
+        o.write("// Generado por tools/build_data.py a partir de socratico/. No editar a mano.\n")
+        o.write("window.SOCRATICO = Object.assign(window.SOCRATICO || {}, { temas: ")
+        json.dump(indice, o, ensure_ascii=False, indent=1)
+        o.write(" });\n")
+    if temas:
+        print(f"Tutor socrático: {len(temas)} tema(s) en {carpeta}")
 
 def validar_fuente(p):
     f = p.get("fuente")
