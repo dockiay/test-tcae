@@ -1,0 +1,279 @@
+{
+ "lecciones": [
+  {
+   "id": "t1-p001",
+   "huella": null,
+   "porque": "El Título Preliminar no lleva número. Después vienen diez títulos, del I (derechos y deberes fundamentales) al X (reforma constitucional).",
+   "descartes": {
+    "b": "El Preliminar no está numerado: los numerados son diez, del I al X.",
+    "c": "Del I al X son diez, no nueve.",
+    "d": "El Título I trata de los derechos y deberes fundamentales; la Corona es el Título II."
+   },
+   "truco": "Preliminar es «antes del I». Del I al X, diez."
+  },
+  {
+   "id": "t1-p002",
+   "huella": null,
+   "porque": "El capítulo segundo del Título I, «Derechos y libertades», se divide en dos secciones: la 1.ª (arts. 15 a 29) y la 2.ª (arts. 30 a 38).",
+   "descartes": {
+    "b": "El capítulo primero trata de los españoles y los extranjeros.",
+    "c": "El capítulo tercero son los principios rectores de la política social y económica.",
+    "d": "No son capítulos: son dos secciones del mismo capítulo."
+   },
+   "truco": "Un capítulo, dos secciones: 15-29 y 30-38."
+  },
+  {
+   "id": "t1-p003",
+   "huella": null,
+   "porque": "El 1.1 enumera cuatro valores superiores: libertad, justicia, igualdad y pluralismo político.",
+   "descartes": {
+    "b": "La seguridad jurídica es un principio garantizado por el 9.3, no un valor superior.",
+    "c": "La dignidad es fundamento del orden político y de la paz social (10.1).",
+    "d": "La solidaridad del artículo 2 es entre nacionalidades y regiones."
+   },
+   "truco": "Valores del 1.1: libertad, justicia, igualdad, pluralismo."
+  },
+  {
+   "id": "t1-p004",
+   "huella": null,
+   "porque": "El 1.2 dice que la soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado.",
+   "descartes": {
+    "b": "Las Cortes representan al pueblo, pero son un poder que emana de él.",
+    "c": "El Rey es el Jefe del Estado, no el titular de la soberanía.",
+    "d": "La Constitución se fundamenta en la unidad de la Nación (art. 2), pero la soberanía reside en el pueblo."
+   },
+   "truco": "La Nación es el fundamento; el pueblo es el soberano."
+  },
+  {
+   "id": "t1-p005",
+   "huella": null,
+   "porque": "El 1.3 dice literalmente que la forma política del Estado español es la Monarquía parlamentaria.",
+   "descartes": {
+    "b": "Es cómo se constituye España (1.1), no su forma política.",
+    "c": "La Constitución dice «parlamentaria», no «constitucional».",
+    "d": "«Estado autonómico» no aparece en el artículo 1; la autonomía está en el 2 y en el Título VIII."
+   },
+   "truco": "1.1 qué Estado, 1.2 de quién es, 1.3 qué forma tiene."
+  },
+  {
+   "id": "t1-p006",
+   "huella": null,
+   "porque": "El 9.3 garantiza la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales: lo que perjudica no se aplica hacia atrás.",
+   "descartes": {
+    "b": "No toda norma: solo las sancionadoras no favorables o restrictivas de derechos.",
+    "c": "Cubre cualquier disposición sancionadora, también las administrativas, y las restrictivas de derechos.",
+    "d": "Es al revés: lo favorable sí puede ser retroactivo."
+   },
+   "truco": "Hacia atrás, solo lo que te beneficia."
+  },
+  {
+   "id": "t1-p007",
+   "huella": null,
+   "porque": "El artículo 43 («Se reconoce el derecho a la protección de la salud») está en el capítulo III del Título I, el de los principios rectores (arts. 39 a 52).",
+   "descartes": {
+    "b": "La sección 1.ª va del 15 al 29; el 43 queda fuera aunque diga «derecho».",
+    "c": "La sección 2.ª va del 30 al 38.",
+    "d": "En el Título VIII está la sanidad como competencia, no el derecho de las personas."
+   },
+   "truco": "Del 39 al 52, principios rectores, aunque digan «derecho»."
+  },
+  {
+   "id": "t1-p008",
+   "huella": null,
+   "porque": "El derecho a la huelga se reconoce en el 28.2, dentro de la sección 1.ª (arts. 15 a 29).",
+   "descartes": {
+    "b": "El trabajo (35) está en la sección 2.ª.",
+    "c": "La protección de la salud (43) es un principio rector.",
+    "d": "La vivienda digna (47) es un principio rector."
+   },
+   "truco": "Sindicato y huelga, 28: fundamentales. Trabajo, 35: no."
+  },
+  {
+   "id": "t1-p009",
+   "huella": null,
+   "porque": "La huelga está en el 28.2, junto a la libertad sindical, y el 28 está dentro de la sección 1.ª.",
+   "descartes": {
+    "b": "El trabajo (35) sí está en la sección 2.ª, pero la huelga no va con él.",
+    "c": "Los principios rectores empiezan en el 39.",
+    "d": "El 37 trata de la negociación colectiva y del conflicto colectivo; la huelga tiene su propio artículo, el 28.2."
+   },
+   "truco": "Sindicato y huelga, 28: fundamentales."
+  },
+  {
+   "id": "t1-p010",
+   "huella": null,
+   "porque": "El 43.2 atribuye a los poderes públicos organizar y tutelar la salud pública a través de medidas preventivas y de las prestaciones y servicios necesarios.",
+   "descartes": {
+    "b": "La Constitución no nombra a ningún ministerio: habla de los poderes públicos.",
+    "c": "No es exclusivo de nadie: «poderes públicos» incluye a todos los niveles.",
+    "d": "La Seguridad Social es otro principio rector, el del artículo 41."
+   },
+   "truco": "En el 43 siempre «poderes públicos»."
+  },
+  {
+   "id": "t1-p011",
+   "huella": null,
+   "porque": "«Todos tienen el derecho a la educación» es el 27.1, dentro de la sección 1.ª (arts. 15 a 29).",
+   "descartes": {
+    "b": "La salud sí es principio rector (43); la educación no.",
+    "c": "El 43.3 habla de fomentar la educación sanitaria, que es otra cosa: el derecho a la educación es el 27.",
+    "d": "La sección 2.ª va del 30 al 38; el 27 queda antes."
+   },
+   "truco": "Educación, 27: fundamental. Salud, 43: principio rector."
+  },
+  {
+   "id": "t1-p012",
+   "huella": null,
+   "porque": "El 53.2 limita el amparo al artículo 14, la sección 1.ª del capítulo II y, de forma expresa, la objeción de conciencia del artículo 30.",
+   "descartes": {
+    "b": "Los principios rectores del capítulo III no tienen amparo.",
+    "c": "La sección 2.ª no tiene amparo, salvo la objeción de conciencia.",
+    "d": "El 53.2 extiende el amparo a la objeción de conciencia expresamente."
+   },
+   "truco": "Amparo: 14 + 15 a 29 + 30 (objeción)."
+  },
+  {
+   "id": "t1-p013",
+   "huella": null,
+   "porque": "El 53.3 dice que informan la legislación, la práctica judicial y la actuación de los poderes públicos, y que solo se alegan ante la jurisdicción ordinaria según las leyes que los desarrollen.",
+   "descartes": {
+    "b": "El amparo es solo para el 14, la sección 1.ª y la objeción de conciencia.",
+    "c": "Eso lo dice el 53.1 del capítulo II, no del III.",
+    "d": "Sí tienen efecto: informan la legislación, la práctica judicial y la actuación de los poderes públicos."
+   },
+   "truco": "53.1 → capítulo 2. 53.3 → capítulo 3."
+  },
+  {
+   "id": "t1-p014",
+   "huella": null,
+   "porque": "El 54 lo define como alto comisionado de las Cortes Generales, designado por ellas para defender los derechos del Título I.",
+   "descartes": {
+    "b": "Supervisa a la Administración, así que no puede depender del Gobierno.",
+    "c": "No es un órgano judicial ni del Tribunal Constitucional.",
+    "d": "No forma parte del Poder Judicial."
+   },
+   "truco": "Lo nombra quien representa al pueblo: las Cortes."
+  },
+  {
+   "id": "t1-p015",
+   "huella": null,
+   "porque": "El 137 nombra municipios, provincias y comunidades autónomas, y dice que todas gozan de autonomía para la gestión de sus intereses.",
+   "descartes": {
+    "b": "La comarca no está en el 137; solo se permiten agrupaciones de municipios (141.3).",
+    "c": "Falta la provincia.",
+    "d": "Municipios y provincias también tienen autonomía."
+   },
+   "truco": "Del pequeño al grande: municipio, provincia, comunidad."
+  },
+  {
+   "id": "t1-p016",
+   "huella": null,
+   "porque": "El 149.1.16.ª reserva al Estado la sanidad exterior, las bases y coordinación general de la sanidad y la legislación sobre productos farmacéuticos.",
+   "descartes": {
+    "b": "«Sanidad e higiene» está en el 148.1.21.ª: la pueden asumir las comunidades.",
+    "c": "En Cantabria, la gestión de la asistencia sanitaria de la Seguridad Social es función ejecutiva de la comunidad (EAC 26.1).",
+    "d": "Las comunidades pueden asumir «sanidad e higiene» (148.1.21.ª)."
+   },
+   "truco": "Estado: frontera, bases y fármacos."
+  },
+  {
+   "id": "t1-p017",
+   "huella": null,
+   "porque": "El 145.1 prohíbe la federación de comunidades autónomas «en ningún caso». Sí caben convenios y acuerdos de cooperación.",
+   "descartes": {
+    "b": "Las Cortes autorizan acuerdos de cooperación, no federaciones.",
+    "c": "Los Estatutos regulan convenios, no federaciones.",
+    "d": "La reforma de un Estatuto requiere en todo caso la aprobación de las Cortes por ley orgánica (147.3)."
+   },
+   "truco": "Convenios sí; federación nunca."
+  },
+  {
+   "id": "t1-p018",
+   "huella": null,
+   "porque": "El 147.1 los define como la norma institucional básica de cada comunidad, dentro de los términos de la Constitución.",
+   "descartes": {
+    "b": "Su reforma requiere la aprobación de las Cortes por ley orgánica (147.3).",
+    "c": "Siempre están dentro de los términos de la Constitución.",
+    "d": "No son reglamentos: se aprueban por ley orgánica."
+   },
+   "truco": "Estatuto = ley orgánica del Estado, hecha para la comunidad."
+  },
+  {
+   "id": "t1-p019",
+   "huella": null,
+   "porque": "El 7.1 del Estatuto nombra tres instituciones de autogobierno: el Parlamento, el Gobierno y el Presidente.",
+   "descartes": {
+    "b": "Son los nombres anteriores a la reforma de 1998.",
+    "c": "El Defensor del Pueblo Cántabro es comisionado del Parlamento, no institución de autogobierno.",
+    "d": "El Tribunal Superior de Justicia forma parte del Poder Judicial, que es único."
+   },
+   "truco": "Tres, como el Estado: Parlamento, Gobierno y Presidente."
+  },
+  {
+   "id": "t1-p020",
+   "huella": null,
+   "porque": "El 17.3 del Estatuto dice que el Presidente será elegido por el Parlamento de entre sus miembros y nombrado por el Rey.",
+   "descartes": {
+    "b": "Los ciudadanos eligen al Parlamento, y este elige al Presidente.",
+    "c": "El Presidente del Parlamento propone el candidato, pero no lo nombra.",
+    "d": "El Gobierno de la Nación nombra al Delegado del Gobierno, no al Presidente de la comunidad."
+   },
+   "truco": "Propone el Presidente del Parlamento, elige el Parlamento, nombra el Rey."
+  },
+  {
+   "id": "t1-p021",
+   "huella": null,
+   "porque": "El 22.3 exige mayoría absoluta, que la propongan al menos el 15 % de los diputados y que incluya un candidato a la Presidencia.",
+   "descartes": {
+    "b": "Por mayoría simple se otorga la confianza, no se aprueba la censura.",
+    "c": "Tiene que incluir un candidato: es constructiva.",
+    "d": "Lleva candidato, pero la mayoría es absoluta."
+   },
+   "truco": "Mantener es fácil (simple); derribar es difícil (absoluta)."
+  },
+  {
+   "id": "t1-p022",
+   "huella": null,
+   "porque": "El 15.2 del Estatuto dice que entran en vigor a los veinte días de su publicación en el Boletín Oficial de Cantabria, salvo que la ley establezca otro plazo.",
+   "descartes": {
+    "b": "También se publican en el BOE, pero el plazo se cuenta desde el BOC.",
+    "c": "Las promulga el Presidente de la Comunidad en nombre del Rey.",
+    "d": "El plazo se cuenta desde la publicación, no desde la aprobación."
+   },
+   "truco": "Cántabra la ley, cántabro el boletín que cuenta."
+  },
+  {
+   "id": "t1-p023",
+   "huella": null,
+   "porque": "La sanidad e higiene está en el 25.3 del Estatuto: desarrollo legislativo y ejecución en el marco de la legislación básica del Estado.",
+   "descartes": {
+    "b": "No está en el 24: el Estado conserva las bases y la coordinación general (CE 149.1.16.ª).",
+    "c": "Solo ejecución es el 26, donde está la gestión de la asistencia sanitaria de la Seguridad Social.",
+    "d": "Las comunidades pueden asumir sanidad e higiene (CE 148.1.21.ª), y Cantabria lo hizo."
+   },
+   "truco": "24 exclusiva, 25 desarrolla las bases, 26 ejecuta. Sanidad: 25."
+  },
+  {
+   "id": "t1-p024",
+   "huella": null,
+   "porque": "El 26.1 del Estatuto la incluye entre las materias de función ejecutiva y el Estado se reserva la alta inspección.",
+   "descartes": {
+    "b": "No está en el 24.",
+    "c": "El desarrollo legislativo es el 25; esto está en el 26.",
+    "d": "La gestiona Cantabria; el Estado se queda la legislación básica y la alta inspección."
+   },
+   "truco": "Seguridad Social, 26: solo se gestiona."
+  },
+  {
+   "id": "t1-p025",
+   "huella": null,
+   "porque": "La ordenación farmacéutica está en el 25.4 del Estatuto: desarrollo legislativo y ejecución.",
+   "descartes": {
+    "b": "Solo ejecución son los productos farmacéuticos (26.8), que es otra materia.",
+    "c": "No está en el 24.",
+    "d": "Lo exclusivo del Estado es la legislación sobre productos farmacéuticos, no la ordenación farmacéutica."
+   },
+   "truco": "La farmacia la ordena Cantabria; el medicamento lo legisla el Estado."
+  }
+ ]
+}
