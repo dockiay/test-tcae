@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 4 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita.",
+ "etiquetas": {
+  "scs-2023-009": {
+   "subdestreza": "t4-clasificacion",
+   "ideas": {
+    "b": "t4-universitario-dos",
+    "c": "t4-fp-diplomados",
+    "d": "t4-fp-diplomados"
+   }
+  },
+  "scs-2024-014": {
+   "subdestreza": "t4-clasificacion",
+   "ideas": {
+    "b": "t4-funcion-no-sanitario",
+    "c": "t4-funcion-no-sanitario",
+    "d": "t4-funcion-no-sanitario"
+   }
+  },
+  "scs-2024-011": {
+   "subdestreza": "t4-perdida",
+   "ideas": {
+    "b": "t4-recuperar-solo-espanola",
+    "c": "t4-recuperar-solo-espanola",
+    "d": "t4-recuperar-solo-espanola"
+   }
+  }
+ }
+}

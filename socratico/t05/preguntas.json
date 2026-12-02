@@ -1,0 +1,1240 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 5. Prioridad según el análisis de frecuencia: selección por concurso-oposición y sus principios, servicios especiales y excedencia por sector público, faltas y prescripción, excedencia por cuidado de familiares, concurso de traslados, grados de carrera y retribuciones básicas.",
+ "normativa_consultada": {
+  "EM": {
+   "ref": "BOE-A-2003-23101",
+   "ultima_actualizacion": "2026-11-26"
+  },
+  "LPECAN": {
+   "ref": "BOE-A-2011-1142",
+   "ultima_actualizacion": "2026-05-01"
+  }
+ },
+ "preguntas": [
+  {
+   "id": "t5-p001",
+   "materia": 5,
+   "tema": "seleccion",
+   "enunciado": "Según el artículo 29 de la Ley de Cantabria 9/2010, la selección del personal estatutario fijo se efectuará con carácter general mediante:",
+   "opciones": {
+    "a": "Concurso-oposición, con convocatoria publicada en el Boletín Oficial de Cantabria.",
+    "b": "Oposición.",
+    "c": "Concurso de méritos.",
+    "d": "Libre designación con convocatoria pública."
+   },
+   "correcta": "a",
+   "explicacion": "Concurso-oposición (29.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "29.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a2-11",
+    "cita": "La selección de personal estatutario fijo se efectuará con carácter general a través del sistema de concurso-oposición, mediante convocatoria publicada en el «Boletín Oficial de Cantabria»."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-seleccion",
+   "ideas": {
+    "b": "t5-sistema-oposicion",
+    "c": "t5-sistema-oposicion",
+    "d": "t5-sistema-oposicion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p002",
+   "materia": 5,
+   "tema": "seleccion",
+   "enunciado": "¿Cuál de los siguientes NO figura entre los principios que añade el artículo 27.2 de la Ley de Cantabria 9/2010 para la selección de personal estatutario?",
+   "opciones": {
+    "a": "La antigüedad de las personas aspirantes en el Servicio Cántabro de Salud.",
+    "b": "La transparencia.",
+    "c": "La agilidad de los procesos de selección.",
+    "d": "La negociación, en los términos de la normativa básica."
+   },
+   "correcta": "a",
+   "explicacion": "La antigüedad no es un principio del 27.2.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "27.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a2-9",
+    "cita": "La selección de personal estatutario del Servicio Cántabro de Salud, se regirá por los principios recogidos en la Ley 55/2003, de 16 de diciembre, y por los siguientes:"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-seleccion",
+   "ideas": {
+    "b": "t5-principios-27",
+    "c": "t5-principios-27",
+    "d": "t5-principios-27"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p003",
+   "materia": 5,
+   "tema": "seleccion",
+   "enunciado": "Según la Ley de Cantabria 9/2010, los órganos de selección en los sistemas de oposición y concurso-oposición:",
+   "opciones": {
+    "a": "Tendrán al menos cinco componentes, incluidas presidencia y secretaría, con igual número de suplentes.",
+    "b": "Tendrán al menos tres componentes.",
+    "c": "Podrán estar formados por personal temporal de cualquier categoría.",
+    "d": "Podrán proponer como fijos a más aspirantes que plazas convocadas."
+   },
+   "correcta": "a",
+   "explicacion": "Cinco o más, con suplentes (33.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "33.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a3-5",
+    "cita": "estarán compuestos por un número de componentes no inferior a cinco, incluidas la presidencia y la secretaría, e igual número de componentes suplentes."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-seleccion",
+   "ideas": {
+    "b": "t5-tribunal-composicion",
+    "c": "t5-tribunal-composicion",
+    "d": "t5-tribunal-composicion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p004",
+   "materia": 5,
+   "tema": "seleccion",
+   "enunciado": "En la oferta de empleo público del personal estatutario de Cantabria, el cupo reservado a personas con discapacidad es:",
+   "opciones": {
+    "a": "No inferior al siete por ciento de las vacantes, con al menos un dos por ciento para discapacidad intelectual.",
+    "b": "No inferior al cinco por ciento de las vacantes.",
+    "c": "Del treinta y tres por ciento de las vacantes.",
+    "d": "Del dos por ciento de las vacantes, sin distinción."
+   },
+   "correcta": "a",
+   "explicacion": "Siete por ciento, con dos para intelectual (28.3).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "28.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a2-10",
+    "cita": "En la oferta de empleo público se reservará un cupo no inferior al siete por ciento de las vacantes para ser cubiertas entre personas con discapacidad"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-seleccion",
+   "ideas": {
+    "b": "t5-cupo-discapacidad",
+    "c": "t5-cupo-discapacidad",
+    "d": "t5-cupo-discapacidad"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p005",
+   "materia": 5,
+   "tema": "promocion",
+   "enunciado": "Según el artículo 34 del Estatuto Marco, mediante promoción interna el personal estatutario fijo puede acceder a otra categoría:",
+   "opciones": {
+    "a": "Siempre que el título exigido sea de igual o superior nivel académico, sin importar el número de niveles entre ambos.",
+    "b": "Solo si el título exigido es de nivel superior.",
+    "c": "Solo a la categoría inmediatamente superior.",
+    "d": "Cualquiera que sea el título exigido, aunque sea de nivel inferior."
+   },
+   "correcta": "a",
+   "explicacion": "Igual o superior nivel (34.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EM",
+    "articulo": "34.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a34",
+    "cita": "a nombramientos correspondientes a otra categoría, siempre que el título exigido para el ingreso sea de igual o superior nivel académico que el de la categoría de procedencia"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-promocion",
+   "ideas": {
+    "b": "t5-promocion-nivel",
+    "c": "t5-promocion-nivel",
+    "d": "t5-promocion-nivel"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p006",
+   "materia": 5,
+   "tema": "promocion",
+   "enunciado": "Para participar en la promoción interna, el artículo 34.4 del Estatuto Marco exige, además de la titulación:",
+   "opciones": {
+    "a": "Estar en servicio activo y haber sido fijo al menos dos años en la categoría de procedencia.",
+    "b": "Haber sido fijo al menos cinco años en cualquier categoría.",
+    "c": "Haber sido fijo al menos un año en la categoría de procedencia.",
+    "d": "Ningún tiempo mínimo como personal fijo."
+   },
+   "correcta": "a",
+   "explicacion": "Activo y dos años de fijo (34.4).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EM",
+    "articulo": "34.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a34",
+    "cita": "estar en servicio activo, y con nombramiento como personal estatutario fijo durante, al menos, dos años en la categoría de procedencia."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-promocion",
+   "ideas": {
+    "b": "t5-promocion-dos-anos",
+    "c": "t5-promocion-dos-anos",
+    "d": "t5-promocion-dos-anos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p007",
+   "materia": 5,
+   "tema": "promocion",
+   "enunciado": "Durante el desempeño de funciones en promoción interna temporal, según la Ley de Cantabria 9/2010, la persona:",
+   "opciones": {
+    "a": "Sigue en servicio activo en su categoría de origen y cobra las retribuciones de las funciones desempeñadas, salvo los trienios, que son los de origen.",
+    "b": "Cobra las retribuciones de su categoría de origen.",
+    "c": "Cobra los trienios correspondientes a la categoría que desempeña.",
+    "d": "Consolida las retribuciones de la nueva categoría al cabo de un año."
+   },
+   "correcta": "a",
+   "explicacion": "Retribuciones de lo que hace, trienios de origen (54.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "54.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a5-6",
+    "cita": "el personal se mantendrá en servicio activo en su categoría de origen, y percibirá las retribuciones correspondientes a las funciones desempeñadas, con excepción de los trienios, que serán los correspondientes a su categoría de origen."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-promocion",
+   "ideas": {
+    "b": "t5-pit-trienios",
+    "c": "t5-pit-trienios",
+    "d": "t5-pit-consolida"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p008",
+   "materia": 5,
+   "tema": "movilidad",
+   "enunciado": "Según el artículo 40 de la Ley de Cantabria 9/2010, la convocatoria del concurso de traslados debe especificar como contenido mínimo:",
+   "opciones": {
+    "a": "Las categorías afectadas, el número de plazas y su centro, los requisitos y sus documentos acreditativos, y los méritos con su baremo.",
+    "b": "Solo el número de plazas convocadas.",
+    "c": "Los méritos a valorar, aunque no tengan relación con el contenido funcional de las plazas.",
+    "d": "Solo las categorías afectadas, sin necesidad de publicarse en el Boletín Oficial de Cantabria."
+   },
+   "correcta": "a",
+   "explicacion": "Cuatro contenidos mínimos (art. 40).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "40",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a4-2",
+    "cita": "Corresponde a la Consejería competente en materia de sanidad, la convocatoria del concurso de traslados, que se deberá publicar en el «Boletín Oficial de Cantabria», y que especificará como contenido mínimo:"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-movilidad",
+   "ideas": {
+    "b": "t5-traslados-contenido",
+    "c": "t5-traslados-contenido",
+    "d": "t5-traslados-contenido"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p009",
+   "materia": 5,
+   "tema": "movilidad",
+   "enunciado": "Los destinos obtenidos en el concurso de traslados del Servicio Cántabro de Salud:",
+   "opciones": {
+    "a": "Son irrenunciables, salvo renuncia motivada por obtener plaza en un procedimiento de movilidad voluntaria de otra Administración Pública.",
+    "b": "Pueden renunciarse durante el mes siguiente a la resolución.",
+    "c": "Pueden renunciarse en cualquier momento.",
+    "d": "Permiten tomar posesión en un plazo de seis meses."
+   },
+   "correcta": "a",
+   "explicacion": "Irrenunciables con una excepción (41.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "41.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a4-3",
+    "cita": "Los destinos obtenidos en el concurso de traslados serán irrenunciables, salvo que dicha renuncia esté motivada por la obtención de plaza en virtud de la resolución de un procedimiento de movilidad voluntaria convocado por otra Administración Pública."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-movilidad",
+   "ideas": {
+    "b": "t5-traslados-irrenunciable",
+    "c": "t5-traslados-irrenunciable",
+    "d": "t5-toma-posesion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p010",
+   "materia": 5,
+   "tema": "movilidad",
+   "enunciado": "Cuando la resolución del concurso de traslados implica cambio efectivo de puesto dentro del Servicio Cántabro de Salud, la toma de posesión debe hacerse:",
+   "opciones": {
+    "a": "Dentro de los tres días siguientes al cese.",
+    "b": "Dentro del mes siguiente al cese, en todo caso.",
+    "c": "Dentro de los quince días siguientes al cese.",
+    "d": "El mismo día del cese, sin excepción."
+   },
+   "correcta": "a",
+   "explicacion": "Tres días (42.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "42.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a4-4",
+    "cita": "la toma de posesión deberá efectuarse dentro de los tres días siguientes al del cese, salvo que quien haya obtenido el traslado proceda de otra Comunidad Autónoma, en cuyo caso será de un mes."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-movilidad",
+   "ideas": {
+    "b": "t5-toma-posesion",
+    "c": "t5-toma-posesion",
+    "d": "t5-toma-posesion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p011",
+   "materia": 5,
+   "tema": "movilidad",
+   "enunciado": "El personal estatutario fijo que cubre en comisión de servicios una plaza vacante, según la Ley de Cantabria 9/2010:",
+   "opciones": {
+    "a": "Cobra las retribuciones del puesto desempeñado, salvo que sean inferiores a las de origen, y conserva la reserva de su puesto de origen.",
+    "b": "Cobra siempre las retribuciones de su plaza de origen.",
+    "c": "Pierde la reserva de su puesto de origen.",
+    "d": "Puede ser destinado forzosamente sin límite de tiempo."
+   },
+   "correcta": "a",
+   "explicacion": "Lo del puesto, nunca menos que origen, con reserva (43.1 y 43.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "43.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a4-5",
+    "cita": "el interesado percibirá las retribuciones correspondientes a la plaza o puesto efectivamente desempeñado, salvo que sean inferiores a las que correspondan por la plaza de origen, en cuyo caso se percibirán éstas."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-movilidad",
+   "ideas": {
+    "b": "t5-comision-retrib",
+    "c": "t5-comision-retrib",
+    "d": "t5-comision-retrib"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p012",
+   "materia": 5,
+   "tema": "carrera",
+   "enunciado": "Según el artículo 57 de la Ley de Cantabria 9/2010, los periodos mínimos de servicios exigidos para los grados de carrera profesional son:",
+   "opciones": {
+    "a": "Grado I: 5 años. Grado II: 10 años. Grado III: 15 años. Grado IV: 22 años.",
+    "b": "Grado I: 4 años. Grado II: 8 años. Grado III: 12 años. Grado IV: 18 años.",
+    "c": "Grado I: 5 años. Grado II: 10 años. Grado III: 15 años. Grado IV: 20 años.",
+    "d": "Grado I: 3 años. Grado II: 6 años. Grado III: 9 años. Grado IV: 12 años."
+   },
+   "correcta": "a",
+   "explicacion": "5, 10, 15 y 22 (art. 57).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "57",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a5-9",
+    "cita": "Grado I: cinco años. b) Grado II: diez años. c) Grado III: quince años. d) Grado IV: veintidós años."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-carrera",
+   "ideas": {
+    "b": "t5-grados-anos",
+    "c": "t5-grados-anos",
+    "d": "t5-grados-anos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p013",
+   "materia": 5,
+   "tema": "carrera",
+   "enunciado": "Según el artículo 56 de la Ley de Cantabria 9/2010, el sistema de carrera profesional:",
+   "opciones": {
+    "a": "Es de acceso individualizado y voluntario, independiente del puesto que se ocupe y no limitativo en el número de profesionales.",
+    "b": "Tiene un número limitado de grados disponibles cada año.",
+    "c": "Es obligatorio para todo el personal estatutario.",
+    "d": "Depende del puesto o plaza que se ocupe en la plantilla."
+   },
+   "correcta": "a",
+   "explicacion": "Individual, voluntario, sin cupo (56.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "56.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a5-8",
+    "cita": "El sistema de carrera profesional será de acceso individualizado, voluntario, homologable con el Sistema Nacional de Salud, transparente, independiente del puesto o plaza que se ocupe en la plantilla, revisable y no limitativo en relación con el número de profesionales que pueden acceder a él."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-carrera",
+   "ideas": {
+    "b": "t5-carrera-limitada",
+    "c": "t5-carrera-limitada",
+    "d": "t5-carrera-limitada"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p014",
+   "materia": 5,
+   "tema": "retribuciones",
+   "enunciado": "Según el artículo 60 de la Ley de Cantabria 9/2010, son retribuciones básicas:",
+   "opciones": {
+    "a": "El sueldo y los trienios.",
+    "b": "El sueldo, los trienios y el complemento específico.",
+    "c": "El sueldo y el complemento de productividad.",
+    "d": "El sueldo, los trienios, el complemento de carrera y las pagas extraordinarias."
+   },
+   "correcta": "a",
+   "explicacion": "Sueldo y trienios (art. 60).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "60",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a6-2",
+    "cita": "Las retribuciones básicas son: a) El sueldo asignado a cada categoría en función del título exigido para su desempeño. b) Los trienios"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-retribuciones",
+   "ideas": {
+    "b": "t5-basicas-lista",
+    "c": "t5-basicas-lista",
+    "d": "t5-pagas-basicas"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p015",
+   "materia": 5,
+   "tema": "retribuciones",
+   "enunciado": "El complemento de productividad, según la Ley de Cantabria 9/2010:",
+   "opciones": {
+    "a": "Retribuye el especial rendimiento, el interés o la iniciativa, y su percepción no origina derecho a mantenerlo.",
+    "b": "Se consolida una vez percibido durante un año.",
+    "c": "Es una retribución básica.",
+    "d": "Retribuye las guardias de presencia física y localizadas."
+   },
+   "correcta": "a",
+   "explicacion": "Rendimiento, sin derecho a mantenerlo (61.2.c).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "61.2.c)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a6-3",
+    "cita": "La percepción del complemento de productividad no originará derecho alguno a su mantenimiento."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-retribuciones",
+   "ideas": {
+    "b": "t5-productividad-fija",
+    "c": "t5-basicas-lista",
+    "d": "t5-atencion-continuada"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p016",
+   "materia": 5,
+   "tema": "retribuciones",
+   "enunciado": "La jornada complementaria del personal estatutario del Servicio Cántabro de Salud se retribuye mediante:",
+   "opciones": {
+    "a": "El complemento de atención continuada.",
+    "b": "El complemento de productividad.",
+    "c": "Horas extraordinarias.",
+    "d": "El complemento específico."
+   },
+   "correcta": "a",
+   "explicacion": "Atención continuada (art. 68).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "68",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a6-10",
+    "cita": "Su retribución será realizada a través del complemento de atención continuada."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-retribuciones",
+   "ideas": {
+    "b": "t5-atencion-continuada",
+    "c": "t5-complementaria-extra",
+    "d": "t5-atencion-continuada"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p017",
+   "materia": 5,
+   "tema": "jornada",
+   "enunciado": "Según el Estatuto Marco, entre el fin de una jornada y el comienzo de la siguiente el personal tiene derecho a un descanso mínimo ininterrumpido de:",
+   "opciones": {
+    "a": "12 horas.",
+    "b": "8 horas.",
+    "c": "24 horas.",
+    "d": "10 horas."
+   },
+   "correcta": "a",
+   "explicacion": "12 horas (51.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EM",
+    "articulo": "51.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a51",
+    "cita": "El personal tendrá derecho a un período mínimo de descanso ininterrumpido de 12 horas entre el fin de una jornada y el comienzo de la siguiente."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-jornada",
+   "ideas": {
+    "b": "t5-descanso-12h",
+    "c": "t5-descanso-12h",
+    "d": "t5-descanso-12h"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p018",
+   "materia": 5,
+   "tema": "jornada",
+   "enunciado": "La duración máxima conjunta de la jornada ordinaria y la complementaria, según el Estatuto Marco, es de:",
+   "opciones": {
+    "a": "48 horas semanales de trabajo efectivo de promedio en cómputo semestral, salvo otro cómputo pactado.",
+    "b": "40 horas semanales.",
+    "c": "37,5 horas semanales.",
+    "d": "No tiene límite, porque la jornada complementaria no son horas extraordinarias."
+   },
+   "correcta": "a",
+   "explicacion": "48 horas de promedio semestral (48.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EM",
+    "articulo": "48.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a48",
+    "cita": "La duración máxima conjunta de los tiempos de trabajo correspondientes a la jornada complementaria y a la jornada ordinaria será de 48 horas semanales de trabajo efectivo de promedio en cómputo semestral"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-jornada",
+   "ideas": {
+    "b": "t5-jornada-48",
+    "c": "t5-jornada-48",
+    "d": "t5-complementaria-extra"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p019",
+   "materia": 5,
+   "tema": "jornada",
+   "enunciado": "Según el artículo 53 del Estatuto Marco, la vacación anual retribuida:",
+   "opciones": {
+    "a": "No será inferior a 30 días naturales y solo se sustituye por dinero al finalizar la prestación de servicios.",
+    "b": "Es de 22 días hábiles.",
+    "c": "Puede sustituirse por compensación económica a petición del interesado.",
+    "d": "Es de 30 días laborables."
+   },
+   "correcta": "a",
+   "explicacion": "30 días naturales (53.1 y 53.3).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EM",
+    "articulo": "53.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a53",
+    "cita": "Anualmente, el personal tendrá derecho a una vacación retribuida cuya duración no será inferior a 30 días naturales"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-jornada",
+   "ideas": {
+    "b": "t5-vacaciones-30",
+    "c": "t5-vacaciones-30",
+    "d": "t5-vacaciones-30"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p020",
+   "materia": 5,
+   "tema": "jornada",
+   "enunciado": "La jornada de un nombramiento a tiempo parcial, según la Ley de Cantabria 9/2010, no podrá exceder:",
+   "opciones": {
+    "a": "Del setenta y cinco por ciento de la jornada ordinaria, en cómputo anual.",
+    "b": "Del cincuenta por ciento de la jornada ordinaria.",
+    "c": "Del noventa por ciento de la jornada ordinaria.",
+    "d": "De ningún límite: lo fija cada nombramiento."
+   },
+   "correcta": "a",
+   "explicacion": "75 % (67.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "67.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a6-9",
+    "cita": "El límite máximo de la jornada a tiempo parcial no podrá exceder del setenta y cinco por ciento de la jornada ordinaria, en cómputo anual"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-jornada",
+   "ideas": {
+    "b": "t5-parcial-75",
+    "c": "t5-parcial-75",
+    "d": "t5-parcial-75"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p021",
+   "materia": 5,
+   "tema": "situaciones",
+   "enunciado": "El personal estatutario fijo que pasa a desempeñar un puesto directivo en el Servicio Cántabro de Salud mediante contrato de alta dirección será declarado en:",
+   "opciones": {
+    "a": "Servicios especiales.",
+    "b": "Servicios bajo otro régimen jurídico.",
+    "c": "Excedencia forzosa.",
+    "d": "Excedencia voluntaria por interés particular."
+   },
+   "correcta": "a",
+   "explicacion": "Servicios especiales (73.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "73.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a7-5",
+    "cita": "incluida la situación del personal estatutario fijo que pase a desempeñar un puesto directivo en el Servicio Cántabro de Salud mediante contrato de alta dirección"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-situaciones",
+   "ideas": {
+    "b": "t5-alta-direccion",
+    "c": "t5-alta-direccion",
+    "d": "t5-alta-direccion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p022",
+   "materia": 5,
+   "tema": "situaciones",
+   "enunciado": "Un técnico estatutario fijo obtiene, tras un proceso selectivo, plaza en otra categoría del mismo servicio de salud y no tiene autorización de compatibilidad. Según el Estatuto Marco, respecto a su plaza anterior queda en:",
+   "opciones": {
+    "a": "Excedencia por prestar servicios en el sector público.",
+    "b": "Excedencia voluntaria por interés particular.",
+    "c": "Servicios especiales.",
+    "d": "Suspensión de funciones."
+   },
+   "correcta": "a",
+   "explicacion": "Excedencia por servicios en el sector público (66.1.a).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EM",
+    "articulo": "66.1.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a66",
+    "cita": "Cuando presten servicios en otra categoría de personal estatutario, como funcionario o como personal laboral, en cualquiera de las Administraciones públicas, salvo que hubiera obtenido la oportuna autorización de compatibilidad."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-situaciones",
+   "ideas": {
+    "b": "t5-otra-categoria",
+    "c": "t5-alta-direccion",
+    "d": "t5-otra-categoria"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p023",
+   "materia": 5,
+   "tema": "situaciones",
+   "enunciado": "El personal en excedencia por prestación de servicios en el sector público, según el artículo 66 del Estatuto Marco:",
+   "opciones": {
+    "a": "No devenga retribuciones, y el tiempo se le reconoce a efectos de trienios y carrera al reingresar.",
+    "b": "Percibe las retribuciones básicas.",
+    "c": "No computa el tiempo a ningún efecto.",
+    "d": "Tiene reserva de su plaza de origen durante tres años."
+   },
+   "correcta": "a",
+   "explicacion": "Sin sueldo, pero computa al reingresar (66.3).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EM",
+    "articulo": "66.3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a66",
+    "cita": "El personal estatutario excedente por prestación de servicios en el sector público no devengará retribuciones, y el tiempo de permanencia en esta situación les será reconocido a efectos de trienios y carrera profesional, en su caso, cuando reingresen al servicio activo."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-situaciones",
+   "ideas": {
+    "b": "t5-sector-publico-computa",
+    "c": "t5-sector-publico-computa",
+    "d": "t5-sector-publico-computa"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p024",
+   "materia": 5,
+   "tema": "excedencias",
+   "enunciado": "La excedencia para atender al cuidado de cada hijo o hija, según el artículo 79 de la Ley de Cantabria 9/2010, tiene una duración no superior a:",
+   "opciones": {
+    "a": "Tres años.",
+    "b": "Dos años.",
+    "c": "Cuatro años.",
+    "d": "Un año."
+   },
+   "correcta": "a",
+   "explicacion": "Tres años (79.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "79.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a7-11",
+    "cita": "El personal estatutario tendrá derecho a un periodo de excedencia de duración no superior a tres años para atender al cuidado de cada hijo o hija"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-excedencias",
+   "ideas": {
+    "b": "t5-cuidado-tres",
+    "c": "t5-cuidado-tres",
+    "d": "t5-cuidado-tres"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p025",
+   "materia": 5,
+   "tema": "excedencias",
+   "enunciado": "Sobre la excedencia por cuidado de familiares de la Ley de Cantabria 9/2010, es correcto que:",
+   "opciones": {
+    "a": "Durante los tres años hay derecho a la reserva del mismo puesto o plaza que se desempeñaba.",
+    "b": "El tiempo no es computable a efectos de trienios ni de carrera.",
+    "c": "Es un derecho familiar que solo puede ejercer uno de los progenitores.",
+    "d": "Solo se reserva el puesto durante el primer año."
+   },
+   "correcta": "a",
+   "explicacion": "Reserva del mismo puesto durante tres años (79.7).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "79.7",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a7-11",
+    "cita": "Durante el tiempo de los tres años de excedencia, tendrá derecho a la reserva del mismo puesto o plaza de trabajo que desempeñaba."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-excedencias",
+   "ideas": {
+    "b": "t5-cuidado-computa",
+    "c": "t5-cuidado-individual",
+    "d": "t5-cuidado-reserva"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p026",
+   "materia": 5,
+   "tema": "excedencias",
+   "enunciado": "Según el artículo 67 del Estatuto Marco, la excedencia voluntaria por interés particular:",
+   "opciones": {
+    "a": "Exige haber prestado servicios efectivos en cualquier Administración durante los cinco años inmediatamente anteriores.",
+    "b": "Se concede sin ningún requisito previo de servicios.",
+    "c": "Computa a efectos de trienios y carrera profesional.",
+    "d": "Puede concederse aunque se esté sometido a expediente disciplinario."
+   },
+   "correcta": "a",
+   "explicacion": "Cinco años previos (67.1.a).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EM",
+    "articulo": "67.1.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a67",
+    "cita": "Para obtener el pase a esta situación será preciso haber prestado servicios efectivos en cualquiera de las Administraciones públicas durante los cinco años inmediatamente anteriores."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-excedencias",
+   "ideas": {
+    "b": "t5-voluntaria-cinco",
+    "c": "t5-voluntaria-cinco",
+    "d": "t5-voluntaria-cinco"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p027",
+   "materia": 5,
+   "tema": "excedencias",
+   "enunciado": "La excedencia por razón de violencia de género, según la Ley de Cantabria 9/2010:",
+   "opciones": {
+    "a": "No exige tiempo mínimo de servicios previos, reserva el puesto los seis primeros meses y da derecho a retribuciones íntegras los dos primeros meses.",
+    "b": "Exige al menos un año de servicios previos.",
+    "c": "Solo reserva el puesto durante tres meses, sin prórroga posible.",
+    "d": "No da derecho a ninguna retribución."
+   },
+   "correcta": "a",
+   "explicacion": "Sin requisitos, 6 meses de reserva, 2 meses cobrando (art. 80).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "80.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a8-2",
+    "cita": "Durante los seis primeros meses tendrá derecho a la reserva del puesto de trabajo o plaza que desempeñara"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-excedencias",
+   "ideas": {
+    "b": "t5-vg-reserva",
+    "c": "t5-vg-reserva",
+    "d": "t5-vg-reserva"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p028",
+   "materia": 5,
+   "tema": "excedencias",
+   "enunciado": "El personal estatutario fijo en situación de expectativa de destino que no obtiene nuevo destino, según la Ley de Cantabria 9/2010:",
+   "opciones": {
+    "a": "Pasa a excedencia forzosa transcurrido un año.",
+    "b": "Pasa a excedencia voluntaria transcurrido un año.",
+    "c": "Pasa a excedencia forzosa transcurridos dos años.",
+    "d": "Pasa a servicios especiales."
+   },
+   "correcta": "a",
+   "explicacion": "Un año, luego forzosa (76.2).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "76.2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a7-8",
+    "cita": "El plazo máximo de duración de la situación de expectativa de destino será de un año, transcurrido el cual sin haber obtenido nuevo destino, el personal pasará a la situación de excedencia forzosa."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-excedencias",
+   "ideas": {
+    "b": "t5-expectativa-forzosa",
+    "c": "t5-expectativa-forzosa",
+    "d": "t5-alta-direccion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p029",
+   "materia": 5,
+   "tema": "disciplinario",
+   "enunciado": "Según el artículo 85 de la Ley de Cantabria 9/2010, las faltas prescriben:",
+   "opciones": {
+    "a": "Las muy graves a los tres años, las graves a los dos años y las leves a los seis meses.",
+    "b": "Las muy graves a los cuatro años, las graves a los dos años y las leves a los seis meses.",
+    "c": "Las muy graves a los seis años, las graves a los dos años y las leves al año.",
+    "d": "Las muy graves a los tres años, las graves al año y las leves al mes."
+   },
+   "correcta": "a",
+   "explicacion": "3 años, 2 años y 6 meses (85.4).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "85.4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a8-7",
+    "cita": "Las faltas muy graves prescribirán a los tres años, las graves a los dos años y las leves a los seis meses."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-disciplinario",
+   "ideas": {
+    "b": "t5-prescripcion-lpec",
+    "c": "t5-prescripcion-lpec",
+    "d": "t5-prescripcion-lpec"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p030",
+   "materia": 5,
+   "tema": "disciplinario",
+   "enunciado": "La sanción de separación del servicio, según el Estatuto Marco:",
+   "opciones": {
+    "a": "Comporta la pérdida de la condición de personal estatutario y solo se impone por faltas muy graves.",
+    "b": "Puede imponerse también por faltas graves.",
+    "c": "Es temporal: pasados seis años se recupera la plaza.",
+    "d": "Equivale a una suspensión de funciones superior a seis meses."
+   },
+   "correcta": "a",
+   "explicacion": "Pérdida de la condición, solo muy graves (73.1.a).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EM",
+    "articulo": "73.1.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a73",
+    "cita": "Separación del servicio. Esta sanción comportará la pérdida de la condición de personal estatutario y sólo se impondrá por la comisión de faltas muy graves."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-disciplinario",
+   "ideas": {
+    "b": "t5-separacion-grave",
+    "c": "t5-separacion-temporal",
+    "d": "t5-suspension-destino"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p031",
+   "materia": 5,
+   "tema": "disciplinario",
+   "enunciado": "En la Ley de Cantabria 9/2010, el incumplimiento de la cartera de servicios aprobada en el Servicio Cántabro de Salud, cuando cause perjuicio por causa imputable al personal, es:",
+   "opciones": {
+    "a": "Falta grave.",
+    "b": "Falta muy grave.",
+    "c": "Falta leve.",
+    "d": "No constituye falta disciplinaria."
+   },
+   "correcta": "a",
+   "explicacion": "Falta grave (85.3.a).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "85.3.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a8-7",
+    "cita": "El incumplimiento de la cartera de servicios aprobada en el Servicio Cántabro de Salud, cuando comporte perjuicios para la persona usuaria o para la Administración por causa imputable al personal."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-disciplinario",
+   "ideas": {
+    "b": "t5-cartera-grave",
+    "c": "t5-cartera-grave",
+    "d": "t5-cartera-grave"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p032",
+   "materia": 5,
+   "tema": "disciplinario",
+   "enunciado": "La sanción de suspensión de funciones, según el artículo 73 del Estatuto Marco:",
+   "opciones": {
+    "a": "Si no supera los seis meses, no hace perder el destino.",
+    "b": "Hace perder siempre el destino.",
+    "c": "Por faltas muy graves puede llegar a diez años.",
+    "d": "Por faltas graves puede llegar a seis años."
+   },
+   "correcta": "a",
+   "explicacion": "Hasta seis meses se conserva el destino (73.1.c).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "EM",
+    "articulo": "73.1.c)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a73",
+    "cita": "Cuando esta sanción se imponga por faltas muy graves, no podrá superar los seis años ni será inferior a los dos años. Si se impusiera por faltas graves, no superará los dos años. Si la suspensión no supera los seis meses, el interesado no perderá su destino."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-disciplinario",
+   "ideas": {
+    "b": "t5-suspension-destino",
+    "c": "t5-suspension-destino",
+    "d": "t5-suspension-destino"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p033",
+   "materia": 5,
+   "tema": "disciplinario",
+   "enunciado": "El demérito, sanción propia de la Ley de Cantabria 9/2010:",
+   "opciones": {
+    "a": "Penaliza la carrera profesional o la promoción interna y procede por faltas graves o muy graves.",
+    "b": "Procede solo por faltas leves.",
+    "c": "Comporta la pérdida de la condición de personal estatutario.",
+    "d": "Puede durar hasta diez años en faltas muy graves."
+   },
+   "correcta": "a",
+   "explicacion": "Carrera o promoción, por graves o muy graves (86.2.a).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "86.2.a)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a8-8",
+    "cita": "Demérito, que consistirá en la penalización a efectos de carrera profesional o promoción interna. Esta sanción procederá por faltas graves o muy graves"
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-disciplinario",
+   "ideas": {
+    "b": "t5-demerito",
+    "c": "t5-separacion-temporal",
+    "d": "t5-demerito"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p034",
+   "materia": 5,
+   "tema": "negociacion",
+   "enunciado": "En la Mesa Sectorial de Personal de Instituciones Sanitarias de Cantabria están presentes, además de la Administración y los sindicatos más representativos estatales y autonómicos:",
+   "opciones": {
+    "a": "Los sindicatos que hayan obtenido el diez por ciento o más de los representantes en las elecciones del Servicio Cántabro de Salud.",
+    "b": "Los que hayan obtenido el quince por ciento o más.",
+    "c": "Los que hayan obtenido el cinco por ciento o más.",
+    "d": "Ningún otro: solo los más representativos estatales."
+   },
+   "correcta": "a",
+   "explicacion": "Diez por ciento (92.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "92.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a9-4",
+    "cita": "así como los sindicatos que hayan obtenido el diez por ciento o más de los representantes en las elecciones para delegados y juntas de personal en el Servicio Cántabro de Salud."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-negociacion",
+   "ideas": {
+    "b": "t5-mesa-10",
+    "c": "t5-mesa-10",
+    "d": "t5-mesa-10"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p035",
+   "materia": 5,
+   "tema": "negociacion",
+   "enunciado": "Según el artículo 93 de la Ley de Cantabria 9/2010, en la Mesa Sectorial:",
+   "opciones": {
+    "a": "Los pactos se aplican directamente; los acuerdos necesitan la aprobación previa, expresa y formal del Gobierno.",
+    "b": "Los acuerdos se aplican directamente; los pactos necesitan la aprobación del Gobierno.",
+    "c": "Pactos y acuerdos se aplican directamente, sin aprobación.",
+    "d": "Si no hay acuerdo, se prorrogan las condiciones vigentes sin que nadie pueda fijar otras."
+   },
+   "correcta": "a",
+   "explicacion": "Pacto directo, acuerdo aprobado por el Gobierno (93.1).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "93.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a9-5",
+    "cita": "Los acuerdos se referirán a materias cuya competencia corresponda al Gobierno y, para su eficacia, precisarán la previa, expresa y formal aprobación del citado órgano."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-negociacion",
+   "ideas": {
+    "b": "t5-pactos-acuerdos",
+    "c": "t5-pactos-acuerdos",
+    "d": "t5-sin-acuerdo"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  },
+  {
+   "id": "t5-p036",
+   "materia": 5,
+   "tema": "negociacion",
+   "enunciado": "Según la Ley de Cantabria 9/2010, el personal directivo del Servicio Cántabro de Salud:",
+   "opciones": {
+    "a": "Puede ejercer actividad asistencial hasta el 20 por ciento de su jornada ordinaria en cómputo anual.",
+    "b": "No puede ejercer ninguna actividad asistencial.",
+    "c": "Puede ejercer actividad asistencial hasta el 50 por ciento de su jornada.",
+    "d": "Puede ejercer actividad asistencial sin límite."
+   },
+   "correcta": "a",
+   "explicacion": "Hasta el 20 % (90.7).",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LPECAN",
+    "articulo": "90.7",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1142#a9-2",
+    "cita": "el personal directivo podrá ejercer actividad asistencial, sin que la misma pueda exceder del 20 por ciento de su jornada ordinaria en cómputo anual."
+   },
+   "origen": {
+    "tipo": "normativa_relacionada"
+   },
+   "subdestreza": "t5-negociacion",
+   "ideas": {
+    "b": "t5-directivo-asistencial",
+    "c": "t5-directivo-asistencial",
+    "d": "t5-directivo-asistencial"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 5. Cita comprobada contra el texto consolidado el 2026-12-02."
+  }
+ ]
+}
