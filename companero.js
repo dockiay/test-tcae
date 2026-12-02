@@ -66,7 +66,7 @@
       racha: P.racha(d), ultimoDia, dias,
       objetivo: window.Animo ? window.Animo.racha().objetivo : null,
       materias,
-      examenes: d.historial.slice(-10).map(r => ({ fecha: r.fecha, fallos: r.fallos, total: r.total, apto: !!r.apto, tipo: r.tipo || null })),
+      examenes: d.historial.slice(-10).map(r => ({ fecha: r.fecha, fallos: r.fallos, blancos: r.blancos || 0, total: r.total, nota: r.nota, apto: !!r.apto, tipo: r.tipo || null })),
       examen: plan && /^\d{4}-\d\d-\d\d$/.test(plan.examen || "") ? plan.examen : null,
     };
   }
@@ -408,9 +408,9 @@
               h("i", { class: "d-dominada", style: `width:${tot ? dom / tot * 100 : 0}%` }), h("i", { class: "d-vista", style: `width:${tot ? vis / tot * 100 : 0}%` }), h("i", { class: "d-repaso", style: `width:${tot ? rep / tot * 100 : 0}%` }))),
           h("span", { class: "fila-valor" }, pct(dominio)));
       })),
-      (r.examenes || []).length ? [cabecera("Últimos exámenes"), grupo("", r.examenes.slice().reverse().map(x => h("div", { class: "fila" },
-        h("span", { class: "fila-cuerpo" }, h("span", { class: "fila-titulo" }, fechaES(x.fecha) + (x.tipo === "semanal" ? " · simulacro semanal" : "")), h("span", { class: "fila-detalle" }, `${plural(x.fallos, "fallo", "fallos")} de ${x.total}`)),
-        h("span", { class: "fila-valor " + (x.apto ? "apto" : "noapto") }, x.apto ? "Apto" : "No apto"))))] : null,
+      (r.examenes || []).length ? [cabecera("Últimos simulacros"), grupo("", r.examenes.slice().reverse().map(x => h("div", { class: "fila" },
+        h("span", { class: "fila-cuerpo" }, h("span", { class: "fila-titulo" }, fechaES(x.fecha) + (x.tipo === "semanal" ? " · simulacro semanal" : x.tipo === "oficial" ? " · examen oficial" : "")), h("span", { class: "fila-detalle" }, `${plural(x.fallos, "fallo", "fallos")}${x.blancos ? ` y ${x.blancos} en blanco` : ""} de ${x.total}`)),
+        h("span", { class: "fila-valor " + (x.apto ? "apto" : "noapto") }, typeof x.nota === "number" ? x.nota.toFixed(2).replace(".", ",") : x.apto ? "Aprobado" : "Suspenso"))))] : null,
       cabecera("Tus ánimos"),
       enviados.length ? grupo("", enviados.map(a => h("div", { class: "fila" },
         h("span", { class: "fila-cuerpo" }, h("span", { class: "fila-titulo" }, a.texto), h("span", { class: "fila-detalle" }, `${fechaHora(a.creado)} · ${a.leido ? "Leído" : "Enviado"}`)))))

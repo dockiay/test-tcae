@@ -10,13 +10,15 @@ El plan completo está en el documento «Plan de port: de test-dgt a TCAE (prime
 
 - **Hecho (fase 0):** fuera el contenido y los módulos de tráfico (escenas, señales, «Explora», esquemas, bancos de preguntas), nombre y textos nuevos, los 30 temas del temario oficial y una clave de guardado propia.
 - **Hecho (fase 1, código):** formato de pregunta con cuatro opciones, tipos de fuente (norma, examen, guía, propio) y origen en examen oficial (`preguntas/formato-preguntas.md`), validadores y cuatro opciones en pantalla y teclado.
-- **Provisional:** el banco tiene 8 preguntas de prueba (`preguntas/banco-prueba.json`) y el examen sigue con el formato heredado (30 preguntas, 30 minutos, 3 fallos). El camino dibuja todavía una carretera y la celebración un coche: el rediseño visual está pendiente de decidir.
+- **Provisional:** el banco tiene 8 preguntas de prueba (`preguntas/banco-prueba.json`). El camino dibuja todavía una carretera y la celebración un coche: el rediseño visual está pendiente de decidir.
 - **Aparcado:** `errores.js` y `tools/build_errores.py` (paso «¿Por qué?» y errores típicos) están en el repositorio pero la web no los carga. Su sitio lo ocupará el motor socrático.
-- **Siguiente:** los exámenes oficiales de 2023, 2024 y 2026 en el banco; examen con la puntuación real (150 preguntas, 185 minutos, +0,40 por acierto y −0,10 por fallo).
+- **Hecho (fase 2):** el examen con el formato del SCS: 150 preguntas en 185 minutos, +0,40 por acierto y −0,10 por fallo, preguntas en blanco, nota sobre 60 comparada con las notas de 2026, simulacros cortos de 50 y 25 preguntas y modo «examen oficial».
+- **Siguiente:** los exámenes oficiales de 2023, 2024 y 2026 en el banco; temario y camino por subdestrezas; motor socrático.
 
 ## Modos
 
-- **Examen final** y **simulacro semanal**: contra reloj, con corrección al final.
+- **Simulacro de examen** y **simulacro semanal**: contra reloj, con la puntuación del examen (+0,40 por acierto, −0,10 por fallo, en blanco no puntúa) y la nota sobre 60. El completo tiene 150 preguntas en 185 minutos; los cortos, 50 y 25, con la nota llevada a la misma escala. La parte general no pasa del 20 %.
+- **Exámenes oficiales**: los del SCS que haya en el banco, con las preguntas en el orden del cuadernillo y las opciones sin barajar. Las reservas solo puntúan si sustituyen a una pregunta anulada.
 - **Examen por temario**: práctica por cada uno de los 30 temas del Anexo I de la Orden SAL/55/2023, con explicación tras cada respuesta.
 - **Camino del temario y logros**: cada tema es una etapa. Se supera al dominar el 60 % de sus preguntas y se corona con el 80 %. Es una guía: cualquier tema se puede practicar siempre.
 - **Estudiar hoy**: una sesión que se prepara sola con lo que toca repasar, los temas flojos y preguntas nuevas.
@@ -28,14 +30,15 @@ El plan completo está en el documento «Plan de port: de test-dgt a TCAE (prime
 | Ruta | Qué es |
 |---|---|
 | `index.html`, `app.js`, `estilos.css`, `sw.js`, `manifest.webmanifest`, `icono.svg` | La web. `app.js` tiene la lista de temas (`MATERIAS`) |
-| `inicio.js`, `estudiar.js`, `camino.js`, `celebracion.js`, `perfil.js`, `companero.js`, `fichas.js`, `animo.js` | Extensiones: portada, «Estudiar hoy» y simulacro semanal, camino y logros, celebraciones, perfil, compañero y sonidos |
-| `progreso.js`, `nube.js` | Modelo del progreso y sincronización con Firebase |
+| `inicio.js`, `estudiar.js`, `oficiales.js`, `camino.js`, `celebracion.js`, `perfil.js`, `companero.js`, `fichas.js`, `animo.js` | Extensiones: portada, «Estudiar hoy» y simulacro semanal, exámenes oficiales, camino y logros, celebraciones, perfil, compañero y sonidos |
+| `progreso.js`, `nube.js` | Modelo del progreso (con las constantes del examen y la fórmula de la nota, `Progreso.EXAMEN`) y sincronización con Firebase |
 | `ejercicios/`, `camino-ejercicios.js`, `data/ejercicios.js` | Ejercicios que no son tipo test (clasificar, caza el error, ¿y si…?, completar, ordenar, emparejar, «Piénsala antes»). Los motores se editan en `prototipos/` y se copian con `node tools/build_ejercicios.js`. Ahora no hay ejercicios cargados |
 | `data/preguntas.js` | Banco publicado. Se genera con `tools/build_data.py`; no se edita a mano |
 | `preguntas/` | Bancos de preguntas (`banco-*.json`) y su formato |
 | `tools/` | Generadores y validadores |
 | `admin/` | Panel de administración, solo lectura |
 | `pruebas/reglas/` | Pruebas de `firestore.rules` con el emulador |
+| `pruebas/banco/`, `pruebas/examen/` | Pruebas del validador de preguntas (`python3 pruebas/banco/prueba_validador.py`) y de la nota del examen (`node pruebas/examen/prueba_examen.js`) |
 | `firebase.json`, `firestore.rules`, `.github/workflows/firebase.yml` | Alojamiento, reglas y publicación automática en Firebase |
 
 En los datos, el número de tema (1 a 30) viaja en el campo `materia`, heredado de test-dgt.

@@ -68,15 +68,16 @@ Una pregunta oficial puede llevar una fuente mejor que `examen` cuando se conozc
 
 `oficial.examen` es una de estas claves (lista `EXAMENES` en `tools/build_data.py`):
 
-| Clave | Examen | Preguntas | Reservas |
-|---|---|---|---|
-| `scs-2023` | SCS, Orden SAN/43/2021 | 150 | 10 |
-| `scs-2024` | SCS, Orden SAN/77/2022 (estabilización) | 100 | 10 |
-| `scs-2026` | SCS, Orden SAL/55/2023 | 150 | 10 |
+| Clave | Examen | Preguntas | Reservas | Minutos |
+|---|---|---|---|---|
+| `scs-2023` | SCS, Orden SAN/43/2021 | 150 | 10 | sin comprobar |
+| `scs-2024` | SCS, Orden SAN/77/2022 (estabilización) | 100 | 10 | sin comprobar |
+| `scs-2026` | SCS, Orden SAL/55/2023 | 150 | 10 | 185 |
 
 - `numero` es el número de la pregunta en el cuadernillo. Las de reserva llevan `"reserva": true` y su propio número, de 1 a 10.
 - Las preguntas que el tribunal anuló van en el banco con `"estado": "anulada"` y `"correcta": null`. No se publican, pero quedan guardadas para reconstruir el examen tal como fue.
 - Un banco por examen: `banco-oficial-2023.json`, `banco-oficial-2024.json` y `banco-oficial-2026.json`.
+- La web monta con ellas el modo «examen oficial» (`oficiales.js`): las preguntas por su `numero`, las reservas al final y las opciones sin barajar. Por cada pregunta del cuadernillo que falta (anulada), puntúa una reserva, por orden. Si el examen no tiene `minutos`, el tiempo se calcula al ritmo del actual (185 minutos para 150 preguntas).
 
 ## Lecciones
 

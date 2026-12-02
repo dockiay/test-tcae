@@ -252,7 +252,7 @@
       cabeceraPerfil(),
       cabecera("Estadísticas"),
       cifras([`${prep.global.vistas}`, "Vistas"], [`${prep.global.dominada}`, "Dominadas"], [`${Math.round(prep.avance * 100)} %`, "Preparación"]),
-      cifras([String(exs.length), plural(exs.length, "examen", "exámenes").replace(/^\d+ /, "")], [String(aptos), aptos === 1 ? "Apto" : "Aptos"], [r ? String(r.dias) : String(P.racha(d)), "Días de racha"]),
+      cifras([String(exs.length), plural(exs.length, "simulacro", "simulacros").replace(/^\d+ /, "")], [String(aptos), aptos === 1 ? "Aprobado" : "Aprobados"], [r ? String(r.dias) : String(P.racha(d)), "Días de racha"]),
       grupo("con-icono perfil-progreso", fila({ icono: prep.lista ? "check" : "examen", color: prep.lista ? "verde" : "azul", titulo: "Mi progreso",
         detalle: `${prep.criterios.filter(c => c.cumple).length} de ${prep.criterios.length} criterios para el examen · dominio por tema`, href: "#/progreso" })),
       cabecera("Racha"),

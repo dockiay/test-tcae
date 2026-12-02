@@ -42,9 +42,11 @@
   const TEMAS_GENERALES = 8; // la parte general no pasa del 20 % de las preguntas del examen
   // Nombre legible de los subtemas (campo «tema» de la pregunta). Si no está aquí, se usa el propio texto.
   const NOMBRE_TEMA = {};
-  // Examen: de momento el formato heredado (30 preguntas, 30 minutos, máximo de 3 errores). El del SCS
-  // (150 preguntas, 185 minutos, +0,40 y −0,10) llega con el cambio a cuatro opciones.
-  const EXAMEN_PREGUNTAS = 30, SEGUNDOS_POR_PREGUNTA = 60, PROPORCION_FALLOS = 0.1;
+  // Examen del SCS: las constantes y la fórmula de la nota están en progreso.js (Progreso.EXAMEN).
+  const EXAMEN = window.Progreso.EXAMEN, EXAMEN_PREGUNTAS = EXAMEN.preguntas;
+  // Nota con dos decimales y coma: 48,70.
+  const fmtNota = n => (Math.round(n * 100) / 100).toFixed(2).replace(".", ",");
+  const minutosExamen = n => Math.round(window.Progreso.segundosExamen(n) / 60);
 
   // ---------- Banco: solo preguntas con fuente completa ----------
   // Las mismas reglas que tools/build_data.py (formato en preguntas/formato-preguntas.md).
@@ -408,33 +410,80 @@
     pararReloj();
     return window.Inicio.pintar();
   }
+  const cuentasExamen = r => `${plural(r.total - r.fallos - r.blancos, "acierto", "aciertos")}, ${plural(r.fallos, "fallo", "fallos")} y ${r.blancos} en blanco`;
   const filasUltimosExamenes = n => datos.historial.slice(-n).reverse().map(r => h("div", { class: "fila" },
-    h("span", { class: "fila-cuerpo" }, h("span", { class: "fila-titulo" }, fechaES(r.fecha)), h("span", { class: "fila-detalle" }, `${plural(r.fallos, "fallo", "fallos")} de ${r.total} · ${mmss(r.segundos)} min`)),
-    h("span", { class: "fila-valor " + (r.apto ? "apto" : "noapto") }, r.apto ? "Apto" : "No apto")));
+    h("span", { class: "fila-cuerpo" }, h("span", { class: "fila-titulo" }, fechaES(r.fecha) + (r.tipo === "oficial" && EXAMENES[r.examen] ? ` · ${EXAMENES[r.examen].nombre}` : "")),
+      h("span", { class: "fila-detalle" }, `${cuentasExamen(r)} · ${r.total} preguntas · ${mmss(r.segundos)} min`)),
+    h("span", { class: "fila-valor " + (r.apto ? "apto" : "noapto") }, fmtNota(r.nota))));
 
-  // ---------- Examen final ----------
+  // ---------- Simulacro de examen ----------
+  // Reparte n preguntas entre varios temas ({ ids, peso }) en proporción a su peso, sin pedir a ninguno más de las que tiene.
+  function repartir(n, temas) {
+    const cupo = temas.map(() => 0);
+    let quedan = Math.min(n, temas.reduce((s, t) => s + t.ids.length, 0));
+    while (quedan > 0) {
+      const abiertos = temas.map((t, i) => i).filter(i => cupo[i] < temas[i].ids.length);
+      const peso = abiertos.reduce((s, i) => s + temas[i].peso, 0);
+      const partes = abiertos.map(i => { const x = quedan * temas[i].peso / peso; return { i, k: Math.min(Math.floor(x), temas[i].ids.length - cupo[i]), r: x - Math.floor(x) }; });
+      let dados = partes.reduce((s, e) => s + e.k, 0);
+      if (dados) for (const e of partes) cupo[e.i] += e.k;
+      else for (const e of barajar(partes).sort((a, b) => b.r - a.r)) { if (dados >= quedan) break; cupo[e.i]++; dados++; } // restos mayores primero
+      quedan -= dados;
+    }
+    return temas.flatMap((t, i) => barajar(t.ids).slice(0, cupo[i]));
+  }
+  // Simulacro con el reparto del examen. La parte general (temas 1 a 8) se lleva la proporción que ha tenido en los
+  // exámenes oficiales del banco, sin pasar del 20 % que fijan las bases (y ese 20 % si aún no hay oficiales); el resto
+  // es de la específica. Dentro de cada parte, un tema pesa según las preguntas que le han caído en esos exámenes
+  // (más una, para que ninguno se quede sin salir). Si una parte no tiene bastantes, completa la otra.
+  function componerSimulacro(n) {
+    const caidas = {};
+    let oficiales = 0, generales = 0;
+    for (const p of PREGUNTAS) if (p.oficial) { caidas[p.materia] = (caidas[p.materia] || 0) + 1; oficiales++; if (p.materia <= TEMAS_GENERALES) generales++; }
+    const cuota = oficiales >= 50 ? Math.min(EXAMEN.general, generales / oficiales) : EXAMEN.general;
+    const parte = general => Object.keys(POR_MATERIA).map(Number).filter(m => (m <= TEMAS_GENERALES) === general).map(m => ({ ids: POR_MATERIA[m], peso: 1 + (caidas[m] || 0) }));
+    const gen = parte(true), esp = parte(false), hay = t => t.reduce((s, x) => s + x.ids.length, 0);
+    n = Math.min(n, PREGUNTAS.length);
+    const nEsp = Math.min(n - Math.min(Math.round(n * cuota), hay(gen)), hay(esp)), nGen = Math.min(n - nEsp, hay(gen));
+    return barajar([...repartir(nGen, gen), ...repartir(nEsp, esp)]).map(id => POR_ID.get(id));
+  }
+  // Tamaños que el banco permite; si no llega ni al más corto, uno con todas las preguntas que haya.
+  const tamanosSimulacro = () => { const t = EXAMEN.tamanos.filter(n => n <= PREGUNTAS.length); return t.length ? t : (PREGUNTAS.length ? [PREGUNTAS.length] : []); };
+  let tamanoSimulacro = 0; // el último elegido en la portada
   function portadaExamen() {
     pararReloj();
-    const n = Math.min(EXAMEN_PREGUNTAS, PREGUNTAS.length), max = Math.floor(n * PROPORCION_FALLOS);
-    pantalla({ titulo: "Examen final", atras: { texto: "Inicio", href: "#/" },
-      barra: [h("button", { class: "boton", onclick: () => empezarExamen(), disabled: n === 0 }, "Empezar examen")], teclas: { enter: () => empezarExamen() } },
-      h("h1", { class: "titulo-grande" }, "Examen final"),
-      h("p", { class: "subtitulo" }, "Un simulacro contra reloj con preguntas de todo el temario."),
-      n < EXAMEN_PREGUNTAS ? h("div", { class: "aviso" }, ico("aviso"), h("span", {}, `Ahora mismo solo hay ${PREGUNTAS.length} preguntas verificadas, así que el examen tendrá ${n}.`)) : null,
+    const tamanos = tamanosSimulacro();
+    if (!tamanos.includes(tamanoSimulacro)) tamanoSimulacro = tamanos[0] || 0;
+    const info = h("div", {});
+    const pintarInfo = () => info.replaceChildren(grupo("", fila({ titulo: "Preguntas", valor: String(tamanoSimulacro) }), fila({ titulo: "Tiempo", valor: `${minutosExamen(tamanoSimulacro)} minutos` }),
+      fila({ titulo: "Para aprobar", valor: `${EXAMEN.notaMin} de ${EXAMEN.notaMax}` }), fila({ titulo: "17.ª mejor nota de 2026 (17 plazas)", valor: fmtNota(EXAMEN.plaza) })));
+    pintarInfo();
+    pantalla({ titulo: "Simulacro", atras: { texto: "Inicio", href: "#/" },
+      barra: [h("button", { class: "boton", onclick: () => empezarExamen(), disabled: !tamanoSimulacro }, "Empezar simulacro")], teclas: { enter: () => tamanoSimulacro && empezarExamen() } },
+      h("h1", { class: "titulo-grande" }, "Simulacro de examen"),
+      h("p", { class: "subtitulo" }, "Contra reloj y con la puntuación del examen del Servicio Cántabro de Salud."),
+      tamanos[0] < EXAMEN.preguntas ? h("div", { class: "aviso" }, ico("aviso"), h("span", {}, `Ahora mismo hay ${plural(PREGUNTAS.length, "pregunta verificada", "preguntas verificadas")}. El simulacro completo, de ${EXAMEN.preguntas}, llegará cuando el banco tenga más.`)) : null,
       h("div", { style: "height:16px" }),
-      grupo("", fila({ titulo: "Preguntas", valor: String(n) }), fila({ titulo: "Tiempo", valor: `${n} minutos` }), fila({ titulo: "Fallos permitidos", valor: String(max) })),
-      h("p", { class: "nota-pie" }, "Puedes moverte entre preguntas y cambiar tus respuestas hasta que termines. Las preguntas sin responder cuentan como fallo y la corrección se muestra al final."),
-      h("p", { class: "nota-pie" }, "Formato provisional. El del examen del Servicio Cántabro de Salud (150 preguntas, 185 minutos, +0,40 por acierto y −0,10 por fallo) está en preparación."));
+      tamanos.length > 1 ? [segmentos(tamanos.map(n => [n, n === EXAMEN.preguntas ? `Completo (${n})` : `${n} preguntas`]), tamanoSimulacro, n => { tamanoSimulacro = n; pintarInfo(); }), h("div", { style: "height:12px" })] : null,
+      info,
+      h("p", { class: "nota-pie" }, `Cada acierto suma ${fmtNota(EXAMEN.acierto)} y cada fallo resta ${fmtNota(EXAMEN.fallo)}; las preguntas en blanco ni suman ni restan. En un simulacro corto la nota se lleva a la misma escala de ${EXAMEN.notaMax} puntos. Como mucho el ${Math.round(EXAMEN.general * 100)} % de las preguntas son de la parte general (temas 1 a ${TEMAS_GENERALES}), como en el examen.`),
+      h("p", { class: "nota-pie" }, "Puedes moverte entre preguntas y cambiar o quitar tus respuestas hasta que termines. La corrección se muestra al final."),
+      window.Oficiales && window.Oficiales.examenes().length ? [cabecera("Exámenes de verdad"), grupo("con-icono", fila({ icono: "examen", color: "azul", titulo: "Exámenes oficiales", detalle: "Los del SCS, con sus preguntas en el orden del cuadernillo", href: "#/oficial" }))] : null);
   }
-  // op (opcional, para extensiones): { lista: [preguntas], tipo: "final" | "semanal", titulo, alTerminar(entrada) }
+  // op (opcional, para extensiones): { lista: [preguntas], tipo: "final" | "semanal" | "oficial", titulo, alTerminar(entrada),
+  //   examen (clave del examen oficial), fijo (las opciones salen en su orden original), noPuntuan (Set de ids que se
+  //   responden pero no entran en la nota: las reservas que no hicieron falta), limite (segundos), ctx (para retomarlo), vuelta }
   function empezarExamen(op) {
     op = op && op.lista ? op : {};
-    const lista = op.lista || barajar(PREGUNTAS).slice(0, EXAMEN_PREGUNTAS), e = op.estado;
+    const lista = op.lista || componerSimulacro(tamanoSimulacro || tamanosSimulacro()[0] || 0), e = op.estado;
+    if (!lista.length) return portadaExamen();
     ordenes = e ? e.ordenes : new Map();
-    const limite = e && e.limite ? e.limite : lista.length * SEGUNDOS_POR_PREGUNTA;
+    if (op.fijo) for (const p of lista) if (!ordenes.has(p.id)) ordenes.set(p.id, NATURAL);
+    const limite = e && e.limite ? e.limite : op.limite || P.segundosExamen(lista.length);
     // Al retomar un examen a medias, el reloj sigue con el tiempo que quedaba (se para mientras está cerrado).
     const ex = { lista, resp: e ? e.resp : {}, i: e ? e.i : 0, inicio: Date.now() - (e ? e.usados * 1000 : 0), limite, acabado: false,
-      tipo: op.tipo || "final", titulo: op.titulo || "Examen final", alTerminar: op.alTerminar || null, op, id: e ? e.id : nuevoId(), vuelta: "#/" };
+      tipo: op.tipo || "final", titulo: op.titulo || "Simulacro", alTerminar: op.alTerminar || null, examen: op.examen || null, noPuntuan: op.noPuntuan || null,
+      ctx: op.ctx, op, id: e ? e.id : nuevoId(), vuelta: op.vuelta || "#/" };
     sesion = ex;
     if (window.Celebracion) Celebracion.empezar();
     reloj.hidden = false;
@@ -454,10 +503,13 @@
     const p = ex.lista[ex.i], n = ex.lista.length, hechas = Object.keys(ex.resp).length;
     const ir = j => { if (j >= 0 && j < n) { ex.i = j; pintarExamen(ex); guardarEnCurso(ex); } };
     const o = ordenDe(p);
+    // Tocar otra vez la opción elegida la quita: la pregunta vuelve a estar en blanco.
     const elegir = k => {
-      ex.resp[p.id] = k; sonar("toque"); pintarExamen(ex, true); guardarEnCurso(ex);
+      if (ex.resp[p.id] === k) delete ex.resp[p.id]; else ex.resp[p.id] = k;
+      sonar("toque"); pintarExamen(ex, true); guardarEnCurso(ex, true);
       const b = app.querySelector(".opcion.elegida"); if (b) b.classList.add("pulsada");
     };
+    const quitar = () => { if (ex.resp[p.id]) elegir(ex.resp[p.id]); };
     const ultima = ex.i === n - 1;
     pantalla({ titulo: ex.titulo, fijo: true, sesion: true, mantenerScroll: mantener,
       atras: { texto: "Salir", icono: false, accion: () => hoja({ titulo: "¿Salir del examen?", mensaje: "Puedes seguir más tarde desde el inicio, en este o en otro dispositivo, con las mismas respuestas y el tiempo que te quedaba.", cancelar: "Seguir con el examen",
@@ -467,24 +519,26 @@
         h("button", { class: "boton gris estrecho", disabled: ex.i === 0, "aria-label": "Pregunta anterior", onclick: () => ir(ex.i - 1) }, ico("atras")),
         h("button", { class: "boton gris estrecho", "aria-label": `Ver todas las preguntas. ${hechas} de ${n} respondidas`, onclick: () => rejillaExamen(ex) }, ico("rejilla"), `${hechas}/${n}`),
         ultima ? h("button", { class: "boton", onclick: () => confirmarFin(ex) }, "Terminar") : h("button", { class: "boton", onclick: () => ir(ex.i + 1) }, "Siguiente")],
-      teclas: { ...teclasOpciones(o, elegir),
+      teclas: { ...teclasOpciones(o, elegir), backspace: quitar, delete: quitar, 0: quitar,
         arrowright: () => ir(ex.i + 1), arrowleft: () => ir(ex.i - 1), enter: () => ultima ? confirmarFin(ex) : ir(ex.i + 1) } },
-      avance(`Pregunta ${ex.i + 1} de ${n}`, `${hechas} respondidas`, ex.i + 1, n, "examen"),
-      pregunta(p, ex.resp[p.id], false, elegir, false, o));
+      avance(`Pregunta ${ex.i + 1} de ${n}`, plural(hechas, "respondida", "respondidas"), ex.i + 1, n, "examen"),
+      pregunta(p, ex.resp[p.id], false, elegir, false, o),
+      h("p", { class: "nota-pie", style: "text-align:center" }, ex.resp[p.id] ? h("button", { class: "boton plano", onclick: quitar }, "Dejarla en blanco")
+        : "Sin responder. En blanco ni suma ni resta."));
   }
   function rejillaExamen(ex) {
     let d;
     const rej = h("div", { class: "rejilla-preg" }, ex.lista.map((q, j) =>
-      h("button", { class: (ex.resp[q.id] ? "respondida" : "") + (j === ex.i ? " actual" : ""), "aria-label": `Pregunta ${j + 1}${ex.resp[q.id] ? ", respondida" : ", sin responder"}`,
+      h("button", { class: (ex.resp[q.id] ? "respondida" : "") + (j === ex.i ? " actual" : ""), "aria-label": `Pregunta ${j + 1}${ex.resp[q.id] ? ", respondida" : ", en blanco"}`,
         onclick: () => { d.close(); ex.i = j; pintarExamen(ex); } }, j + 1)));
     d = hoja({ titulo: "Preguntas", cancelar: "Cerrar",
-      contenido: [h("div", { class: "leyenda" }, h("span", {}, h("i", { class: "r" }), "Respondida"), h("span", {}, h("i", {}), "Sin responder")), rej],
+      contenido: [h("div", { class: "leyenda" }, h("span", {}, h("i", { class: "r" }), "Respondida"), h("span", {}, h("i", {}), "En blanco")), rej],
       acciones: [{ texto: "Terminar y corregir", accion: () => confirmarFin(ex) }] });
   }
   function confirmarFin(ex) {
     const sin = ex.lista.length - Object.keys(ex.resp).length;
-    hoja({ titulo: sin ? `Te ${sin === 1 ? "queda 1 pregunta" : `quedan ${sin} preguntas`} sin responder` : "¿Terminar el examen?",
-      mensaje: sin ? "Las preguntas sin responder cuentan como fallo." : "Ya no podrás cambiar tus respuestas.",
+    hoja({ titulo: sin ? `Te ${sin === 1 ? "queda 1 pregunta" : `quedan ${sin} preguntas`} en blanco` : "¿Terminar el examen?",
+      mensaje: sin ? `En blanco ni suman ni restan; un fallo resta ${fmtNota(EXAMEN.fallo)}. Ya no podrás cambiar tus respuestas.` : "Ya no podrás cambiar tus respuestas.",
       cancelar: sin ? "Seguir respondiendo" : "Revisar respuestas",
       acciones: [{ texto: "Terminar y corregir", accion: () => corregirExamen(ex, false) }] });
   }
@@ -493,45 +547,62 @@
     ex.acabado = true;
     const segundos = Math.min(ex.limite, Math.round((Date.now() - ex.inicio) / 1000));
     pararReloj();
-    let fallos = 0;
+    const puntua = p => !(ex.noPuntuan && ex.noPuntuan.has(p.id));
+    let aciertos = 0, fallos = 0, blancos = 0;
     const materias = {};
     for (const p of ex.lista) {
-      const ok = ex.resp[p.id] === p.correcta; if (!ok) fallos++; registrar(p, ok);
+      const r = ex.resp[p.id], ok = r === p.correcta;
+      // Una pregunta en blanco no es una respuesta, pero entra en el repaso: no se sabía.
+      if (r) registrar(p, ok); else P.registrarBlanco(datos, p.id);
+      if (!puntua(p)) continue;
+      if (ok) aciertos++; else if (r) fallos++; else blancos++;
       const m = materias[p.materia] || (materias[p.materia] = [0, 0]); m[1]++; if (ok) m[0]++;
     }
-    const total = ex.lista.length, max = Math.floor(total * PROPORCION_FALLOS), apto = fallos <= max;
-    const entrada = { fecha: new Date().toISOString(), total, fallos, apto, segundos, tipo: ex.tipo, materias };
+    const total = aciertos + fallos + blancos, nota = P.nota(aciertos, fallos, total), apto = nota >= EXAMEN.notaMin;
+    const entrada = { fecha: new Date().toISOString(), total, fallos, blancos, nota, apto, segundos, tipo: ex.tipo, materias };
+    if (ex.examen) entrada.examen = ex.examen;
     P.registrarExamen(datos, entrada); cerrarEnCurso(ex, true); guardar();
     sesion = null;
     try { window.dispatchEvent(new CustomEvent("examen-corregido", { detail: entrada })); } catch (e) { /* sin eventos */ }
     const extra = ex.alTerminar ? ex.alTerminar(entrada) : null;
     sumarAlDia(Object.keys(ex.resp).length);
     const lista = h("div", {});
-    const pintarLista = soloFallos => {
-      const items = ex.lista.map((p, j) => ({ p, j })).filter(({ p }) => !soloFallos || ex.resp[p.id] !== p.correcta);
+    const estadoDe = p => ex.resp[p.id] === p.correcta ? "acierto" : ex.resp[p.id] ? "fallo" : "blanco";
+    const pintarLista = filtro => {
+      const items = ex.lista.map((p, j) => ({ p, j })).filter(({ p }) => !filtro || estadoDe(p) === filtro);
       lista.replaceChildren(...(items.length ? items.map(({ p, j }) => h("section", { class: "revision" },
-        h("p", { class: "etiqueta" }, `Pregunta ${j + 1} · ${materia(p.materia)[1]}`), pregunta(p, ex.resp[p.id], true, null, false, ordenDe(p))))
-        : [h("p", { class: "nota-pie", style: "text-align:center" }, "No has fallado ninguna pregunta.")]));
+        h("p", { class: "etiqueta" }, `Pregunta ${j + 1} · ${materia(p.materia)[1]}${puntua(p) ? "" : " · reserva, no puntúa"}`), pregunta(p, ex.resp[p.id], true, null, false, ordenDe(p))))
+        : [h("p", { class: "nota-pie", style: "text-align:center" }, filtro === "blanco" ? "No has dejado ninguna en blanco." : "No has fallado ninguna pregunta.")]));
     };
-    pintarLista(false);
+    pintarLista(null);
+    const plaza = nota >= EXAMEN.plaza, falta = Math.round((EXAMEN.plaza - nota) * 100) / 100;
+    const bruta = Math.round((aciertos * EXAMEN.acierto - fallos * EXAMEN.fallo) * 100) / 100;
+    const sinNota = ex.lista.length - total, enRepaso = ex.lista.filter(p => estadoDe(p) !== "acierto").length;
     pantalla({ titulo: "Resultado", atras: { texto: "Inicio", href: "#/" } },
       h("div", { class: "resultado " + (apto ? "apto" : "noapto") },
         h("div", { class: "simbolo" }, ico(apto ? "check" : "x")),
-        h("h1", {}, apto ? "¡Apto!" : "No apto"),
-        h("p", { class: "animo-frase" }, apto ? (fallos === 0 ? "¡Sin un solo fallo!" : "Así se aprueba el examen de verdad.") : "Cada fallo es una pregunta que ya no se te escapará."),
-        h("p", {}, porTiempo ? "Se ha acabado el tiempo. " : "", apto ? `Has aprobado con ${plural(fallos, "fallo", "fallos")}.` : `Has tenido ${plural(fallos, "fallo", "fallos")} y el máximo es ${max}.`)),
-      cifras([String(total - fallos), "Aciertos"], [String(fallos), "Fallos"], [mmss(segundos), "Tiempo"]),
+        h("h1", {}, `${fmtNota(nota)} de ${EXAMEN.notaMax}`),
+        h("p", { class: "animo-frase" }, plaza ? "Nota de plaza." : apto ? "Aprobado. Ahora, a por la nota de plaza." : `Para aprobar hacen falta ${EXAMEN.notaMin} puntos.`),
+        h("p", {}, porTiempo ? "Se ha acabado el tiempo. " : "",
+          nota >= EXAMEN.top10 ? `Por encima de la 10.ª mejor nota del examen de 2026 (${fmtNota(EXAMEN.top10)}).`
+            : plaza ? `Por encima de la 17.ª mejor nota del examen de 2026 (${fmtNota(EXAMEN.plaza)}), que tuvo 17 plazas.`
+            : `En 2026 hubo 17 plazas y la 17.ª mejor nota fue ${fmtNota(EXAMEN.plaza)}: te faltan ${fmtNota(falta)} puntos.`)),
+      h("div", { class: "cifras", style: "grid-template-columns:repeat(4,1fr)" },
+        [[String(aciertos), "Aciertos"], [String(fallos), "Fallos"], [String(blancos), "En blanco"], [mmss(segundos), "Tiempo"]].map(([v, t]) => h("div", { class: "cifra" }, h("b", {}, v), h("span", {}, t)))),
+      h("p", { class: "nota-pie" }, `${aciertos} × ${fmtNota(EXAMEN.acierto)} − ${fallos} × ${fmtNota(EXAMEN.fallo)} = ${fmtNota(bruta)} puntos`,
+        total !== EXAMEN.preguntas ? `, que en la escala del examen de ${EXAMEN.preguntas} preguntas son ${fmtNota(nota)}.` : ".",
+        sinNota ? ` ${sinNota === 1 ? "Hay 1 pregunta de reserva que no ha hecho falta y no entra" : `Hay ${sinNota} preguntas de reserva que no han hecho falta y no entran`} en la nota.` : ""),
       extra,
       tarjetaRacha("racha-resultado"),
       h("div", { class: "pila" },
-        ex.tipo === "final" ? h("button", { class: "boton ancho", onclick: () => empezarExamen() }, "Hacer otro examen") : null,
-        fallos ? h("a", { class: "boton ancho gris", href: "#/fallos" }, "Repasar mis fallos") : null),
+        ex.tipo === "final" ? h("button", { class: "boton ancho", onclick: () => empezarExamen() }, "Hacer otro simulacro") : null,
+        enRepaso ? h("a", { class: "boton ancho gris", href: "#/fallos" }, "Repasar mis fallos") : null),
       cabecera("Corrección"),
-      segmentos([[false, `Todas (${total})`], [true, `Solo fallos (${fallos})`]], false, pintarLista),
+      segmentos([[null, `Todas (${ex.lista.length})`], ["fallo", `Fallos (${ex.lista.filter(p => estadoDe(p) === "fallo").length})`], ["blanco", `En blanco (${ex.lista.filter(p => estadoDe(p) === "blanco").length})`]], null, pintarLista),
       h("div", { style: "height:20px" }), lista);
     // Celebración a pantalla completa (celebracion.js) por encima del resultado; si no la hay, sonido y confeti de siempre.
-    const celebrada = window.Celebracion && Celebracion.terminar({ tipo: "examen", aciertos: total - fallos, hechas: total, fallos, apto, max, segundos, completa: true });
-    if (!celebrada) setTimeout(() => { sonar(apto ? "aprobado" : "suspenso"); if (apto && window.Animo) Animo.confeti(); }, 150);
+    const celebrada = window.Celebracion && Celebracion.terminar({ tipo: "examen", aciertos, hechas: total, fallos, blancos, nota, apto, plaza, segundos, completa: true });
+    if (!celebrada) setTimeout(() => { sonar(apto ? "aprobado" : "suspenso"); if (plaza && window.Animo) Animo.confeti(); }, 150);
   }
 
   // ---------- Práctica (temario y fallos) ----------
@@ -804,7 +875,7 @@
       cabecera("Criterios"),
       grupo("con-icono", prep.criterios.map(c => fila({ icono: c.cumple ? "check" : "x", color: c.cumple ? "verde" : "gris", titulo: c.texto, detalle: c.detalle,
         href: c.id === "repaso" ? "#/fallos" : c.id === "examenes" ? "#/examen" : c.id === "materias" && c.materia ? `#/temario/${c.materia}` : null }))),
-      h("p", { class: "nota-pie" }, "Una pregunta está dominada cuando aciertas las dos últimas veces que la respondes y no está en el repaso de fallos. Un acierto suelto no basta, porque con tres opciones se puede acertar por suerte."),
+      h("p", { class: "nota-pie" }, "Una pregunta está dominada cuando aciertas las dos últimas veces que la respondes y no está en el repaso de fallos. Un acierto suelto no basta, porque con cuatro opciones se puede acertar por suerte."),
       cabecera("Dominio por tema"),
       grupo("con-icono", MATERIAS.filter(([n]) => POR_MATERIA[n]).map(([n, nombre]) => {
         const r = prep.materias[n];
@@ -815,7 +886,7 @@
           h("span", { class: "fila-valor" }, `${Math.floor(r.dominio * 100)} %`), ico("chevron", "chevron"));
       })),
       h("div", { class: "leyenda" }, h("span", {}, h("i", { class: "d-dominada" }), "Dominada"), h("span", {}, h("i", { class: "d-vista" }), "Vista"), h("span", {}, h("i", { class: "d-repaso" }), "En repaso")),
-      datos.historial.length ? [cabecera("Últimos exámenes"), grupo("", filasUltimosExamenes(5))] : null);
+      datos.historial.length ? [cabecera("Últimos simulacros"), grupo("", filasUltimosExamenes(5))] : null);
   }
 
   // ---------- Pasar el progreso a otro dispositivo ----------
@@ -949,7 +1020,7 @@
     for (const p of s.lista) if (ordenes.has(p.id)) ords[p.id] = ordenes.get(p.id).join("");
     const e = { id: s.id, t: Date.now(), clase: examen ? "examen" : "practica", titulo: s.titulo, vuelta: s.vuelta || "#/",
       ids: s.lista.map(p => p.id), resp: Object.assign({}, s.resp), i: s.i, ordenes: ords };
-    if (examen) Object.assign(e, { tipo: s.tipo, usados: Math.min(s.limite, segundos), limite: s.limite });
+    if (examen) Object.assign(e, { tipo: s.tipo, ctx: s.ctx, usados: Math.min(s.limite, segundos), limite: s.limite });
     else Object.assign(e, { modo: s.modo, ctx: s.ctx, aciertos: s.aciertos, seguidas: s.seguidas, mejorSerie: s.mejorSerie, segundos });
     datos.enCurso = e; guardar();
   }
@@ -996,7 +1067,7 @@
     const x = testEnCurso();
     if (!x) return null;
     const { e, lista, hechas } = x, n = lista.length;
-    const quedan = x.examen ? Math.max(0, (e.limite || n * SEGUNDOS_POR_PREGUNTA) - (e.usados | 0)) : 0;
+    const quedan = x.examen ? Math.max(0, (e.limite || P.segundosExamen(n)) - (e.usados | 0)) : 0;
     const detalle = `${hechas} de ${n} respondidas` + (x.examen ? ` · quedan ${mmss(quedan)}` : "");
     const descartar = () => hoja({ titulo: "¿Descartar el test a medias?", mensaje: "Las respuestas que ya diste siguen contando en tu progreso, pero el test no se podrá continuar.",
       acciones: [{ texto: "Descartar", clase: "gris destructivo", accion: () => { cerrarEnCurso(); ruta(); } }] });
@@ -1033,7 +1104,7 @@
       h("a", { class: "lateral-marca", href: "#/" }, h("img", { src: "icono.svg", alt: "" }), h("span", {}, "Test TCAE")),
       h("p", { class: "lateral-cabecera" }, "Practicar"),
       h("ul", {}, item("inicio", "#/", "lista", "gris", "Resumen"), LATERAL.map(l => item(l.id, l.href, l.icono, l.color, l.texto, l.cuenta ? l.cuenta() : null)),
-        item("examen", "#/examen", "examen", "azul", "Examen final"), item("temario", "#/temario", "libro", "indigo", "Examen por temario")),
+        item("examen", "#/examen", "examen", "azul", "Simulacro de examen"), item("temario", "#/temario", "libro", "indigo", "Examen por temario")),
       h("p", { class: "lateral-cabecera" }, "Repasar"),
       h("ul", {}, item("fallos", "#/fallos", "repetir", "naranja", "Mis fallos", nf ? String(nf) : null), item("dudosas", "#/dudosas", "bandera", "rojo", "Preguntas dudosas", nd ? String(nd) : null),
         item("progreso", "#/progreso", "check", "verde", "Mi progreso")),
@@ -1063,7 +1134,7 @@
   window.App = {
     h, ico, ICONOS, fila, grupo, cabecera, cifras, segmentos, pantalla, hoja, vacio, avance, pregunta, barajar, priorizar, plural, fechaES, fechaCorta, mmss,
     materia, nombreTema, textoFuente, tarjetaRacha, tarjetaContinuar, extrasInicio, fallosDeHoy, sonar, seccionNube, textoNube, repintarSiSeguro, practicar, empezarExamen, pararReloj, repintar: () => ruta(),
-    MATERIAS, TEMAS_GENERALES, LETRAS, EXAMENES, PREGUNTAS, POR_ID, POR_MATERIA, TODAS, EXAMEN_PREGUNTAS, PROPORCION_FALLOS,
+    MATERIAS, TEMAS_GENERALES, LETRAS, EXAMENES, PREGUNTAS, POR_ID, POR_MATERIA, TODAS, EXAMEN, EXAMEN_PREGUNTAS, fmtNota, minutosExamen, componerSimulacro, cuentasExamen,
     get datos() { return datos; }, guardar,
     get sesion() { return sesion; },
     // Test a medias: fn(ctx) devuelve { alTerminar, repetir } para retomar un test del modo dado

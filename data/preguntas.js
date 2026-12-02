@@ -39,7 +39,8 @@ window.BANCO = {
    "nombre": "Examen oficial SCS 2026",
    "orden": "SAL/55/2023",
    "preguntas": 150,
-   "reservas": 10
+   "reservas": 10,
+   "minutos": 185
   }
  },
  "preguntas": [

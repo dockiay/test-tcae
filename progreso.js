@@ -13,8 +13,23 @@
   const INTERVALO_DIAS = [0, 0, 1, 3, 7, 16];
   const ULTIMA_CAJA = INTERVALO_DIAS.length - 1;
 
-  // Criterios de «lista para el examen».
-  const CRITERIOS = { examenes: 5, dominioGlobal: 0.8, dominioMateria: 0.6 };
+  // Examen del Servicio Cántabro de Salud (Orden SAL/55/2023): 150 preguntas y 10 de reserva en 185 minutos;
+  // +0,40 por acierto, −0,10 por fallo y nada por las que se dejan en blanco. De 0 a 60; se supera con 30.
+  // plaza y top10: la 17.ª y la 10.ª mejores notas del examen del 30/05/2026 (hubo 17 plazas), como referencia.
+  // tamanos: preguntas de los simulacros que se ofrecen (el completo y dos cortos).
+  const EXAMEN = { preguntas: 150, minutos: 185, acierto: 0.4, fallo: 0.1, notaMax: 60, notaMin: 30, plaza: 48.7, top10: 49.9, general: 0.2, tamanos: [150, 50, 25] };
+  // Nota sobre 60. Un examen de otro tamaño se lleva a la escala del completo, como si cada pregunta valiera más.
+  function nota(aciertos, fallos, total) {
+    if (!(total > 0)) return 0;
+    const n = (aciertos * EXAMEN.acierto - fallos * EXAMEN.fallo) * EXAMEN.preguntas / total;
+    return Math.max(0, Math.round(n * 100) / 100);
+  }
+  // Tiempo de un examen de n preguntas, al ritmo del real (74 segundos por pregunta).
+  const segundosExamen = n => Math.round(n * EXAMEN.minutos * 60 / EXAMEN.preguntas);
+
+  // Criterios de «lista para el examen». Solo cuentan los simulacros de examenMin preguntas o más:
+  // en uno más corto la nota baila demasiado.
+  const CRITERIOS = { examenes: 3, examenMin: 50, dominioGlobal: 0.8, dominioMateria: 0.6 };
 
   // ---------- Fechas ----------
   const inicioDia = ms => { const d = new Date(ms); d.setHours(0, 0, 0, 0); return d.getTime(); };
@@ -46,11 +61,16 @@
     for (const [k, v] of Object.entries(d)) if (!PROPIAS.has(k) && !EXTENSIONES[k] && v !== undefined) n[k] = v;
     for (const [k, def] of Object.entries(EXTENSIONES)) n[k] = def.normalizar(d[k]);
   }
-  // Resultado de un examen. tipo: "final" (examen final) o "semanal" (simulacro semanal), opcional.
-  // materias: { "1": [aciertos, preguntas], ... }, opcional (los exámenes antiguos no lo tienen).
+  // Resultado de un examen. total: preguntas que puntúan; fallos: respuestas equivocadas; blancos: sin responder
+  // (los aciertos son el resto). nota: sobre 60; apto: nota de 30 o más.
+  // tipo: "final" (simulacro), "semanal" (simulacro semanal) u "oficial" (examen oficial, con su clave en examen).
+  // materias: { "1": [aciertos, preguntas], ... }, opcional.
   function normalizarExamen(r) {
-    const n = { fecha: String(r.fecha), total: +r.total || 0, fallos: +r.fallos || 0, apto: !!r.apto, segundos: +r.segundos || 0 };
-    if (r.tipo === "final" || r.tipo === "semanal") n.tipo = r.tipo;
+    const total = Math.max(0, +r.total || 0), fallos = Math.min(total, Math.max(0, +r.fallos || 0)), blancos = Math.min(total - fallos, Math.max(0, +r.blancos || 0));
+    const n = { fecha: String(r.fecha), total, fallos, blancos, nota: nota(total - fallos - blancos, fallos, total), segundos: +r.segundos || 0 };
+    n.apto = n.nota >= EXAMEN.notaMin;
+    if (r.tipo === "final" || r.tipo === "semanal" || r.tipo === "oficial") n.tipo = r.tipo;
+    if (typeof r.examen === "string" && /^[a-z0-9-]{1,30}$/.test(r.examen)) n.examen = r.examen;
     if (r.materias && typeof r.materias === "object") {
       const m = {};
       for (const [k, v] of Object.entries(r.materias)) if (/^\d{1,2}$/.test(k) && Array.isArray(v) && +v[1] > 0) m[k] = [Math.min(+v[0] || 0, +v[1]), +v[1]];
@@ -122,8 +142,17 @@
     dia.r++; if (acierto) dia.a++;
     return r;
   }
+  // Pregunta dejada en blanco en un examen: no es una respuesta (ni acierto ni fallo, ni cuenta en el día),
+  // pero no se sabía, así que entra en el repaso igual que una fallada.
+  function registrarBlanco(datos, id, ahora = Date.now()) {
+    const r = datos.preguntas[id] || (datos.preguntas[id] = { ok: 0, ko: 0, h: "", c: 0, p: 0, t: 0, f: ahora });
+    if (!r.f) r.f = ahora;
+    r.h = (r.h + "0").slice(-8);
+    r.t = ahora; r.c = 1; r.p = ahora;
+    return r;
+  }
   function registrarExamen(datos, r) {
-    datos.historial.push(r);
+    datos.historial.push(normalizarExamen(r));
     datos.historial.sort((a, b) => a.fecha < b.fecha ? -1 : 1);
     datos.historial = datos.historial.slice(-100);
   }
@@ -144,7 +173,7 @@
     return min === Infinity ? null : min;
   }
   // Estado de una pregunta: "nueva", "repaso" (fallada, en el repaso espaciado), "vista" o "dominada"
-  // (las dos últimas respuestas correctas y fuera del repaso: un acierto suelto puede ser suerte con 3 opciones).
+  // (las dos últimas respuestas correctas y fuera del repaso: un acierto suelto puede ser suerte con 4 opciones).
   function estado(datos, id) {
     const r = datos.preguntas[id];
     if (!r || !r.h) return "nueva";
@@ -194,18 +223,20 @@
   // «Lista para el examen»: devuelve los criterios con su avance (0 a 1) y si se cumplen todos.
   function preparacion(datos, todas, preguntasPorMateria, ahora = Date.now()) {
     const g = resumen(datos, todas), mats = dominioPorMateria(datos, preguntasPorMateria);
-    const ult = datos.historial.slice(-CRITERIOS.examenes);
+    const serios = datos.historial.filter(r => r.total >= CRITERIOS.examenMin);
     let seguidos = 0;
-    for (let i = datos.historial.length - 1; i >= 0 && datos.historial[i].apto; i--) seguidos++;
+    for (let i = serios.length - 1; i >= 0 && serios[i].nota >= EXAMEN.plaza; i--) seguidos++;
+    const corte = EXAMEN.plaza.toFixed(2).replace(".", ",");
     const peor = Object.entries(mats).sort((a, b) => a[1].dominio - b[1].dominio)[0];
     const hoy = paraHoy(datos, todas, ahora).length;
     const criterios = [
-      { id: "examenes", texto: `Aprobar ${CRITERIOS.examenes} exámenes finales seguidos`, detalle: `Llevas ${seguidos} seguidos`,
-        avance: Math.min(1, seguidos / CRITERIOS.examenes), cumple: seguidos >= CRITERIOS.examenes && ult.length >= CRITERIOS.examenes },
+      { id: "examenes", texto: `Pasar de ${corte} puntos en ${CRITERIOS.examenes} simulacros seguidos`,
+        detalle: `Llevas ${seguidos}. Cuentan los de ${CRITERIOS.examenMin} preguntas o más`,
+        avance: Math.min(1, seguidos / CRITERIOS.examenes), cumple: seguidos >= CRITERIOS.examenes },
       { id: "dominio", texto: `Dominar el ${Math.round(CRITERIOS.dominioGlobal * 100)} % de las preguntas`, detalle: `Dominas el ${Math.floor(g.dominio * 100)} %`,
         avance: Math.min(1, g.dominio / CRITERIOS.dominioGlobal), cumple: g.dominio >= CRITERIOS.dominioGlobal },
       { id: "materias", texto: `Ningún tema por debajo del ${Math.round(CRITERIOS.dominioMateria * 100)} %`,
-        detalle: peor ? `La más floja es la ${peor[0]}, con un ${Math.floor(peor[1].dominio * 100)} %` : "",
+        detalle: peor ? `El más flojo es el ${peor[0]}, con un ${Math.floor(peor[1].dominio * 100)} %` : "",
         avance: peor ? Math.min(1, peor[1].dominio / CRITERIOS.dominioMateria) : 0, cumple: !!peor && peor[1].dominio >= CRITERIOS.dominioMateria, materia: peor ? +peor[0] : null },
       { id: "repaso", texto: "Tener al día el repaso de fallos", detalle: hoy ? `Te quedan ${hoy} por repasar hoy` : g.vistas ? "Sin repasos pendientes" : "Aún no has empezado",
         // Tener el repaso al día solo suma en la medida en que ya se ha aprendido algo: si no, con el progreso
@@ -311,8 +342,8 @@
 
   window.Progreso = {
     get actual() { return actual; },
-    INTERVALO_DIAS, CRITERIOS, extender, cargar, delDia, guardar, vacio, normalizar, migrarV1,
-    registrar, registrarExamen, vaciarRepaso, reiniciar, marcarDudosa, quitarDudosa, quitarDudosas,
+    INTERVALO_DIAS, CRITERIOS, EXAMEN, nota, segundosExamen, extender, cargar, delDia, guardar, vacio, normalizar, migrarV1,
+    registrar, registrarBlanco, registrarExamen, vaciarRepaso, reiniciar, marcarDudosa, quitarDudosa, quitarDudosas,
     enRepaso, paraHoy, proximoRepaso, estado, resumen, dominioPorMateria, racha, rachaDetalle, semanaDe, preparacion,
     combinar, combinarAnimo, mezclarAnimo, leerAnimo, exportarCodigo, importarCodigo, leerPaquete, exportarFichero, claveDia,
   };

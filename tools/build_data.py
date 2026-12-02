@@ -40,7 +40,7 @@ NORMAS = {
 EXAMENES = {
     "scs-2023": {"nombre": "Examen oficial SCS 2023", "orden": "SAN/43/2021", "preguntas": 150, "reservas": 10},
     "scs-2024": {"nombre": "Examen oficial SCS 2024 (estabilización)", "orden": "SAN/77/2022", "preguntas": 100, "reservas": 10},
-    "scs-2026": {"nombre": "Examen oficial SCS 2026", "orden": "SAL/55/2023", "preguntas": 150, "reservas": 10},
+    "scs-2026": {"nombre": "Examen oficial SCS 2026", "orden": "SAL/55/2023", "preguntas": 150, "reservas": 10, "minutos": 185},
 }
 # Webs admitidas en fuente.url: boletines para las normas y organismos públicos para las guías.
 URL_NORMA = re.compile(r"^https://(www\.boe\.es|boc\.cantabria\.es)/")
