@@ -31,7 +31,7 @@
       : r.hoy ? `Te ${faltan === 1 ? "falta 1 pregunta" : `faltan ${faltan} preguntas`} para el objetivo de hoy.`
       : r.dias > 0 ? `Llevas ${plural(r.dias, "día", "días")} de racha. Responde hoy para sumar otro.`
       : "Responde hoy tus primeras preguntas y empieza tu racha.";
-    return [h("h1", { class: "titulo-grande" }, nombre ? `Hola, ${nombre}` : "Test permiso B"), h("p", { class: "subtitulo" }, texto)];
+    return [h("h1", { class: "titulo-grande" }, nombre ? `Hola, ${nombre}` : "Test TCAE"), h("p", { class: "subtitulo" }, texto)];
   }
 
   // ---------- Tira de estado: racha y protector, objetivo de hoy, fecha de examen ----------
@@ -63,7 +63,7 @@
   function resumenPlan(pl) {
     const p = pl.partes, l = [];
     if (p.repaso) l.push(plural(p.repaso, "repaso", "repasos"));
-    if (p.flojas) l.push(`${p.flojas} de tus materias flojas`);
+    if (p.flojas) l.push(`${p.flojas} de tus temas flojos`);
     if (p.nuevas) l.push(plural(p.nuevas, "nueva", "nuevas"));
     if (p.otras) l.push(`${p.otras} para afianzar`);
     return l.join(" · ");
@@ -109,9 +109,9 @@
       return h("li", { class: `ci-nodo ${estado} ${x.tipo}`, "aria-current": estado === "actual" ? "step" : null }, h("span", {}, dentro));
     }));
     const cabeza = h("div", { class: "ci-cabeza" }, h("span", { class: "ci-num" }, String(u.materia)),
-      h("div", {}, h("small", {}, `Tu camino · materia ${u.materia}` + (u.de > 1 ? ` · unidad ${u.k} de ${u.de}` : "")), principal ? h("h2", {}, u.titulo) : h("strong", {}, u.titulo)));
+      h("div", {}, h("small", {}, `Tu camino · tema ${u.materia}` + (u.de > 1 ? ` · unidad ${u.k} de ${u.de}` : "")), principal ? h("h2", {}, u.titulo) : h("strong", {}, u.titulo)));
     const avance = [h("b", {}, paso), ` · ${hechos} de ${nodos.length} pasos`];
-    if (!principal) return h("a", { class: `tarjeta camino-inicio tono-${tono}`, href: "#/temario", "aria-label": `Tu camino: materia ${u.materia}, ${u.titulo}. Toca: ${paso}. ${hechos} de ${nodos.length} pasos hechos` },
+    if (!principal) return h("a", { class: `tarjeta camino-inicio tono-${tono}`, href: "#/temario", "aria-label": `Tu camino: tema ${u.materia}, ${u.titulo}. Toca: ${paso}. ${hechos} de ${nodos.length} pasos hechos` },
       cabeza, ruta, h("div", { class: "ci-pie" }, h("span", {}, avance), h("span", { class: "ci-ir" }, "Seguir", ico("chevron"))));
     const n = act.tipo === "paso" ? C.PASO_N : C.NIVEL_N;
     const boton = act.tipo === "cofre" ? h("a", { class: "boton ancho", href: "#/temario" }, "Abrir el cofre")
@@ -128,7 +128,7 @@
     return grupo("con-icono atajos",
       A.extrasInicio("practicar"),
       fila({ icono: "examen", color: "azul", titulo: "Examen final", detalle: "30 preguntas, 30 minutos", href: "#/examen" }),
-      fila({ icono: "libro", color: "indigo", titulo: "Examen por temario", detalle: "Elige entre las 16 materias", href: "#/temario" }),
+      fila({ icono: "libro", color: "indigo", titulo: "Examen por temario", detalle: "Elige entre los 30 temas", href: "#/temario" }),
       fila({ icono: "repetir", color: "naranja", titulo: "Mis fallos", detalle: nf ? `${plural(nf, "repaso", "repasos")} para hoy` : "Nada que repasar hoy", insignia: nf || null, href: "#/fallos" }),
       fila({ icono: "bandera", color: "rojo", titulo: "Preguntas dudosas", detalle: nd ? plural(nd, "marcada", "marcadas") : "Ninguna marcada", href: "#/dudosas" }));
   }
@@ -166,7 +166,7 @@
     // El camino es la acción principal; con un test a medias manda «Continuar test» y, con el camino completo, «Estudiar hoy».
     const C = window.Camino, enCamino = !!(C && C.nodoActual && C.nodoActual(A.datos));
     const camino = tarjetaCamino(!continuar && enCamino);
-    A.pantalla({ titulo: "Test permiso B" },
+    A.pantalla({ titulo: "Test TCAE" },
       saludo(r, !!continuar),
       tiraEstado(r),
       A.extrasInicio("destacado"),

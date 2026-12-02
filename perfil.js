@@ -12,8 +12,8 @@
   const A = window.App, P = window.Progreso;
   if (!A || !P) return;
   const { h, ico, fila, grupo, cabecera, cifras, pantalla, hoja, plural, segmentos } = A;
-  const CLAVE_SIN_CUENTA = "testB.sinCuenta"; // eligió usar la web sin cuenta en este dispositivo
-  const CLAVE_CUENTA = "testB.cuenta";        // uid de la última cuenta que la nube aceptó aquí
+  const CLAVE_SIN_CUENTA = "tcae.sinCuenta"; // eligió usar la web sin cuenta en este dispositivo
+  const CLAVE_CUENTA = "tcae.cuenta";        // uid de la última cuenta que la nube aceptó aquí
   const ESPERA_MAX = 6000;                    // ms como mucho mostrando «Cargando…» antes de dejar pasar
   const leer = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
   const escribir = (k, v) => { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { /* sin almacenamiento */ } };
@@ -96,7 +96,7 @@
     } else {
       const loc = resumenLocal();
       partes.push(marca,
-        h("h1", { id: "bienvenida-titulo", class: "titulo-grande" }, "Test permiso B"),
+        h("h1", { id: "bienvenida-titulo", class: "titulo-grande" }, "Test TCAE"),
         h("p", { class: "subtitulo" }, "Inicia sesión para empezar. Así tu progreso queda guardado en tu cuenta y no se pierde nunca."),
         h("ul", { class: "bienvenida-ventajas" },
           h("li", {}, h("span", { class: "tesela t-azul" }, ico("nube")), h("span", {}, h("strong", {}, "Guardado automático"), h("span", {}, "Cada respuesta se guarda en tu cuenta al momento."))),
@@ -236,7 +236,7 @@
         : "Se borran tus respuestas, fallos, exámenes, racha, camino, logros y el test que tengas a medias de este navegador. No se puede deshacer: si quieres guardarlo, haz antes una copia de seguridad.",
       acciones: [{ texto: "Borrar mi progreso", clase: "gris destructivo", accion: () => {
         P.reiniciar();
-        try { sessionStorage.removeItem("testB.avance"); } catch (x) { /* sin almacenamiento */ }
+        try { sessionStorage.removeItem("tcae.avance"); } catch (x) { /* sin almacenamiento */ }
         const nb = window.Nube, fin = () => { location.hash = "#/"; location.reload(); };
         // Sube el borrado a la nube antes de recargar (si no hay conexión, se subirá al volver).
         if (e && e.usuario && nb && nb.sincronizar) Promise.race([nb.sincronizar(), new Promise(r => setTimeout(r, 4000))]).then(fin, fin); else fin();
@@ -254,7 +254,7 @@
       cifras([`${prep.global.vistas}`, "Vistas"], [`${prep.global.dominada}`, "Dominadas"], [`${Math.round(prep.avance * 100)} %`, "Preparación"]),
       cifras([String(exs.length), plural(exs.length, "examen", "exámenes").replace(/^\d+ /, "")], [String(aptos), aptos === 1 ? "Apto" : "Aptos"], [r ? String(r.dias) : String(P.racha(d)), "Días de racha"]),
       grupo("con-icono perfil-progreso", fila({ icono: prep.lista ? "check" : "examen", color: prep.lista ? "verde" : "azul", titulo: "Mi progreso",
-        detalle: `${prep.criterios.filter(c => c.cumple).length} de ${prep.criterios.length} criterios para el examen · dominio por materia`, href: "#/progreso" })),
+        detalle: `${prep.criterios.filter(c => c.cumple).length} de ${prep.criterios.length} criterios para el examen · dominio por tema`, href: "#/progreso" })),
       cabecera("Racha"),
       A.tarjetaRacha(),
       bloqueLogros(),

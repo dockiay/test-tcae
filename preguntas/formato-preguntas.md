@@ -1,5 +1,7 @@
 # Formato de datos para el banco de preguntas (propuesta v1)
 
+> **En transición.** Este documento describe el formato heredado de test-dgt (tres opciones, normas de tráfico). Para TCAE ya valen dos cambios: `materia` es el número de tema, de 1 a 30 (Anexo I de la Orden SAL/55/2023), y es obligatorio; y las normas admitidas son las de `NORMAS_VALIDAS` en `tools/build_data.py`. El formato definitivo (cuatro opciones, examen oficial de origen, subdestreza e ideas equivocadas) se fija en la fase 1 del plan de port.
+
 Un fichero JSON por banco. Solo entran en `banco.json` las preguntas con `estado: "verificada"`.
 Las dudosas van a `revision.json` con el mismo formato y `estado: "pendiente_revision"`.
 

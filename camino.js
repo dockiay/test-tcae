@@ -1,5 +1,5 @@
 /* Camino del temario, logros y celebraciones de coronas.
-   - Camino: las 16 materias partidas en unidades por tema. Cada unidad tiene de 2 a 5 niveles de 10
+   - Camino: los temas del temario, cada uno con sus unidades. Cada unidad tiene de 2 a 5 niveles de 10
      preguntas (7 de la unidad y 3 de repaso escondido de unidades anteriores), un cofre a mitad y un test de
      paso final (20 preguntas, máximo 3 fallos). Aprobar el test de una unidad más adelante («saltar aquí»)
      da por hechas las anteriores de la misma materia. Con la unidad superada, el reto legendario (20 sin
@@ -44,37 +44,8 @@
   if (typeof P.extender === "function") P.extender("camino", { vacio: () => ({}), normalizar: normalizarLogros, combinar: combinarLogros });
   const caminoDe = d => (d.camino && typeof d.camino === "object") ? d.camino : (d.camino = {});
 
-  // Materia 1 (654 preguntas): por tema, subtema y código de la señal de la imagen.
-  const M1 = [["vias", "Vías, carriles y definiciones"], ["s-normas", "Señales: normas, agentes y semáforos"], ["s-peligro", "Señales de peligro y de prioridad"],
-    ["s-reglas", "Señales de prohibición y obligación"], ["s-indicacion", "Señales de indicación"], ["marcas", "Marcas viales"], ["prioridad", "Prioridad de paso"],
-    ["velocidad", "Velocidad"], ["maniobras", "Incorporarse, girar, cambiar de sentido y marcha atrás"], ["adelantamiento", "Adelantamiento"],
-    ["parada", "Parada, estacionamiento y luces"], ["sanciones", "Infracciones, sanciones y delitos"]];
-  function unidadM1(p) {
-    const t = p.tema, s = p.subtema || "", txt = (p.enunciado || "").toLowerCase();
-    const m = String((p.imagen && p.imagen.src) || "").match(/\/([A-Z]{1,2})-(\d+)/), c = m ? [m[1], +m[2]] : null;
-    if (["vias", "definiciones", "por_donde_circular", "carriles_especiales", "glorietas"].includes(t)) return "vias";
-    if (t === "velocidad" || (s.includes("velocidad") && t !== "senales_verticales")) return "velocidad";
-    if (["prioridad", "incorporacion"].includes(t)) return "prioridad";
-    if (["maniobras", "cambio_direccion", "cambio_sentido", "marcha_atras"].includes(t)) return "maniobras";
-    if (t === "adelantamiento") return "adelantamiento";
-    if (["parada_estacionamiento", "luces", "senales_vehiculo", "documentacion"].includes(t)) return "parada";
-    if (["infracciones", "infracciones_sanciones", "delitos_seguridad_vial", "distracciones"].includes(t)) return "sanciones";
-    if (t === "marcas_viales" || (c && c[0] === "M") || s.includes("marcas")) return "marcas";
-    if (/agente|semaforo|balizamiento|obras|paso_a_nivel|orden_pref|prelacion|obediencia|concepto|aplicacion|inscripciones|idioma|obligaciones|catalogo|paneles/.test(s) || /agente|semáforo/.test(txt)) return "s-normas";
-    if ((c && c[0] === "P") || /peligro|advertencia|senales_prioridad|restriccion/.test(s) || (c && c[0] === "R" && c[1] < 100)) return "s-peligro";
-    if ((c && c[0] === "R") || /prohib|obligacion/.test(s)) return "s-reglas";
-    if ((c && c[0] === "S") || /indicacion/.test(s)) return "s-indicacion";
-    return "s-normas";
-  }
-  // Materias que se parten en dos: [nombre y temas de la primera unidad, nombre de la segunda (el resto)].
-  const DOS = {
-    4: ["Alcohol, drogas y medicamentos", ["alcohol_drogas", "medicamentos", "delitos", "delitos_seguridad_vial"], "Percepción, fatiga y distracciones"],
-    6: ["Luces, noche y túneles", ["luces", "noche", "tuneles", "senales", "senales_verticales", "infracciones_sanciones", "carriles_especiales"], "Lluvia, niebla y otras condiciones adversas"],
-    8: ["Peatones, ciclistas y otros usuarios vulnerables", ["usuarios_vulnerables", "peatones", "vmp", "ciclos"], "Normas de circulación con usuarios vulnerables"],
-    10: ["Permiso de conducción y puntos", ["permiso_conduccion", "puntos", "infracciones_sanciones"], "Documentación, ITV y seguro"],
-    11: ["Qué hacer en un accidente", ["accidentes", "adas", "accesorios_obligatorios"], "Primeros auxilios"],
-    14: ["Mecánica, neumáticos y mantenimiento", ["mecanica", "neumaticos", "vehiculo"], "Seguridad activa y asistentes (ADAS)"],
-  };
+  // De momento cada tema es una sola unidad con todas sus preguntas. Cuando los temas tengan ficha con
+  // subdestrezas, cada subdestreza será una unidad.
   let UNIDADES = null, NODOS = null;
   // Se construyen una vez, a partir del banco: UNIDADES en orden y NODOS (niveles y tests) en el orden del camino.
   function construir() {
@@ -85,11 +56,7 @@
     for (const [n, nombreM] of A.MATERIAS) {
       const ps = A.PREGUNTAS.filter(p => p.materia === n);
       if (!ps.length) continue;
-      let grupos;
-      if (n === 1) grupos = M1.map(([k, t]) => [t, ps.filter(p => unidadM1(p) === k)]);
-      else if (DOS[n]) grupos = [[DOS[n][0], ps.filter(p => DOS[n][1].includes(p.tema))], [DOS[n][2], ps.filter(p => !DOS[n][1].includes(p.tema))]];
-      else grupos = [[nombreM, ps]];
-      grupos = grupos.filter(g => g[1].length);
+      const grupos = [[nombreM, ps]];
       grupos.forEach(([titulo, lista], i) => {
         const u = { id: `m${n}u${i + 1}`, materia: n, k: i + 1, de: grupos.length, titulo, ids: lista.map(p => p.id), nodos: [] };
         u.niveles = Math.max(2, Math.min(5, Math.ceil(u.ids.length / 20)));
@@ -117,7 +84,7 @@
     construir();
     const lg = logrosDe(datos), out = [], act = nodoActual(datos);
     let anteriorSuperada = true;
-    for (let n = 1; n <= 16; n++) {
+    for (let n = 1; n <= window.App.MATERIAS.length; n++) {
       const ids = porMateria[n] || [];
       const r = P.resumen(datos, ids);
       const us = (UNIDADES || []).filter(u => u.materia === n), nodos = us.flatMap(u => u.nodos);
@@ -142,11 +109,11 @@
     { id: "dominadas-500", grupo: "Aprender", icono: "check", titulo: "500 preguntas dominadas", texto: "Domina 500 preguntas distintas.", avance: c => [c.g.dominada, 500] },
     { id: "superados-10", grupo: "Aprender", icono: "repetir", titulo: "Aprender del error", texto: "Domina 10 preguntas que habías fallado.", avance: c => [c.superados, 10] },
     { id: "superados-50", grupo: "Aprender", icono: "repetir", titulo: "Los fallos ya no se escapan", texto: "Domina 50 preguntas que habías fallado.", avance: c => [c.superados, 50] },
-    { id: "materias-todas", grupo: "Temario", icono: "mapa", titulo: "Visión completa", texto: "Practica al menos una pregunta de cada una de las 16 materias.", avance: c => [c.tocadas, c.conPreguntas] },
-    { id: "coronas-1", grupo: "Temario", icono: "corona", titulo: "Primera materia coronada", texto: "Domina el 80 % de las preguntas de una materia.", avance: c => [c.coronas, 1] },
-    { id: "coronas-4", grupo: "Temario", icono: "corona", titulo: "Cuatro coronas", texto: "Corona 4 materias.", avance: c => [c.coronas, 4] },
-    { id: "coronas-8", grupo: "Temario", icono: "corona", titulo: "Medio temario coronado", texto: "Corona 8 materias.", avance: c => [c.coronas, 8] },
-    { id: "coronas-16", grupo: "Temario", icono: "corona", titulo: "Temario completo", texto: "Corona las 16 materias.", avance: c => [c.coronas, c.conPreguntas] },
+    { id: "materias-todas", grupo: "Temario", icono: "mapa", titulo: "Visión completa", texto: "Practica al menos una pregunta de cada tema.", avance: c => [c.tocadas, c.conPreguntas] },
+    { id: "coronas-1", grupo: "Temario", icono: "corona", titulo: "Primer tema coronado", texto: "Domina el 80 % de las preguntas de un tema.", avance: c => [c.coronas, 1] },
+    { id: "coronas-4", grupo: "Temario", icono: "corona", titulo: "Cuatro coronas", texto: "Corona 4 temas.", avance: c => [c.coronas, 4] },
+    { id: "coronas-15", grupo: "Temario", icono: "corona", titulo: "Medio temario coronado", texto: "Corona 15 temas.", avance: c => [c.coronas, 15] },
+    { id: "coronas-todas", grupo: "Temario", icono: "corona", titulo: "Temario completo", texto: "Corona todos los temas.", avance: c => [c.coronas, c.conPreguntas] },
     { id: "unidades-5", grupo: "Temario", icono: "mapa", titulo: "Cinco unidades superadas", texto: "Aprueba el test de paso de 5 unidades del camino.", avance: c => [c.unidades, 5] },
     { id: "cofres-5", grupo: "Temario", icono: "medalla", titulo: "Cinco cofres", texto: "Abre 5 cofres del camino.", avance: c => [c.cofres, 5] },
     { id: "legendaria-1", grupo: "Temario", icono: "corona", titulo: "Unidad legendaria", texto: "Supera el reto legendario de una unidad: 20 preguntas sin ningún fallo.", avance: c => [c.legendarias, 1] },
@@ -319,10 +286,10 @@
   }
   // Avance pendiente de animar la próxima vez que se abre el camino.
   let pendiente = null;
-  function apuntarAvance(clave) { pendiente = clave; try { sessionStorage.setItem("testB.avance", clave); } catch (e) { /* sin almacenamiento */ } }
+  function apuntarAvance(clave) { pendiente = clave; try { sessionStorage.setItem("tcae.avance", clave); } catch (e) { /* sin almacenamiento */ } }
   function tomarAvance() {
     let c = pendiente; pendiente = null;
-    try { c = c || sessionStorage.getItem("testB.avance"); sessionStorage.removeItem("testB.avance"); } catch (e) { /* sin almacenamiento */ }
+    try { c = c || sessionStorage.getItem("tcae.avance"); sessionStorage.removeItem("tcae.avance"); } catch (e) { /* sin almacenamiento */ }
     return c;
   }
 
@@ -421,7 +388,7 @@
       acciones: [{ texto: "Reto legendario", clase: "ambar", accion: () => empezarLegendario(u) }, { texto: "Repetir el test de paso", clase: "gris", accion: () => empezarNodo(x) }] });
     if (hecho || !act || act.orden >= x.orden) return empezarNodo(x);
     if (x.tipo === "paso") return A.hoja({ titulo: "¿Saltar aquí?",
-      mensaje: `Si ya sabes esta parte, haz el test de paso de «${u.titulo}»: ${PASO_N} preguntas y ${PASO_FALLOS} fallos como máximo. Si lo apruebas, se dan por hechas esta unidad y las anteriores de la materia ${u.materia}.`,
+      mensaje: `Si ya sabes esta parte, haz el test de paso de «${u.titulo}»: ${PASO_N} preguntas y ${PASO_FALLOS} fallos como máximo. Si lo apruebas, se dan por hechas esta unidad y las anteriores del tema ${u.materia}.`,
       acciones: [{ texto: "Hacer el test de paso", accion: () => empezarNodo(x) }] });
     return A.hoja({ titulo: "Este nivel va más adelante", mensaje: "Te recomendamos seguir el camino en orden, pero puedes hacerlo ya si quieres.",
       acciones: [{ texto: "Empezar igualmente", accion: () => empezarNodo(x) }] });
@@ -530,7 +497,7 @@
         bloque = h("div", { class: `materia-bloque tono-${UNIDADES.indexOf(u) % TONOS}${estado}`, "data-materia": mat },
           h("h2", { class: "materia-titulo" + estado },
             h("span", { class: "materia-num" }, e.legendaria || e.coronada ? ico("corona") : String(mat)),
-            h("span", {}, h("small", {}, `Materia ${mat}`), h("strong", {}, nombre(mat)), h("span", {}, textoEtapa(e))),
+            h("span", {}, h("small", {}, `Tema ${mat}`), h("strong", {}, nombre(mat)), h("span", {}, textoEtapa(e))),
             h("span", { class: "materia-avance", "aria-hidden": "true" }, h("i", { style: `width:${e.nodos ? Math.round(100 * e.hechos / e.nodos) : 0}%` }))));
         ruta.append(bloque);
       }
@@ -655,7 +622,7 @@
       accion: () => { location.hash = `#/temario/${e.n}`; }, deshabilitada: !e.total, chevron: !!e.total })));
   }
   let vista = "camino";
-  try { vista = localStorage.getItem("testB.vistaTemario") === "lista" ? "lista" : "camino"; } catch (e) { /* sin almacenamiento */ }
+  try { vista = localStorage.getItem("tcae.vistaTemario") === "lista" ? "lista" : "camino"; } catch (e) { /* sin almacenamiento */ }
   function pantallaCamino() {
     construir();
     const lista = etapas(A.datos, MATS()), coronas = lista.filter(e => e.coronada).length;
@@ -664,15 +631,15 @@
     let animar = tomarAvance();
     const pintar = () => {
       cuerpo.replaceChildren(vista === "lista" ? listaSimple(lista) : mapa(lista, animar));
-      try { localStorage.setItem("testB.vistaTemario", vista); } catch (e) { /* sin almacenamiento */ }
+      try { localStorage.setItem("tcae.vistaTemario", vista); } catch (e) { /* sin almacenamiento */ }
     };
     pantalla({ titulo: "Temario", atras: { texto: "Inicio", href: "#/" } },
       h("h1", { class: "titulo-grande" }, "Temario"),
-      h("p", { class: "subtitulo" }, `Tu camino por las 16 materias, en ${UNIDADES.length} unidades. Cada nivel son ${NIVEL_N} preguntas, entre ellas unas pocas de repaso de lo que ya has visto, elegidas por riesgo de olvido, y cada unidad termina con un test de paso: ${PASO_N} preguntas, ${PASO_FALLOS} fallos como máximo, como en el examen. Si ya dominas una parte, puedes saltar a su test de paso. Es una guía: puedes practicar cualquier materia cuando quieras.`),
-      cifras([`${pasos}/${NODOS.length}`, "Pasos"], [`${unidadesOk}/${UNIDADES.length}`, "Unidades"], [`${coronas}/16`, "Coronas"]),
+      h("p", { class: "subtitulo" }, `Tu camino por el temario, en ${UNIDADES.length} unidades. Cada nivel son ${NIVEL_N} preguntas, entre ellas unas pocas de repaso de lo que ya has visto, elegidas por riesgo de olvido, y cada unidad termina con un test de paso: ${PASO_N} preguntas, ${PASO_FALLOS} fallos como máximo. Si ya dominas una parte, puedes saltar a su test de paso. Es una guía: puedes practicar cualquier tema cuando quieras.`),
+      cifras([`${pasos}/${NODOS.length}`, "Pasos"], [`${unidadesOk}/${UNIDADES.length}`, "Unidades"], [`${coronas}/${A.MATERIAS.length}`, "Coronas"]),
       A.segmentos([["camino", "Camino"], ["lista", "Lista"]], vista, v => { vista = v; animar = null; pintar(); }),
       cuerpo,
-      h("p", { class: "nota-pie" }, "Materias según el Reglamento General de Conductores (RD 818/2009), anexo V.B.1. Una materia se corona al dominar el 80 % de sus preguntas: una pregunta está dominada cuando aciertas las dos últimas veces que la respondes y no está en el repaso de fallos."));
+      h("p", { class: "nota-pie" }, "Temas según el Anexo I de la Orden SAL/55/2023. Un tema se corona al dominar el 80 % de sus preguntas: una pregunta está dominada cuando aciertas las dos últimas veces que la respondes y no está en el repaso de fallos."));
     pintar();
     if (vista !== "camino") return;
     requestAnimationFrame(() => {
@@ -695,7 +662,7 @@
       : `${e.superadas} de ${plural(e.unidades, "unidad superada", "unidades superadas")}. ${sig ? `Siguiente: ${sig.tipo === "paso" ? "test de paso" : `nivel ${sig.i}`} de «${sig.unidad.titulo}», ${sig.tipo === "paso" ? `${PASO_N} preguntas` : `${NIVEL_N} preguntas`}.` : ""}`;
     sub.after(h("div", { class: "guia-etapa " + claseEtapa(e) },
       h("span", { class: "etapa-disco mini" }, e.coronada ? ico("corona") : h("b", {}, n)),
-      h("span", {}, h("strong", {}, e.coronada ? (e.bajo ? "Coronada, pero ha bajado" : "Materia coronada") : e.nivel === 2 ? "Materia superada" : "Tu camino en esta materia"),
+      h("span", {}, h("strong", {}, e.coronada ? (e.bajo ? "Coronada, pero ha bajado" : "Tema coronado") : e.nivel === 2 ? "Tema superado" : "Tu camino en este tema"),
         h("span", {}, texto),
         sig && e.nivel < 2 ? h("span", { class: "guia-acciones" },
           h("button", { class: "boton pequeno", onclick: () => empezarNodo(sig) }, sig.tipo === "paso" ? "Hacer el test de paso" : `Empezar nivel ${sig.i}`),
@@ -719,7 +686,7 @@
     const grupos = [...new Set(ls.map(l => l.grupo))];
     pantalla({ titulo: "Logros", atras: { texto: "Inicio", href: "#/" } },
       h("h1", { class: "titulo-grande" }, "Logros"),
-      h("p", { class: "subtitulo" }, "Premian lo que aprendes: preguntas dominadas, fallos superados, materias coronadas y exámenes aprobados. Una vez conseguidos, son tuyos."),
+      h("p", { class: "subtitulo" }, "Premian lo que aprendes: preguntas dominadas, fallos superados, temas coronados y exámenes aprobados. Una vez conseguidos, son tuyos."),
       cifras([`${n}/${ls.length}`, "Conseguidos"], [String(Object.keys(logrosDe(A.datos)).filter(k => /^corona-m/.test(k)).length), "Coronas"], [String(contexto(A.datos, TODAS(), MATS()).superados), "Fallos superados"]),
       grupos.map(g => [cabecera(g), h("ul", { class: "logros" }, ls.filter(l => l.grupo === g).sort((a, b) => (!!b.conseguido) - (!!a.conseguido)).map(tarjetaLogro))]));
   }
@@ -736,8 +703,8 @@
       const x = cola.shift();
       if (!x) { celebrando = false; return; }
       if (window.Animo) {
-        if (x.tipo === "corona") { Animo.sonar("aprobado"); Animo.confeti(140); Animo.aviso(`¡Materia ${x.materia} coronada!`, "corona"); }
-        else { Animo.sonar("meta"); if (/^(coronas-16|lista|aptos-10|perfecto)$/.test(x.logro.id)) Animo.confeti(); Animo.aviso(`Logro: ${x.logro.titulo}`, "logro"); }
+        if (x.tipo === "corona") { Animo.sonar("aprobado"); Animo.confeti(140); Animo.aviso(`¡Tema ${x.materia} coronado!`, "corona"); }
+        else { Animo.sonar("meta"); if (/^(coronas-todas|lista|aptos-10|perfecto)$/.test(x.logro.id)) Animo.confeti(); Animo.aviso(`Logro: ${x.logro.titulo}`, "logro"); }
       }
       setTimeout(siguiente, 2300);
     })();

@@ -4,7 +4,7 @@
 (function () {
   "use strict";
 
-  const CLAVE = "testB.v2", CLAVE_V1 = "testB.v1";
+  const CLAVE = "tcae.v2", CLAVE_V1 = "tcae.v1";
   const DIA = 86400000;
 
   // Repaso espaciado tipo Leitner. Una pregunta fallada entra en la caja 1 (repasar ya).
@@ -204,7 +204,7 @@
         avance: Math.min(1, seguidos / CRITERIOS.examenes), cumple: seguidos >= CRITERIOS.examenes && ult.length >= CRITERIOS.examenes },
       { id: "dominio", texto: `Dominar el ${Math.round(CRITERIOS.dominioGlobal * 100)} % de las preguntas`, detalle: `Dominas el ${Math.floor(g.dominio * 100)} %`,
         avance: Math.min(1, g.dominio / CRITERIOS.dominioGlobal), cumple: g.dominio >= CRITERIOS.dominioGlobal },
-      { id: "materias", texto: `Ninguna materia por debajo del ${Math.round(CRITERIOS.dominioMateria * 100)} %`,
+      { id: "materias", texto: `Ningún tema por debajo del ${Math.round(CRITERIOS.dominioMateria * 100)} %`,
         detalle: peor ? `La más floja es la ${peor[0]}, con un ${Math.floor(peor[1].dominio * 100)} %` : "",
         avance: peor ? Math.min(1, peor[1].dominio / CRITERIOS.dominioMateria) : 0, cumple: !!peor && peor[1].dominio >= CRITERIOS.dominioMateria, materia: peor ? +peor[0] : null },
       { id: "repaso", texto: "Tener al día el repaso de fallos", detalle: hoy ? `Te quedan ${hoy} por repasar hoy` : g.vistas ? "Sin repasos pendientes" : "Aún no has empezado",
@@ -265,7 +265,7 @@
     return new Uint8Array(await new Response(flujo).arrayBuffer());
   }
   // Preferencias del módulo de ánimo (objetivo diario, sonido): viajan en la copia tal cual.
-  const CLAVE_ANIMO = "testB.animo";
+  const CLAVE_ANIMO = "tcae.animo";
   function leerAnimo() { try { const a = JSON.parse(localStorage.getItem(CLAVE_ANIMO)); return a && typeof a === "object" ? a : null; } catch (e) { return null; } }
   function paquete(datos) { const p = { app: "test-permiso-b", v: 2, exportado: new Date().toISOString(), datos: normalizar(datos) }; const a = leerAnimo(); if (a) p.animo = a; return p; }
   async function exportarCodigo(datos) {

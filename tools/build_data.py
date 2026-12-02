@@ -7,25 +7,19 @@ Por defecto lee preguntas/banco-*.json junto a la web (o ../preguntas/ si no exi
 Solo entra una pregunta si:
   - estado == "verificada"
   - tiene 3 opciones (a, b, c) y "correcta" es una de ellas
-  - fuente.norma, fuente.articulo, fuente.url (BOE o DGT) y fuente.cita no están vacíos
-  - su materia (1-16) se conoce (campo "materia" o tabla TEMA_A_MATERIA)
+  - fuente.norma, fuente.articulo, fuente.url (oficial) y fuente.cita no están vacíos
+  - trae su tema del temario en el campo "materia" (1-30, Anexo I de la Orden SAL/55/2023)
   - su id no está repetido
 Las que no cumplen se listan y NO se publican. Si alguna falla, el script termina con código 1
 (salvo --permitir-descartes), para que nada dudoso llegue a la web sin que nadie lo vea.
 """
 import datetime, glob, json, os, shutil, sys
 
-# Materias del anexo V.B.1 del Reglamento General de Conductores (RD 818/2009).
-# Si una pregunta no trae "materia", se deduce de su "tema" con esta tabla.
-TEMA_A_MATERIA = {
-    "definiciones": 1, "velocidad": 1, "por_donde_circular": 1, "carriles_especiales": 1,
-    "adelantamiento": 1, "prioridad": 1, "senales": 1, "luces": 1, "parada_estacionamiento": 1,
-    "infracciones_sanciones": 1, "maniobras": 1, "alcohol_drogas": 4, "distancias": 5,
-    "vias": 7, "documentacion": 10, "primeros_auxilios": 11, "carga": 12, "vehiculo": 14,
-    "seguridad_pasiva": 15, "conduccion_eficiente": 16,
-}
-NORMAS_VALIDAS = {"CP", "ITV", "LRCSCVM", "LSV", "MANUAL_DGT", "OCURSOS", "RGC", "RGC_CATALOGO", "RGCOND", "RGCond", "RGV"}
-URLS_OFICIALES = ("https://www.boe.es/", "https://www.dgt.es/", "https://sede.dgt.gob.es/")
+# Normas admitidas en fuente.norma y webs oficiales admitidas en fuente.url. Se amplían al entrar los bancos
+# de exámenes oficiales y de legislación.
+NORMAS_VALIDAS = {"CE"}
+URLS_OFICIALES = ("https://www.boe.es/",)
+TEMAS = 30
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
@@ -76,9 +70,9 @@ def main():
                 descartes.append(f"{os.path.basename(f)} {pid}: {fallo}")
                 continue
             ids.add(pid)
-            materia = p.get("materia") or TEMA_A_MATERIA[p["tema"]]
+            materia = p["materia"]
             preguntas.append({
-                "id": pid, "tema": p["tema"], "subtema": p.get("subtema", ""), "materia": materia,
+                "id": pid, "tema": p.get("tema", ""), "subtema": p.get("subtema", ""), "materia": materia,
                 "enunciado": p["enunciado"], "opciones": p["opciones"], "correcta": p["correcta"],
                 "explicacion": p.get("explicacion", ""), "fuente": p["fuente"],
                 "imagen": p.get("imagen"), "verificado_el": p.get("verificado_el", ""),
@@ -129,12 +123,10 @@ def validar(p, ids, web):
     if f["norma"] not in NORMAS_VALIDAS:
         return f"norma desconocida {f['norma']}"
     if not f["url"].startswith(URLS_OFICIALES):
-        return "url de fuente fuera del BOE o la DGT"
+        return "url de fuente fuera de las webs oficiales admitidas"
     m = p.get("materia")
-    if m is not None and not (isinstance(m, int) and 1 <= m <= 16):
-        return "materia fuera de 1-16"
-    if m is None and p.get("tema") not in TEMA_A_MATERIA:
-        return f"tema {p.get('tema')!r} sin materia asignada"
+    if not (isinstance(m, int) and 1 <= m <= TEMAS):
+        return f"materia (número de tema) fuera de 1-{TEMAS}"
     img = p.get("imagen")
     if img is not None and not (isinstance(img, dict) and img.get("src") and img.get("alt")):
         return "imagen sin src o alt"

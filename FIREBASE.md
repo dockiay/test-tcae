@@ -29,9 +29,9 @@ Firestore y lo sincroniza sola entre el móvil y el ordenador. Todo cabe en el p
 ## Puesta en marcha (una sola vez)
 
 1. **Crear el proyecto.** En <https://console.firebase.google.com> → *Crear un proyecto*. Nombre, por
-   ejemplo, `test-permiso-b`. Google Analytics no hace falta. Apunta el **id del proyecto** (aparece
-   debajo del nombre, p. ej. `test-permiso-b` o `test-permiso-b-1a2b3`).
-2. **Registrar la web.** En la portada del proyecto, icono `</>` (*Añadir app web*). Nombre `Test B`;
+   ejemplo, `test-tcae`. Google Analytics no hace falta. Apunta el **id del proyecto** (aparece
+   debajo del nombre, p. ej. `test-tcae` o `test-tcae-1a2b3`).
+2. **Registrar la web.** En la portada del proyecto, icono `</>` (*Añadir app web*). Nombre `Test TCAE`;
    marca *Configurar también Firebase Hosting*. Lo demás que proponga (instalar el SDK o la CLI) se
    puede saltar con *Siguiente*.
 3. **Activar el inicio de sesión con Google.** *Compilación → Authentication → Comenzar → Google →

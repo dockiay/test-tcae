@@ -9,12 +9,18 @@ const P = window.Progreso, BANCO = window.BANCO || { preguntas: [] };
 const DIA = 86400000;
 
 // ---------- Banco: las mismas preguntas que publica la web ----------
-const MATERIAS = ["Normas de tráfico: señales, prioridad y velocidad", "Accidentes: factores y causas", "Atención y actitud con los demás usuarios",
-  "Percepción, reacción, alcohol, drogas y fatiga", "Distancias, frenado y estabilidad", "Estado de la calzada, meteorología y túneles", "La vía: clases y partes",
-  "Usuarios vulnerables e inexpertos", "Riesgos según el vehículo y la visibilidad", "Documentación", "Accidentes: qué hacer y primeros auxilios",
-  "Carga y personas transportadas", "Al abandonar el vehículo", "Elementos mecánicos y averías", "Equipos de seguridad y sistemas para niños", "Medio ambiente y conducción eficiente"];
+const MATERIAS = ["Constitución y Estatuto de Autonomía", "Ley General de Sanidad", "Ordenación Sanitaria de Cantabria",
+  "Estatuto Marco y personal estatutario (I)", "Estatuto Marco y personal estatutario (II)", "Igualdad de mujeres y hombres",
+  "El Servicio Cántabro de Salud", "Prevención de riesgos laborales", "Salud, educación sanitaria y violencia de género",
+  "Salud laboral", "Bioética y autonomía del paciente", "Equipo, comunicación y funciones del TCAE",
+  "Residuos, citostáticos y almacén", "Seguridad clínica", "Higiene hospitalaria y esterilización",
+  "Infecciones, aislamientos y muestras", "Higiene del paciente", "Movilización y traslados",
+  "Úlceras por presión", "Constantes vitales y termoterapia", "Oxigenoterapia y eliminación urinaria",
+  "Eliminación intestinal y ostomías", "Alimentación y nutrición", "Administración de medicación",
+  "Exploraciones y cirugía", "Urgencias, RCP y primeros auxilios", "El anciano",
+  "Salud mental", "Paciente terminal y cuidados paliativos", "Gestante, parto y recién nacido"];
 const URL_OFICIAL = /^https:\/\/(www\.boe\.es|www\.dgt\.es|sede\.dgt\.gob\.es)\//;
-const valida = p => { const f = p && p.fuente; return p && p.id && p.enunciado && p.opciones && ["a", "b", "c"].every(k => p.opciones[k]) && p.opciones[p.correcta] && p.materia >= 1 && p.materia <= 16 && f && f.norma && f.articulo && f.cita && URL_OFICIAL.test(f.url || "") && (!p.imagen || p.imagen.src); };
+const valida = p => { const f = p && p.fuente; return p && p.id && p.enunciado && p.opciones && ["a", "b", "c"].every(k => p.opciones[k]) && p.opciones[p.correcta] && p.materia >= 1 && p.materia <= MATERIAS.length && f && f.norma && f.articulo && f.cita && URL_OFICIAL.test(f.url || "") && (!p.imagen || p.imagen.src); };
 const PREGUNTAS = (BANCO.preguntas || []).filter(valida);
 const POR_ID = new Map(PREGUNTAS.map(p => [p.id, p]));
 const TODAS = PREGUNTAS.map(p => p.id);
@@ -310,19 +316,19 @@ function pintar() {
 
     seccion("contenido", "Contenido", "Lo que más cuesta, en todas las cuentas.",
       h("div", { class: "dos" },
-        h("div", {}, h("h3", {}, "Materias con más error"), materias.length ? h("ol", { class: "tarjeta barras-h" }, materias.map(x => h("li", {},
+        h("div", {}, h("h3", {}, "Temas con más error"), materias.length ? h("ol", { class: "tarjeta barras-h" }, materias.map(x => h("li", {},
           h("span", { class: "bh-nombre" }, h("b", {}, x.m), " ", MATERIAS[x.m - 1]),
           h("span", { class: "bh-barra", role: "img", "aria-label": `${x.error} % de error` }, h("i", { style: `width:${x.error}%` })),
           h("span", { class: "bh-valor" }, `${x.error} %`)))) : h("p", { class: "nota" }, "Sin respuestas todavía.")),
         h("div", {}, h("h3", {}, "Preguntas marcadas como dudosas"), dudosas.length ? h("ul", { class: "tarjeta lista" }, dudosas.slice(0, 12).map(x => h("li", {},
           h("span", { class: "li-titulo" }, x.p.enunciado), h("span", { class: "li-detalle" }, `${x.id} · ${nombreDe(x.c)} · ${fechaCorta(x.d.ms)}${x.d.nota ? ` · «${x.d.nota}»` : ""}`)))) : h("p", { class: "nota" }, "Nadie ha marcado ninguna pregunta como dudosa."))),
       h("h3", {}, "Preguntas más falladas"),
-      masFalladas.length ? tabla(["Pregunta", { t: "Materia", num: true }, { t: "Fallos", num: true }, { t: "Error", num: true }, { t: "Cuentas", num: true }],
+      masFalladas.length ? tabla(["Pregunta", { t: "Tema", num: true }, { t: "Fallos", num: true }, { t: "Error", num: true }, { t: "Cuentas", num: true }],
         masFalladas.map(x => h("tr", {}, h("td", {}, h("span", { class: "td-titulo" }, x.p.enunciado), h("span", { class: "td-detalle" }, x.id)), h("td", { class: "num" }, x.p.materia), h("td", { class: "num" }, x.ko), h("td", { class: "num" }, `${pct(x.ko, x.ok + x.ko)} %`), h("td", { class: "num" }, x.cuentas))))
         : h("p", { class: "nota" }, "Sin fallos todavía.")),
 
     seccion("cuentas", "Cuentas", "Toca una cuenta para ver su detalle.",
-      cs.length ? tabla(["Cuenta", "Alta", "Último estudio", { t: "Racha", num: true }, { t: `Resp. ${n} d`, num: true }, { t: "Acierto", num: true }, { t: "Aptos (5 últ.)", num: true }, { t: "Preparación", num: true }, "Materia más floja", "Examen"],
+      cs.length ? tabla(["Cuenta", "Alta", "Último estudio", { t: "Racha", num: true }, { t: `Resp. ${n} d`, num: true }, { t: "Acierto", num: true }, { t: "Aptos (5 últ.)", num: true }, { t: "Preparación", num: true }, "Tema más flojo", "Examen"],
         act.map(({ c, s, s0 }) => [h("tr", { class: "fila-cuenta" + (abierta === c.uid ? " abierta" : ""), tabindex: "0", "aria-expanded": String(abierta === c.uid),
           onclick: () => { abierta = abierta === c.uid ? null : c.uid; pintar(); }, onkeydown: e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); abierta = abierta === c.uid ? null : c.uid; pintar(); } } },
           h("td", {}, h("span", { class: "td-titulo" }, nombreDe(c), c.prep.lista ? h("span", { class: "sello" }, "Lista") : null), h("span", { class: "td-detalle" }, c.correo || "sin ficha todavía")),
@@ -356,12 +362,12 @@ function detalle(c) {
       h("div", {}, h("h3", {}, "Criterios para estar lista"), h("ul", { class: "tarjeta lista" }, c.prep.criterios.map(k => h("li", { class: k.cumple ? "ok" : "" },
         h("span", { class: "li-titulo" }, k.cumple ? "✓ " : "○ ", k.texto), h("span", { class: "li-detalle" }, k.detalle)))))),
     h("div", { class: "dos" },
-      h("div", {}, h("h3", {}, "Dominio por materia"), h("ol", { class: "tarjeta barras-h" }, Object.entries(c.mats).filter(([, x]) => x.total).map(([m, x]) => {
+      h("div", {}, h("h3", {}, "Dominio por tema"), h("ol", { class: "tarjeta barras-h" }, Object.entries(c.mats).filter(([, x]) => x.total).map(([m, x]) => {
         const v = Math.floor(x.dominio * 100), flojo = x.vistas && x.dominio < 0.6;
         return h("li", { class: flojo ? "flojo" : "" }, h("span", { class: "bh-nombre" }, h("b", {}, m), " ", MATERIAS[m - 1]),
           h("span", { class: "bh-barra", role: "img", "aria-label": `${v} % dominado` }, h("i", { style: `width:${v}%` })),
           h("span", { class: "bh-valor" }, `${v} %`, flojo ? h("span", { class: "oculto" }, ", por debajo del 60 %") : null));
-      })), h("p", { class: "nota" }, "En rojo, las materias empezadas por debajo del 60 % (el mínimo de la web).")),
+      })), h("p", { class: "nota" }, "En rojo, los temas empezados por debajo del 60 % (el mínimo de la web).")),
       h("div", {},
         h("h3", {}, "Últimos simulacros"),
         c.examenes.length ? h("ul", { class: "tarjeta lista" }, c.examenes.slice(-8).reverse().map(r => h("li", { class: r.apto ? "ok" : "ko" },

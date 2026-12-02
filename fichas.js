@@ -8,7 +8,7 @@
   "use strict";
   const N = window.Nube, A = window.App;
   if (!N || !A) return;
-  const CLAVE = "testB.ficha"; // "<uid>|<día>" de la última ficha guardada en este dispositivo
+  const CLAVE = "tcae.ficha"; // "<uid>|<día>" de la última ficha guardada en este dispositivo
   const leer = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
   const escribir = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* sin almacenamiento */ } };
   const hoy = () => { const d = new Date(); return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`; };
