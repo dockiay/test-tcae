@@ -1,0 +1,2451 @@
+{
+ "version": 1,
+ "tema": 19,
+ "titulo": "Atención y cuidados del paciente con úlceras por presión",
+ "temario": "Tema 19. Atención y cuidados del paciente con úlceras por presión: Concepto, factores de riesgo. Proceso de formación. Localización. Etiología. Medidas de prevención. Cuidados de la piel. Movilización y cambios posturales.",
+ "normas": {},
+ "comprobado_el": "2026-12-02",
+ "tono": "Socrático y pedagógico: tú, frases cortas, sin elogios de relleno. Cada paso pregunta en vez de afirmar; si se falla, da una pista que es otra pregunta y deja intentarlo otra vez; al cerrar, explica el porqué. Reconoce que el error es razonable antes de corregirlo.",
+ "subdestrezas": [
+  {
+   "id": "t19-formacion",
+   "nombre": "Concepto, proceso de formación y localización",
+   "objetivo": "Definir la lesión por presión, explicar cómo la presión mantenida produce isquemia y necrosis, qué capas puede afectar y en qué zonas aparece según la postura.",
+   "articulos": [
+    "Temario: concepto",
+    "Temario: proceso de formación",
+    "Temario: localización"
+   ]
+  },
+  {
+   "id": "t19-escalas",
+   "nombre": "Valoración del riesgo: escalas de Norton y Braden",
+   "objetivo": "Saber qué valoran Norton y Braden, con qué apartados, en qué sentido puntúan (menos puntos, más riesgo), su punto de corte y cuándo se repiten.",
+   "articulos": [
+    "Temario: factores de riesgo",
+    "Escalas de Norton, Braden y EMINA"
+   ]
+  },
+  {
+   "id": "t19-factores",
+   "nombre": "Etiología y factores de riesgo",
+   "objetivo": "Distinguir presión, fricción y cizalla, separar factores intrínsecos de extrínsecos y reconocer situaciones de riesgo fuera de la cama.",
+   "articulos": [
+    "Temario: etiología",
+    "Temario: factores de riesgo"
+   ]
+  },
+  {
+   "id": "t19-piel",
+   "nombre": "La piel: capas y lesiones elementales",
+   "objetivo": "Ordenar las capas de la piel en los dos sentidos y reconocer las lesiones elementales que pregunta el tribunal (mácula, pápula, nódulo, habón, vesícula, telangiectasia).",
+   "articulos": [
+    "Temario: cuidados de la piel"
+   ]
+  },
+  {
+   "id": "t19-lecho",
+   "nombre": "Cuidados de la lesión: limpieza y desbridamiento",
+   "objetivo": "Reconocer esfacelos y escara, conocer los tipos de desbridamiento (quirúrgico, enzimático, autolítico, mecánico) y los principios de la cura en ambiente húmedo.",
+   "articulos": [
+    "Atención y cuidados del paciente con úlceras por presión"
+   ]
+  },
+  {
+   "id": "t19-categorias",
+   "nombre": "Clasificación por categorías",
+   "objetivo": "Asignar categoría I a IV según la profundidad, distinguir el eritema que blanquea del que no, y reconocer la lesión de tejido profundo y la no estadiable.",
+   "articulos": [
+    "Clasificación GNEAUPP / NPIAP-EPUAP"
+   ]
+  },
+  {
+   "id": "t19-prevencion",
+   "nombre": "Medidas de prevención y cuidados de la piel",
+   "objetivo": "Aplicar los cuidados de la piel de riesgo (higiene, hidratación, ácidos grasos hiperoxigenados, control de la humedad), usar bien apósitos y superficies especiales y evitar las prácticas desaconsejadas.",
+   "articulos": [
+    "Temario: medidas de prevención",
+    "Temario: cuidados de la piel"
+   ]
+  },
+  {
+   "id": "t19-posturales",
+   "nombre": "Movilización y cambios posturales",
+   "objetivo": "Planificar los cambios posturales (frecuencia, lateral a 30º, cabecero bajo, talones libres) y movilizar sin arrastrar.",
+   "articulos": [
+    "Temario: movilización y cambios posturales"
+   ]
+  }
+ ],
+ "diagnostico": [
+  "t19-p001",
+  "t19-p007",
+  "t19-p012",
+  "t19-p015",
+  "t19-p021",
+  "t19-p024",
+  "t19-p026"
+ ],
+ "ideas": [
+  {
+   "id": "t19-capas-orden-inverso",
+   "subdestreza": "t19-piel",
+   "creencia": "Cuando piden las capas de la piel, la lista empieza siempre por la epidermis, aunque el enunciado pida de interna a externa.",
+   "por_que_tienta": "Las capas se aprenden de fuera adentro y esa lista sale sola. Si se lee deprisa, no se ve que el enunciado pide el sentido contrario.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué capa de la piel está en contacto con el exterior?",
+     "opciones": [
+      "Epidermis",
+      "Dermis",
+      "Hipodermis"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué significa el prefijo epi-: «encima» o «debajo»?",
+     "tras": "Epi- significa «encima»: la epidermis es la capa más externa.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Y qué capa queda más cerca del músculo?",
+     "opciones": [
+      "Hipodermis",
+      "Epidermis",
+      "Dermis"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué significa hipo-, como en «hipotensión»?",
+     "tras": "Hipo- significa «debajo»: la hipodermis, rica en grasa, es la capa más profunda.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+     }
+    },
+    {
+     "tipo": "ordenar",
+     "pregunta": "Ordena las capas de la más interna a la más externa.",
+     "elementos": [
+      "Hipodermis",
+      "Dermis",
+      "Epidermis"
+     ],
+     "pista": "Empieza por la capa que toca el músculo y termina en la que ves.",
+     "tras": "De dentro afuera: hipodermis, dermis y epidermis. Antes de contestar, mira en qué sentido piden el orden.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La piel tiene tres capas: epidermis (la externa), dermis (la intermedia) e hipodermis o tejido celular subcutáneo (la interna). De interna a externa el orden se invierte: hipodermis, dermis y epidermis.",
+    "truco": "Epi = encima, hipo = debajo, dermis en medio. Y subraya «de interna a externa».",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-capas-mezcla",
+   "subdestreza": "t19-piel",
+   "creencia": "La dermis es la capa más profunda de la piel.",
+   "por_que_tienta": "«Dermis» suena a la piel de verdad, la base de todo, y la hipodermis se olvida porque parece solo grasa.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "La dermis está {} la epidermis y la hipodermis.",
+     "opciones": [
+      "entre",
+      "debajo de",
+      "encima de"
+     ],
+     "correcta": 0,
+     "pista": "De las tres palabras, ¿cuál no lleva prefijo de posición?",
+     "tras": "La dermis no lleva prefijo porque es la capa central: queda entre las otras dos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué capa está formada sobre todo por tejido graso?",
+     "opciones": [
+      "Hipodermis",
+      "Dermis",
+      "Epidermis"
+     ],
+     "correcta": 0,
+     "pista": "La grasa que amortigua los golpes, ¿está en la superficie o en lo más hondo de la piel?",
+     "tras": "La hipodermis es tejido adiposo: la capa más profunda, la que amortigua sobre los huesos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La dermis es la capa intermedia: tejido conjuntivo con vasos, nervios, folículos y glándulas. Por debajo está la hipodermis, con la grasa, y por encima la epidermis, que no tiene vasos.",
+    "truco": "La dermis, en medio: ni epi (encima) ni hipo (debajo).",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-hipodermis-no-es-piel",
+   "subdestreza": "t19-piel",
+   "creencia": "La hipodermis no forma parte de la piel: la piel son solo epidermis y dermis.",
+   "por_que_tienta": "Algunos textos de anatomía describen la piel como epidermis más dermis y tratan el tejido subcutáneo aparte, así que la duda es razonable.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué otro nombre recibe la hipodermis?",
+     "opciones": [
+      "Tejido celular subcutáneo",
+      "Tejido muscular",
+      "Dermis profunda"
+     ],
+     "correcta": 0,
+     "pista": "«Sub-cutáneo»: ¿debajo de qué?",
+     "tras": "Hipodermis y tejido celular subcutáneo son lo mismo: la capa de grasa bajo la dermis.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "En los manuales de TCAE la piel se describe con tres capas: epidermis, dermis e hipodermis.",
+     "correcta": true,
+     "pista": "¿Cuántas capas da por hechas la pregunta oficial que pide ordenarlas «de interna a externa»?",
+     "tras": "En los manuales de TCAE y en el examen, la piel tiene tres capas y la hipodermis es la tercera.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Para el examen, la piel tiene tres capas: epidermis, dermis e hipodermis (tejido celular subcutáneo). Aunque algún libro de anatomía deje la hipodermis aparte, el tribunal la cuenta como capa de la piel.",
+    "truco": "Tres capas, tres prefijos: epi, (nada), hipo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-lesion-por-su-color",
+   "subdestreza": "t19-piel",
+   "creencia": "Una araña vascular es una mancha roja o morada, así que se llama mácula.",
+   "por_que_tienta": "Se ve como algo de color sin relieve, y eso es justo lo que define a una mácula.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué se ve en una araña vascular?",
+     "opciones": [
+      "Pequeños vasos dilatados que salen de un punto",
+      "Una mancha de color uniforme",
+      "Un bulto que pica"
+     ],
+     "correcta": 0,
+     "pista": "¿Por qué se le llama «araña»: por el color o por la forma?",
+     "tras": "Se ven vasos finos dilatados, como patas de araña. Lo que la define es el vaso, no el color.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "La dilatación permanente de vasos pequeños y superficiales se llama {}.",
+     "opciones": [
+      "telangiectasia",
+      "mácula",
+      "roncha"
+     ],
+     "correcta": 0,
+     "pista": "¿Cuál de las tres palabras contiene «angi-», vaso?",
+     "tras": "Tel-angi-ectasia: dilatación (ectasia) de los vasos (angi-) más finos. La araña vascular es una telangiectasia.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La araña vascular es una telangiectasia: la dilatación de vasos pequeños de la piel, que se ven a simple vista. La mácula es un cambio de color plano, sin relieve, que no se define por los vasos.",
+    "truco": "Araña = vasos = telangiectasia.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-elevadas-iguales",
+   "subdestreza": "t19-piel",
+   "creencia": "Pápula, nódulo, habón y vesícula son la misma lesión elevada con distinto tamaño.",
+   "por_que_tienta": "Todas sobresalen de la piel y en una foto se parecen; lo que las separa no se ve a primera vista.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuál de estas lesiones elevadas contiene líquido?",
+     "opciones": [
+      "Vesícula",
+      "Pápula",
+      "Nódulo"
+     ],
+     "correcta": 0,
+     "pista": "¿Cuál se parece a «vejiga», una bolsa con algo dentro?",
+     "tras": "La vesícula es una pequeña bolsa de líquido claro. Pápula y nódulo son sólidos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué lesión elevada se debe a edema de la dermis, pica y desaparece en horas?",
+     "opciones": [
+      "Habón o roncha",
+      "Nódulo",
+      "Pápula"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en una picadura de mosquito o en una urticaria. ¿Cómo se llama ese bulto?",
+     "tras": "El habón o roncha es edema de la dermis: firme, rodeado de rojez, con picor y pasajero.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La pápula es una elevación pequeña y sólida, sin líquido y sin edema.",
+     "correcta": true,
+     "pista": "¿Qué le falta a la pápula que sí tienen la vesícula y el habón?",
+     "tras": "La pápula es sólida y pequeña; el nódulo también es sólido, pero más grande y profundo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Las lesiones elevadas se distinguen por lo que tienen dentro: la vesícula, líquido; el habón o roncha, edema (firme, rodeado de edema, con picor y fugaz); la pápula y el nódulo, tejido sólido (el nódulo, más profundo y grande).",
+    "truco": "Líquido: vesícula. Edema que pica: habón. Sólido pequeño: pápula. Sólido profundo: nódulo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-isquemia-es-la-lesion",
+   "subdestreza": "t19-formacion",
+   "creencia": "La isquemia es el daño final: la necrosis, la úlcera o los esfacelos.",
+   "por_que_tienta": "Isquemia, necrosis y úlcera aparecen siempre juntas al hablar de UPP, y la palabra suena a tejido muerto.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué le falta a un tejido isquémico?",
+     "opciones": [
+      "Riego sanguíneo",
+      "Epidermis",
+      "Grasa"
+     ],
+     "correcta": 0,
+     "pista": "«-emia» habla de la sangre. ¿Qué le pasa a la sangre en esa zona?",
+     "tras": "Isquemia es la detención o disminución del riego sanguíneo en un tejido.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    },
+    {
+     "tipo": "ordenar",
+     "pregunta": "Ordena lo que ocurre cuando la presión no se alivia.",
+     "elementos": [
+      "Presión mantenida",
+      "Isquemia",
+      "Necrosis",
+      "Úlcera"
+     ],
+     "pista": "Para que las células mueran, ¿qué tiene que faltarles antes?",
+     "tras": "La isquemia es la causa; la necrosis y la úlcera son la consecuencia si no se alivia la presión.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La isquemia es la falta o disminución de riego sanguíneo en un tejido. Si se mantiene, el tejido se queda sin oxígeno y muere (necrosis), y así se forma la úlcera. Isquemia es el paso, no el resultado.",
+    "truco": "Isquemia = sin sangre. Necrosis = muerto. Primero una, luego la otra.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-escara-eritema",
+   "subdestreza": "t19-formacion",
+   "creencia": "Escara y eritema son lo mismo: la zona roja de la úlcera.",
+   "por_que_tienta": "Las dos palabras salen siempre en el tema y las dos son señales en la piel del paciente encamado.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿De qué color suele ser una escara?",
+     "opciones": [
+      "Negra o marrón oscura",
+      "Roja que palidece al presionar",
+      "Rosada y brillante"
+     ],
+     "correcta": 0,
+     "pista": "Si el tejido está muerto, ¿le sigue llegando sangre que lo tiña de rojo?",
+     "tras": "La escara es tejido necrótico seco: negra o marrón, dura y adherida.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "El eritema es un enrojecimiento de la piel y no supone que haya tejido muerto.",
+     "correcta": true,
+     "pista": "¿Qué significa «erythros» en griego: rojo o negro?",
+     "tras": "Eritema es enrojecimiento. Puede ser el primer aviso de presión, pero aún no es necrosis.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Eritema es enrojecimiento de la piel, con el tejido vivo. Escara es necrosis: tejido muerto, negro o marrón, por compresión entre una prominencia ósea y una superficie dura.",
+    "truco": "Eritema, rojo y vivo. Escara, negra y muerta.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-escara-otra-lesion",
+   "subdestreza": "t19-formacion",
+   "creencia": "Escara, eccema y edema son nombres parecidos de la misma lesión de la piel.",
+   "por_que_tienta": "Suenan casi igual y los tres aparecen en pacientes encamados.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué es el edema?",
+     "opciones": [
+      "Acumulación de líquido en los tejidos",
+      "Tejido muerto",
+      "Inflamación de la piel con picor"
+     ],
+     "correcta": 0,
+     "pista": "Cuando se hinchan los tobillos y el dedo deja huella, ¿qué se ha acumulado?",
+     "tras": "Edema es acumulación de líquido en el espacio entre células. No hay necrosis.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Y el eccema?",
+     "opciones": [
+      "Una inflamación de la piel con picor, rojez y descamación",
+      "Tejido necrótico",
+      "Una dilatación de vasos"
+     ],
+     "correcta": 0,
+     "pista": "¿Es una enfermedad de la piel que pica o una herida profunda?",
+     "tras": "El eccema es una dermatitis: inflamación superficial con picor. Tampoco es tejido muerto.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "La necrosis de la piel por compresión entre un hueso y una superficie dura se llama {}.",
+     "opciones": [
+      "escara",
+      "eccema",
+      "edema"
+     ],
+     "correcta": 0,
+     "pista": "De las tres, ¿cuál es la única que habla de tejido muerto?",
+     "tras": "Escara: placa de tejido necrótico. Edema es líquido; eccema, inflamación.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Escara es necrosis por presión. Edema es acumulación de líquido en los tejidos. Eccema es una inflamación de la piel con picor y descamación. Se parecen al oído, no en lo que son.",
+    "truco": "Escara = muerte del tejido. Edema = agua. Eccema = picor.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-upp-solo-superficial",
+   "subdestreza": "t19-formacion",
+   "creencia": "La UPP es una herida de la superficie de la piel: si la piel se ve bien, no hay daño.",
+   "por_que_tienta": "Lo primero que se ve es la piel, así que parece que el daño va de fuera adentro.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El músculo tolera peor la falta de riego que la piel.",
+     "correcta": true,
+     "pista": "¿Qué tejido gasta más oxígeno: la piel o el músculo?",
+     "tras": "El músculo consume más oxígeno y sufre antes. El daño puede empezar junto al hueso, con la piel aún sana.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Hasta dónde puede llegar una UPP?",
+     "opciones": [
+      "Desde la epidermis hasta el hueso",
+      "Solo a la epidermis",
+      "Solo a la epidermis y la dermis"
+     ],
+     "correcta": 0,
+     "pista": "En la categoría más grave, ¿qué tejidos quedan a la vista?",
+     "tras": "Una UPP puede afectar a epidermis, dermis, tejido subcutáneo, músculo y hueso.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Una lesión causada solo por humedad (incontinencia, sudor), sin presión, no es una lesión por presión.",
+     "correcta": true,
+     "pista": "¿Dónde empieza el daño por humedad: en la superficie o junto al hueso?",
+     "tras": "Las lesiones por humedad empiezan en la superficie; las de presión, junto a la prominencia ósea. Se tratan distinto.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La presión aplasta los tejidos entre el hueso y la superficie de apoyo. El daño puede empezar en profundidad, donde los tejidos toleran peor la isquemia, y llegar desde la epidermis hasta el hueso.",
+    "truco": "La UPP crece de dentro afuera: el hueso aprieta desde abajo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-presion-tiempo",
+   "subdestreza": "t19-formacion",
+   "creencia": "Solo una presión muy fuerte produce úlceras; una presión suave no hace daño por mucho que dure.",
+   "por_que_tienta": "Una úlcera parece algo que exige mucha fuerza, y el peso del cuerpo sobre un colchón no parece tanto.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué dos cosas deciden si una presión llega a lesionar?",
+     "opciones": [
+      "Su intensidad y el tiempo que dura",
+      "Solo su intensidad",
+      "Solo el tipo de colchón"
+     ],
+     "correcta": 0,
+     "pista": "Sentado en una silla dura, ¿molesta al minuto o tras un buen rato?",
+     "tras": "Intensidad y tiempo: cuanto más intensa, menos tiempo hace falta, y al revés.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Una presión que supera la de los capilares, si se mantiene, corta el riego aunque no sea fuerte.",
+     "correcta": true,
+     "pista": "Para cerrar un capilar, ¿hace falta mucha presión o poca?",
+     "tras": "Los capilares se cierran con presiones bajas (los manuales dan unos 32 mmHg). Basta el peso del cuerpo si no se alivia.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La lesión depende de la intensidad de la presión y de su duración. Una presión baja pero mantenida cierra los capilares y produce isquemia igual que una alta durante poco tiempo. Por eso importan tanto los cambios posturales.",
+    "truco": "Poca presión + mucho tiempo = úlcera.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-loc-muneca",
+   "subdestreza": "t19-formacion",
+   "creencia": "Las muñecas son una localización típica de las UPP.",
+   "por_que_tienta": "Tienen huesos marcados bajo la piel, como las demás prominencias de riesgo.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Tumbado en la cama, la muñeca soporta el peso del cuerpo.",
+     "correcta": false,
+     "pista": "Túmbate: ¿qué partes del cuerpo aprietan el colchón?",
+     "tras": "La muñeca apenas carga peso. Las UPP salen donde el cuerpo apoya sobre un hueso.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuál de estas zonas carga peso en decúbito supino?",
+     "opciones": [
+      "Escápulas",
+      "Muñecas",
+      "Dorso de la mano"
+     ],
+     "correcta": 0,
+     "pista": "Boca arriba, ¿qué hueso de la espalda toca la cama?",
+     "tras": "En supino apoyan el occipital, las escápulas, los codos, el sacro y los talones.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Las localizaciones más frecuentes de las UPP son el sacro y los {}.",
+     "opciones": [
+      "talones",
+      "dedos de la mano",
+      "codos"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué parte del pie aprieta el colchón cuando estás boca arriba?",
+     "tras": "Sacro y talones son las localizaciones más frecuentes; las escápulas también son zona típica en supino.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Las UPP aparecen sobre prominencias óseas que cargan peso: en supino, occipital, escápulas, codos, sacro y talones. Sacro y talones son las más frecuentes. La muñeca no soporta peso en la cama.",
+    "truco": "Donde apoya el peso sobre un hueso. Muñecas, no.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-loc-segun-posicion",
+   "subdestreza": "t19-formacion",
+   "creencia": "Las zonas de riesgo son siempre las mismas, sea cual sea la postura.",
+   "por_que_tienta": "Sacro y talones se repiten tanto que parecen las zonas de riesgo de cualquier posición.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "De lado, ¿qué prominencia de la cadera apoya en la cama?",
+     "opciones": [
+      "Trocánter mayor",
+      "Sacro",
+      "Isquion"
+     ],
+     "correcta": 0,
+     "pista": "Ponte de lado: ¿qué hueso de la cadera notas contra el colchón?",
+     "tras": "En decúbito lateral cargan el trocánter, la oreja, el hombro, las rodillas y los maléolos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Sentado en un sillón, ¿sobre qué huesos apoya el peso?",
+     "opciones": [
+      "Isquiones",
+      "Trocánteres",
+      "Occipital"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué huesos de la pelvis notas en una silla dura?",
+     "tras": "En sedestación el peso carga sobre los isquiones (y sacro, escápulas y pies).",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Boca abajo, ¿cuál es zona de riesgo?",
+     "opciones": [
+      "Rodillas y dedos de los pies",
+      "Sacro",
+      "Talones"
+     ],
+     "correcta": 0,
+     "pista": "En prono, ¿qué mira hacia el colchón: la espalda o la parte delantera del cuerpo?",
+     "tras": "En prono cargan frente, pómulos, mamas o genitales, crestas ilíacas, rodillas y dedos de los pies.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Cada postura tiene sus zonas: supino (occipital, escápulas, codos, sacro, talones), lateral (oreja, hombro, trocánter, rodillas, maléolos), prono (frente, pómulos, mamas, genitales, rodillas, dedos de los pies) y sentado (isquiones, sacro, escápulas, pies).",
+    "truco": "Pregúntate qué hueso toca la superficie en esa postura.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-intrinseco-extrinseco",
+   "subdestreza": "t19-factores",
+   "creencia": "Presión, humedad y fricción son factores intrínsecos, porque actúan sobre la piel del paciente.",
+   "por_que_tienta": "Le pasan al paciente, en su propio cuerpo, y por eso parecen factores suyos.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿De dónde viene un factor extrínseco?",
+     "opciones": [
+      "De fuera del paciente: el entorno y los cuidados",
+      "De su propio organismo"
+     ],
+     "correcta": 0,
+     "pista": "Extr- es «fuera», intr- es «dentro». ¿Qué prefijo lleva?",
+     "tras": "Extrínseco: viene de fuera (colchón, sábanas, humedad, cuidados). Intrínseco: del propio paciente.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuál de estos factores nace del propio organismo?",
+     "opciones": [
+      "La desnutrición",
+      "La presión del colchón",
+      "Las arrugas de la sábana"
+     ],
+     "correcta": 0,
+     "pista": "¿Cuál seguiría ahí aunque cambiaras el colchón y las sábanas?",
+     "tras": "La desnutrición es del paciente: intrínseca. Colchón y sábanas son del entorno.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Presión, fricción, cizalla y humedad son factores {}.",
+     "opciones": [
+      "extrínsecos",
+      "intrínsecos"
+     ],
+     "correcta": 0,
+     "pista": "¿Se pueden quitar cambiando algo de fuera del paciente?",
+     "tras": "Son extrínsecos: actúan desde fuera. Edad, nutrición, movilidad o sensibilidad son intrínsecos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Factores intrínsecos: los del propio paciente (edad, desnutrición, deshidratación, inmovilidad, alteración de la sensibilidad o de la conciencia, problemas circulatorios). Extrínsecos: los de fuera (presión, fricción, cizalla, humedad, superficie, arrugas, dispositivos).",
+    "truco": "Intrínseco: está dentro del paciente. Extrínseco: se lo hacemos o se lo pone el entorno.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-grasa-causa",
+   "subdestreza": "t19-factores",
+   "creencia": "La grasa acumulada en una zona favorece que salga una úlcera.",
+   "por_que_tienta": "La obesidad aparece como factor de riesgo y se piensa que es la grasa en sí la que daña.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "La grasa de la hipodermis amortigua la presión sobre el hueso.",
+     "correcta": true,
+     "pista": "¿Dónde salen más UPP: en la nalga carnosa o en el sacro, donde el hueso está justo bajo la piel?",
+     "tras": "La hipodermis amortigua. Por eso en personas muy delgadas las prominencias quedan más expuestas.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué es lo que daña el tejido en una UPP?",
+     "opciones": [
+      "La falta de riego por la compresión",
+      "La grasa acumulada",
+      "El calor del colchón"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué paso del proceso de formación lleva a la necrosis?",
+     "tras": "La compresión corta el aporte de sangre: el problema es la isquemia, no la grasa.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Lo que produce la úlcera es el aporte insuficiente de sangre por la compresión. La grasa amortigua; la delgadez extrema deja el hueso más expuesto. La obesidad cuenta como riesgo por la inmovilidad, los pliegues y la humedad, no porque la grasa forme la úlcera.",
+    "truco": "La grasa amortigua; lo que mata el tejido es la falta de sangre.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-circulacion-fluida",
+   "subdestreza": "t19-factores",
+   "creencia": "Una circulación más rápida o fluida predispone a las UPP.",
+   "por_que_tienta": "Se mezcla la idea de que «algo pasa con la circulación» y no se para a pensar en qué sentido.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué le pasa a la sangre en una zona comprimida?",
+     "opciones": [
+      "Le cuesta llegar o deja de llegar",
+      "Llega más deprisa",
+      "No cambia"
+     ],
+     "correcta": 0,
+     "pista": "Si aprietas una manguera, ¿pasa más agua o menos?",
+     "tras": "La compresión cierra los capilares: la sangre deja de llegar bien.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Lo que mejora el riego de los tejidos protege frente a las UPP.",
+     "correcta": true,
+     "pista": "Si el problema es que falta sangre, ¿una buena circulación lo empeora o lo evita?",
+     "tras": "Buena circulación, tejido bien oxigenado. Lo que predispone es el aporte insuficiente de sangre.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El factor clave es el aporte insuficiente de sangre a los tejidos. Una circulación fluida protege; las alteraciones circulatorias (hipotensión, vasculopatías, shock) aumentan el riesgo.",
+    "truco": "Riesgo = poca sangre, no sangre que corre.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-cizalla-por-postura",
+   "subdestreza": "t19-factores",
+   "creencia": "El cizallamiento depende de estar boca arriba o boca abajo.",
+   "por_que_tienta": "Se asocia a estar acostado, y la postura parece lo que cambia la fuerza sobre la piel.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "Con el cabecero elevado, el paciente resbala hacia los pies. ¿Qué le pasa a la piel del sacro?",
+     "opciones": [
+      "Se queda pegada a la sábana mientras el esqueleto baja",
+      "Se seca",
+      "Nada si no hay roce visible"
+     ],
+     "correcta": 0,
+     "pista": "La piel roza la sábana y no se mueve, pero el cuerpo sí resbala. ¿Qué se estira entre los dos?",
+     "tras": "La piel queda fija y los planos profundos se deslizan: eso es la cizalla, y estira y rompe los vasos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Para reducir la cizalla, salvo indicación, el cabecero no debe subir de {}.",
+     "opciones": [
+      "30º",
+      "60º",
+      "90º"
+     ],
+     "correcta": 0,
+     "pista": "¿Con qué ángulo empieza el cuerpo a resbalar hacia abajo: con poco o con mucho?",
+     "tras": "Con más de 30º el cuerpo tiende a resbalar y aumenta la cizalla. El problema es elevar y deslizar, no la postura en sí.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La cizalla aumenta cuando el torso está elevado y el cuerpo se desliza hacia abajo: la piel queda sujeta a la sábana mientras el esqueleto baja. Por eso se mantiene el cabecero lo más bajo posible (no más de 30º si no hay indicación).",
+    "truco": "Cabecero alto + resbalar = cizalla.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-cizalla-es-friccion",
+   "subdestreza": "t19-factores",
+   "creencia": "Cizalla y fricción son lo mismo: el roce de la piel con la sábana.",
+   "por_que_tienta": "Las dos aparecen juntas, las dos tienen que ver con moverse sobre la cama y en la Braden van en el mismo apartado.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "En la fricción, ¿qué se mueve?",
+     "opciones": [
+      "La piel, que roza contra la superficie",
+      "Los planos profundos, con la piel quieta"
+     ],
+     "correcta": 0,
+     "pista": "Arrastrar el talón sobre la sábana: ¿qué se frota?",
+     "tras": "La fricción es el roce de la piel contra la superficie: daña sobre todo la capa externa.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Y en la cizalla?",
+     "opciones": [
+      "Los planos profundos se desplazan mientras la piel queda fija",
+      "Solo se frota la capa externa"
+     ],
+     "correcta": 0,
+     "pista": "Cuando el paciente resbala sentado en la cama, ¿se mueve la piel del sacro o se queda pegada?",
+     "tras": "En la cizalla la piel no se mueve y los tejidos de debajo sí. Se tuercen y rompen los vasos profundos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La cizalla daña sobre todo los vasos de los tejidos profundos, más que la superficie.",
+     "correcta": true,
+     "pista": "Si la piel queda fija, ¿dónde está el desgarro: arriba o abajo?",
+     "tras": "Por eso la cizalla es tan dañina: actúa en profundidad. La sequedad de la piel influye más en la fricción.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Fricción: la piel roza contra una superficie (daño superficial, por ejemplo al arrastrar). Cizalla: la piel queda fija y los planos profundos se deslizan (daño en profundidad, típico al resbalar con el cabecero alto). Son fuerzas distintas.",
+    "truco": "Fricción, la piel se mueve. Cizalla, la piel se queda y se mueve lo de dentro.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-solo-encamados",
+   "subdestreza": "t19-factores",
+   "creencia": "Solo se forman UPP en pacientes encamados.",
+   "por_que_tienta": "La imagen típica de la úlcera es la del paciente que no se levanta de la cama.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "Sentado en un sillón, ¿sobre qué apoya el peso del cuerpo?",
+     "opciones": [
+      "Los isquiones",
+      "Nada: sentado no hay presión",
+      "Las escápulas, solo"
+     ],
+     "correcta": 0,
+     "pista": "En una silla dura, ¿qué huesos notas tras un rato?",
+     "tras": "Sentado, el peso carga sobre una superficie pequeña (los isquiones): la presión es alta.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Una sonda, una mascarilla o unas gafas nasales pueden producir lesiones por presión.",
+     "correcta": true,
+     "pista": "¿Has visto marcas en la nariz o las orejas tras llevar mucho tiempo una mascarilla?",
+     "tras": "Son lesiones relacionadas con dispositivos clínicos: nariz, orejas, labios, zonas de sondas y férulas.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Hay riesgo de UPP en cualquier persona que soporte presión mantenida: encamados, pacientes en silla o sillón (isquiones, sacro) y zonas que apoyan dispositivos clínicos (sondas, mascarillas, gafas nasales, férulas).",
+    "truco": "Donde hay presión mantenida, hay riesgo: cama, sillón o dispositivo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-braden-por-items",
+   "subdestreza": "t19-escalas",
+   "creencia": "La escala de Braden mide la nutrición, el estado de la piel o la humedad.",
+   "por_que_tienta": "Tiene apartados de nutrición, humedad o actividad, y se confunde lo que mira cada apartado con lo que mide la escala entera.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Para qué se suman los apartados de la escala de Braden?",
+     "opciones": [
+      "Para estimar el riesgo de desarrollar UPP",
+      "Para diagnosticar desnutrición",
+      "Para describir una úlcera que ya existe"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué tienen en común la humedad, la movilidad y la nutrición en un encamado?",
+     "tras": "Cada apartado es un factor de riesgo de UPP; la suma da el riesgo de llegar a tenerla.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La nutrición es un apartado de la Braden, pero el resultado de la escala no es una valoración nutricional.",
+     "correcta": true,
+     "pista": "Si sumas seis apartados distintos, ¿el total habla de uno de ellos o de lo que tienen en común?",
+     "tras": "La Braden valora el riesgo de UPP. Para valorar la nutrición hay otras herramientas.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La escala de Braden valora el riesgo de desarrollar úlceras por presión. Tiene seis apartados (percepción sensorial, exposición a la humedad, actividad, movilidad, nutrición, y roce y peligro de lesiones), pero el resultado es uno: el riesgo de UPP.",
+    "truco": "Braden y Norton, riesgo de UPP. Los apartados son los ingredientes, no el plato.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-escala-confundida",
+   "subdestreza": "t19-escalas",
+   "creencia": "Braden y Norton valoran otra cosa, como el riesgo de caídas o el nivel de conciencia.",
+   "por_que_tienta": "En planta se usan muchas escalas con nombre propio y es fácil cruzarlas.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué valora la escala de Downton?",
+     "opciones": [
+      "El riesgo de caídas",
+      "El riesgo de UPP",
+      "El nivel de conciencia"
+     ],
+     "correcta": 0,
+     "pista": "¿Cuál de estas escalas lleva en cuenta las caídas previas y los fármacos?",
+     "tras": "Downton: caídas. Glasgow: nivel de conciencia. Barthel: actividades básicas de la vida diaria.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Norton, Braden y EMINA tienen en común que valoran:",
+     "opciones": [
+      "El riesgo de UPP",
+      "El riesgo de caídas",
+      "El nivel de conciencia"
+     ],
+     "correcta": 0,
+     "pista": "¿Las tres incluyen movilidad e incontinencia o humedad? ¿Para qué riesgo cuentan esas dos cosas?",
+     "tras": "Las tres son escalas de valoración del riesgo de UPP.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Escalas de riesgo de UPP: Norton, Braden y EMINA. Otras escalas de planta: Downton (riesgo de caídas), Glasgow (nivel de conciencia), Barthel (actividades básicas de la vida diaria).",
+    "truco": "Norton, Braden, EMINA: úlceras. Downton: caídas.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-mas-puntos-mas-riesgo",
+   "subdestreza": "t19-escalas",
+   "creencia": "En las escalas de Norton y Braden, cuantos más puntos, más riesgo.",
+   "por_que_tienta": "En muchas escalas se suman problemas, y «más puntos» suena a «más grave».",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "En la escala de Norton, ¿cuántos puntos tiene «estado mental: alerta»?",
+     "opciones": [
+      "4",
+      "1"
+     ],
+     "correcta": 0,
+     "pista": "En cada apartado, ¿lo mejor se puntúa con lo más alto o con lo más bajo?",
+     "tras": "Cada apartado va de 1 (lo peor) a 4 (lo mejor). Alerta es lo mejor: 4 puntos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Un paciente sano y autónomo saca en la escala de Norton la puntuación {}.",
+     "opciones": [
+      "máxima",
+      "mínima"
+     ],
+     "correcta": 0,
+     "pista": "Si en cada apartado obtiene lo mejor, ¿qué pasa con la suma?",
+     "tras": "Saca 20, la máxima, y no tiene riesgo. Cuanto más baja la suma, más riesgo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "En la escala de Braden también una puntuación más baja indica más riesgo.",
+     "correcta": true,
+     "pista": "¿Funciona igual la Braden que la Norton, puntuando lo mejor con más puntos?",
+     "tras": "Sí: en Norton y en Braden, menos puntos = más riesgo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "En Norton (5 a 20 puntos) y en Braden (6 a 23) cada apartado puntúa más cuanto mejor está el paciente. Por eso menor puntuación significa mayor riesgo. En Norton se considera riesgo una puntuación de 14 o menos.",
+    "truco": "Norton y Braden puntúan la salud: pocos puntos, mucho riesgo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-valorar-solo-ingreso",
+   "subdestreza": "t19-escalas",
+   "creencia": "Basta con pasar la escala de riesgo una vez, al ingreso.",
+   "por_que_tienta": "Se registra al ingreso como un trámite más de la valoración inicial.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El riesgo de UPP de un paciente puede cambiar durante el ingreso.",
+     "correcta": true,
+     "pista": "Si un paciente se opera y queda encamado y sedado, ¿sigue igual que el día que ingresó?",
+     "tras": "El riesgo cambia con el estado del paciente: cirugía, sedación, fiebre, incontinencia…",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Entonces, ¿cuándo se repite la valoración del riesgo?",
+     "opciones": [
+      "Periódicamente y siempre que cambie el estado del paciente",
+      "Solo si aparece una úlcera",
+      "Nunca, si al ingreso no había riesgo"
+     ],
+     "correcta": 0,
+     "pista": "Si el riesgo cambia, ¿qué tiene que hacer la valoración?",
+     "tras": "Se valora al ingreso y se repite de forma periódica y ante cualquier cambio relevante.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La valoración del riesgo se hace al ingreso y se repite de forma periódica y siempre que cambie la situación del paciente. Esperar a que aparezca la lesión es llegar tarde.",
+    "truco": "Al ingreso, de forma periódica y cuando algo cambie.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-norton-items",
+   "subdestreza": "t19-escalas",
+   "creencia": "Norton y Braden valoran los mismos apartados.",
+   "por_que_tienta": "Las dos miden el riesgo de UPP y comparten actividad y movilidad, así que parecen la misma escala.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuántos apartados tiene la escala de Norton?",
+     "opciones": [
+      "Cinco",
+      "Seis",
+      "Tres"
+     ],
+     "correcta": 0,
+     "pista": "Repasa: estado físico, estado mental, actividad, movilidad… ¿y qué más?",
+     "tras": "Cinco: estado físico general, estado mental, actividad, movilidad e incontinencia. La Braden tiene seis.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué apartado de la Norton se parece a la «exposición a la humedad» de la Braden?",
+     "opciones": [
+      "Incontinencia",
+      "Estado mental",
+      "Actividad"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué mojaría la piel de un paciente encamado?",
+     "tras": "La incontinencia de la Norton cubre lo que en la Braden es exposición a la humedad.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La escala de Norton no tiene un apartado propio de nutrición.",
+     "correcta": true,
+     "pista": "Repasa los cinco apartados de la Norton. ¿Alguno habla de la comida?",
+     "tras": "La nutrición es un apartado de la Braden; la Norton solo la recoge dentro del estado físico general.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Norton (5 apartados): estado físico general, estado mental, actividad, movilidad e incontinencia. Braden (6): percepción sensorial, exposición a la humedad, actividad, movilidad, nutrición, y roce y peligro de lesiones.",
+    "truco": "Norton: «FísiMental ActiMóvil Incontinente». Braden añade sensibilidad, nutrición y roce.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-cat1-blanqueable",
+   "subdestreza": "t19-categorias",
+   "creencia": "Un eritema que palidece al presionarlo ya es una UPP de categoría I.",
+   "por_que_tienta": "Está rojo, sobre un hueso y en un paciente de riesgo: parece el primer estadio.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "Presionas un eritema con el dedo y se pone blanco; al soltar, vuelve el rojo. ¿Qué indica?",
+     "opciones": [
+      "Que la circulación de la zona sigue funcionando",
+      "Que el tejido está muerto"
+     ],
+     "correcta": 0,
+     "pista": "Si al soltar vuelve el rojo, ¿ha vuelto a llegar la sangre?",
+     "tras": "Si blanquea y se recolorea, los capilares funcionan: es un eritema reactivo, todavía reversible.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "La categoría I es un eritema que {} al presionar, con la piel íntegra.",
+     "opciones": [
+      "no palidece",
+      "palidece"
+     ],
+     "correcta": 0,
+     "pista": "¿En qué caso hay ya daño en la microcirculación: cuando la sangre vuelve o cuando no?",
+     "tras": "Categoría I: eritema no blanqueable sobre piel íntegra. El que blanquea aún no es UPP, pero avisa.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La categoría I es un eritema que no palidece al presionar, con la piel íntegra. El eritema que sí blanquea es una reacción a la presión que todavía es reversible: no es UPP, pero obliga a aliviar la presión de esa zona.",
+    "truco": "Blanquea: aviso. No blanquea: categoría I.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-piel-integra-no-upp",
+   "subdestreza": "t19-categorias",
+   "creencia": "Si la piel está íntegra, no puede ser una lesión por presión.",
+   "por_que_tienta": "Una úlcera se imagina como una herida abierta, y una piel sin abrir parece sana.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El daño por presión puede empezar en los tejidos profundos, junto al hueso, con la piel todavía cerrada.",
+     "correcta": true,
+     "pista": "¿Qué tejido sufre antes la falta de riego: la piel o el músculo pegado al hueso?",
+     "tras": "El daño empieza a menudo en profundidad; la piel puede seguir íntegra unos días.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué color toma una zona de tejido profundo dañado vista a través de la piel?",
+     "opciones": [
+      "Morado, granate o marrón",
+      "Blanco",
+      "Amarillo brillante"
+     ],
+     "correcta": 0,
+     "pista": "¿De qué color es un hematoma, la sangre acumulada bajo la piel?",
+     "tras": "Una zona morada o marrón, o una ampolla de sangre, sobre piel íntegra y en zona de presión, hace sospechar lesión de tejido profundo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La lesión por presión de tejido profundo se ve como una zona morada o marrón, o una ampolla con sangre, sobre piel íntegra en una zona de presión (talones, sacro). Puede evolucionar deprisa a una lesión profunda.",
+    "truco": "Morado sobre hueso y piel cerrada: tejido profundo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-categoria-corrida",
+   "subdestreza": "t19-categorias",
+   "creencia": "Cuando en la úlcera se ve la grasa ya es categoría IV, y la ampolla es la categoría I.",
+   "por_que_tienta": "Se cuentan las categorías desde la primera herida que se ve, y se corre todo un nivel.",
+   "escalera": [
+    {
+     "tipo": "ordenar",
+     "pregunta": "Ordena de menor a mayor profundidad.",
+     "elementos": [
+      "Eritema no blanqueable con piel íntegra",
+      "Pérdida parcial de la dermis o ampolla",
+      "Pérdida total de la piel, se ve la grasa",
+      "Hueso, tendón o músculo a la vista"
+     ],
+     "pista": "Empieza por lo que aún no ha roto la piel.",
+     "tras": "Ese es el orden de las categorías: I, II, III y IV.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué tiene que verse para hablar de categoría IV?",
+     "opciones": [
+      "Hueso, tendón o músculo",
+      "Grasa subcutánea",
+      "Una ampolla"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué hay por debajo de la hipodermis?",
+     "tras": "Categoría IV: pérdida total del espesor de los tejidos, con hueso, tendón o músculo expuestos. Si solo se ve grasa, es III.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Categoría I: eritema no blanqueable con piel íntegra. II: pérdida parcial del espesor de la dermis (úlcera superficial o ampolla). III: pérdida total del grosor de la piel, puede verse la grasa, pero no hueso, tendón ni músculo. IV: pérdida total del espesor de los tejidos, con hueso, tendón o músculo expuestos.",
+    "truco": "I rojo, II ampolla, III grasa, IV hueso.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-necrosis-se-gradua",
+   "subdestreza": "t19-categorias",
+   "creencia": "Una úlcera cubierta por una escara se puede clasificar por lo que se ve en la superficie.",
+   "por_que_tienta": "La escara se ve y parece suficiente para decir cuánto ha avanzado la lesión.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Con el lecho tapado por una escara se puede ver hasta dónde llega la úlcera.",
+     "correcta": false,
+     "pista": "¿Qué hay debajo de la placa negra: lo sabes o lo supones?",
+     "tras": "La escara tapa el fondo. No se sabe si llega a la grasa, al músculo o al hueso.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Mientras la escara tape el lecho, la profundidad de la úlcera {}.",
+     "opciones": [
+      "no se conoce",
+      "es superficial",
+      "es siempre la máxima"
+     ],
+     "correcta": 0,
+     "pista": "Si no ves el fondo, ¿puedes medirlo?",
+     "tras": "Por eso se registra como no estadiable (sin clasificar) hasta que se pueda ver el lecho.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Si el lecho está cubierto por escara o esfacelos y no se ve el fondo, la lesión es no estadiable (sin clasificar): no se le asigna categoría hasta que se pueda ver su profundidad.",
+    "truco": "Sin ver el fondo, sin categoría.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-desbridamiento-un-metodo",
+   "subdestreza": "t19-lecho",
+   "creencia": "Desbridar es una sola técnica: o se hace con bisturí o con pomada, no las dos.",
+   "por_que_tienta": "Cada método se estudia por separado y parece que hay que elegir uno como «el» desbridamiento.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué método de desbridamiento aprovecha las enzimas del propio organismo?",
+     "opciones": [
+      "Autolítico",
+      "Quirúrgico"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué significa el prefijo auto-?",
+     "tras": "El autolítico usa las enzimas del propio paciente, favorecidas por un apósito que mantiene la humedad.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Aplicar una pomada de colagenasa es una forma de desbridamiento.",
+     "correcta": true,
+     "pista": "La colagenasa es una enzima. ¿Qué método lleva el nombre de las enzimas?",
+     "tras": "Es el desbridamiento enzimático: enzimas aplicadas sobre el tejido necrótico.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Entonces, quirúrgico (cortante), enzimático y autolítico son:",
+     "opciones": [
+      "Métodos distintos de desbridamiento, que se pueden combinar",
+      "Nombres del mismo método",
+      "Métodos que se excluyen entre sí"
+     ],
+     "correcta": 0,
+     "pista": "Si los tres retiran tejido necrótico, ¿son o no son desbridamiento?",
+     "tras": "Los tres son desbridamiento y se pueden combinar según la herida y el paciente.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Desbridar es retirar el tejido necrótico y los restos no viables del lecho. Hay varios métodos: quirúrgico o cortante, enzimático (colagenasa), autolítico (ambiente húmedo) y mecánico (hoy poco usado, porque no es selectivo). Se combinan.",
+    "truco": "Bisturí, pomada o apósito húmedo: todo es desbridar.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-necrosis-se-deja",
+   "subdestreza": "t19-lecho",
+   "creencia": "La escara es como una costra: protege la herida y conviene dejarla.",
+   "por_que_tienta": "En una herida pequeña la costra protege, y la escara se parece a una costra grande.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El tejido necrótico favorece que proliferen bacterias y retrasa la cicatrización.",
+     "correcta": true,
+     "pista": "¿Puede crecer tejido nuevo debajo de tejido muerto?",
+     "tras": "El tejido muerto es alimento para bacterias y una barrera para la cicatrización.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "En general, ¿qué se hace con el tejido necrótico de una úlcera?",
+     "opciones": [
+      "Retirarlo (desbridar)",
+      "Conservarlo siempre",
+      "Taparlo con gasa seca"
+     ],
+     "correcta": 0,
+     "pista": "Si frena la cicatrización y favorece la infección, ¿interesa que siga ahí?",
+     "tras": "Se desbrida. La excepción son las escaras secas y estables de talón sin signos de infección, que pueden dejarse según criterio enfermero.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El tejido necrótico se retira (desbridamiento) porque favorece la infección y frena la cicatrización. La excepción habitual es la escara seca y estable del talón sin signos de infección, que a veces se deja: lo decide la enfermera.",
+    "truco": "Escara no es costra: hay que quitarla, salvo la del talón seca y estable.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-esfacelo-una-cara",
+   "subdestreza": "t19-lecho",
+   "creencia": "Los esfacelos son solo una cosa: o restos de infección, o tejido muerto, o algo a retirar, pero no todo a la vez.",
+   "por_que_tienta": "Cada definición que circula destaca un rasgo distinto, y parece que hay que quedarse con uno.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué son los esfacelos?",
+     "opciones": [
+      "Tejido desvitalizado, amarillento y blando, adherido al lecho",
+      "Tejido de granulación sano",
+      "Piel nueva del borde"
+     ],
+     "correcta": 0,
+     "pista": "¿Es tejido vivo o tejido que ya no vale?",
+     "tras": "Esfacelos: restos de tejido desvitalizado con restos inflamatorios, blandos y amarillentos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Los esfacelos se retiran porque frenan la cicatrización y favorecen la infección.",
+     "correcta": true,
+     "pista": "¿Qué se hace con todo el tejido no viable del lecho?",
+     "tras": "Igual que la escara, se eliminan para favorecer la cicatrización.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Un esfacelo es a la vez resto inflamatorio y necrótico, aparece en heridas infectadas y hay que retirarlo.",
+     "correcta": true,
+     "pista": "¿Alguno de esos tres rasgos contradice a los otros?",
+     "tras": "Los tres rasgos describen lo mismo desde ángulos distintos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los esfacelos son restos inflamatorios y necróticos de tejido desvitalizado, blandos y amarillentos. Aparecen en heridas con infección o mala evolución y hay que retirarlos para que cicatrice.",
+    "truco": "Esfacelo: amarillo, muerto, a retirar.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-autolitico-es-enzimatico",
+   "subdestreza": "t19-lecho",
+   "creencia": "Desbridamiento autolítico y enzimático son lo mismo.",
+   "por_que_tienta": "Los dos usan enzimas y en las oficiales aparecen juntos en la misma opción.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "En el desbridamiento autolítico, ¿de dónde salen las enzimas?",
+     "opciones": [
+      "Del propio organismo",
+      "De una pomada"
+     ],
+     "correcta": 0,
+     "pista": "Auto- significa «uno mismo». ¿Quién pone las enzimas?",
+     "tras": "Autolítico: el propio organismo digiere el tejido muerto.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué hace falta para que funcione el autolítico?",
+     "opciones": [
+      "Un ambiente húmedo, con un apósito adecuado",
+      "Dejar la herida al aire",
+      "Un bisturí"
+     ],
+     "correcta": 0,
+     "pista": "Las enzimas trabajan en un medio líquido. ¿Seco o húmedo?",
+     "tras": "Los apósitos de cura en ambiente húmedo (hidrogeles, hidrocoloides) favorecen el autolítico.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Enzimático: se aplican enzimas de fuera (colagenasa). Autolítico: las enzimas del propio organismo actúan bajo un apósito que mantiene el ambiente húmedo. Es el más lento y el más selectivo.",
+    "truco": "Enzimático: la enzima se pone. Autolítico: la pone el cuerpo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-cura-seca",
+   "subdestreza": "t19-lecho",
+   "creencia": "Las heridas cicatrizan mejor al aire, secas, formando costra.",
+   "por_que_tienta": "Es lo que se hace en casa con un rasguño, y la costra parece señal de curación.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "En un ambiente húmedo controlado, las células que cierran la herida se desplazan mejor que bajo una costra.",
+     "correcta": true,
+     "pista": "¿Las células avanzan mejor sobre una superficie seca y dura o húmeda?",
+     "tras": "La cura en ambiente húmedo acelera la cicatrización y es menos dolorosa.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "En la cura de una UPP, ¿qué hay que mantener seco?",
+     "opciones": [
+      "La piel de alrededor",
+      "El lecho de la úlcera"
+     ],
+     "correcta": 0,
+     "pista": "La humedad macera la piel sana. ¿Cuál de las dos zonas es piel sana?",
+     "tras": "Lecho húmedo, piel perilesional seca y protegida.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Las úlceras se curan en ambiente húmedo: lecho húmedo, exudado controlado y piel de alrededor seca y protegida. Dejar la herida al aire o usar gasas secas que se pegan retrasa la cicatrización y daña el tejido nuevo.",
+    "truco": "Lecho húmedo, bordes secos.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-antisepticos-rutina",
+   "subdestreza": "t19-lecho",
+   "creencia": "En cada cura hay que limpiar la úlcera con un antiséptico.",
+   "por_que_tienta": "Desinfectar parece siempre más seguro que limpiar solo con suero.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Los antisépticos también dañan las células nuevas que cierran la herida.",
+     "correcta": true,
+     "pista": "¿Un antiséptico distingue entre una bacteria y una célula del propio paciente?",
+     "tras": "Son citotóxicos: matan bacterias y también células sanas del lecho.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Con qué se limpia, en general, el lecho de una UPP?",
+     "opciones": [
+      "Suero fisiológico",
+      "Povidona yodada",
+      "Alcohol"
+     ],
+     "correcta": 0,
+     "pista": "Si el antiséptico daña el lecho, ¿qué líquido limpia sin dañar?",
+     "tras": "Suero fisiológico (o agua potable), con la mínima fuerza mecánica. Los antisépticos no se usan de rutina.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El lecho se limpia con suero fisiológico, a una presión suficiente para arrastrar los restos sin dañar el tejido. Los antisépticos (povidona yodada, agua oxigenada, alcohol) no se usan de forma rutinaria porque son citotóxicos.",
+    "truco": "Suero sí; antiséptico, solo si lo indican.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-medida-sustituye-cambios",
+   "subdestreza": "t19-prevencion",
+   "creencia": "Con un apósito profiláctico o un colchón especial ya no hacen falta los cambios posturales.",
+   "por_que_tienta": "Si el material reduce la presión, parece lógico que ahorre el trabajo de mover al paciente.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Un colchón especial o un apósito reducen la presión en la zona, pero no la eliminan.",
+     "correcta": true,
+     "pista": "¿El paciente sigue apoyado sobre el mismo hueso si no lo mueves?",
+     "tras": "Reducen y reparten la presión; el tiempo de apoyo sigue contando.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué papel tienen apósitos y superficies especiales respecto a los cambios posturales?",
+     "opciones": [
+      "Los complementan",
+      "Los sustituyen"
+     ],
+     "correcta": 0,
+     "pista": "Si no eliminan la presión, ¿pueden ser la única medida?",
+     "tras": "Son un complemento del plan preventivo: los cambios posturales siguen haciéndose.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Las superficies especiales de manejo de la presión (SEMP) y los apósitos profilácticos complementan el plan de prevención: reducen presión, fricción y humedad local. Nunca sustituyen a los cambios posturales.",
+    "truco": "El material ayuda; mover al paciente no se negocia.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-prevencion-solo-con-herida",
+   "subdestreza": "t19-prevencion",
+   "creencia": "Los apósitos y las superficies especiales son para tratar úlceras, no para prevenirlas.",
+   "por_que_tienta": "Un apósito se asocia a cubrir una herida, y un colchón especial a un paciente que ya está mal.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿A quién se le pone un apósito profiláctico en el sacro?",
+     "opciones": [
+      "A un paciente de alto riesgo con la piel íntegra",
+      "Solo a quien ya tiene una herida abierta"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué significa «profiláctico»: que cura o que previene?",
+     "tras": "Profiláctico = preventivo: se pone sobre piel sana en zonas de riesgo, como sacro y talones.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Las superficies especiales se indican según el riesgo del paciente, no solo cuando ya hay lesión.",
+     "correcta": true,
+     "pista": "¿Para qué sirve valorar el riesgo con una escala si no cambia lo que hacemos?",
+     "tras": "La escala de riesgo orienta qué superficie necesita el paciente antes de que aparezca la úlcera.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Apósitos profilácticos (de espuma, en sacro y talones) y superficies especiales se usan para prevenir en pacientes de riesgo con la piel íntegra, según la valoración del riesgo. También se usan en el tratamiento, pero no solo.",
+    "truco": "Profiláctico = antes de la herida.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-masaje-prominencias",
+   "subdestreza": "t19-prevencion",
+   "creencia": "Masajear las prominencias óseas enrojecidas activa la circulación y previene la úlcera.",
+   "por_que_tienta": "Se hizo durante años y parece lógico: si falta riego, frotar lo traerá.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Masajear una zona enrojecida sobre un hueso puede dañar más unos tejidos que ya sufren.",
+     "correcta": true,
+     "pista": "Si los tejidos de debajo ya están dañados, ¿qué les hace frotarlos con fuerza?",
+     "tras": "El masaje añade fricción y presión sobre tejido dañado: está desaconsejado.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Ante una zona enrojecida sobre una prominencia, lo primero es:",
+     "opciones": [
+      "Aliviar la presión de esa zona",
+      "Masajearla",
+      "Frotarla con alcohol"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué ha causado el enrojecimiento?",
+     "tras": "Se quita la presión de esa zona con los cambios posturales y las superficies adecuadas.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "No se masajean las prominencias óseas ni las zonas enrojecidas: el masaje añade fricción y puede romper tejidos dañados. Lo que se hace es aliviar la presión, mantener la piel limpia e hidratada y aplicar ácidos grasos hiperoxigenados en las zonas de riesgo.",
+    "truco": "Zona roja: se descarga, no se masajea.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-alcohol-talco-piel",
+   "subdestreza": "t19-prevencion",
+   "creencia": "El alcohol, la colonia o el talco curten y secan la piel, y eso la protege.",
+   "por_que_tienta": "Son remedios clásicos («friegas de alcohol de romero») y una piel seca parece una piel a salvo de la humedad.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué efecto tiene el alcohol sobre la piel?",
+     "opciones": [
+      "La reseca y la vuelve más frágil",
+      "La hidrata",
+      "No le hace nada"
+     ],
+     "correcta": 0,
+     "pista": "Después de usar mucho gel de alcohol, ¿cómo notas las manos?",
+     "tras": "El alcohol reseca y deja la piel más frágil frente a la fricción.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué se aplica en las zonas de riesgo con piel íntegra?",
+     "opciones": [
+      "Ácidos grasos hiperoxigenados",
+      "Alcohol de romero",
+      "Talco"
+     ],
+     "correcta": 0,
+     "pista": "¿Cuál de los tres nutre la piel en lugar de resecarla?",
+     "tras": "Ácidos grasos hiperoxigenados: mejoran la resistencia de la piel en zonas de riesgo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Para cuidar la piel de riesgo: lavar con agua tibia y jabón neutro, secar sin frotar (sobre todo pliegues), hidratar y aplicar ácidos grasos hiperoxigenados en zonas de riesgo. No usar alcoholes, colonias ni talco.",
+    "truco": "Piel de riesgo: limpia, seca sin frotar e hidratada. Nada de alcohol.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-flotador",
+   "subdestreza": "t19-prevencion",
+   "creencia": "Un flotador o rosco reparte la presión y protege la zona.",
+   "por_que_tienta": "Deja el hueco justo donde está la úlcera o la prominencia, y parece que así no apoya.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Un rosco apoya sobre un anillo de piel y comprime los vasos que rodean la zona.",
+     "correcta": true,
+     "pista": "Si toda la presión pasa a un anillo estrecho, ¿qué les pasa a los vasos de ese anillo?",
+     "tras": "El rosco concentra la presión alrededor y corta el riego de la zona central.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Entonces, los dispositivos tipo flotador o rosco:",
+     "opciones": [
+      "No se recomiendan",
+      "Son lo mejor para estar sentado",
+      "Se recomiendan en los talones"
+     ],
+     "correcta": 0,
+     "pista": "Si producen isquemia alrededor, ¿los pondrías?",
+     "tras": "Están desaconsejados. Se usan superficies que repartan la presión y se dejan los talones libres.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los flotadores, roscos o anillos están desaconsejados: concentran la presión en un anillo de tejido y producen isquemia. Se usan superficies especiales, cojines adecuados y almohadas que dejen libres las prominencias.",
+    "truco": "Rosco = anillo que aprieta.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-cambios-por-turno",
+   "subdestreza": "t19-posturales",
+   "creencia": "Con un cambio postural por turno es suficiente.",
+   "por_que_tienta": "Los turnos organizan el trabajo y parece natural atar a ellos cada tarea.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "La frecuencia de los cambios posturales se ajusta a cada paciente y a la superficie en la que está.",
+     "correcta": true,
+     "pista": "¿Tiene el mismo riesgo un paciente de Norton 18 que uno de Norton 8?",
+     "tras": "Se programan de forma individual, según el riesgo y la superficie de apoyo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "En general, ¿cada cuánto se cambia de postura a un encamado sin superficie especial?",
+     "opciones": [
+      "Cada 2-3 horas",
+      "Cada 8 horas",
+      "Una vez al día"
+     ],
+     "correcta": 0,
+     "pista": "Si un turno dura 7-8 horas, ¿cuántas horas estaría apoyado sobre el mismo hueso?",
+     "tras": "Cada 2-3 horas, siguiendo una rotación programada (supino, laterales…).",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los cambios posturales se programan de forma individual y rotatoria. Como pauta general en encamados, cada 2-3 horas; en sedestación, cambios cada hora y, si el paciente puede, que redistribuya el peso cada 15 minutos.",
+    "truco": "Cada 2-3 horas en cama; sentado, cada hora.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-lateral-90",
+   "subdestreza": "t19-posturales",
+   "creencia": "El decúbito lateral correcto es de lado del todo, a 90º.",
+   "por_que_tienta": "De lado del todo parece la postura más estable y la que descarga mejor el sacro.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "A 90º, ¿sobre qué prominencia carga todo el peso de la cadera?",
+     "opciones": [
+      "Trocánter mayor",
+      "Sacro"
+     ],
+     "correcta": 0,
+     "pista": "Ponte de lado del todo: ¿qué hueso notas en el colchón?",
+     "tras": "A 90º el peso cae entero sobre el trocánter.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "En decúbito lateral se inclina al paciente unos {}, con almohadas en la espalda y entre las piernas.",
+     "opciones": [
+      "30º",
+      "90º",
+      "60º"
+     ],
+     "correcta": 0,
+     "pista": "Si el lateral completo carga el trocánter y el supino carga el sacro, ¿qué ángulo evita los dos?",
+     "tras": "Lateral a 30º: no apoya ni el trocánter ni el sacro.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "En prevención se usa el decúbito lateral oblicuo a 30º, con almohadas en la espalda y entre las piernas, para no apoyar ni el sacro ni el trocánter. A 90º toda la carga va al trocánter.",
+    "truco": "Lateral a 30º, no a 90º.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-cabecero-alto",
+   "subdestreza": "t19-posturales",
+   "creencia": "Subir mucho el cabecero es más cómodo y no influye en las UPP.",
+   "por_que_tienta": "Sentado en la cama el paciente come y habla mejor, y no parece que el ángulo cambie nada en la piel.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "Con el cabecero muy elevado, ¿hacia dónde tiende a resbalar el paciente?",
+     "opciones": [
+      "Hacia los pies",
+      "Hacia la cabecera"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué hace un cuerpo sobre un plano inclinado?",
+     "tras": "Resbala hacia los pies, y la piel del sacro queda sujeta a la sábana: cizalla.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Salvo indicación médica, el cabecero no debe pasar de {}.",
+     "opciones": [
+      "30º",
+      "60º",
+      "80º"
+     ],
+     "correcta": 0,
+     "pista": "¿Con qué ángulo no resbala el cuerpo?",
+     "tras": "Hasta 30º se reduce la cizalla. Si hay que subirlo más (para comer, por ejemplo), el menor tiempo posible.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Con el cabecero elevado el paciente resbala y aumenta la cizalla en el sacro. Se mantiene lo más bajo posible, sin pasar de 30º salvo indicación, y el menor tiempo posible cuando hay que elevarlo.",
+    "truco": "Cabecero: 30º como máximo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-arrastrar",
+   "subdestreza": "t19-posturales",
+   "creencia": "Para recolocar al paciente basta con deslizarlo sobre la sábana.",
+   "por_que_tienta": "Es lo más rápido y parece suave si se hace despacio.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Arrastrar al paciente sobre la sábana produce fricción y cizalla.",
+     "correcta": true,
+     "pista": "Al arrastrar, ¿la piel roza la sábana y los tejidos se desplazan?",
+     "tras": "Arrastrar suma las dos fuerzas que más dañan la piel después de la presión.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué se usa para mover al paciente sin arrastrarlo?",
+     "opciones": [
+      "Una entremetida o sábana travesera",
+      "Tirar de los brazos o las axilas"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué elemento de la cama permite levantar al paciente entre dos personas?",
+     "tras": "Con la entremetida, entre dos, se levanta al paciente en vez de deslizarlo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Al movilizar se levanta al paciente, no se arrastra: entre dos personas, con una entremetida o sábana travesera o con dispositivos de transferencia. Así se evitan fricción y cizalla.",
+    "truco": "Levantar, nunca arrastrar.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t19-talon-apoyado",
+   "subdestreza": "t19-posturales",
+   "creencia": "Para proteger el talón se pone la almohada justo debajo.",
+   "por_que_tienta": "Algo blando debajo de la zona de riesgo parece la protección más directa.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué se busca para el talón de un encamado de riesgo?",
+     "opciones": [
+      "Que quede libre de presión",
+      "Que apoye sobre algo blando"
+     ],
+     "correcta": 0,
+     "pista": "¿Hay algo mejor que una presión baja?",
+     "tras": "Lo ideal es que no apoye: talón «flotando», sin contacto con la cama.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Dónde se coloca la almohada para conseguirlo?",
+     "opciones": [
+      "Bajo la pantorrilla",
+      "Bajo el talón"
+     ],
+     "correcta": 0,
+     "pista": "Para que el talón no toque, ¿qué parte de la pierna tiene que sostener el peso?",
+     "tras": "Bajo la pantorrilla, con la rodilla ligeramente flexionada: el peso se reparte y el talón queda libre.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los talones se dejan libres de presión elevándolos con una almohada bajo la pantorrilla (rodilla ligeramente flexionada), no apoyados sobre ella. Pueden completarse con un apósito profiláctico.",
+    "truco": "Talón flotando: almohada en la pantorrilla.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+     }
+    ]
+   }
+  }
+ ],
+ "recuerdo": [
+  {
+   "id": "t19-r01",
+   "subdestreza": "t19-piel",
+   "pregunta": "Di las tres capas de la piel de interna a externa.",
+   "respuesta": "Hipodermis (tejido celular subcutáneo), dermis y epidermis.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+   }
+  },
+  {
+   "id": "t19-r02",
+   "subdestreza": "t19-piel",
+   "pregunta": "¿Qué es un habón o roncha, y qué es una telangiectasia?",
+   "respuesta": "Habón: lesión elevada, firme, por edema de la dermis, rodeada de rojez, con picor y pasajera. Telangiectasia: dilatación visible de vasos pequeños de la piel, como la araña vascular.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de la piel (anatomía y lesiones elementales)"
+   }
+  },
+  {
+   "id": "t19-r03",
+   "subdestreza": "t19-formacion",
+   "pregunta": "¿Qué es la isquemia y qué lugar ocupa en la formación de una UPP?",
+   "respuesta": "Es la detención o disminución del riego sanguíneo de un tejido. La presión mantenida produce isquemia; si no se alivia, necrosis y después úlcera.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+   }
+  },
+  {
+   "id": "t19-r04",
+   "subdestreza": "t19-formacion",
+   "pregunta": "¿Cuáles son las localizaciones más frecuentes de las UPP y qué zonas apoyan en supino y en lateral?",
+   "respuesta": "Las más frecuentes: sacro y talones; el tribunal ha dado por buena «talones y escápulas» (nunca muñecas). Supino: occipital, escápulas, codos, sacro y talones. Lateral: oreja, hombro, costillas, trocánter, rodillas y maléolos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (concepto, proceso de formación y localización)"
+   }
+  },
+  {
+   "id": "t19-r05",
+   "subdestreza": "t19-formacion",
+   "pregunta": "¿Qué es una escara, qué tejidos puede afectar una UPP y qué indica una zona violácea en un talón con la piel íntegra?",
+   "respuesta": "Escara: necrosis de la piel y tejidos subyacentes por compresión entre una prominencia ósea y una superficie dura. Puede afectar a epidermis, dermis, tejido subcutáneo e incluso músculo y hueso. La zona violácea o marrón con piel íntegra indica lesión por presión de tejido profundo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+   }
+  },
+  {
+   "id": "t19-r06",
+   "subdestreza": "t19-factores",
+   "pregunta": "¿En qué se diferencian la fricción y el cizallamiento, y cuándo aumenta este último?",
+   "respuesta": "Fricción: la piel roza contra la superficie. Cizalla: la piel queda fija y los planos profundos se deslizan. La cizalla aumenta con el torso elevado cuando el cuerpo resbala hacia abajo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+   }
+  },
+  {
+   "id": "t19-r07",
+   "subdestreza": "t19-factores",
+   "pregunta": "Di tres factores de riesgo intrínsecos y tres extrínsecos.",
+   "respuesta": "Intrínsecos: edad avanzada, desnutrición, inmovilidad, alteración de la sensibilidad o de la conciencia, problemas circulatorios. Extrínsecos: presión, fricción, cizalla, humedad.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (etiología y factores de riesgo)"
+   }
+  },
+  {
+   "id": "t19-r08",
+   "subdestreza": "t19-escalas",
+   "pregunta": "Di los apartados de la escala de Norton, su rango y desde qué puntuación hay riesgo.",
+   "respuesta": "Estado físico general, estado mental, actividad, movilidad e incontinencia, de 1 a 4 cada uno (5 a 20). Riesgo con 14 o menos: a menor puntuación, mayor riesgo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+   }
+  },
+  {
+   "id": "t19-r09",
+   "subdestreza": "t19-escalas",
+   "pregunta": "Di los seis apartados de la escala de Braden.",
+   "respuesta": "Percepción sensorial, exposición a la humedad, actividad, movilidad, nutrición, y roce y peligro de lesiones. Va de 6 a 23; menos puntos, más riesgo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+   }
+  },
+  {
+   "id": "t19-r10",
+   "subdestreza": "t19-categorias",
+   "pregunta": "Describe las categorías I a IV de las lesiones por presión.",
+   "respuesta": "I: eritema no blanqueable con piel íntegra. II: pérdida parcial de la dermis o ampolla. III: pérdida total del grosor de la piel, puede verse la grasa. IV: pérdida total de tejidos, con hueso, tendón o músculo expuestos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+   }
+  },
+  {
+   "id": "t19-r11",
+   "subdestreza": "t19-lecho",
+   "pregunta": "Di los tipos de desbridamiento y qué son los esfacelos.",
+   "respuesta": "Quirúrgico o cortante, enzimático, autolítico y mecánico. Esfacelos: restos inflamatorios y necróticos de tejido desvitalizado, amarillentos, que hay que retirar.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (tratamiento local: limpieza, desbridamiento y cura en ambiente húmedo)"
+   }
+  },
+  {
+   "id": "t19-r12",
+   "subdestreza": "t19-posturales",
+   "pregunta": "Di cinco medidas de movilización y cambios posturales para prevenir UPP.",
+   "respuesta": "Cambios cada 2-3 horas con rotación programada; lateral a 30º; cabecero no más de 30º; talones libres con almohada bajo la pantorrilla; levantar con entremetida sin arrastrar. Sin flotadores ni masajes.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), temas de úlceras por presión y de movilización del paciente (cambios posturales)"
+   }
+  }
+ ],
+ "objeciones": [
+  {
+   "id": "t19-o01",
+   "subdestreza": "t19-categorias",
+   "tras_pregunta": "t19-p021",
+   "planteamiento": "Si el eritema que blanquea no es una UPP, ¿puedo dejar esa zona como está?",
+   "paso": {
+    "tipo": "vf",
+    "afirmacion": "Un eritema que blanquea no es categoría I, pero indica que esa zona soporta demasiada presión y hay que aliviarla.",
+    "correcta": true,
+    "pista": "Si la zona se ha enrojecido, ¿qué le ha pasado a ese tejido durante un rato?",
+    "tras": "Es un aviso reversible: si se alivia la presión, desaparece; si no, puede evolucionar a categoría I.",
+    "fuente": {
+     "tipo": "propio",
+     "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (clasificación), y con la clasificación-categorización de las lesiones por presión del GNEAUPP"
+    }
+   },
+   "cierre": "No es UPP todavía, y precisamente por eso es el momento de actuar."
+  },
+  {
+   "id": "t19-o02",
+   "subdestreza": "t19-escalas",
+   "tras_pregunta": "t19-p007",
+   "planteamiento": "Si la escala dice que el riesgo es bajo, ¿puedo olvidarme de la prevención?",
+   "paso": {
+    "tipo": "vf",
+    "afirmacion": "La escala de riesgo complementa el juicio clínico: no lo sustituye ni elimina los cuidados básicos de la piel.",
+    "correcta": true,
+    "pista": "¿Puede un paciente con buena puntuación tener una zona enrojecida o una sonda que apriete?",
+    "tras": "La escala orienta, pero la inspección de la piel y los cuidados básicos se mantienen en todos los pacientes.",
+    "fuente": {
+     "tipo": "propio",
+     "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (valoración del riesgo: escalas de Norton y Braden)"
+    }
+   },
+   "cierre": "La escala dice cuánto vigilar, no si vigilar."
+  },
+  {
+   "id": "t19-o03",
+   "subdestreza": "t19-prevencion",
+   "tras_pregunta": "t19-p025",
+   "planteamiento": "Si el colchón de aire alterna las zonas de apoyo él solo, ¿para qué seguir girando al paciente?",
+   "paso": {
+    "tipo": "elegir",
+    "pregunta": "¿Qué hace el colchón de aire con la presión sobre el sacro?",
+    "opciones": [
+     "La reduce y la alterna, pero no la elimina",
+     "La elimina por completo"
+    ],
+    "correcta": 0,
+    "pista": "¿Deja de tocar el sacro el colchón en algún momento del todo?",
+    "tras": "La reduce y la reparte, pero el paciente sigue apoyado; además el cambio postural mueve otras zonas y evita la cizalla.",
+    "fuente": {
+     "tipo": "propio",
+     "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de úlceras por presión (medidas de prevención y cuidados de la piel), y con las recomendaciones de prevención del GNEAUPP"
+    }
+   },
+   "cierre": "El colchón y los cambios posturales suman; ninguno sustituye al otro."
+  }
+ ]
+}

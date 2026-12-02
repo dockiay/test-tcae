@@ -1,0 +1,2790 @@
+{
+ "version": 1,
+ "tema": 9,
+ "titulo": "Salud y enfermedad, promoción, prevención, igualdad y violencia de género",
+ "temario": "Tema 9. Salud y enfermedad, influencia del medio físico, social y cultural, efectos generales del hecho de enfermar. Educación sanitaria. Promoción de salud. Prevención de la enfermedad y Educación para la salud. Programas terapéuticos. Promoción de la Igualdad de Género. Prevención y Protección Integral Contra la Violencia de Género.",
+ "normas": {
+  "LOVG": {
+   "nombre": "Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género",
+   "ref": "BOE-A-2004-21760",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760",
+   "version_consultada": "pendiente",
+   "nota": "Citas escritas sin acceso al BOE (bloqueado desde la nube): pendientes de comprobar letra a letra con el texto consolidado."
+  },
+  "LVMCAN": {
+   "nombre": "Ley de Cantabria 1/2004, de 1 de abril, Integral para la Prevención de la Violencia contra las Mujeres y la Protección a sus Víctimas",
+   "ref": "pendiente",
+   "url": "https://www.boe.es/buscar/legislacion.php",
+   "version_consultada": "pendiente",
+   "nota": "Referencia BOE/BOC y URL pendientes. La cita del art. 2 coincide con la opción correcta de la pregunta 17 del examen SCS 2024; falta cotejarla con el texto consolidado."
+  },
+  "LOI": {
+   "nombre": "Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres",
+   "ref": "BOE-A-2007-6115",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115",
+   "version_consultada": "pendiente",
+   "nota": "Citas pendientes de comprobar con el texto consolidado. Comprobar si la LO 2/2024 de representación paritaria cambió la disposición adicional primera."
+  }
+ },
+ "comprobado_el": null,
+ "tono": "Socrático y pedagógico: tú, frases cortas, sin elogios de relleno. Cada paso pregunta en vez de afirmar; si se falla, da una pista que es otra pregunta y deja intentarlo otra vez; al cerrar, explica el porqué. Reconoce que el error es razonable antes de corregirlo.",
+ "subdestrezas": [
+  {
+   "id": "t9-salud",
+   "nombre": "Concepto de salud y la OMS",
+   "objetivo": "Dar la definición de salud de la OMS, saber cuándo y para qué nació la OMS y qué determinantes pesan más en la salud.",
+   "articulos": [
+    "Constitución de la OMS (1946)",
+    "Informe Lalonde (1974)"
+   ]
+  },
+  {
+   "id": "t9-indicadores",
+   "nombre": "Indicadores de salud",
+   "objetivo": "Interpretar el índice de Swaroop y la mortalidad infantil y distinguir indicadores directos de indirectos.",
+   "articulos": [
+    "Índice de Swaroop",
+    "Tasa de mortalidad infantil",
+    "Indicadores indirectos"
+   ]
+  },
+  {
+   "id": "t9-conceptos",
+   "nombre": "Enfermedad: conceptos clínicos y efectos de enfermar",
+   "objetivo": "Distinguir etiología, patogenia, semiología y diagnóstico, signo y síntoma, y describir los efectos físicos, psicológicos y sociales de enfermar.",
+   "articulos": [
+    "Etiología, patogenia, semiología, diagnóstico",
+    "Signo y síntoma",
+    "Reacciones ante la enfermedad"
+   ]
+  },
+  {
+   "id": "t9-prevencion",
+   "nombre": "Prevención y cribados",
+   "objetivo": "Clasificar una actuación en prevención primaria, secundaria o terciaria y nombrar los cribados de cáncer del SNS con su población y prueba.",
+   "articulos": [
+    "Niveles de prevención",
+    "Cribados de cáncer de mama, cérvix y colorrectal"
+   ]
+  },
+  {
+   "id": "t9-promocion",
+   "nombre": "Promoción de la salud y educación para la salud",
+   "objetivo": "Diferenciar promoción y prevención, situar Ottawa y Alma-Ata, y elegir el método de educación para la salud y el objetivo adecuados, también en mayores.",
+   "articulos": [
+    "Carta de Ottawa (1986)",
+    "Métodos directos e indirectos de EpS"
+   ]
+  },
+  {
+   "id": "t9-vg-ley",
+   "nombre": "Violencia de género: qué dicen las leyes",
+   "objetivo": "Decir qué violencia cubre la LO 1/2004 (arts. 1, 2 y 15) y qué añade la definición de la Ley de Cantabria 1/2004 (art. 2).",
+   "articulos": [
+    "LO 1/2004, arts. 1, 2 y 15",
+    "Ley de Cantabria 1/2004, art. 2"
+   ]
+  },
+  {
+   "id": "t9-vg-sanidad",
+   "nombre": "Violencia de género en la consulta: el Protocolo común",
+   "objetivo": "Reconocer los indicadores de sospecha y las funciones del personal sanitario que recoge el Protocolo común del SNS.",
+   "articulos": [
+    "Protocolo común para la actuación sanitaria ante la violencia de género (2012)"
+   ]
+  },
+  {
+   "id": "t9-igualdad",
+   "nombre": "Igualdad de género",
+   "objetivo": "Distinguir discriminación directa e indirecta, acoso sexual y por razón de sexo, acción positiva y composición equilibrada (LO 3/2007).",
+   "articulos": [
+    "LO 3/2007, arts. 6, 7, 11 y disposición adicional primera"
+   ]
+  }
+ ],
+ "diagnostico": [
+  "t9-p001",
+  "t9-p005",
+  "t9-p010",
+  "t9-p013",
+  "t9-p018",
+  "t9-p022",
+  "t9-p028"
+ ],
+ "ideas": [
+  {
+   "id": "t9-oms-fundada-1946",
+   "subdestreza": "t9-salud",
+   "creencia": "La OMS se fundó en 1946, el año en que se firmó su Constitución.",
+   "por_que_tienta": "1946 es la fecha que aparece en la Constitución de la OMS, y firmar suena a fundar.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué pasó en 1946 en Nueva York?",
+     "opciones": [
+      "Se firmó la Constitución de la OMS",
+      "La OMS empezó a funcionar",
+      "Se celebró la conferencia de Alma-Ata"
+     ],
+     "correcta": 0,
+     "pista": "Para que una organización exista, primero hay que firmar su texto fundacional. ¿Basta con firmarlo?",
+     "tras": "En 1946, en la Conferencia Sanitaria Internacional, se firmó la Constitución. Firmar no es todavía funcionar.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Constitución de la Organización Mundial de la Salud",
+      "organismo": "Organización Mundial de la Salud",
+      "fecha": "1946 (en vigor el 7 de abril de 1948)",
+      "url": "https://www.who.int/es/about/governance/constitution"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué día entró en vigor la Constitución de la OMS?",
+     "opciones": [
+      "El 7 de abril de 1948",
+      "El 22 de julio de 1946",
+      "El 1 de enero de 1950"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en el Día Mundial de la Salud: ¿qué recuerda esa fecha?",
+     "tras": "Entró en vigor el 7 de abril de 1948. Por eso ese día es el Día Mundial de la Salud.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Constitución de la Organización Mundial de la Salud",
+      "organismo": "Organización Mundial de la Salud",
+      "fecha": "1946 (en vigor el 7 de abril de 1948)",
+      "url": "https://www.who.int/es/about/governance/constitution"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Firmada en 1946 y en vigor en {}: esa es la fecha en que nace la OMS.",
+     "opciones": [
+      "1948",
+      "1946",
+      "1958"
+     ],
+     "correcta": 0,
+     "pista": "¿Cuándo empieza a existir de verdad una organización: al firmar o al entrar en vigor su texto?",
+     "tras": "La OMS existe desde que su Constitución entra en vigor: 1948.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Constitución de la Organización Mundial de la Salud",
+      "organismo": "Organización Mundial de la Salud",
+      "fecha": "1946 (en vigor el 7 de abril de 1948)",
+      "url": "https://www.who.int/es/about/governance/constitution"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La Constitución de la OMS se firmó en Nueva York en 1946, pero la OMS nació cuando entró en vigor, el 7 de abril de 1948. Ese día se celebra cada año el Día Mundial de la Salud.",
+    "truco": "Se firma en el 46, nace en el 48: el 7 de abril, Día Mundial de la Salud.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "Constitución de la Organización Mundial de la Salud",
+      "organismo": "Organización Mundial de la Salud",
+      "fecha": "1946 (en vigor el 7 de abril de 1948)",
+      "url": "https://www.who.int/es/about/governance/constitution"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-salud-ausencia-enfermedad",
+   "subdestreza": "t9-salud",
+   "creencia": "Estar sano es no tener enfermedades: la salud es cosa del cuerpo y, como mucho, de la mente.",
+   "por_que_tienta": "Es el concepto de salud de toda la vida, y en el día a día vamos al médico cuando algo falla.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Según la OMS, la salud es solo la ausencia de afecciones o enfermedades.",
+     "correcta": false,
+     "pista": "Lee el final de la definición: «y no solamente…». ¿Qué te dice ese «no solamente»?",
+     "tras": "La OMS dice justo lo contrario: no basta con no estar enfermo.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Constitución de la Organización Mundial de la Salud",
+      "organismo": "Organización Mundial de la Salud",
+      "fecha": "1946 (en vigor el 7 de abril de 1948)",
+      "url": "https://www.who.int/es/about/governance/constitution",
+      "cita": "La salud es un estado de completo bienestar físico, mental y social, y no solamente la ausencia de afecciones o enfermedades."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué tres dimensiones nombra la definición de salud de la OMS?",
+     "opciones": [
+      "Física, mental y social",
+      "Física y mental",
+      "Física, laboral y económica"
+     ],
+     "correcta": 0,
+     "pista": "Además del cuerpo y de la mente, ¿qué parte de la vida de una persona puede ir bien o mal?",
+     "tras": "Bienestar físico, mental y social. La dimensión social es la que más se olvida.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Constitución de la Organización Mundial de la Salud",
+      "organismo": "Organización Mundial de la Salud",
+      "fecha": "1946 (en vigor el 7 de abril de 1948)",
+      "url": "https://www.who.int/es/about/governance/constitution",
+      "cita": "La salud es un estado de completo bienestar físico, mental y social, y no solamente la ausencia de afecciones o enfermedades."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La OMS define la salud como un estado de completo bienestar físico, mental y social, y no solamente la ausencia de afecciones o enfermedades. Es un concepto positivo: habla de bienestar, no solo de no estar enfermo.",
+    "truco": "Salud OMS = físico + mental + social, y «no solamente» ausencia de enfermedad.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "Constitución de la Organización Mundial de la Salud",
+      "organismo": "Organización Mundial de la Salud",
+      "fecha": "1946 (en vigor el 7 de abril de 1948)",
+      "url": "https://www.who.int/es/about/governance/constitution",
+      "cita": "La salud es un estado de completo bienestar físico, mental y social, y no solamente la ausencia de afecciones o enfermedades."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-oms-dirige-paises",
+   "subdestreza": "t9-salud",
+   "creencia": "La OMS manda sobre la sanidad de cada país: dicta normas obligatorias y dirige la salud mundial.",
+   "por_que_tienta": "Es la gran autoridad sanitaria internacional y sus recomendaciones salen en las noticias como si fueran órdenes.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Quién decide cómo se organiza la sanidad pública en España?",
+     "opciones": [
+      "El Estado y las comunidades autónomas",
+      "La OMS",
+      "La Unión Europea en exclusiva"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en el tema 1: ¿quién tiene competencias en sanidad según la Constitución?",
+     "tras": "La sanidad de cada país la organiza cada Estado. La OMS no la gestiona.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: unidades de salud y enfermedad y de determinantes de la salud)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "La OMS nace con la idea fundamental de {} criterios y estrategias en materia de salud entre los países.",
+     "opciones": [
+      "unificar",
+      "imponer",
+      "financiar"
+     ],
+     "correcta": 0,
+     "pista": "Si cada país manda en su sanidad, ¿qué puede aportar un organismo de todos ellos?",
+     "tras": "La OMS coordina: pone a los países de acuerdo en criterios y estrategias comunes.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Constitución de la Organización Mundial de la Salud",
+      "organismo": "Organización Mundial de la Salud",
+      "fecha": "1946 (en vigor el 7 de abril de 1948)",
+      "url": "https://www.who.int/es/about/governance/constitution"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La OMS es el organismo de Naciones Unidas especializado en salud. Coordina la acción sanitaria internacional y busca unificar criterios y estrategias, pero cada país organiza su propia sanidad. El examen del SCS de 2023 dio como respuesta «unificar criterios y estrategias en materia de salud».",
+    "truco": "La OMS coordina y unifica; no gobierna la sanidad de cada país.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "Constitución de la Organización Mundial de la Salud",
+      "organismo": "Organización Mundial de la Salud",
+      "fecha": "1946 (en vigor el 7 de abril de 1948)",
+      "url": "https://www.who.int/es/about/governance/constitution"
+     },
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: unidades de salud y enfermedad y de determinantes de la salud)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-determinante-no-habitos",
+   "subdestreza": "t9-salud",
+   "creencia": "Lo que más pesa en la salud no depende de nuestros hábitos: es el sistema sanitario, la genética o el entorno.",
+   "por_que_tienta": "El sistema sanitario es lo más visible y lo que más dinero cuesta, y la genética parece un destino.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuántos determinantes de la salud describió Lalonde en 1974?",
+     "opciones": [
+      "Cuatro: biología humana, medio ambiente, estilo de vida y sistema sanitario",
+      "Dos: genética y entorno",
+      "Tres: biología, entorno y sistema sanitario"
+     ],
+     "correcta": 0,
+     "pista": "Uno depende de lo que hacemos cada día. ¿Lo ves en alguna de las listas?",
+     "tras": "Lalonde describe cuatro determinantes, y uno de ellos es el estilo de vida.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: unidades de salud y enfermedad y de determinantes de la salud)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "De esos cuatro, ¿cuál influye más en el nivel de salud?",
+     "opciones": [
+      "El estilo de vida",
+      "El sistema de asistencia sanitaria",
+      "La biología humana"
+     ],
+     "correcta": 0,
+     "pista": "Tabaco, alimentación, ejercicio, alcohol: ¿en qué determinante entran?",
+     "tras": "El estilo de vida es el que más influye. El sistema sanitario es el que más gasto recibe y el que menos influye.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: unidades de salud y enfermedad y de determinantes de la salud)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Según el modelo de Lalonde (1974), la salud depende de cuatro determinantes: biología humana, medio ambiente, estilo de vida y sistema de asistencia sanitaria. El estilo de vida es el que más influye y el sistema sanitario el que menos, aunque se lleva la mayor parte del gasto.",
+    "truco": "Lalonde: lo que haces pesa más que el hospital.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: unidades de salud y enfermedad y de determinantes de la salud)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-swaroop-60",
+   "subdestreza": "t9-indicadores",
+   "creencia": "El índice de Swaroop cuenta las muertes de mayores de 60 o 65 años.",
+   "por_que_tienta": "Hoy asociamos la vejez a los 65, así que esa edad parece la lógica.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "El índice de Swaroop es el porcentaje de defunciones de personas de {} años o más sobre el total de defunciones.",
+     "opciones": [
+      "50",
+      "60",
+      "65"
+     ],
+     "correcta": 0,
+     "pista": "El índice se ideó a mediados del siglo XX, cuando la esperanza de vida era más baja. ¿Qué umbral tendría sentido entonces?",
+     "tras": "El umbral es 50 años: mide qué parte de los que mueren llegaron al menos a esa edad.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Si de 1.000 defunciones, 900 son de personas de 50 años o más, el índice de Swaroop es del 90 %.",
+     "correcta": true,
+     "pista": "Divide las muertes de 50 o más entre el total de muertes. ¿Qué porcentaje sale?",
+     "tras": "900 de 1.000 son el 90 %. El índice compara muertes con muertes, siempre con el corte en 50.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El índice de Swaroop (o de Swaroop-Uemura) es la proporción, en porcentaje, de defunciones de personas de 50 o más años respecto al total de defunciones del periodo.",
+    "truco": "Swaroop: los que mueren con 50 o más, de cada 100 que mueren.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-swaroop-es-tasa",
+   "subdestreza": "t9-indicadores",
+   "creencia": "El índice de Swaroop es una tasa de mortalidad general: muertes por cada 1.000 o 10.000 habitantes, o la edad media al morir.",
+   "por_que_tienta": "Es un indicador de mortalidad, y la mayoría de los que se estudian son tasas por habitantes.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué va en el denominador del índice de Swaroop?",
+     "opciones": [
+      "El total de defunciones",
+      "La población total",
+      "Los nacidos vivos"
+     ],
+     "correcta": 0,
+     "pista": "El índice responde a: «de todos los que han muerto, ¿qué parte…?». ¿Sobre qué se calcula entonces?",
+     "tras": "Se divide entre el total de defunciones, no entre la población.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "El índice de Swaroop es una proporción entre defunciones, no una tasa por habitantes.",
+     "correcta": true,
+     "pista": "¿Aparece la población viva en algún lugar del cálculo?",
+     "tras": "Es una proporción: muertes de 50 o más entre todas las muertes, en porcentaje.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El índice de Swaroop no es una tasa por habitantes ni una edad media: es la proporción de defunciones de personas de 50 o más años sobre el total de defunciones. La tasa bruta de mortalidad, en cambio, sí divide entre la población.",
+    "truco": "Swaroop: muertes entre muertes.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-swaroop-alto-malo",
+   "subdestreza": "t9-indicadores",
+   "creencia": "Un índice de Swaroop alto es mala señal, porque mide muertes.",
+   "por_que_tienta": "Casi todos los indicadores de mortalidad funcionan así: cuanto más alto, peor.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "Si el índice de Swaroop es alto, ¿a qué edad muere la mayoría?",
+     "opciones": [
+      "Con 50 años o más",
+      "Antes de los 50",
+      "No se puede saber"
+     ],
+     "correcta": 0,
+     "pista": "El índice cuenta qué parte de los muertos superaba los 50. Si esa parte es grande…",
+     "tras": "Un Swaroop alto significa que casi todos los que mueren lo hacen tarde.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Entonces, un Swaroop alto indica…",
+     "opciones": [
+      "Buen nivel de salud",
+      "Mal nivel de salud",
+      "Mucha mortalidad infantil"
+     ],
+     "correcta": 0,
+     "pista": "¿Es buena o mala noticia que la gente muera mayor?",
+     "tras": "Morir mayor es señal de buena salud de la población: Swaroop alto, país más sano.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Cuanto más alto es el índice de Swaroop, mejor es el nivel de salud: indica que la mayoría de las muertes se producen a edades avanzadas. En los países desarrollados supera el 90 %.",
+    "truco": "Swaroop alto, salud alta.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-mortalidad-infantil-5-anos",
+   "subdestreza": "t9-indicadores",
+   "creencia": "La tasa de mortalidad infantil cuenta las muertes de los niños pequeños, hasta los 5 años, sobre toda la población.",
+   "por_que_tienta": "«Infantil» suena a toda la infancia, y otras tasas se calculan sobre la población total.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "La mortalidad infantil cuenta las defunciones de menores de {}.",
+     "opciones": [
+      "un año",
+      "cinco años",
+      "28 días"
+     ],
+     "correcta": 0,
+     "pista": "Hay otro indicador que se llama «de menores de 5 años» y otro «neonatal». ¿Qué tramo queda para la infantil?",
+     "tras": "Infantil es el primer año de vida. La neonatal son los primeros 28 días.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Entre qué se dividen esas defunciones?",
+     "opciones": [
+      "Los nacidos vivos del mismo año",
+      "La población total",
+      "Todas las defunciones"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué grupo de personas podía morir antes de cumplir un año?",
+     "tras": "Se divide entre los nacidos vivos del año y se expresa por cada 1.000.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La tasa de mortalidad infantil es el número de defunciones de menores de un año por cada 1.000 nacidos vivos en el mismo año. Es uno de los indicadores más sensibles del nivel de salud de un país.",
+    "truco": "Infantil: menos de 1 año, por 1.000 nacidos vivos.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-indirecto-mide-cuerpo",
+   "subdestreza": "t9-indicadores",
+   "creencia": "Los indicadores indirectos son los que se miden en las personas o en sus muertes: peso, talla, mortalidad o morbilidad.",
+   "por_que_tienta": "Todo indicador es una medida, y lo que se mide en el cuerpo parece una forma indirecta de ver la salud.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué mide un indicador indirecto de salud?",
+     "opciones": [
+      "Condiciones que influyen en la salud, como la riqueza o la educación",
+      "La enfermedad o la muerte de la población",
+      "El peso y la talla de los niños"
+     ],
+     "correcta": 0,
+     "pista": "Si un indicador es «indirecto», ¿mira la salud misma o algo que la rodea?",
+     "tras": "Los indirectos no miden la salud, sino condiciones relacionadas con ella.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores directos e indirectos. La clave del examen SCS 2026 (pregunta 16) da la esperanza de vida al nacer y la renta per cápita como indirectos)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Según la clave del examen del SCS de 2026, la esperanza de vida al nacer y la renta per cápita son indicadores indirectos de salud.",
+     "correcta": true,
+     "pista": "Fíjate en que ninguna de las dos es una medida tomada en el cuerpo de una persona concreta.",
+     "tras": "Para el SCS, renta per cápita y esperanza de vida al nacer son indirectos; los índices antropométricos, no.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores directos e indirectos. La clave del examen SCS 2026 (pregunta 16) da la esperanza de vida al nacer y la renta per cápita como indirectos)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los indicadores indirectos reflejan condiciones que influyen en la salud de una población, como la renta per cápita o el nivel educativo. La clave del examen del SCS de 2026 incluye además la esperanza de vida al nacer y deja fuera los índices antropométricos. Mortalidad y morbilidad miden la salud directamente.",
+    "truco": "Indirecto = lo que rodea a la salud (dinero, estudios), no la medida del cuerpo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores directos e indirectos. La clave del examen SCS 2026 (pregunta 16) da la esperanza de vida al nacer y la renta per cápita como indirectos)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-etimologia-etiologia",
+   "subdestreza": "t9-conceptos",
+   "creencia": "Etimología y etiología son lo mismo: el estudio del origen.",
+   "por_que_tienta": "Se escriben casi igual y las dos hablan de «origen».",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué estudia la etimología?",
+     "opciones": [
+      "El origen de las palabras",
+      "El origen de las enfermedades",
+      "Los signos de la enfermedad"
+     ],
+     "correcta": 0,
+     "pista": "¿Has visto la palabra «etimología» en un diccionario o en un libro de medicina?",
+     "tras": "La etimología es de la lingüística: de dónde viene una palabra.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "La {} estudia las causas de las enfermedades.",
+     "opciones": [
+      "etiología",
+      "etimología",
+      "patogenia"
+     ],
+     "correcta": 0,
+     "pista": "Busca la que lleva «etio-», de causa.",
+     "tras": "Etiología: el «por qué» de la enfermedad.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La etiología estudia las causas de las enfermedades. La etimología es otra cosa: el origen de las palabras. Comparten raíz griega (étymos, aitía) pero no significado.",
+    "truco": "EtIOlogía, causa de la enfermedad; etiMOlogía, de las palabras (MOts).",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-patogenia-es-causa",
+   "subdestreza": "t9-conceptos",
+   "creencia": "La patogenia es la causa de la enfermedad.",
+   "por_que_tienta": "«Pato-» es enfermedad y «-genia» suena a «origen», así que parece la causa.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "Si la etiología responde a «¿por qué enfermo?», ¿a qué responde la patogenia?",
+     "opciones": [
+      "«¿Cómo se produce y se desarrolla la enfermedad?»",
+      "«¿Qué signos da?»",
+      "«¿Cuándo se curará?»"
+     ],
+     "correcta": 0,
+     "pista": "Una bacteria es la causa. ¿Qué nombre recibe lo que hace después dentro del cuerpo?",
+     "tras": "La patogenia es el mecanismo: cómo actúa la causa hasta producir la enfermedad.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La entrada del bacilo de Koch es etiología; cómo forma lesiones en el pulmón es patogenia.",
+     "correcta": true,
+     "pista": "Separa el agente del proceso que desencadena.",
+     "tras": "Causa (etiología) y mecanismo (patogenia) son dos preguntas distintas sobre la misma enfermedad.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La etiología estudia las causas de la enfermedad; la patogenia, el mecanismo por el que esa causa produce la enfermedad y la hace evolucionar.",
+    "truco": "Etiología, ¿por qué?; patogenia, ¿cómo?",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-semiologia-es-diagnostico",
+   "subdestreza": "t9-conceptos",
+   "creencia": "Semiología, sintomatología, fisiopatología y diagnóstico vienen a ser lo mismo: estudiar la enfermedad.",
+   "por_que_tienta": "Todos son pasos de la misma tarea clínica y en la práctica van juntos.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué estudia la semiología?",
+     "opciones": [
+      "Los signos y síntomas",
+      "Las causas",
+      "Los tratamientos"
+     ],
+     "correcta": 0,
+     "pista": "«Semio-» es la raíz de «señal». ¿Qué señales da una enfermedad?",
+     "tras": "La semiología estudia los signos y síntomas y cómo buscarlos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Con signos, síntomas, historia, exploración y pruebas, el proceso de identificar la enfermedad se llama…",
+     "opciones": [
+      "Diagnóstico",
+      "Sintomatología",
+      "Fisiopatología"
+     ],
+     "correcta": 0,
+     "pista": "¿Cómo se llama el resultado que el médico escribe en el informe: «tiene una neumonía»?",
+     "tras": "Diagnosticar es identificar la enfermedad usando todos esos datos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Y la fisiopatología?",
+     "opciones": [
+      "Estudia cómo se alteran las funciones del organismo en la enfermedad",
+      "Identifica la enfermedad",
+      "Predice cómo evolucionará"
+     ],
+     "correcta": 0,
+     "pista": "Fisiología es cómo funciona el cuerpo sano. Añádele «pato-».",
+     "tras": "Fisiopatología: las funciones alteradas. Predecir la evolución es el pronóstico.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Semiología: estudio de signos y síntomas. Diagnóstico: identificar la enfermedad con signos, síntomas, historia clínica, exploración y pruebas. Fisiopatología: cómo se alteran las funciones del organismo. Pronóstico: cómo se prevé que evolucione.",
+    "truco": "Señales (semiología) → nombre (diagnóstico) → futuro (pronóstico).",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-signo-sintoma-igual",
+   "subdestreza": "t9-conceptos",
+   "creencia": "Signo y síntoma son lo mismo: cualquier manifestación de la enfermedad.",
+   "por_que_tienta": "En la calle se usan como sinónimos.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Quién percibe un síntoma?",
+     "opciones": [
+      "La persona enferma, que lo cuenta",
+      "El profesional, que lo mide",
+      "Ambos por igual"
+     ],
+     "correcta": 0,
+     "pista": "¿Puedes medir con un aparato el dolor de cabeza de otra persona?",
+     "tras": "El síntoma es subjetivo: lo siente y lo cuenta la persona.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuál de estas es un signo?",
+     "opciones": [
+      "Una temperatura de 38,5 °C medida",
+      "Un dolor de cabeza",
+      "Sensación de náuseas"
+     ],
+     "correcta": 0,
+     "pista": "Busca la que alguien de fuera puede comprobar.",
+     "tras": "El signo es objetivo: se observa o se mide.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El síntoma es subjetivo: lo percibe y lo cuenta la persona (dolor, náuseas, cansancio). El signo es objetivo: lo observa o mide el profesional (fiebre medida, tensión arterial, edema).",
+    "truco": "Síntoma lo Siente el paciente; signo lo ve el sanitario.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-enfermar-solo-fisico",
+   "subdestreza": "t9-conceptos",
+   "creencia": "Enfermar afecta al cuerpo; lo psicológico, lo social y la familia son otra cosa.",
+   "por_que_tienta": "La enfermedad se diagnostica y se trata en el cuerpo, y lo demás parece secundario.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Una baja larga por enfermedad puede afectar a la economía y a las relaciones de la persona.",
+     "correcta": true,
+     "pista": "Piensa en alguien ingresado un mes: ¿qué cambia en su vida además del cuerpo?",
+     "tras": "Enfermar tiene efectos sociales: trabajo, ingresos, relaciones.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el hecho de enfermar y las reacciones psicológicas ante la enfermedad)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿A quién más afecta la enfermedad, además de a la persona enferma?",
+     "opciones": [
+      "A su familia y su entorno",
+      "A nadie más",
+      "Solo al personal sanitario"
+     ],
+     "correcta": 0,
+     "pista": "¿Quién la acompaña, la cuida y reorganiza su vida?",
+     "tras": "La familia también vive la enfermedad: cuidados, miedo, cambios de rol.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el hecho de enfermar y las reacciones psicológicas ante la enfermedad)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El hecho de enfermar afecta a la persona entera: efectos físicos (dolor, limitación), psicológicos (miedo, ansiedad, cambios de ánimo) y sociales (trabajo, economía, rol familiar). También afecta a la familia. El medio físico, social y cultural influye en cómo se vive y se afronta.",
+    "truco": "Se enferma entero: cuerpo, mente, vida social y familia.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el hecho de enfermar y las reacciones psicológicas ante la enfermedad)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-reaccion-patologica",
+   "subdestreza": "t9-conceptos",
+   "creencia": "Si una persona enferma se angustia, niega lo que tiene o se vuelve dependiente, es que tiene un problema psiquiátrico añadido.",
+   "por_que_tienta": "Son conductas llamativas y parecen fuera de lo normal.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "La ansiedad y el miedo al enfermar son reacciones esperables.",
+     "correcta": true,
+     "pista": "¿Cómo te sentirías tú si te dijeran que tienen que operarte?",
+     "tras": "Son reacciones normales de adaptación, no una enfermedad añadida.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el hecho de enfermar y las reacciones psicológicas ante la enfermedad)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Un adulto ingresado que pide que todo se lo hagan, como un niño, muestra…",
+     "opciones": [
+      "Regresión, una reacción frecuente al enfermar",
+      "Un trastorno psiquiátrico grave",
+      "Mala educación"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué palabra describe volver a conductas de una etapa anterior?",
+     "tras": "La regresión es una reacción habitual ante la enfermedad, sobre todo en el ingreso.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el hecho de enfermar y las reacciones psicológicas ante la enfermedad)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Ante la enfermedad son frecuentes la ansiedad, el miedo, la negación, la regresión, la agresividad o la depresión reactiva. Forman parte de la adaptación y piden comprensión y apoyo, no una etiqueta psiquiátrica.",
+    "truco": "Reaccionar a la enfermedad es normal; ayudar a adaptarse es nuestro trabajo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: el hecho de enfermar y las reacciones psicológicas ante la enfermedad)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-anemia-otro-termino",
+   "subdestreza": "t9-conceptos",
+   "creencia": "Cuando baja la hemoglobina se habla de leucemia, trombocitosis o hemocromatosis: todos son «problemas de la sangre».",
+   "por_que_tienta": "Son términos de hematología que suenan parecidos y se estudian juntos.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué célula de la sangre lleva la hemoglobina?",
+     "opciones": [
+      "El glóbulo rojo",
+      "El glóbulo blanco",
+      "La plaqueta"
+     ],
+     "correcta": 0,
+     "pista": "La hemoglobina transporta el oxígeno. ¿Qué células dan el color rojo a la sangre?",
+     "tras": "La hemoglobina va en los glóbulos rojos (hematíes); el hematocrito es el porcentaje de sangre que ocupan.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Entonces, trombocitosis y leucemia ¿de qué células hablan?",
+     "opciones": [
+      "Plaquetas y glóbulos blancos",
+      "Glóbulos rojos las dos",
+      "Del hierro"
+     ],
+     "correcta": 0,
+     "pista": "«Trombo-» se relaciona con la coagulación y «leuco-» significa blanco.",
+     "tras": "Trombocitosis: exceso de plaquetas. Leucemia: cáncer de glóbulos blancos. Hemocromatosis: exceso de hierro.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "La disminución de la hemoglobina y del hematocrito por debajo de lo normal se llama {}.",
+     "opciones": [
+      "anemia",
+      "trombocitosis",
+      "leucemia"
+     ],
+     "correcta": 0,
+     "pista": "«An-» significa falta y «-emia», sangre.",
+     "tras": "Anemia: falta de hemoglobina o de glóbulos rojos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Anemia es la disminución de la concentración de hemoglobina y del hematocrito por debajo de los valores normales. No hay que confundirla con la trombocitosis (exceso de plaquetas), la leucemia (cáncer de los glóbulos blancos) ni la hemocromatosis (acumulación de hierro).",
+    "truco": "An-emia: falta de sangre roja.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-cribado-primaria",
+   "subdestreza": "t9-prevencion",
+   "creencia": "Un cribado es prevención primaria, porque se hace a gente sana.",
+   "por_que_tienta": "Las personas cribadas no tienen síntomas y se sienten sanas.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué busca un cribado?",
+     "opciones": [
+      "Una enfermedad que ya ha empezado pero aún no da síntomas",
+      "Evitar que la enfermedad aparezca",
+      "Reducir secuelas"
+     ],
+     "correcta": 0,
+     "pista": "Una mamografía, ¿evita el cáncer o lo encuentra?",
+     "tras": "El cribado encuentra la enfermedad pronto; no impide que aparezca.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Detectar pronto una enfermedad ya iniciada es prevención…",
+     "opciones": [
+      "Secundaria",
+      "Primaria",
+      "Terciaria"
+     ],
+     "correcta": 0,
+     "pista": "Primaria actúa antes de que exista la enfermedad. ¿Es el caso?",
+     "tras": "Detección precoz = prevención secundaria.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La prevención primaria actúa antes de que aparezca la enfermedad (vacunas, hábitos). La secundaria detecta la enfermedad en fase inicial, sin síntomas, para tratarla antes: aquí entran los cribados. La terciaria reduce secuelas y complicaciones.",
+    "truco": "Primaria evita, secundaria encuentra, terciaria repara.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-vacuna-no-primaria",
+   "subdestreza": "t9-prevencion",
+   "creencia": "Vacunar a un grupo de riesgo, como los mayores, es prevención secundaria o terciaria.",
+   "por_que_tienta": "Se vacuna a personas mayores o con enfermedades previas, y parece que se actúa sobre algo que ya existe.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿La gripe que evita la vacuna existe ya en la persona vacunada?",
+     "opciones": [
+      "No, la vacuna evita que aparezca",
+      "Sí, la vacuna la detecta",
+      "Sí, la vacuna la cura"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué hace una vacuna: prevenir un contagio o tratar una infección?",
+     "tras": "La vacuna actúa antes de que exista la enfermedad.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Que la persona vacunada sea mayor o tenga otras enfermedades no cambia el nivel: la vacuna es prevención {}.",
+     "opciones": [
+      "primaria",
+      "secundaria",
+      "terciaria"
+     ],
+     "correcta": 0,
+     "pista": "El nivel depende de en qué momento de la enfermedad que quieres evitar actúas.",
+     "tras": "Vacunar siempre es primaria, sea quien sea el vacunado.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La vacunación es prevención primaria: evita que la enfermedad aparezca. El nivel de prevención se decide mirando la enfermedad que se quiere prevenir, no la edad ni las otras enfermedades de la persona.",
+    "truco": "Vacuna = primaria, a cualquier edad.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-terciaria-curar",
+   "subdestreza": "t9-prevencion",
+   "creencia": "La prevención terciaria es curar la enfermedad aguda; la rehabilitación es otra cosa, o es secundaria.",
+   "por_que_tienta": "«Terciaria» suena al hospital y al tratamiento, y la rehabilitación parece algo aparte.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "Tras un ictus, ¿qué pretende la rehabilitación?",
+     "opciones": [
+      "Reducir secuelas y recuperar funciones",
+      "Evitar el primer ictus",
+      "Detectar el ictus antes de que dé síntomas"
+     ],
+     "correcta": 0,
+     "pista": "Cuando empieza la rehabilitación, ¿ya ha ocurrido el ictus?",
+     "tras": "La rehabilitación actúa sobre una enfermedad ya establecida para limitar sus consecuencias.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Reducir secuelas, complicaciones y recaídas es prevención…",
+     "opciones": [
+      "Terciaria",
+      "Secundaria",
+      "Primaria"
+     ],
+     "correcta": 0,
+     "pista": "Primaria evita, secundaria detecta pronto. ¿Qué queda?",
+     "tras": "Terciaria: reducir secuelas y reintegrar a la persona.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La prevención terciaria actúa cuando la enfermedad ya está establecida para reducir secuelas, complicaciones y recaídas: rehabilitación, reinserción, educación del paciente crónico.",
+    "truco": "Terciaria repara: rehabilitación.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-cribados-cancer",
+   "subdestreza": "t9-prevencion",
+   "creencia": "No tengo claro qué cánceres tienen cribado poblacional ni con qué prueba: podría ser cualquiera de los frecuentes, como el de próstata con PSA.",
+   "por_que_tienta": "El de próstata es muy frecuente y el PSA se pide mucho en las analíticas.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué tres cribados de cáncer forman parte de la cartera común del SNS?",
+     "opciones": [
+      "Mama, cérvix y colorrectal",
+      "Mama, próstata y pulmón",
+      "Colorrectal, próstata y piel"
+     ],
+     "correcta": 0,
+     "pista": "Dos son de mujeres y uno es de ambos sexos. ¿Qué lista encaja?",
+     "tras": "Mama, cuello de útero (cérvix) y colorrectal. El de próstata no está.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Cartera común básica de servicios del SNS: programas de cribado poblacional de cáncer (Orden SSI/2065/2014)",
+      "organismo": "Ministerio de Sanidad",
+      "fecha": "2014",
+      "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/home.htm"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "El PSA se ofrece como cribado poblacional a todos los hombres a partir de los 50 años.",
+     "correcta": false,
+     "pista": "Si próstata no estaba entre los tres cribados, ¿puede haber un cribado poblacional con PSA?",
+     "tras": "No hay cribado poblacional de próstata: el PSA no ha demostrado más beneficio que daño a escala de población.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Cartera común básica de servicios del SNS: programas de cribado poblacional de cáncer (Orden SSI/2065/2014)",
+      "organismo": "Ministerio de Sanidad",
+      "fecha": "2014",
+      "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/home.htm"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué prueba y a quién se hace en el cribado de mama?",
+     "opciones": [
+      "Mamografía cada dos años a mujeres de 50 a 69",
+      "Mamografía anual desde los 40",
+      "Ecografía cada dos años desde los 50"
+     ],
+     "correcta": 0,
+     "pista": "La edad diana va de los 50 a los 69, y la prueba es una radiografía de la mama.",
+     "tras": "Mama: mamografía bienal de 50 a 69. Colon: sangre oculta en heces bienal de 50 a 69. Cérvix: de 25 a 65.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Cartera común básica de servicios del SNS: programas de cribado poblacional de cáncer (Orden SSI/2065/2014)",
+      "organismo": "Ministerio de Sanidad",
+      "fecha": "2014",
+      "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/home.htm"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La cartera común del SNS incluye tres cribados poblacionales de cáncer: mama (mamografía cada dos años, mujeres de 50 a 69), colorrectal (sangre oculta en heces cada dos años, de 50 a 69) y cérvix (mujeres de 25 a 65, con citología o prueba de VPH según la edad). No hay cribado poblacional de próstata.",
+    "truco": "Mama, cuello y colon. Próstata, no.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "Cartera común básica de servicios del SNS: programas de cribado poblacional de cáncer (Orden SSI/2065/2014)",
+      "organismo": "Ministerio de Sanidad",
+      "fecha": "2014",
+      "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/home.htm"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-promocion-igual-prevencion",
+   "subdestreza": "t9-promocion",
+   "creencia": "Promoción de la salud y prevención de la enfermedad son lo mismo.",
+   "por_que_tienta": "Las dos buscan que la gente esté mejor y se trabajan en los mismos programas.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Hacia dónde mira la prevención?",
+     "opciones": [
+      "Hacia una enfermedad concreta que se quiere evitar",
+      "Hacia la salud en general",
+      "Hacia el entorno laboral"
+     ],
+     "correcta": 0,
+     "pista": "Una vacuna previene… ¿qué? Siempre puedes ponerle nombre.",
+     "tras": "La prevención tiene siempre una enfermedad diana.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Y la promoción de la salud?",
+     "opciones": [
+      "Capacitar a las personas para controlar y mejorar su salud",
+      "Evitar una enfermedad concreta",
+      "Detectarla a tiempo"
+     ],
+     "correcta": 0,
+     "pista": "Lee la definición de Ottawa: «medios necesarios para mejorar su salud y ejercer un mayor control».",
+     "tras": "La promoción mira a la salud y a la capacidad de las personas, no a una enfermedad.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Carta de Ottawa para la Promoción de la Salud",
+      "organismo": "Organización Mundial de la Salud",
+      "fecha": "1986",
+      "url": "https://www.who.int/teams/health-promotion/enhanced-wellbeing/first-global-conference",
+      "cita": "La promoción de la salud consiste en proporcionar a los pueblos los medios necesarios para mejorar su salud y ejercer un mayor control sobre la misma."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La prevención se centra en evitar enfermedades concretas o sus consecuencias. La promoción de la salud, según la Carta de Ottawa, da a las personas los medios para mejorar su salud y controlarla mejor: entornos saludables, políticas públicas y habilidades personales.",
+    "truco": "Prevenir es contra algo; promover es a favor de la salud.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "Carta de Ottawa para la Promoción de la Salud",
+      "organismo": "Organización Mundial de la Salud",
+      "fecha": "1986",
+      "url": "https://www.who.int/teams/health-promotion/enhanced-wellbeing/first-global-conference",
+      "cita": "La promoción de la salud consiste en proporcionar a los pueblos los medios necesarios para mejorar su salud y ejercer un mayor control sobre la misma."
+     },
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-ottawa-alma-ata",
+   "subdestreza": "t9-promocion",
+   "creencia": "La promoción de la salud se definió en Alma-Ata, o Alma-Ata y Ottawa son la misma conferencia.",
+   "por_que_tienta": "Las dos son conferencias de la OMS muy citadas y se estudian juntas.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿De qué trata la Declaración de Alma-Ata (1978)?",
+     "opciones": [
+      "De la atención primaria de salud",
+      "De la promoción de la salud",
+      "De la fundación de la OMS"
+     ],
+     "correcta": 0,
+     "pista": "Alma-Ata lanzó el lema «Salud para todos en el año 2000» a través de un nivel de atención. ¿Cuál?",
+     "tras": "Alma-Ata (1978) es la conferencia de la atención primaria.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: unidades de salud y enfermedad y de determinantes de la salud)"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "La Carta de Ottawa sobre promoción de la salud es de {}.",
+     "opciones": [
+      "1986",
+      "1978",
+      "1948"
+     ],
+     "correcta": 0,
+     "pista": "Es posterior a Alma-Ata, unos ocho años después.",
+     "tras": "Ottawa 1986: primera conferencia internacional de promoción de la salud.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Carta de Ottawa para la Promoción de la Salud",
+      "organismo": "Organización Mundial de la Salud",
+      "fecha": "1986",
+      "url": "https://www.who.int/teams/health-promotion/enhanced-wellbeing/first-global-conference",
+      "cita": "La promoción de la salud consiste en proporcionar a los pueblos los medios necesarios para mejorar su salud y ejercer un mayor control sobre la misma."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Alma-Ata (1978) definió la atención primaria de salud. La Carta de Ottawa (1986), primera conferencia internacional sobre promoción de la salud, la define como dar a las personas los medios para mejorar su salud y controlarla mejor.",
+    "truco": "Alma-Ata, primaria (78); Ottawa, promoción (86).",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "Carta de Ottawa para la Promoción de la Salud",
+      "organismo": "Organización Mundial de la Salud",
+      "fecha": "1986",
+      "url": "https://www.who.int/teams/health-promotion/enhanced-wellbeing/first-global-conference",
+      "cita": "La promoción de la salud consiste en proporcionar a los pueblos los medios necesarios para mejorar su salud y ejercer un mayor control sobre la misma."
+     },
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: unidades de salud y enfermedad y de determinantes de la salud)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-anciano-menos-autonomia",
+   "subdestreza": "t9-promocion",
+   "creencia": "En las personas mayores la promoción de la salud ya no busca mejorar, sino que acepten depender más.",
+   "por_que_tienta": "Envejecer trae limitaciones, y parece realista conformarse.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Uno de los objetivos de la promoción de la salud en el anciano es mantener la máxima autonomía posible.",
+     "correcta": true,
+     "pista": "¿Qué preferiría una persona mayor: valerse por sí misma o depender de otros?",
+     "tras": "Mantener la autonomía es un objetivo central en mayores.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: promoción de la salud en las personas mayores)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuál NO es un objetivo de la promoción de la salud en mayores?",
+     "opciones": [
+      "Mantener un menor grado de autonomía",
+      "Mejorar la calidad de vida",
+      "Fomentar estilos de vida saludables"
+     ],
+     "correcta": 0,
+     "pista": "Dos de las tres suman salud. ¿Cuál la resta?",
+     "tras": "Buscar menos autonomía va contra la promoción de la salud.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: promoción de la salud en las personas mayores)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La promoción de la salud en mayores busca mantener la autonomía el mayor tiempo posible, mejorar la calidad de vida, fomentar hábitos saludables y prevenir enfermedades y dependencia.",
+    "truco": "Con los mayores, más autonomía, nunca menos.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: promoción de la salud en las personas mayores)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-eps-solo-informar",
+   "subdestreza": "t9-promocion",
+   "creencia": "Educar para la salud es dar información o decir a la gente lo que tiene que hacer.",
+   "por_que_tienta": "Charlas, folletos e indicaciones son lo más visible de la educación para la salud.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Una persona puede saber que fumar es dañino y seguir fumando.",
+     "correcta": true,
+     "pista": "¿Conoces a alguien que sabe lo que le perjudica y no lo cambia?",
+     "tras": "Saber no basta: la información sola no cambia conductas.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: educación para la salud, métodos y medios)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuál es el objetivo final de la educación para la salud?",
+     "opciones": [
+      "Que la persona adopte y mantenga conductas saludables por decisión propia",
+      "Que conozca los riesgos",
+      "Que obedezca al personal sanitario"
+     ],
+     "correcta": 0,
+     "pista": "Si saber no basta y obedecer no dura, ¿qué tendría que cambiar?",
+     "tras": "La EpS busca cambios de conducta voluntarios y mantenidos, con la persona como protagonista.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: educación para la salud, métodos y medios)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La educación para la salud no se limita a informar ni a dar órdenes: busca que las personas adquieran conocimientos, actitudes y habilidades para adoptar y mantener, por decisión propia, conductas saludables.",
+    "truco": "EpS: no es informar, es capacitar para cambiar.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: educación para la salud, métodos y medios)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-eps-metodo-directo",
+   "subdestreza": "t9-promocion",
+   "creencia": "Folletos, carteles o la radio son métodos directos de educación para la salud, igual que una charla.",
+   "por_que_tienta": "Todos transmiten el mismo mensaje de salud.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "En una charla, ¿cómo está el educador respecto al público?",
+     "opciones": [
+      "Presente, con contacto directo",
+      "Separado por un medio",
+      "No hay educador"
+     ],
+     "correcta": 0,
+     "pista": "¿Puedes hacer una pregunta al autor de un cartel en el momento?",
+     "tras": "En la charla hay contacto cara a cara: es método directo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: educación para la salud, métodos y medios)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Un folleto que se lleva la persona a casa es un método…",
+     "opciones": [
+      "Indirecto",
+      "Directo",
+      "Bidireccional"
+     ],
+     "correcta": 0,
+     "pista": "Entre quien escribió el folleto y quien lo lee, ¿qué hay?",
+     "tras": "Hay un medio en medio: es indirecto.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: educación para la salud, métodos y medios)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Los métodos directos tienen contacto entre educador y educando (diálogo, entrevista, clase, charla). Los indirectos usan un medio entre ambos (carteles, folletos, prensa, radio, televisión, redes). El diálogo es el más eficaz.",
+    "truco": "Directo = cara a cara; indirecto = hay un papel o una pantalla en medio.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: educación para la salud, métodos y medios)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-vg-solo-convivencia",
+   "subdestreza": "t9-vg-ley",
+   "creencia": "La LO 1/2004 solo protege a la mujer frente a su marido o pareja con la que convive.",
+   "por_que_tienta": "La violencia doméstica se imagina dentro de casa.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Según la LO 1/2004, un exnovio que nunca convivió con la mujer puede ser agresor a efectos de la ley.",
+     "correcta": true,
+     "pista": "Lee el final del 1.1: «aun sin…».",
+     "tras": "La ley incluye a quienes estén o hayan estado ligados por relaciones de afectividad, aun sin convivencia.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOVG",
+      "articulo": "1.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a1",
+      "cita": "por parte de quienes sean o hayan sido sus cónyuges o de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "La LO 1/2004 cubre a cónyuges y parejas actuales o pasadas, «aun sin {}».",
+     "opciones": [
+      "convivencia",
+      "matrimonio",
+      "hijos"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué condición de la vida en pareja deja expresamente fuera la ley?",
+     "tras": "No hace falta vivir juntos: basta la relación de afectividad, presente o pasada.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOVG",
+      "articulo": "1.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a1",
+      "cita": "por parte de quienes sean o hayan sido sus cónyuges o de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La LO 1/2004 protege frente a la violencia ejercida por quienes sean o hayan sido cónyuges o estén o hayan estado ligados a la mujer por relaciones similares de afectividad, aun sin convivencia.",
+    "truco": "Pareja o ex, casados o no, convivan o no.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOVG",
+      "articulo": "1.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a1",
+      "cita": "por parte de quienes sean o hayan sido sus cónyuges o de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-vg-lovg-cualquier-agresor",
+   "subdestreza": "t9-vg-ley",
+   "creencia": "La LO 1/2004 cubre cualquier violencia de cualquier hombre contra una mujer.",
+   "por_que_tienta": "Se llama ley de violencia de género, y el término suena amplio.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿A qué agresores se refiere el artículo 1.1 de la LO 1/2004?",
+     "opciones": [
+      "Parejas o exparejas de la mujer",
+      "Cualquier hombre",
+      "Familiares de la mujer"
+     ],
+     "correcta": 0,
+     "pista": "Lee quiénes aparecen en el 1.1: cónyuges y personas ligadas por relaciones de afectividad.",
+     "tras": "La LO 1/2004 se centra en la pareja o expareja.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOVG",
+      "articulo": "1.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a1",
+      "cita": "por parte de quienes sean o hayan sido sus cónyuges o de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La definición de la Ley de Cantabria 1/2004 es más amplia: basta con que la violencia se base en que la víctima es mujer, en público o en privado.",
+     "correcta": true,
+     "pista": "Compara: la ley de Cantabria no habla de pareja, sino de «la pertenencia de la víctima al sexo femenino».",
+     "tras": "Por eso, para la ley de Cantabria cuenta también una agresión fuera de la pareja.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LVMCAN",
+      "articulo": "2.1",
+      "url": "https://www.boe.es/buscar/legislacion.php",
+      "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La LO 1/2004 delimita la violencia de género a la ejercida por la pareja o expareja (art. 1.1). La Ley de Cantabria 1/2004 usa una definición más amplia: toda violencia basada en la pertenencia de la víctima al sexo femenino, en público o en privado.",
+    "truco": "Estatal: pareja o ex. Cantabria: cualquier violencia por ser mujer.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOVG",
+      "articulo": "1.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a1",
+      "cita": "por parte de quienes sean o hayan sido sus cónyuges o de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia"
+     },
+     {
+      "tipo": "norma",
+      "norma": "LVMCAN",
+      "articulo": "2.1",
+      "url": "https://www.boe.es/buscar/legislacion.php",
+      "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-vg-solo-fisica",
+   "subdestreza": "t9-vg-ley",
+   "creencia": "Violencia de género es solo la agresión física, la que deja marca o acaba en condena.",
+   "por_que_tienta": "Los casos que llegan a las noticias suelen ser agresiones físicas graves.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué tipos de violencia nombra el artículo 1.3 de la LO 1/2004?",
+     "opciones": [
+      "Física y psicológica, con agresiones sexuales, amenazas, coacciones y privación de libertad",
+      "Solo física",
+      "Física y sexual"
+     ],
+     "correcta": 0,
+     "pista": "Busca la palabra que acompaña a «física» en el 1.3.",
+     "tras": "La ley incluye la violencia psicológica y enumera amenazas, coacciones y privación de libertad.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOVG",
+      "articulo": "1.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a1",
+      "cita": "comprende todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Las amenazas y las coacciones son violencia de género aunque no haya lesión física.",
+     "correcta": true,
+     "pista": "¿Deja marca una amenaza? ¿La nombra la ley?",
+     "tras": "Sí: la ley las nombra expresamente.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOVG",
+      "articulo": "1.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a1",
+      "cita": "comprende todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La LO 1/2004 comprende todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad. No hace falta lesión física.",
+    "truco": "Física, psicológica, sexual, amenazas, coacciones y privación de libertad.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOVG",
+      "articulo": "1.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a1",
+      "cita": "comprende todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-vg-cantabria-un-ambito",
+   "subdestreza": "t9-vg-ley",
+   "creencia": "La ley de Cantabria solo cubre un ámbito: el familiar o privado, o bien solo el público.",
+   "por_que_tienta": "La violencia de género se asocia al hogar, y las agresiones en la calle parecen otra cosa.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "Según la Ley de Cantabria 1/2004, la violencia de género cuenta «tanto si ocurre en {} como en la vida familiar o privada».",
+     "opciones": [
+      "público",
+      "el trabajo",
+      "la pareja"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué es lo contrario de la vida privada?",
+     "tras": "La ley cubre los dos ámbitos: público y privado.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LVMCAN",
+      "articulo": "2.1",
+      "url": "https://www.boe.es/buscar/legislacion.php",
+      "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Una agresión a una mujer por ser mujer en plena calle entra en la definición de la ley de Cantabria.",
+     "correcta": true,
+     "pista": "Si cubre público y privado, ¿queda fuera la calle?",
+     "tras": "Entra: la definición no se limita a ningún ámbito.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LVMCAN",
+      "articulo": "2.1",
+      "url": "https://www.boe.es/buscar/legislacion.php",
+      "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El artículo 2 de la Ley de Cantabria 1/2004 define la violencia de género como toda conducta activa u omisiva de violencia o agresión basada en la pertenencia de la víctima al sexo femenino, incluidas amenazas, coacción, privación ilegítima de libertad e intimidación, tanto si ocurre en público como en la vida familiar o privada.",
+    "truco": "En Cantabria: en público y en privado.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LVMCAN",
+      "articulo": "2.1",
+      "url": "https://www.boe.es/buscar/legislacion.php",
+      "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-vg-cantabria-solo-pareja",
+   "subdestreza": "t9-vg-ley",
+   "creencia": "La ley de Cantabria, como la estatal, solo cubre la violencia de la pareja o expareja.",
+   "por_que_tienta": "La LO 1/2004 es la ley más conocida y se da por hecho que todas definen igual.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿En qué basa la ley de Cantabria la violencia de género?",
+     "opciones": [
+      "En la pertenencia de la víctima al sexo femenino",
+      "En la relación de pareja",
+      "En la convivencia"
+     ],
+     "correcta": 0,
+     "pista": "Lee el artículo 2: «basada en la pertenencia de la víctima…».",
+     "tras": "El criterio es que la víctima es mujer, no la relación con el agresor.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LVMCAN",
+      "articulo": "2.1",
+      "url": "https://www.boe.es/buscar/legislacion.php",
+      "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Para la ley de Cantabria no hace falta que agresor y víctima sean o hayan sido pareja.",
+     "correcta": true,
+     "pista": "¿Aparece la palabra pareja o cónyuge en la definición de Cantabria?",
+     "tras": "No: por eso es más amplia que la estatal.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LVMCAN",
+      "articulo": "2.1",
+      "url": "https://www.boe.es/buscar/legislacion.php",
+      "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "A diferencia de la LO 1/2004, la Ley de Cantabria 1/2004 no exige relación de pareja: basta con que la violencia se base en la pertenencia de la víctima al sexo femenino.",
+    "truco": "Cantabria mira a la víctima (mujer), no a la relación.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LVMCAN",
+      "articulo": "2.1",
+      "url": "https://www.boe.es/buscar/legislacion.php",
+      "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOVG",
+      "articulo": "1.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a1",
+      "cita": "por parte de quienes sean o hayan sido sus cónyuges o de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-vg-otra-base",
+   "subdestreza": "t9-vg-ley",
+   "creencia": "La violencia de género se basa en cualquier situación de vulnerabilidad: etnia, dependencia económica, discapacidad…",
+   "por_que_tienta": "Esas situaciones aumentan el riesgo y se estudian junto a la violencia de género.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "La ley de Cantabria define la violencia de género como la basada en la pertenencia de la víctima al sexo {}.",
+     "opciones": [
+      "femenino",
+      "más vulnerable",
+      "dependiente"
+     ],
+     "correcta": 0,
+     "pista": "La palabra «género» ya te da la pista.",
+     "tras": "El fundamento es el sexo de la víctima.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LVMCAN",
+      "articulo": "2.1",
+      "url": "https://www.boe.es/buscar/legislacion.php",
+      "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La dependencia económica es un factor de riesgo, pero no es lo que define la violencia de género.",
+     "correcta": true,
+     "pista": "¿Deja de ser violencia de género si la mujer es independiente económicamente?",
+     "tras": "Los factores de riesgo influyen, pero la definición se basa en que la víctima es mujer.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LVMCAN",
+      "articulo": "2.1",
+      "url": "https://www.boe.es/buscar/legislacion.php",
+      "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Lo que define la violencia de género es que se basa en la pertenencia de la víctima al sexo femenino. La etnia, la dependencia o la discapacidad pueden aumentar el riesgo, pero no son su fundamento.",
+    "truco": "Género: por ser mujer.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LVMCAN",
+      "articulo": "2.1",
+      "url": "https://www.boe.es/buscar/legislacion.php",
+      "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-vg-no-es-sanitario",
+   "subdestreza": "t9-vg-ley",
+   "creencia": "Detectar la violencia de género es cosa de la policía y los juzgados; en sanidad solo se curan las lesiones.",
+   "por_que_tienta": "Es un delito, y los delitos los investiga la policía.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "La LO 1/2004 pide impulsar actuaciones de los profesionales sanitarios para la {} de la violencia de género.",
+     "opciones": [
+      "detección precoz",
+      "investigación policial",
+      "mediación"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué puede hacer mejor que nadie quien ve a la mujer en consulta?",
+     "tras": "La ley encarga al sistema sanitario la detección precoz.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOVG",
+      "articulo": "15.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a15",
+      "cita": "promoverán e impulsarán actuaciones de los profesionales sanitarios para la detección precoz de la violencia de género"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Una mujer que sufre violencia suele pasar por la consulta antes de denunciar.",
+     "correcta": true,
+     "pista": "¿Dónde busca ayuda primero alguien con dolor, ansiedad o insomnio?",
+     "tras": "Por eso el sistema sanitario es clave para detectarla pronto.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El artículo 15 de la LO 1/2004 encarga a las Administraciones sanitarias impulsar la detección precoz de la violencia de género por los profesionales sanitarios. Sanidad detecta, atiende, registra, informa y deriva; no investiga ni media.",
+    "truco": "En sanidad: detectar pronto, atender, registrar y derivar.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOVG",
+      "articulo": "15.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a15",
+      "cita": "promoverán e impulsarán actuaciones de los profesionales sanitarios para la detección precoz de la violencia de género"
+     },
+     {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-vg-fines-uno-solo",
+   "subdestreza": "t9-vg-ley",
+   "creencia": "La LO 1/2004 persigue un solo fin, por ejemplo solo sensibilizar, solo castigar o solo dar derechos a las víctimas.",
+   "por_que_tienta": "Cada opción que se lee es verdad, así que parece la única respuesta.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué articula la LO 1/2004 según su artículo 2?",
+     "opciones": [
+      "Un conjunto integral de medidas con varios fines",
+      "Una sola medida penal",
+      "Solo campañas de sensibilización"
+     ],
+     "correcta": 0,
+     "pista": "El nombre de la ley lo dice: «de Medidas de Protección Integral».",
+     "tras": "Integral: medidas educativas, sanitarias, laborales, sociales, penales y judiciales.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOVG",
+      "articulo": "2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a2",
+      "cita": "A través de esta Ley se articula un conjunto integral de medidas encaminadas a alcanzar los siguientes fines"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Fortalecer la sensibilización ciudadana, consagrar derechos de las víctimas y garantizar sus derechos laborales son fines del artículo 2.",
+     "correcta": true,
+     "pista": "Si la ley es integral, ¿esperas uno o varios fines?",
+     "tras": "Son tres de los fines del artículo 2; ninguno excluye a los otros.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOVG",
+      "articulo": "2.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a2",
+      "cita": "Fortalecer las medidas de sensibilización ciudadana de prevención, dotando a los poderes públicos de instrumentos eficaces en el ámbito educativo, servicios sociales, sanitario, publicitario y mediático."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El artículo 2 de la LO 1/2004 enumera varios fines de un conjunto integral de medidas: sensibilización y prevención (educativo, sanitario, publicitario…), derechos de las víctimas exigibles ante las Administraciones, derechos laborales y funcionariales, servicios sociales, tutela penal y judicial, entre otros. En el examen, si varias opciones son fines, la respuesta suele ser «todas».",
+    "truco": "Ley integral: muchos fines a la vez.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOVG",
+      "articulo": "2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a2",
+      "cita": "A través de esta Ley se articula un conjunto integral de medidas encaminadas a alcanzar los siguientes fines"
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOVG",
+      "articulo": "2.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a2",
+      "cita": "Fortalecer las medidas de sensibilización ciudadana de prevención, dotando a los poderes públicos de instrumentos eficaces en el ámbito educativo, servicios sociales, sanitario, publicitario y mediático."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-vg-implicar-familia",
+   "subdestreza": "t9-vg-sanidad",
+   "creencia": "Ante la violencia de género hay que implicar a la familia de la mujer: informarla y remitirla a los recursos.",
+   "por_que_tienta": "La familia parece un apoyo natural, y en otros problemas de salud se cuenta con ella.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "Según el Protocolo común, ¿a quién se informa y se remite a los recursos de la comunidad?",
+     "opciones": [
+      "A la mujer",
+      "A sus familiares",
+      "A su pareja"
+     ],
+     "correcta": 0,
+     "pista": "¿Quién decide sobre su propia vida y su propia salida de la violencia?",
+     "tras": "Se informa y se remite a la paciente.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+      "pagina": "Funciones del personal sanitario (recomendaciones de la OMS)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Mantener la privacidad y la confidencialidad de lo que cuenta la mujer es una de las funciones del personal sanitario.",
+     "correcta": true,
+     "pista": "Si la familia o la pareja se enteran sin su permiso, ¿qué riesgo corre ella?",
+     "tras": "La confidencialidad protege a la mujer. Romperla puede ponerla en peligro.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+      "pagina": "Funciones del personal sanitario (recomendaciones de la OMS)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El Protocolo común recoge, siguiendo a la OMS, que el personal sanitario informa y remite a las pacientes a los recursos de la comunidad y mantiene la privacidad y la confidencialidad. La mujer es la protagonista: se respeta su ritmo y sus decisiones.",
+    "truco": "A la mujer, no a la familia; y con confidencialidad.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+      "pagina": "Funciones del personal sanitario (recomendaciones de la OMS)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-vg-preguntar-solo-sospecha",
+   "subdestreza": "t9-vg-sanidad",
+   "creencia": "Solo se pregunta por la violencia si hay lesiones o una sospecha clara, o si la mujer saca el tema.",
+   "por_que_tienta": "Preguntar sin motivo parece una intromisión.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "El Protocolo pide preguntar con regularidad, cuando sea factible, a {} las mujeres sobre la violencia.",
+     "opciones": [
+      "todas",
+      "algunas",
+      "las lesionadas"
+     ],
+     "correcta": 0,
+     "pista": "Si solo se pregunta cuando hay lesiones, ¿qué violencias se escapan?",
+     "tras": "Se pregunta a todas, como tarea habitual de las actividades preventivas.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+      "pagina": "Funciones del personal sanitario (recomendaciones de la OMS)"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Preguntar por la violencia forma parte de las actividades preventivas habituales.",
+     "correcta": true,
+     "pista": "¿Es lo mismo que preguntar por el tabaco o el alcohol en una revisión?",
+     "tras": "Sí: es una pregunta rutinaria, no una acusación.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+      "pagina": "Funciones del personal sanitario (recomendaciones de la OMS)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Una de las funciones que recoge el Protocolo común es preguntar con regularidad, cuando sea factible, a todas las mujeres sobre la existencia de violencia, como tarea habitual dentro de las actividades preventivas. Así se detectan casos sin lesiones visibles.",
+    "truco": "Pregunta a todas, como quien pregunta por el tabaco.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+      "pagina": "Funciones del personal sanitario (recomendaciones de la OMS)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-vg-no-registrar",
+   "subdestreza": "t9-vg-sanidad",
+   "creencia": "Para proteger a la mujer es mejor no anotar la violencia en la historia clínica.",
+   "por_que_tienta": "Parece que escribirlo puede exponerla.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "El Protocolo común pide ofrecer atención sanitaria integral y registrarla en la historia de salud o historia clínica.",
+     "correcta": true,
+     "pista": "Si no queda escrito, ¿cómo lo sabrá el siguiente profesional, o un juez si ella denuncia?",
+     "tras": "Registrar es una función expresa: da continuidad y sirve de prueba.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+      "pagina": "Funciones del personal sanitario (recomendaciones de la OMS)"
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué protege a la mujer cuando se registra la violencia?",
+     "opciones": [
+      "La confidencialidad de la historia clínica",
+      "No escribir nada",
+      "Contarlo solo a la familia"
+     ],
+     "correcta": 0,
+     "pista": "La historia clínica tiene acceso restringido y obligación de secreto. ¿Basta eso?",
+     "tras": "Se registra, y la historia clínica está protegida por la confidencialidad.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+      "pagina": "Funciones del personal sanitario (recomendaciones de la OMS)"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Registrar la atención en la historia clínica es una función del personal sanitario. La protección viene de la confidencialidad, no de no escribir. El registro también ayuda a dimensionar el problema y puede servir en un proceso judicial.",
+    "truco": "Se atiende, se registra y se guarda el secreto.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+      "pagina": "Funciones del personal sanitario (recomendaciones de la OMS)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-vg-usa-poco-servicios",
+   "subdestreza": "t9-vg-sanidad",
+   "creencia": "Una mujer que sufre violencia apenas usa los servicios sanitarios.",
+   "por_que_tienta": "Se piensa que el agresor la aísla y no la deja salir.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "Según el Protocolo, ¿qué patrón de uso de servicios hace sospechar?",
+     "opciones": [
+      "Periodos de hiperfrecuentación y otros de abandono",
+      "Uso escaso y regular",
+      "Acudir solo a revisiones"
+     ],
+     "correcta": 0,
+     "pista": "La violencia produce muchos síntomas, pero el control del agresor a veces impide acudir. ¿Qué patrón sale de ahí?",
+     "tras": "Hiperfrecuentación alternada con largas ausencias.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+      "pagina": "Indicadores de sospecha"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "El uso repetido de urgencias y las hospitalizaciones frecuentes son indicadores de sospecha.",
+     "correcta": true,
+     "pista": "¿Más o menos urgencias, si las lesiones y las crisis se repiten?",
+     "tras": "Más: urgencias repetidas y hospitalizaciones frecuentes.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+      "pagina": "Indicadores de sospecha"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El Protocolo común recoge como indicadores de sospecha en el uso de servicios: periodos de hiperfrecuentación y otros de abandono (largas ausencias), incumplimiento de citas o tratamientos, uso repetitivo de urgencias, hospitalizaciones frecuentes y acudir con la pareja cuando antes no lo hacía.",
+    "truco": "Mucho y luego nada; urgencias una y otra vez.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+      "pagina": "Indicadores de sospecha"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-vg-sin-pareja-sospecha",
+   "subdestreza": "t9-vg-sanidad",
+   "creencia": "Es sospechoso que la mujer venga sin su pareja o que la pareja la deje sola en la consulta.",
+   "por_que_tienta": "Parece que una pareja atenta acompaña siempre.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué actitud de la pareja recoge el Protocolo como sospechosa?",
+     "opciones": [
+      "Querer estar presente en todo momento y contestar por ella",
+      "Dejarla entrar sola",
+      "No acompañarla nunca"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en el control: ¿qué haría alguien que teme lo que ella pueda contar?",
+     "tras": "La pareja controladora no la deja sola.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+      "pagina": "Indicadores de sospecha"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Es indicador de sospecha acudir {} la pareja cuando antes no lo hacía.",
+     "opciones": [
+      "con",
+      "sin",
+      "después de"
+     ],
+     "correcta": 0,
+     "pista": "Un cambio hacia más control: ¿empieza a venir acompañada o deja de venir acompañada?",
+     "tras": "Empezar a venir siempre con la pareja puede indicar control.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+      "pagina": "Indicadores de sospecha"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El Protocolo señala como sospecha que la mujer acuda con la pareja cuando antes no lo hacía, y que la pareja quiera estar presente en todo momento, conteste por ella o se muestre controladora. Si se puede, se entrevista a la mujer a solas.",
+    "truco": "La sospecha es el control: la pareja que no la deja sola.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+      "pagina": "Indicadores de sospecha"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-vg-lesion-explicada",
+   "subdestreza": "t9-vg-sanidad",
+   "creencia": "Solo es sospechosa una lesión grave, o cuando la mujer cuenta que la han agredido.",
+   "por_que_tienta": "Lo grave llama la atención, y sin relato parece que no hay caso.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuál de estos rasgos de una lesión es indicador de sospecha?",
+     "opciones": [
+      "Incongruencia entre la lesión y la explicación que se da",
+      "Que sea reciente y bien explicada",
+      "Que sea leve"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué te haría dudar de un «me caí por las escaleras»?",
+     "tras": "Una explicación que no encaja con la lesión es un indicador clásico.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+      "pagina": "Indicadores de sospecha"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "El retraso en pedir asistencia y las lesiones en distintos estadios de curación hacen sospechar.",
+     "correcta": true,
+     "pista": "¿Qué indican varias lesiones de distinta antigüedad?",
+     "tras": "Indican golpes repetidos en el tiempo y miedo o control para no acudir.",
+     "fuente": {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+      "pagina": "Indicadores de sospecha"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Entre los indicadores de sospecha en las lesiones están el retraso en la demanda de asistencia, la incongruencia entre la lesión y la explicación, las lesiones en distintos estadios de curación y las lesiones en zonas ocultas o genitales. No hace falta que la mujer lo cuente para sospechar.",
+    "truco": "Tarde, sin encajar y de distintas fechas: sospecha.",
+    "fuentes": [
+     {
+      "tipo": "guia",
+      "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+      "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+      "fecha": "2012",
+      "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+      "pagina": "Indicadores de sospecha"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-igualdad-solo-directa",
+   "subdestreza": "t9-igualdad",
+   "creencia": "Solo hay discriminación si la norma o la decisión trata peor a alguien por su sexo de forma expresa.",
+   "por_que_tienta": "Discriminar suena a algo intencionado y visible.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "Un requisito de altura mínima para un puesto que no la necesita, ¿a quién deja fuera sobre todo?",
+     "opciones": [
+      "A más mujeres que hombres",
+      "A todos por igual",
+      "A más hombres"
+     ],
+     "correcta": 0,
+     "pista": "La regla no nombra el sexo. Mira el efecto.",
+     "tras": "Una regla neutra puede perjudicar más a un sexo.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOI",
+      "articulo": "6.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a6",
+      "cita": "una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Una práctica aparentemente neutra que pone a un sexo en desventaja particular, sin justificación, es discriminación {}.",
+     "opciones": [
+      "indirecta",
+      "directa",
+      "positiva"
+     ],
+     "correcta": 0,
+     "pista": "Si fuera expresa sería directa. ¿Y si es por el efecto?",
+     "tras": "Discriminación indirecta: neutra en la forma, desigual en el efecto.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOI",
+      "articulo": "6.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a6",
+      "cita": "una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La LO 3/2007 distingue la discriminación directa (tratar a una persona de forma menos favorable por su sexo) y la indirecta (una disposición, criterio o práctica aparentemente neutros que pone a personas de un sexo en desventaja particular, salvo justificación objetiva y medios adecuados).",
+    "truco": "Directa: por el sexo. Indirecta: por el efecto.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOI",
+      "articulo": "6.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a6",
+      "cita": "Se considera discriminación directa por razón de sexo la situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable."
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOI",
+      "articulo": "6.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a6",
+      "cita": "una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-acoso-sexual-igual-razon-sexo",
+   "subdestreza": "t9-igualdad",
+   "creencia": "Acoso sexual y acoso por razón de sexo son lo mismo.",
+   "por_que_tienta": "Los dos nombres se parecen y los dos atentan contra la dignidad.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué tiene que tener el comportamiento para ser acoso sexual?",
+     "opciones": [
+      "Naturaleza sexual",
+      "Ser por el sexo de la persona",
+      "Producirse en el trabajo"
+     ],
+     "correcta": 0,
+     "pista": "Lee el 7.1: «cualquier comportamiento, verbal o físico, de naturaleza…».",
+     "tras": "El acoso sexual tiene contenido sexual.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOI",
+      "articulo": "7.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a7",
+      "cita": "constituye acoso sexual cualquier comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Ridiculizar a una compañera por ser mujer, sin contenido sexual, es acoso por razón de sexo.",
+     "correcta": true,
+     "pista": "¿Hay contenido sexual? ¿Se hace en función de su sexo?",
+     "tras": "Sin contenido sexual pero por ser mujer: acoso por razón de sexo.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOI",
+      "articulo": "7.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a7",
+      "cita": "Constituye acoso por razón de sexo cualquier comportamiento realizado en función del sexo de una persona, con el propósito o el efecto de atentar contra su dignidad y de crear un entorno intimidatorio, degradante u ofensivo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Acoso sexual: comportamiento verbal o físico de naturaleza sexual que atenta contra la dignidad (art. 7.1). Acoso por razón de sexo: comportamiento realizado en función del sexo de una persona que atenta contra su dignidad y crea un entorno intimidatorio, degradante u ofensivo (art. 7.2). Los dos se consideran discriminatorios.",
+    "truco": "Sexual: contenido sexual. Por razón de sexo: por ser mujer u hombre.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOI",
+      "articulo": "7.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a7",
+      "cita": "constituye acoso sexual cualquier comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona"
+     },
+     {
+      "tipo": "norma",
+      "norma": "LOI",
+      "articulo": "7.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a7",
+      "cita": "Constituye acoso por razón de sexo cualquier comportamiento realizado en función del sexo de una persona, con el propósito o el efecto de atentar contra su dignidad y de crear un entorno intimidatorio, degradante u ofensivo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-accion-positiva-discrimina",
+   "subdestreza": "t9-igualdad",
+   "creencia": "Las medidas específicas a favor de las mujeres son discriminación contra los hombres y están prohibidas.",
+   "por_que_tienta": "Tratar distinto a hombres y mujeres parece contrario a la igualdad.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Para qué permite la LO 3/2007 medidas específicas a favor de las mujeres?",
+     "opciones": [
+      "Para corregir situaciones patentes de desigualdad de hecho",
+      "Para dar privilegios",
+      "No las permite"
+     ],
+     "correcta": 0,
+     "pista": "Lee el 11.1: «para corregir situaciones…».",
+     "tras": "Son para corregir una desigualdad real.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOI",
+      "articulo": "11.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a11",
+      "cita": "los Poderes Públicos adoptarán medidas específicas en favor de las mujeres para corregir situaciones patentes de desigualdad de hecho respecto de los hombres"
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Esas medidas se llaman acciones {}.",
+     "opciones": [
+      "positivas",
+      "inversas",
+      "neutras"
+     ],
+     "correcta": 0,
+     "pista": "Es el nombre de la sección del artículo 11.",
+     "tras": "Acciones positivas: temporales, razonables y proporcionadas.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOI",
+      "articulo": "11.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a11",
+      "cita": "los Poderes Públicos adoptarán medidas específicas en favor de las mujeres para corregir situaciones patentes de desigualdad de hecho respecto de los hombres"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El artículo 11 de la LO 3/2007 obliga a los poderes públicos a adoptar acciones positivas: medidas específicas a favor de las mujeres para corregir situaciones patentes de desigualdad de hecho, mientras esas situaciones existan y de forma razonable y proporcionada.",
+    "truco": "Acción positiva: igualar lo que la realidad desiguala.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOI",
+      "articulo": "11.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a11",
+      "cita": "los Poderes Públicos adoptarán medidas específicas en favor de las mujeres para corregir situaciones patentes de desigualdad de hecho respecto de los hombres"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-equilibrada-50",
+   "subdestreza": "t9-igualdad",
+   "creencia": "Composición equilibrada significa mitad y mitad, o al menos la mitad de mujeres.",
+   "por_que_tienta": "«Equilibrio» suena a exactamente iguales.",
+   "escalera": [
+    {
+     "tipo": "completar",
+     "texto": "Composición equilibrada: las personas de cada sexo no superan el {} % ni son menos del 40 %.",
+     "opciones": [
+      "60",
+      "50",
+      "70"
+     ],
+     "correcta": 0,
+     "pista": "Si el mínimo es 40, ¿cuál es el máximo para que sume 100?",
+     "tras": "40-60: hay un margen, no hace falta el 50 exacto.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOI",
+      "articulo": "Disposición adicional primera",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#daprimera",
+      "cita": "las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento"
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Un tribunal de cinco personas con tres mujeres y dos hombres tiene composición equilibrada.",
+     "correcta": true,
+     "pista": "Tres de cinco es el 60 % y dos de cinco el 40 %. ¿Está dentro del margen?",
+     "tras": "60 % y 40 %: justo en los límites, equilibrada.",
+     "fuente": {
+      "tipo": "norma",
+      "norma": "LOI",
+      "articulo": "Disposición adicional primera",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#daprimera",
+      "cita": "las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento"
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La disposición adicional primera de la LO 3/2007 entiende por composición equilibrada la presencia de mujeres y hombres de forma que, en el conjunto, las personas de cada sexo no superen el 60 % ni sean menos del 40 %.",
+    "truco": "Equilibrada: 40-60, para los dos sexos.",
+    "fuentes": [
+     {
+      "tipo": "norma",
+      "norma": "LOI",
+      "articulo": "Disposición adicional primera",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#daprimera",
+      "cita": "las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento"
+     }
+    ]
+   }
+  }
+ ],
+ "recuerdo": [
+  {
+   "id": "t9-r01",
+   "subdestreza": "t9-salud",
+   "pregunta": "Di la definición de salud de la OMS.",
+   "respuesta": "Un estado de completo bienestar físico, mental y social, y no solamente la ausencia de afecciones o enfermedades.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Constitución de la Organización Mundial de la Salud",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "1946 (en vigor el 7 de abril de 1948)",
+    "url": "https://www.who.int/es/about/governance/constitution",
+    "cita": "La salud es un estado de completo bienestar físico, mental y social, y no solamente la ausencia de afecciones o enfermedades."
+   }
+  },
+  {
+   "id": "t9-r02",
+   "subdestreza": "t9-salud",
+   "pregunta": "¿Cuándo se firmó la Constitución de la OMS y cuándo empezó a funcionar la organización?",
+   "respuesta": "Se firmó en 1946 en Nueva York y entró en vigor el 7 de abril de 1948.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Constitución de la Organización Mundial de la Salud",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "1946 (en vigor el 7 de abril de 1948)",
+    "url": "https://www.who.int/es/about/governance/constitution"
+   }
+  },
+  {
+   "id": "t9-r03",
+   "subdestreza": "t9-salud",
+   "pregunta": "¿Cuáles son los cuatro determinantes de Lalonde y cuál influye más?",
+   "respuesta": "Biología humana, medio ambiente, estilo de vida y sistema sanitario. El que más influye es el estilo de vida.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, «Promoción de salud y apoyo psicológico al paciente», Editex: unidades de salud y enfermedad y de determinantes de la salud)"
+   }
+  },
+  {
+   "id": "t9-r04",
+   "subdestreza": "t9-indicadores",
+   "pregunta": "¿Qué mide el índice de Swaroop y qué indica un valor alto?",
+   "respuesta": "El porcentaje de defunciones de personas de 50 o más años sobre el total de defunciones. Alto indica buen nivel de salud.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+   }
+  },
+  {
+   "id": "t9-r05",
+   "subdestreza": "t9-indicadores",
+   "pregunta": "Define la tasa de mortalidad infantil.",
+   "respuesta": "Defunciones de menores de un año por cada 1.000 nacidos vivos del mismo año.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+   }
+  },
+  {
+   "id": "t9-r06",
+   "subdestreza": "t9-conceptos",
+   "pregunta": "Diferencia etiología, patogenia y semiología.",
+   "respuesta": "Etiología: causas. Patogenia: mecanismo de producción y desarrollo. Semiología: signos y síntomas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+   }
+  },
+  {
+   "id": "t9-r07",
+   "subdestreza": "t9-salud",
+   "pregunta": "¿Con qué idea fundamental se crea la OMS?",
+   "respuesta": "Unificar criterios y estrategias en materia de salud entre los países.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Constitución de la Organización Mundial de la Salud",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "1946 (en vigor el 7 de abril de 1948)",
+    "url": "https://www.who.int/es/about/governance/constitution"
+   }
+  },
+  {
+   "id": "t9-r08",
+   "subdestreza": "t9-conceptos",
+   "pregunta": "¿Cómo se llama la disminución de la hemoglobina y del hematocrito por debajo de lo normal?",
+   "respuesta": "Anemia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+   }
+  },
+  {
+   "id": "t9-r09",
+   "subdestreza": "t9-conceptos",
+   "pregunta": "¿Cómo se llama identificar una enfermedad a partir de signos, síntomas, historia, exploración y pruebas?",
+   "respuesta": "Diagnóstico.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Pérez de la Plaza y Fernández Espinosa, «Técnicas básicas de enfermería», McGraw-Hill: conceptos de patología general)"
+   }
+  },
+  {
+   "id": "t9-r10",
+   "subdestreza": "t9-promocion",
+   "pregunta": "Di dos objetivos de la promoción de la salud en las personas mayores.",
+   "respuesta": "Mantener la máxima autonomía posible, mejorar la calidad de vida, prevenir enfermedades o fomentar estilos de vida saludables.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: promoción de la salud en las personas mayores)"
+   }
+  },
+  {
+   "id": "t9-r11",
+   "subdestreza": "t9-vg-ley",
+   "pregunta": "¿En qué basa la Ley de Cantabria 1/2004 la violencia de género y en qué ámbitos la reconoce?",
+   "respuesta": "En la pertenencia de la víctima al sexo femenino; tanto en público como en la vida familiar o privada.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LVMCAN",
+    "articulo": "2.1",
+    "url": "https://www.boe.es/buscar/legislacion.php",
+    "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
+   }
+  },
+  {
+   "id": "t9-r12",
+   "subdestreza": "t9-vg-ley",
+   "pregunta": "¿Qué articula la LO 1/2004 según su artículo 2?",
+   "respuesta": "Un conjunto integral de medidas con varios fines: sensibilización y prevención, derechos de las víctimas, derechos laborales, servicios sociales y tutela penal y judicial, entre otros.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOVG",
+    "articulo": "2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a2",
+    "cita": "A través de esta Ley se articula un conjunto integral de medidas encaminadas a alcanzar los siguientes fines"
+   }
+  },
+  {
+   "id": "t9-r13",
+   "subdestreza": "t9-vg-sanidad",
+   "pregunta": "Di tres funciones del personal sanitario ante la violencia de género según el Protocolo común.",
+   "respuesta": "Preguntar con regularidad a todas las mujeres, atender y registrar en la historia clínica, informar y remitir a la mujer a los recursos, y mantener la privacidad y la confidencialidad.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+    "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "fecha": "2012",
+    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+    "pagina": "Funciones del personal sanitario (recomendaciones de la OMS)"
+   }
+  },
+  {
+   "id": "t9-r14",
+   "subdestreza": "t9-prevencion",
+   "pregunta": "Nombra los tres cribados poblacionales de cáncer del SNS.",
+   "respuesta": "Mama, cérvix (cuello de útero) y colorrectal.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Cartera común básica de servicios del SNS: programas de cribado poblacional de cáncer (Orden SSI/2065/2014)",
+    "organismo": "Ministerio de Sanidad",
+    "fecha": "2014",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/home.htm"
+   }
+  },
+  {
+   "id": "t9-r15",
+   "subdestreza": "t9-prevencion",
+   "pregunta": "Define los tres niveles de prevención con un ejemplo de cada uno.",
+   "respuesta": "Primaria: evitar que aparezca (vacuna). Secundaria: detectar pronto (cribado). Terciaria: reducir secuelas (rehabilitación).",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+   }
+  },
+  {
+   "id": "t9-r16",
+   "subdestreza": "t9-promocion",
+   "pregunta": "¿Qué conferencia definió la promoción de la salud y en qué año?",
+   "respuesta": "La Carta de Ottawa, en 1986.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Carta de Ottawa para la Promoción de la Salud",
+    "organismo": "Organización Mundial de la Salud",
+    "fecha": "1986",
+    "url": "https://www.who.int/teams/health-promotion/enhanced-wellbeing/first-global-conference",
+    "cita": "La promoción de la salud consiste en proporcionar a los pueblos los medios necesarios para mejorar su salud y ejercer un mayor control sobre la misma."
+   }
+  },
+  {
+   "id": "t9-r17",
+   "subdestreza": "t9-vg-ley",
+   "pregunta": "¿Quién puede ser agresor según el artículo 1.1 de la LO 1/2004?",
+   "respuesta": "Quien sea o haya sido cónyuge o esté o haya estado ligado a la mujer por una relación similar de afectividad, aun sin convivencia.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOVG",
+    "articulo": "1.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a1",
+    "cita": "por parte de quienes sean o hayan sido sus cónyuges o de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia"
+   }
+  },
+  {
+   "id": "t9-r18",
+   "subdestreza": "t9-vg-sanidad",
+   "pregunta": "Di tres indicadores de sospecha de violencia de género en el uso de servicios sanitarios.",
+   "respuesta": "Hiperfrecuentación alternada con abandonos, uso repetitivo de urgencias, hospitalizaciones frecuentes, incumplimiento de citas o acudir con la pareja cuando antes no lo hacía.",
+   "fuente": {
+    "tipo": "guia",
+    "titulo": "Protocolo común para la actuación sanitaria ante la violencia de género",
+    "organismo": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "fecha": "2012",
+    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/ProtComActSanit_2012.pdf",
+    "pagina": "Indicadores de sospecha"
+   }
+  },
+  {
+   "id": "t9-r19",
+   "subdestreza": "t9-igualdad",
+   "pregunta": "¿Qué porcentajes definen la composición equilibrada?",
+   "respuesta": "Ningún sexo supera el 60 % ni queda por debajo del 40 %.",
+   "fuente": {
+    "tipo": "norma",
+    "norma": "LOI",
+    "articulo": "Disposición adicional primera",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#daprimera",
+    "cita": "las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento"
+   }
+  }
+ ],
+ "objeciones": [
+  {
+   "id": "t9-o01",
+   "subdestreza": "t9-indicadores",
+   "tras_pregunta": "t9-p007",
+   "planteamiento": "Pero el índice de Swaroop cuenta muertes. ¿Cómo va a ser bueno que salga alto?",
+   "paso": {
+    "tipo": "vf",
+    "afirmacion": "Un Swaroop del 95 % significa que 95 de cada 100 personas que mueren tenían 50 años o más.",
+    "correcta": true,
+    "pista": "¿Qué cuenta el numerador: cuántos mueren o a qué edad mueren?",
+    "tras": "El índice no dice cuánta gente muere, sino a qué edad. Que casi todos lleguen a mayores es buena señal.",
+    "fuente": {
+     "tipo": "propio",
+     "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: indicadores de salud y demografía sanitaria. La clave del examen SCS 2023 (reserva 3) da el índice de Swaroop con 50 años)"
+    }
+   },
+   "cierre": "Swaroop mira la edad de la muerte, no la cantidad: alto es bueno."
+  },
+  {
+   "id": "t9-o02",
+   "subdestreza": "t9-prevencion",
+   "tras_pregunta": "t9-p013",
+   "planteamiento": "Si a quien se criba está sano y sin síntomas, ¿no sería prevención primaria?",
+   "paso": {
+    "tipo": "elegir",
+    "pregunta": "¿Qué encuentra el cribado cuando da positivo?",
+    "opciones": [
+     "Una enfermedad que ya había empezado",
+     "Una persona con riesgo de enfermar más adelante",
+     "Nada, solo tranquiliza"
+    ],
+    "correcta": 0,
+    "pista": "La mamografía, ¿ve un riesgo o ve un tumor?",
+    "tras": "El cribado encuentra la enfermedad ya iniciada, aunque no dé síntomas. Por eso es secundaria.",
+    "fuente": {
+     "tipo": "propio",
+     "referencia": "Contenido propio, pendiente de comprobar con libro (Ballano y Esteban, Editex: niveles de prevención)"
+    }
+   },
+   "cierre": "Sin síntomas no es lo mismo que sin enfermedad."
+  },
+  {
+   "id": "t9-o03",
+   "subdestreza": "t9-vg-ley",
+   "tras_pregunta": "t9-p024",
+   "planteamiento": "¿Y si la agresión no es de la pareja? Entonces no será violencia de género.",
+   "paso": {
+    "tipo": "vf",
+    "afirmacion": "Para la Ley de Cantabria 1/2004, una agresión a una mujer por ser mujer es violencia de género aunque el agresor no sea su pareja.",
+    "correcta": true,
+    "pista": "¿Habla la definición de Cantabria de pareja, o de la pertenencia al sexo femenino?",
+    "tras": "La definición de Cantabria no exige pareja: es más amplia que la de la LO 1/2004.",
+    "fuente": {
+     "tipo": "norma",
+     "norma": "LVMCAN",
+     "articulo": "2.1",
+     "url": "https://www.boe.es/buscar/legislacion.php",
+     "cita": "basada en la pertenencia de la víctima al sexo femenino, así como la amenaza de tales actos, la coacción o privación ilegítima de libertad y la intimidación, que tenga como resultado posible o real un daño o sufrimiento físico, sexual o psicológico, tanto si ocurre en público como en la vida familiar o privada"
+    }
+   },
+   "cierre": "Depende de la ley: la estatal mira a la pareja; la de Cantabria, a que la víctima es mujer."
+  }
+ ]
+}

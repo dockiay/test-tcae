@@ -1,0 +1,222 @@
+{
+ "version": 1,
+ "nota": "Etiquetas de las preguntas oficiales del SCS del tema 23 (2023, 2024 y 2026; sin la 2023-092, anulada).",
+ "etiquetas": {
+  "scs-2023-089": {
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "b": "t23-energia-repara",
+    "c": "t23-energia-repara",
+    "d": "t23-energia-repara"
+   }
+  },
+  "scs-2023-090": {
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "a": "t23-astringente-laxante",
+    "c": "t23-blanda-mal",
+    "d": "t23-prefijos-dieta"
+   }
+  },
+  "scs-2023-091": {
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "a": "t23-hemorragia-alimentar",
+    "b": "t23-hemorragia-alimentar",
+    "c": "t23-absoluta-liquida"
+   }
+  },
+  "scs-2023-093": {
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-hiposodica-otra",
+    "c": "t23-hiposodica-otra",
+    "d": "t23-prefijos-dieta"
+   }
+  },
+  "scs-2023-094": {
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "a": "t23-prefijos-dieta",
+    "b": "t23-prefijos-dieta",
+    "c": "t23-prefijos-dieta"
+   }
+  },
+  "scs-2023-095": {
+   "subdestreza": "t23-vias",
+   "ideas": {
+    "a": "t23-enteral-parenteral",
+    "c": "t23-enteral-parenteral",
+    "d": "t23-enteral-parenteral"
+   }
+  },
+  "scs-2023-096": {
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "b": "t23-insulina-glucagon",
+    "c": "t23-insulina-glucagon",
+    "d": "t23-insulina-glucagon"
+   }
+  },
+  "scs-2023-r09": {
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "b": "t23-dieta-definicion",
+    "c": "t23-dieta-definicion",
+    "d": "t23-dieta-definicion"
+   }
+  },
+  "scs-2024-059": {
+   "subdestreza": "t23-terminos",
+   "ideas": {
+    "a": "t23-pirosis-regurgitacion",
+    "b": "t23-pirosis-regurgitacion",
+    "c": "t23-disfagia-dispepsia"
+   }
+  },
+  "scs-2024-060": {
+   "subdestreza": "t23-sng",
+   "ideas": {
+    "a": "t23-sng-posicion",
+    "b": "t23-sng-posicion",
+    "c": "t23-sng-posicion"
+   }
+  },
+  "scs-2024-061": {
+   "subdestreza": "t23-vias",
+   "ideas": {
+    "a": "t23-parenteral-acceso",
+    "b": "t23-parenteral-acceso",
+    "d": "t23-parenteral-acceso"
+   }
+  },
+  "scs-2024-r06": {
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "a": "t23-crohn-fibra",
+    "c": "t23-crohn-fibra",
+    "d": "t23-crohn-fibra"
+   }
+  },
+  "scs-2026-085": {
+   "subdestreza": "t23-vias",
+   "ideas": {
+    "b": "t23-ostomia-ectomia",
+    "c": "t23-ostomia-ectomia",
+    "d": "t23-ostomia-ectomia"
+   }
+  },
+  "scs-2026-087": {
+   "subdestreza": "t23-sng",
+   "ideas": {
+    "a": "t23-sng-posicion",
+    "b": "t23-sng-posicion",
+    "d": "t23-sng-posicion"
+   }
+  },
+  "scs-2026-088": {
+   "subdestreza": "t23-sng",
+   "ideas": {
+    "b": "t23-sondas-nombres",
+    "c": "t23-sondas-nombres",
+    "d": "t23-sondas-nombres"
+   }
+  },
+  "scs-2026-089": {
+   "subdestreza": "t23-sng",
+   "ideas": {
+    "a": "t23-sng-esteril",
+    "c": "t23-sng-esteril",
+    "d": "t23-sng-esteril"
+   }
+  },
+  "scs-2026-090": {
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "a": "t23-absoluta-liquida",
+    "b": "t23-absoluta-liquida",
+    "d": "t23-prefijos-dieta"
+   }
+  },
+  "scs-2026-091": {
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "a": "t23-energia-repara",
+    "b": "t23-energia-repara",
+    "c": "t23-reguladores-energia"
+   }
+  },
+  "scs-2026-092": {
+   "subdestreza": "t23-enteral",
+   "ideas": {
+    "b": "t23-enteral-aire-agua",
+    "c": "t23-enteral-aire-agua",
+    "d": "t23-enteral-aire-agua"
+   }
+  },
+  "scs-2026-093": {
+   "subdestreza": "t23-dietas",
+   "ideas": {
+    "a": "t23-prefijos-dieta",
+    "b": "t23-hiposodica-otra",
+    "d": "t23-hiposodica-otra"
+   }
+  },
+  "scs-2026-094": {
+   "subdestreza": "t23-enteral",
+   "ideas": {
+    "a": "t23-enteral-temperatura",
+    "b": "t23-enteral-temperatura",
+    "d": "t23-enteral-temperatura"
+   }
+  },
+  "scs-2026-095": {
+   "subdestreza": "t23-disfagia",
+   "ideas": {
+    "a": "t23-turmix-composicion",
+    "b": "t23-turmix-composicion",
+    "d": "t23-turmix-composicion"
+   }
+  },
+  "scs-2026-096": {
+   "subdestreza": "t23-vias",
+   "ideas": {
+    "a": "t23-enteral-parenteral",
+    "c": "t23-enteral-parenteral",
+    "d": "t23-enteral-parenteral"
+   }
+  },
+  "scs-2026-097": {
+   "subdestreza": "t23-terminos",
+   "ideas": {
+    "a": "t23-disfagia-dispepsia",
+    "b": "t23-disfagia-dispepsia",
+    "d": "t23-disfagia-dispepsia"
+   }
+  },
+  "scs-2026-098": {
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "a": "t23-avb-origen",
+    "b": "t23-kcal-gramo",
+    "d": "t23-avb-origen"
+   }
+  },
+  "scs-2026-135": {
+   "subdestreza": "t23-disfagia",
+   "ideas": {
+    "a": "t23-liquidos-faciles",
+    "b": "t23-disfagia-un-tipo",
+    "c": "t23-cuello-atras"
+   }
+  },
+  "scs-2026-r03": {
+   "subdestreza": "t23-nutrientes",
+   "ideas": {
+    "a": "t23-reguladores-energia",
+    "b": "t23-reguladores-energia",
+    "d": "t23-reguladores-energia"
+   }
+  }
+ }
+}

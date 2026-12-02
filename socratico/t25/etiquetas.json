@@ -1,0 +1,298 @@
+{
+ "version": 1,
+ "nota": "Etiquetas de las 37 preguntas oficiales vigentes del tema 25 (la 2023-048, de lavado quirúrgico, está asignada al tema 25 en el banco).",
+ "etiquetas": {
+  "scs-2023-048": {
+   "subdestreza": "t25-area",
+   "ideas": {
+    "a": "t25-lavado-quirurgico-corto",
+    "b": "t25-lavado-quirurgico-corto",
+    "c": "t25-lavado-quirurgico-corto"
+   }
+  },
+  "scs-2023-099": {
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "a": "t25-gaso-espiro",
+    "c": "t25-ecg-imagen",
+    "d": "t25-scopia-grafia"
+   }
+  },
+  "scs-2023-104": {
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "b": "t25-paaf-evacua",
+    "c": "t25-paaf-evacua",
+    "d": "t25-para-es-torax"
+   }
+  },
+  "scs-2023-105": {
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "a": "t25-percusion-no-maniobra",
+    "b": "t25-percusion-no-maniobra",
+    "c": "t25-percusion-no-maniobra"
+   }
+  },
+  "scs-2023-106": {
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "b": "t25-electro-intercambiables",
+    "c": "t25-electro-intercambiables",
+    "d": "t25-electro-intercambiables"
+   }
+  },
+  "scs-2023-107": {
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "b": "t25-oto-audicion",
+    "c": "t25-oto-audicion",
+    "d": "t25-oto-audicion"
+   }
+  },
+  "scs-2023-108": {
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "a": "t25-raices-contraste",
+    "b": "t25-scopia-grafia",
+    "d": "t25-raices-contraste"
+   }
+  },
+  "scs-2023-109": {
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "a": "t25-laboratorio-sangre",
+    "b": "t25-laboratorio-sangre",
+    "c": "t25-laboratorio-sangre"
+   }
+  },
+  "scs-2023-110": {
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "a": "t25-fuente-imagen",
+    "c": "t25-fuente-imagen",
+    "d": "t25-raices-contraste"
+   }
+  },
+  "scs-2023-111": {
+   "subdestreza": "t25-cirugia-tipos",
+   "ideas": {
+    "a": "t25-paliativa-curativa",
+    "b": "t25-plazo-otras-clases",
+    "c": "t25-paliativa-curativa"
+   }
+  },
+  "scs-2023-112": {
+   "subdestreza": "t25-cirugia-tipos",
+   "ideas": {
+    "a": "t25-diagnostica-no-existe",
+    "b": "t25-diagnostica-no-existe",
+    "d": "t25-paliativa-curativa"
+   }
+  },
+  "scs-2023-r05": {
+   "subdestreza": "t25-area",
+   "ideas": {
+    "a": "t25-orden-zonas",
+    "c": "t25-zona-negra-quirofano",
+    "d": "t25-zona-negra-quirofano"
+   }
+  },
+  "scs-2024-070": {
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "a": "t25-anamnesis-es-maniobra",
+    "c": "t25-aparato-es-maniobra",
+    "d": "t25-anamnesis-es-maniobra"
+   }
+  },
+  "scs-2024-071": {
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "b": "t25-anamnesis-es-maniobra",
+    "c": "t25-anamnesis-es-maniobra",
+    "d": "t25-percusion-no-maniobra"
+   }
+  },
+  "scs-2024-072": {
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "a": "t25-contraste-familia",
+    "b": "t25-contraste-familia",
+    "c": "t25-contraste-familia"
+   }
+  },
+  "scs-2024-073": {
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "a": "t25-electro-intercambiables",
+    "b": "t25-mio-es-corazon",
+    "d": "t25-ecg-imagen"
+   }
+  },
+  "scs-2024-074": {
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "a": "t25-gaso-espiro",
+    "c": "t25-gaso-espiro",
+    "d": "t25-raices-contraste"
+   }
+  },
+  "scs-2024-081": {
+   "subdestreza": "t25-cirugia-tipos",
+   "ideas": {
+    "b": "t25-plazo-otras-clases",
+    "c": "t25-plazo-otras-clases",
+    "d": "t25-plazo-otras-clases"
+   }
+  },
+  "scs-2024-082": {
+   "subdestreza": "t25-instrumental",
+   "ideas": {
+    "a": "t25-dieresis-hemostasia",
+    "b": "t25-campo-hemostasia",
+    "d": "t25-dieresis-otro-tiempo"
+   }
+  },
+  "scs-2024-083": {
+   "subdestreza": "t25-drenajes",
+   "ideas": {
+    "b": "t25-redon-abierto",
+    "c": "t25-redon-abierto",
+    "d": "t25-penrose-activo"
+   }
+  },
+  "scs-2026-030": {
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "a": "t25-anamnesis-al-final",
+    "b": "t25-anamnesis-al-final",
+    "d": "t25-anamnesis-tcae"
+   }
+  },
+  "scs-2026-105": {
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "a": "t25-gaso-espiro",
+    "c": "t25-fuente-imagen"
+   }
+  },
+  "scs-2026-106": {
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "b": "t25-ecg-imagen",
+    "c": "t25-ecg-imagen",
+    "d": "t25-ecg-imagen"
+   }
+  },
+  "scs-2026-107": {
+   "subdestreza": "t25-instrumental",
+   "ideas": {
+    "b": "t25-dieresis-hemostasia",
+    "c": "t25-dieresis-otro-tiempo",
+    "d": "t25-dieresis-otro-tiempo"
+   }
+  },
+  "scs-2026-109": {
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "a": "t25-extirpar-es-puncion",
+    "b": "t25-extirpar-es-puncion",
+    "c": "t25-extirpar-es-puncion"
+   }
+  },
+  "scs-2026-110": {
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "b": "t25-fuente-imagen",
+    "c": "t25-ecg-imagen"
+   }
+  },
+  "scs-2026-111": {
+   "subdestreza": "t25-imagen",
+   "ideas": {
+    "a": "t25-contraste-una-via",
+    "b": "t25-contraste-una-via",
+    "c": "t25-contraste-una-via"
+   }
+  },
+  "scs-2026-112": {
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "b": "t25-paaf-evacua",
+    "c": "t25-centesis-cavidad",
+    "d": "t25-scopia-grafia"
+   }
+  },
+  "scs-2026-113": {
+   "subdestreza": "t25-posiciones",
+   "ideas": {
+    "a": "t25-trendelenburg-invertido",
+    "c": "t25-trendelenburg-invertido",
+    "d": "t25-sims-supino"
+   }
+  },
+  "scs-2026-114": {
+   "subdestreza": "t25-drenajes",
+   "ideas": {
+    "a": "t25-penrose-activo",
+    "c": "t25-redon-abierto"
+   }
+  },
+  "scs-2026-117": {
+   "subdestreza": "t25-area",
+   "ideas": {
+    "a": "t25-orden-zonas",
+    "c": "t25-orden-zonas",
+    "d": "t25-orden-zonas"
+   }
+  },
+  "scs-2026-118": {
+   "subdestreza": "t25-drenajes",
+   "ideas": {
+    "a": "t25-penrose-activo",
+    "c": "t25-penrose-activo"
+   }
+  },
+  "scs-2026-r05": {
+   "subdestreza": "t25-registros",
+   "ideas": {
+    "a": "t25-oto-audicion",
+    "c": "t25-oto-audicion",
+    "d": "t25-oto-audicion"
+   }
+  },
+  "scs-2026-r06": {
+   "subdestreza": "t25-exploracion",
+   "ideas": {
+    "b": "t25-anamnesis-es-maniobra",
+    "c": "t25-aparato-es-maniobra",
+    "d": "t25-aparato-es-maniobra"
+   }
+  },
+  "scs-2026-r07": {
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "a": "t25-imagen-ve-celulas",
+    "b": "t25-imagen-ve-celulas",
+    "d": "t25-imagen-ve-celulas"
+   }
+  },
+  "scs-2026-r08": {
+   "subdestreza": "t25-punciones",
+   "ideas": {
+    "a": "t25-para-es-torax",
+    "b": "t25-centesis-cavidad",
+    "d": "t25-para-es-torax"
+   }
+  },
+  "scs-2026-r09": {
+   "subdestreza": "t25-drenajes",
+   "ideas": {
+    "a": "t25-drenaje-cicatriza",
+    "c": "t25-drenaje-cicatriza",
+    "d": "t25-drenaje-cicatriza"
+   }
+  }
+ }
+}

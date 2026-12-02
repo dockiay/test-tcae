@@ -1,0 +1,62 @@
+{
+ "version": 1,
+ "nota": "Etiquetas del tutor para las preguntas oficiales del tema 21 (la 79 de 2023 está anulada).",
+ "etiquetas": {
+  "scs-2023-080": {
+   "subdestreza": "t21-muestras-orina",
+   "ideas": {
+    "b": "t21-orina-ayunas",
+    "c": "t21-envase-limpio-basta",
+    "d": "t21-orina-ayunas"
+   }
+  },
+  "scs-2023-081": {
+   "subdestreza": "t21-diuresis",
+   "ideas": {
+    "a": "t21-volumen-composicion",
+    "c": "t21-volumen-composicion",
+    "d": "t21-volumen-composicion"
+   }
+  },
+  "scs-2023-082": {
+   "subdestreza": "t21-muestras-orina",
+   "ideas": {
+    "b": "t21-diuresis-con-analisis",
+    "c": "t21-diuresis-con-analisis",
+    "d": "t21-diuresis-con-analisis"
+   }
+  },
+  "scs-2024-032": {
+   "subdestreza": "t21-respiratorio",
+   "ideas": {
+    "a": "t21-hemoptisis-hematemesis",
+    "c": "t21-terminos-sangrado",
+    "d": "t21-terminos-sangrado"
+   }
+  },
+  "scs-2026-077": {
+   "subdestreza": "t21-cuidados-sonda",
+   "ideas": {
+    "a": "t21-vaciar-llena",
+    "b": "t21-bolsa-elevada",
+    "c": "t21-muestra-sondado-bolsa"
+   }
+  },
+  "scs-2026-080": {
+   "subdestreza": "t21-oxigeno",
+   "ideas": {
+    "a": "t21-venturi-variable",
+    "b": "t21-bajo-flujo-alta-fio2",
+    "d": "t21-traqueostomia-oxigeno"
+   }
+  },
+  "scs-2026-081": {
+   "subdestreza": "t21-aerosoles",
+   "ideas": {
+    "a": "t21-nebulizador-sin-comprobar",
+    "b": "t21-mascarilla-otro-paciente",
+    "d": "t21-aerosol-a-demanda"
+   }
+  }
+ }
+}

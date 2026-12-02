@@ -1,0 +1,235 @@
+{
+ "lecciones": [
+  {
+   "id": "t21-p001",
+   "huella": null,
+   "porque": "Oliguria es una diuresis disminuida, por debajo de unos 400-500 ml en 24 horas. Sigue habiendo orina, pero poca.",
+   "descartes": {
+    "a": "La ausencia o casi ausencia de orina es la anuria.",
+    "c": "Orinar muchas veces es polaquiuria: habla de frecuencia, no de volumen.",
+    "d": "Las proteínas en orina son proteinuria: composición, no cantidad."
+   },
+   "truco": "Oli-: poca. An-: nada."
+  },
+  {
+   "id": "t21-p002",
+   "huella": null,
+   "porque": "Ir al baño muchas veces es polaquiuria, aunque el volumen total sea normal. Orinar con dolor o escozor es disuria.",
+   "descartes": {
+    "a": "Poliuria es mucho volumen en el día, no muchas veces poca cantidad.",
+    "b": "Si orina, no hay anuria: el escozor es disuria.",
+    "d": "Nada en el caso habla de proteínas ni de poco volumen total."
+   },
+   "truco": "Poli-: litros. Polaqui-: veces. Dis-: duele."
+  },
+  {
+   "id": "t21-p003",
+   "huella": null,
+   "porque": "Glucosuria es la presencia de glucosa en la orina, típica de la diabetes descompensada. Habla de lo que lleva la orina, no de cuánta hay.",
+   "descartes": {
+    "b": "Anuria es ausencia de orina: volumen.",
+    "c": "Poliuria es mucha orina: volumen.",
+    "d": "Oliguria es poca orina: también volumen."
+   },
+   "truco": "Quita el «-uria»: si queda una sustancia, es composición."
+  },
+  {
+   "id": "t21-p004",
+   "huella": null,
+   "porque": "El primer chorro arrastra gérmenes de la uretra, así que se desecha. El chorro medio, recogido en frasco estéril, refleja la orina de la vejiga.",
+   "descartes": {
+    "a": "El primer chorro contamina la muestra con gérmenes de la uretra.",
+    "b": "El urocultivo no exige ayunas; se prefiere la primera orina de la mañana por estar más concentrada.",
+    "c": "Para cultivar hace falta frasco estéril: limpio no basta."
+   },
+   "truco": "Cultivo: tira el principio, guarda el medio, en estéril."
+  },
+  {
+   "id": "t21-p005",
+   "huella": null,
+   "porque": "La primera micción del día de inicio se formó antes de empezar a contar, así que se desecha y se anota la hora. La del día siguiente a esa hora cierra las 24 horas y se guarda.",
+   "descartes": {
+    "b": "Es al revés: la primera del inicio se tira y la del día siguiente se guarda.",
+    "c": "Una muestra suelta no dice cuánta orina se produce en un día.",
+    "d": "La diuresis es del día completo: noche y día."
+   },
+   "truco": "Tira la de hoy, guarda la de mañana."
+  },
+  {
+   "id": "t21-p006",
+   "huella": null,
+   "porque": "El punto de toma permite sacar orina fresca sin abrir el circuito cerrado. Se desinfecta y se aspira con jeringa estéril.",
+   "descartes": {
+    "a": "La orina de la bolsa lleva horas fuera y sus bacterias han podido multiplicarse.",
+    "b": "Desconectar abre el sistema cerrado y deja entrar gérmenes.",
+    "d": "No se retira una sonda para tomar una muestra."
+   },
+   "truco": "Sondado: pincha el punto de toma."
+  },
+  {
+   "id": "t21-p007",
+   "huella": null,
+   "porque": "La sonda Foley lleva un balón que se infla dentro de la vejiga y la ancla: es la sonda permanente.",
+   "descartes": {
+    "a": "La Nelaton no lleva balón: sirve para sondaje intermitente o evacuador.",
+    "c": "La Tiemann se distingue por la punta acodada; sin balón no se queda fija.",
+    "d": "Una sonda sin balón no puede quedarse fija en la vejiga."
+   },
+   "truco": "Foley se queda (balón); Nelaton entra y sale."
+  },
+  {
+   "id": "t21-p008",
+   "huella": null,
+   "porque": "La vejiga sana es estéril, así que el sondaje se hace con técnica estéril en hombres y mujeres, tras lavar los genitales.",
+   "descartes": {
+    "b": "La nasogástrica es limpia porque el estómago no es estéril; la vejiga sí lo es.",
+    "c": "La técnica no cambia con el sexo: siempre estéril.",
+    "d": "El lavado previo de genitales forma parte de la técnica."
+   },
+   "truco": "Vejiga estéril, técnica estéril."
+  },
+  {
+   "id": "t21-p009",
+   "huella": null,
+   "porque": "Se usa agua destilada estéril en el volumen que marca la sonda, después de comprobar que sale orina.",
+   "descartes": {
+    "a": "El aire hace flotar el balón y puede desinflarse.",
+    "b": "La sal del suero puede cristalizar en la vía del balón y dificultar el desinflado.",
+    "c": "El balón no está en contacto con la vejiga por dentro: un antiséptico no previene nada ahí."
+   },
+   "truco": "Balón: agua destilada."
+  },
+  {
+   "id": "t21-p010",
+   "huella": null,
+   "porque": "La orina drena por gravedad. Con la bolsa por debajo de la vejiga no refluye; sin tocar el suelo, no se contamina.",
+   "descartes": {
+    "a": "Por encima de la vejiga la orina refluye y arrastra gérmenes.",
+    "b": "Una bolsa llena frena el drenaje; se vacía con regularidad.",
+    "d": "La bolsa se vacía por su grifo, sin desconectar: el sistema es cerrado."
+   },
+   "truco": "La orina baja; la bolsa, abajo."
+  },
+  {
+   "id": "t21-p011",
+   "huella": null,
+   "porque": "Cada apertura del circuito deja entrar gérmenes. Mantener el sistema cerrado es la base de la prevención, junto con la bolsa baja y el vaciado regular.",
+   "descartes": {
+    "a": "Desconectar para lavar abre el circuito: no se hace.",
+    "c": "Elevar la bolsa provoca reflujo.",
+    "d": "La bolsa llena frena el drenaje y favorece el reflujo."
+   },
+   "truco": "Circuito cerrado."
+  },
+  {
+   "id": "t21-p012",
+   "huella": null,
+   "porque": "La Venturi mezcla oxígeno y aire en proporción fija, así que da un porcentaje conocido aunque cambie la respiración del paciente.",
+   "descartes": {
+    "a": "Las gafas dan una concentración aproximada que depende de cómo respira el paciente.",
+    "b": "La sonda nasal también es de bajo flujo y concentración aproximada.",
+    "c": "La mascarilla simple da una concentración moderada pero variable."
+   },
+   "truco": "¿Porcentaje exacto? Venturi."
+  },
+  {
+   "id": "t21-p013",
+   "huella": null,
+   "porque": "Las gafas nasales dejan el oxígeno en las fosas nasales. Si el paciente respira por la boca, aprovecha poco: se prefiere mascarilla.",
+   "descartes": {
+    "b": "La Venturi cubre boca y nariz: sirve igual.",
+    "c": "La mascarilla simple cubre boca y nariz.",
+    "d": "La mascarilla con reservorio cubre boca y nariz."
+   },
+   "truco": "Gafas nasales, respiración nasal."
+  },
+  {
+   "id": "t21-p014",
+   "huella": null,
+   "porque": "La mascarilla con reservorio, a 10-15 l/min y con la bolsa inflada, permite inspirar oxígeno casi puro: concentraciones altas, por encima del 60 %.",
+   "descartes": {
+    "a": "Las gafas, aun a flujo alto, se quedan en torno al 40 %, porque el aire ambiente diluye el oxígeno.",
+    "b": "La sonda nasal es de bajo flujo: concentraciones bajas o moderadas.",
+    "d": "Sin intubar, la mascarilla con reservorio sí supera el 60 %."
+   },
+   "truco": "Gafas, poco; Venturi, exacto; reservorio, mucho."
+  },
+  {
+   "id": "t21-p015",
+   "huella": null,
+   "porque": "El oxígeno aviva cualquier llama y puede inflamar grasas y aceites. Por eso no se fuma ni se usan grasas en conexiones y manos.",
+   "descartes": {
+    "a": "El oxígeno es un medicamento: se da con prescripción de dispositivo y flujo o porcentaje.",
+    "c": "Hay mascarillas de traqueotomía que se colocan sobre el estoma.",
+    "d": "La Venturi da una concentración fija y precisa."
+   },
+   "truco": "Oxígeno: receta, nada de fuego y nada de grasa."
+  },
+  {
+   "id": "t21-p016",
+   "huella": null,
+   "porque": "La mascarilla es de un solo paciente. Tras cada sesión se lava, se aclara, se seca y se guarda junto a él por si la pauta lo requiere otra vez.",
+   "descartes": {
+    "b": "No pasa a otro paciente, aunque se lave.",
+    "c": "Se deja al paciente, pero se usa con prescripción, no a demanda.",
+    "d": "Se retira cuando deja de salir vapor: si no, la dosis queda incompleta."
+   },
+   "truco": "Una mascarilla, un paciente."
+  },
+  {
+   "id": "t21-p017",
+   "huella": null,
+   "porque": "Los restos de corticoide en la boca y la garganta favorecen la candidiasis oral y la ronquera. Enjuagarse con agua y escupir los retira.",
+   "descartes": {
+    "a": "Si no se enjuaga, aumenta el riesgo de hongos y ronquera.",
+    "b": "La dosis la marca la prescripción, no el paciente.",
+    "d": "La cámara espaciadora es de uso individual."
+   },
+   "truco": "Corticoide inhalado: enjuaga y escupe."
+  },
+  {
+   "id": "t21-p018",
+   "huella": null,
+   "porque": "El vapor es el fármaco nebulizado. Cuando deja de salir, se ha administrado la dosis; suele tardar unos 10-15 minutos.",
+   "descartes": {
+    "b": "Si sigue saliendo vapor, aún queda medicación por administrar.",
+    "c": "La pauta la marca la prescripción.",
+    "d": "El líquido que queda en la cámara es dosis que el paciente no recibe."
+   },
+   "truco": "Sin vapor, sesión acabada."
+  },
+  {
+   "id": "t21-p019",
+   "huella": null,
+   "porque": "La sangre que se expulsa con la tos viene de las vías respiratorias: hemoptisis. Suele ser roja y espumosa.",
+   "descartes": {
+    "a": "La hematemesis es sangre vomitada, de origen digestivo.",
+    "c": "La epistaxis es sangrado por la nariz.",
+    "d": "La otorragia es sangrado por el oído."
+   },
+   "truco": "Hemoptisis, tos. Hematemesis, vómito."
+  },
+  {
+   "id": "t21-p020",
+   "huella": null,
+   "porque": "La ortopnea es la disnea que aparece en decúbito y mejora al incorporarse. En Fowler el diafragma baja y el pulmón se expande mejor.",
+   "descartes": {
+    "a": "Tumbado plano el diafragma sube y la disnea empeora.",
+    "b": "Apnea es dejar de respirar; y en Trendelenburg el diafragma sube aún más.",
+    "c": "Hemoptisis es sangre al toser: no describe ahogarse al tumbarse."
+   },
+   "truco": "Le falta el aire: incorpóralo."
+  },
+  {
+   "id": "t21-p021",
+   "huella": null,
+   "porque": "El esputo es secreción bronquial. Se recoge a primera hora, tras enjuagar solo con agua, con una inspiración profunda y una tos fuerte, en frasco estéril.",
+   "descartes": {
+    "b": "El antiséptico puede frenar los gérmenes que se quieren cultivar.",
+    "c": "La saliva no es esputo: no viene de los bronquios.",
+    "d": "La secreción nasal no es esputo."
+   },
+   "truco": "Esputo: agua, tos profunda, frasco estéril."
+  }
+ ]
+}

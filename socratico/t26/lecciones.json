@@ -1,0 +1,400 @@
+{
+ "lecciones": [
+  {
+   "id": "t26-p001",
+   "huella": null,
+   "porque": "Urgencia es lo que requiere atención pronto. Emergencia es la urgencia en la que además hay riesgo inminente para la vida, y por eso exige atención inmediata.",
+   "descartes": {
+    "b": "El medio de transporte no define la gravedad: hay traslados en ambulancia de pacientes estables.",
+    "c": "El dolor no mide el riesgo vital: puede haber mucho dolor sin peligro para la vida.",
+    "d": "No son sinónimos: toda emergencia es urgencia, pero no toda urgencia es emergencia."
+   },
+   "truco": "Emergencia es urgencia con la vida en juego."
+  },
+  {
+   "id": "t26-p002",
+   "huella": null,
+   "porque": "El triaje clasifica a los pacientes según su gravedad para decidir el orden de atención. El más grave pasa antes, aunque haya llegado el último.",
+   "descartes": {
+    "b": "En urgencias no manda el orden de llegada: para eso existe el triaje.",
+    "c": "Quejarse más no significa estar más grave; quien no responde puede estar peor.",
+    "d": "El registro de datos es admisión. El triaje es una valoración de la gravedad."
+   },
+   "truco": "Triaje: primero el más grave."
+  },
+  {
+   "id": "t26-p003",
+   "huella": null,
+   "porque": "El esguince necesita atención, pero no pone en peligro la vida de forma inmediata. Eso es una urgencia, no una emergencia.",
+   "descartes": {
+    "b": "El dolor intenso no convierte una situación en emergencia si no hay riesgo vital.",
+    "c": "Una lesión de hueso o articulación sin complicaciones graves es urgencia, no emergencia.",
+    "d": "No son lo mismo: la emergencia exige riesgo vital inminente."
+   },
+   "truco": "Duele mucho no es lo mismo que peligra la vida."
+  },
+  {
+   "id": "t26-p004",
+   "huella": null,
+   "porque": "Proteger es lo primero: asegurar el lugar (señalizar, apagar el motor, alejarse del peligro) para que no haya nuevas víctimas, empezando por el socorrista.",
+   "descartes": {
+    "b": "Socorrer sin asegurar la zona puede crear más víctimas: proteger va antes.",
+    "c": "Al herido no se le mueve salvo peligro inmediato; sacarle puede agravar lesiones.",
+    "d": "El socorrista también se protege: si queda herido, nadie ayuda a la víctima."
+   },
+   "truco": "Sin proteger no se socorre."
+  },
+  {
+   "id": "t26-p005",
+   "huella": null,
+   "porque": "La conducta PAS se aplica en su orden: proteger la zona, avisar al 112 y socorrer a las víctimas.",
+   "descartes": {
+    "b": "La A de PAS es avisar, no actuar: sin aviso no llega la ayuda profesional.",
+    "c": "Socorrer sin proteger puede crear nuevas víctimas.",
+    "d": "No se mueve al herido salvo peligro inmediato."
+   },
+   "truco": "PAS: proteger, avisar (112), socorrer."
+  },
+  {
+   "id": "t26-p006",
+   "huella": null,
+   "porque": "Los primeros auxilios buscan tres cosas a la vez: mantener con vida, evitar nuevas lesiones o complicaciones y asegurar que el traslado sea en condiciones adecuadas.",
+   "descartes": {
+    "b": "Mantener con vida es uno de los objetivos, pero no el único: evitar complicaciones también lo es.",
+    "c": "Un traslado rápido pero inadecuado puede agravar las lesiones; se avisa al 112.",
+    "d": "Calmar el dolor ayuda, pero no es el objetivo básico."
+   },
+   "truco": "Vida, no empeorar, traslado."
+  },
+  {
+   "id": "t26-p007",
+   "huella": null,
+   "porque": "Las recomendaciones ERC piden empezar la RCP si la víctima no responde y no respira con normalidad, tras comprobarlo en no más de 10 segundos.",
+   "descartes": {
+    "b": "No se exige buscar el pulso, y menos durante un minuto: es difícil y retrasa las compresiones.",
+    "c": "Las bocanadas agónicas no son respiración normal: son signo de parada.",
+    "d": "La RCP se empieza donde está la víctima; el traslado sin compresiones deja el cerebro sin sangre."
+   },
+   "truco": "No responde, no respira normal: comprime."
+  },
+  {
+   "id": "t26-p008",
+   "huella": null,
+   "porque": "Las compresiones se hacen en el centro del pecho, a 100-120 por minuto y a 5-6 cm de profundidad, dejando que el tórax se reexpanda del todo.",
+   "descartes": {
+    "b": "60-80 por minuto es el pulso en reposo; para mover la sangre en una parada hace falta más ritmo.",
+    "c": "2-3 cm no comprimen el corazón lo suficiente.",
+    "d": "Es demasiado lento y demasiado superficial: la sangre apenas se mueve."
+   },
+   "truco": "Cien a ciento veinte, cinco a seis."
+  },
+  {
+   "id": "t26-p009",
+   "huella": null,
+   "porque": "En el adulto se alternan 30 compresiones y 2 ventilaciones, con uno o con dos reanimadores.",
+   "descartes": {
+    "b": "15:2 no es la relación del adulto; se mezcla con otras situaciones.",
+    "c": "5:1 es una relación antigua que ya no se usa.",
+    "d": "15:1 no es ninguna relación de las recomendaciones."
+   },
+   "truco": "Adulto: treinta y dos."
+  },
+  {
+   "id": "t26-p010",
+   "huella": null,
+   "porque": "La RCP se hace donde está la víctima, salvo que haya peligro, en decúbito supino sobre una superficie firme, para que las compresiones sean eficaces.",
+   "descartes": {
+    "b": "El Trendelenburg no tiene papel en la RCP: se hace boca arriba y en plano.",
+    "c": "RCPB es reanimación cardiopulmonar básica: incluye ventilaciones.",
+    "d": "No se exige comprobar el pulso; basta con que no responda y no respire con normalidad."
+   },
+   "truco": "Boca arriba, en duro y donde cae."
+  },
+  {
+   "id": "t26-p011",
+   "huella": null,
+   "porque": "Si tose con fuerza y puede hablar, la obstrucción es leve: la tos es lo más eficaz. Se le anima a toser y se le vigila por si empeora.",
+   "descartes": {
+    "b": "Las compresiones abdominales se reservan para cuando la tos deja de ser eficaz.",
+    "c": "Está consciente y el corazón late: la RCP es para cuando pierde la conciencia.",
+    "d": "Dar de comer o beber puede empeorar la obstrucción."
+   },
+   "truco": "Si tose, que tosa."
+  },
+  {
+   "id": "t26-p012",
+   "huella": null,
+   "porque": "Si la tos no es eficaz y está consciente, se dan hasta 5 golpes entre los omóplatos y, si no sale el objeto, hasta 5 compresiones abdominales (Heimlich), alternando.",
+   "descartes": {
+    "b": "Mientras está consciente no se tumba ni se empieza la RCP.",
+    "c": "La Valsalva no es una maniobra de desobstrucción.",
+    "d": "El barrido a ciegas puede empujar el objeto más adentro."
+   },
+   "truco": "Cinco golpes, cinco compresiones, y vuelta a empezar."
+  },
+  {
+   "id": "t26-p013",
+   "huella": null,
+   "porque": "La asfixia es la dificultad o imposibilidad de respirar por falta de oxígeno, que deja a los tejidos sin el que necesitan.",
+   "descartes": {
+    "b": "El atragantamiento es una de las causas de asfixia, no la asfixia en sí.",
+    "c": "El síncope es una pérdida de conciencia por falta de riego cerebral.",
+    "d": "La parada puede ser la consecuencia de una asfixia, no su definición."
+   },
+   "truco": "Asfixia: falta oxígeno. Atragantamiento: una causa."
+  },
+  {
+   "id": "t26-p014",
+   "huella": null,
+   "porque": "El carro tiene que llegar y abrirse en segundos: está en un sitio fijo y accesible, precintado (no con llave), completo y revisado.",
+   "descartes": {
+    "b": "Una llave o un carro lejos hacen perder tiempo en la parada.",
+    "c": "El material del carro es solo para las urgencias vitales; si se usa para otra cosa, puede faltar.",
+    "d": "El orden es fijo para todos, para encontrar cada cosa sin buscar."
+   },
+   "truco": "Precinto sí, llave no."
+  },
+  {
+   "id": "t26-p015",
+   "huella": null,
+   "porque": "Tras cada uso se repone enseguida, y además se revisa periódicamente: aunque nadie lo toque, caducan fármacos y material y se descargan baterías.",
+   "descartes": {
+    "b": "Si se espera a notar que falta algo, puede descubrirse en plena parada.",
+    "c": "Una vez al año es muy poco: en ese tiempo caducan fármacos y fallan baterías.",
+    "d": "Aunque no se use, el contenido caduca y el desfibrilador necesita comprobación."
+   },
+   "truco": "Tras cada uso y cada cierto tiempo: las dos cosas."
+  },
+  {
+   "id": "t26-p016",
+   "huella": null,
+   "porque": "La desfibrilación precoz es clave en la parada: el desfibrilador va encima, sin cierres ni cajones, para usarlo al momento.",
+   "descartes": {
+    "b": "En un cajón se pierde tiempo en sacarlo.",
+    "c": "Una llave retrasa la desfibrilación.",
+    "d": "El orden del carro es fijo para encontrar todo sin buscar."
+   },
+   "truco": "Lo que más corre, arriba."
+  },
+  {
+   "id": "t26-p017",
+   "huella": null,
+   "porque": "El ambú es una bolsa autoinflable con mascarilla: se vuelve a llenar sola de aire y permite ventilar a mano. Conectado a oxígeno, con reservorio, aporta más oxígeno.",
+   "descartes": {
+    "b": "Es autoinflable: funciona con aire ambiente aunque no haya oxígeno.",
+    "c": "Para aspirar está el aspirador; el ambú ventila.",
+    "d": "Tras cada uso, el material se limpia o se cambia y el carro se repone."
+   },
+   "truco": "Autoinflable: funciona solo; con oxígeno, mejor."
+  },
+  {
+   "id": "t26-p018",
+   "huella": null,
+   "porque": "El shock hipovolémico se debe a la pérdida de volumen circulante. No solo lo produce una hemorragia: también las quemaduras extensas o la deshidratación grave.",
+   "descartes": {
+    "b": "El cardiogénico se debe a un fallo del corazón como bomba.",
+    "c": "El anafiláctico se debe a una reacción alérgica grave.",
+    "d": "El séptico se debe a una infección grave."
+   },
+   "truco": "El nombre del shock es su causa."
+  },
+  {
+   "id": "t26-p019",
+   "huella": null,
+   "porque": "El síncope es una pérdida de conciencia brusca y breve, que se recupera sola, porque baja de golpe el aporte de sangre al cerebro.",
+   "descartes": {
+    "b": "La falta de oxígeno en el aire respirado es la asfixia.",
+    "c": "Sin pérdida de conciencia no hay síncope; la sensación de desmayo sin llegar a perderla es la lipotimia.",
+    "d": "Una parada no se resuelve sola: necesita RCP."
+   },
+   "truco": "Síncope: el cerebro se queda sin riego un momento."
+  },
+  {
+   "id": "t26-p020",
+   "huella": null,
+   "porque": "La lejía es un cáustico: si se vomita, vuelve a quemar al subir y puede pasar a la vía aérea. Se avisa, se guarda el envase para identificar el producto y se vigila.",
+   "descartes": {
+    "b": "Provocar el vómito con un cáustico vuelve a quemar el esófago y la boca.",
+    "c": "Neutralizar por cuenta propia puede producir reacciones que añaden lesión.",
+    "d": "Los remedios caseros y el vómito están contraindicados con cáusticos."
+   },
+   "truco": "Cáustico: ni vómito, ni remedios; el envase, contigo."
+  },
+  {
+   "id": "t26-p021",
+   "huella": null,
+   "porque": "La herida contusa la produce un golpe con un objeto romo: machaca el tejido y deja bordes irregulares y magullados.",
+   "descartes": {
+    "b": "La incisa la hace un filo y tiene bordes limpios y regulares.",
+    "c": "La punzante la hace un objeto puntiagudo y predomina la profundidad.",
+    "d": "La abrasión es una raspadura por roce, superficial."
+   },
+   "truco": "Filo, incisa y limpia; golpe, contusa e irregular."
+  },
+  {
+   "id": "t26-p022",
+   "huella": null,
+   "porque": "La herida punzante la hace una punta: por fuera es pequeña pero llega hondo, y tiene riesgo alto de infección y tétanos.",
+   "descartes": {
+    "b": "En la incisa predomina la longitud sobre la profundidad, y la hace un filo.",
+    "c": "La contusa la hace un objeto romo y tiene bordes irregulares.",
+    "d": "La avulsión es el arrancamiento de tejido."
+   },
+   "truco": "Incisa, larga; punzante, honda."
+  },
+  {
+   "id": "t26-p023",
+   "huella": null,
+   "porque": "La herida penetrante entra en una cavidad del cuerpo. Si además lesiona una víscera de esa cavidad, es perforante.",
+   "descartes": {
+    "b": "Perforante es cuando además lesiona una víscera, y el enunciado dice que no la lesiona.",
+    "c": "Llegar a una cavidad tiene nombre propio dentro de las profundas: penetrante.",
+    "d": "La superficial solo afecta a las capas externas de la piel."
+   },
+   "truco": "Penetra en la cavidad; perfora la víscera."
+  },
+  {
+   "id": "t26-p024",
+   "huella": null,
+   "porque": "Según el tiempo y el riesgo de infección, las heridas son limpias, contaminadas e infectadas. Con gérmenes o suciedad, pero sin signos de infección todavía, es contaminada.",
+   "descartes": {
+    "b": "Que sea reciente no la hace limpia si el objeto estaba sucio.",
+    "c": "Para que esté infectada tiene que haber signos de infección, y aún no los hay.",
+    "d": "Superficial habla de profundidad, no del riesgo de infección."
+   },
+   "truco": "Limpia, contaminada, infectada: tres escalones, no dos."
+  },
+  {
+   "id": "t26-p025",
+   "huella": null,
+   "porque": "La herida se cierra cuando el tejido epitelial crece desde los bordes y la cubre: es la epitelización.",
+   "descartes": {
+    "b": "El desbridamiento retira tejido muerto: es limpieza, no cierre.",
+    "c": "La autólisis es el desbridamiento que hace el propio organismo.",
+    "d": "La granulación rellena la herida; después la cubre el epitelio."
+   },
+   "truco": "Limpiar, rellenar, cubrir: desbridar, granular, epitelizar."
+  },
+  {
+   "id": "t26-p026",
+   "huella": null,
+   "porque": "La sangre venosa lleva menos oxígeno (rojo oscuro) y, sin el empuje del latido, sale de forma continua.",
+   "descartes": {
+    "b": "La arterial es rojo brillante y sale a impulsos, con el latido.",
+    "c": "La capilar sale en sábana o en puntos, en poca cantidad.",
+    "d": "Interna habla de dónde va la sangre, no del vaso; si se ve salir, no es interna."
+   },
+   "truco": "Arteria: brillante y a latidos. Vena: oscura y continua."
+  },
+  {
+   "id": "t26-p027",
+   "huella": null,
+   "porque": "Emesis es vómito: la hematemesis es sangre del tubo digestivo expulsada con el vómito.",
+   "descartes": {
+    "b": "La hemoptisis es sangre de la vía respiratoria, expulsada con la tos.",
+    "c": "La epistaxis es la hemorragia por la nariz.",
+    "d": "La otorragia es la hemorragia por el oído."
+   },
+   "truco": "Ptisis, tos; emesis, vómito; oto, oído."
+  },
+  {
+   "id": "t26-p028",
+   "huella": null,
+   "porque": "La presión directa con un apósito controla la mayoría de las hemorragias externas. Si se empapa, se añade otro encima.",
+   "descartes": {
+    "b": "El torniquete se reserva para hemorragias graves que no se controlan con presión directa.",
+    "c": "Retirar el apósito arranca el coágulo; se pone otro encima.",
+    "d": "El torniquete no es la primera medida, y aflojarlo a ratos hace que vuelva a sangrar."
+   },
+   "truco": "Aprieta y añade; no quites."
+  },
+  {
+   "id": "t26-p029",
+   "huella": null,
+   "porque": "La quemadura de segundo grado llega a la dermis: aparecen ampollas y duele mucho, porque las terminaciones nerviosas están irritadas pero no destruidas.",
+   "descartes": {
+    "b": "La de primer grado da eritema y dolor, pero no ampollas.",
+    "c": "La de tercer grado destruye las terminaciones nerviosas y puede no doler en su centro.",
+    "d": "Que la piel siga entera no la hace de primer grado: las ampollas indican segundo grado."
+   },
+   "truco": "Rojo, primero; ampolla, segundo; escara, tercero."
+  },
+  {
+   "id": "t26-p030",
+   "huella": null,
+   "porque": "En la regla de los 9 cada extremidad inferior vale 18 %: 9 % su cara anterior y 9 % la posterior.",
+   "descartes": {
+    "b": "9 % es una extremidad superior, o la cabeza y el cuello.",
+    "c": "36 % serían las dos piernas juntas.",
+    "d": "1 % son los genitales o el periné."
+   },
+   "truco": "Brazo 9, pierna 18, periné 1."
+  },
+  {
+   "id": "t26-p031",
+   "huella": null,
+   "porque": "El agua fresca detiene la quemadura y calma el dolor; el apósito limpio protege de la infección.",
+   "descartes": {
+    "b": "El hielo añade una lesión por frío.",
+    "c": "La ampolla protege la piel de debajo; pincharla favorece la infección.",
+    "d": "Al arrancar la ropa pegada se arranca también la piel."
+   },
+   "truco": "Agua fresca sí; hielo, aguja y tirones no."
+  },
+  {
+   "id": "t26-p032",
+   "huella": null,
+   "porque": "En la luxación el hueso sale de su articulación y las superficies articulares dejan de estar en contacto.",
+   "descartes": {
+    "b": "En el esguince se distienden o rompen los ligamentos, pero el hueso no sale de su sitio.",
+    "c": "La fractura es la pérdida de continuidad del hueso.",
+    "d": "El calambre es una contracción involuntaria y dolorosa de un músculo."
+   },
+   "truco": "Ligamento, esguince; articulación, luxación; hueso, fractura."
+  },
+  {
+   "id": "t26-p033",
+   "huella": null,
+   "porque": "Se inmoviliza la fractura tal como está, incluyendo la articulación de encima y la de debajo, para que el hueso entero quede quieto.",
+   "descartes": {
+    "b": "Intentar reducirla puede dañar vasos y nervios; eso lo hace el médico.",
+    "c": "Si el codo o la muñeca se mueven, se mueve el hueso roto.",
+    "d": "Ante la duda se trata como fractura; moverlo puede agravarla."
+   },
+   "truco": "Una articulación arriba y otra abajo; no se recoloca."
+  },
+  {
+   "id": "t26-p034",
+   "huella": null,
+   "porque": "Con sospecha de lesión de columna, cualquier movimiento puede dañar la médula. Solo se le mueve si hay peligro, y en bloque, alineado.",
+   "descartes": {
+    "b": "Sentarlo dobla la columna.",
+    "c": "Tirar de los brazos gira y dobla la columna.",
+    "d": "La almohada flexiona el cuello: se mantiene alineado."
+   },
+   "truco": "Quieto; y si se mueve, en bloque."
+  },
+  {
+   "id": "t26-p035",
+   "huella": null,
+   "porque": "Se venda de distal a proximal, favoreciendo el retorno venoso, y con los dedos visibles para vigilar color, temperatura y sensibilidad.",
+   "descartes": {
+    "b": "Vendar hacia la punta dificulta el retorno de la sangre.",
+    "c": "Si se tapan los dedos no se puede ver si el vendaje comprime demasiado.",
+    "d": "La circular ancla el vendaje; para avanzar por un miembro se usan espirales, y en las articulaciones, vueltas en ocho."
+   },
+   "truco": "De la punta al tronco, con los dedos fuera."
+  },
+  {
+   "id": "t26-p036",
+   "huella": null,
+   "porque": "Las tijeras de Lister están anguladas y tienen una rama de punta roma que se desliza bajo el vendaje sin dañar la piel.",
+   "descartes": {
+    "b": "Las de Mayo son tijeras quirúrgicas, para tejidos fuertes y suturas.",
+    "c": "Las de Metzenbaum son tijeras quirúrgicas finas, para disección.",
+    "d": "Las de Iris son tijeras pequeñas y finas de cirugía delicada."
+   },
+   "truco": "Lister, para la venda; Mayo, para el quirófano."
+  }
+ ]
+}

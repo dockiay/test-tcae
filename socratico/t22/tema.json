@@ -1,0 +1,1863 @@
+{
+ "version": 1,
+ "tema": 22,
+ "titulo": "Eliminación intestinal: heces, enemas, sondaje rectal y ostomías",
+ "temario": "Tema 22. Atención y cuidados del paciente en relación con la necesidad de Eliminación Intestinal. Conceptos generales. Factores que afectan a la defecación. Características de las heces. Recogida de muestras. Enemas: tipos y administración. Conocimiento y actividades de colaboración para la realización de los sondajes digestivo y rectal. Colaboración en los cuidados del paciente con trastornos gastrointestinales. Ostomía. Registro de actividades.",
+ "normas": {},
+ "comprobado_el": "2026-12-02",
+ "tono": "Socrático y pedagógico: tú, frases cortas, sin elogios de relleno. Cada paso pregunta en vez de afirmar; si se falla, da una pista que es otra pregunta y deja intentarlo otra vez; al cerrar, explica el porqué. Reconoce que el error es razonable antes de corregirlo.",
+ "nota_fuentes": "No hay norma ni guía pública que cubra este tema. Todo el contenido es propio, escrito para ser coherente con las plantillas oficiales del SCS y pendiente de comprobar con Técnicas básicas de enfermería (McGraw-Hill), de la bibliografía oficial. El sondaje nasogástrico (sondaje digestivo) se trata en el tema 23.",
+ "por_verificar": [
+  "Tiempo de retención del enema de limpieza: aquí se dice 5-15 minutos (lo que pueda el paciente); el libro puede dar 5-10 o 10-15.",
+  "Retención de los enemas oleosos y medicamentosos: aquí, 30 minutos o más.",
+  "Volumen (500-1000 ml en adulto), temperatura (unos 37-40 °C) y altura del irrigador (unos 30-50 cm sobre el ano) del enema de limpieza: no se usan en preguntas, comprobar si el libro da otras cifras antes de añadirlas.",
+  "Longitud de inserción de la sonda rectal en el adulto: aquí 7-10 cm (pregunta t22-p013 y escalera de t22-sonda-rectal-forzar).",
+  "Margen de recorte del disco de ostomía: aquí 2-3 mm (pregunta t22-p015; la oficial SCS 2026-086 da por incorrecto 4-5 cm).",
+  "Proporción de agua en las heces (aquí, alrededor del 75 %).",
+  "Clasificación de complicaciones precoces (edema, hemorragia, hematoma, necrosis, retracción, dehiscencia, infección) y tardías (hernia, prolapso, estenosis, retracción, dermatitis) del estoma: la retracción puede aparecer en las dos.",
+  "Test de Graham: cuántos días seguidos lo pide el libro (aquí se dice «varios»).",
+  "Sangre oculta en heces: si el libro aún pide dieta previa sin carne ni hierro (método del guayaco); los test inmunológicos actuales no la necesitan. No se pregunta la dieta.",
+  "Enema antes del parto: la oficial SCS 2023-083 lo da como indicación; hoy no se recomienda de rutina. No se contradice en las propias."
+ ],
+ "subdestrezas": [
+  {
+   "id": "t22-enemas",
+   "nombre": "Enemas: tipos, indicaciones y técnica",
+   "objetivo": "Distinguir enemas evacuadores, de retención y diagnósticos (opaco); saber cuándo no se pone un enema, en qué posición y cuánto se retiene.",
+   "articulos": [
+    "Oficiales: SCS 2023-083, 2024-r05, 2026-084"
+   ]
+  },
+  {
+   "id": "t22-muestras",
+   "nombre": "Recogida de muestras de heces y vómito",
+   "objetivo": "Saber qué pruebas se hacen en heces (coprocultivo, sangre oculta, parásitos, test de Graham, calprotectina) y cómo recoger heces y vómito.",
+   "articulos": [
+    "Oficiales: SCS 2023-084, 2023-086, 2023-r04"
+   ]
+  },
+  {
+   "id": "t22-caracteristicas",
+   "nombre": "Características de las heces y del vómito",
+   "objetivo": "Reconocer la composición normal de las heces y nombrar sus alteraciones (melena, rectorragia, acolia, esteatorrea) y los tipos de vómito.",
+   "articulos": [
+    "Oficiales: SCS 2023-087, 2024-054"
+   ]
+  },
+  {
+   "id": "t22-ostomias",
+   "nombre": "Ostomías digestivas y cuidados del estoma",
+   "objetivo": "Distinguir colostomía e ileostomía, cambiar la bolsa sin dañar la piel y separar complicaciones precoces y tardías del estoma.",
+   "articulos": [
+    "Oficiales: SCS 2026-083, 2026-086"
+   ]
+  },
+  {
+   "id": "t22-anatomia",
+   "nombre": "Anatomía y fisiología digestiva básica",
+   "objetivo": "Situar cardias, fundus, cuerpo y píloro en el estómago y saber qué hace cada tramo del intestino, en especial el grueso.",
+   "articulos": [
+    "Oficiales: SCS 2023-r10, 2024-058"
+   ]
+  },
+  {
+   "id": "t22-sondaje-rectal",
+   "nombre": "Sondaje rectal",
+   "objetivo": "Saber para qué se usa la sonda rectal (gases, enemas, limpieza) y las precauciones al introducirla.",
+   "articulos": [
+    "Oficiales: SCS 2023-085"
+   ]
+  },
+  {
+   "id": "t22-trastornos",
+   "nombre": "Trastornos gastrointestinales",
+   "objetivo": "Nombrar por su órgano las inflamaciones y lesiones digestivas más preguntadas (gastritis, esofagitis, divertículos, úlcera, hemorroides).",
+   "articulos": [
+    "Oficiales: SCS 2023-088"
+   ]
+  },
+  {
+   "id": "t22-defecacion",
+   "nombre": "Defecación: factores y alteraciones",
+   "objetivo": "Explicar qué factores cambian el ritmo intestinal (dieta, líquidos, movilidad, fármacos) y cómo se actúa ante estreñimiento, fecaloma y diarrea.",
+   "articulos": [
+    "Temario: factores que afectan a la defecación"
+   ]
+  }
+ ],
+ "diagnostico": [
+  "t22-p001",
+  "t22-p005",
+  "t22-p008",
+  "t22-p011",
+  "t22-p015",
+  "t22-p018",
+  "t22-p020"
+ ],
+ "ideas": [
+  {
+   "id": "t22-contraindicacion-enema",
+   "subdestreza": "t22-enemas",
+   "creencia": "Un enema de limpieza está contraindicado cuando el intestino está lleno o cargado: estreñimiento, fecaloma o un parto inminente.",
+   "por_que_tienta": "Meter líquido en un intestino ya lleno suena arriesgado, y esas situaciones parecen «delicadas».",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué busca un enema de limpieza?",
+     "opciones": [
+      "Vaciar el colon de heces",
+      "Llenar el colon de contraste",
+      "Dejar un fármaco dentro"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en el nombre: ¿qué se «limpia» con él?",
+     "tras": "Arrastra las heces del colon y el recto. Por eso un intestino cargado es justo donde se usa.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Si la pared del intestino está perforada, el líquido del enema puede salir a la cavidad abdominal.",
+     "correcta": true,
+     "pista": "¿Qué pasa con un líquido a presión dentro de un tubo con un agujero?",
+     "tras": "Con una perforación, el enema empuja contenido intestinal al peritoneo. Es una contraindicación clara.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Un enema se contraindica cuando la pared intestinal puede estar {}.",
+     "opciones": [
+      "rota o muy dañada",
+      "llena de heces",
+      "seca"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué situación convierte el líquido del enema en un peligro y no en una ayuda?",
+     "tras": "La pared rota o inflamada (perforación, apendicitis, hemorragia digestiva) es lo que prohíbe el enema, no un intestino lleno.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El enema de limpieza se pone para vaciar el colon: estreñimiento, preparación para pruebas o cirugía y, si se prescribe, antes del parto o tras extraer un fecaloma. Se contraindica cuando la pared intestinal puede estar rota o muy dañada: sospecha de perforación, abdomen agudo (por ejemplo, apendicitis), obstrucción, hemorragia digestiva o cirugía reciente de colon o recto.",
+    "truco": "Intestino lleno, enema. Intestino roto, nunca.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-retencion-limpieza",
+   "subdestreza": "t22-enemas",
+   "creencia": "El enema de limpieza hay que retenerlo media hora o más para que funcione.",
+   "por_que_tienta": "Retener «lo más posible» se oye mucho, y hay enemas que sí se retienen largo rato.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué enemas están pensados para que el líquido se quede dentro un buen rato?",
+     "opciones": [
+      "Los de retención: oleosos y medicamentosos",
+      "Los de limpieza",
+      "Ninguno"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué enema necesita tiempo para ablandar o absorberse?",
+     "tras": "Los de retención (oleoso, medicamentoso) necesitan tiempo dentro. El de limpieza busca lo contrario: salir pronto con las heces.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "El enema de limpieza actúa distendiendo el colon y provocando la evacuación en pocos minutos.",
+     "correcta": true,
+     "pista": "¿Qué hace el intestino cuando se llena de líquido de golpe?",
+     "tras": "La distensión dispara el reflejo de defecar. No hace falta aguantar media hora.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "El enema de limpieza se suele retener unos {} minutos.",
+     "opciones": [
+      "5 a 15",
+      "30 a 60",
+      "90"
+     ],
+     "correcta": 0,
+     "pista": "Si actúa por distensión y en pocos minutos, ¿cuál de las cifras es la más corta y razonable?",
+     "tras": "Unos minutos, lo que se pueda (de 5 a 15). Media hora o más es cosa de los enemas de retención.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Hay enemas evacuadores (de limpieza), que actúan en pocos minutos porque distienden el colon y provocan la defecación, y enemas de retención (oleosos, medicamentosos), que deben quedarse dentro el tiempo que se indique, a menudo 30 minutos o más.",
+    "truco": "Limpieza: minutos. Retención: media hora o más.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-posicion-enema",
+   "subdestreza": "t22-enemas",
+   "creencia": "El enema se pone con el paciente boca abajo o boca arriba.",
+   "por_que_tienta": "Son las posturas más comunes en la cama, y boca abajo deja el ano a la vista.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿En qué lado del abdomen bajan el colon descendente y el sigma?",
+     "opciones": [
+      "En el izquierdo",
+      "En el derecho",
+      "En el centro"
+     ],
+     "correcta": 0,
+     "pista": "Sigue el marco cólico: sube por la derecha, cruza y ¿por dónde baja hacia el recto?",
+     "tras": "El colon baja por la izquierda hasta el sigma y el recto.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de anatomía y fisiología del aparato digestivo; anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Tumbado sobre el lado izquierdo, el líquido entra hacia el sigma y el colon descendente ayudado por la gravedad.",
+     "correcta": true,
+     "pista": "Si el colon que baja está a la izquierda, ¿qué lado conviene dejar abajo?",
+     "tras": "El decúbito lateral izquierdo hace que la gravedad lleve el líquido en la dirección del colon.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cómo se llama el decúbito lateral izquierdo con la pierna derecha flexionada?",
+     "opciones": [
+      "Posición de Sims",
+      "Posición de Fowler",
+      "Trendelenburg"
+     ],
+     "correcta": 0,
+     "pista": "Fowler es sentado y Trendelenburg es con la cabeza más baja. ¿Cuál queda?",
+     "tras": "Es la posición de Sims, la de los enemas y el sondaje rectal.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El enema se administra con el paciente en posición de Sims: decúbito lateral izquierdo con la pierna derecha flexionada. Así el líquido sigue por gravedad el recto, el sigma y el colon descendente, que están a la izquierda. Si el paciente no puede retenerlo, se puede poner en decúbito supino con una cuña, pero nunca en prono.",
+    "truco": "Enema: Sims, sobre la izquierda, como baja el colon.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-orden-enemas",
+   "subdestreza": "t22-enemas",
+   "creencia": "Da igual el orden: un enema de limpieza se puede poner justo después de uno medicamentoso.",
+   "por_que_tienta": "Parecen dos técnicas independientes, y cada una tiene su indicación.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué necesita un enema medicamentoso para hacer efecto?",
+     "opciones": [
+      "Quedarse en el intestino el tiempo suficiente para absorberse",
+      "Salir enseguida",
+      "Mezclarse con bario"
+     ],
+     "correcta": 0,
+     "pista": "¿Cómo llega un fármaco del recto a la sangre?",
+     "tras": "El fármaco tiene que quedarse dentro para absorberse por la mucosa.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué hace un enema de limpieza con lo que hay en el colon?",
+     "opciones": [
+      "Lo arrastra fuera",
+      "Lo deja donde está",
+      "Lo absorbe"
+     ],
+     "correcta": 0,
+     "pista": "Recuerda para qué sirve: ¿vaciar o retener?",
+     "tras": "Lo arrastra todo fuera, también el fármaco si acabas de ponerlo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Si hacen falta los dos, primero va el enema de {}.",
+     "opciones": [
+      "limpieza",
+      "medicamento",
+      "cualquiera de los dos"
+     ],
+     "correcta": 0,
+     "pista": "Si el de limpieza se lleva todo, ¿cuál tiene que ir antes para no perder el fármaco?",
+     "tras": "Primero se limpia y luego se pone el medicamentoso: la mucosa limpia absorbe mejor y el fármaco no se pierde.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Un enema de limpieza vacía el colon y se llevaría el fármaco de un enema medicamentoso. Por eso no se pone después: si se necesitan los dos, primero va el de limpieza y luego el medicamentoso, que debe retenerse.",
+    "truco": "Primero limpiar, luego medicar.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-opaco-terapeutico",
+   "subdestreza": "t22-enemas",
+   "creencia": "El enema opaco sirve para tratar, limpiar o evacuar el intestino, como los demás enemas.",
+   "por_que_tienta": "Se llama «enema» y se pone igual que los de limpieza, así que parece uno más.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué significa «opaco» en radiología?",
+     "opciones": [
+      "Que no deja pasar los rayos X y se ve en la placa",
+      "Que es oscuro a la vista",
+      "Que limpia mejor"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en el contraste de una radiografía: ¿qué se ve blanco?",
+     "tras": "Un contraste radiopaco detiene los rayos X y dibuja en la imagen el órgano que rellena.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué lleva el enema opaco?",
+     "opciones": [
+      "Contraste, normalmente sulfato de bario",
+      "Agua jabonosa",
+      "Aceite"
+     ],
+     "correcta": 0,
+     "pista": "Si tiene que verse en la radiografía, ¿qué tiene que llevar dentro?",
+     "tras": "Lleva bario: rellena el colon para radiografiarlo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Se rellena el colon de contraste para {}.",
+     "opciones": [
+      "verlo en radiografías y diagnosticar",
+      "vaciarlo",
+      "tratar el estreñimiento"
+     ],
+     "correcta": 0,
+     "pista": "¿Para qué se quiere ver el colon en una imagen?",
+     "tras": "El enema opaco es una prueba de imagen: su fin es diagnóstico.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El enema opaco es una prueba diagnóstica: se introduce contraste radiopaco (sulfato de bario) por el recto y se hacen radiografías del colon. Antes se prepara el intestino con dieta y limpieza. Los enemas de limpieza son evacuadores y los medicamentosos, terapéuticos.",
+    "truco": "Opaco = se ve en la placa = diagnóstico.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-prueba-heces-en-sangre",
+   "subdestreza": "t22-muestras",
+   "creencia": "Algunas de estas pruebas no se hacen en heces: la «sangre oculta» o la calprotectina parecen análisis de sangre.",
+   "por_que_tienta": "La palabra «sangre» y los nombres de laboratorio despistan sobre qué muestra se toma.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Dónde busca sangre la prueba de sangre oculta en heces?",
+     "opciones": [
+      "En las heces: sangre que no se ve a simple vista",
+      "En una muestra de sangre venosa",
+      "En la orina"
+     ],
+     "correcta": 0,
+     "pista": "Lee el nombre completo de la prueba: ¿en qué termina?",
+     "tras": "Busca en las heces sangre que el ojo no ve. Por eso es «oculta».",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué busca un coprocultivo?",
+     "opciones": [
+      "Bacterias que crecen a partir de una muestra de heces",
+      "Grasa en sangre",
+      "Parásitos en la orina"
+     ],
+     "correcta": 0,
+     "pista": "«Copro-» significa heces. ¿Qué se cultiva?",
+     "tras": "Copro- es heces: se siembra la muestra para ver qué bacterias crecen.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La calprotectina se mide en heces para saber si hay inflamación intestinal.",
+     "correcta": true,
+     "pista": "¿Qué muestra encaja con una prueba que busca inflamación del intestino?",
+     "tras": "La calprotectina fecal sube cuando el intestino está inflamado. Es otra prueba de heces.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "En heces se hacen varias pruebas: coprocultivo (bacterias), sangre oculta (sangre no visible), parásitos (a menudo tres muestras de días distintos), calprotectina (inflamación intestinal) y grasa (esteatorrea). Todas son técnicas de recogida de heces.",
+    "truco": "Copro- es heces. Si dice «en heces», la muestra son heces.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-graham-lavado",
+   "subdestreza": "t22-muestras",
+   "creencia": "Antes del test de Graham hay que lavar la zona, o se puede hacer a cualquier hora.",
+   "por_que_tienta": "Para casi todas las muestras se pide higiene previa, y lavar parece lo correcto.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cuándo dejan sus huevos las hembras de oxiuros?",
+     "opciones": [
+      "Por la noche, en la piel de alrededor del ano",
+      "Durante la digestión, dentro del estómago",
+      "Al orinar"
+     ],
+     "correcta": 0,
+     "pista": "Es el parásito que da picor anal nocturno. ¿Dónde y cuándo?",
+     "tras": "Salen por la noche a la piel perianal a poner los huevos. Ahí están por la mañana.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Si te lavas antes de la prueba, te llevas los huevos que buscas.",
+     "correcta": true,
+     "pista": "¿Qué hace el agua y el jabón con lo que hay en la piel?",
+     "tras": "Lavar borra la prueba. Por eso no se lava ni se defeca antes.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "La cinta adhesiva se aplica {}.",
+     "opciones": [
+      "al levantarse, sin lavar ni defecar",
+      "después de la ducha",
+      "por la noche al acostarse"
+     ],
+     "correcta": 0,
+     "pista": "Los huevos se depositan de noche. ¿Cuál es el primer momento para recogerlos sin haberlos quitado?",
+     "tras": "A primera hora, antes de asearse y de defecar: es cuando más huevos hay.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El test de Graham busca huevos de oxiuros (Enterobius vermicularis). Se pega una cinta adhesiva transparente en la piel perianal a primera hora de la mañana, sin lavar la zona ni defecar antes, y luego se pega sobre un portaobjetos. Suele repetirse varios días seguidos, porque un solo día puede dar falso negativo.",
+    "truco": "Graham: al despertar, sin agua y con celo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-graham-heces",
+   "subdestreza": "t22-muestras",
+   "creencia": "El test de Graham analiza las heces buscando sangre, moco o pus.",
+   "por_que_tienta": "Es una prueba de parásitos intestinales, así que parece una muestra de heces más.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué se pega en la cinta adhesiva del test de Graham?",
+     "opciones": [
+      "Huevos depositados en la piel perianal",
+      "Una porción de heces",
+      "Moco rectal"
+     ],
+     "correcta": 0,
+     "pista": "¿Toca la cinta las heces o la piel?",
+     "tras": "La cinta se pega a la piel de alrededor del ano, no a las heces.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué parásito busca?",
+     "opciones": [
+      "Oxiuros",
+      "Bacterias como Salmonella",
+      "Sangre oculta"
+     ],
+     "correcta": 0,
+     "pista": "Es el gusano pequeño que da picor anal en niños.",
+     "tras": "Busca oxiuros. Sangre, moco o pus se ven con otras pruebas de heces.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El test de Graham no estudia las heces: recoge con cinta adhesiva los huevos de oxiuros que quedan en la piel perianal. Para buscar sangre se usa la sangre oculta en heces, y para infecciones bacterianas, el coprocultivo.",
+    "truco": "Graham: celo en la piel, oxiuros. No es una muestra de heces.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-muestra-cualquier-envase",
+   "subdestreza": "t22-muestras",
+   "creencia": "Para analizar heces o vómito vale cualquier recipiente y con muy poca muestra.",
+   "por_que_tienta": "Son desechos que ya están «sucios», así que la esterilidad parece no importar.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Si el envase no es estéril, lo que crezca en el laboratorio puede venir del envase y no del paciente.",
+     "correcta": true,
+     "pista": "En un cultivo, ¿cómo sabe el laboratorio de dónde viene cada microbio?",
+     "tras": "Un envase contaminado da resultados falsos. Por eso las muestras para cultivo van en envase estéril.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué cantidad de muestra se envía?",
+     "opciones": [
+      "La suficiente que pide el laboratorio",
+      "La menor posible",
+      "Una gota"
+     ],
+     "correcta": 0,
+     "pista": "Si falta muestra, ¿puede el laboratorio repetir la prueba o hacer varias?",
+     "tras": "Se envía la cantidad suficiente; con muy poca no se puede analizar.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Las muestras de heces y de vómito para analizar se recogen en un recipiente estéril, bien cerrado e identificado, en cantidad suficiente (en heces, como una nuez, o unos mililitros si son líquidas), sin mezclarlas con orina ni papel, y se envían cuanto antes al laboratorio.",
+    "truco": "Estéril, suficiente, identificado y rápido.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-vomito-inconsciente",
+   "subdestreza": "t22-muestras",
+   "creencia": "Con un paciente inconsciente no se recoge el vómito, o se le deja boca arriba.",
+   "por_que_tienta": "Parece que sin colaboración no se puede tomar la muestra, y boca arriba es la postura de reposo.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué riesgo corre un paciente inconsciente que vomita boca arriba?",
+     "opciones": [
+      "Aspirar el vómito a la vía aérea",
+      "Deshidratarse",
+      "Ninguno especial"
+     ],
+     "correcta": 0,
+     "pista": "Sin reflejos de protección, ¿adónde puede ir el vómito?",
+     "tras": "El vómito puede pasar al pulmón (broncoaspiración). Es la prioridad.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué postura deja salir el vómito por la boca?",
+     "opciones": [
+      "Decúbito lateral",
+      "Decúbito supino",
+      "Decúbito prono con la cara contra la almohada"
+     ],
+     "correcta": 0,
+     "pista": "Si la boca mira al lado, ¿hacia dónde cae el líquido?",
+     "tras": "De lado, el vómito sale por la boca y no va a la vía aérea.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Estar inconsciente impide recoger la muestra de vómito.",
+     "correcta": false,
+     "pista": "Una vez protegida la vía aérea, ¿qué impide poner una batea?",
+     "tras": "Se protege primero la vía aérea y después se recoge la muestra igual.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Si el paciente está inconsciente, se le coloca en decúbito lateral para evitar la broncoaspiración, y el vómito se recoge igualmente en un recipiente adecuado. Si está consciente, se le incorpora o se le pone de lado con una batea.",
+    "truco": "Inconsciente que vomita: de lado, siempre.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-vomito-un-tipo",
+   "subdestreza": "t22-caracteristicas",
+   "creencia": "El vómito es comida devuelta; bilis, heces o sangre serían otra cosa distinta.",
+   "por_que_tienta": "Lo habitual es ver vómito alimenticio, así que lo demás no parece vómito.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿De qué color es un vómito con bilis?",
+     "opciones": [
+      "Verde amarillento",
+      "Negro",
+      "Rojo brillante"
+     ],
+     "correcta": 0,
+     "pista": "La bilis viene de la vesícula: ¿de qué color es?",
+     "tras": "La bilis tiñe el vómito de verde amarillento: vómito bilioso.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué sugiere un vómito de aspecto y olor fecal?",
+     "opciones": [
+      "Una obstrucción intestinal: el contenido del intestino sube",
+      "Una indigestión leve",
+      "Una gripe"
+     ],
+     "correcta": 0,
+     "pista": "Si el contenido intestinal no puede bajar, ¿hacia dónde va?",
+     "tras": "El vómito fecaloide aparece en obstrucciones intestinales. Es un signo de gravedad.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Un vómito con sangre se llama {}.",
+     "opciones": [
+      "hematemesis",
+      "hemoptisis",
+      "epistaxis"
+     ],
+     "correcta": 0,
+     "pista": "Hemoptisis es sangre de la vía respiratoria y epistaxis, de la nariz. ¿Cuál queda para el digestivo?",
+     "tras": "Hematemesis: vómito con sangre. Si la sangre está digerida, parece posos de café.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El vómito puede ser alimenticio, bilioso (verde amarillento, con bilis), fecaloide (olor y aspecto de heces, por obstrucción intestinal), hemático o hematemesis (con sangre roja o en posos de café si está digerida) y mucoso. Hay que observar y anotar su aspecto, cantidad y frecuencia.",
+    "truco": "Bilioso verde, fecaloide por obstrucción, hemático es hematemesis.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-heces-solo-alimentos",
+   "subdestreza": "t22-caracteristicas",
+   "creencia": "Las heces son solo restos de la comida que no se ha digerido.",
+   "por_que_tienta": "Es lo que se ve entrar y salir, así que parece que salen los mismos alimentos.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué componente es mayoritario en unas heces normales?",
+     "opciones": [
+      "Agua",
+      "Restos de comida",
+      "Grasa"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en lo que absorbe el intestino grueso: no lo absorbe todo.",
+     "tras": "Unas tres cuartas partes de las heces son agua.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "En las heces hay también bacterias, células descamadas del intestino, moco y pigmentos biliares.",
+     "correcta": true,
+     "pista": "¿Se renueva la pared del intestino? ¿Viven bacterias en el colon?",
+     "tras": "Las heces llevan mucho más que comida: bacterias, células, moco y pigmentos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "El color marrón de las heces viene de {}.",
+     "opciones": [
+      "los pigmentos biliares",
+      "la comida",
+      "la sangre"
+     ],
+     "correcta": 0,
+     "pista": "Si falta la bilis, las heces salen blancas (acolia). ¿Qué les da el color?",
+     "tras": "Los pigmentos de la bilis (estercobilina) dan el color marrón. Sin ellos, acolia.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Las heces son productos de desecho que se forman en el tubo digestivo: agua (alrededor del 75 %), restos no digeridos (sobre todo fibra), bacterias, células descamadas, moco y pigmentos biliares, que les dan el color marrón.",
+    "truco": "Heces: agua, fibra, bacterias, células y bilis. No solo comida.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-cantidad-sin-dieta",
+   "subdestreza": "t22-caracteristicas",
+   "creencia": "La cantidad de heces no depende de lo que se come.",
+   "por_que_tienta": "Cada persona parece tener «su» ritmo fijo, independiente de la comida.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué parte de la comida no se digiere y aumenta el volumen de las heces?",
+     "opciones": [
+      "La fibra",
+      "Las proteínas",
+      "El azúcar"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué se recomienda comer para ir mejor al baño?",
+     "tras": "La fibra no se absorbe y retiene agua: hace las heces más voluminosas.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Con una dieta rica en fibra, las heces son más abundantes y blandas.",
+     "correcta": true,
+     "pista": "Si la fibra no se absorbe y retiene agua, ¿qué pasa con el volumen?",
+     "tras": "Más fibra, más heces y más blandas. La cantidad sí depende de la dieta.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La cantidad y la consistencia de las heces dependen de la dieta (sobre todo de la fibra), de los líquidos, de la actividad física y de cada persona.",
+    "truco": "Más fibra, más heces.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-melena-roja",
+   "subdestreza": "t22-caracteristicas",
+   "creencia": "La melena es sangre roja en las heces.",
+   "por_que_tienta": "Melena suena a sangre, y la sangre se imagina roja.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué le pasa a la sangre que recorre todo el intestino?",
+     "opciones": [
+      "Se digiere y se vuelve negra",
+      "Sigue roja brillante",
+      "Desaparece"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en el vómito en posos de café: ¿qué le pasa a la sangre digerida?",
+     "tras": "Al digerirse, la sangre se oscurece: negra y pegajosa.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "Las heces negras, pegajosas y malolientes por sangre digerida se llaman {}.",
+     "opciones": [
+      "melena",
+      "rectorragia",
+      "acolia"
+     ],
+     "correcta": 0,
+     "pista": "Rectorragia es sangre roja por el ano y acolia, heces blancas. ¿Cuál queda?",
+     "tras": "Melena: heces negras como alquitrán.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿De dónde suele venir la melena?",
+     "opciones": [
+      "Del tubo digestivo alto: esófago, estómago o duodeno",
+      "Del recto",
+      "De hemorroides"
+     ],
+     "correcta": 0,
+     "pista": "Para que la sangre se digiera, ¿tiene que recorrer mucho o poco intestino?",
+     "tras": "La melena indica sangrado alto. La sangre roja (rectorragia) suele venir de abajo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Melena: heces negras, brillantes y pegajosas por sangre digerida, propia de una hemorragia digestiva alta. Rectorragia (o hematoquecia): sangre roja por el ano, de origen bajo. Acolia: heces blancas por falta de bilis. Esteatorrea: heces grasas.",
+    "truco": "Melena negra, de arriba. Sangre roja, de abajo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-cardias-piloro",
+   "subdestreza": "t22-anatomia",
+   "creencia": "La entrada del estómago es el píloro (o el fundus).",
+   "por_que_tienta": "Píloro es el nombre que más suena del estómago, y fundus y cuerpo también son partes suyas.",
+   "escalera": [
+    {
+     "tipo": "ordenar",
+     "pregunta": "Ordena las partes del estómago en el camino que sigue la comida.",
+     "elementos": [
+      "Cardias",
+      "Fundus",
+      "Cuerpo",
+      "Antro",
+      "Píloro"
+     ],
+     "pista": "Empieza por donde llega el esófago y acaba donde empieza el duodeno.",
+     "tras": "Cardias (entrada), fundus (cúpula), cuerpo, antro y píloro (salida).",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de anatomía y fisiología del aparato digestivo; anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué esfínter deja pasar el contenido del estómago al duodeno?",
+     "opciones": [
+      "Píloro",
+      "Cardias",
+      "Esfínter anal"
+     ],
+     "correcta": 0,
+     "pista": "El duodeno está al final del estómago. ¿Qué parte está al final?",
+     "tras": "El píloro es la salida del estómago hacia el duodeno.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de anatomía y fisiología del aparato digestivo; anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "La unión del esófago con el estómago se llama {}.",
+     "opciones": [
+      "cardias",
+      "píloro",
+      "fundus"
+     ],
+     "correcta": 0,
+     "pista": "Si el píloro es la salida, ¿cuál es la entrada?",
+     "tras": "El cardias comunica el esófago con el estómago. Por eso se llama así: está cerca del corazón.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de anatomía y fisiología del aparato digestivo; anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El estómago tiene cardias (entrada, unión con el esófago), fundus (cúpula superior), cuerpo, antro y píloro (salida hacia el duodeno). El cardias está al lado del corazón, de ahí su nombre.",
+    "truco": "Cardias, cerca del corazón: entrada. Píloro: puerta de salida.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de anatomía y fisiología del aparato digestivo; anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-delgado-elimina",
+   "subdestreza": "t22-anatomia",
+   "creencia": "Los desechos se eliminan desde el intestino delgado: duodeno o íleon.",
+   "por_que_tienta": "El intestino delgado es el tramo más largo y por él pasa todo, así que parece el que elimina.",
+   "escalera": [
+    {
+     "tipo": "ordenar",
+     "pregunta": "Ordena el recorrido desde el estómago hasta el exterior.",
+     "elementos": [
+      "Duodeno",
+      "Yeyuno",
+      "Íleon",
+      "Colon",
+      "Recto"
+     ],
+     "pista": "El delgado tiene tres partes y luego viene el grueso.",
+     "tras": "Duodeno, yeyuno e íleon forman el delgado; después vienen colon y recto.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de anatomía y fisiología del aparato digestivo; anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué hace sobre todo el intestino delgado?",
+     "opciones": [
+      "Digerir y absorber nutrientes",
+      "Almacenar heces",
+      "Expulsar heces"
+     ],
+     "correcta": 0,
+     "pista": "¿Dónde pasan a la sangre los nutrientes de la comida?",
+     "tras": "El delgado digiere y absorbe. No forma ni elimina heces.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de anatomía y fisiología del aparato digestivo; anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "El intestino grueso absorbe {} y forma y elimina las heces.",
+     "opciones": [
+      "agua",
+      "proteínas",
+      "glucosa"
+     ],
+     "correcta": 0,
+     "pista": "Si las heces salen más sólidas que el contenido del delgado, ¿qué se ha quitado?",
+     "tras": "El grueso absorbe agua y electrolitos, forma las heces y las expulsa por recto y ano.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de anatomía y fisiología del aparato digestivo; anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El intestino delgado (duodeno, yeyuno e íleon) digiere y absorbe nutrientes. El intestino grueso (ciego, colon, recto y ano) absorbe agua y electrolitos, forma las heces y las elimina.",
+    "truco": "Delgado absorbe nutrientes. Grueso absorbe agua y elimina.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de anatomía y fisiología del aparato digestivo; anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-sonda-rectal-un-uso",
+   "subdestreza": "t22-sondaje-rectal",
+   "creencia": "La sonda rectal solo sirve para una cosa: sacar gases.",
+   "por_que_tienta": "La «sonda de gases» es la más conocida y parece que la sonda rectal es solo eso.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Por dónde entra el líquido de un enema?",
+     "opciones": [
+      "Por una sonda o cánula rectal",
+      "Por una sonda nasogástrica",
+      "Por la boca"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué tubo se introduce en el recto para poner un enema?",
+     "tras": "El enema entra por una sonda rectal: ya es un segundo uso.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "En un paciente inconsciente se puede limpiar el recto y el colon a través de una sonda rectal.",
+     "correcta": true,
+     "pista": "Si no puede colaborar ni ir al baño, ¿cómo se le administra una limpieza?",
+     "tras": "Con sonda rectal se puede evacuar y limpiar sin colaboración del paciente.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El sondaje rectal se usa para evacuar gases y heces, para administrar enemas y para limpiar el recto y el colon, también en pacientes inconscientes. Se hace en posición de Sims, con la sonda lubricada.",
+    "truco": "Sonda rectal: gases, enemas y limpieza.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-sonda-rectal-forzar",
+   "subdestreza": "t22-sondaje-rectal",
+   "creencia": "Cuanto más se introduce la sonda rectal, mejor funciona, aunque haya resistencia.",
+   "por_que_tienta": "Llegar más lejos parece asegurar que se llega a todo el colon.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué pasa si se empuja la sonda contra una resistencia?",
+     "opciones": [
+      "Se puede lesionar o perforar la mucosa",
+      "Se desatasca el intestino",
+      "Nada"
+     ],
+     "correcta": 0,
+     "pista": "La pared del recto es fina. ¿Qué le hace un tubo empujado con fuerza?",
+     "tras": "Forzar puede romper la mucosa o perforar. Ante resistencia, se para.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "En un adulto, la sonda rectal se introduce unos {}.",
+     "opciones": [
+      "7 a 10 cm",
+      "25 a 30 cm",
+      "1 cm"
+     ],
+     "correcta": 0,
+     "pista": "El recto mide unos 12-15 cm. ¿Qué cifra deja la punta dentro del recto sin forzar?",
+     "tras": "Basta con unos centímetros, lubricada y pidiendo al paciente que respire hondo.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La sonda rectal se lubrica, se introduce suavemente unos 7-10 cm en el adulto mientras el paciente respira hondo, en posición de Sims, y nunca se fuerza: ante resistencia se para y se avisa.",
+    "truco": "Lubricada, suave y sin forzar.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-margen-bolsa",
+   "subdestreza": "t22-ostomias",
+   "creencia": "La bolsa se recorta con un margen amplio, de varios centímetros, para no rozar el estoma.",
+   "por_que_tienta": "Dejar holgura parece proteger el estoma de golpes y roces.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué toca la piel que queda al descubierto entre el estoma y el disco?",
+     "opciones": [
+      "Las heces",
+      "Nada",
+      "El aire"
+     ],
+     "correcta": 0,
+     "pista": "Lo que sale del estoma, ¿dónde cae si hay un hueco?",
+     "tras": "La piel descubierta queda en contacto con las heces.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Las heces de una ostomía, sobre todo de una ileostomía, irritan la piel.",
+     "correcta": true,
+     "pista": "Las heces del intestino delgado llevan enzimas digestivas. ¿Qué hacen con la piel?",
+     "tras": "Irritan y queman la piel: por eso el disco debe ajustarse bien.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "El orificio del disco se recorta con un margen de unos {} alrededor del estoma.",
+     "opciones": [
+      "2-3 mm",
+      "4-5 cm",
+      "1 cm"
+     ],
+     "correcta": 0,
+     "pista": "Tiene que dejar sitio al estoma sin dejar piel al aire. ¿Cuál es el margen más pequeño?",
+     "tras": "Unos milímetros: lo justo para no apretar el estoma y no dejar piel expuesta.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Antes de colocar la bolsa se mide el estoma con un medidor y se recorta el disco un poco mayor, con un margen de unos 2-3 mm. Así no aprieta el estoma y la piel no queda expuesta a las heces, que la irritan.",
+    "truco": "Milímetros, no centímetros.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-limpieza-estoma-agresiva",
+   "subdestreza": "t22-ostomias",
+   "creencia": "El estoma se limpia como una herida: con antiséptico, frotando y despegando la bolsa desde abajo.",
+   "por_que_tienta": "Parece una herida quirúrgica, y en las heridas se desinfecta.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Con qué se limpia el estoma y la piel de alrededor?",
+     "opciones": [
+      "Agua tibia y jabón neutro",
+      "Alcohol",
+      "Povidona yodada"
+     ],
+     "correcta": 0,
+     "pista": "El estoma es mucosa intestinal, no una herida abierta. ¿Qué le haría el alcohol?",
+     "tras": "Agua y jabón neutro: el antiséptico irrita la mucosa y reseca la piel.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cómo se seca la piel de alrededor?",
+     "opciones": [
+      "A toques o con presión suave, sin frotar",
+      "Frotando fuerte",
+      "Con secador caliente"
+     ],
+     "correcta": 0,
+     "pista": "Si la piel está irritada, ¿qué la daña más?",
+     "tras": "Se seca a toques: frotar irrita y hace sangrar.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Cómo se retira la bolsa sucia?",
+     "opciones": [
+      "De arriba abajo, sujetando la piel",
+      "De abajo arriba, de un tirón",
+      "Cortándola"
+     ],
+     "correcta": 0,
+     "pista": "Si se empieza por abajo, ¿hacia dónde caería el contenido?",
+     "tras": "De arriba abajo, despacio y sujetando la piel, para no derramar ni arrancar piel.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Para cambiar la bolsa: se retira la sucia de arriba abajo, sujetando la piel; se limpia el estoma con agua tibia y jabón neutro, con movimientos circulares de dentro afuera; se seca a toques, sin frotar; se mide el estoma y se coloca la bolsa limpia con un margen de 2-3 mm. Sin alcohol ni antisépticos.",
+    "truco": "Arriba abajo, agua y jabón, secar a toques, 2-3 mm.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-complicaciones-estoma",
+   "subdestreza": "t22-ostomias",
+   "creencia": "Las complicaciones del estoma aparecen meses después; edema, hematoma o necrosis no son del estoma.",
+   "por_que_tienta": "Hernia y prolapso son las complicaciones más conocidas, y lo de los primeros días parece «de la cirugía».",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué le pasa a un tejido recién operado y manipulado en los primeros días?",
+     "opciones": [
+      "Se inflama y se edematiza",
+      "Se encoge para siempre",
+      "Nada"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en cualquier golpe reciente: ¿qué le pasa a la zona?",
+     "tras": "El estoma recién hecho suele estar edematoso: es una complicación precoz.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué indica un estoma negro o violáceo en el postoperatorio?",
+     "opciones": [
+      "Falta de riego: necrosis",
+      "Buena evolución",
+      "Infección por hongos"
+     ],
+     "correcta": 0,
+     "pista": "Un estoma sano es rojo y húmedo. ¿Qué le falta si se oscurece?",
+     "tras": "La necrosis por falta de riego es una complicación precoz grave del estoma.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La trombosis venosa profunda es una complicación de la cirugía en general, no del estoma.",
+     "correcta": true,
+     "pista": "¿Dónde se forma el trombo de una TVP: en el estoma o en las venas de las piernas?",
+     "tras": "La TVP es un riesgo de cualquier postoperatorio, no una complicación del estoma.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Complicaciones precoces del estoma (primeros días): edema, hemorragia, hematoma, necrosis o isquemia, retracción, dehiscencia de la sutura e infección. Tardías: hernia paraestomal, prolapso, estenosis, retracción y dermatitis de la piel. La trombosis venosa profunda es una complicación general de la cirugía.",
+    "truco": "Precoces: edema, sangrado, necrosis. Tardías: hernia, prolapso, estenosis.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-ileo-colo",
+   "subdestreza": "t22-ostomias",
+   "creencia": "Ileostomía y colostomía dan el mismo tipo de heces y se cuidan igual.",
+   "por_que_tienta": "Las dos son una boca de intestino en el abdomen con una bolsa.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué tramo del intestino absorbe el agua de las heces?",
+     "opciones": [
+      "El intestino grueso (colon)",
+      "El íleon",
+      "El duodeno"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué parte forma las heces sólidas?",
+     "tras": "El colon absorbe el agua. Si las heces salen antes de llegar a él, salen líquidas.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de anatomía y fisiología del aparato digestivo; anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "En una ileostomía las heces salen {}.",
+     "opciones": [
+      "líquidas y muy irritantes",
+      "duras y formes",
+      "secas"
+     ],
+     "correcta": 0,
+     "pista": "Si salen por el íleon, ¿han pasado ya por el colon?",
+     "tras": "Salen líquidas, continuas y con enzimas que irritan la piel. Hay riesgo de deshidratación.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "Por eso la ileostomía suele usar bolsa abierta, que se vacía por abajo.",
+     "correcta": true,
+     "pista": "Si la salida es líquida y continua, ¿conviene cambiar la bolsa entera cada vez?",
+     "tras": "Bolsa abierta (vaciable) en ileostomía; en colostomías de colon izquierdo, con heces formes, suele usarse cerrada.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La ileostomía aboca el íleon: heces líquidas, continuas e irritantes, riesgo de deshidratación y bolsa abierta. La colostomía aboca el colon: cuanto más distal, más formes son las heces (en colon descendente o sigma, casi normales) y suele usarse bolsa cerrada.",
+    "truco": "Íleo: líquido. Colon: más forme cuanto más abajo.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-itis-organo",
+   "subdestreza": "t22-trastornos",
+   "creencia": "La gastritis es cualquier problema del tubo digestivo alto: esófago, tumores o hernias.",
+   "por_que_tienta": "Todos son problemas «del estómago» en el lenguaje de la calle.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué significa el sufijo «-itis»?",
+     "opciones": [
+      "Inflamación",
+      "Tumor",
+      "Dolor"
+     ],
+     "correcta": 0,
+     "pista": "Piensa en otitis, apendicitis o faringitis.",
+     "tras": "-itis es inflamación. Un tumor sería -oma.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de trastornos gastrointestinales; anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿A qué órgano se refiere la raíz «gastr-»?",
+     "opciones": [
+      "Estómago",
+      "Esófago",
+      "Intestino"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué es un gastroenterólogo o una gastroscopia?",
+     "tras": "Gastr- es estómago: gastritis es la inflamación de su mucosa.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de trastornos gastrointestinales; anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "completar",
+     "texto": "La inflamación del esófago se llama {}.",
+     "opciones": [
+      "esofagitis",
+      "gastritis",
+      "enteritis"
+     ],
+     "correcta": 0,
+     "pista": "Cambia la raíz del órgano y mantén el sufijo.",
+     "tras": "Esofagitis: esófago. Las herniaciones de la mucosa del intestino son divertículos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de trastornos gastrointestinales; anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Las palabras se leen por partes: raíz del órgano más sufijo. Gastritis: inflamación de la mucosa del estómago. Esofagitis: del esófago. Enteritis: del intestino. Colitis: del colon. Un tumor es un -oma. Los divertículos son pequeñas herniaciones de la mucosa intestinal; su inflamación es la diverticulitis.",
+    "truco": "Raíz = órgano; -itis = inflamación; -oma = tumor.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de trastornos gastrointestinales; anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-fibra-sin-agua",
+   "subdestreza": "t22-defecacion",
+   "creencia": "Para el estreñimiento basta con la fibra; ni los líquidos ni moverse influyen.",
+   "por_que_tienta": "La fibra es el consejo estrella, y parece suficiente por sí sola.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué necesita la fibra para ablandar las heces?",
+     "opciones": [
+      "Agua",
+      "Grasa",
+      "Azúcar"
+     ],
+     "correcta": 0,
+     "pista": "La fibra funciona como una esponja. ¿Qué absorbe una esponja?",
+     "tras": "La fibra retiene agua. Sin líquidos suficientes, puede incluso estreñir más.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La inmovilidad y el encamamiento enlentecen el tránsito intestinal.",
+     "correcta": true,
+     "pista": "¿Qué les pasa a los pacientes encamados con el ritmo intestinal?",
+     "tras": "La actividad física estimula el peristaltismo. El encamamiento estriñe.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué fármacos estriñen con frecuencia?",
+     "opciones": [
+      "Los opiáceos, como la morfina",
+      "Los laxantes",
+      "Los antibióticos siempre"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué medicamento contra el dolor se asocia al estreñimiento?",
+     "tras": "Los opiáceos frenan el intestino. Los antibióticos, en cambio, pueden dar diarrea.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "Influyen en la defecación la edad, la dieta (fibra), los líquidos, la actividad física, los hábitos y la intimidad, la postura, el dolor, el embarazo, la cirugía y la anestesia, el estado emocional y los fármacos (los opiáceos estriñen; los antibióticos y los laxantes pueden dar diarrea).",
+    "truco": "Fibra con agua y movimiento.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-fecaloma-laxante",
+   "subdestreza": "t22-defecacion",
+   "creencia": "Un fecaloma se resuelve siempre con un laxante por boca.",
+   "por_que_tienta": "Si es estreñimiento, el laxante parece la solución lógica.",
+   "escalera": [
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Dónde suele estar el fecaloma?",
+     "opciones": [
+      "En el recto: una masa de heces duras",
+      "En el estómago",
+      "En el intestino delgado"
+     ],
+     "correcta": 0,
+     "pista": "¿Qué se nota con el tacto rectal en un fecaloma?",
+     "tras": "Es una masa de heces endurecidas, casi siempre en el recto.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "Con la prescripción, ¿qué se hace primero ante un fecaloma en el recto?",
+     "opciones": [
+      "Fragmentarlo y extraerlo manualmente, o ablandarlo con un enema",
+      "Dar un laxante oral fuerte y esperar",
+      "Nada"
+     ],
+     "correcta": 0,
+     "pista": "Si la salida está tapada, ¿por dónde conviene actuar?",
+     "tras": "Se actúa desde abajo: extracción digital o enema que lo ablande. Un laxante oral empuja contra el tapón.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "vf",
+     "afirmacion": "La extracción manual puede estimular el nervio vago y bajar la frecuencia cardiaca.",
+     "correcta": true,
+     "pista": "¿Qué nervio se estimula al dilatar el recto?",
+     "tras": "Por eso se hace con suavidad, vigilando el pulso y el estado del paciente.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "El fecaloma (impactación fecal) es una masa de heces duras, casi siempre en el recto. Se trata desde abajo, según prescripción: enema oleoso para ablandar y extracción manual con guante lubricado, con suavidad y vigilando al paciente por la estimulación vagal. Después puede ponerse un enema de limpieza.",
+    "truco": "Fecaloma: desde abajo, con suavidad.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "t22-diarrea-solo-infeccion",
+   "subdestreza": "t22-defecacion",
+   "creencia": "La diarrea siempre es por una infección, y lo importante es cortarla cuanto antes.",
+   "por_que_tienta": "Las gastroenteritis son la causa más frecuente y la que más se conoce.",
+   "escalera": [
+    {
+     "tipo": "vf",
+     "afirmacion": "Los antibióticos pueden dar diarrea al alterar la flora intestinal.",
+     "correcta": true,
+     "pista": "¿Qué hacen los antibióticos con las bacterias del colon?",
+     "tras": "Alteran la flora. Fármacos, ansiedad, intolerancias o la alimentación por sonda también dan diarrea.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+     }
+    },
+    {
+     "tipo": "elegir",
+     "pregunta": "¿Qué riesgo principal tiene una diarrea abundante?",
+     "opciones": [
+      "Deshidratación y pérdida de electrolitos",
+      "Estreñimiento",
+      "Fiebre siempre"
+     ],
+     "correcta": 0,
+     "pista": "Las heces líquidas son sobre todo agua. ¿Qué se pierde?",
+     "tras": "Lo urgente es reponer líquidos y vigilar la deshidratación, sobre todo en niños y ancianos.",
+     "fuente": {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+     }
+    }
+   ],
+   "leccion": {
+    "texto": "La diarrea puede deberse a infecciones, fármacos (antibióticos, laxantes), alimentación por sonda, ansiedad o intolerancias. El riesgo principal es la deshidratación: se vigila la ingesta y la eliminación, se reponen líquidos y se cuida la piel perianal.",
+    "truco": "Diarrea: primero, agua y piel.",
+    "fuentes": [
+     {
+      "tipo": "propio",
+      "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+     }
+    ]
+   }
+  }
+ ],
+ "recuerdo": [
+  {
+   "id": "t22-r01",
+   "subdestreza": "t22-enemas",
+   "pregunta": "¿En qué posición se pone un enema y por qué en esa?",
+   "respuesta": "Sims: decúbito lateral izquierdo con la pierna derecha flexionada, para que el líquido siga por gravedad el sigma y el colon descendente.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+   }
+  },
+  {
+   "id": "t22-r02",
+   "subdestreza": "t22-enemas",
+   "pregunta": "Di tres situaciones en las que no se pone un enema de limpieza.",
+   "respuesta": "Sospecha de perforación, abdomen agudo (por ejemplo, apendicitis) u obstrucción, hemorragia digestiva y cirugía reciente de colon o recto.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+   }
+  },
+  {
+   "id": "t22-r03",
+   "subdestreza": "t22-muestras",
+   "pregunta": "¿Cómo y cuándo se hace el test de Graham y qué busca?",
+   "respuesta": "Huevos de oxiuros. Cinta adhesiva en la piel perianal a primera hora, antes de lavarse y defecar; se pega en un portaobjetos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+   }
+  },
+  {
+   "id": "t22-r04",
+   "subdestreza": "t22-muestras",
+   "pregunta": "¿Cómo colocas a un paciente inconsciente que vomita y por qué?",
+   "respuesta": "En decúbito lateral, para que el vómito salga por la boca y no lo aspire a la vía aérea.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+   }
+  },
+  {
+   "id": "t22-r05",
+   "subdestreza": "t22-caracteristicas",
+   "pregunta": "¿Qué diferencia hay entre melena y rectorragia?",
+   "respuesta": "Melena: heces negras y pegajosas por sangre digerida, de un sangrado alto. Rectorragia: sangre roja por el ano, de origen bajo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+   }
+  },
+  {
+   "id": "t22-r06",
+   "subdestreza": "t22-caracteristicas",
+   "pregunta": "Nombra cuatro tipos de vómito según su contenido.",
+   "respuesta": "Alimenticio, bilioso, fecaloide y hemático (hematemesis). También mucoso.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (características de las heces y del vómito); anotar la página al verificarlo."
+   }
+  },
+  {
+   "id": "t22-r07",
+   "subdestreza": "t22-ostomias",
+   "pregunta": "Describe en orden el cambio de una bolsa de ostomía.",
+   "respuesta": "Retirar la sucia de arriba abajo sujetando la piel; limpiar con agua tibia y jabón neutro en círculos; secar a toques; medir; recortar con margen de 2-3 mm; colocar la limpia.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+   }
+  },
+  {
+   "id": "t22-r08",
+   "subdestreza": "t22-ostomias",
+   "pregunta": "Di tres complicaciones precoces y tres tardías de un estoma.",
+   "respuesta": "Precoces: edema, hemorragia o hematoma, necrosis. Tardías: hernia paraestomal, prolapso, estenosis.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+   }
+  },
+  {
+   "id": "t22-r09",
+   "subdestreza": "t22-anatomia",
+   "pregunta": "¿Cuáles son la entrada y la salida del estómago?",
+   "respuesta": "Entrada: cardias. Salida: píloro, hacia el duodeno.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de anatomía y fisiología del aparato digestivo; anotar la página al verificarlo."
+   }
+  },
+  {
+   "id": "t22-r10",
+   "subdestreza": "t22-anatomia",
+   "pregunta": "¿Qué hacen el intestino delgado y el grueso?",
+   "respuesta": "Delgado: digerir y absorber nutrientes. Grueso: absorber agua, formar y eliminar las heces.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de anatomía y fisiología del aparato digestivo; anotar la página al verificarlo."
+   }
+  },
+  {
+   "id": "t22-r11",
+   "subdestreza": "t22-sondaje-rectal",
+   "pregunta": "¿Para qué tres cosas se usa la sonda rectal?",
+   "respuesta": "Evacuar gases y heces, administrar enemas y limpiar el recto y el colon, también en pacientes inconscientes.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+   }
+  },
+  {
+   "id": "t22-r12",
+   "subdestreza": "t22-sondaje-rectal",
+   "pregunta": "¿Qué haces si al introducir la sonda rectal notas resistencia?",
+   "respuesta": "Paro, no la fuerzo y aviso: forzar puede lesionar o perforar la mucosa.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+   }
+  },
+  {
+   "id": "t22-r13",
+   "subdestreza": "t22-trastornos",
+   "pregunta": "¿Qué es la gastritis y qué es un divertículo?",
+   "respuesta": "Gastritis: inflamación de la mucosa del estómago. Divertículo: pequeña herniación de la mucosa del intestino hacia fuera de la pared.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de trastornos gastrointestinales; anotar la página al verificarlo."
+   }
+  },
+  {
+   "id": "t22-r14",
+   "subdestreza": "t22-trastornos",
+   "pregunta": "¿Qué indican los sufijos -itis y -oma?",
+   "respuesta": "-itis: inflamación. -oma: tumor.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de trastornos gastrointestinales; anotar la página al verificarlo."
+   }
+  },
+  {
+   "id": "t22-r15",
+   "subdestreza": "t22-defecacion",
+   "pregunta": "Di cinco factores que influyen en la defecación.",
+   "respuesta": "Edad, dieta y fibra, líquidos, actividad física, hábitos e intimidad, fármacos, dolor, embarazo, cirugía y anestesia, estado emocional.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+   }
+  },
+  {
+   "id": "t22-r16",
+   "subdestreza": "t22-defecacion",
+   "pregunta": "¿Qué vigilas al extraer manualmente un fecaloma y por qué?",
+   "respuesta": "El pulso y el estado del paciente: dilatar el recto estimula el vago y puede bajar la frecuencia cardiaca.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (defecación y sus alteraciones); anotar la página al verificarlo."
+   }
+  }
+ ],
+ "objeciones": [
+  {
+   "id": "t22-o01",
+   "subdestreza": "t22-enemas",
+   "tras_pregunta": "t22-p004",
+   "planteamiento": "Si el paciente tiene dolor abdominal y no va al baño, ¿no sería un enema lo primero que alivia?",
+   "paso": {
+    "tipo": "vf",
+    "afirmacion": "Ante un dolor abdominal sin diagnóstico, un enema puede enmascarar o agravar una perforación o una apendicitis.",
+    "correcta": true,
+    "pista": "¿Qué le hace la presión del líquido a un intestino que podría estar a punto de romperse?",
+    "tras": "Primero se descarta el abdomen agudo. El enema, solo si se prescribe y no está contraindicado.",
+    "fuente": {
+     "tipo": "propio",
+     "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de eliminación intestinal (enemas y sondaje rectal); anotar la página al verificarlo."
+    }
+   },
+   "cierre": "Aliviar no es lo mismo que tratar: con un abdomen agudo, el enema es un riesgo."
+  },
+  {
+   "id": "t22-o02",
+   "subdestreza": "t22-ostomias",
+   "tras_pregunta": "t22-p015",
+   "planteamiento": "Un margen más amplio protegería el estoma de rozaduras. ¿Por qué tan justo?",
+   "paso": {
+    "tipo": "elegir",
+    "pregunta": "¿Qué pesa más para la piel periestomal?",
+    "opciones": [
+     "El contacto con las heces",
+     "El roce del disco con el estoma"
+    ],
+    "correcta": 0,
+    "pista": "Si queda piel al aire dentro de la bolsa, ¿qué cae sobre ella?",
+    "tras": "Las heces irritan la piel mucho más que un disco bien recortado. Por eso, 2-3 mm.",
+    "fuente": {
+     "tipo": "propio",
+     "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de ostomías; anotar la página al verificarlo."
+    }
+   },
+   "cierre": "El margen protege el estoma; el ajuste protege la piel. Unos milímetros hacen las dos cosas."
+  },
+  {
+   "id": "t22-o03",
+   "subdestreza": "t22-muestras",
+   "tras_pregunta": "t22-p005",
+   "planteamiento": "Pedir a alguien que no se lave antes de una prueba suena a mala higiene. ¿No habría que lavar siempre?",
+   "paso": {
+    "tipo": "vf",
+    "afirmacion": "En el test de Graham, lavar antes quita justo los huevos que se buscan y da un falso negativo.",
+    "correcta": true,
+    "pista": "¿Dónde están los huevos de oxiuros por la mañana?",
+    "tras": "La higiene va después de la prueba, no antes.",
+    "fuente": {
+     "tipo": "propio",
+     "referencia": "Contenido propio. Por comprobar con Técnicas básicas de enfermería (E. Pérez de la Plaza y A. M.ª Fernández Espinosa, McGraw-Hill), unidad de recogida de muestras (heces y vómito); anotar la página al verificarlo."
+    }
+   },
+   "cierre": "Cada muestra tiene su preparación: aquí, la higiene se deja para después."
+  }
+ ]
+}
