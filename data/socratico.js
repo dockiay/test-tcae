@@ -1007,5 +1007,59 @@ window.SOCRATICO = Object.assign(window.SOCRATICO || {}, { temas: {
     "preguntas": 5
    }
   ]
+ },
+ "27": {
+  "titulo": "Atención y cuidados en el anciano",
+  "fichero": "data/socratico/t27.js",
+  "subdestrezas": [
+   {
+    "id": "t27-concepto",
+    "nombre": "Ancianidad, gerontología y tipos de edad",
+    "objetivo": "Distinguir gerontología y geriatría, senescencia y senilidad, y las edades cronológica, fisiológica, psicológica y social; saber que envejecer es universal e individual.",
+    "preguntas": 9
+   },
+   {
+    "id": "t27-osteoarticular",
+    "nombre": "Patología osteoarticular del anciano",
+    "objetivo": "Reconocer la artrosis (degenerativa), la artritis (inflamatoria) y la osteoporosis (pérdida de masa ósea, «enfermedad silenciosa»), y no confundir un signo como la alteración de la marcha con una enfermedad.",
+    "preguntas": 9
+   },
+   {
+    "id": "t27-cambios",
+    "nombre": "Cambios físicos del envejecimiento",
+    "objetivo": "Describir los cambios normales de la edad en talla, sentidos (vista y oído), sed, defensas y capacidad de adaptación, y sus consecuencias para el cuidado.",
+    "preguntas": 7
+   },
+   {
+    "id": "t27-inmovilidad",
+    "nombre": "Inmovilidad y sus complicaciones",
+    "objetivo": "Clasificar las complicaciones de la inmovilidad por aparatos (locomotor, piel, digestivo, neurológico, psicológico) y aplicar las medidas para prevenirlas, como levantar al paciente de forma progresiva.",
+    "preguntas": 7
+   },
+   {
+    "id": "t27-caidas",
+    "nombre": "Problemas de salud frecuentes y caídas",
+    "objetivo": "Saber qué patología es propia de la vejez y cuál no, y distinguir los factores de riesgo de caídas intrínsecos (fisiológicos) y extrínsecos (del entorno), incluido el síndrome postcaída.",
+    "preguntas": 5
+   },
+   {
+    "id": "t27-demencia",
+    "nombre": "Atención al paciente con demencia",
+    "objetivo": "Definir la demencia, saber que el Alzheimer es su causa más frecuente, distinguirla del síndrome confusional agudo y comunicarse con la persona de forma adecuada.",
+    "preguntas": 4
+   },
+   {
+    "id": "t27-promocion",
+    "nombre": "Promoción de la salud y educación sanitaria",
+    "objetivo": "Dar al anciano los consejos de salud básicos: actividad física regular, hidratación y vacunación antigripal anual, combinando medidas.",
+    "preguntas": 4
+   },
+   {
+    "id": "t27-cuidador",
+    "nombre": "Dependencia y apoyo a la persona cuidadora",
+    "objetivo": "Saber qué valora cada escala (Barthel, Lawton y Brody, Zarit), reconocer la sobrecarga del cuidador y las medidas de apoyo, y fomentar la autonomía del anciano.",
+    "preguntas": 3
+   }
+  ]
  }
 } });

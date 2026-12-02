@@ -1,0 +1,160 @@
+{
+ "version": 1,
+ "nota": "Preguntas oficiales del tema 27 etiquetadas con las subdestrezas e ideas de tema.json. Solo llevan idea las opciones falsas que encajan con una idea ya escrita.",
+ "etiquetas": {
+  "scs-2023-125": {
+   "subdestreza": "t27-concepto",
+   "ideas": {
+    "b": "t27-envejecer-casual",
+    "c": "t27-envejecer-casual"
+   }
+  },
+  "scs-2023-126": {
+   "subdestreza": "t27-cambios",
+   "ideas": {
+    "a": "t27-talla-estable",
+    "c": "t27-talla-estable",
+    "d": "t27-talla-estable"
+   }
+  },
+  "scs-2023-127": {
+   "subdestreza": "t27-caidas",
+   "ideas": {
+    "a": "t27-perthes-anciano",
+    "b": "t27-perthes-anciano",
+    "c": "t27-perthes-anciano"
+   }
+  },
+  "scs-2023-128": {
+   "subdestreza": "t27-caidas",
+   "ideas": {
+    "a": "t27-caidas-un-solo-factor",
+    "b": "t27-caidas-un-solo-factor",
+    "c": "t27-caidas-un-solo-factor"
+   }
+  },
+  "scs-2024-085": {
+   "subdestreza": "t27-concepto",
+   "ideas": {
+    "a": "t27-geriatria-es-gerontologia",
+    "c": "t27-confunde-proceso-y-ciencia",
+    "d": "t27-confunde-proceso-y-ciencia"
+   }
+  },
+  "scs-2024-086": {
+   "subdestreza": "t27-osteoarticular",
+   "ideas": {
+    "a": "t27-osteo-todo-desgaste",
+    "c": "t27-artritis-es-artrosis",
+    "d": "t27-osteo-todo-desgaste"
+   }
+  },
+  "scs-2024-087": {
+   "subdestreza": "t27-inmovilidad",
+   "ideas": {
+    "a": "t27-osteoporosis-no-inmovilidad",
+    "b": "t27-inmov-solo-piel"
+   }
+  },
+  "scs-2024-088": {
+   "subdestreza": "t27-cambios",
+   "ideas": {
+    "a": "t27-vejez-mas-adaptacion",
+    "b": "t27-vejez-mas-adaptacion"
+   }
+  },
+  "scs-2024-089": {
+   "subdestreza": "t27-cambios",
+   "ideas": {
+    "a": "t27-vista-mejor",
+    "b": "t27-vista-mejor"
+   }
+  },
+  "scs-2024-090": {
+   "subdestreza": "t27-osteoarticular",
+   "ideas": {
+    "b": "t27-artrosis-solo-edad",
+    "c": "t27-sintoma-es-enfermedad",
+    "d": "t27-sintoma-es-enfermedad"
+   }
+  },
+  "scs-2024-091": {
+   "subdestreza": "t27-promocion",
+   "ideas": {
+    "a": "t27-una-sola-medida",
+    "b": "t27-una-sola-medida",
+    "c": "t27-una-sola-medida"
+   }
+  },
+  "scs-2024-092": {
+   "subdestreza": "t27-inmovilidad",
+   "ideas": {
+    "a": "t27-inmov-sistema-equivocado",
+    "b": "t27-inmov-sistema-equivocado",
+    "d": "t27-inmov-sistema-equivocado"
+   }
+  },
+  "scs-2024-r10": {
+   "subdestreza": "t27-concepto",
+   "ideas": {
+    "b": "t27-edad-cronologica-organos",
+    "c": "t27-edad-cronologica-organos",
+    "d": "t27-edad-cronologica-organos"
+   }
+  },
+  "scs-2026-049": {
+   "subdestreza": "t27-osteoarticular",
+   "ideas": {
+    "a": "t27-osteo-todo-desgaste",
+    "c": "t27-artritis-es-artrosis",
+    "d": "t27-osteo-todo-desgaste"
+   }
+  },
+  "scs-2026-056": {
+   "subdestreza": "t27-concepto",
+   "ideas": {
+    "a": "t27-geriatria-es-gerontologia",
+    "c": "t27-confunde-proceso-y-ciencia",
+    "d": "t27-confunde-proceso-y-ciencia"
+   }
+  },
+  "scs-2026-130": {
+   "subdestreza": "t27-osteoarticular",
+   "ideas": {
+    "a": "t27-silenciosa-artrosis",
+    "c": "t27-silenciosa-artrosis",
+    "d": "t27-silenciosa-artrosis"
+   }
+  },
+  "scs-2026-131": {
+   "subdestreza": "t27-osteoarticular",
+   "ideas": {
+    "a": "t27-osteoporosis-articular",
+    "b": "t27-artritis-es-artrosis"
+   }
+  },
+  "scs-2026-132": {
+   "subdestreza": "t27-inmovilidad",
+   "ideas": {
+    "a": "t27-inmov-sin-efecto-psicologico",
+    "c": "t27-inmov-sin-efecto-psicologico",
+    "d": "t27-inmov-sin-efecto-psicologico"
+   }
+  },
+  "scs-2026-133": {
+   "subdestreza": "t27-demencia",
+   "ideas": {
+    "b": "t27-alzheimer-como-parkinson",
+    "d": "t27-demencia-por-edad"
+   }
+  },
+  "scs-2026-134": {
+   "subdestreza": "t27-concepto",
+   "ideas": {
+    "a": "t27-edad-cronologica-organos",
+    "b": "t27-edades-son-lo-mismo",
+    "d": "t27-edades-son-lo-mismo"
+   }
+  }
+ }
+}
