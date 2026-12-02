@@ -42,22 +42,36 @@
   const TEMAS_GENERALES = 8; // la parte general no pasa del 20 % de las preguntas del examen
   // Nombre legible de los subtemas (campo «tema» de la pregunta). Si no está aquí, se usa el propio texto.
   const NOMBRE_TEMA = {};
-  const NOMBRE_NORMA_CORTO = { CE: "Constitución Española" };
   // Examen: de momento el formato heredado (30 preguntas, 30 minutos, máximo de 3 errores). El del SCS
   // (150 preguntas, 185 minutos, +0,40 y −0,10) llega con el cambio a cuatro opciones.
   const EXAMEN_PREGUNTAS = 30, SEGUNDOS_POR_PREGUNTA = 60, PROPORCION_FALLOS = 0.1;
 
   // ---------- Banco: solo preguntas con fuente completa ----------
-  const URL_OFICIAL = /^https:\/\/(www\.boe\.es|www\.dgt\.es|sede\.dgt\.gob\.es)\//;
+  // Las mismas reglas que tools/build_data.py (formato en preguntas/formato-preguntas.md).
+  const LETRAS = ["a", "b", "c", "d"];
+  const URL_NORMA = /^https:\/\/(www\.boe\.es|boc\.cantabria\.es)\//;
+  const URL_OFICIAL = /^https:\/\/([a-z0-9-]+\.)*(boe\.es|boc\.cantabria\.es|sanidad\.gob\.es|insst\.es|aemps\.gob\.es|aesan\.gob\.es|miteco\.gob\.es|scsalud\.es|saludcantabria\.es|cantabria\.es|who\.int|cdc\.gov)\//;
   const BANCO = window.BANCO || { preguntas: [], normativa: {} };
+  const EXAMENES = BANCO.examenes || {};
+  // La fuente depende de su tipo: norma (artículo y cita), examen (plantilla oficial), guia (documento de un
+  // organismo público) o propio (contenido propio comprobado con un manual).
+  function fuenteValida(p) {
+    const f = p.fuente;
+    if (!f || typeof f !== "object") return false;
+    const tipo = f.tipo || "norma";
+    if (tipo === "norma") return !!(f.norma && f.articulo && f.cita && URL_NORMA.test(f.url || ""));
+    if (tipo === "examen") return !!(p.oficial && EXAMENES[p.oficial.examen]) && (!f.url || URL_OFICIAL.test(f.url));
+    if (tipo === "guia") return !!(f.titulo && f.organismo && f.fecha && URL_OFICIAL.test(f.url || ""));
+    if (tipo === "propio") return !!f.referencia && !f.url;
+    return false;
+  }
+  function valida(p) {
+    return p && p.id && p.enunciado && p.opciones && LETRAS.every(k => p.opciones[k]) &&
+      p.opciones[p.correcta] && p.materia >= 1 && p.materia <= MATERIAS.length &&
+      fuenteValida(p) && (!p.oficial || !!EXAMENES[p.oficial.examen]) && (!p.imagen || p.imagen.src);
+  }
   const PREGUNTAS = (BANCO.preguntas || []).filter(valida);
   const POR_ID = new Map(PREGUNTAS.map(p => [p.id, p]));
-  function valida(p) {
-    const f = p && p.fuente;
-    return p && p.id && p.enunciado && p.opciones && ["a", "b", "c"].every(k => p.opciones[k]) &&
-      p.opciones[p.correcta] && p.materia >= 1 && p.materia <= MATERIAS.length &&
-      f && f.norma && f.articulo && f.cita && URL_OFICIAL.test(f.url || "") && (!p.imagen || p.imagen.src);
-  }
 
   // ---------- Progreso (modelo en progreso.js) ----------
   const P = window.Progreso;
@@ -206,7 +220,7 @@
   }
   function mmss(s) { s = Math.max(0, Math.round(s)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; }
   const plural = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
-  const nombreTema = t => NOMBRE_TEMA[t] || (t.charAt(0).toUpperCase() + t.slice(1)).replace(/_/g, " ");
+  const nombreTema = t => !t ? "Sin subtema" : NOMBRE_TEMA[t] || (t.charAt(0).toUpperCase() + t.slice(1)).replace(/_/g, " ");
   const materia = n => MATERIAS[n - 1];
   let temporizador = null;
   function pararReloj() { clearInterval(temporizador); temporizador = null; reloj.hidden = true; reloj.classList.remove("poco"); }
@@ -235,19 +249,35 @@
 
   // Orden de las opciones: se baraja en cada sesión para que no se pueda acertar por posición.
   // No se baraja si alguna opción se refiere a la posición de otra ("las dos anteriores", "a y b"...)
-  // o nombra elementos con letras ("el vehículo A"), para que no choquen con las letras de las opciones.
-  const NATURAL = ["a", "b", "c"];
-  const DEPENDE_DEL_ORDEN = /anterior|ambas|las dos\b|los dos\b|ninguna de|todas las (respuestas|opciones)|\b[abc]\)|\b[ab] y [bc]\b|opci[oó]n(es)? [abc]\b|respuestas? [abc]\b|\b(veh[ií]culos?|turismos?|coches?|motos?|conductor(es)?) [ABC]\b/i;
+  // o habla de cuáles son correctas ("todas son correctas"), como es habitual en los exámenes de oposición.
+  const NATURAL = LETRAS;
+  const DEPENDE_DEL_ORDEN = /anterior|ambas|las dos\b|los dos\b|ninguna (de|es)\b|todas (son|las (respuestas|opciones))|\b[abcd]\)|\b[abc] y [bcd]\b|opci[oó]n(es)? [abcd]\b|respuestas? [abcd]\b|\bson (correctas|ciertas|falsas|incorrectas|verdaderas)\b/i;
   let ordenes = new Map();
   function ordenDe(p) {
     if (!ordenes.has(p.id)) ordenes.set(p.id, NATURAL.some(k => DEPENDE_DEL_ORDEN.test(p.opciones[k])) ? NATURAL : barajar(NATURAL));
     return ordenes.get(p.id);
   }
-  const letraVista = (p, k, orden) => "ABC"[orden.indexOf(k)];
+  const letraVista = (p, k, orden) => "ABCD"[orden.indexOf(k)];
+  // Teclas para elegir opción: la letra o el número de su posición en pantalla.
+  const teclasOpciones = (o, elegir) => Object.assign({}, ...o.map((k, i) => ({ ["abcd"[i]]: () => elegir(k), [i + 1]: () => elegir(k) })));
   function textoFuente(p) {
-    const f = p.fuente;
-    const norma = NOMBRE_NORMA_CORTO[f.norma] || (BANCO.normativa[f.norma] || {}).nombre || f.norma;
+    const f = p.fuente, tipo = f.tipo || "norma";
+    if (tipo === "examen") {
+      const o = p.oficial, ex = EXAMENES[o.examen] || {};
+      return `${ex.nombre || "Examen oficial"}, ${o.reserva ? "pregunta de reserva" : "pregunta"} ${o.numero}`;
+    }
+    if (tipo === "guia") return `${f.titulo} (${f.organismo}, ${f.fecha})${f.pagina ? `, pág. ${f.pagina}` : ""}`;
+    if (tipo === "propio") return "Contenido propio";
+    const norma = (BANCO.normas || {})[f.norma] || (BANCO.normativa[f.norma] || {}).nombre || f.norma;
     return `${norma}, ${/^(anexo|tema|disposici)/i.test(f.articulo) ? f.articulo : "art. " + f.articulo}`;
+  }
+  // Segunda línea de la referencia: qué clase de prueba es.
+  function detalleFuente(p) {
+    const f = p.fuente, tipo = f.tipo || "norma";
+    if (tipo === "examen") return "Respuesta de la plantilla definitiva";
+    if (tipo === "propio") return `Comprobado con: ${f.referencia}`;
+    if (tipo === "guia") return "Documento de un organismo público";
+    return f.version_consultada ? `Texto consolidado, versión del ${fechaES(f.version_consultada)}` : null;
   }
   // La descripción detallada y el crédito pueden revelar la respuesta: solo se muestran tras responder.
   function figura(p, corregida) {
@@ -270,15 +300,16 @@
     return h("div", { class: "explicacion" + (ok ? "" : " mal") + (animada ? " animada" : ""), role: animada ? "status" : null },
       h("p", { class: "veredicto" }, ico(ok ? "check" : "x"),
         elegida == null ? `Sin responder. La correcta es la ${letra}` : ok ? "Correcto" : `Incorrecto. La correcta es la ${letra}`),
-      h("div", { class: "explicacion-cuerpo" },
-        // Sin citas literales a la vista: la referencia va en el enlace de abajo. Las citas siguen en
-        // los datos para las comprobaciones; solo se enseñan si la pregunta no tiene otra explicación.
+      // Sin citas literales a la vista: la referencia va en el enlace de abajo. Las citas siguen en
+      // los datos para las comprobaciones; solo se enseñan si la pregunta no tiene otra explicación.
+      // Una pregunta de examen oficial puede no tener todavía explicación: entonces no hay cuerpo.
+      p.leccion || p.explicacion || f.cita ? h("div", { class: "explicacion-cuerpo" },
         p.leccion ? leccion(p, elegida, orden) : p.explicacion ? h("p", {}, p.explicacion)
-          : f.cita ? h("blockquote", { class: "cita" }, `«${f.cita}»`) : null),
-      h("a", { class: "fila", href: f.url, target: "_blank", rel: "noopener" }, ico("libro"),
+          : h("blockquote", { class: "cita" }, `«${f.cita}»`)) : null,
+      h(f.url ? "a" : "div", f.url ? { class: "fila", href: f.url, target: "_blank", rel: "noopener" } : { class: "fila" }, ico("libro"),
         h("span", { class: "fila-cuerpo" }, h("span", { class: "fila-titulo" }, textoFuente(p)),
-          f.version_consultada ? h("span", { class: "fila-detalle" }, `Texto consolidado, versión del ${fechaES(f.version_consultada)}`) : null),
-        ico("enlace", "chevron")),
+          detalleFuente(p) ? h("span", { class: "fila-detalle" }, detalleFuente(p)) : null),
+        f.url ? ico("enlace", "chevron") : null),
       filaDudosa);
   }
   // Lección al fallar, en corto: la lógica de la respuesta, por qué no vale la que elegiste y un truco.
@@ -303,8 +334,8 @@
         else if (k === elegida) { cls += " incorrecta"; estado = ico("x"); voz = ", tu respuesta, incorrecta"; }
         else cls += " apagada";
       } else if (k === elegida) { cls += " elegida"; estado = ico("check"); }
-      return h("li", {}, h("button", { class: cls, disabled: corregida, "aria-pressed": corregida ? null : String(k === elegida), "aria-label": `${"ABC"[pos]}. ${p.opciones[k]}${voz}`, onclick: () => alElegir && alElegir(k) },
-        h("span", { class: "letra" }, "ABC"[pos]), h("span", { class: "texto" }, p.opciones[k]), h("span", { class: "estado" }, estado)));
+      return h("li", {}, h("button", { class: cls, disabled: corregida, "aria-pressed": corregida ? null : String(k === elegida), "aria-label": `${"ABCD"[pos]}. ${p.opciones[k]}${voz}`, onclick: () => alElegir && alElegir(k) },
+        h("span", { class: "letra" }, "ABCD"[pos]), h("span", { class: "texto" }, p.opciones[k]), h("span", { class: "estado" }, estado)));
     }));
     const ex = corregida ? bloqueExplicacion(p, elegida, animada, orden) : null;
     return [figura(p, corregida), h("p", { class: "enunciado" }, p.enunciado), lista, ex];
@@ -436,7 +467,7 @@
         h("button", { class: "boton gris estrecho", disabled: ex.i === 0, "aria-label": "Pregunta anterior", onclick: () => ir(ex.i - 1) }, ico("atras")),
         h("button", { class: "boton gris estrecho", "aria-label": `Ver todas las preguntas. ${hechas} de ${n} respondidas`, onclick: () => rejillaExamen(ex) }, ico("rejilla"), `${hechas}/${n}`),
         ultima ? h("button", { class: "boton", onclick: () => confirmarFin(ex) }, "Terminar") : h("button", { class: "boton", onclick: () => ir(ex.i + 1) }, "Siguiente")],
-      teclas: { a: () => elegir(o[0]), b: () => elegir(o[1]), c: () => elegir(o[2]), 1: () => elegir(o[0]), 2: () => elegir(o[1]), 3: () => elegir(o[2]),
+      teclas: { ...teclasOpciones(o, elegir),
         arrowright: () => ir(ex.i + 1), arrowleft: () => ir(ex.i - 1), enter: () => ultima ? confirmarFin(ex) : ir(ex.i + 1) } },
       avance(`Pregunta ${ex.i + 1} de ${n}`, `${hechas} respondidas`, ex.i + 1, n, "examen"),
       pregunta(p, ex.resp[p.id], false, elegir, false, o));
@@ -645,7 +676,7 @@
       feedback: corregida ? { ok: acerto, titulo: acerto ? (s.frase || "¡Correcto!") : "No es esa",
         detalle: acerto ? (s.seguidas >= 3 ? `${s.seguidas} aciertos seguidos` : null) : `La correcta es la ${letraVista(p, p.correcta, o)}. Lee la explicación.` } : null,
       barra: [h("button", { class: "boton" + (corregida ? (acerto ? " verde" : " rojo") : ""), disabled: !corregida, onclick: seguir }, corregida ? (s.i < n - 1 ? "Continuar" : "Ver resultado") : "Elige una respuesta")],
-      teclas: { a: () => elegir(o[0]), b: () => elegir(o[1]), c: () => elegir(o[2]), 1: () => elegir(o[0]), 2: () => elegir(o[1]), 3: () => elegir(o[2]), enter: seguir, arrowright: seguir } },
+      teclas: { ...teclasOpciones(o, elegir), enter: seguir, arrowright: seguir } },
       avance(`Pregunta ${s.i + 1} de ${n}`, `${plural(s.aciertos, "acierto", "aciertos")} · ${plural(hechas - s.aciertos, "fallo", "fallos")}`, s.i + (corregida ? 1 : 0), n),
       pregunta(p, elegida, corregida, elegir, recien, o));
   }
@@ -748,7 +779,7 @@
         h("p", {}, "Esta web no es oficial: no pertenece al Servicio Cántabro de Salud ni al Gobierno de Cantabria. Junto a cada respuesta se muestra la referencia que la justifica: la plantilla definitiva del examen oficial del que sale la pregunta o el texto de la norma."),
         h("p", {}, "La legislación se cita a partir de los textos consolidados de la Agencia Estatal Boletín Oficial del Estado, que tienen valor informativo; solo hace fe la publicación oficial.")),
       cabecera("Normas consultadas"),
-      grupo("", normas.map(([k, v]) => fila({ titulo: v.nombre || NOMBRE_NORMA_CORTO[k] || k,
+      grupo("", normas.map(([k, v]) => fila({ titulo: v.nombre || k,
         detalle: [/^BOE-[A-Z]-\d{4}-\d+$/.test(v.ref) ? null : v.ref, v.ultima_actualizacion ? `Versión del ${fechaES(v.ultima_actualizacion)}` : null].filter(Boolean).join(" · "),
         href: /BOE-[A-Z]-\d{4}-\d+/.test(v.ref || "") ? `https://www.boe.es/buscar/act.php?id=${v.ref.match(/BOE-[A-Z]-\d{4}-\d+/)[0]}` : null, externo: true })),
         fila({ titulo: "Orden SAL/55/2023", detalle: "Bases, temario y baremo de la convocatoria (BOC de 30 de diciembre de 2023)" })),
@@ -946,7 +977,7 @@
     if (!x) { cerrarEnCurso(); return ruta(); }
     const { e, lista, resp } = x;
     const ords = new Map();
-    for (const [id, o] of Object.entries(e.ordenes || {})) if (typeof o === "string" && o.length === 3) ords.set(id, o.split(""));
+    for (const [id, o] of Object.entries(e.ordenes || {})) if (typeof o === "string" && o.length === NATURAL.length) ords.set(id, o.split(""));
     const fn = REANUDAR[x.examen ? "examen:" + (e.tipo || "final") : e.modo];
     let op = {};
     try { op = (fn && fn(e.ctx)) || {}; } catch (err) { console.error(err); op = {}; }
@@ -1031,8 +1062,8 @@
   // Se cargan después de app.js; la primera pantalla se pinta cuando ya están todas (DOMContentLoaded).
   window.App = {
     h, ico, ICONOS, fila, grupo, cabecera, cifras, segmentos, pantalla, hoja, vacio, avance, pregunta, barajar, priorizar, plural, fechaES, fechaCorta, mmss,
-    materia, nombreTema, tarjetaRacha, tarjetaContinuar, extrasInicio, fallosDeHoy, sonar, seccionNube, textoNube, repintarSiSeguro, practicar, empezarExamen, pararReloj, repintar: () => ruta(),
-    MATERIAS, TEMAS_GENERALES, PREGUNTAS, POR_ID, POR_MATERIA, TODAS, EXAMEN_PREGUNTAS, PROPORCION_FALLOS,
+    materia, nombreTema, textoFuente, tarjetaRacha, tarjetaContinuar, extrasInicio, fallosDeHoy, sonar, seccionNube, textoNube, repintarSiSeguro, practicar, empezarExamen, pararReloj, repintar: () => ruta(),
+    MATERIAS, TEMAS_GENERALES, LETRAS, EXAMENES, PREGUNTAS, POR_ID, POR_MATERIA, TODAS, EXAMEN_PREGUNTAS, PROPORCION_FALLOS,
     get datos() { return datos; }, guardar,
     get sesion() { return sesion; },
     // Test a medias: fn(ctx) devuelve { alTerminar, repetir } para retomar un test del modo dado

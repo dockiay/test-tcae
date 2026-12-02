@@ -7,6 +7,21 @@ window.BANCO = {
    "ref": "BOE-A-1978-31229"
   }
  },
+ "normas": {
+  "CE": "Constitución Española",
+  "EAC": "Estatuto de Autonomía para Cantabria (LO 8/1981)",
+  "LGS": "Ley 14/1986, General de Sanidad",
+  "LOSCAN": "Ley de Cantabria 7/2002, de Ordenación Sanitaria",
+  "EM": "Estatuto Marco del personal estatutario (Ley 55/2003)",
+  "LPECAN": "Ley de Cantabria 9/2010, de personal estatutario",
+  "LOI": "LO 3/2007, para la igualdad efectiva de mujeres y hombres",
+  "LSCS": "Ley de Cantabria 10/2001, de creación del Servicio Cántabro de Salud",
+  "DMAPA": "Decreto 27/2011, mapa sanitario de Cantabria",
+  "LPRL": "Ley 31/1995, de Prevención de Riesgos Laborales",
+  "AMSL": "Acuerdo Marco de salud laboral del Servicio Cántabro de Salud",
+  "LAP": "Ley 41/2002, de autonomía del paciente",
+  "LVGCAN": "Ley de Cantabria 13/2007, contra la violencia de género"
+ },
  "examenes": {
   "scs-2023": {
    "nombre": "Examen oficial SCS 2023",

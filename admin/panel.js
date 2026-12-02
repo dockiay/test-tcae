@@ -19,8 +19,22 @@ const MATERIAS = ["Constitución y Estatuto de Autonomía", "Ley General de Sani
   "Eliminación intestinal y ostomías", "Alimentación y nutrición", "Administración de medicación",
   "Exploraciones y cirugía", "Urgencias, RCP y primeros auxilios", "El anciano",
   "Salud mental", "Paciente terminal y cuidados paliativos", "Gestante, parto y recién nacido"];
-const URL_OFICIAL = /^https:\/\/(www\.boe\.es|www\.dgt\.es|sede\.dgt\.gob\.es)\//;
-const valida = p => { const f = p && p.fuente; return p && p.id && p.enunciado && p.opciones && ["a", "b", "c"].every(k => p.opciones[k]) && p.opciones[p.correcta] && p.materia >= 1 && p.materia <= MATERIAS.length && f && f.norma && f.articulo && f.cita && URL_OFICIAL.test(f.url || "") && (!p.imagen || p.imagen.src); };
+// Las mismas reglas que app.js y tools/build_data.py (formato en preguntas/formato-preguntas.md).
+const LETRAS = ["a", "b", "c", "d"], EXAMENES = BANCO.examenes || {};
+const URL_NORMA = /^https:\/\/(www\.boe\.es|boc\.cantabria\.es)\//;
+const URL_OFICIAL = /^https:\/\/([a-z0-9-]+\.)*(boe\.es|boc\.cantabria\.es|sanidad\.gob\.es|insst\.es|aemps\.gob\.es|aesan\.gob\.es|miteco\.gob\.es|scsalud\.es|saludcantabria\.es|cantabria\.es|who\.int|cdc\.gov)\//;
+function fuenteValida(p) {
+  const f = p.fuente;
+  if (!f || typeof f !== "object") return false;
+  const tipo = f.tipo || "norma";
+  if (tipo === "norma") return !!(f.norma && f.articulo && f.cita && URL_NORMA.test(f.url || ""));
+  if (tipo === "examen") return !!(p.oficial && EXAMENES[p.oficial.examen]) && (!f.url || URL_OFICIAL.test(f.url));
+  if (tipo === "guia") return !!(f.titulo && f.organismo && f.fecha && URL_OFICIAL.test(f.url || ""));
+  if (tipo === "propio") return !!f.referencia && !f.url;
+  return false;
+}
+const valida = p => p && p.id && p.enunciado && p.opciones && LETRAS.every(k => p.opciones[k]) && p.opciones[p.correcta] && p.materia >= 1 && p.materia <= MATERIAS.length &&
+  fuenteValida(p) && (!p.oficial || !!EXAMENES[p.oficial.examen]) && (!p.imagen || p.imagen.src);
 const PREGUNTAS = (BANCO.preguntas || []).filter(valida);
 const POR_ID = new Map(PREGUNTAS.map(p => [p.id, p]));
 const TODAS = PREGUNTAS.map(p => p.id);

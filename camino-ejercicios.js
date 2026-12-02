@@ -36,7 +36,7 @@
   const hechos = () => { const d = A.datos; return d.ejercicios && typeof d.ejercicios === "object" ? d.ejercicios : (d.ejercicios = {}); };
 
   // ---------- Catálogo ----------
-  const LISTA = window.EJERCICIOS_CAMINO.filter(e => E.TIPOS[e.tipo] && e.fuente && e.fuente.url);
+  const LISTA = window.EJERCICIOS_CAMINO.filter(e => E.TIPOS[e.tipo] && e.fuente);
   const POR_ID = new Map(LISTA.map(e => [e.id, e]));
   const PIENSA = new Set((window.PIENSA_IDS || []).filter(id => A.POR_ID.has(id)));
   const DE_RECORDAR = new Set(Object.keys((R && R.TIPOS) || {}));
@@ -78,8 +78,8 @@
   }
   // «Piénsala antes»: la pregunta del banco con las opciones tapadas hasta decir si se sabe.
   function piensa(q) {
-    const e = { id: "piensa-" + q.id, tipo: "piensa", materia: q.materia, enunciado: q.enunciado, opciones: ["a", "b", "c"].map(k => q.opciones[k]),
-      correcta: "abc".indexOf(q.correcta), porque: q.explicacion, fuente: q.fuente, imagen: q.imagen || null, de: [q.id] };
+    const e = { id: "piensa-" + q.id, tipo: "piensa", materia: q.materia, enunciado: q.enunciado, opciones: A.LETRAS.map(k => q.opciones[k]),
+      correcta: A.LETRAS.indexOf(q.correcta), porque: q.explicacion, fuente: Object.assign({}, q.fuente, { texto: A.textoFuente(q) }), imagen: q.imagen || null, de: [q.id] };
     return { id: "pz-" + q.id, materia: q.materia, enunciado: q.enunciado, correcta: "a", tipoEj: "piensa", de: [q.id],
       ej: { crear: op => E.crear(e, op), cabecera: () => cabecera(e), explicar: r => explicar(e, r), alResponder: ok => A.registrar(q, ok) } };
   }

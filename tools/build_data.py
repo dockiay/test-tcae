@@ -126,6 +126,7 @@ def main():
     salida = {
         "generado": datetime.date.today().isoformat(),
         "normativa": normas,
+        "normas": NORMAS,
         "examenes": EXAMENES,
         "preguntas": preguntas,
     }
