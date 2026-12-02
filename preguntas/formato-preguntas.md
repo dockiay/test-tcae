@@ -1,66 +1,94 @@
-# Formato de datos para el banco de preguntas (propuesta v1)
+# Formato de los bancos de preguntas
 
-> **En transición.** Este documento describe el formato heredado de test-dgt (tres opciones, normas de tráfico). Para TCAE ya valen dos cambios: `materia` es el número de tema, de 1 a 30 (Anexo I de la Orden SAL/55/2023), y es obligatorio; y las normas admitidas son las de `NORMAS_VALIDAS` en `tools/build_data.py`. El formato definitivo (cuatro opciones, examen oficial de origen, subdestreza e ideas equivocadas) se fija en la fase 1 del plan de port.
-
-Un fichero JSON por banco. Solo entran en `banco.json` las preguntas con `estado: "verificada"`.
-Las dudosas van a `revision.json` con el mismo formato y `estado: "pendiente_revision"`.
+Un fichero JSON por banco, en `preguntas/banco-<nombre>.json`. `python3 tools/build_data.py` los valida y genera `data/preguntas.js`, que es lo que lee la web. Si alguna pregunta no cumple, el script la lista y termina con error.
 
 ```json
 {
-  "version": 1,
+  "version": 2,
   "normativa_consultada": {
-    "RGC": { "ref": "BOE-A-2003-23514", "ultima_actualizacion": "2026-06-26" },
-    "LSV": { "ref": "BOE-A-2015-11722" }
+    "LAP": { "ref": "BOE-A-2002-22188", "ultima_actualizacion": "2023-03-01" }
   },
   "preguntas": [
     {
-      "id": "vel-0001",
-      "tema": "velocidad",
-      "subtema": "limites_genericos_fuera_poblado",
-      "enunciado": "¿Cuál es la velocidad máxima genérica de un turismo en autopista?",
-      "opciones": {
-        "a": "100 km/h",
-        "b": "120 km/h",
-        "c": "130 km/h"
-      },
-      "correcta": "b",
-      "explicacion": "El límite genérico para turismos en autopistas y autovías es 120 km/h.",
-      "fuente": {
-        "norma": "RGC",
-        "articulo": "48.1.a.1º",
-        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a48",
-        "cita": "Texto literal del BOE que justifica la respuesta",
-        "version_consultada": "2026-06-26"
-      },
-      "origen": {
-        "tipo": "video_clase",
-        "ref": "video1",
-        "minuto": "12:34"
-      },
+      "id": "scs-2026-037",
+      "materia": 11,
+      "tema": "consentimiento_informado",
+      "enunciado": "Texto de la pregunta, tal como salió en el examen.",
+      "opciones": { "a": "…", "b": "…", "c": "…", "d": "…" },
+      "correcta": "c",
+      "explicacion": "",
+      "fuente": { "tipo": "examen" },
+      "oficial": { "examen": "scs-2026", "numero": 37, "reserva": false },
+      "subdestreza": null,
+      "ideas": null,
       "imagen": null,
       "estado": "verificada",
-      "verificado_el": "2026-11-24",
+      "verificado_el": "2026-12-02",
       "notas_revision": ""
     }
   ]
 }
 ```
 
-## Reglas de los campos
+## Campos de la pregunta
 
-- `opciones`: siempre 3 (a, b, c), como en el examen DGT. `correcta` es una sola letra.
-- `fuente.cita`: obligatoria para pasar a `verificada`. Es el texto literal del artículo, para que cualquiera pueda comprobarlo.
-- `fuente.version_consultada`: fecha de la versión consolidada del BOE. Si la norma cambia después, la web puede marcar para revisar las preguntas basadas en versiones antiguas.
-- `origen`: de dónde salió la idea (vídeo y minuto, manual DGT, etc.). No sustituye a `fuente`.
-- `estado`: `verificada`, `pendiente_revision` o `descartada`.
-- `tema`: lista cerrada, por ejemplo: `senales`, `velocidad`, `prioridad`, `adelantamiento`, `alcohol_drogas`, `documentacion`, `vehiculo`, `seguridad_pasiva`, `primeros_auxilios`, `conduccion_eficiente`, `infracciones_sanciones`, `vias`, `luces`, `parada_estacionamiento`.
+| Campo | Obligatorio | Qué es |
+|---|---|---|
+| `id` | Sí | Único en todos los bancos. Para las oficiales, `scs-<año>-<número con tres cifras>` y `scs-<año>-r<número con dos cifras>` para las de reserva |
+| `materia` | Sí | Número de tema del temario, de 1 a 30 (Anexo I de la Orden SAL/55/2023). El nombre viene heredado de test-dgt |
+| `tema` | No | Etiqueta libre del subtema dentro del tema, en minúsculas y con guiones bajos. Solo se usa para agrupar |
+| `enunciado` | Sí | Texto de la pregunta. En las oficiales, literal |
+| `opciones` | Sí | Siempre cuatro: `a`, `b`, `c` y `d`, sin la letra dentro del texto |
+| `correcta` | Sí | Una sola letra |
+| `explicacion` | No | Explicación corta que se enseña tras responder. Puede ir vacía en las oficiales hasta que tengan lección |
+| `fuente` | Sí | De dónde sale que la respuesta es esa. Ver «Tipos de fuente» |
+| `oficial` | Solo en las de examen | `{ "examen", "numero", "reserva" }`. Ver «Exámenes oficiales» |
+| `subdestreza` | No | Identificador de la subdestreza de la ficha del tema, por ejemplo `t11-consentimiento`. Minúsculas, cifras y guiones |
+| `ideas` | No | Qué idea equivocada delata cada opción falsa: `{ "a": "t11-confunde-informar-con-consentir", "b": "…" }`. Solo letras de opciones falsas. Las usa el motor socrático |
+| `imagen` | No | `null` o `{ "src": "img/…", "alt": "…", "credito": "…" }`. Con `{ "pendiente": "…" }` la pregunta se aplaza |
+| `estado` | Sí | `verificada` (se publica), `pendiente_revision` o `descartada` (dan error si están en un banco) y `anulada` (se aplaza sin error) |
+| `verificado_el`, `notas_revision` | No | Fecha de la comprobación y notas para quien revise |
 
-- `materia` (obligatorio): entero 1-16 según el anexo V.B.1 del Reglamento General de Conductores (1 normas, señales, prioridad, velocidad; 2 accidentes; 3 actitudes; 4 percepción, alcohol, drogas, fatiga; 5 distancias y frenado; 6 calzada, meteorología, noche, túneles; 7 la vía; 8 vulnerables; 9 riesgos según el vehículo; 10 documentación; 11 accidente y primeros auxilios; 12 carga y personas; 13 abandonar el vehículo; 14 mecánica; 15 equipos de seguridad; 16 medio ambiente).
-- `imagen`: `null`, `{"src": "img/...svg", "alt": "...", "credito": "..."}` o, mientras no exista, `{"pendiente": "descripción", "codigo": "R-1" o null}`. La web no muestra preguntas con imagen pendiente.
-- `imagen_requerida`: `null` o `{"tipo": "senal|marca_vial|esquema|foto", "codigo": ..., "descripcion": ...}` (informativo; indica que la pregunta no se entiende sin imagen).
-- Normas admitidas en `fuente.norma`: `RGC`, `LSV`, `RGCOND`, `RGV`, `CP` (Código Penal, delitos contra la seguridad vial, arts. 379-385 ter), `MANUAL_DGT` (este último solo para temas no normativos y si no contradice el BOE).
-- `origen.tipo`: `video_clase` (con `ref` del vídeo y `minuto`) o `normativa_relacionada` (pregunta añadida a partir de la norma, no del vídeo).
-- `revision.json` usa otra estructura: `afirmacion_del_video`, `motivo` (por qué no se ha podido verificar o qué dice la norma) y `sugerencia`.
-- Los scripts `scripts/build.py` (genera el banco y comprueba que cada cita aparece literalmente en el texto del BOE) y `scripts/ts.py` (calcula el minuto del vídeo) sirven de plantilla para los siguientes vídeos.
+El orden de las opciones se baraja en la práctica, salvo cuando alguna se refiere a otra («todas las anteriores», «a y c son correctas»). Por eso las explicaciones y lecciones no deben nombrar las opciones por su letra.
 
-El ejemplo de arriba es ilustrativo; su artículo y cita se comprobarán contra el BOE antes de usarlo.
+## Tipos de fuente
+
+`fuente.tipo` dice qué clase de prueba respalda la respuesta. Si falta, se entiende `norma`.
+
+| Tipo | Para qué | Campos obligatorios |
+|---|---|---|
+| `norma` | Legislación (temas 1 a 8 y 11, sobre todo) | `norma` (una clave de `NORMAS` en `tools/build_data.py`), `articulo`, `url` (boe.es o boc.cantabria.es) y `cita`, el texto literal que justifica la respuesta. Opcional `version_consultada` |
+| `examen` | Pregunta de un examen oficial cuya respuesta la da la plantilla definitiva | Ninguno más: la referencia sale del campo `oficial`. Opcional `url` de la plantilla |
+| `guia` | Guías y documentos de organismos públicos (Ministerio de Sanidad, INSST, AEMPS…) | `titulo`, `organismo`, `fecha` (año o fecha de la edición) y `url` de una web oficial admitida. Opcionales `pagina` y `cita` |
+| `propio` | Contenido propio comprobado con un manual que no se puede reproducir | `referencia`: libro y página con que se verificó. No lleva `url` ni se copia texto del manual |
+
+Una pregunta oficial puede llevar una fuente mejor que `examen` cuando se conozca (por ejemplo, el artículo de la ley). El campo `oficial` se mantiene igual.
+
+## Exámenes oficiales
+
+`oficial.examen` es una de estas claves (lista `EXAMENES` en `tools/build_data.py`):
+
+| Clave | Examen | Preguntas | Reservas |
+|---|---|---|---|
+| `scs-2023` | SCS, Orden SAN/43/2021 | 150 | 10 |
+| `scs-2024` | SCS, Orden SAN/77/2022 (estabilización) | 100 | 10 |
+| `scs-2026` | SCS, Orden SAL/55/2023 | 150 | 10 |
+
+- `numero` es el número de la pregunta en el cuadernillo. Las de reserva llevan `"reserva": true` y su propio número, de 1 a 10.
+- Las preguntas que el tribunal anuló van en el banco con `"estado": "anulada"` y `"correcta": null`. No se publican, pero quedan guardadas para reconstruir el examen tal como fue.
+- Un banco por examen: `banco-oficial-2023.json`, `banco-oficial-2024.json` y `banco-oficial-2026.json`.
+
+## Lecciones
+
+Las lecciones al fallar van aparte, en `preguntas/lecciones/lote-NN.json`, atadas a la pregunta por una huella (ver `tools/lecciones.py`):
+
+```json
+{ "lecciones": [ {
+  "id": "scs-2026-037", "huella": "…",
+  "porque": "La lógica de la respuesta correcta.",
+  "descartes": { "a": "Por qué no vale.", "b": "Por qué no vale.", "d": "Por qué no vale." },
+  "truco": "Regla para recordarlo, o null."
+} ] }
+```
+
+`descartes` lleva exactamente las tres opciones falsas.

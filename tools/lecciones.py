@@ -9,7 +9,7 @@ se da por desfasada y la web vuelve a mostrar la explicación corta hasta que se
 Formato de cada lección:
   {"id": "A-pri-0004", "huella": "…",
    "porque": "La lógica de la respuesta correcta.",
-   "descartes": {"b": "Por qué no vale la b.", "c": "Por qué no vale la c."},
+   "descartes": {"b": "Por qué no vale la b.", "c": "Por qué no vale la c.", "d": "Por qué no vale la d."},
    "truco": "Regla para recordarlo (opcional, null si no ayuda).",
    "apoyos": [{"norma": "RGC", "articulo": "43.2", "cita": "texto literal"}]}   (opcional)
 
@@ -28,7 +28,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 WEB = os.path.dirname(AQUI)
 sys.path.insert(0, os.path.join(WEB, "preguntas", "scripts"))
 
-LETRA = re.compile(r"\b(?:la|opción|respuesta)\s+[«\"(]?[abcABC][»\")]?(?=[\s,.;:)]|$)")
+LETRA = re.compile(r"\b(?:la|opción|respuesta)\s+[«\"(]?[abcdABCD][»\")]?(?=[\s,.;:)]|$)")
 
 
 def huella(p):
@@ -91,8 +91,12 @@ def problemas(l, p, comprobar_citas=True):
             f.append(f"descarte {k} demasiado largo ({len(v)}, máx. 300)")
     if l.get("truco") and len(l["truco"]) > 360:
         f.append(f"truco demasiado largo ({len(l['truco'])}, máx. 360)")
-    if comprobar_citas:
-        import comprobar_lote as cl
+    if comprobar_citas and l.get("apoyos"):
+        # El comprobador de citas literales de test-dgt (contra los textos del BOE) no se ha portado todavía.
+        try:
+            import comprobar_lote as cl
+        except ImportError:
+            return f + ["lleva apoyos y aún no hay comprobador de citas para TCAE"]
         for a in l.get("apoyos") or []:
             if a.get("norma") not in cl.FUENTES:
                 f.append(f"apoyo con norma desconocida {a.get('norma')!r}")
