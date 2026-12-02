@@ -1,0 +1,875 @@
+{
+ "version": 2,
+ "nota": "Preguntas propias del tema 18 (movilización, posiciones, deambulación, traslados y caídas).",
+ "normativa_consultada": {},
+ "preguntas": [
+  {
+   "id": "t18-p001",
+   "materia": 18,
+   "tema": "articulaciones",
+   "enunciado": "Las suturas entre los huesos del cráneo de un adulto, que no permiten movimiento, son:",
+   "opciones": {
+    "a": "Sinartrosis.",
+    "b": "Anfiartrosis.",
+    "c": "Diartrosis.",
+    "d": "Articulaciones sinoviales."
+   },
+   "correcta": "a",
+   "explicacion": "Inmóviles: sinartrosis.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de anatomía y fisiología del aparato locomotor."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-locomotor",
+   "ideas": {
+    "b": "t18-prefijos-articulacion",
+    "c": "t18-prefijos-articulacion",
+    "d": "t18-prefijos-articulacion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p002",
+   "materia": 18,
+   "tema": "articulaciones",
+   "enunciado": "Una articulación sinovial, como la rodilla, está formada por:",
+   "opciones": {
+    "a": "Cartílago articular, cápsula con membrana sinovial, líquido sinovial y ligamentos.",
+    "b": "Solo el cartílago articular que recubre los huesos.",
+    "c": "Solo la cápsula articular y los ligamentos, sin cavidad ni líquido.",
+    "d": "Tejido fibroso que une los huesos sin cavidad entre ellos."
+   },
+   "correcta": "a",
+   "explicacion": "Cartílago, cápsula, líquido sinovial y ligamentos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de anatomía y fisiología del aparato locomotor."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-locomotor",
+   "ideas": {
+    "b": "t18-sinovial-una-estructura",
+    "c": "t18-sinovial-una-estructura",
+    "d": "t18-prefijos-articulacion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p003",
+   "materia": 18,
+   "tema": "musculos",
+   "enunciado": "El músculo que realiza la acción contraria a la del motor principal de un movimiento, y se relaja para permitirlo, se llama:",
+   "opciones": {
+    "a": "Antagonista.",
+    "b": "Sinergista.",
+    "c": "Agonista.",
+    "d": "Fijador."
+   },
+   "correcta": "a",
+   "explicacion": "El que se opone es el antagonista.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de anatomía y fisiología del aparato locomotor."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-locomotor",
+   "ideas": {
+    "b": "t18-musculos-papeles-cruzados",
+    "c": "t18-musculos-papeles-cruzados",
+    "d": "t18-musculos-papeles-cruzados"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p004",
+   "materia": 18,
+   "tema": "huesos",
+   "enunciado": "Los extremos de un hueso largo, por donde se articula con otros huesos, se llaman:",
+   "opciones": {
+    "a": "Epífisis.",
+    "b": "Diáfisis.",
+    "c": "Metáfisis.",
+    "d": "Perímetro óseo."
+   },
+   "correcta": "a",
+   "explicacion": "Los extremos son las epífisis.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de anatomía y fisiología del aparato locomotor."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-locomotor",
+   "ideas": {
+    "b": "t18-diafisis-extremo",
+    "c": "t18-metafisis-extremo",
+    "d": "t18-partes-nombres-prestados"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p005",
+   "materia": 18,
+   "tema": "posicion_anatomica",
+   "enunciado": "En la posición anatómica, la persona está de pie, mirando al frente, con los brazos a lo largo del cuerpo y:",
+   "opciones": {
+    "a": "Las palmas de las manos hacia delante.",
+    "b": "Las palmas apoyadas en los muslos.",
+    "c": "Las palmas hacia atrás.",
+    "d": "Los pulgares hacia dentro, junto al muslo."
+   },
+   "correcta": "a",
+   "explicacion": "Palmas hacia delante, pulgares hacia fuera.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-alineacion",
+   "ideas": {
+    "b": "t18-palmas-anatomica",
+    "c": "t18-palmas-anatomica",
+    "d": "t18-palmas-anatomica"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p006",
+   "materia": 18,
+   "tema": "planos",
+   "enunciado": "El plano que divide el cuerpo en una mitad derecha y otra izquierda es el:",
+   "opciones": {
+    "a": "Sagital.",
+    "b": "Frontal o coronal.",
+    "c": "Transversal.",
+    "d": "Horizontal."
+   },
+   "correcta": "a",
+   "explicacion": "Derecha e izquierda: plano sagital.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-alineacion",
+   "ideas": {
+    "b": "t18-planos-cruzados",
+    "c": "t18-planos-cruzados",
+    "d": "t18-planos-cruzados"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p007",
+   "materia": 18,
+   "tema": "mecanica_corporal",
+   "enunciado": "Al movilizar a un paciente, una norma correcta de mecánica corporal del TCAE es:",
+   "opciones": {
+    "a": "Separar los pies, flexionar las rodillas y mantener la espalda recta.",
+    "b": "Juntar los pies para ganar estabilidad.",
+    "c": "Mantener las piernas rectas y doblar la cintura.",
+    "d": "Alejar al paciente del cuerpo y girar el tronco para llevarlo."
+   },
+   "correcta": "a",
+   "explicacion": "Base amplia, rodillas flexionadas, espalda recta.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de mecánica corporal e higiene postural."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-alineacion",
+   "ideas": {
+    "b": "t18-pies-juntos",
+    "c": "t18-levantar-espalda",
+    "d": "t18-levantar-espalda"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p008",
+   "materia": 18,
+   "tema": "decubitos",
+   "enunciado": "El paciente tumbado boca abajo, con la cabeza girada hacia un lado, está en:",
+   "opciones": {
+    "a": "Decúbito prono.",
+    "b": "Decúbito supino.",
+    "c": "Decúbito dorsal.",
+    "d": "Posición de Sims o semiprona."
+   },
+   "correcta": "a",
+   "explicacion": "Boca abajo es decúbito prono o ventral.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-posiciones-basicas",
+   "ideas": {
+    "b": "t18-supino-prono",
+    "c": "t18-supino-prono",
+    "d": "t18-semi-confunde"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p009",
+   "materia": 18,
+   "tema": "fowler",
+   "enunciado": "La posición de semi-Fowler se diferencia de la de Fowler en que:",
+   "opciones": {
+    "a": "La cabecera se eleva unos 30 grados en lugar de unos 45.",
+    "b": "La cabecera se eleva a 90 grados.",
+    "c": "El paciente queda semiprono.",
+    "d": "La cabecera se eleva unos 60 grados en lugar de unos 45."
+   },
+   "correcta": "a",
+   "explicacion": "Semi-Fowler, unos 30 grados.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-posiciones-basicas",
+   "ideas": {
+    "b": "t18-fowler-grados",
+    "c": "t18-semi-confunde",
+    "d": "t18-fowler-grados"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18. Los grados de las variantes de Fowler cambian entre manuales: comprobar con el libro de referencia."
+  },
+  {
+   "id": "t18-p010",
+   "materia": 18,
+   "tema": "sims",
+   "enunciado": "Un paciente inconsciente que respira, con riesgo de aspirar vómito o secreciones, se coloca preferentemente en:",
+   "opciones": {
+    "a": "Posición de Sims o lateral de seguridad.",
+    "b": "Decúbito supino.",
+    "c": "Trendelenburg.",
+    "d": "Decúbito dorsal con almohada bajo la cabeza."
+   },
+   "correcta": "a",
+   "explicacion": "De lado, para que las secreciones salgan.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-posiciones-basicas",
+   "ideas": {
+    "b": "t18-sims-un-uso",
+    "c": "t18-trendelenburg-uso",
+    "d": "t18-sims-un-uso"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p011",
+   "materia": 18,
+   "tema": "ortopneica",
+   "enunciado": "Un paciente con mucha dificultad para respirar está sentado, inclinado hacia delante y apoyado sobre una almohada en la mesa de cama. Está en posición:",
+   "opciones": {
+    "a": "Ortopneica.",
+    "b": "De Trendelenburg.",
+    "c": "Decúbito prono.",
+    "d": "Decúbito supino con almohadas."
+   },
+   "correcta": "a",
+   "explicacion": "Sentado e inclinado hacia delante: ortopneica.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-posiciones-basicas",
+   "ideas": {
+    "b": "t18-trendelenburg-uso",
+    "c": "t18-disnea-tumbado",
+    "d": "t18-disnea-tumbado"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p012",
+   "materia": 18,
+   "tema": "trendelenburg",
+   "enunciado": "En la posición de Trendelenburg, el paciente está en decúbito supino sobre un plano inclinado con:",
+   "opciones": {
+    "a": "La cabeza más baja que los pies.",
+    "b": "La cabeza más alta que los pies.",
+    "c": "La cabeza colgando fuera de la camilla.",
+    "d": "Las rodillas flexionadas y los pies en estribos."
+   },
+   "correcta": "a",
+   "explicacion": "Trendelenburg: cabeza abajo.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-posiciones-especiales",
+   "ideas": {
+    "b": "t18-trendelenburg-al-reves",
+    "c": "t18-morestin-roser",
+    "d": "t18-morestin-plano"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18. La inclinación concreta de la Trendelenburg varía entre manuales (de 15 a 45 grados)."
+  },
+  {
+   "id": "t18-p013",
+   "materia": 18,
+   "tema": "morestin",
+   "enunciado": "La posición de antitrendelenburg o Morestin está indicada, entre otros, en pacientes con:",
+   "opciones": {
+    "a": "Hernia de hiato o reflujo gastroesofágico.",
+    "b": "Shock o lipotimia.",
+    "c": "Necesidad de lavado de cabeza en la cama.",
+    "d": "Necesidad de drenar secreciones de las bases pulmonares por gravedad."
+   },
+   "correcta": "a",
+   "explicacion": "Cabeza arriba: el contenido del estómago no sube.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-posiciones-especiales",
+   "ideas": {
+    "b": "t18-trendelenburg-al-reves",
+    "c": "t18-morestin-roser",
+    "d": "t18-trendelenburg-al-reves"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p014",
+   "materia": 18,
+   "tema": "roser",
+   "enunciado": "La posición de Roser o Proetz consiste en:",
+   "opciones": {
+    "a": "Decúbito supino con la cabeza colgando fuera de la cama y el cuello en hiperextensión.",
+    "b": "De rodillas, con el pecho apoyado en la cama.",
+    "c": "Decúbito supino en plano inclinado con la cabeza más alta que los pies.",
+    "d": "Decúbito lateral izquierdo con la pierna derecha flexionada."
+   },
+   "correcta": "a",
+   "explicacion": "Roser: cabeza fuera y cuello atrás.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-posiciones-especiales",
+   "ideas": {
+    "b": "t18-roser-de-rodillas",
+    "c": "t18-morestin-roser",
+    "d": "t18-roser-de-rodillas"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p015",
+   "materia": 18,
+   "tema": "exploracion",
+   "enunciado": "Para una exploración ginecológica o un sondaje vesical en la mujer, la posición adecuada es:",
+   "opciones": {
+    "a": "Ginecológica o de litotomía.",
+    "b": "Genupectoral.",
+    "c": "Sims.",
+    "d": "Roser."
+   },
+   "correcta": "a",
+   "explicacion": "Boca arriba, piernas flexionadas y separadas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de posiciones del paciente encamado y alineación corporal."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-posiciones-especiales",
+   "ideas": {
+    "b": "t18-genupectoral-ginecologica",
+    "c": "t18-genupectoral-sims",
+    "d": "t18-roser-de-rodillas"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p016",
+   "materia": 18,
+   "tema": "tipos",
+   "enunciado": "Las movilizaciones pasivas se caracterizan porque:",
+   "opciones": {
+    "a": "Las realiza el profesional o un aparato, sin que el paciente contraiga sus músculos.",
+    "b": "Las hace el paciente con ayuda parcial del profesional.",
+    "c": "El paciente mueve la articulación contra una resistencia, como una polea.",
+    "d": "Las hace el paciente solo, sin supervisión."
+   },
+   "correcta": "a",
+   "explicacion": "Pasiva: el paciente no contrae sus músculos.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de movilización del paciente, ejercicios y masaje."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-movilizaciones",
+   "ideas": {
+    "b": "t18-activa-pasiva-quien",
+    "c": "t18-activa-pasiva-quien",
+    "d": "t18-activa-pasiva-quien"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p017",
+   "materia": 18,
+   "tema": "masaje",
+   "enunciado": "La maniobra de masaje que consiste en golpear suave y rítmicamente con el borde cubital de las manos se llama:",
+   "opciones": {
+    "a": "Percusión o golpeteo.",
+    "b": "Amasamiento.",
+    "c": "Fricción.",
+    "d": "Rozamiento o effleurage."
+   },
+   "correcta": "a",
+   "explicacion": "Golpes rítmicos: percusión.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de movilización del paciente, ejercicios y masaje."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-movilizaciones",
+   "ideas": {
+    "b": "t18-masaje-maniobras",
+    "c": "t18-masaje-maniobras",
+    "d": "t18-masaje-maniobras"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p018",
+   "materia": 18,
+   "tema": "movimientos",
+   "enunciado": "Separar un miembro del eje medio del cuerpo es un movimiento de:",
+   "opciones": {
+    "a": "Abducción.",
+    "b": "Aducción.",
+    "c": "Flexión.",
+    "d": "Rotación."
+   },
+   "correcta": "a",
+   "explicacion": "Separar del eje: abducción.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de movilización del paciente, ejercicios y masaje."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-movilizaciones",
+   "ideas": {
+    "b": "t18-abduccion-aduccion",
+    "c": "t18-abduccion-aduccion",
+    "d": "t18-abduccion-aduccion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p019",
+   "materia": 18,
+   "tema": "frecuencia",
+   "enunciado": "En un paciente encamado, sin otra indicación, los cambios posturales programados se hacen:",
+   "opciones": {
+    "a": "Cada 2-3 horas, también durante la noche.",
+    "b": "Cada 6 horas.",
+    "c": "Cada 2-3 horas, pero solo durante el día.",
+    "d": "Solo cuando el paciente lo pida."
+   },
+   "correcta": "a",
+   "explicacion": "Cada 2-3 horas, las 24 horas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de cambios posturales y prevención de las complicaciones de la inmovilidad."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-cambios-posturales",
+   "ideas": {
+    "b": "t18-cambios-mas-horas",
+    "c": "t18-cambios-noche-no",
+    "d": "t18-cambios-segun-comodidad"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18. Con superficies especiales de manejo de presión algunos protocolos individualizan intervalos más largos."
+  },
+  {
+   "id": "t18-p020",
+   "materia": 18,
+   "tema": "finalidad",
+   "enunciado": "Los cambios posturales del paciente encamado tienen como finalidad principal:",
+   "opciones": {
+    "a": "Prevenir úlceras por presión y otras complicaciones de la inmovilidad.",
+    "b": "Fortalecer la musculatura contra resistencia.",
+    "c": "Que el paciente haga ejercicio activo.",
+    "d": "Solo la comodidad del paciente."
+   },
+   "correcta": "a",
+   "explicacion": "Son enfermería preventiva.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de cambios posturales y prevención de las complicaciones de la inmovilidad."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-cambios-posturales",
+   "ideas": {
+    "b": "t18-cambio-es-movilizacion",
+    "c": "t18-cambio-es-movilizacion",
+    "d": "t18-cambios-segun-comodidad"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p021",
+   "materia": 18,
+   "tema": "baston",
+   "enunciado": "Un paciente con la pierna derecha lesionada camina con un bastón. Lo correcto es:",
+   "opciones": {
+    "a": "Llevar el bastón en la mano izquierda y adelantarlo a la vez que la pierna derecha.",
+    "b": "Llevar el bastón en la mano derecha.",
+    "c": "Llevar el bastón en la mano izquierda y adelantarlo a la vez que la pierna izquierda.",
+    "d": "Llevar el bastón en la mano derecha y adelantarlo antes que ninguna pierna."
+   },
+   "correcta": "a",
+   "explicacion": "Mano del lado sano; avanza con la pierna afectada.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-deambulacion",
+   "ideas": {
+    "b": "t18-baston-lado",
+    "c": "t18-baston-lado",
+    "d": "t18-baston-lado"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p022",
+   "materia": 18,
+   "tema": "escaleras",
+   "enunciado": "Para subir escaleras con bastón, el paciente con una pierna afectada debe:",
+   "opciones": {
+    "a": "Subir primero la pierna sana y después la afectada con el bastón.",
+    "b": "Subir primero la pierna afectada.",
+    "c": "Subir primero el bastón con la pierna afectada.",
+    "d": "Subir las dos piernas a la vez apoyando el peso en el bastón."
+   },
+   "correcta": "a",
+   "explicacion": "Sube la buena; baja la mala.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-deambulacion",
+   "ideas": {
+    "b": "t18-escaleras",
+    "c": "t18-escaleras",
+    "d": "t18-escaleras"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p023",
+   "materia": 18,
+   "tema": "muletas",
+   "enunciado": "Con muletas axilares, el peso del cuerpo se apoya en:",
+   "opciones": {
+    "a": "Las manos, en las empuñaduras, con la almohadilla unos dedos por debajo de la axila.",
+    "b": "Las axilas.",
+    "c": "Las axilas y las manos por igual.",
+    "d": "Los antebrazos apoyados en la almohadilla."
+   },
+   "correcta": "a",
+   "explicacion": "Carga la mano, nunca la axila.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de deambulación y dispositivos de ayuda."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-deambulacion",
+   "ideas": {
+    "b": "t18-muleta-axila",
+    "c": "t18-muleta-axila",
+    "d": "t18-muleta-axila"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18. La distancia entre almohadilla y axila varía entre manuales (2-3 o 3-4 traveses de dedo, unos 5 cm)."
+  },
+  {
+   "id": "t18-p024",
+   "materia": 18,
+   "tema": "traslado",
+   "enunciado": "Antes de pasar a un paciente de la cama a la camilla, el TCAE debe:",
+   "opciones": {
+    "a": "Colocar la camilla pegada a la cama, a la misma altura, y frenar las dos.",
+    "b": "Dejar la camilla sin frenar para ajustarla mientras desliza al paciente.",
+    "c": "Poner la camilla más baja que la cama para que el paciente se deslice solo.",
+    "d": "Separar la camilla un palmo de la cama para tener sitio."
+   },
+   "correcta": "a",
+   "explicacion": "Juntas, a la misma altura y frenadas.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de preparación y técnicas de traslado del paciente."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-traslados-caidas",
+   "ideas": {
+    "b": "t18-sin-frenos",
+    "c": "t18-sin-frenos",
+    "d": "t18-sin-frenos"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p025",
+   "materia": 18,
+   "tema": "silla",
+   "enunciado": "Para pasar de la cama a la silla de ruedas a un paciente con hemiplejia izquierda, la silla se coloca:",
+   "opciones": {
+    "a": "Junto a la cama por el lado derecho del paciente, frenada.",
+    "b": "Junto a la cama por el lado izquierdo del paciente, frenada.",
+    "c": "Junto a la cama por el lado derecho del paciente, sin frenar para poder girarla.",
+    "d": "A los pies de la cama, de frente al paciente."
+   },
+   "correcta": "a",
+   "explicacion": "Por el lado sano y frenada.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de preparación y técnicas de traslado del paciente."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-traslados-caidas",
+   "ideas": {
+    "b": "t18-silla-lado",
+    "c": "t18-sin-frenos",
+    "d": "t18-silla-lado"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18. El ángulo de la silla respecto a la cama (unos 45 grados o paralela) varía entre manuales; por eso no se pregunta aquí."
+  },
+  {
+   "id": "t18-p026",
+   "materia": 18,
+   "tema": "caidas",
+   "enunciado": "Entre las medidas para prevenir caídas en un paciente hospitalizado está:",
+   "opciones": {
+    "a": "Dejar la cama en su posición más baja y frenada, con el timbre al alcance.",
+    "b": "Subir las barandillas a todos los pacientes.",
+    "c": "Dejar la cama alta para que se levante con menos esfuerzo.",
+    "d": "Mantener la habitación a oscuras de noche para que descanse."
+   },
+   "correcta": "a",
+   "explicacion": "Cama baja y frenada, timbre al alcance.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de prevención de caídas y registro de actividades."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-traslados-caidas",
+   "ideas": {
+    "b": "t18-barandillas-siempre",
+    "c": "t18-caidas-entorno",
+    "d": "t18-caidas-entorno"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p027",
+   "materia": 18,
+   "tema": "actuacion_caida",
+   "enunciado": "Si un paciente se cae en la habitación, el TCAE debe en primer lugar:",
+   "opciones": {
+    "a": "No levantarlo enseguida, comprobar cómo está y avisar a la enfermera.",
+    "b": "Levantarlo enseguida y acostarlo.",
+    "c": "Levantarlo y, si no se queja, no registrarlo.",
+    "d": "Esperar al cambio de turno para comunicarlo."
+   },
+   "correcta": "a",
+   "explicacion": "Mira, avisa, levanta, registra.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de prevención de caídas y registro de actividades."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-traslados-caidas",
+   "ideas": {
+    "b": "t18-levantar-ya",
+    "c": "t18-registro-solo-lesion",
+    "d": "t18-registro-solo-lesion"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18."
+  },
+  {
+   "id": "t18-p028",
+   "materia": 18,
+   "tema": "escalas",
+   "enunciado": "Una escala usada para valorar el riesgo de caídas es la de:",
+   "opciones": {
+    "a": "Downton.",
+    "b": "Norton.",
+    "c": "Braden.",
+    "d": "Barthel."
+   },
+   "correcta": "a",
+   "explicacion": "Caídas: Downton.",
+   "fuente": {
+    "tipo": "propio",
+    "referencia": "Propio, comprobar con Pérez de la Plaza y Fernández Espinosa, Técnicas básicas de enfermería (McGraw-Hill), tema de prevención de caídas y registro de actividades."
+   },
+   "origen": {
+    "tipo": "propia"
+   },
+   "subdestreza": "t18-traslados-caidas",
+   "ideas": {
+    "b": "t18-escala-norton",
+    "c": "t18-escala-norton",
+    "d": "t18-escala-norton"
+   },
+   "imagen": null,
+   "estado": "verificada",
+   "verificado_el": "2026-12-02",
+   "notas_revision": "Pregunta propia del tema 18. Además de Downton existen otras escalas (Morse, STRATIFY); el protocolo del SCS puede usar una concreta."
+  }
+ ]
+}
